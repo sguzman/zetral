@@ -1,0 +1,28 @@
+name: U75 odd exact rank replay
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: u75-odd-replay-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Reconstruct and verify the odd exact comparison
+        run: node experiments/u75-run-odd-rank-replay.js
+      - name: Commit exact replay checkpoint
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add experiments/results/u75-251-100-odd-t1024-m24576-rank-replay.json
+          git commit -m 'U75-03: exact odd rank-aware comparison'
+          git push origin "HEAD:${GITHUB_REF_NAME}"
