@@ -1554,3 +1554,18 @@ one-parameter family or spectral trace. The `LawsJ`, `OMPins`, and
 `OneMapTieC` contents remain unexpanded, so no general obstruction follows.
 Source details are in B3-68. Next inspect those exact fields and test whether
 any produce metric symmetry or a complex spectral parameter.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.74 (2026-11-28)
+
+Exact type inspection of `LawsJ` and `OneMapTieC` found more arithmetic
+intertwining data: `LawsJ` carries coefficient/character identities,
+integrality, model-frame/orthogonality, `KfHalf` and `AdPin` conditions;
+`OneMapTieC` relates two algebraic group actions through `CuspBC`, `ActBC`
+and `OneMapRow`. The inspected fields do not state compatibility with the
+`RowsU` positive metric or unitary/self-adjointness; inherited `LawsM` and
+downstream `ActBC`/`OneMapRow` contents remain unchecked. This narrows the gap
+to finding metric compatibility and producing a complex spectral parameter
+with zero trace. Definitions `LawsM`, `ActBC`, and
+`OneMapRow` remain unaudited, so this is not a no-go for extraction. Details
+and source pins are in B3-68. Next audit those downstream identities and
+trace their use into the prime-sum argument.

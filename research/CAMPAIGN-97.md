@@ -1865,3 +1865,20 @@ arithmetic family. The record itself does not state a self-adjoint
 one-parameter family or a spectral trace. The further `LawsJ`, `OMPins` and
 `OneMapTieC` fields have not yet been expanded, so no broader no-go is
 claimed. Exact source link and scope are recorded in B3-68.
+
+## XCVII PWPB-03.74 — Remaining selected laws are intertwining data (2026-11-28)
+
+Inspected the exact `LawsJ` and `OneMapTieC` declarations at the same release
+commit. `LawsJ` extends `LawsM` with coefficient-unit, character/mu-value,
+integrality, model-frame, orthogonality, `KfHalf` and `AdPin` conditions. Its
+type does not refer to the `RowsU` matrix `X0` or assert metric symmetry.
+`OneMapTieC` is a conjunction of coefficient-field containment, `CuspBC`,
+`ActBC`, and `OneMapRow`; it relates two algebraic group actions through an
+arithmetic one-map identity but does not say either action is unitary or
+self-adjoint in the `RowsU` metric in the inspected fields. This narrows the
+immediate gap: the selected package contains rich
+representation/intertwining data, while an explicit metric compatibility
+theorem and a zero-related spectral parameter have not appeared in this
+inspection. The inherited `LawsM` and downstream definitions `ActBC` and
+`OneMapRow` remain unaudited, so no broader obstruction is claimed. Sources
+and exact limits: B3-68.

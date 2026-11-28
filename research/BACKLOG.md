@@ -1259,7 +1259,11 @@ Campaign file: `research/CAMPAIGN-94.md`.
   spectral identities. The exact `FWTie` record ties cusp-form and Weil
   modules with local weight/normalization and vector-evaluation identities;
   it is representation data, not itself a self-adjoint spectral family.
-  `LawsJ`, `OMPins`, and `OneMapTieC` are the next targeted source checks.
+  Exact `LawsJ` and `OneMapTieC` inspections show coefficient/character,
+  integrality, model-frame/orthogonality and algebraic-action intertwining
+  data. The inspected fields do not themselves state `RowsU` metric
+  compatibility; inherited `LawsM` and downstream `ActBC`/`OneMapRow` remain
+  unchecked and are the next targeted checks.
   B3-68 contains exact source links and the limited
   conclusion; no full archive build was done.
   PWPB-03.68 has now checked Skelly's conditional sampling-to-compression

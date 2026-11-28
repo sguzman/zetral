@@ -113,4 +113,24 @@ theorem identifying its spectral data with zeta zeros. Accept a negative
 result only within the class actually represented by the audited fields.
 Separately record every imported theorem, unstated assumption and gap.
 
+## Follow-up: compatibility records (PWPB-03.73–.74)
+
+At the same source pin, `LawsJ` in `FamilyUniformisationBasePointOrthogonalBis.lean`
+extends `LawsM` with coefficient-unit, character/mu-value, integrality,
+model-frame, orthogonality, `KfHalf`, and `AdPin` conditions. The type of
+`LawsJ` does not refer to the `RowsU` matrix `X0` or state symmetry with
+respect to its metric.
+
+`OneMapTieC` in `ThClassPins.lean` is a conjunction of coefficient-field
+containment, `CuspBC`, `ActBC`, and a `OneMapRow` statement. It relates two
+algebraic group actions `act` and `act'` through the one-map arithmetic
+identity; it does not assert either action is unitary/self-adjoint in the
+`RowsU` metric. These declarations provide further representation and
+intertwining structure but do not close the metric-invariance or spectral
+parameter gaps in the fields inspected. Their type-level review is limited to
+these exact source declarations; inherited `LawsM` content and downstream
+`ActBC` and `OneMapRow` remain to be audited before any broader conclusion.
+
+Exact sources: [pinned `FamilyUniformisationBasePointOrthogonalBis.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/FamilyUniformisationBasePointOrthogonalBis.lean), [pinned `ThClassPins.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/ThClassPins.lean).
+
 Sources: [pinned `DefiniteSideCondition.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DefiniteSideCondition.lean), [pinned `IndefRRealT.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/IndefRRealT.lean), [pinned `IndefRRealTB.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/IndefRRealTB.lean), [pinned `OneMapT.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/IndefiniteReal/OneMapT.lean), [pinned `PtKOfReal.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/PtKOfReal.lean), [pinned `FWTie.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/IndefiniteReal/FWTie.lean), [pinned RH roadmap theorem](https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/lean/Roadmap.lean). The exact files were read from the source repository at the given commit; Zetral did not build or kernel-check them.
