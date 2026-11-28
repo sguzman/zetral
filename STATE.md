@@ -1447,3 +1447,24 @@ corollary is manually checked, not Lean-verified. Full proof and caveats:
 
 Next examine a stable prime-side subleading-channel renormalization or
 independently audit Skelly's global embedding and Riesz convergence.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.68 (2026-11-28)
+
+Manually audited Skelly's conditional sampling/compression chain (§§5.1–5.5,
+Theorem 1.6) under its finite-off-critical-zero Hypothesis 1.5. The finite
+off-line exponential-polynomial argument, local sampling bounds, closed
+Pontryagin subspaces, stabilization of negative index, uniformly bounded
+strongly convergent projections, Hilbert–Schmidt compressed-inverse limit,
+and Kato simple-eigenbranch/Riesz convergence form a valid implication chain
+under the cited classical inputs and local domain/core results. Together
+with B3-59, this supports the individual local spectral-weight limit. No
+algebraic or topology mismatch was found. The result remains conditional;
+the ambient operator and embeddings use zero data, cited Littlewood/Beurling
+and Kato inputs were not reproved, and B3-60 still blocks lifting these
+rank-one projections to higher-dimensional multiplicity fibers.
+
+Full audit and dependency limits:
+`research/operators/B3-66-skelly-sampling-compression-audit.md`. Next pivot
+to the formal RH proof's zero-independent arithmetic operator extraction or
+a rate-controlled subleading channel. Do not repeat the scalar compression
+route without new arithmetic data.

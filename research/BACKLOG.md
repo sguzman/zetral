@@ -1244,6 +1244,11 @@ Campaign file: `research/CAMPAIGN-94.md`.
   renormalization with a proved rate, features escaping compact sets, or a
   genuinely matrix-valued prime-side form. Prioritize auditing the source
   convergence/embedding assumptions before designing such a renormalization.
+  PWPB-03.68 has now checked Skelly's conditional sampling-to-compression
+  chain and found no internal gap in §§5.1–5.5/Theorem 1.6; the classical
+  sampling inputs and the zero-indexed global model remain imported. Further
+  work on this scalar chain should target new arithmetic channels or a
+  zero-independent common space, not re-derive the same compression limit.
 - **Information gain / acceptance:** Either provide an explicit local
   arithmetic operator and rigorous spectral identity, prove a canonical
   operator-limit/intertwining theorem from the local weighted spectra, or

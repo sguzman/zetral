@@ -1718,3 +1718,31 @@ is checked directly; no Lean proof, computation, independent source-proof
 audit, or novelty claim. Next investigate whether a subleading channel can
 be defined stably from prime-side data, or pivot to source-auditing Skelly's
 global embedding. Do not infer a matrix operator from this scalar limit.
+
+## XCVII PWPB-03.68 — Conditional audit of the Skelly sampling/compression chain (2026-11-28)
+
+Manually audited §§5.1–5.5 and Theorem 1.6 of Skelly's revised November 5
+preprint under its finite-off-critical-zero Hypothesis 1.5. The sampling
+density proof correctly separates a finite off-line exponential polynomial
+from a bounded real-frequency series; the local sampling maps are bounded
+and bounded below using the cited Beurling sampling and local zero-count
+results; the nested Pontryagin projections are uniformly bounded and
+strongly convergent after the negative index stabilizes; Hilbert–Schmidt
+compactness then gives compressed-inverse convergence; Kato yields individual
+simple local eigenbranches and norm-convergent rank-one Riesz projections.
+Combined with B3-59's independent projection-to-weight step, this verifies
+the source's individual spectral-weight convergence conditional on its
+hypothesis and named classical inputs. No algebraic/topological mismatch
+was found in this chain.
+
+This remains a conditional audit, not a zero-independent construction:
+`H_W`, its norm and the global operator are defined from the zero set and
+multiplicities. The zero-gap, Beurling sampling, local form-domain and Kato
+results remain imported. B3-60's fiber-rank obstruction is unaffected.
+Full stepwise audit and explicit dependency boundary:
+`research/operators/B3-66-skelly-sampling-compression-audit.md`.
+
+Next pivot to the zero-independent arithmetic/operator extraction from the
+formal RH proof or a rate-controlled subleading-channel construction. Avoid
+repeating the already verified scalar compression argument; any viable new
+route must supply channels before introducing zero-indexed fibers.
