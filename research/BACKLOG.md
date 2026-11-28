@@ -550,9 +550,12 @@ constructing higher geometric multiplicity fibers.
   multiplicative line; combined with the Mellin functional norm this yields
   locally uniform transform convergence at rate `O(lambda^(b-1/2))` on any
   closed strip `|Re s|<=b<1/2`. The normalized candidates converge to a
-  nonzero vector. This repairs a missing term in the displayed pointwise
-  estimate without changing its convergence conclusion. It does not compare
-  to `theta_x` or control the finite truncation; see `research/CAMPAIGN-97.md`.
+  nonzero vector. PWPB-03.80 rederived the Gaussian lattice-tail estimate and
+  Mellin norm independently from the displayed formulas (same lead; not
+  external peer review). This repairs a missing term in the displayed
+  pointwise estimate without changing its convergence conclusion. It does not
+  compare to `theta_x`, prove a spectral gap, or control finite truncation;
+  see `research/CAMPAIGN-97.md`.
 - **Priority pivot / PWPB-03:** Audit whether the new paper's lower
   Fuchs-ladder comparison or finite Schur-block sign can be established
   noncircularly, and isolate the first exact obstruction. Separate its
@@ -1273,11 +1276,35 @@ Campaign file: `research/CAMPAIGN-94.md`.
   connectivity; `HypV` yields summability/bounds for nonnegative `vvTerm`
   values controlling weighted Sha lengths. The resulting `TopG` feeds a tied-
   window zero-free theorem. This is arithmetic summability, not operator
-  positivity or a spectral trace. Next test whether the `VVle`/`vvTerm` bound
-  has a natural positive-form or spectral-measure interpretation, and continue
-  the independent zero-free operator construction. Downstream `ActBC` and
-  `OneMapRow` proofs may still contain analytic content; no complex zero-related spectral
-  parameter has been found.
+  positivity or a spectral trace. PWPB-03.78 constructs the standard
+  positive trace-class diagonal operator with those weights; its determinant
+  has positive-real reciprocal zeros and no inspected identity with `ξ`.
+  Direct HP identification is rejected. B3-70/PWPB-03.81 also falsifies
+  direct term-by-term identification with the Weil functional: Sha weights
+  live only at prime logarithms, while the Weil distribution has von Mangoldt
+  weights at all prime powers, both signs, and an archimedean contribution.
+  A derived transform remains open but is deprioritized absent a source
+  identity; see B3-69/70. **Next bounded question:** does `k_lambda` approach
+  the actual lowest eigenvector of `A_lambda` strongly enough for the
+  Mellin/determinant bridge? **Hypothesis/prerequisites:** the required vector
+  error is controlled by a residual divided by a spectral gap; the imported
+  prolate-to-Hermite bound controls only the candidate, while the lower
+  Fuchs-ladder estimate is RH-strength. **Information gain:** a residual/gap
+  theorem would close the central candidate bridge; a precise obstruction
+  would explain why existing upper Rayleigh estimates cannot do so.
+  **Design/falsification:** derive an operator/form residual for the explicit
+  trial vector, seek a lower gap from existing arithmetic inequalities, and
+  test whether the required lower ladder already implies Weil positivity.
+  **Dependencies:** Campaign 97 PWPB-01–03, CCM's exact boundary
+  normalization, and the Schur-block audit. **Acceptance:** prove
+  `r_lambda/(gap_lambda)=o(lambda^-b)` on each target strip with normalization
+  control, or exhibit a countermodel showing the current upper estimates
+  insufficient. **Verification:** second proof derivation, primary-source
+  normalization audit, and independent review; formalize compact lemmas where
+  practical. Continue the independent Suzuki operator correspondence audit.
+  Downstream
+  `ActBC` and `OneMapRow` proofs may still contain analytic content; no
+  complex zero-related spectral parameter has been found.
   B3-68 contains exact source links and the limited
   conclusion; no full archive build was done.
   PWPB-03.68 has now checked Skelly's conditional sampling-to-compression

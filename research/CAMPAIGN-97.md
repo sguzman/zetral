@@ -208,14 +208,53 @@ fixed ambient Hilbert space. This is a manual derivation under an imported
 uniform prolate-to-Hermite estimate, not a novelty claim. A literature
 refresh found the stronger candidate and conditional ground-state estimates
 in arXiv:2611.13129 §§6–7; those claims subsume the main candidate-convergence
-purpose here under their explicit hypotheses. PWPB-02 is currently a
-transparent ambient-space derivation and localized missing-tail correction
-to the earlier survey's displayed estimate, pending independent audit and
-prior-art comparison. It does not establish
+purpose here under their explicit hypotheses. PWPB-02 is a transparent
+ambient-space derivation and localized missing-tail correction to the
+earlier survey's displayed estimate. PWPB-03.80 rederived and checked that
+tail estimate; no external peer review is available, and the imported
+prolate-to-Hermite bound remains unaudited. It does not establish
 `||theta_x-k_lambda|| -> 0`, a spectral gap, simplicity/evenness of the
 `QW_lambda` ground state, convergence of the finite truncations
 `xi_{lambda,N}`, or determinant normalization. In particular, strong
 convergence of trial vectors is not operator or eigenvector convergence.
+
+### PWPB-03.80 — Independent re-derivation of the candidate L2 tail bound
+
+Rechecked the PWPB-02 estimate against Connes §6.4–6.5 and the exact
+summation map `E(f)(u)=sqrt(u) sum_{n≥1} f(nu)`. This is a second derivation
+by the lead, not an external independent review. Under the imported
+`sup_{|t|≤lambda}|h_lambda(t)-h(t)|≤C lambda^-2` estimate, split at
+`n≤lambda/u`. The approximation part is bounded by
+`C lambda^-1 u^-1/2`. For the omitted Gaussian terms set
+`g(t)=C(1+t^4)e^{-pi t^2}`. It decreases for `t≥2`, and for
+`u∈[lambda^-1,lambda]`, `m=floor(lambda/u)+1` gives
+\[
+ \sum_{n\ge m}g(nu)\le g(lambda)+u^{-1}\int_{lambda}^{\infty}g(t)\,dt
+ \le C e^{-\pi\lambda^2}(\lambda^4+\lambda^3/u).
+\]
+After multiplication by `sqrt(u)`, integrating the square against `du/u`
+over `[lambda^-1,lambda]` gives `O(lambda^-1)` from the approximation
+part and `O(lambda^9 log(lambda)e^{-2 pi lambda^2})` for the tail. The
+zero-extension tails outside this interval are also Gaussian-small by
+`k(u)=k(u^-1)`. Thus the candidate error remains
+`||k_lambda-k||_{L2(du/u)}=O(lambda^-1/2)`.
+
+The Mellin functional norm on the interval is
+\[
+ \|f\mapsto\int_{lambda^{-1}}^{lambda}f(u)u^z\,du/u\|^2
+ =\frac{\sinh(2\sigma\log\lambda)}{\sigma},\quad \sigma=\Re z,
+\]
+with the continuous value `2 log(lambda)` at zero. Hence on
+`|Re z|≤b<1/2`, the operator norm is `O_b(lambda^b)` and the transform
+error is `O_b(lambda^{b-1/2})`. This independently checks the candidate
+transform convergence on strict substrips for the interval contribution.
+Outside the interval, `k_lambda=0`; the Gaussian decay of `k(u)` for large
+`u` and the symmetry `k(u)=k(u^-1)` make the weighted Mellin tails
+`O_b(lambda^{C_b}e^{-c lambda^2})` uniformly on the same strips. Thus the
+full candidate transform convergence follows. It does not check the imported
+prolate-to-Hermite estimate, the actual ground-state residual/gap, the
+finite-truncation limit, or CCM's boundary normalization. The ground-state
+comparison remains the main obstruction. Source: [Connes survey, §§6.2–6.6](https://arxiv.org/html/2602.04022), especially the definition of `E` and Fact 6.4; exact audit limits remain those listed in PWPB-02.
 
 ## PWPB-03 — Audit the Fuchs-ladder hypothesis and finite Schur bottleneck
 
@@ -1943,3 +1982,61 @@ run. Next audit whether the `VVle`/`vvTerm` bound has a natural positive-form
 or spectral-measure interpretation without assuming extra data; retain the
 independent zero-free operator-construction track. This conclusion is limited
 to the inspected theorem path and is not a whole-archive obstruction.
+
+## XCVII PWPB-03.78 — A trace-class arithmetic operator, without a zero map (2026-11-28)
+
+From `VVle` and `vvRecord`, the prime-indexed `vvTerm` sequence is
+nonnegative and summable with total at most `B`. Defining a diagonal operator
+on `ℓ²(ℕ)` with these weights gives a positive compact self-adjoint
+trace-class operator with trace equal to the Sha-weight sum. This is a
+rigorous elementary consequence of the source bound and supplies a concrete
+zero-independent arithmetic operator. Falsification attempt: its eigenvalues
+are nonnegative weights tending to zero; its Fredholm determinant has
+positive-real reciprocal zeros. No inspected source identifies these with
+zeta-zero ordinates or `ξ`, and the bound alone gives no such map. Direct
+identification as the Hilbert–Pólya operator is therefore rejected; an
+explicit zero-sensitive transform or intertwiner is still needed. The
+construction is standard and no novelty is claimed. Details and exact source
+pins: `research/operators/B3-69-sha-weight-diagonal-operator.md`. Next test
+whether higher moments or an explicit transform of these weights has an
+independent explicit-formula identity involving the zero divisor.
+
+Literature refresh (2026-11-28): checked the current arXiv record for Suzuki,
+[*The local Weil explicit formula and related structures*](https://arxiv.org/abs/2611.33001), v1 dated 2026-11-25. It is the same primary source already recorded in PWPB-03.7–.12, not a new result since the previous refresh. Its abstract confirms the local-positivity hypotheses, local self-adjoint extension formula, RH criterion by uniform kernel-diagonal boundedness, and zero-independent recovery of the canonical Hamiltonian under local positivity. This reinforces the need to distinguish local positive forms from global RH-strength uniform control; no change to the existing source audit or acceptance status.
+
+## XCVII PWPB-03.79 — A Herglotz transform with prime-log support (2026-11-28)
+
+On `ℓ²(Primes)`, let `A e_p = (log p)e_p` on its natural multiplication
+domain and let `T` be the trace-class diagonal weight operator from PWPB-03.78.
+Then `A` is positive self-adjoint with compact resolvent, and
+`M_D(z)=Tr(T(A-z)⁻¹)=Σ_p vvTerm(D,p)/(log p-z)` is a convergent Herglotz
+function in the upper half-plane. The associated positive measure is finite,
+supported on prime logarithms, and weighted by the Sha data. The heat trace
+`Tr(T e^{-sA})=Σ_p vvTerm(D,p)p^{-s}` also converges absolutely for
+`Re(s)≥0` and is completely monotone on the positive real axis for `s>0`.
+This is a precise positive resolvent/trace object. Falsification: its support
+is `log p`, and no inspected theorem or current source identity turns it into
+the zero-ordinate measure or `i ξ'/ξ`. The available summability controls the
+zeroth weight sum, not the zero-sensitive formula required for correspondence.
+The exact derivation and limits are in
+`research/operators/B3-70-prime-log-sha-resolvent.md`. Next investigate
+whether the arithmetic source supplies a convergent explicit-formula
+transform of these weights; prioritize the primary source for the existing
+Suzuki correspondence at the next material transition.
+
+## XCVII PWPB-03.81 — Direct Sha-weight/Weil-form identification fails (2026-11-28)
+
+Compared the exact support and coefficients of `vvTerm(D,n)` with the Weil
+functional in Suzuki's pinned/current primary source. The Sha sequence
+vanishes unless `n` is prime and weights `log p` by cohomological Sha-length
+sums. The Weil distribution instead uses von Mangoldt weights on all prime
+powers, at both `log n` and `-log n`, plus the archimedean integral. Thus
+the direct term-by-term identification of the B3-70 Herglotz measure with the
+Weil distribution is falsified: prime powers, reflection, and archimedean
+contributions are missing, and coefficients differ. A transform that derives
+these pieces remains logically possible, but the `VVle` upper bound supplies
+no such identity. Exact comparison and sources are in B3-70 and PWPB-03.7–.8.
+This closes the direct match test, not the entire arithmetic route. Pivot back
+to the more substantive candidate-to-ground-state bridge; the PWPB-02 tail
+estimate has now received a second derivation, while residual/gap and
+normalization estimates remain the bottleneck.

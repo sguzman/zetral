@@ -1615,3 +1615,76 @@ B3-68. Next test whether the `VVle`/`vvTerm` bound admits a natural positive
 form or spectral-measure interpretation without adding unsupported data, and
 continue the independent operator-construction campaign. No archive build was
 run.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.78 (2026-11-28)
+
+The `VVle`/`vvRecord` output yields a nonnegative summable prime-weight
+sequence. Its diagonal realization on `ℓ²(ℕ)` is positive, compact,
+self-adjoint and trace class, with trace equal to the arithmetic weight sum.
+This is a concrete zero-independent operator, but its eigenvalues are the
+nonnegative Sha weights tending to zero, and its Fredholm determinant has
+positive-real reciprocal zeros. No source identity links these to zeta zeros.
+The direct HP identification is rejected; an explicit zero-sensitive
+transform or intertwiner is required. The construction is standard and no
+novelty is claimed. Details are in B3-69. Next test whether higher moments
+or another explicit transform of the Sha weights has an explicit-formula
+identity involving the zero divisor; keep the separate Suzuki correspondence
+audit active. No external Lean build was run.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.79 (2026-11-28)
+
+The Sha weights also define a prime-log operator: on `ℓ²(Primes)`,
+`A e_p=(log p)e_p` is positive self-adjoint with compact resolvent, while
+the Sha-weight diagonal `T` is positive trace class. The weighted resolvent
+trace `Tr(T(A-z)⁻¹)` is Herglotz in the upper half-plane with a finite measure
+supported at `log p`; its weighted heat trace is an absolutely convergent
+Dirichlet series for `Re(s)≥0` and completely monotone on positive real `s`.
+This is a stronger analytic packaging of the arithmetic sequence, but the
+support remains prime logarithms and no inspected identity connects it to
+`i ξ'/ξ` or the zero measure. This is a standard construction, not a novelty
+claim or HP correspondence. Exact derivation and limitations: B3-70. Next
+search for a convergent explicit-formula transform of the Sha weights and
+compare it with the primary Suzuki source; no archive build was run.
+
+Literature refresh (2026-11-28): checked the current arXiv record for
+Suzuki's *The local Weil explicit formula and related structures*, v1 dated
+2026-11-25. It is the same paper already audited selectively in this
+campaign. The abstract reiterates that local positivity supports the local
+spectral formula and zero-independent Hamiltonian recovery, while RH is
+equivalent to a uniform kernel-diagonal bound. No newer directly relevant
+primary result appeared in this targeted search. Also checked the current
+record for Andrews–Connes–La Gatta, arXiv:2611.13129, dated 2026-11-09; its
+abstract states that ground-state convergence uses the ladder hypothesis and
+Weil positivity, with the positivity problem reduced to a Schur block at the
+ladder edge.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.80 (2026-11-28)
+
+Independently rederived the candidate-vector estimate in PWPB-02 from the
+summation map and the imported uniform prolate-to-Hermite bound. The Gaussian
+tail beyond `n u > lambda` is bounded uniformly by
+`C exp(-pi lambda^2)(lambda^4 + lambda^3/u)` before multiplication by
+`sqrt(u)`. Integration gives squared interval error `O(lambda^-1)` plus an
+exponentially small tail; reciprocal symmetry controls the exterior intervals.
+The Mellin functional norm grows like `O_b(lambda^b)` on
+`|Re z|≤b<1/2`, so the candidate transforms converge locally uniformly on
+strict substrips. This checks only the trial vector estimate: it does not
+compare the vector to the actual lowest eigenvector, prove a ground-state
+gap or simplicity, or control the finite truncation normalization. This was
+a second derivation by the lead, not external peer review. See Campaign 97
+PWPB-03.80. The ground-state residual/gap and determinant bridge remain the
+highest-value open questions.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.81 (2026-11-28)
+
+Compared the prime-log Sha-weight measure with Suzuki's Weil explicit-formula
+functional. Direct term-by-term identification fails: `vvTerm` is supported
+only at prime logarithms and has Sha-length coefficients, while the Weil
+distribution has von Mangoldt weights at all prime powers, both signs of
+`log n`, and an archimedean term. The source's `VVle` bound supplies no
+transform deriving these missing pieces. This closes only the literal match
+attempt; broader transforms remain possible. The recent literature scan
+confirmed Suzuki v1 (Nov. 25) is already recorded and supplied no new direct
+bridge. Pivot to the candidate-to-ground-state bridge: the tail/Mellin estimate
+has been rederived, but the actual ground-state residual, gap, simplicity,
+and boundary normalization remain unproved. Details: B3-70 and Campaign 97.
