@@ -1750,3 +1750,16 @@ be a core for the closed form, and the ACG real-zero theorem does not
 automatically transfer. Details: B3-73. Next compare on common test vectors
 with ACG's basis and establish form-core convergence or document its failure.
 No numerical experiment or Lean build was run.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.86 (2026-11-28)
+
+Proved that the antiperiodic odd sine modes form a form core for the odd
+sector at each fixed window. The proof transports CCM's periodic Fourier
+form core by multiplication by `exp(i pi t/L)`, which is bounded and
+invertible in the logarithmically weighted Fourier form norm, then applies
+the bounded odd-reflection projection. Their nested Rayleigh minima therefore
+converge to the odd-sector bottom. This is qualitative and fixed-window; it
+gives no joint-window rate, Schur-block sign, certified computation, or
+transfer of ACG's finite-transform real-zero theorem. The source form-core
+and multiplier facts are imported, not independently audited. Details: B3-74.
+Next compare the new and source Galerkin matrices on common test vectors.

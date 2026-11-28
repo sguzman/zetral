@@ -2121,11 +2121,31 @@ matrix entry as the negative rank-one pole matrix, the source archimedean
 functional (including its exact beyond-window tail), and a finite sum over
 prime powers `p^m<=lambda^2`. This makes matrix assembly analytically
 explicit without quadrature for the prime or pole parts; the archimedean
-integral remains to be certified. The alternative subspaces have not been
-shown to be a core for the closed Weil form and do not inherit the source's
-finite-transform real-zero theorem automatically. No positivity calculation
-or RH implication was made. Exact derivation and checks:
+integral remains to be certified. A source-normalization audit corrected the
+factor two from the symmetrized correlation in all three terms. At this
+checkpoint the alternative spaces
+had not been shown to be a core; PWPB-03.86 subsequently establishes the
+fixed-window odd-sector core. They do not inherit the source's finite-
+transform real-zero theorem automatically. No positivity calculation or RH
+implication was made. Exact derivation and checks:
 `research/operators/B3-73-odd-antiperiodic-weil-matrix.md`. Next compare
 against ACG's periodic basis on common test vectors, then prove a suitable
 form-core/convergence theorem or retain this only as an exact finite-matrix
-representation.
+representation. PWPB-03.86 subsequently proves the fixed-window form-core
+property; joint-window rates and transfer of the real-zero theorem remain
+open.
+
+### PWPB-03.86 — Fixed-window form core for odd antiperiodic modes
+
+Using the source's periodic Fourier form core and logarithmic multiplier
+norm, multiplication by `exp(i pi t/L)` is a bounded isomorphism for fixed
+window. Odd projection is bounded because the form is inversion-invariant.
+The odd parts of the shifted exponentials are exactly the antiperiodic sine
+modes. Thus their nested spans are a form core for the odd-sector Weil form,
+and their Rayleigh minima converge monotonically to that sector's bottom.
+This gives no rate uniform in `lambda`, no Schur-block sign, and no transfer
+of ACG's special finite-transform real-zero theorem. Exact proof and source
+dependencies: `research/operators/B3-74-antiperiodic-odd-form-core.md`.
+Next compare the alternate Galerkin matrices to the ACG truncations on common
+test vectors and investigate whether their edge block estimates are better
+conditioned.

@@ -1368,6 +1368,23 @@ and normalization derivation; certified enclosures for any computations.
 Current result: exact finite entries only; no sign or continuum limit.
 Record: `research/operators/B3-73-odd-antiperiodic-weil-matrix.md`.
 
+**PWPB-03.86 odd form core (fixed window):** Multiplication by the half-step
+phase is an isomorphism of the logarithmic form space, and odd projection
+maps the shifted periodic core exactly onto the antiperiodic sine span.
+Therefore the nested odd Galerkin bottoms converge to the full odd-sector
+bottom for each fixed window. Hypothesis: this alternate basis may yield
+better-conditioned pole/transition matrices. Prerequisites: the imported
+CCM form core, exact `2 theta'` multiplier and bounded fixed-window prime/pole
+terms. Information gain: validates variational convergence in the new odd
+basis. Design/falsification: compare both Galerkin sequences on common test
+vectors; audit the phase isomorphism and odd projection in the form norm.
+Dependencies: B3-28, B3-72/73 and CCM Proposition 3.4. Acceptance: a uniform
+in-window error or a proved edge-block advantage is still required for the
+Schur campaign. Verification: second derivation and source-normalization
+check; do not assume ACG's finite-transform zero theorem transfers. Current
+result is qualitative and fixed-window. Record:
+`research/operators/B3-74-antiperiodic-odd-form-core.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
