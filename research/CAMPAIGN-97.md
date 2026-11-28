@@ -3037,23 +3037,70 @@ identity, but the cited source gives no usable bound on its quotient and no
 aperture rate follows. Derivation: B3-132. The formula does not prove a new
 operator correspondence.
 
-### PWPB-03.138 — Quantitative prime-side bounds for canonical flow (active)
+### PWPB-03.138 disposition — compact-aperture flow bound
 
-Question: does Suzuki's kernel expression for the canonical coefficient
-`kappa(a)` and the prime-side local reproducing kernel provide bounds for the
-spectral-flow quotient in B3-132? Literature/prerequisites: Suzuki
-arXiv:2611.33001v1 Theorems 1.2, §§2.1, 5.4–5.5; B3-129–132; the local Weil
-prime-power expression. Expected information gain: a quantitative low-mode
-displacement estimate, or identification of the exact derivative/regularity
-input absent from current source results. Design: substitute the explicit
-kernel formula for `kappa`, differentiate only where source regularity
-permits, seek bounds on `B_a(gamma)` and the positive Lagrange integral, and
-test endpoint asymptotics and the constant-Hamiltonian model. Dependencies:
-local positivity, canonical normalization, a.e. coefficient identity, and
-uniform estimates along zero branches. Acceptance: prove a conditional
-aperture bound for at least one fixed mode, or give a precise obstruction
-showing why the available kernel estimates cannot bound the flow quotient.
-Verification: primary-source equation tracking, independent algebraic
-re-derivation, sign checks, and explicit separation of imported statements
-from new deductions. Do not claim an effective rate without uniform
-constants.
+B3-133 identifies the canonical Lagrange denominator with
+`J_a(gamma,gamma)`, then uses `B_a(gamma)=gamma J_a(0,gamma)` and RKHS
+Cauchy–Schwarz to obtain `|gamma'|<=gamma^3 kappa^-1 J_a(0,0)`. The local
+Rayleigh estimate `J_a(0,0)<=2R/lambda_R` and Suzuki's
+`kappa^-1 in L^infinity([r,R])` imply, for each fixed n,
+`0<=gamma_(a,n)-gamma_(b,n)<=C_(r,R,n)(b-a)` on `r<=a<b<=R`, with
+`C=(2R/lambda_R)||kappa^-1||_infinity gamma_(r,n)^3`. This is a conditional
+finite-window bound; no explicit uniform control as `R->infinity` or `r->0`
+is obtained. The denominator, kernel inequality, and Rayleigh estimate were
+independently recombined from source equations. Details: B3-133.
+
+### PWPB-03.139 disposition — global string form and spectral measure
+
+B3-134 derives the finite-window weighted Sturm–Liouville form and compact
+resolvent. B3-136 constructs the global string form in `L^2(dM)` with
+Dirichlet trace at the finite infinite-mass endpoint and natural Neumann left
+condition; the associated form is densely defined and closed. Using the
+classical Krein-string spectral theorem (imported), the global operator has
+simple eigenvalues `gamma^2`. Suzuki's RH-conditional Weyl identity gives
+the exact spectral measure `sum 2m_gamma delta_(gamma^2)`; the factor 2 is
+the `±gamma` pushforward, and `m_gamma` is weight, not geometric dimension.
+B3-137 identifies the finite-window local curvature as
+`Tr(L_a^(-1))=integral(ell_a-y)dM_a`; its limit is `sum distinct gamma^-2`.
+The multiplicity excess is
+`ell_infinity/2-Tr(L_infinity^(-1))=sum(m_gamma-1)/gamma^2`. These are
+conditional results: the arithmetic coefficient is global only under the
+RH-positive-form chain, and the core string spectral theorem is not
+independently re-proved. Sources and derivations: B3-134–137; Suzuki
+arXiv:2611.33001v1 §§7.3, 8.1 and Proposition 8.1. No novelty claim.
+
+### PWPB-03.140 disposition — canonical/string domain bridge
+
+B3-138 factors the first-order canonical operator as
+`T=[[0,A],[A*,0]]`, with `A g=kappa g'` and
+`A* f=-kappa^-1 f'`. Weighted integration by parts recovers the source's
+left boundary line; the global infinite-mass string endpoint gives the
+Dirichlet trace. The associated self-adjoint block operator has square
+`AA* direct_sum A*A`. Since both kernels vanish, the polar factor of A is
+unitary and intertwines the two squared sectors with operator-domain
+equality. The string operator is therefore domain-unitarily equivalent to
+one grading sector of the square of the source canonical operator, not
+identical in component coordinates. Source Weyl and Krein-string spectral
+theorems remain imported. Details: B3-138. No new zero correspondence or
+multiplicity claim.
+
+### PWPB-03.141 — Critical-aperture kernel and string degeneration (active)
+
+Question: at the first aperture `a_*` where the local Weil form loses
+positivity (if RH is false), does the bottom eigenvalue crossing create a
+quantifiable pole in prime-side reproducing kernels and a diagnostic
+degeneration of the local string? Suzuki arXiv:2611.33001v1 §3 and the
+underlying local form results show qualitative kernel unboundedness; this
+campaign seeks its precise operator-resolvent mechanism and what it does or
+does not imply for the recovered Hamiltonian. Expected information gain: an
+explicit rank-one leading pole under a simple isolated crossing, or a
+counterexample showing the relevant kernel coordinates can miss the null
+mode. Design: use spectral projection decomposition of `A_a^-1` near
+`lambda_a=0`, analyze overlaps with `e_z`, propagate to `J_a(i,0)`,
+`J_a(i,i)`, `kappa`, and string length/mass, and distinguish a simple from a
+multiple crossing. Dependencies: continuity/differentiability of the local
+operator family, a spectral gap above the ground state, and exact endpoint
+conditions. Acceptance: prove a precise conditional asymptotic or a rigorous
+non-implication with the missing overlap stated. Falsify with an abstract
+null-vector overlap model before asserting kernel blow-up rates. Verify
+against Suzuki's theorem and keep all conclusions conditional; no RH proof.

@@ -2400,11 +2400,58 @@ the displayed quotient, so this yields no aperture rate. Full derivation and
 scope: B3-132. No spectral correspondence beyond Suzuki's imported local
 identification.
 
-## Active campaign — XCVII / PWPB-03.138 (2026-11-28)
+## Latest continuation checkpoint — XCVII / PWPB-03.138 (2026-11-28)
 
-Investigate whether Theorem 1.2's reproducing-kernel formula for `kappa(a)`
-and prime-side derivatives of `J_a` give quantitative bounds for the
-spectral-flow quotient in B3-132. Determine regularity and endpoint behavior
-from the explicit local Weil kernel; prioritize deriving usable inequalities
-or documenting precisely which input is absent. See research/BACKLOG.md for
-the full hypothesis, design, dependencies, acceptance and audit plan.
+The canonical Lagrange denominator in the flow identity equals
+`J_a(gamma_(a,n),gamma_(a,n))`. Expressing `B_a(gamma)=gamma J_a(0,gamma)`
+and applying reproducing-kernel Cauchy–Schwarz gives
+`|gamma'|<=gamma^3 kappa^-1 J_a(0,0)`. The local Rayleigh bound gives
+`J_a(0,0)<=2R/lambda_R` for `a<=R`, while Suzuki's Theorem 6.2 gives
+`kappa^-1` essentially bounded on any `[r,R]` with `r>0`. Hence each fixed
+local mode is Lipschitz there with constant
+`(2R/lambda_R)||kappa^-1||_infinity gamma_(r,n)^3`. This is a conditional,
+finite-window, prime-side bound; it has no effective uniformity as R grows
+or r tends to zero. Derivation: B3-133. PWPB-03.138 is closed at this bound.
+
+## Active campaign — XCVII / PWPB-03.139 (2026-11-28)
+
+## Latest continuation checkpoint — XCVII / PWPB-03.139 (2026-11-28)
+
+The diagonal canonical system scalarizes to a prime-derived weighted string
+operator. The global form `integral |u'|^2 dy` in `L^2(dM)` with Dirichlet
+trace at the finite, infinite-mass endpoint is densely defined and closed;
+its natural left boundary is Neumann. The associated self-adjoint operator
+has simple eigenvalues `gamma^2` under the classical string spectral theorem.
+Suzuki's RH-conditional Weyl identity pushes the symmetric zero measure to
+`sum 2m_gamma delta_(gamma^2)`. The factor 2 combines `±gamma`; `m_gamma`
+is a spectral weight, not eigenspace dimension. Its inverse is trace class
+since `sum distinct gamma^-2<infinity`. The local prime-side curvature is
+the trace of the finite-window string inverse, and
+`ell_infinity/2-Tr(L_infinity^-1)=sum (m_gamma-1)/gamma^2`, an exact
+multiplicity-excess identity. Details: B3-134–137. The canonical/string
+correspondence and Weyl identity are imported from Suzuki and standard
+Krein theory; no novelty claim or independent human review.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.140 (2026-11-28)
+
+On the global weighted component spaces, define `A g=kappa g'` from
+`L^2(kappa da)` to `L^2(kappa^-1 da)`. Weighted integration by parts gives
+`A* f=-kappa^-1 f'` with the source boundary line `f(0)=0`; the infinite-mass
+string endpoint forces the other component's trace to vanish. The canonical
+operator is the self-adjoint block `T=[[0,A],[A*,0]]`. Its square splits as
+`AA*` and `A*A`, the two scalar partner problems. Both kernels vanish, so
+the polar part of `A` is a unitary intertwining the partner operators with
+their full domains. Hence the string operator is domain-unitarily equivalent
+to one grading sector of `T^2`; not the identity on component functions.
+Details: B3-138. Source canonical/string spectral theorems remain imported;
+the exact atom weights are `2m_gamma`, not geometric multiplicities. No RH
+proof, Lean check or human review.
+
+## Active campaign — XCVII / PWPB-03.141 (2026-11-28)
+
+Study the first critical aperture at which local Weil-form positivity fails
+if RH is false. The question is whether the bottom eigenvalue crossing
+produces a precise pole in prime-side reproducing kernels and a detectable
+degeneration of the local string parameters, beyond the existing qualitative
+kernel-unboundedness criterion. See the backlog for assumptions, design,
+possible null-overlap counterexamples, acceptance criteria, and literature.

@@ -2144,22 +2144,53 @@ aperture rate because the source supplies no usable bound for its quotient.
 No operator correspondence or global zero claim. Closed at this bounded
 identity; active quantitative follow-up below.
 
-**PWPB-03.138 — Quantitative prime-side bounds for canonical flow (active):**
-Question: does Suzuki's kernel expression for `kappa(a)` and the prime-side
-local reproducing kernel provide bounds for the flow quotient in B3-132?
-Prerequisites: Suzuki arXiv:2611.33001v1 Theorem 1.2, §§2.1, 5.4–5.5;
-B3-129–132; local Weil prime-power expression. Expected information gain: a
-quantitative low-mode displacement estimate or a precise identification of
-the missing derivative/regularity input. Design: substitute the kernel
-formula for `kappa`, differentiate where justified, seek bounds on
-`B_a(gamma)` and the positive Lagrange integral, and test endpoint behavior
-and the constant-Hamiltonian model. Dependencies: local positivity,
-normalization, a.e. coefficient identity and uniform estimates along zero
-branches. Acceptance: prove a conditional aperture bound for one fixed mode,
-or show precisely why current kernel estimates cannot bound the quotient.
-Verification: trace equations to the primary source, independently rederive
-the algebra, check signs, and separate imported results from deductions. Do
-not claim a rate without uniform constants.
+**PWPB-03.138 — Quantitative prime-side bounds for canonical flow (bounded result):**
+B3-133 uses the identity `I_(a,n)=J_a(gamma,gamma)`, the representation
+`B_a(gamma)=gamma J_a(0,gamma)`, RKHS Cauchy–Schwarz and a local Rayleigh
+bound to prove a compact-aperture Lipschitz estimate for each fixed local
+mode. It is conditional and has no effective uniformity as the aperture
+grows or approaches zero. No global displacement rate. Closed at this
+bounded result.
+
+**PWPB-03.139 — Global weighted Sturm–Liouville operator (bounded result):**
+B3-134 derives the finite-window weighted form. B3-136 constructs the global
+string form in `L^2(dM)` with Dirichlet trace at the finite infinite-mass
+endpoint and natural Neumann left condition; it is densely defined and
+closed. By the imported classical string spectral theorem, it has simple
+eigenvalues `gamma^2`. Suzuki's RH-conditional Weyl identity gives spectral
+measure `sum 2m_gamma delta_(gamma^2)`; factor 2 is from `±gamma`, and
+`m_gamma` is spectral mass, not eigenspace dimension. B3-137 derives
+`Tr(L_a^-1)=integral(ell_a-y)dM_a`, converging to `sum distinct gamma^-2`,
+and the multiplicity gap `ell_infinity/2-Tr(L_infinity^-1)=sum(m_gamma-1)/gamma^2`.
+The coefficient is global only under the RH-positive-form chain, and the
+string spectral theorem is imported. No novelty claim. Closed at this
+conditional operator-level result.
+
+**PWPB-03.140 — Canonical/string operator-domain bridge (bounded result):**
+B3-138 writes the global canonical operator as
+`T=[[0,A],[A*,0]]`, `A g=kappa g'`, `A* f=-kappa^-1 f'`. Integration by
+parts yields the source boundary line and the finite/infinite-mass string
+endpoint conditions. The square splits into `AA*` and `A*A`; both kernels
+vanish, so the polar factor of A is a unitary intertwiner with equality of
+operator domains. Thus the string operator is unitarily equivalent to one
+grading sector of `T^2`, not identical on components. Imported Weyl/string
+spectral theorems remain; no new correspondence or multiplicity claim.
+
+**PWPB-03.141 — Critical-aperture kernel and string degeneration (active):**
+Question: at the first aperture `a_*` where local Weil positivity fails (if
+RH is false), does the bottom eigenvalue crossing create a quantifiable pole
+in prime-side reproducing kernels and a diagnostic degeneration of the
+local string? Suzuki arXiv:2611.33001v1 §3 and the local form literature
+give qualitative kernel unboundedness. Expected information gain: a precise
+rank-one leading pole under a simple isolated crossing, or a counterexample
+showing kernel coordinates can miss the null mode. Design: decompose
+`A_a^-1` by the ground spectral projection near `lambda_a=0`; track overlaps
+with `e_z` into `J_a(i,0)`, `J_a(i,i)`, `kappa`, length and mass; separate
+simple and multiple crossings. Dependencies: continuity/differentiability
+of the operator family, a gap above the ground state, endpoint conditions.
+Acceptance: prove a conditional asymptotic or a rigorous non-implication
+stating the missing overlap. Falsify with an abstract null-vector overlap
+model. Verify against the source; no RH proof or unqualified rate claim.
 
 ## Selection rule
 
