@@ -1791,3 +1791,27 @@ RH result. The required sector ordering and simplicity have not been proved,
 and the source-normalized operator correspondence remains to be checked.
 Details: B3-76. Next analyze even/odd block ordering and boundary/operator
 normalization.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.89 (2026-11-28)
+
+Derived exact antiperiodic parity blocks `T_odd=C+H`, `T_even=C-H`, with
+`H_jk=(b_j+b_k)/(j+k+1)`. Thus the hypothesis needed by PWPB-03.88 is the
+strict inequality between their lowest eigenvalues plus simplicity. A generic
+exact counterexample `(b0,b1)=(1,10)` gives `det H=-203/12`, so positive
+coefficient signs alone do not imply a block-ordering matrix inequality.
+These coefficients are not claimed to be Weil-source data; no actual source
+eigenvalues were computed. Details: B3-77. Next examine the source-specific
+prime, pole and archimedean contributions to the coefficient sequence and
+derive a real sector-ordering bound or falsify the conjectured ordering.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.90 (2026-11-28)
+
+Reduced the `N=1` parity condition to the actual source coefficient
+`b0=(A_L+P_L-R_L)/pi`, with an explicit elementary `R_L`, positive
+archimedean integral `A_L`, and positive finite prime-power sine sum `P_L`.
+Odd is lower precisely if `R_L>A_L+P_L`; no sign range was established.
+At a heuristic PNT level, the prime sum and `R_L` share leading
+`exp(L/2)/L` scale, making uncoupled estimates inadequate. That scaling is
+not a proved asymptotic. Details: B3-78. Next seek explicit-formula-based
+coupled bounds; this one-dimensional diagnostic does not settle higher
+cutoffs or RH.

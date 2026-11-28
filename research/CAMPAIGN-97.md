@@ -2185,3 +2185,35 @@ proof, not an independent RH result or novelty claim. Exact derivation and
 scope: `research/operators/B3-76-antiperiodic-finite-transform.md`. Next
 compare the even-physical and odd-physical sector bottoms and verify the
 boundary/operator normalization.
+
+### PWPB-03.89 — Exact parity-block ordering reduction
+
+In the antiperiodic frequency pairs `j` and `-j-1`, direct projection onto
+the grading eigenspaces gives `T_odd=C+H` and `T_even=C-H`, where
+`C_jj=a_j`, `C_jk=(b_j-b_k)/(j-k)` off the diagonal, and
+`H_jk=(b_j+b_k)/(j+k+1)`. The odd-sector simple-bottom condition needed by
+PWPB-03.88 is therefore exactly
+`lambda_min(C+H)<lambda_min(C-H)`, plus simplicity. A rational generic
+counterexample shows coefficientwise positivity `b_j>=0` does not imply
+`H>=0`, so sign-only reasoning cannot settle the ordering. The counterexample
+is not drawn from the Weil source; no source coefficients or eigenvalues were
+computed. Exact derivation and scope: `research/operators/B3-77-antiperiodic-parity-blocks.md`.
+Next use the actual prime/pole/archimedean formulas to seek a source-specific
+variational comparison, beginning with the first odd coefficient and then
+the structured matrix `H`.
+
+### PWPB-03.90 — First odd/even comparison reduces to a scalar Weil balance
+
+At cutoff `N=1`, the antiperiodic odd and even blocks are `a_0+2b_0` and
+`a_0-2b_0`; odd is lower exactly when `b_0<0`. Substitution of CCM's source
+distribution yields
+`b_0=(A_L+P_L-R_L)/pi`, with `R_L` the exact `W_{0,2}^#` integral,
+`A_L` the archimedean `W_R^#` integral, and `P_L` the explicit finite
+prime-power sine sum. Both `A_L` and every term of `P_L` are positive. The
+required sign is therefore the nontrivial balance `R_L>A_L+P_L`; no sign
+range was proved. The leading `exp(L/2)/L` scale of the prime sum matches
+that of `R_L` at the prime-number-theorem heuristic level, so separate crude
+bounds lose the cancellation. This heuristic is not an asymptotic theorem.
+Exact formulas and limits: `research/operators/B3-78-first-antiperiodic-parity-test.md`.
+Next seek explicit-formula-based coupled bounds for this difference; even a
+successful `N=1` result will not settle larger cutoffs.

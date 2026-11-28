@@ -1421,6 +1421,39 @@ and exact boundary-trace calculation. No claim of RH, continuum zeta-zero
 correspondence, or novelty. Current artifact:
 `research/operators/B3-76-antiperiodic-finite-transform.md`.
 
+**PWPB-03.89 parity-block ordering:** The exact antiperiodic blocks are
+`T_odd=C+H`, `T_even=C-H`, with `H_jk=(b_j+b_k)/(j+k+1)`. The required
+simple odd full-bottom condition is `lambda_min(C+H)<lambda_min(C-H)` plus
+simplicity. Positive entries `b_j` do not force `H` positive; the exact
+generic vector `(1,10)` gives determinant `-203/12`. Hypothesis: the actual
+Weil distribution imposes a stronger variational relation. Prerequisites:
+B3-76/77 formulas and source prime/pole/archimedean entries. Information
+gain: either establish the parity premise of the real-zero theorem or isolate
+the missing source-specific estimate. Design: derive the first coefficient
+and full `H` from the primary source decomposition, seek a matrix inequality
+or a counterexample, and use certified finite matrices only diagnostically.
+Acceptance: prove strict ordering and simplicity on a mathematically
+specified range, or document a rigorous obstruction/crossing. Verification:
+independently audit signs, indexing, and all source terms; numeric comparisons
+need interval bounds. No RH, continuum spectral identity, or novelty claim.
+Artifact: `research/operators/B3-77-antiperiodic-parity-blocks.md`.
+
+**PWPB-03.90 first source coefficient:** At `N=1`, odd is lower iff
+`b0<0`; the actual source formula is `b0=(A_L+P_L-R_L)/pi`, where `R_L`
+is an explicit elementary integral and `A_L,P_L` are positive archimedean
+and prime-power terms. Hypothesis: a coupled explicit-formula estimate
+proves `R_L>A_L+P_L` on a useful interval. Prerequisites: CCM equations
+(3.14)–(3.16), (5.1)–(5.2), and exact cutoff conventions. Information gain:
+source-specific parity evidence and a first nontrivial test of the finite
+transform premise. Design: derive rigorous bounds retaining prime/residue
+cancellation; falsify with certified intervals where feasible. Dependencies:
+B3-76/77 and primary CCM source. Acceptance: a proved sign range or a
+verified sign change that rules out uniform ordering; no inference from
+uncertified floating point. Verification: independently rederive all source
+factors, endpoint terms, and exponential integral; record error bounds for
+any computation. No RH or continuum conclusion. Artifact:
+`research/operators/B3-78-first-antiperiodic-parity-test.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
