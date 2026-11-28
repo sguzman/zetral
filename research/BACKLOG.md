@@ -1230,10 +1230,14 @@ Campaign file: `research/CAMPAIGN-94.md`.
   prime-power convolution as a distinct, potentially coupled construction;
   derive its exact finite-window matrix kernel and Weil formula before any
   computation. B3-63 now rules out variable ranks for finite-range symbols
-  from powers of a single prime, conditional on exact matching under RH;
-  extending to several primes requires a distribution theorem for the
-  zero-phase points on a higher-dimensional torus. Pivot if this input is
-  unavailable or the symbol is not finite range.
+  from powers of a single prime, conditional on exact matching under RH.
+  PWPB-03.66 removes the higher-torus distribution dependency: the
+  Cartwright–Levinson zero count gives the same obstruction for every fixed
+  finite-channel symbol with bounded finite-type entire entries, including
+  finite-range multi-prime symbols. Pivot to the zero-independent
+  canonical-system limit or a genuinely infinite-channel construction;
+  enlarging the fixed finite symbol class within these assumptions cannot
+  evade the result.
 - **Information gain / acceptance:** Either provide an explicit local
   arithmetic operator and rigorous spectral identity, prove a canonical
   operator-limit/intertwining theorem from the local weighted spectra, or

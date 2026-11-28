@@ -1671,3 +1671,28 @@ No multiple zero is asserted. Full proof and scope:
 Next either derive a multi-prime symbol together with the phase-distribution
 input needed for a comparable rigidity argument, or pivot to an
 infinite-channel or zero-independent canonical-system construction.
+
+## XCVII PWPB-03.66 — Cartwright obstruction for finite-channel analytic symbols (2026-11-28)
+
+Generalized B3-63 from a one-prime Laurent polynomial to any fixed finite
+matrix symbol with entries bounded on the real axis and entire of finite
+exponential type. Hermitian reflection makes every principal 2x2 minor a
+real entire Cartwright function. Under RH, the exact multiplicity-rank rule
+forces each minor to vanish at Conrey's `Omega(T log T)` distinct simple
+critical-line ordinates, while Cartwright–Levinson bounds the zeros of a
+nonzero minor by `O(T)`. Hence all such minors vanish identically; PSD then
+forces rank at most one on the real axis. This covers finite-range
+multi-prime translation symbols without requiring a torus-distribution
+theorem. It does not cover infinite-channel, nonanalytic, or nonconvergent
+window-dependent systems, and does not assert a multiple zero exists.
+
+The imported zero-count result is Cartwright–Levinson (Levin, *Distribution
+of Zeros of Entire Functions*, Theorem 1, p.127); Conrey's positive-proportion
+simple critical-line result is also imported, not independently audited.
+No numerical data or formalization were used. Details and assumptions:
+`research/operators/B3-64-cartwright-finite-channel-rank-obstruction.md`.
+
+Next investigate the zero-independent canonical-system limit or an
+infinite-channel construction. The finite-channel analytic route is exhausted
+within the present fixed-symbol class; do not expand it by dropping the
+Cartwright assumptions without a new zero-density argument.

@@ -1404,3 +1404,26 @@ Next consider multiple-prime symbols only after identifying the required
 distribution information for their phase points, or pivot to an
 infinite-channel or zero-independent canonical-system approach. Do not
 extend the one-variable identity argument to a higher-dimensional torus.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.66 (2026-11-28)
+
+Generalized the one-prime rank obstruction to every fixed finite-channel
+Hermitian PSD symbol whose entries are bounded on `R` and entire of finite
+exponential type. Each principal 2x2 minor belongs to the Cartwright class.
+Under RH and exact rank-equals-analytic-multiplicity matching, Conrey's
+`Omega(T log T)` distinct simple critical ordinates force each minor to have
+more zeros than the Cartwright–Levinson `O(T)` bound permits unless it is
+identically zero. PSD then gives rank at most one everywhere. Thus this
+rules out variable residue rank for fixed finite-range multi-prime symbols
+as well, without a higher-torus phase-distribution theorem. It is conditional
+on the specified analytic model and multiplicity matching; infinite-channel,
+nonanalytic, and nonconvergent window-dependent systems remain open. No
+multiple zero is asserted, and this is not an operator-level no-go.
+
+Manual proof using imported Cartwright–Levinson and Conrey results; no
+numerical evidence or Lean verification. Full statement, prior-art pointers,
+and limitations: `research/operators/B3-64-cartwright-finite-channel-rank-obstruction.md`.
+
+Next pivot from finite symbols to the zero-independent canonical-system
+limit or infinite-channel operator route. Campaign B9 retains source audit of
+Skelly/Suzuki and construction of an arithmetic matrix channel as open.
