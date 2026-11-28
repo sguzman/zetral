@@ -1907,6 +1907,29 @@ Richardson numerical work on the Archimedean operator, and explicitly says
 the nontrivial zeros enter its explicit-formula error term rather than as
 operator eigenvalues; it does not claim an RH proof. This is relevant to
 operator positivity numerics but does not close the zeta spectral
-correspondence. Source: https://arxiv.org/abs/2607.24830. Next backlog item
-is a bounded audit of what the discretized operator actually certifies and
-whether its error analysis can support a rigorous prime-side extension.
+correspondence. Source: https://arxiv.org/abs/2607.24830. The bounded audit
+is complete in B3-86.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.98 (2026-11-28)
+
+Audited Kim et al.'s numerical Suzuki operator realization against Suzuki's
+primary source. The finite-element values and mesh ratios do not certify
+positivity without rigorous lower error bounds; the spectral asymptotic
+still lacks the paper's identified remainder estimates; the bounded-residual
+direction assumes RH and the converse is RH itself. This operator's
+eigenvalues are not the zeta zero ordinates. The paper's fixed-aperture
+Paley–Wiener density contrast is not a no-go for aperture-growing
+compact-local convergence. Details: B3-86. No numerical reproduction or
+independent audit of Suzuki's underlying functional analysis was performed.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.99 (2026-11-28)
+
+Hurwitz's theorem independently verifies Suzuki Corollary 1.6's conditional
+implication: the finite-aperture characteristic functions are zero-free in
+the upper half-plane, and their nonvanishing normalizations preserve this;
+a nonzero local-uniform limit must remain zero-free. The proposed Xi
+quotient has an upper-half-plane zero for any Xi zero right of the critical
+line, including multiple zeros; functional-equation symmetry then gives RH.
+This validates only the implication, not its hypothesized limit or RH.
+Details: B3-87. Next investigate quantitative compact-local convergence and
+parameter admissibility without assuming RH.

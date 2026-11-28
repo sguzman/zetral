@@ -1568,22 +1568,40 @@ Verification: audit Cauchy–Binet, infinite-row convergence, nonzero Cauchy
 minors and exact matrix eigenvalues. No numerical zeta data or novelty
 claim. Artifact: `research/operators/B3-85-principal-minor-parity-dominance.md`.
 
-**PWPB-03.98 audit of the numerical Suzuki operator realization:** A recent
-paper reports P1 finite-element/Richardson computations for Suzuki's
-Archimedean Weil-form operator and says zeta zeros occur in the explicit-
-formula error term, not as eigenvalues. Audit which results are numerical,
-which inherit source theorems, and whether the reported discretization has
-certified error bounds useful for the arithmetic correspondence. Prerequisite:
-read arXiv:2607.24830 and Suzuki arXiv:2606.09096. Information gain: determine
-whether this numerical direction can strengthen the existing operator
-construction or should remain separate from the Hilbert–Pólya spectral
-target. Design: check the operator/domain definition, Rayleigh–Ritz direction,
-mesh convergence, extrapolation error, and role of prime terms; attempt to
-falsify any claim of certified spectral approximation. Acceptance: a scoped
-source audit with exact theorem/evidence distinctions and a clear next
-research action. Verification: primary-source equations and no reproductions
-of unsupported numerical claims. No claim that RH remains open/closed based
-on this paper. Source: https://arxiv.org/abs/2607.24830.
+**PWPB-03.98 COMPLETE — numerical Suzuki operator audit:** B3-86 finds that
+the FEM values/refinement ratios are not positivity certificates without
+rigorous lower error bounds; the asymptotic law still needs stated remainder
+estimates; and the operator spectrum is not the zero set. Its fixed-aperture
+Paley–Wiener density contrast does not obstruct aperture-growing convergence
+on fixed compacta. The on-line residual result assumes RH and the converse
+is Weil's criterion. No computation was reproduced. Full disposition:
+`research/operators/B3-86-numerical-suzuki-audit.md`.
+
+**PWPB-03.99 COMPLETE — Hurwitz audit of Suzuki Corollary 1.6:** The
+conditional locally uniform limit implication is valid: finite-aperture
+characteristic functions are zero-free in the upper half-plane, their
+nonvanishing normalizations remain zero-free, and Hurwitz forces the limit
+to be zero-free. The Xi quotient would have an upper-half-plane zero for
+any zero right of the critical line; symmetry gives RH. The convergence
+hypothesis remains unproved. Details:
+`research/operators/B3-87-hurwitz-audit-suzuki-limit.md`.
+
+**PWPB-03.100 quantitative limit obstruction/route:** Audit Suzuki's
+parameter constraint `lambda(a)<lambda_a`, normalization `phi(a,z)`, and
+finite-aperture Fredholm equations. Seek a locally uniform convergence
+criterion or a rigorous failure mechanism without invoking RH. Prerequisites:
+Suzuki Corollary 1.6, B3-86/87, and existing B3-13/79 operator-domain notes.
+Information gain: turn the abstract conditional RH implication into a
+specific analytic convergence target, or expose a precise circularity or
+compactness barrier. Design: bound the resolvent/Fredholm equations on each
+fixed compact subset of the upper half-plane, track dependence on aperture
+and lambda, and test normalization for nonvanishing/normal-family bounds.
+Acceptance: a proved locally uniform convergence result under stated
+non-RH assumptions, or a rigorous obstruction to the proposed normalization
+mechanism; heuristic density comparisons are insufficient. Verification:
+independent operator-domain and complex-analysis audit, with all imported
+source theorems named. No numerical evidence or RH proof claim. Primary
+source: https://arxiv.org/html/2606.09096.
 
 ## Selection rule
 

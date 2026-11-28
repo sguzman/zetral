@@ -2326,3 +2326,35 @@ zeros. The corrected proof is in B3-83; full derivation and exact falsifier:
 `research/operators/B3-85-principal-minor-parity-dominance.md`. Next seek a
 least-eigenvalue result using specific Cauchy structure, or rigorously
 falsify candidate inequalities.
+
+### PWPB-03.98 — Audit of numerical Suzuki operator realization
+
+Audited Kim et al. arXiv:2607.24830v3 against Suzuki arXiv:2606.09096v4.
+The P1 computations are experimental evidence: Rayleigh–Ritz values are
+upper bounds, so negative values could witness failure of positivity, while
+positive values and refinement ratios do not certify it without validated
+lower error bounds. The asymptotic law is explicitly left without the
+pseudodifferential and Mellin-tail remainders needed for a theorem. The
+paper's bounded-residual implication assumes RH; its converse is the hard
+Weil criterion. Its operator eigenvalues are not the zero ordinates, so this
+is not the required Hilbert–Pólya spectral correspondence. Independent audit
+also finds that its fixed-aperture Paley–Wiener density contrast is not a
+no-go for a limit as aperture tends to infinity locally uniformly on fixed
+compacts; that mixes nonuniform height and aperture limits. Details and
+scope: `research/operators/B3-86-numerical-suzuki-audit.md`. Next audit the
+actual normalized characteristic-function limit using Hurwitz's theorem.
+
+### PWPB-03.99 — Hurwitz verification of Suzuki's conditional RH implication
+
+Independently checked Corollary 1.6: each finite-aperture `W` has only real
+zeros by Suzuki's Theorem 1.5, and multiplication by the analytic
+nonvanishing factor `exp(phi)` preserves zero-freeness in the upper
+half-plane. Any locally uniform limit is therefore zero-free there by
+Hurwitz unless identically zero. The proposed Xi quotient has a zero at the
+image of every zero `rho` with `Re rho>1/2` (including multiple zeros, since
+`xi'` lowers the denominator's vanishing order by one). Hence the limit
+forces no such zeros, and functional-equation symmetry gives RH. This
+verifies the implication only; the normalized limit remains conjectural and
+unproved. Exact argument: `research/operators/B3-87-hurwitz-audit-suzuki-limit.md`.
+Next investigate quantitative locally uniform convergence and parameter
+admissibility without assuming RH.
