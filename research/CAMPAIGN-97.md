@@ -2900,3 +2900,41 @@ This is a model-class obstruction, not a no-go for nonstationary or general
 operator-valued forms. Next investigate whether local nonstationary
 matrix-valued Weil kernels can retain an exact self-adjoint spectral
 correspondence without collapsing to a scalar measurable quotient.
+
+### PWPB-03.133 — Nonstationary gauge and scalar-pullback kernels (candidates retired)
+
+Tested `q_p(f,g)=Q_W^a(L_p f,L_p g)` with
+`L_p(f_1,f_2)=exp(i x^2 log p)f_1+f_2`. Its kernel depends separately on
+both test locations and is prime-labelled. Conditional on the scalar local
+Weil form being closed and nonnegative, the pullback is closed and
+`C_c^infinity(-a,a)^2` is a form core, by explicit smooth approximation
+using the bounded map `L_p`. Since `L_p` surjects onto the scalar test core,
+the quotient completion is exactly one scalar Weil-form space (modulo its
+radical if semidefinite). Therefore the induced spectral parameter is just
+the scalar one with multiplicity one. This candidate's nonstationary kernel
+is a coordinate pullback, not a matrix lift. Full derivation:
+`research/operators/B3-122-nonlinear-prime-gauge-kernel.md`.
+
+Also tested the unitary matrix multiplier
+`U(x)=2^(-1/2)[[e^(ix^2 log 2),e^(ix^2 log 3)],
+[e^(ix^2 log 2),-e^(ix^2 log 3)]]`. Its local two-variable kernel is
+nonstationary, Hermitian and prime-labelled. Smooth multiplier estimates on
+`H^log(-a,a)^2` give a form-core-preserving unitary equivalence to two scalar
+local Weil forms. The associated form operator is unitarily conjugate to
+`A_a ⊕ A_a`, and the canonical differentiation extensions have exactly
+double local eigenspaces. Suzuki's local spectral weights are duplicated in
+the limit; no operator convergence or multiplicity-sensitive global limit
+is inferred. Details: `research/operators/B3-123-nonstationary-unitary-matrix-gauge.md`.
+
+On the scalar atomic model, a separate positive rank-one nonstationary metric
+`P=I+eta|v><v|`, with `v(gamma)=e^(i gamma log 2)/(1+gamma^2)`, fails to
+leave the multiplication operator `M_gamma` symmetric: its off-diagonal
+matrix entries violate `(gamma-delta)P_(gamma,delta)=0`. Transporting the
+operator to the new metric is only unitary equivalence and preserves
+multiplicity. This is the explicit spectral-side obstruction in B3-121,
+specializing B3-116.
+
+The broader search remains open: find or obstruct a nonstationary
+prime-defined positive matrix kernel that does not factor through a scalar
+surjection or an equivalent finite direct sum, and prove its spectral
+operator correspondence. Continue with PWPB-03.134 in the backlog.

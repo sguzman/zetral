@@ -2044,30 +2044,45 @@ of `R`: `{0}`, `aZ`, or all of `R`; the all-real case occurs only for point
 masses. This extends the sparse-locus obstruction beyond countable prime
 mixtures, without covering nonstationary matrix kernels. See B3-120.
 
-**PWPB-03.133 — Nonstationary local matrix-kernel spectral test (next):**
-Hypothesis: a matrix-valued local Weil kernel that depends on both test
-locations, rather than only their difference or a finite Fourier multiplier,
-may create internal channel geometry while still admitting a common
-self-adjoint spectral parameter. Literature/prerequisites: Suzuki
-arXiv:2611.33001v1 §§2, 4–7; B3-13, B3-58, B3-61, B3-64, B3-116–120;
-matrix-valued Herglotz and reproducing-kernel theory. Expected information
-gain: determine whether nonstationarity can yield a matrix atom rank that is
-not a measurable scalar-channel quotient, or prove that exact common
-spectral correspondence forces decomposability back to such a quotient.
-Design: first write the weakest explicit two-channel kernel from the local
-prime-power formula with channel-dependent test-location weights; test
-Hermitian symmetry and exact positivity on finite test families; then
-derive its resolvent or matrix Herglotz function and identify the atom
-residues. Attempt an exact rank counterexample before pursuing closure or a
-canonical-system realization. Dependencies: specify a dense test domain,
-all coefficients from prime-side data, and a closed-form or a rigorous
-negative-vector certificate. Acceptance: a zero-independent positive
-closable form with proved matrix spectral residues and a common
-self-adjoint operator, or a precise obstruction showing that positivity or
-the common spectral parameter fails for the candidate. Verification:
-independently recompute kernel identities, domain and closure claims, and
-the spectral correspondence; do not infer geometric rank from scalar atom
-mass. No novelty claim before literature review.
+**PWPB-03.133 COMPLETE — Nonstationary scalar pullback retired:** The
+prime-labelled phase `exp(i x^2 log p)` gives a positive nonstationary local
+kernel when pulled back through `L_p(f_1,f_2)=exp(i x^2 log p)f_1+f_2`.
+The map is onto the scalar test core, so its quotient completion is one
+scalar Weil-form space; no matrix multiplicity is created. The exact
+closedness and form-core argument is B3-122. The unitary two-channel gauge
+in B3-123 gives a second nonstationary local kernel, but its operator is
+unitarily equivalent to two scalar copies and has exactly double local
+eigenspaces. Neither candidate selects analytic multiplicities. This retires
+only scalar pullbacks and unitary gauges, not general nonstationary kernels.
+The explicit off-diagonal spectral-metric test in B3-121 also shows why a
+nonstationary metric cannot keep the original multiplication generator.
+
+**PWPB-03.134 — Nonfactorable local matrix-kernel test (next):** Hypothesis:
+a finite sum of two or more nonstationary scalar Weil forms with channel
+maps whose joint range is a proper nonreducing subspace may yield an
+operator not unitarily equivalent to scalar compression or a fixed direct
+sum. Literature/prerequisites: Suzuki arXiv:2611.33001v1 §§2, 4–7; B3-13,
+B3-58, B3-61, B3-64, B3-116–122; local Weil form-domain results and
+matrix-valued Herglotz theory. Expected information gain: either produce a
+zero-independent positive closable form whose associated self-adjoint
+operator has an explicitly identified zero spectral set, or show the
+natural finite nonstationary pullback class factors through scalar copies
+and cannot change multiplicity. Design: start with
+`q(f)=sum_{j=1}^r Q_W^a(L_j f)` where each `L_j` is a prime-labelled
+smooth channel map; choose the smallest `r` for which the stacked map is
+not onto a fixed scalar direct sum by an obvious unitary rotation. Derive
+the form kernel, characterize the joint range and its invariance under the
+candidate differentiation generator, and test any claimed common spectrum
+by exact commutators/resolvent identities. Attempt both a finite-test
+negative direction and an explicit quotient reduction. Dependencies:
+all `L_j` preserve a specified dense test domain; local form positivity
+and closure are stated with exact hypotheses; no zero-side information is
+used in coefficients. Acceptance: a nontrivial positive closed form plus
+a proved self-adjoint spectral correspondence, or a rigorous obstruction
+for the fully specified candidate. Verification: independently check the
+kernel expansion, form core, generator domain, and eigenvalue/multiplicity
+claim. Keep RH-conditional results separate from an RH proof; no novelty
+claim without literature review.
 
 ## Selection rule
 

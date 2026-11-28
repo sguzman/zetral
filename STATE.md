@@ -2317,3 +2317,16 @@ mixtures, but still excludes only stationary two-channel correlations. Full
 records: B3-119 and B3-120. Next investigate nonstationary local
 matrix-valued Weil kernels; plan and acceptance criteria are PWPB-03.133 in
 `research/BACKLOG.md`.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.133 (2026-11-28)
+
+Tested two nonstationary local kernels. The first is the scalar pullback by
+`L_p(f_1,f_2)=exp(i x^2 log p)f_1+f_2`; it is positive/closed under the
+scalar hypotheses and its quotient is exactly one scalar Weil-form space.
+The second is a unitary matrix gauge of two local scalar forms; its form
+operator and differentiation extensions are unitarily equivalent to two
+copies, with double local eigenspaces. Neither selects analytic zero
+multiplicities. A nonstationary spectral metric test likewise shows that
+keeping the same generator forces a diagonal metric; transporting it is only
+unitary equivalence. Details: B3-121–123. The fully nonfactorable local
+matrix-kernel question remains open; PWPB-03.134 is next.
