@@ -2413,3 +2413,86 @@ form-core theorem are imported, not reproved from Suzuki's source. Exact
 derivations and limitations: `research/operators/B3-90-fredholm-evaluation-bound.md`
 and `research/operators/B3-91-riesz-deficiency-domain-audit.md`. Next seek
 cancellation-sensitive estimates for `T_a^{-1}e^{±x}`.
+
+### PWPB-03.103 — Zero-shift projective-limit obstruction
+
+Assume RH. Suzuki's local Weil explicit formula gives the exact boundary
+function in terms of the local reproducing kernel, while the newer local
+canonical-system paper proves `J_a(w,z)/J_a(0,0) ->
+conjugate(A_infinity(w))*A_infinity(z)` locally uniformly. Substitution into
+the boundary formula shows that along every phase-convergent subsequence,
+`W(a,theta(a);z)/J_a(0,0)` tends to a constant times
+`A_infinity(z)*((z-i)+exp(i theta_0)(z+i))`. This is incompatible with the
+proposed `xi/(xi+xi')` target up the imaginary axis: the latter tends to zero,
+whereas `A_infinity` grows and the linear factor is either constant or
+grows. Hence no phase choice and no scalar normalization of the `lambda=0`
+family produces the proposed projective limit, conditional on RH and the
+imported local-kernel theorem. Other moving spectral shifts and Suzuki's
+unrestricted analytic normalization are not ruled out. Full derivation and
+limits: `research/operators/B3-92-zero-shift-projective-obstruction.md`.
+Next analyze whether `lambda(a)<lambda_a` can change this limiting RKHS
+geometry.
+
+### PWPB-03.104 — Stability under subcritical spectral shifts
+
+Assume RH and compare `R_{a,lambda}=(A_a-lambda)^{-1}` with
+`R_{a,0}=A_a^{-1}`. Functional calculus gives a relative operator error
+bounded by `epsilon/(1-epsilon)` for `epsilon=|lambda|/lambda_a<1`.
+Applying this to the exponential vectors that represent Fourier evaluation,
+and using the compact-local diagonal bound from Suzuki's zero-shift kernel
+limit, proves that whenever `|lambda(a)|/lambda_a->0`, the shifted kernels
+have the same locally uniform rank-one limit. Therefore a successful scalar-
+normalized projective approximation must avoid every subsequence on which
+this ratio tends to zero; its liminf must be positive. This does not decide
+the critical or supercritical regimes. Full proof and constants:
+`research/operators/B3-93-subcritical-shift-stability.md`. Next study a
+nonzero limiting shift ratio.
+
+### PWPB-03.105 — Stability under uniformly equivalent shift metrics
+
+Assume RH. Represent the zero-shift evaluation kernel as the Gram kernel of
+vectors `x_{a,z}=A_a^{-1/2}e_{\bar z}`. The normalized kernel limit implies
+`x_{a,z}` approaches `conjugate(A_infinity(z))*x_{a,0}` in norm relative to
+`sqrt(J_{a,0}(0,0))`, locally uniformly in `z`. If
+`lambda(a)/lambda_a` lies in a compact interval `[-M,1-epsilon]`, the
+relative resolvent multiplier `(I-lambda(a)A_a^{-1})^{-1}` is uniformly
+bounded above and below. Replacing each evaluation vector by its rank-one
+approximation inside this equivalent metric proves that the shifted kernel,
+normalized at zero, has the same rank-one limit. Thus all shift ratios with
+an interior compact subsequence inherit B3-92's incompatibility with the
+target. Only the positive-edge and far-negative regimes can evade this
+obstruction. Full Hilbert-space argument:
+`research/operators/B3-94-uniformly-equivalent-shift-obstruction.md`.
+Next study the positive-edge regime where the resolvent may isolate the
+ground state.
+
+### PWPB-03.106 — Positive-edge ground-state dominance criterion
+
+For `lambda(a)->lambda_a^-`, write `delta_a=lambda_a-lambda(a)` and let
+`gap_a` be the gap to the next distinct eigenvalue. The resolvent splits
+exactly as `delta_a^-1 P_a + R_a^perp`, with
+`||R_a^perp||=(gap_a+delta_a)^-1`. This gives an exact decomposition of the
+Fourier-evaluation kernel into a ground-eigenspace Gram kernel and a
+remainder. A necessary-and-sufficient test for remainder negligibility at
+the ground-anchor scale is recorded, with a sufficient spectral-gap bound
+for compact evaluation sets. Applying it would require the ground overlap
+at the anchor and a gap strong enough to dominate the exponential aperture
+factor. The audited sources provide neither bound for large `a`; the
+ground-state comparison remains open. Full criterion and source audit:
+`research/operators/B3-95-ground-state-edge-criterion.md`. Next study the
+far-negative shift regime as a distinct route.
+
+### PWPB-03.107 — Exponentially large negative shifts
+
+Assume RH. The local Weil form energy of zero-extended exponential
+evaluation vectors is `O_K(a^2 exp(2aY))`. If
+`limsup log L(a)/a>0`, a subsequence satisfies `L(a)>=exp(ca)`; on
+compacts of height `Y<c/2`, the form-energy estimate makes
+`L(A_a+L)^-1` converge to the identity on the evaluation vectors. The
+resulting kernel is the finite-interval L2 Gram kernel there. Its boundary
+function has asymptotic shape `i exp(i theta)e^a e^{-iaz}`, forcing anchored
+ratios at different imaginary heights to zero or infinity. Hence any
+negative shift that could yield the target must satisfy
+`limsup log L(a)/a<=0`. Subexponential negative shifts remain open. Full estimates and scope:
+`research/operators/B3-96-superexponential-negative-shift-obstruction.md`.
+Next study subexponential shifts with `L(a)/lambda_a->infinity`.

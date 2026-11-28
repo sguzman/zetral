@@ -1618,21 +1618,77 @@ lower bound. It does not prove actual growth or obstruct convergence. Details:
 `research/operators/B3-90-fredholm-evaluation-bound.md` and
 `research/operators/B3-91-riesz-deficiency-domain-audit.md`.
 
-**PWPB-03.103 cancellation-sensitive Fredholm estimate:** Exploit the special
-right-hand sides `e^{±x}` and the boundary form to improve the generic
-Fourier bound from B3-90. Target a compact-local bound for
-`W(a,theta;z)/W(a,theta;z_*)`, with `lambda,theta` selected from the
-operator only. Prerequisites: B3-86–90 and Suzuki Sections 6–8. Information
-gain: determine whether the anchored operator family has a normal limit or
-whether aperture-dependent endpoint concentration prevents one. Design:
-estimate the affine nuisance terms and seek cancellation in
-`T_a^{-1}e^{±x}`; test against compact-operator singular-value behavior.
-Acceptance: a rigorous compact-local bound plus identified limit equation,
-or a proved failure for the operator-defined normalization. Verification:
-operator/form-core hypotheses stated explicitly, explicit dependence on
-`a,lambda`, no numerical zeros or unvalidated FEM evidence. No RH/novelty
-claim. Primary source:
-https://arxiv.org/html/2606.09096.
+**PWPB-03.103 COMPLETE — zero-shift projective-limit obstruction:** Under RH,
+combine Suzuki's exact local boundary formula (arXiv:2611.33001, Theorem 2.2)
+with its rank-one kernel limit (Theorem 8.2). For every aperture-dependent
+phase, phase-compactness supplies a subsequence on which scalar-normalized
+`W` tends to `A_infinity(z)*((z-i)+exp(i theta)(z+i))`. This cannot be a
+scalar multiple of the proposed `xi/(xi+xi')` target: along `z=iy`, the
+target tends to zero while `A_infinity(iy)` diverges, with the phase factor
+constant or linearly growing. Therefore the canonical `lambda=0` branch
+cannot realize the target through any scalar or fixed-anchor normalization.
+This is conditional on RH and Suzuki's source theorem; it leaves varying
+`lambda(a)` and arbitrary analytic gauges open. B3-65 contains the general
+kernel-collapse audit; this is its boundary-characteristic application, not
+a novelty claim. Details: `research/operators/B3-92-zero-shift-projective-obstruction.md`.
+
+**PWPB-03.104 COMPLETE — subcritical moving-shift stability:** Under RH,
+functional calculus shows the relative resolvent error between
+`(A_a-lambda)^-1` and `A_a^-1` is at most `epsilon/(1-epsilon)`, with
+`epsilon=|lambda|/lambda_a`. Combining this with Suzuki's compact-local
+zero-shift RKHS kernel limit proves the same rank-one limit whenever
+`|lambda(a)|/lambda_a->0`. Consequently any scalar-normalized family
+converging to the proposed target must have `liminf |lambda(a)|/lambda_a>0`.
+This is only a necessary scale condition; it supplies no critical-regime
+limit. Details: `research/operators/B3-93-subcritical-shift-stability.md`.
+
+**PWPB-03.105 COMPLETE — uniformly equivalent shifts preserve rank one:**
+For `lambda(a)/lambda_a` in any fixed `[-M,1-epsilon]`, the relative
+resolvent metrics are uniformly equivalent. The zero-shift kernel limit
+forces normalized evaluation vectors to become collinear, and uniform
+metric equivalence preserves this property. Therefore these shifted kernels
+have the same rank-one projective limit and inherit the target obstruction
+from B3-92. A viable shift must have no subsequence in a compact subinterval
+of `(-infinity,1)`, leaving the positive spectral edge and far-negative
+regimes. Details: `research/operators/B3-94-uniformly-equivalent-shift-obstruction.md`.
+
+**PWPB-03.106 COMPLETE — positive-edge ground-state criterion:** The shifted
+resolvent decomposes exactly into the lowest-eigenspace projection plus an
+orthogonal remainder. We derived an exact compact-local criterion for the
+remainder to be negligible at the ground-anchor scale, and a sufficient
+bound in terms of the first spectral gap, evaluation-vector norms, and the
+ground overlap. The bound contains exponential aperture growth. The audited
+source literature supplies neither the required large-aperture gap nor the
+ground-transform overlap estimate, so the route remains open. Details:
+`research/operators/B3-95-ground-state-edge-criterion.md`.
+
+**PWPB-03.107 COMPLETE — exponentially large negative shifts fail:** Under RH,
+the form energy of exponential evaluation vectors is
+`O_K(a^2 exp(2aY))`. If `limsup log L(a)/a>0`, a subsequence has
+`L(a)>=exp(ca)`; for compact heights `Y<c/2`, spectral Cauchy–Schwarz
+proves the rescaled resolvent converges to the identity on evaluation
+vectors. The resulting L2 Gram boundary function gives divergent/vanishing
+anchored ratios across different heights, excluding the target. Therefore
+a viable negative shift must be subexponential. Details:
+`research/operators/B3-96-superexponential-negative-shift-obstruction.md`.
+
+**PWPB-03.108 — Subexponential negative-shift scales:** Analyze
+`lambda(a)=-L(a)` with `L(a)/lambda_a->infinity` and
+`limsup log L(a)/a<=0` (allowing `L(a)` to tend to zero). Hypothesis:
+the evaluation-vector spectral measure may have a nontrivial cutoff at
+eigenvalues comparable to `L(a)`, producing a new kernel distinct from both
+the zero-shift rank-one limit and the L2 Gram limit. Prerequisites: B3-89–96
+and RH-conditional form spectral representation. Expected information gain:
+determine whether any non-edge negative shift can escape the projective
+obstruction. Design: express `J_{a,-L}` through the Stieltjes transform of
+the spectral measures of `e_z`; derive uniform bounds for their tails and
+possible scaling limits. Dependencies: aperture-uniform spectral measures
+and high-energy estimates for exponential vectors. Acceptance: either prove
+a locally uniform limiting kernel and test it against the target, or prove
+the anchored ratio obstruction for a nonempty class of intermediate scales.
+Verification: explicit tail estimates and compact dependence; no numerical
+zeros or FEM. No novelty claim. Primary sources:
+https://arxiv.org/html/2606.09096 and https://arxiv.org/html/2611.33001.
 
 ## Selection rule
 

@@ -1958,17 +1958,75 @@ resulting compact-local convergence is still open. Details: B3-89. Next
 derive stability estimates for the anchored characteristic functions and
 select parameters independently of the Xi target.
 
-## Latest continuation checkpoint — XCVII / PWPB-03.102 (2026-11-28)
+## Latest continuation checkpoint — XCVII / PWPB-03.103 (2026-11-28)
 
-The actual Riesz deficiency vectors satisfy Suzuki's Section 8.4 identity
-`T_a v_±=C_±e^{±x}`: B3-91 identifies `v_{+i}=T_a^{-1}e^x` and
-`v_{-i}=T_a^{-1}e^{-x}` using Suzuki's associated-form/operator agreement
-and stated test-function core as imported premises. It does not cover
-arbitrary L2 solutions of the first-kind equation. The spectral-gap estimate
-and unit form-norm normalization give
-`||v_±||_2<=delta_a^(-1/2)`. Exact Cauchy–Schwarz then bounds the Fourier
-transforms by `delta_a^(-1/2)(sinh(2a|Im z|)/|Im z|)^(1/2)`, which permits
-exponential-in-aperture growth on upper-half-plane compacts. This baseline
-does not yield normality or an anchor lower bound, and does not show actual
-growth at that rate. Details: B3-90 and B3-91. Next seek cancellation-
-sensitive estimates for the resolvent images and anchored quotient.
+Using Suzuki's RH-conditional rank-one local-kernel limit (arXiv:2611.33001,
+Theorem 8.2) and its exact finite-aperture boundary formula, the zero-shift
+family `lambda=0` has projective limits proportional to
+`A_infinity(z)*((z-i)+exp(i theta)(z+i))` along every phase-convergent
+subsequence. The extra linear factor has a real zero; the entire shape is
+not proportional to the proposed target `xi/(xi+xi')`, whose value tends
+to zero up the imaginary axis while `A_infinity` grows. Thus no aperture-
+dependent phase or scalar normalization of the `lambda=0` branch gives the
+proposed target limit, conditional on RH and the imported source theorem.
+This does not exclude other shifts or the unrestricted analytic gauge.
+Details: B3-92. Next investigate whether a nonzero moving shift can change
+the limiting RKHS geometry enough to avoid this obstruction.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.104 (2026-11-28)
+
+The resolvent identity compares the shifted local kernel for
+`T_{a,lambda}=A_a-lambda` with the zero-shift kernel in the relative
+`A_a^{-1}` metric. If `|lambda(a)|/lambda_a->0`, the relative operator error
+is at most `epsilon_a/(1-epsilon_a)`, where `epsilon_a=|lambda|/lambda_a`.
+Suzuki's zero-shift kernel limit therefore transfers locally uniformly on
+every compact. A scalar-normalized family converging to the proposed target
+cannot have any subsequence with shift ratio tending to zero; a viable
+moving-shift route needs `|lambda(a)|` at least comparable to `lambda_a`.
+This is conditional on RH and Suzuki's kernel theorem and does not resolve
+the critical regime. Details: B3-93. Next investigate a nonzero limiting
+shift ratio.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.105 (2026-11-28)
+
+The kernel-collapse argument is stable under any uniformly equivalent
+resolvent metric. If `lambda(a)/lambda_a` stays in a fixed interval
+`[-M,1-epsilon]`, the relative multipliers
+`(I-lambda(a)A_a^{-1})^{-1}` have uniform positive upper and lower bounds.
+The zero-shift evaluation vectors become collinear after normalization by
+`sqrt(J_{a,0}(0,0))`; applying a uniformly bounded positive metric preserves
+that rank-one limit. The projective obstruction therefore covers every
+such shift regime. Any successful scalar-normalized route must have no
+subsequence in a compact subinterval of `(-infinity,1)`; only the positive
+edge `lambda/lambda_a->1` and/or the far-negative regime remain. Details:
+B3-94. Next analyze the positive-edge resolvent and its ground-state
+projection.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.106 (2026-11-28)
+
+For `lambda(a)->lambda_a^-`, the shifted resolvent splits exactly into the
+ground-eigenspace term `(lambda_a-lambda)^-1 P_a` and a remainder with norm
+`(gap_a+lambda_a-lambda)^-1`, where `gap_a` is the next distinct spectral
+gap. The evaluation kernel is correspondingly a ground kernel plus a
+remainder. A precise sufficient dominance test compares the remainder on
+compact evaluation sets with the ground kernel at the anchor; the spectral
+gap yields an explicit upper bound involving `sinh(2a|Im z|)/|Im z|` and
+the ground-state anchor overlap. The source results presently audited give
+neither a large-aperture gap bound nor that overlap bound, so no ground-state
+limit is established. Details: B3-95. Next analyze the far-negative shift
+regime, where the resolvent may approach an L2-based metric instead.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.107 (2026-11-28)
+
+For negative shifts `lambda=-L(a)` with `limsup log L(a)/a>0`, select a
+subsequence with `L(a)>=exp(ca)`. The zero-extended exponential evaluation
+vectors have Weil-form energy
+`O_K(a^2 exp(2aY))` on each fixed upper-half-plane compact of height at most
+`Y<c/2`. The spectral theorem then shows `L(A_a+L)^-1` approaches the
+identity on these vectors uniformly on the compact, so the kernel reduces
+to the finite-interval L2 Gram kernel there. Its boundary characteristic
+function is asymptotic to `i exp(i theta)e^a e^{-iaz}`; anchored ratios at
+different heights tend exponentially to zero or infinity, unlike the
+finite nonzero Xi target. Thus any possible negative shift must satisfy
+`limsup log L(a)/a<=0`. Details: B3-96. Next study subexponential shifts
+with `L(a)/lambda_a->infinity`.
