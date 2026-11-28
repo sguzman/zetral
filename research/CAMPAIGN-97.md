@@ -2954,8 +2954,8 @@ self-adjoint realization. The associated operator for `q_p` on the original
 This is a scoped obstruction, not a general no-go. Full derivation and
 limitations: `research/operators/B3-124-nonlinear-graph-invariance-obstruction.md`.
 The form-associated operator and first min-max analysis are recorded in the
-follow-up below; the candidate remains open pending a zero-independent
-spectral characterization.
+follow-up below; its direct zero-matching status is resolved by the growth
+obstruction in the disposition section.
 
 Follow-up: the (L^2) operator is the closed-form sum
 `C_p=A_a+U_p^*A_aU_p`, where `A_a` is the operator associated with one local
@@ -2965,9 +2965,9 @@ compact resolvent and satisfies the exact min-max bound
 `N_Cp(E) <= 2 N_Aa(E/2)`. A two-dimensional swap example falsifies the
 tempting stronger same-index bound. This constrains the candidate spectrum
 but supplies no zero correspondence. Details and hypotheses: B3-125.
-PWPB-03.134 remains open. Next investigate the arithmetic structure and
-limits of the two matrices in the local spectral coordinate model, then pivot
-if they provide no route to a zero correspondence.
+The matrix coordinate model is an exact characterization, but the growth
+obstruction below retires the candidate's direct fixed-window eigenvalue
+interpretation. The broader nonlocal/operator search remains open.
 
 Second follow-up: transport Suzuki's local Fourier evaluation isometry to
 `ell2(Gamma_(a,theta))`. The `L2` inclusion has compact Gram operator `G`,
@@ -2978,3 +2978,82 @@ eigenvalues are reciprocals of those of the compact positive operator
 confirms the congruence and reciprocal direction. This is an exact
 coordinate characterization, not a zero correspondence. Full derivation:
 B3-126.
+
+### PWPB-03.134 disposition — finite smooth pullbacks retired for direct matching
+
+Using the source's equivalence of the local Weil form norm with the
+`H^log(-a,a)` norm, a sine trial subspace and Jensen/Plancherel give
+`lambda_n(C_p)=O(log n)` for the B3-124 form sum. The argument extends to any
+fixed finite channel dimension and any finite family of smooth matrix
+multipliers, provided the pulled-back form is closable and its associated
+operator has compact resolvent. In that class, `lambda_n=O(log n)`, whereas
+positive zeta ordinates satisfy `gamma_n~2 pi n/log n`; so no such fixed-window
+operator can have the ordinates as its direct eigenvalue sequence. This
+closes the tested direct-spectrum class, not a general operator search: the
+constants are not uniform in the window, and first-order, nonlocal,
+transformed, or renormalized-limit constructions remain open. Full proof and
+sources: B3-127–128.
+
+### PWPB-03.135 disposition — local spectral-weight stability
+
+The local weights `J_a(gamma_a,gamma_a)^(-1)` converge to `m_gamma` in
+Suzuki's local-to-global theorem. B3-129 derives a finite-window error bound
+from Riesz projection perturbation. Suzuki's Theorem 1.1 bounds reciprocal
+ordinate error by `epsilon_a=||Pi_a C Pi_a-C||`; the resulting weight error
+is bounded by `epsilon_a` times explicit constants involving the global
+inverse spectral gap and a test function. A two-point model proves that no
+projection rate uniform in a closing spectral gap is possible. B3-130
+identifies `||Pi_a C Pi_a-C||_(HS)^2=2D_a`, where
+`D_a=sum_n(gamma_n^(-2)-gamma_(a,n)^(-2))`; equivalently, a local kernel
+diagonal deficit gives the same bound. The source proves only qualitative
+`D_a->0`; no aperture-dependent rate is supplied. This completes the
+bounded stability analysis, not a rate theorem. Details: B3-129–130.
+
+### PWPB-03.136 disposition — square-free reciprocal-square approximation
+
+For each window, the local product gives
+`S_a=sum_n gamma_(a,n)^(-2)=-W''(a,pi;0)/(2W(a,pi;0))`, and the local-to-global
+theorem gives `S_a` increasing to
+`S_dist=sum_n gamma_n^(-2)` over distinct positive ordinates. B3-131 derives
+the conditional tail decomposition and scoped abstract
+counterexample in B3-131. The local curvature is an exact prime-side
+approximant to the square-free sum, but the first N local ordinate
+displacements remain without an aperture rate. The multiplicity-weighted xi
+curvature differs by `sum (m_gamma-1)/gamma^2`. Compactness and nested density
+alone imply no universal rate, even on an abstract positive Hilbert–Schmidt
+model with the same first-order eigenvalue scale; this says nothing decisive
+about Suzuki's arithmetic spaces. No effective rate or multiplicity result.
+
+### PWPB-03.137 disposition — local phase-pi spectral flow
+
+Suzuki arXiv:2611.33001v1 §§1, 5 and Proposition 5.5 identify phase-pi
+ordinates as simple zeros of `A_a(z)=U_{a,22}(z)`. The simple-zero derivative
+and canonical Lagrange identity give
+`gamma_(a,n)'=-gamma_(a,n) kappa(a)^(-1) B_a(gamma)^2/I_(a,n)`, with
+`I_(a,n)=integral_0^(L_a) y^T H_tr y dx>0`, `y=(-B_x,A_x)`. The `H=I`
+constant-system check yields the exact root derivative `-gamma/a`, and the
+sign agrees with local monotonicity. This is an exact local spectral-flow
+identity, but the cited source gives no usable bound on its quotient and no
+aperture rate follows. Derivation: B3-132. The formula does not prove a new
+operator correspondence.
+
+### PWPB-03.138 — Quantitative prime-side bounds for canonical flow (active)
+
+Question: does Suzuki's kernel expression for the canonical coefficient
+`kappa(a)` and the prime-side local reproducing kernel provide bounds for the
+spectral-flow quotient in B3-132? Literature/prerequisites: Suzuki
+arXiv:2611.33001v1 Theorems 1.2, §§2.1, 5.4–5.5; B3-129–132; the local Weil
+prime-power expression. Expected information gain: a quantitative low-mode
+displacement estimate, or identification of the exact derivative/regularity
+input absent from current source results. Design: substitute the explicit
+kernel formula for `kappa`, differentiate only where source regularity
+permits, seek bounds on `B_a(gamma)` and the positive Lagrange integral, and
+test endpoint asymptotics and the constant-Hamiltonian model. Dependencies:
+local positivity, canonical normalization, a.e. coefficient identity, and
+uniform estimates along zero branches. Acceptance: prove a conditional
+aperture bound for at least one fixed mode, or give a precise obstruction
+showing why the available kernel estimates cannot bound the flow quotient.
+Verification: primary-source equation tracking, independent algebraic
+re-derivation, sign checks, and explicit separation of imported statements
+from new deductions. Do not claim an effective rate without uniform
+constants.

@@ -2350,6 +2350,61 @@ sampling isometry gives an exact compact generalized eigenproblem
 `S_p^(-1/2)G S_p^(-1/2)`, with `S_p=I+V_p^*V_p`. This isolates the data still
 needed: usable arithmetic formulas or asymptotics for the ambient Gram
 matrix `G` and transported multiplier `V_p`. Details: B3-126. PWPB-03.134
-remains active; investigate those matrices, then pivot if no
-zero-correspondence route is apparent. No zero correspondence or RH result
-established.
+is resolved for this fixed-window candidate: a smooth finite-channel
+multiplier pullback has eigenvalues `O(log n)` by sine-space min-max, while
+the zeta ordinates grow as `2 pi n/log n`. Thus direct eigenvalue matching
+fails for the entire fixed-window finite smooth order-zero multiplier class.
+This does not rule out a varying-window global limit, nonlocal kernels,
+transformed spectra, or first-order differentiation operators. Details:
+B3-127–128. No RH result or general Hilbert–Pólya obstruction established.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.135 (2026-11-28)
+
+Derived a conditional finite-window bound for Suzuki's local spectral-weight
+error from Riesz projection perturbation. The source's reciprocal-ordinate
+bound reduces the local weight error to the Hilbert–Schmidt compression
+error, the inverse spectral gap, and test-function conditioning. B3-130
+identifies the compression error through the spectral tail deficit
+`D_a=sum_n(gamma_n^(-2)-gamma_(a,n)^(-2))`, with
+`||Pi_a C Pi_a-C||_(HS)^2=2D_a`; the local part is the prime-side coefficient
+`-W''(a,pi;0)/(2W(a,pi;0))`. The source proves `D_a->0` but supplies no
+aperture rate. A two-point near-collision model rules out uniform projection
+rates as the gap closes. Details: B3-129–130. This concerns spectral
+weights, not geometric multiplicity.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.136 (2026-11-28)
+
+The local prime-defined curvature `S_a=-W''(a,pi;0)/(2W(a,pi;0))` equals
+`sum_n gamma_(a,n)^(-2)` and increases to the square-free sum over distinct
+positive ordinates. Riemann–von Mangoldt controls the tail beyond N by
+`O(log^2 N/N)`, while no aperture-dependent bound for the first N ordinate
+displacements follows from Suzuki's qualitative local-to-global theorem.
+The xi curvature instead weights each ordinate by its analytic multiplicity;
+their difference is exactly `sum (m_gamma-1)/gamma^2`. An abstract positive
+Hilbert–Schmidt compression model with the same first-order eigenvalue scale
+shows nested density alone allows arbitrarily slow convergence, but it is
+not a model of Suzuki's arithmetic spaces. Result and scope: B3-131.
+PWPB-03.136 is closed at this bounded analytical result; no effective
+aperture rate or multiplicity theorem was obtained.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.137 (2026-11-28)
+
+Differentiating the simple phase-pi zero equation and applying a canonical
+system Lagrange identity gives
+`gamma_(a,n)'=-gamma_(a,n) kappa(a)^(-1) B_a(gamma)^2 / I_(a,n)`, where
+`I_(a,n)=integral_0^(L_a) y^T H_tr y dx>0` and `y=(-B_x,A_x)`. The sign and
+normalization pass the explicit constant-Hamiltonian check, and the sign
+agrees with local-to-global monotonicity. The identity is almost-everywhere
+along simple zero branches. Existing source results give no useful bound for
+the displayed quotient, so this yields no aperture rate. Full derivation and
+scope: B3-132. No spectral correspondence beyond Suzuki's imported local
+identification.
+
+## Active campaign — XCVII / PWPB-03.138 (2026-11-28)
+
+Investigate whether Theorem 1.2's reproducing-kernel formula for `kappa(a)`
+and prime-side derivatives of `J_a` give quantitative bounds for the
+spectral-flow quotient in B3-132. Determine regularity and endpoint behavior
+from the explicit local Weil kernel; prioritize deriving usable inequalities
+or documenting precisely which input is absent. See research/BACKLOG.md for
+the full hypothesis, design, dependencies, acceptance and audit plan.

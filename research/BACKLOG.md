@@ -2057,7 +2057,7 @@ only scalar pullbacks and unitary gauges, not general nonstationary kernels.
 The explicit off-diagonal spectral-metric test in B3-121 also shows why a
 nonstationary metric cannot keep the original multiplication generator.
 
-**PWPB-03.134 — Nonfactorable local matrix-kernel test (in progress):** Hypothesis:
+**PWPB-03.134 — Finite smooth local multiplier pullbacks (closed candidate class):** Hypothesis:
 a finite sum of two or more nonstationary scalar Weil forms with channel
 maps whose joint range is a proper nonreducing subspace may yield an
 operator not unitarily equivalent to scalar compression or a fixed direct
@@ -2100,8 +2100,66 @@ operator of the `L2` inclusion in sampling coordinates and
 reciprocal spectrum of `S_p^(-1/2)G S_p^(-1/2)`. This is exact and checked
 on a finite-dimensional swap model, but no explicit arithmetic formula or
 zeta-zero correspondence for `G,V_p` is known. Full derivation: B3-126.
-Next test whether those matrices admit a zero-independent arithmetic formula
-or useful limiting structure; otherwise pivot to another operator design.
+Then B3-127–128 supplied an analytic growth obstruction. For every fixed
+finite channel dimension and finite family of smooth matrix multipliers,
+the pulled-back local Weil form has `lambda_n=O(log n)` on sine trial
+spaces, if it is closable and its associated operator has compact
+resolvent. Direct zeta-ordinate matching is impossible because
+`gamma_n~2 pi n/log n`. This closes the direct fixed-window spectral
+interpretation of the class; it does not rule out varying-window limits,
+nonlocal forms, unbounded/order-one maps, or transformed spectra. Exact
+proof: B3-128. Keep the overall operator campaign open.
+
+**PWPB-03.135 — Quantitative local spectral-weight convergence (bounded analysis complete):**
+Result: B3-129 gives a finite-window Riesz projection bound. Suzuki's
+Theorem 1.1 controls reciprocal-ordinate error by
+`epsilon_a=||Pi_a C Pi_a-C||`; the local-weight error is bounded linearly in
+`epsilon_a`, with explicit gap and test-function conditioning constants.
+A two-point model shows no gap-uniform projection rate. B3-130 gives
+`||Pi_a C Pi_a-C||_(HS)^2=2D_a`, where
+`D_a=sum_n(gamma_n^(-2)-gamma_(a,n)^(-2))`; the source proves only qualitative
+convergence and no aperture rate. This completes the bounded stability
+analysis, not an effective cutoff theorem. Sources: Suzuki
+arXiv:2611.33001v1 Proposition 2.3; arXiv:2610.32704v1 Theorems 1.1 and
+3.3; B3-99, B3-129–130. Keep spectral weight distinct from geometric
+multiplicity.
+
+**PWPB-03.136 — Prime-side approximation to the square-free reciprocal-square sum (bounded result):**
+B3-131 proves the local product-curvature identity, monotone limit to the
+distinct-ordinate sum, and a conditional Riemann–von Mangoldt tail
+`O(log^2 N/N)`. The finite low-mode displacement rate remains unavailable;
+the xi curvature differs from the square-free sum by the multiplicity excess
+`sum (m_gamma-1)/gamma^2`. An abstract Hilbert–Schmidt compression example
+with matching first-order eigenvalue scale shows nested density alone gives
+no universal rate, without modeling Suzuki's arithmetic spaces. No effective
+aperture rate or multiplicity conclusion. PWPB-03.136 is closed at this
+bounded result; see the active follow-up below.
+
+**PWPB-03.137 — Canonical-system flow of local phase-pi ordinates (bounded result):**
+B3-132 derives the almost-everywhere local zero-flow identity
+`gamma'=-gamma kappa^(-1) B(gamma)^2/I`, where `I` is the positive canonical
+Lagrange integral. The constant-Hamiltonian check gives `gamma'=-gamma/a`;
+the sign matches local monotonicity. This exact formula does not yield an
+aperture rate because the source supplies no usable bound for its quotient.
+No operator correspondence or global zero claim. Closed at this bounded
+identity; active quantitative follow-up below.
+
+**PWPB-03.138 — Quantitative prime-side bounds for canonical flow (active):**
+Question: does Suzuki's kernel expression for `kappa(a)` and the prime-side
+local reproducing kernel provide bounds for the flow quotient in B3-132?
+Prerequisites: Suzuki arXiv:2611.33001v1 Theorem 1.2, §§2.1, 5.4–5.5;
+B3-129–132; local Weil prime-power expression. Expected information gain: a
+quantitative low-mode displacement estimate or a precise identification of
+the missing derivative/regularity input. Design: substitute the kernel
+formula for `kappa`, differentiate where justified, seek bounds on
+`B_a(gamma)` and the positive Lagrange integral, and test endpoint behavior
+and the constant-Hamiltonian model. Dependencies: local positivity,
+normalization, a.e. coefficient identity and uniform estimates along zero
+branches. Acceptance: prove a conditional aperture bound for one fixed mode,
+or show precisely why current kernel estimates cannot bound the quotient.
+Verification: trace equations to the primary source, independently rederive
+the algebra, check signs, and separate imported results from deductions. Do
+not claim a rate without uniform constants.
 
 ## Selection rule
 
