@@ -1777,3 +1777,17 @@ ACG's special finite-cutoff zero theorem by a small-subspace perturbation
 argument, but does not show a spectral discrepancy or failure of the new
 scheme. Details: B3-75. Next compare form values on common test functions and
 look for a direct structural theorem for the alternate finite transforms.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.88 (2026-11-28)
+
+Derived a conditional half-integer-lattice version of the CCM finite-transform
+argument. The antiperiodic grading is minus physical midpoint reflection, so
+its even eigenspace is the desired odd sine sector. If the odd-sector bottom
+is also the simple full-matrix bottom, the CCM commutator argument yields a
+self-adjoint rank-one quotient and a finite transform with only real zeros;
+the antiperiodic endpoint vector is the actual finite boundary evaluation.
+This is an algebraic extension of the cited CCM proof, not a positivity or
+RH result. The required sector ordering and simplicity have not been proved,
+and the source-normalized operator correspondence remains to be checked.
+Details: B3-76. Next analyze even/odd block ordering and boundary/operator
+normalization.

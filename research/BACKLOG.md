@@ -1400,6 +1400,27 @@ Verification: independent overlap derivation and dominated-convergence
 audit; no numerical evidence needed. No claim of eigenvalue disagreement.
 Record: `research/operators/B3-75-antiperiodic-periodic-cutoff-gap.md`.
 
+**PWPB-03.88 half-lattice transform:** The CCM Loewner-matrix and rank-one
+quotient argument extends algebraically to the full antiperiodic frequency
+lattice. Its grading `Gamma` is minus physical midpoint reflection, so its
+`+1` eigenspace is the desired odd sine sector. Conditional on the odd
+sector supplying the simple lowest eigenvalue of the full matrix, the
+quotient is self-adjoint and the antiperiodic finite transform has only real
+zeros. Hypothesis to test: strict odd-over-even sector ordering and
+simplicity hold at relevant windows. Prerequisites: exact antiperiodic
+convolution and boundary normalization. Information gain: a direct
+real-zero theorem for the current finite transforms or an obstruction from
+sector crossing. Design: derive an exact even/odd block comparison, seek an
+analytic ordering criterion, and independently audit a certified finite
+case only as diagnostic evidence. Dependencies: B3-73 through B3-76 and CCM
+Theorem 1.1. Acceptance: prove the required sector ordering/simplicity
+analytically for a range, or produce verified counterexamples and delimit
+the conditional theorem; finish the boundary/operator normalization.
+Verification: independent sign/index audit, primary CCM source comparison,
+and exact boundary-trace calculation. No claim of RH, continuum zeta-zero
+correspondence, or novelty. Current artifact:
+`research/operators/B3-76-antiperiodic-finite-transform.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its

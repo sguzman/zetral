@@ -2166,3 +2166,22 @@ Galerkin scheme. Exact derivation and scope:
 `research/operators/B3-75-antiperiodic-periodic-cutoff-gap.md`. Next compare
 the form matrices on common test functions and seek a direct structural
 property for the alternate finite transforms.
+
+### PWPB-03.88 — CCM finite-transform algebra extends conditionally to the half-lattice
+
+For the full antiperiodic Fourier cutoff indexed by `r_j=j+1/2`,
+`j=-N,...,N-1`, the zero-extended convolution correlations retain CCM's
+divided-difference matrix structure. The grading `Gamma e_j=e_{-j-1}` equals
+minus physical midpoint reflection on this lattice, so its `+1` eigenspace
+is exactly the physically odd antiperiodic sine space. Consequently the CCM
+rank-one quotient proof applies to an odd-sector eigenvector if that vector
+is also the simple lowest eigenvector of the *full* antiperiodic matrix.
+The endpoint vector is the antiperiodic evaluation trace, and direct
+integration identifies the Fourier transform as a real-zero lattice factor
+times the quotient determinant polynomial under these hypotheses. No such
+full-matrix parity ordering or simplicity has been proved, and no continuum
+spectral correspondence follows. This is an algebraic extension of CCM's
+proof, not an independent RH result or novelty claim. Exact derivation and
+scope: `research/operators/B3-76-antiperiodic-finite-transform.md`. Next
+compare the even-physical and odd-physical sector bottoms and verify the
+boundary/operator normalization.
