@@ -1957,3 +1957,18 @@ finite-aperture values, defining a natural anchored normalization. The
 resulting compact-local convergence is still open. Details: B3-89. Next
 derive stability estimates for the anchored characteristic functions and
 select parameters independently of the Xi target.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.102 (2026-11-28)
+
+The actual Riesz deficiency vectors satisfy Suzuki's Section 8.4 identity
+`T_a v_±=C_±e^{±x}`: B3-91 identifies `v_{+i}=T_a^{-1}e^x` and
+`v_{-i}=T_a^{-1}e^{-x}` using Suzuki's associated-form/operator agreement
+and stated test-function core as imported premises. It does not cover
+arbitrary L2 solutions of the first-kind equation. The spectral-gap estimate
+and unit form-norm normalization give
+`||v_±||_2<=delta_a^(-1/2)`. Exact Cauchy–Schwarz then bounds the Fourier
+transforms by `delta_a^(-1/2)(sinh(2a|Im z|)/|Im z|)^(1/2)`, which permits
+exponential-in-aperture growth on upper-half-plane compacts. This baseline
+does not yield normality or an anchor lower bound, and does not show actual
+growth at that rate. Details: B3-90 and B3-91. Next seek cancellation-
+sensitive estimates for the resolvent images and anchored quotient.

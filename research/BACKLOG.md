@@ -1604,23 +1604,35 @@ large-real anchor `z_*` gives a normalized family `W_a(z)/W_a(z_*)` and
 target `F(z)/F(z_*)`; convergence remains open. Details:
 `research/operators/B3-89-projective-normalization-suzuki.md`.
 
-**PWPB-03.102 anchored limit estimates:** Fix a large real `s_*` and
-`z_*=i(s_*-1/2)`, normalize `W(a,theta;z_*)=1`, and determine admissible
-`lambda(a),theta(a)` from operator data only. Use the Section 8 first-kind
-Fredholm equations to bound `W(a,theta;z)` uniformly on compact subsets of
-the upper half-plane and compare the limit with `F(z)/F(z_*)`. Prerequisites:
-B3-86–89 and Suzuki Sections 6–8. Information gain: replace arbitrary
-analytic gauge by a testable scalar normalization and isolate whether the
-finite-interval operators converge in the required characteristic data.
-Design: prove norm/resolvent bounds for the two exponential right-hand sides,
-track the nuisance affine coefficients and `lambda`, and use normal-family
-compactness plus an identifying equation; attempt to falsify compactness
-using singular-value estimates for the compact first-kind kernels.
-Acceptance: locally uniform convergence under assumptions weaker than RH, or
-a rigorous failure of this anchored route. Verification: retain all
-normalization constants, domain hypotheses and imported source results; no
-finite-element or zero-data substitution for proof. No RH/novelty claim.
-Primary source: https://arxiv.org/html/2606.09096.
+**PWPB-03.102 COMPLETE — Riesz-domain audit and baseline resolvent estimate:**
+The Riesz representation identifies the actual deficiency vectors with
+`T_a^{-1}e^{±x}` and verifies Suzuki's Section 8.4 operator-domain identity,
+conditional on the source's associated-form/operator agreement and stated
+test-function core. It does not establish that arbitrary L2 solutions of
+the first-kind equation lie in the domain. Given that identity, the spectral
+gap and unit form-norm normalization yield `||v_±||_2<=delta_a^(-1/2)` and
+`|hat(v_±)(x+iy)|<=delta_a^(-1/2)(sinh(2a|y|)/|y|)^(1/2)`. The induced
+upper bound for `W` grows exponentially on upper-half-plane compacts, so
+this elementary route gives neither normality nor a quantitative anchor
+lower bound. It does not prove actual growth or obstruct convergence. Details:
+`research/operators/B3-90-fredholm-evaluation-bound.md` and
+`research/operators/B3-91-riesz-deficiency-domain-audit.md`.
+
+**PWPB-03.103 cancellation-sensitive Fredholm estimate:** Exploit the special
+right-hand sides `e^{±x}` and the boundary form to improve the generic
+Fourier bound from B3-90. Target a compact-local bound for
+`W(a,theta;z)/W(a,theta;z_*)`, with `lambda,theta` selected from the
+operator only. Prerequisites: B3-86–90 and Suzuki Sections 6–8. Information
+gain: determine whether the anchored operator family has a normal limit or
+whether aperture-dependent endpoint concentration prevents one. Design:
+estimate the affine nuisance terms and seek cancellation in
+`T_a^{-1}e^{±x}`; test against compact-operator singular-value behavior.
+Acceptance: a rigorous compact-local bound plus identified limit equation,
+or a proved failure for the operator-defined normalization. Verification:
+operator/form-core hypotheses stated explicitly, explicit dependence on
+`a,lambda`, no numerical zeros or unvalidated FEM evidence. No RH/novelty
+claim. Primary source:
+https://arxiv.org/html/2606.09096.
 
 ## Selection rule
 

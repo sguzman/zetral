@@ -2392,3 +2392,24 @@ corresponding limit to `F(z)/F(z_*)` remains unproved and is not forced by
 the earlier tautology. Full gauge audit: `research/operators/B3-89-projective-normalization-suzuki.md`.
 Next establish quantitative estimates for this anchored family and fix
 admissible parameters independently of the target.
+
+### PWPB-03.102 — Baseline resolvent estimate for the anchored family
+
+The actual Riesz deficiency vectors satisfy Suzuki's Section 8.4
+operator-domain identity `T_a v_±=C_±e^{±x}`: B3-91 identifies
+`v_{+i}=T_a^{-1}e^x` and `v_{-i}=T_a^{-1}e^{-x}` using the source's
+associated-form/operator agreement and test-function core as imported
+premises. This does not cover arbitrary L2 solutions of the first-kind
+equation. The spectral gap `delta=lambda_a-lambda` and unit
+`T_a`-norm normalization give `||v_±||_2<=delta^{-1/2}`. Cauchy–Schwarz
+then yields the exact Fourier evaluation bound
+`|hat(v_±)(x+iy)|<=delta^{-1/2}(sinh(2a|y|)/|y|)^(1/2)`, and hence an
+`O_K(delta^{-1/2}sqrt(a)e^{aY})` upper bound for `W` on compacts with
+`|Im z|<=Y`. This generic estimate grows exponentially in `a`; it does not
+prove a normal-family bound, but also does not show actual growth or rule
+out cancellation. For anchored ratios it gives no control without a lower
+bound on the value at the anchor. The associated-form/operator facts and
+form-core theorem are imported, not reproved from Suzuki's source. Exact
+derivations and limitations: `research/operators/B3-90-fredholm-evaluation-bound.md`
+and `research/operators/B3-91-riesz-deficiency-domain-audit.md`. Next seek
+cancellation-sensitive estimates for `T_a^{-1}e^{±x}`.
