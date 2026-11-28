@@ -1705,3 +1705,17 @@ is optional under a gap; the gap is the bottleneck. This is a standard
 spectral-gap argument, not a novelty claim. Primary source: ACG
 arXiv:2611.13129v1, Lemma 6.1 / Hypothesis 3.4. Next target the lower
 Schur-block estimate without reusing RH-equivalent hypotheses.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.83 (2026-11-28)
+
+Audited what the remaining ACG transition-and-pole Schur estimate entails in
+each reflection sector. In block form `[[C,b],[b*,a]]`, with `C` the
+transition modes and `a` the pole Rayleigh value, positivity requires
+`C>0` and the effective pole scalar `a-b*C^{-1}b>=0`; for a lower bound
+`-eta` apply the criterion to the shifted block. An explicit positive-diagonal
+2x2 countermodel with off-diagonal `1+epsilon` has eigenvalue `-epsilon`, so
+pole and transition diagonal estimates alone cannot establish the required
+sign. This is standard Schur-complement algebra, not a new Weil-form result
+or RH progress. Exact note: B3-71. Next derive source-normalized transition
+and pole blocks and bound the mixed Schur term with rigorous Gram and
+truncation control. No test, Lean build, or numerical computation was run.

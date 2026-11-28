@@ -1324,6 +1324,16 @@ Campaign file: `research/CAMPAIGN-94.md`.
 - **Verification:** Independent audit of the analytic source chain, exact
   operator-domain argument, and prior-art search before novelty claims.
 
+**PWPB-03.83 transition/pole obligation:** ACG's final Schur block splits by
+reflection parity, but each sector retains the coupling between its transition
+modes and its pole direction. For `S=[[C,b],[b*,a]]`, positivity needs
+`C>0` and `a-b*C^{-1}b>=0`; an `-eta` bound uses the shifted criterion.
+The positive-diagonal 2x2 countermodel is generic and not a Weil-form
+counterexample. Next derive source-normalized `C,b,a` and seek an analytic
+bound for the effective pole term with Gram and truncation errors. Acceptance
+requires a bound tending to zero for the full transition/pole block or a
+source-specific obstruction. Record: `research/operators/B3-71-transition-pole-schur-criterion.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
