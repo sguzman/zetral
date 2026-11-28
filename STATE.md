@@ -1736,3 +1736,17 @@ not automatically transfer. Details: B3-72. Next compare complete-form
 matrix and Gram tails in the altered basis, with a rigorous operator-norm
 error before making any scalability claim. No numerical experiment or Lean
 build was run.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.85 (2026-11-28)
+
+Derived the complete odd-sector Weil-form matrix entries on the endpoint-
+adapted antiperiodic sine basis. Each entry is an explicit pole rank-one term,
+a finite prime-power sum, and a one-dimensional archimedean integral; the
+correlation functions are closed trigonometric expressions and the tail
+beyond the log-window is exact. This supplies a matrix-assembly identity,
+not a certified numerical result, positivity proof, operator-norm estimate,
+or Schur-block sign. The alternative finite subspaces are not yet proved to
+be a core for the closed form, and the ACG real-zero theorem does not
+automatically transfer. Details: B3-73. Next compare on common test vectors
+with ACG's basis and establish form-core convergence or document its failure.
+No numerical experiment or Lean build was run.

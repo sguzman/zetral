@@ -1352,6 +1352,22 @@ tail audit; any numeric use requires rigorous enclosures. Current status:
 pole term alone is proved; complete block is open. Record:
 `research/operators/B3-72-pole-vector-endpoint-adapted-basis.md`.
 
+**PWPB-03.85 full odd matrix representation:** In the antiperiodic odd basis,
+each polarized Weil-form entry has an explicit trigonometric correlation,
+finite prime-power sum, and archimedean integral with exact outer tail.
+Hypothesis: this basis can support a rigorously controlled finite block
+calculation. Prerequisites: B3-72, the Weil explicit formula, and the closed
+form domain. Information gain: determines whether the endpoint-adapted pole
+coordinates are compatible with the remaining arithmetic form. Design:
+compare against ACG's periodic basis on common test vectors; prove density in
+the Weil form norm, or find a domain/conditioning obstruction. Dependencies:
+B3-71/72 and ACG Theorem 8.1, Appendix D. Acceptance: form-core convergence
+or a rigorous truncation/operator error for the full block, with prime,
+archimedean, and Gram contributions. Verification: independent correlation
+and normalization derivation; certified enclosures for any computations.
+Current result: exact finite entries only; no sign or continuum limit.
+Record: `research/operators/B3-73-odd-antiperiodic-weil-matrix.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its

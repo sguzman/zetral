@@ -2112,3 +2112,20 @@ theorem without a new proof. Full derivation and exact tail constants:
 `research/operators/B3-72-pole-vector-endpoint-adapted-basis.md`. Next derive
 the prime and archimedean matrix entries in the altered basis and bound the
 complete block error before treating it as a scalable Schur method.
+
+### PWPB-03.85 — Exact odd-sector Weil matrix in the new basis
+
+Polarized the explicit formula on the antiperiodic odd sine functions. Their
+pair correlations have closed elementary expressions, giving every finite
+matrix entry as the negative rank-one pole matrix, the source archimedean
+functional (including its exact beyond-window tail), and a finite sum over
+prime powers `p^m<=lambda^2`. This makes matrix assembly analytically
+explicit without quadrature for the prime or pole parts; the archimedean
+integral remains to be certified. The alternative subspaces have not been
+shown to be a core for the closed Weil form and do not inherit the source's
+finite-transform real-zero theorem automatically. No positivity calculation
+or RH implication was made. Exact derivation and checks:
+`research/operators/B3-73-odd-antiperiodic-weil-matrix.md`. Next compare
+against ACG's periodic basis on common test vectors, then prove a suitable
+form-core/convergence theorem or retain this only as an exact finite-matrix
+representation.
