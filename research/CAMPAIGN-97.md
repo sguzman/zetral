@@ -1882,3 +1882,60 @@ theorem and a zero-related spectral parameter have not appeared in this
 inspection. The inherited `LawsM` and downstream definitions `ActBC` and
 `OneMapRow` remain unaudited, so no broader obstruction is claimed. Sources
 and exact limits: B3-68.
+
+## XCVII PWPB-03.75 — Definite cusp norms, but only arithmetic phase parameters (2026-11-28)
+
+The exact `LawsM` declaration in `CuspidalL2Subspace.lean` contains both
+`CuspL2` and `L2DefiniteCuspForms` for each index and embedding; `spaceW`
+identifies the modeled space with `D.sp.W j`. The corresponding
+`isNormOn_l2C` theorem shows the scaled cuspidal `L2` functional is a norm
+on the cusp-form subspace. Thus the formal proof's arithmetic package does
+furnish a positive normed setting, a stronger operator-relevant ingredient
+than the finite metric alone. But it does not give a completed common space
+or an operator domain/generator.
+
+Also inspected `OneMapRow`: it chooses a scalar phase `ph` with `‖ph‖=1`, a
+central arithmetic group element, and for each tuple a `ze` in the number
+field with a positive power equal to one. The resulting identity ties a
+theta-adjoint scalar to frame coordinates and an arithmetic group action.
+These are constrained arithmetic phases and roots of unity, not a free
+complex spectral variable. The candidate limit route would need compatible
+embeddings of these positive normed spaces and an independent spectral
+parameter plus zero trace. Exact details and source links are in B3-68; no
+Lean build was run.
+
+## XCVII PWPB-03.76 — Finite models and a fixed-rank lattice target (2026-11-28)
+
+Exact source inspection of `Core`, `CoreJ`, and `Unf` sharpens the candidate
+limit picture. `Core` supplies finite frame-indexed `Unf` data, Hermitian
+spaces, dictionaries, weights and level subgroups. `Unf` itself has a finite
+index type `Comp` and algebraic data over the corresponding frame points,
+not a self-adjoint operator domain or one-parameter group. `CoreJ` adds
+evaluation scalars, adelic characters, complex matrices and maps `iota_j`
+from arithmetic lattices into a fixed rank-`D.R.r` ambient module.
+`LawsJ.AdPin` can further identify these lattices with uniformized arithmetic
+lattices.
+
+This gives a common finite-rank lattice target within one datum, alongside
+the definite cuspidal `L2` norms from .75. It does not identify those norms
+with the lattice target or yield compatible Hilbert embeddings; neither a
+self-adjoint generator nor a zero trace appears in these declarations. The
+rank is fixed within the datum, so this is not yet an infinite-dimensional HP
+space. The remaining mathematical possibility is a controlled limit across
+the growing arithmetic data, with a proved norm-compatible embedding and
+zero-related trace. Exact sources and limitations are in B3-68.
+
+## XCVII PWPB-03.77 — The operator-bearing package feeds a prime-sum inequality (2026-11-28)
+
+Traced `zero_free_all_of_green_v_win` through `TopPlug.lean` and
+`TopShape.lean` at the pinned source commit. The proof decomposes the
+`HypsAlt` package, derives arithmetic and scalar bounds, and applies the
+`topDesWin` prime-sum window result to obtain `TopG`; the final theorem then
+uses `zeroFreeAll_of_topG`. This confirms a concrete role for the audited
+realization and intertwining data in the zero-free proof: they contribute to
+inequalities used by a prime-sum window argument. This path does not output a
+self-adjoint operator or a trace formula. It does not rule out a separate
+operator extraction elsewhere in the archive. Next inspect the exact
+`topDesWin`/window inequality hypotheses for an operator-valued positivity
+generalization, while retaining the independent zero-free operator-construction
+campaign. The source trace is recorded in B3-68; no Lean build was run.

@@ -1569,3 +1569,46 @@ with zero trace. Definitions `LawsM`, `ActBC`, and
 `OneMapRow` remain unaudited, so this is not a no-go for extraction. Details
 and source pins are in B3-68. Next audit those downstream identities and
 trace their use into the prime-sum argument.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.75 (2026-11-28)
+
+`LawsM` includes definite `L2` norms on the indexed cuspidal subspaces;
+`L2DefiniteCuspForms` plus `isNormOn_l2C` verifies a norm on each cusp-form
+space, and `spaceW` fixes its modeled representation space. This supplies a
+positive normed setting, but no common completion, operator domain, or
+self-adjoint generator. `OneMapRow` uses a unit-modulus scalar, a central
+arithmetic group element, and tuple-indexed roots of unity in a theta/period
+identity; these are not a free complex spectral parameter. The remaining
+route is to determine whether these indexed normed spaces and actions admit
+compatible embeddings and a zero-related spectral trace. Source scope is in
+B3-68; next inspect the exact `Core` / `Unf` action and prime-sum dependency
+path.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.76 (2026-11-28)
+
+The exact `Core`/`Unf` types are finite frame-indexed arithmetic presentation
+data, not an analytic operator domain or one-parameter group. `CoreJ` adds
+evaluation scalars, adelic characters, matrices and lattice maps into one
+fixed rank-`D.R.r` module; `LawsJ.AdPin` can identify these with uniformized
+arithmetic lattices. Thus the package combines definite cuspidal `L2` norms
+with a common finite-rank lattice target, but the source does not identify
+the normed spaces with that target or give norm-compatible Hilbert embeddings.
+No self-adjoint generator or zero trace is present in these declarations.
+The possible route is a controlled limit across growing arithmetic data;
+proof and acceptance conditions are in B3-68. Next inspect the theorem path
+that uses these structures to establish the prime-sum window bound.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.77 (2026-11-28)
+
+The theorem-path audit traced `zero_free_all_of_green_v_win` through
+`TopPlug.lean` and `TopShape.lean`: the `HypsAlt` realization/intertwining
+package supplies arithmetic and scalar bounds, which feed `topDesWin` and its
+prime-sum window argument to obtain `TopG`; `zeroFreeAll_of_topG` then yields
+the stated zero-free result. This identifies the package's role in that
+proof path as upstream input to an inequality argument, not as a constructed
+self-adjoint operator or spectral trace. It does not exclude operator
+extraction from other archive components. Next inspect the precise
+`topDesWin` window inequality hypotheses for an operator-valued positivity
+generalization, and continue the independent zero-free construction track.
+Exact source links and the scope of the audit are in B3-68; no archive build
+was run.

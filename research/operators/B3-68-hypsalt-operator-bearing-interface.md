@@ -133,4 +133,70 @@ these exact source declarations; inherited `LawsM` content and downstream
 
 Exact sources: [pinned `FamilyUniformisationBasePointOrthogonalBis.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/FamilyUniformisationBasePointOrthogonalBis.lean), [pinned `ThClassPins.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/ThClassPins.lean).
 
-Sources: [pinned `DefiniteSideCondition.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DefiniteSideCondition.lean), [pinned `IndefRRealT.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/IndefRRealT.lean), [pinned `IndefRRealTB.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/IndefRRealTB.lean), [pinned `OneMapT.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/IndefiniteReal/OneMapT.lean), [pinned `PtKOfReal.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/PtKOfReal.lean), [pinned `FWTie.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/IndefiniteReal/FWTie.lean), [pinned RH roadmap theorem](https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/lean/Roadmap.lean). The exact files were read from the source repository at the given commit; Zetral did not build or kernel-check them.
+## Follow-up: definite cusp norms and the one-map scalar identity (PWPB-03.75)
+
+The exact `LawsM` declaration in `CuspidalL2Subspace.lean` contains both
+`cuspidalL2Subspace` and `l2Def`, and identifies the model space by
+`spaceW : T.V j σ = D.sp.W j`. The definition of `L2DefiniteCuspForms` in
+`L2DefiniteCuspForms.lean` says these cuspidal subspaces carry a definite
+`L2` form; its theorem `isNormOn_l2C` derives an `IsNormOn` result. This gives
+a genuine positive normed setting on the cusp-form spaces indexed by `j` and
+embeddings `σ`. It does not supply a completed common Hilbert space, an
+operator domain, or a self-adjoint generator.
+
+The exact `OneMapRow` definition in `ThClass.lean` makes its phase content
+more explicit: it existentially chooses a central `z : G`, a scalar `ph` of
+modulus one, and for each tuple a `ze` in the number field with a positive
+power equal to one. Its identity ties a theta-adjoint scalar to frame
+coordinates and an arithmetic group action. Thus these are unit phases and
+roots of unity indexed by arithmetic data, not a free complex spectral
+parameter. This narrows the direct spectral interpretation, while leaving
+open whether a limit of the definite normed cusp spaces and their actions has
+an independent spectral parameter.
+
+Exact sources: [pinned `CuspidalL2Subspace.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/CuspidalL2Subspace.lean), [pinned `L2DefiniteCuspForms.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/L2DefiniteCuspForms.lean), [pinned `ThClass.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/ThClass.lean).
+
+## Follow-up: finite realization model and common lattice target (PWPB-03.76)
+
+The exact `Core` declaration in `CuspidalL2Subspace.lean` stores a parameter
+`Q`, for each natural index `j` and coefficient embedding `σ` a finite-data
+`Unf` model, a finite-dimensional Hermitian space `V j σ`, frames/dictionaries,
+scalar weights `mu`, and subgroups `Kf`. The exact `Unf` declaration in
+`PetersonNormSubspace.lean` has a finite type `Comp`, a family of algebraic
+data indexed by `Comp`, and maps from their domains to frame points. It is a
+finite sampling/presentation model, not an analytic operator domain or a
+one-parameter group.
+
+`CoreJ` adds scalar evaluation maps, adelic characters, complex matrices
+`x₀(j,σ,τ)`, and lattice maps `iota_j` into a rank-`D.R.r` ambient module.
+The inherited `LawsJ.AdPin` condition can identify the represented lattices
+with uniformized arithmetic lattices after further family-dependent data.
+This is a genuine common finite-rank lattice target within a fixed datum, but
+it is not yet a common Hilbert completion: no inner product compatibility of
+the `iota_j` maps, continuous/self-adjoint generator, or zeta-zero trace is
+stated in these inspected types. Since the rank is fixed inside each datum,
+this is not by itself an infinite-dimensional HP space either.
+
+The source inspection narrows a possible limit route: the data have positive
+cuspidal norms and a fixed-rank lattice target, but the bridge between those
+norms and lattice maps, and the limit as the arithmetic datum varies, remains
+unproved. Exact sources: [pinned `CuspidalL2Subspace.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/CuspidalL2Subspace.lean), [pinned `PetersonNormSubspace.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/PetersonNormSubspace.lean), [pinned `FamilyUniformisationBasePointOrthogonalBis.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/FamilyUniformisationBasePointOrthogonalBis.lean).
+
+## Follow-up: theorem path into the prime-sum window argument (PWPB-03.77)
+
+At the same pinned release, `TopPlug.zero_free_all_of_green_v_win` eliminates
+the `HypsAlt` witness, applies `shape_closed_link_n_of_green`, derives the
+remaining arithmetic conditions, and then applies `zeroFreeAll_of_topG`.
+Within `TopShape.shape_closed_link_n_of_green`, the derived `hE` and
+`hGreen`-induced link irreducibility are passed with the `VWin` bounds and
+other scalar/arithmetic bounds to `topDesWin`, yielding `TopG`. Thus this
+audited theorem path uses the package in a prime-sum window inequality proof;
+it does not produce a self-adjoint operator or a spectral trace. This is a
+statement about the inspected path only, not a whole-archive obstruction.
+The next precise question is whether `topDesWin`'s window hypotheses admit an
+operator-valued positivity formulation with a genuinely zero-related trace.
+
+Exact sources: [pinned `TopPlug.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean), [pinned `TopShape.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean).
+
+The full source list for PWPB-03.70–.76 follows below. The PWPB-03.77
+source links are given immediately above.

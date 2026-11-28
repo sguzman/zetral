@@ -1261,9 +1261,21 @@ Campaign file: `research/CAMPAIGN-94.md`.
   it is representation data, not itself a self-adjoint spectral family.
   Exact `LawsJ` and `OneMapTieC` inspections show coefficient/character,
   integrality, model-frame/orthogonality and algebraic-action intertwining
-  data. The inspected fields do not themselves state `RowsU` metric
-  compatibility; inherited `LawsM` and downstream `ActBC`/`OneMapRow` remain
-  unchecked and are the next targeted checks.
+  data. `LawsM` additionally gives definite `L2` norms on the indexed cusp
+  spaces (`isNormOn_l2C`) and fixes the modeled space, but not a completed
+  common space or operator domain. `OneMapRow` uses only unit phases and
+  tuple-indexed roots of unity in its arithmetic identity. Exact `Core`/`Unf`
+  declarations are finite frame-indexed presentation data; `CoreJ` has
+  lattice maps into a common fixed-rank module within each datum. This does
+  not give norm-compatible Hilbert embeddings or an unbounded generator.
+  PWPB-03.77 traced the selected zero-free theorem path: the package feeds
+  arithmetic/scalar bounds into `topDesWin`'s prime-sum window inequality,
+  which yields `TopG`; no operator or trace is output on that path. Next inspect
+  `topDesWin`'s exact hypotheses for an operator-valued positivity
+  generalization, and independently pursue a zero-independent spectral
+  construction. Downstream `ActBC`/`OneMapRow` proofs may still contain
+  analytic content; no complex zero-related spectral
+  parameter has been found.
   B3-68 contains exact source links and the limited
   conclusion; no full archive build was done.
   PWPB-03.68 has now checked Skelly's conditional sampling-to-compression
