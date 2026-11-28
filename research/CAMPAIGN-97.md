@@ -2290,3 +2290,17 @@ regime. This does not decide their lowest eigenvalues, but it rules out a
 whole-space quadratic-form domination proof of the needed parity ordering.
 Exact argument: `research/operators/B3-83-indefinite-parity-coupling.md`.
 Next seek a minimizing-vector or eigenvalue-specific comparison.
+
+### PWPB-03.96 — Both parity blocks are zero-sampling Gram matrices under RH
+
+Direct Mellin integration gives the odd/even basis transforms as common
+denominators `d_j(gamma)=gamma^2-omega_j^2` multiplied by numerators
+`gamma` and `omega_j`. Under RH, pairing zero ordinates yields exact positive
+Gram representations for both parity blocks. In the low-frequency regime,
+the odd trace is strictly larger term by term, but this does not order the
+smallest eigenvalues; the block difference remains indefinite by B3-83.
+The representation matches `T_odd-T_even=2H`, independently checking the
+normalization of the previous zero-side calculation. No numerical data were
+used. Details: `research/operators/B3-84-parity-block-zero-gram.md`. Next
+investigate total positivity/interlacing for the Cauchy sampling map and its
+least singular value.

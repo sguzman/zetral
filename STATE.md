@@ -1872,3 +1872,13 @@ Riemann–von Mangoldt ensures a positive weight. Consequently neither parity
 block dominates the other in Loewner order in this regime. This rules out a
 whole-space quadratic-form domination argument but does not decide the lowest
 eigenvalue ordering. Details: B3-83. Next seek a minimizing-vector comparison.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.96 (2026-11-28)
+
+Derived exact RH-conditional Gram representations for both parity blocks as
+zero-sampling maps, independently matching `T_odd-T_even=2H`. Odd trace is
+larger in the low-frequency range, but the strictly indefinite block
+difference means this does not settle the lowest eigenvalues. Details:
+B3-84. Next test total positivity/interlacing for the weighted Cauchy
+sampling maps, using exact small-matrix counterexamples as a falsification
+step.

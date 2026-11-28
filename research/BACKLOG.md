@@ -1532,6 +1532,26 @@ crossing, not just matrix indefiniteness. Verification: exact quadratic-form
 audit and positive-weight existence proof. No numerical or RH proof claim.
 Artifact: `research/operators/B3-83-indefinite-parity-coupling.md`.
 
+**PWPB-03.96 parity zero-sampling Gram comparison:** Under RH, the odd and
+even blocks are Gram matrices of the zero-sampling vectors
+`gamma/(gamma^2-omega_j^2)` and `omega_j/(gamma^2-omega_j^2)`. Their traces
+order strictly when all modes are below the first zero, but B3-83 shows the
+block difference is indefinite, so trace does not settle the ground
+eigenvalue. Hypothesis to test: Cauchy-kernel total positivity or singular
+value interlacing gives a least-singular-value comparison. Prerequisites:
+B3-77, B3-82/83, and the RH-conditional explicit-formula representation.
+Information gain: recasts the parity question as a comparison of two
+sampling maps and separates trace evidence from the needed minimum-eigenvalue
+claim. Design: establish strict total positivity of finite Cauchy minors,
+then test whether the row/column weights preserve a smallest-singular-value
+inequality; search exact small-matrix counterexamples before generalizing.
+Acceptance: a proved ordering/interlacing theorem applicable to the weighted
+maps, or a rigorous counterexample showing this route cannot decide the
+ground sectors. Verification: independently rederive transform constants,
+check removable poles and convergence, and audit any matrix inequality.
+Conditional on RH; no numerical evidence or novelty claim. Artifact:
+`research/operators/B3-84-parity-block-zero-gram.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
