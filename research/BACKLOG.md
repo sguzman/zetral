@@ -6,7 +6,7 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-### PWPB-03.4 — Formal RH proof to operator extraction (active)
+### PWPB-03.4 — Formal RH proof to operator extraction (open; secondary)
 
 - **Precise question:** Does the theta-lift / arithmetic Gram mechanism in
   the independently kernel-checked Alpöge–Claude Lean proof admit a natural
@@ -58,6 +58,40 @@ analytic theorems and from any RH implication.
   spectral parameter and common-space action; if absent, spell out the
   limit-data gap and prioritize the prime-defined operator. Details:
   `research/operators/B3-140-theta-lift-relative-compression.md`.
+
+### PWPB-03.142 — Boundary-Herglotz operator lead (active)
+
+- **Question / hypothesis:** Does the public proposal in grwtsk/math#124
+  define a zero-independent Herglotz measure whose multiplication operator
+  has the real zero ordinates, analytic multiplicities, and exact `xi`
+  determinant under a proved condition? The current issue summary leaves
+  source identification, the arithmetic operator and determinant open.
+- **Existing evidence:** Owner updates dated 2026-11-23 report a positive
+  boundary Herglotz function, continuous measure contribution under an
+  off-line zero, inverse-Hilbert–Schmidt behavior in a gap case, and a
+  resolvent moment comparison. These are self-reported research notes, not
+  peer-reviewed or Zetral-verified results. The issue's explicit nonclaims
+  exclude an RH proof and exact source/determinant identification.
+- **Prerequisites / design:** Read the exact pinned `XiTimeAveragedSpectrum`
+  and `XiContourTraceForm` notes and source definitions. Derive the Herglotz
+  measure, operator domain, spectrum and determinant independently. Audit
+  whether atomic layers insert zero locations/multiplicities, and distinguish
+  scalar spectral weights from geometric multiplicities. Check the stated
+  moment at `s=3/2` and every tail/normalization term.
+- **Expected information gain:** A source-derived self-adjoint model and
+  exact spectral/determinant map would be a concrete HP candidate; a
+  zero-dependence or missing positivity step would identify the barrier.
+- **Falsification / acceptance:** Try an abstract positive measure with the
+  claimed moment but a continuous component, and check compact-resolvent and
+  multiplicity conclusions. Accept only pinned analytic derivations,
+  zero-independence, and exact multiplicity/determinant identification; a
+  conditional theorem must name all premises. Do not treat the issue's Lean
+  supporting-declaration checks as verification of its manuscript claims.
+- **Source and status:** [issue #124](https://github.com/grwtsk/math/issues/124),
+  updated through 2026-11-23. Direct note links are pinned in
+  `research/operators/B3-141-boundary-herglotz-lead.md`; primary files were
+  not accessible in the 2026-11-28 web retrieval, so no source result is yet
+  accepted. This campaign does not assume novelty.
 - **PWPB-03.28 fixed-window cutoff:** CCM Proposition 3.4 gives qualitative
   convergence of the Fourier-truncated minimum to the full Weil-form bottom
   at each fixed `lambda`; compact resolvent yields subsequential minimizer

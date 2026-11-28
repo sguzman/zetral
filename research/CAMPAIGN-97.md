@@ -3153,3 +3153,26 @@ from the kernel-checked Lean theorem and does not allege a defect in that formal
 proof. This makes operator extraction from the lift/Gram data a live separate
 question; no operator or zero correspondence follows from the RH theorem.
 Source: https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/docs/STATUS.md
+
+## XCVII PWPB-03.142 — Boundary-Herglotz operator lead (active; 2026-11-28)
+
+Public issue grwtsk/math#124, in updates through 2026-11-23, describes a
+logarithmic boundary-Herglotz function and a self-adjoint multiplication
+operator. The owner reports continuous spectral density from an off-line zero,
+a central spectral gap equivalent to RH, an inverse-Hilbert–Schmidt statement
+in the gap case, atom layers for multiplicities, and a resolvent-moment test.
+These are unverified issue claims, not established literature results or
+Zetral derivations. The issue explicitly leaves source identification, the
+arithmetic operator and determinant open and disclaims an RH proof.
+
+The central audit is whether the measure and all its atoms/multiplicities are
+defined from zero-independent data. Scalar multiplication on `L^2(mu)` gives
+one-dimensional fibers at atoms; a vector-valued lift would need a separately
+proved rank/multiplicity identity. Also test whether compact resolvent is
+equivalent to the claimed RH gap or requires the stronger absence of every
+continuous component, and whether the moment at `s=3/2` is enough to force
+that absence. Exact source references, access limitations, hypothesis,
+acceptance requirements and tests are in
+`research/operators/B3-141-boundary-herglotz-lead.md`. The linked primary
+notes were not retrievable in the initial web pass; next obtain them at their
+pinned commits and reconstruct the formula before accepting any conclusion.

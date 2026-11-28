@@ -2468,7 +2468,7 @@ pole/obstruction result; the next campaign returns to the operator-extraction
 question in PWPB-03.4, with focus on whether any lift/Gram construction yields
 a natural self-adjoint operator and provable zero spectral correspondence.
 
-## Active campaign — XCVII / PWPB-03.4 (2026-11-28)
+## PWPB-03.4 checkpoint — XCVII (2026-11-28)
 
 Resume the source-pinned audit of the formal RH proof's theta-lift and Gram
 data for an operator construction. The direct finite comparison operator and
@@ -2488,7 +2488,22 @@ assignment to zero ordinates. Also, after finite-group averaging the
 Poincare-map orbit `P_g=rho(g)P_1` has identical source Gram operators for
 every `g`, so that finite label adds no singular spectrum. Next test whether
 the theta-lift chain or a trace pairing adds an independent spectral parameter;
-absent that, record the common-space limit-data gap and prioritize the separate
-prime-defined operator. See
+absent that, record the common-space limit-data gap. This source-extraction
+subroute remains open and secondary while we audit a newer explicit
+boundary-Herglotz candidate. See
 `research/operators/B3-140-theta-lift-relative-compression.md`,
 `research/BACKLOG.md` and `research/CAMPAIGN-97.md`.
+
+## Active campaign — XCVII / PWPB-03.142 (2026-11-28)
+
+Audit the boundary-Herglotz operator proposal summarized in public issue
+grwtsk/math#124. The lead claims a self-adjoint multiplication model from a
+logarithmic boundary function, with a continuous component if RH fails and
+discrete critical-line spectrum in a gap case. The issue itself says its
+source identification, arithmetic operator, determinant and RH remain open;
+its primary note files were not retrievable in the previous scan. Treat all
+claims as unverified. Next inspect the exact pinned notes and determine whether
+the measure and atom multiplicities are zero-independent, then audit the
+resolvent moment and determinant bridge. No result from this lead is accepted
+yet. Full acceptance conditions and access record: `research/BACKLOG.md` and
+`research/operators/B3-141-boundary-herglotz-lead.md`.
