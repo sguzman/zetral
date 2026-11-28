@@ -2253,3 +2253,16 @@ The conjugated boundary domain compensates the `-log p` differential shift.
 This rejects a specific non-translation-invariant construction, not general
 matrix Weil forms. Details: B3-114. Next require a non-congruence arithmetic
 coupling and prove positivity/closability and the zero correspondence anew.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.127 (2026-11-28)
+
+Tested the explicit off-diagonal prime-shift form
+`Q_W(f_1)+Q_W(f_2)+2 lambda Re W(f_1*tilde(tau_log(p) f_2))`. Under RH,
+its spectral matrix has eigenvalues `1+lambda` and `1-lambda`. In the
+positive-definite range it is unitarily reducible to two scalar copies,
+with constant rank two; at the semidefinite endpoints it reduces to one
+copy, with constant rank one; beyond them it is indefinite. Thus a concrete
+prime-power cross-channel term does not escape gauge/tensor rank obstruction.
+Details: B3-115. This is RH-conditional positivity and does not establish a
+new operator. Next investigate cross-channel terms not reducible to a
+translation and constant channel rotation.

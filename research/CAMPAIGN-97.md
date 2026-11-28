@@ -2802,3 +2802,17 @@ non-translation-invariant candidate does not give variable multiplicity.
 Details: `research/operators/B3-114-prime-gauge-channel-pullback.md`.
 Next test a non-congruence coupling; positivity and the zeta spectral
 identity must then be established independently.
+
+### PWPB-03.127 — Off-diagonal prime-shift cross-channel test
+
+Defined the arithmetic cross form
+`Q_W(f_1)+Q_W(f_2)+2 lambda Re W(f_1*tilde(tau_log(p) f_2))`.
+Under RH its spectral matrix has eigenvalues `1+lambda` and `1-lambda`.
+For `|lambda|<1` it is a translated, constant-matrix coupling of two scalar
+forms and has constant rank two; at `|lambda|=1` it quotients to one scalar
+copy and has constant rank one; outside that range it is indefinite. Thus
+the most direct off-diagonal prime term preserves positivity only by
+remaining a gauge/tensor construction and cannot encode variable
+multiplicity. Details: `research/operators/B3-115-prime-shift-cross-channel-form.md`.
+Next require channel dependence that is not a translated constant congruence,
+and test it directly for negative directions and closability.
