@@ -1862,3 +1862,13 @@ individual two-frequency kernel has negative determinant for distinct modes,
 so termwise PSD cannot prove the desired coupling sign. The weighted sum
 remains unresolved, and no eigenvalues were computed. Details: B3-82. Next
 analyze the full summed kernel or derive source-specific block bounds.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.95 (2026-11-28)
+
+Under RH and `L>(2N-1)pi/gamma1`, proved the parity-coupling matrix `H` is
+strictly indefinite: coordinate vectors give positive quadratic values and
+mode-difference vectors give negative values term by term in the zero sum;
+Riemann–von Mangoldt ensures a positive weight. Consequently neither parity
+block dominates the other in Loewner order in this regime. This rules out a
+whole-space quadratic-form domination argument but does not decide the lowest
+eigenvalue ordering. Details: B3-83. Next seek a minimizing-vector comparison.

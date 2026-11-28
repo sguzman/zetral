@@ -2277,3 +2277,16 @@ rules out proving `H>=0` by termwise PSD of the zero contributions; it does
 not determine the sign of their sum or the parity ordering. No numerical
 eigenvalues were computed. Full derivation: `research/operators/B3-82-zero-kernel-parity-coupling.md`.
 Next analyze the summed kernel or seek source-specific block estimates.
+
+### PWPB-03.95 — RH forces the higher parity-coupling block to be indefinite
+
+For `N>=2` and `L>(2N-1)pi/gamma_1`, all selected frequencies lie below the
+first zero. The zero-kernel representation then has positive diagonal
+quadratic values, while every mode-difference vector `e_j-e_k` has strictly
+negative value term by term. Riemann–von Mangoldt guarantees some positive
+weight `1+cos(gamma L)`, so `H` is strictly indefinite. Therefore neither
+parity block dominates the other in Loewner order in this RH-conditional
+regime. This does not decide their lowest eigenvalues, but it rules out a
+whole-space quadratic-form domination proof of the needed parity ordering.
+Exact argument: `research/operators/B3-83-indefinite-parity-coupling.md`.
+Next seek a minimizing-vector or eigenvalue-specific comparison.

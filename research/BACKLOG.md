@@ -1518,6 +1518,20 @@ Verification: independently audit the zero pairing, denominator signs, and
 2x2 determinant; no RH proof or finite numerical claim. Artifact:
 `research/operators/B3-82-zero-kernel-parity-coupling.md`.
 
+**PWPB-03.95 strict indefiniteness of H:** Under RH and
+`L>(2N-1)pi/gamma1`, the coupling matrix has positive coordinate directions
+and negative difference directions term by term in its zero-kernel sum.
+Riemann–von Mangoldt ensures a positive weight occurs. Thus neither parity
+block dominates the other as a quadratic form in this low-frequency range.
+Hypothesis to test: a minimizer-specific comparison can still order their
+lowest eigenvalues. Prerequisites: B3-82 and Riemann–von Mangoldt.
+Information gain: rules out whole-space Loewner domination. Design: derive
+sector ground-vector constraints or resolvent bounds that use more than the
+block difference sign. Acceptance: strict eigenvalue ordering or a verified
+crossing, not just matrix indefiniteness. Verification: exact quadratic-form
+audit and positive-weight existence proof. No numerical or RH proof claim.
+Artifact: `research/operators/B3-83-indefinite-parity-coupling.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
