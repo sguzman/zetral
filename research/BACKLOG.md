@@ -2029,26 +2029,45 @@ Suzuki's Theorem 1.2 were independently checked. No mismatch was found;
 classical Krein–Langer and Lagarias results and Suzuki Theorem 1.1 remain
 imported. See `research/operators/B3-118-global-screw-weyl-identity-audit.md`.
 
-**PWPB-03.131 — Non-congruence positive matrix form (next):** Hypothesis: a
-zero-independent matrix form not obtained by scalar compression, channel
-gauge, or a commuting metric quotient may produce a new generator with the
-zeta zeros as spectrum. Literature/prerequisites: Suzuki's arithmetic local
-Weil form and explicit formula, arXiv:2611.33001v1; B3-13, B3-38,
-B3-61–66, B3-108–117; positivity and closed-form representation theory.
-Expected information gain: either define the first genuinely new
-matrix-valued arithmetic core, or obtain a scoped obstruction showing the
-scalar Weil distribution alone supplies no such canonical coupling. Design:
-propose an explicit channel involution and off-diagonal prime-power term
-that is not a bounded gauge, translation, fixed analytic symbol, or scalar
-compression; derive the full Hermitian form and test finite exact core
-vectors for negativity; if positive, prove closability and define the
-self-adjoint generator and domain. Dependencies: all coefficients and
-channels must be fixed without zero data. Acceptance: a prime-defined
-positive closable form and a proved spectral correspondence, or an exact
-negative vector/domain obstruction for the fully stated candidate.
-Verification: check the full prime-power and archimedean terms, core density,
-closure, and operator theorem independently; distinguish conditional RH
-consequences from an RH proof. Do not claim novelty without prior-art review.
+**PWPB-03.131 COMPLETE — Two-prime Gram channel retired:** The form
+`Q_W(f_1+tau_log(2)f_2)+Q_W(f_1+tau_log(3)f_2)` has rank one only on
+`t log(3/2) in 2 pi Z` and rank two elsewhere. This sparse rank-one locus
+cannot match the `Omega(T log T)` simple ordinates under RH. A constant
+channel rotation and common translation reduce it to two scalar translation
+filters; its variable rank is filter degeneracy. The broader Cartwright
+obstruction is already in B3-64. See B3-119.
+
+**PWPB-03.132 COMPLETE — Arbitrary positive phase measures:** For any
+probability measure `nu` on `R`, the rank-one locus of the two-channel
+correlation matrix from its characteristic function is a closed subgroup
+of `R`: `{0}`, `aZ`, or all of `R`; the all-real case occurs only for point
+masses. This extends the sparse-locus obstruction beyond countable prime
+mixtures, without covering nonstationary matrix kernels. See B3-120.
+
+**PWPB-03.133 — Nonstationary local matrix-kernel spectral test (next):**
+Hypothesis: a matrix-valued local Weil kernel that depends on both test
+locations, rather than only their difference or a finite Fourier multiplier,
+may create internal channel geometry while still admitting a common
+self-adjoint spectral parameter. Literature/prerequisites: Suzuki
+arXiv:2611.33001v1 §§2, 4–7; B3-13, B3-58, B3-61, B3-64, B3-116–120;
+matrix-valued Herglotz and reproducing-kernel theory. Expected information
+gain: determine whether nonstationarity can yield a matrix atom rank that is
+not a measurable scalar-channel quotient, or prove that exact common
+spectral correspondence forces decomposability back to such a quotient.
+Design: first write the weakest explicit two-channel kernel from the local
+prime-power formula with channel-dependent test-location weights; test
+Hermitian symmetry and exact positivity on finite test families; then
+derive its resolvent or matrix Herglotz function and identify the atom
+residues. Attempt an exact rank counterexample before pursuing closure or a
+canonical-system realization. Dependencies: specify a dense test domain,
+all coefficients from prime-side data, and a closed-form or a rigorous
+negative-vector certificate. Acceptance: a zero-independent positive
+closable form with proved matrix spectral residues and a common
+self-adjoint operator, or a precise obstruction showing that positivity or
+the common spectral parameter fails for the candidate. Verification:
+independently recompute kernel identities, domain and closure claims, and
+the spectral correspondence; do not infer geometric rank from scalar atom
+mass. No novelty claim before literature review.
 
 ## Selection rule
 

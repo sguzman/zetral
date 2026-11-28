@@ -2865,3 +2865,38 @@ The arXiv metadata has a preserved date discrepancy (record v4: 2023-05-30;
 HTML title block: “Version of August 24, 2026”). Next return to the
 non-congruence matrix-form campaign; the global screw identity is consistent
 and no longer the immediate uncertainty.
+
+### PWPB-03.131 — Two-prime Gram channel candidate (retired)
+
+Tested the explicit zero-independent form
+`Q_W(f_1+tau_log(2) f_2)+Q_W(f_1+tau_log(3) f_2)`. Under RH its matrix
+symbol is `T(t)^*T(t)` with rows `(1,e^(it log 2))` and
+`(1,e^(it log 3))`. Its rank is one exactly when
+`t log(3/2) in 2 pi Z`, and two elsewhere. Conrey's simple-zero density
+gives `Omega(T log T)` simple zero ordinates, while the rank-one progression
+has `O(T)` points. Hence this candidate assigns rank two to infinitely many
+simple zeros and fails multiplicity matching. With
+`c=log(sqrt(6))`, `d=log(sqrt(3/2))`, and
+`g_±=(f_1±tau_c f_2)/sqrt(2)`, direct expansion gives
+`q=Q_W((I+tau_d)g_+)+Q_W((I-tau_d)g_-)`. So a constant channel rotation
+and common translation reduce it to two scalar translation filters; the
+variable rank is filter degeneracy, not an intrinsic matrix interaction.
+B3-64 already proves the stronger fixed finite-type obstruction; this note
+checks the concrete form and exceptional set, not a new theorem. Details:
+`research/operators/B3-119-two-prime-Gram-channel-test.md`.
+
+### PWPB-03.132 — General positive-definite phase correlation
+
+Extended the positive phase-rank obstruction from summable atomic prime
+phases to the characteristic function of any probability measure on `R`.
+The rank-one set is a closed subgroup: either all of `R` for a point mass,
+or a set with only `O(T)` points up to height `T`. Thus every nontrivial
+stationary two-channel correlation has rank two at infinitely many simple
+zeta ordinates under RH and cannot match analytic multiplicity. The point
+mass case is constant rank one and remains compatible with a hypothetical
+simple spectrum, but cannot match any multiple zero. Details:
+`research/operators/B3-120-positive-definite-correlation-rank-obstruction.md`.
+This is a model-class obstruction, not a no-go for nonstationary or general
+operator-valued forms. Next investigate whether local nonstationary
+matrix-valued Weil kernels can retain an exact self-adjoint spectral
+correspondence without collapsing to a scalar measurable quotient.

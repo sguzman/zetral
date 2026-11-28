@@ -2301,3 +2301,19 @@ imported, so this is a bounded audit of an existing equivalent criterion,
 not a new operator or RH proof. Full record: B3-118. Next resume the
 zero-independent non-congruence matrix-form investigation; see the final
 prioritized item in `research/BACKLOG.md`.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.132 (2026-11-28)
+
+Tested a two-prime Gram channel form. A constant channel rotation and common
+translation reduce it to two scalar translation filters. Its positive
+spectral matrix has rank one only on `t log(3/2) in 2 pi Z`, so Conrey's
+`Omega(T log T)` simple-zero density rules out matching multiplicity at every
+ordinate under RH; B3-64 already contains the stronger finite-symbol
+obstruction. Then generalized
+the positive phase correlation rank argument to any probability measure on
+R: its rank-one set is a closed subgroup, and is sparse unless the measure
+is a point mass (constant rank one). This extends B3-112 beyond atomic prime
+mixtures, but still excludes only stationary two-channel correlations. Full
+records: B3-119 and B3-120. Next investigate nonstationary local
+matrix-valued Weil kernels; plan and acceptance criteria are PWPB-03.133 in
+`research/BACKLOG.md`.
