@@ -1752,7 +1752,7 @@ bounded by explicit local displacement `D_a` and coefficient `l^1` error
 only qualitative convergence of these moduli, so the moving negative-shift
 scale remains unresolved. Details: `research/operators/B3-101-quantitative-kernel-error-moduli.md`.
 
-**PWPB-03.114 — Independent derivation of the prime-side screw transform:**
+**PWPB-03.114 COMPLETE — Independent derivation of the prime-side screw transform:**
 Starting from Suzuki's explicit arithmetic formula for `Psi(t)`, rederive
 `integral_0^infinity Psi(t)e^(izt)dt=-z^-2 xi'/xi(1/2-iz)` for
 `Im z>1/2`. Audit rational/pole, prime-power Dirichlet, and Hurwitz–Lerch/
@@ -1768,6 +1768,11 @@ Hadamard representation; attempt endpoint/sign counterchecks. Acceptance:
 complete exact derivation with domains of absolute convergence, or a precise
 flaw and its consequence. No numerical zeros, novelty claim, or inference
 from RH to a new proof.
+
+Result: B3-102 gives the termwise derivation on `Im z>1/2`, absolute
+interchange bounds for the prime and archimedean sums, exact recombination,
+and a separate Hadamard sign/convergence cross-check. Existing theorem
+verified; no new operator result.
 
 ## Selection rule
 

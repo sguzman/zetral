@@ -2078,3 +2078,16 @@ for shifted transverse collapse is `eta_a=o(J_(a,-L)(0,0)/m_a)`; no such rate
 or lower-bound obstruction is established. Details: B3-101. Next audit the
 prime-side screw transform from Suzuki's explicit arithmetic formula; see
 PWPB-03.114.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.114 (2026-11-28)
+
+Independently reconstructed Suzuki's prime-side screw transform on
+`Im z>1/2`. The prime-power interchange is absolutely summable with bound
+`y^-2 sum Lambda(n)n^(-(y+1/2))`; the integrated Hurwitz–Lerch series is
+absolutely summable with `O_y(k^-2)` terms. Exact recombination yields
+`integral Psi(t)e^(izt)dt=-z^-2 xi'/xi(1/2-iz)`, and the `g=-Psi` convention
+matches `-i Q_xi/z^2`. A separately derived Hadamard expansion checks the
+sign and convergence but is not used as arithmetic input. This is an audit of
+an existing theorem, not a new operator or RH result. Details: B3-102. The
+next investigation pivots to an RH-independent positive-kernel or
+canonical-system realization from the prime-side screw function.

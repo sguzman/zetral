@@ -2587,3 +2587,18 @@ but no aperture rates. Hence no conclusion on the `a/L` shifted residual
 scale follows. Details: `research/operators/B3-101-quantitative-kernel-error-moduli.md`.
 Next independently derive the prime-side screw transform in B3-41 from the
 explicit arithmetic formula, auditing convergence and normalization.
+
+### PWPB-03.114 — Independent derivation of the prime-side screw transform
+
+Starting from Suzuki's explicit arithmetic formula for `Psi(t)`, the
+termwise transform is correct on `Im z>1/2`. Prime interchange follows from
+`y^-2 sum Lambda(n)n^(-(y+1/2))<infinity`; the Hurwitz–Lerch series has
+summable absolute integrated terms `O_y(k^-2)`. Recombination gives exactly
+`-z^-2 xi'/xi(1/2-iz)`, and `g=-Psi` yields `-i Q_xi/z^2`. The Hadamard
+zero-side identity independently checks sign and convergence, but is not used
+in the arithmetic derivation. This verifies a known transform and adds no
+operator or RH result. Details:
+`research/operators/B3-102-prime-screw-transform-derivation.md`.
+Next investigate whether the prime-side screw function admits an RH-independent
+positive-kernel or canonical-system realization without importing zero
+locations.
