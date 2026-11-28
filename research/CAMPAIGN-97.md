@@ -2602,3 +2602,22 @@ operator or RH result. Details:
 Next investigate whether the prime-side screw function admits an RH-independent
 positive-kernel or canonical-system realization without importing zero
 locations.
+
+### PWPB-03.115 — Small-shift Cayley limit and alternate boundary spectrum
+
+The broad positive-kernel proposal is already covered by B4-01 as Lagarias's
+RH-equivalent Pick criterion, so it is not repeated. A sharper connection
+was derived from Suzuki's shifted inner family. Under RH,
+`M_omega=i omega(1+Theta_omega)/(1-Theta_omega)` is Herglotz and
+`M_omega -> -1/Q_xi` locally uniformly on `C+`, with compact-local error
+`O(omega^2)`. Swapping the endpoint boundary maps of B3-14 changes the
+prime-defined Weyl function `Q_xi` to exactly `-1/Q_xi`; its atoms lie at the
+simple interlacing zeros of `Q_xi` and have masses `1/Q_xi'(lambda)`. This
+is a conditional scalar Weyl-function bridge, not convergence of the
+underlying Hamiltonians. Full derivation and limits:
+`research/operators/B3-103-small-shift-clark-limit.md`.
+
+Next determine whether the Cayley/Weyl convergence can be lifted to
+canonical-system transfer matrices or Hamiltonians, at least on finite
+intervals, and specify exactly which local uniform integrability or
+normalization hypotheses are missing. Keep the RH premise explicit.

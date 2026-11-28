@@ -2091,3 +2091,21 @@ sign and convergence but is not used as arithmetic input. This is an audit of
 an existing theorem, not a new operator or RH result. Details: B3-102. The
 next investigation pivots to an RH-independent positive-kernel or
 canonical-system realization from the prime-side screw function.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.115 (2026-11-28)
+
+The broad RH-independent positivity proposal was found to duplicate B4-01:
+global Pick-kernel positivity of `Q_xi` is already Lagarias's RH-equivalent
+criterion. A sharper conditional bridge was derived instead. Under RH the
+shifted quotient `Theta_omega` is inner; its scaled Cayley function
+`M_omega=i omega(1+Theta_omega)/(1-Theta_omega)` is Herglotz and converges
+locally uniformly with `O_K(omega^2)` error to `-1/Q_xi`. Swapping the
+endpoint boundary maps for the prime-defined half-line system gives exactly
+this reciprocal Weyl function. Its positive atoms occur at the simple real
+zeros of `Q_xi`, one in each consecutive zero gap, with mass
+`1/Q_xi'(lambda)`. This identifies an alternate-boundary spectral model and
+connects it to Suzuki's shifted-inner family, but proves no convergence of
+Hamiltonians or transfer matrices. The family is only inner for every small
+shift under RH, so this does not give an RH-independent construction. Details:
+B3-103. Next test whether scalar Weyl convergence upgrades to finite-interval
+canonical-system convergence under verifiable hypotheses.

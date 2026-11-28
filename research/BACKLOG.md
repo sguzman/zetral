@@ -1774,6 +1774,46 @@ interchange bounds for the prime and archimedean sums, exact recombination,
 and a separate Hadamard sign/convergence cross-check. Existing theorem
 verified; no new operator result.
 
+**PWPB-03.115 COMPLETE — Small-shift Cayley/Weyl bridge:** Test whether
+Suzuki's `Theta_omega=xi(1/2-omega-iz)/xi(1/2+omega-iz)` family can approach
+the prime-defined Weyl function through its scaled Cayley transform.
+Hypothesis: under RH,
+`i omega(1+Theta_omega)/(1-Theta_omega) -> -1/Q_xi` locally uniformly,
+and `-1/Q_xi` is the Weyl function for the swapped endpoint maps. Prerequisites:
+Suzuki arXiv:1204.1827 Proposition 1.2 and Theorem 2.3; B3-13/14; standard
+Herglotz and boundary-triple theory. Information gain: connect the shifted
+de Branges family to the arithmetic-defined half-line operator and identify
+the alternate boundary spectrum. Design: Taylor-expand log xi uniformly on
+compact subsets of `C+`; check Cayley signs on a one-atom model; derive
+the reciprocal boundary map and atom residues; search prior art. Acceptance:
+exact locally uniform limit, spectral-measure description, and a clear
+statement of whether operator convergence follows. No RH proof or novelty
+claim.
+
+Result: B3-103 proves the compact-local `O(omega^2)` limit under RH and
+identifies `-1/Q_xi` as the reciprocal Weyl function, with simple interlacing
+atoms of mass `1/Q_xi'(lambda)`. This is not convergence of Hamiltonians.
+The broad positive-kernel proposal was retired as duplicate of B4-01.
+Next: test what extra hypotheses lift Weyl convergence to finite-interval
+transfer-matrix or Hamiltonian convergence; see PWPB-03.116.
+
+**PWPB-03.116 — Lift the small-shift Weyl limit to canonical systems:**
+Determine whether the RH-conditional compact-local limit in B3-103 implies
+convergence of the corresponding canonical-system transfer matrices or
+Hamiltonian measures on finite intervals. Hypothesis: Weyl convergence alone
+does not identify coefficient convergence without a fixed trace/gauge
+normalization and tightness of the Hamiltonian measures. Prerequisites:
+B3-103, Suzuki arXiv:1204.1827 §§4–5, de Branges inverse theory, and the
+prime-defined system in B3-13. Expected information gain: decide whether the
+shifted-inner route gives an actual operator limit or only a scalar Weyl
+limit. Design: reconstruct the available `omega`-dependent kernels and
+normalizations; test compactness of trace-normalized Hamiltonian measures;
+construct a general canonical-system counterexample if Weyl convergence
+alone is insufficient; distinguish gauge-equivalent limits. Acceptance:
+either a justified finite-interval convergence theorem for these exact
+families or a sharp obstruction and explicit missing estimates. Keep RH
+conditionality explicit; no numerical zeros, Lean claim, or novelty claim.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
