@@ -2816,3 +2816,18 @@ remaining a gauge/tensor construction and cannot encode variable
 multiplicity. Details: `research/operators/B3-115-prime-shift-cross-channel-form.md`.
 Next require channel dependence that is not a translated constant congruence,
 and test it directly for negative directions and closability.
+
+### PWPB-03.128 — Metric-change versus quotient-fiber criterion
+
+Derived a general spectral-theorem criterion for channel designs. A bounded
+strictly positive metric change, or any unitary/congruence transport of the
+generator, preserves spectral multiplicity. If the same generator is kept
+self-adjoint under the new metric, that metric must strongly commute with
+the generator and decompose fiberwise. Variable multiplicity without
+changing eigenvalues is possible only after quotienting by a reducing
+semidefinite spectral subbundle; its fiber rank is exactly the resulting
+multiplicity. This identifies the necessary arithmetic object but does not
+construct it. Details:
+`research/operators/B3-116-metric-quotient-multiplicity-criterion.md`.
+Next ask whether the prime-side local Weil form can construct such a
+reducing semidefinite field without encoding the zero set by hand.

@@ -2008,27 +2008,35 @@ matrix eigenvalues `1+lambda`, `1-lambda`. It is positive only for
 translation and rotation, while endpoints collapse to one scalar copy.
 See `research/operators/B3-115-prime-shift-cross-channel-form.md`.
 
-**PWPB-03.128 — Non-congruence cross-channel form (next):** Hypothesis: a
-useful arithmetic matrix operator requires cross terms that cannot be
-removed by translation and constant channel rotation, while preserving a
-positive closed form. Literature/prerequisites: Suzuki,
-arXiv:2611.33001v1, local Weil distribution and scalar form closure;
-B3-38, B3-61–66, B3-108–115; matrix-valued form and canonical-system theory.
-Expected information gain: produce an intrinsic channel interaction or
-derive a concrete negative direction showing the natural arithmetic coupling
-fails. Design: choose an explicitly position-dependent prime-power matrix
-coupling not equal to a smooth invertible gauge pullback; derive the
-sesquilinear form including the archimedean term; use a finite family of
-compactly supported test pairs to compute its exact Gram matrix and attempt
-to falsify positivity. Dependencies: specify the channel involution and
-domain/core first; its coefficients must be zero-independent. Acceptance: a
-positive closable non-congruence form with a self-adjoint realization and a
-proved spectral identity, or an exact negative vector/domain obstruction.
-Verification must independently check prime powers, conjugation, core
-density, and closure, and state whether zero correspondence is RH-conditional
-or proved. If no natural non-congruence form emerges from the scalar Weil
-distribution, pivot to a different operator framework and preserve the
-failure.
+**PWPB-03.128 COMPLETE — metric/quotient multiplicity criterion:** Any
+equivalent positive norm or unitary transport preserves spectral
+multiplicity. Keeping the same generator requires the metric to commute with
+its spectral projections. Variable multiplicity at fixed eigenvalues can
+only arise through a reducing semidefinite spectral subbundle, whose fiber
+ranks must be constructed arithmetically. See
+`research/operators/B3-116-metric-quotient-multiplicity-criterion.md`.
+
+**PWPB-03.129 — Prime-side construction of a reducing channel field (next):**
+Hypothesis: the arithmetic local Weil forms may canonically induce a
+positive operator-valued field (G(t)) commuting with the scalar spectral
+operator, with variable fiber rank, without using zero data. Literature and
+prerequisites: Suzuki, arXiv:2611.33001v1, local Weil forms and de Branges
+chain; B3-38, B3-61, B3-64, B3-108–116; direct-integral spectral theorem.
+Expected information gain: either identify the missing intrinsic arithmetic
+field or establish that the scalar form supplies only a trace measure and
+no rank data. Design: derive the commutant of the multiplicity-one scalar
+spectral operator; trace candidate channel maps from the prime-side local
+core through its RKHS embeddings; test whether any map induces a
+zero-independent reducing subbundle, rather than an arbitrary measurable
+projection chosen after spectral decomposition. Dependencies: specify a
+common arithmetic Hilbert completion and channel map first. Acceptance: an
+explicit prime-defined (G) with positivity, commutation, and a theorem
+identifying `rank G(gamma)` with the target eigenspace multiplicity, or a
+precise no-go for the source's scalar RKHS/feature-map category. Verification:
+prove domain and closure conditions, do not infer rank from scalar weights,
+and independently audit the decomposition theorem. If the only available
+fiber field is the trivial identity or a scalar projection, close that
+subcategory and move to a genuinely new matrix form whose generator changes.
 
 ## Selection rule
 

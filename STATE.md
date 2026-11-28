@@ -2266,3 +2266,15 @@ prime-power cross-channel term does not escape gauge/tensor rank obstruction.
 Details: B3-115. This is RH-conditional positivity and does not establish a
 new operator. Next investigate cross-channel terms not reducible to a
 translation and constant channel rotation.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.128 (2026-11-28)
+
+Derived the spectral-multiplicity criterion for form-based channel lifts.
+Equivalent positive metrics and unitary transports preserve multiplicity. If
+the same generator remains self-adjoint under a changed metric, that metric
+must commute with its spectral projections. A same-spectrum variable-rank
+quotient therefore requires a positive semidefinite reducing spectral field
+whose fiber rank is the target multiplicity. No prime-side construction of
+this field is known in Zetral; the scalar Weyl measure does not determine it.
+Details: B3-116. Next determine whether Suzuki's local prime-side forms can
+induce such a field without using zero locations or multiplicities.
