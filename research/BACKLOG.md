@@ -1814,6 +1814,83 @@ either a justified finite-interval convergence theorem for these exact
 families or a sharp obstruction and explicit missing estimates. Keep RH
 conditionality explicit; no numerical zeros, Lean claim, or novelty claim.
 
+**PWPB-03.116 COMPLETE:** Eichinger–Lukić–Simanek, Annals of Mathematics
+203 (2026), Theorem 3.1 gives the trace-normalized de Branges continuity
+equivalence between locally uniform Weyl convergence and convergence of
+Hamiltonian primitives, fundamental matrices, and kernels. Applied to
+B3-103, it proves finite-interval operator convergence for the canonical
+systems uniquely associated to `M_omega`, under RH. It does not identify
+those systems with Suzuki's explicit `Theta_omega` Fredholm systems and gives
+no quantitative modulus. Details: `research/operators/B3-104-debranges-continuity-small-shift.md`.
+
+**PWPB-03.117 — Quantitative local inverse-spectral stability:** Determine
+whether the `O_K(omega^2)` Weyl error in B3-103 can be converted into an
+explicit error for Hamiltonian primitives or transfer matrices on a finite
+interval. Hypothesis: compact-local control alone is insufficient; a local
+inverse theorem requires uniform high-imaginary-frequency estimates, and
+the existing Cayley expansion can be extended to rays only while
+`omega |z|` stays controlled and the shifted xi factors remain zero-free.
+Prerequisites: B3-103/104; Suzuki arXiv:1204.1827; a primary local inverse
+theorem for canonical systems (e.g. Langer–Pruckner–Woracek, *A local inverse
+spectral theorem for Hamiltonian systems*). Expected information gain:
+quantify whether the small-shift family approximates the arithmetic
+Hamiltonian at a usable rate or only in qualitative topology. Design: inspect
+the theorem's hypotheses and constants; derive uniform logarithmic-derivative
+bounds on `z=iy` or a sector; optimize the frequency range against the
+localization depth; test whether the hypotheses can be verified under RH.
+Acceptance: an explicit finite-interval bound with all dependencies, or a
+precise proof that available estimates do not reach the inverse-theorem
+threshold and the exact missing analytic estimate. Keep RH conditionality
+explicit; no numerical zeros, Lean claim, or novelty claim.
+
+**PWPB-03.117 COMPLETE (method obstruction):** For fixed `omega>0`,
+`M_omega(iy)->i omega` while `M_0(iy)->0`, so the two Weyl functions do not
+have exponentially decaying high-energy difference. The Langer–Woracek local
+inverse theorem therefore cannot be applied directly. This does not rule out
+other quantitative methods and does not affect B3-104's qualitative
+convergence. Details: `research/operators/B3-105-high-energy-rate-obstruction.md`.
+
+**PWPB-03.118 — Local Clark-atom asymptotics:** Under RH, for a fixed simple
+zero `lambda` of `Q_xi` (equivalently, a zero of `Theta_omega-1` converging to
+it), derive the location and mass expansions of the corresponding atom of
+`M_omega`. Hypothesis: analytic implicit-function expansion gives
+`lambda_omega=lambda+omega^2 Q_xi''(lambda)/(6 Q_xi'(lambda))+O(omega^4)`
+and atom mass `1/Q_xi'(lambda)+O(omega^2)`. Prerequisites: B3-103/104,
+`Q_xi`'s real-gap Herglotz representation, and Suzuki arXiv:1204.1827
+Proposition 1.2. Expected information gain: an explicit spectral-level
+approximation beyond qualitative weak convergence. Design: divide the local
+logarithmic difference of xi by `-2 omega` to form an even analytic family;
+apply the implicit function theorem at a simple zero; compute residues of
+`i omega(1+Theta)/(1-Theta)`; check signs on a one-atom model. Acceptance:
+correct pointwise expansions with uniformity stated only for finite sets
+unless derivative and spacing bounds justify more. No numerical zeros, Lean
+claim, or novelty claim.
+
+**PWPB-03.118 COMPLETE (pointwise spectral asymptotic):** Near each fixed
+simple zero `lambda` of `Q_xi`, the nearby `Theta_omega=1` solution has
+second-order displacement `omega^2 Q_xi''(lambda)/(6Q_xi'(lambda))` with
+`O_lambda(omega^4)` remainder, and its `M_omega` atom mass is
+`1/Q_xi'(lambda)+O_lambda(omega^2)`. Uniformity is proved only for fixed
+finite sets. Details: `research/operators/B3-106-local-clark-atom-expansion.md`.
+
+**PWPB-03.119 — Growing-window uniformity of Clark atom expansions:** Find
+conditions on `T=T(omega)->infinity` under which the location and mass
+expansions in B3-106 hold uniformly for zeros `|lambda|<=T`. Hypothesis:
+the implicit-function radius and remainders depend on the nearest xi zero,
+the lower bound for `Q_xi'(lambda)`, and local bounds for higher derivatives;
+pointwise compact convergence alone gives no growing-window range. Prerequisites:
+B3-106; RH-conditional paired product for `Q_xi`; unconditional
+Riemann–von Mangoldt zero counting and standard complex-analytic estimates.
+Expected information gain: quantify whether the alternate-boundary spectral
+approximation reaches an expanding part of the spectrum. Design: express
+implicit-function constants using zero-free disk radii and Cauchy bounds;
+derive conservative bounds from zero separation and the canonical product;
+attempt to falsify any proposed uniform range with close-zero abstract
+configurations compatible with current spacing information. Acceptance:
+an explicit admissible growth rate `T(omega)` with all hypotheses, or a
+precise obstruction showing why current zero-spacing/derivative inputs cannot
+support one. No numerical zeros, Lean claim, or novelty claim.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its

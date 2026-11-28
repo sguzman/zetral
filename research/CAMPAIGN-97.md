@@ -2621,3 +2621,61 @@ Next determine whether the Cayley/Weyl convergence can be lifted to
 canonical-system transfer matrices or Hamiltonians, at least on finite
 intervals, and specify exactly which local uniform integrability or
 normalization hypotheses are missing. Keep the RH premise explicit.
+
+### PWPB-03.116 — De Branges continuity for the small-shift family
+
+Eichinger–Lukić–Simanek (Annals of Mathematics 203 (2026), Theorem 3.1)
+proves that, for trace-normalized half-line canonical systems, locally uniform
+convergence of Herglotz Weyl functions is equivalent to convergence of
+Hamiltonian primitives, fundamental matrices, and canonical kernels. Applying
+this to B3-103 shows that the unique trace-normalized systems associated with
+`M_omega` converge on finite intervals to the one associated with
+`-1/Q_xi`. This is boundary-equivalent to the prime-defined system with
+swapped endpoint maps. It does not identify these Cayley systems with
+Suzuki's explicit `Theta_omega` Fredholm systems; no explicit convergence
+rate follows from the qualitative inverse theorem. The application remains
+RH-conditional. Details: `research/operators/B3-104-debranges-continuity-small-shift.md`.
+
+Next seek quantitative inverse-spectral stability on finite intervals. In
+particular, determine whether B3-103's `O_K(omega^2)` Weyl error can be
+strengthened on high-imaginary spectral rays enough to invoke a local inverse
+theorem and yield an explicit Hamiltonian-prefix error.
+
+### PWPB-03.117 — High-energy obstruction to local inverse stability
+
+The proposed direct use of Langer–Woracek's local inverse theorem fails for
+the Cayley family. For each fixed `omega>0`, `Theta_omega(iy)->0` as
+`y->infinity`, so `M_omega(iy)->i omega`; meanwhile
+`M_0(iy)=-1/Q_xi(iy)->0`. Hence `M_omega-M_0->i omega`, which cannot meet
+the theorem's exponentially decaying high-energy closeness hypothesis. This
+does not obstruct the qualitative trace-normalized convergence of B3-104,
+nor rule out another quantitative method. Full calculation and source limits:
+`research/operators/B3-105-high-energy-rate-obstruction.md`.
+
+Next derive pointwise small-shift asymptotics for the Clark atoms of
+`M_omega`: locations solving `Theta_omega=1` and their positive masses near
+each zero of `Q_xi`. Keep the statement local to finite collections of
+interlacing eigenvalues unless uniform spacing and derivative estimates are
+proved.
+
+### PWPB-03.118 — Local Clark-atom asymptotics
+
+Under RH, for each fixed simple real zero `lambda` of `Q_xi`, the equation
+`Theta_omega=1` has a unique nearby real solution and the corresponding
+`M_omega` atom satisfies
+
+    lambda_omega = lambda + omega^2 Q_xi''(lambda)/(6Q_xi'(lambda))
+                   + O_lambda(omega^4),
+    c_omega = 1/Q_xi'(lambda) + O_lambda(omega^2).
+
+The derivation uses the even analytic quotient
+`[log xi(s+omega)-log xi(s-omega)]/(2omega)`, the implicit-function theorem,
+and the residue at the Cayley pole. Uniformity is only asserted over any
+fixed finite set of gaps, not as the zero height grows. This is a local
+spectral asymptotic, not RH-independent and not a new operator construction.
+Details: `research/operators/B3-106-local-clark-atom-expansion.md`.
+
+Next determine what zero-spacing, derivative, and complex-neighborhood
+estimates would be needed to make these expansions uniform for growing
+spectral windows; attempt to derive any such bounds from the product and
+known zero-counting estimates without numerical zero input.

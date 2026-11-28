@@ -2109,3 +2109,42 @@ Hamiltonians or transfer matrices. The family is only inner for every small
 shift under RH, so this does not give an RH-independent construction. Details:
 B3-103. Next test whether scalar Weyl convergence upgrades to finite-interval
 canonical-system convergence under verifiable hypotheses.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.116 (2026-11-28)
+
+The small-shift Weyl limit does lift to operator data after the correct
+normalization. By Eichinger–Lukić–Simanek, Annals of Mathematics 203 (2026),
+Theorem 3.1, locally uniform convergence of Herglotz functions is equivalent
+to convergence of their unique trace-normalized canonical Hamiltonian
+primitives, fundamental matrices, and kernels. Thus the trace-normalized
+systems canonically associated with B3-103's `M_omega` converge on finite
+intervals to the system for `-1/Q_xi`, which is boundary-equivalent to the
+prime-defined system with swapped endpoint maps. This does not identify them
+with Suzuki's explicit `Theta_omega` Fredholm Hamiltonians, and no rate for
+Hamiltonian convergence follows from the qualitative theorem. RH is still
+needed for innerness at small shifts. Details: B3-104. Next seek a quantitative
+local inverse-spectral stability estimate using high-imaginary Weyl bounds.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.117 (2026-11-28)
+
+The direct local inverse-theorem route cannot use the available Cayley
+comparison. For each fixed `omega>0`, the real-axis xi asymptotic gives
+`Theta_omega(iy)->0` and `M_omega(iy)->i omega`, whereas
+`M_0(iy)=-1/Q_xi(iy)->0`. Their difference tends to `i omega`, so it fails
+the exponential high-imaginary-frequency closeness premise of the
+Langer–Woracek local inverse theorem at every fixed shift. This is only a
+limitation of that quantitative route; B3-104 still gives qualitative
+trace-normalized Hamiltonian and transfer-matrix convergence. Details:
+B3-105. Next derive local asymptotics of the individual shifted Clark atoms.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.118 (2026-11-28)
+
+Derived pointwise small-shift asymptotics for the Clark atoms of
+`M_omega=i omega(1+Theta_omega)/(1-Theta_omega)`. For each fixed simple
+zero `lambda` of `Q_xi`, the nearby pole satisfies
+`lambda_omega=lambda+omega^2 Q_xi''(lambda)/(6Q_xi'(lambda))+O_lambda(omega^4)`,
+and its positive mass is `1/Q_xi'(lambda)+O_lambda(omega^2)`. The sign was
+checked on `Q(z)=z`; local uniformity extends to fixed finite sets, but not
+to growing zero heights. Innerness and the positive-measure interpretation
+remain RH-conditional. Details: B3-106. Next identify the spacing and
+derivative estimates required for growing-window uniformity.
