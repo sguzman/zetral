@@ -2240,3 +2240,16 @@ found. The global screw/Weyl identity, Hamiltonian recovery, and cited
 canonical-system theorem remain imported; this is not a full source-proof
 audit. Details: B3-113. Next prioritize a zero-independent enlarged
 arithmetic channel core and its positivity/domain problem.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.126 (2026-11-28)
+
+Tested a nonconstant prime-dependent gauge on two local Weil channels.
+Pulling back the direct-sum scalar form through
+`M_p(f_1,f_2)=(f_1,e^(ix log p)f_2)` preserves positivity and closure under
+the source's local-form assumptions, but the resulting differentiation
+operator is unitarily equivalent to two scalar copies. Its eigenspaces have
+constant dimension two; the gauge cannot encode variable zero multiplicity.
+The conjugated boundary domain compensates the `-log p` differential shift.
+This rejects a specific non-translation-invariant construction, not general
+matrix Weil forms. Details: B3-114. Next require a non-congruence arithmetic
+coupling and prove positivity/closability and the zero correspondence anew.

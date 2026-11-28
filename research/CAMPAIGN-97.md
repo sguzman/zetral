@@ -2787,3 +2787,18 @@ Hamiltonian recovery theorem, and classical limit-point result remain
 imported. Details: `research/operators/B3-113-suzuki-global-weyl-limit-audit.md`.
 Next focus on a genuinely enlarged arithmetic channel core; the outstanding
 operator gap is multiplicity rather than this scalar Weyl-limit step.
+
+### PWPB-03.126 — Prime-dependent gauge-channel test
+
+Tested the nonconstant position-space prime phase
+`M_p(f_1,f_2)=(f_1,e^(ix log p)f_2)` and the pulled-back form
+`q_a(M_p f_1)+q_a(M_p f_2)`. Under the source's local positivity and
+closure, this form remains positive and closed, but `M_p` maps the core
+bijectively onto two scalar copies. Its differentiation extension is
+unitarily equivalent to the direct sum and has constant geometric
+multiplicity two. The phase only changes coordinates and the conjugated
+boundary domain compensates its differential shift. Thus this natural
+non-translation-invariant candidate does not give variable multiplicity.
+Details: `research/operators/B3-114-prime-gauge-channel-pullback.md`.
+Next test a non-congruence coupling; positivity and the zeta spectral
+identity must then be established independently.
