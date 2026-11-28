@@ -1586,21 +1586,31 @@ any zero right of the critical line; symmetry gives RH. The convergence
 hypothesis remains unproved. Details:
 `research/operators/B3-87-hurwitz-audit-suzuki-limit.md`.
 
-**PWPB-03.100 quantitative limit obstruction/route:** Audit Suzuki's
-parameter constraint `lambda(a)<lambda_a`, normalization `phi(a,z)`, and
-finite-aperture Fredholm equations. Seek a locally uniform convergence
-criterion or a rigorous failure mechanism without invoking RH. Prerequisites:
-Suzuki Corollary 1.6, B3-86/87, and existing B3-13/79 operator-domain notes.
-Information gain: turn the abstract conditional RH implication into a
-specific analytic convergence target, or expose a precise circularity or
-compactness barrier. Design: bound the resolvent/Fredholm equations on each
-fixed compact subset of the upper half-plane, track dependence on aperture
-and lambda, and test normalization for nonvanishing/normal-family bounds.
-Acceptance: a proved locally uniform convergence result under stated
-non-RH assumptions, or a rigorous obstruction to the proposed normalization
-mechanism; heuristic density comparisons are insufficient. Verification:
-independent operator-domain and complex-analysis audit, with all imported
-source theorems named. No numerical evidence or RH proof claim. Primary
+**PWPB-03.100 COMPLETE — normalization audit of Suzuki Corollary 1.6:**
+Under RH, the target is zero-free and holomorphic on the upper half-plane;
+Suzuki's finite `W` is zero-free there, and `lambda=0` is admissible. Since
+the analytic normalization is unrestricted, `F/W` has a holomorphic log and
+can force exact equality with the target at every aperture. Together with
+B3-87, the stated existence condition is equivalent to RH and is not an
+independent spectral approximation. Full argument:
+`research/operators/B3-88-normalization-tautology-suzuki-limit.md`.
+
+**PWPB-03.101 canonical boundary normalization and Fredholm stability:**
+Determine whether Suzuki's boundary-form definition of `W` forces a
+normalization at a base point (or through deficiency-vector norms) that is
+independent of the Xi target and disallows arbitrary analytic rescaling.
+Then test the associated first-kind Fredholm equations for a uniform
+resolvent or compact-local stability estimate as aperture grows. Prerequisites:
+B3-86–88 and Suzuki Sections 6–8. Information gain: distinguish a
+mathematically meaningful operator limit from a tautological target
+normalization, and locate the actual analytic barrier. Design: derive the
+normalization from boundary maps and deficiency-vector choices, identify
+which transformations are gauge-equivalent, and bound the inverse on the
+specific exponential right-hand sides (not the whole L2 space). Acceptance:
+a unique/canonical normalization with a rigorous convergence estimate, or
+a proof that the remaining first-kind equation is unstable on the required
+data. Verification: track parameter lambda and all constants; independent
+boundary-form and complex-analysis audit. No RH or novelty claim. Primary
 source: https://arxiv.org/html/2606.09096.
 
 ## Selection rule

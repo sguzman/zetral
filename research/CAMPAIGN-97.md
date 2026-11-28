@@ -2358,3 +2358,22 @@ verifies the implication only; the normalized limit remains conjectural and
 unproved. Exact argument: `research/operators/B3-87-hurwitz-audit-suzuki-limit.md`.
 Next investigate quantitative locally uniform convergence and parameter
 admissibility without assuming RH.
+
+### PWPB-03.100 — Unrestricted normalization makes Suzuki's limit equivalent to RH
+
+Under RH, the target quotient `F=xi(1/2-iz)/(xi(1/2-iz)+xi'(1/2-iz))` is
+holomorphic and zero-free on the upper half-plane: for the real-entire even
+`Xi(z)=xi(1/2-iz)`, the canonical-product logarithmic derivative has
+strictly negative imaginary part there, so `Xi'/Xi` cannot equal `i`, the
+condition for `Xi+iXi'=0`. RH also makes `lambda=0` admissible. Since each
+finite-aperture `W` is zero-free in the upper half-plane, `F/W` has an
+analytic logarithm on this simply connected domain. The unrestricted
+normalization `phi=log(F/W)` makes the claimed limit an exact identity for
+each aperture. Together with B3-87, the existence condition as written is
+equivalent to RH, not a separate convergence mechanism; the normalization
+can encode the target itself. This does not falsify the conditional
+statement, but shows that its normalization must be prescribed independently
+of the target to serve as a substantive operator approximation. Details and
+assumptions: `research/operators/B3-88-normalization-tautology-suzuki-limit.md`.
+Next identify a canonical normalization forced by the finite-aperture
+boundary forms and seek uniform Fredholm estimates for that restricted choice.

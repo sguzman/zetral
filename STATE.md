@@ -1933,3 +1933,15 @@ line, including multiple zeros; functional-equation symmetry then gives RH.
 This validates only the implication, not its hypothesized limit or RH.
 Details: B3-87. Next investigate quantitative compact-local convergence and
 parameter admissibility without assuming RH.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.100 (2026-11-28)
+
+Found that the analytic factor in Suzuki Corollary 1.6 is unrestricted.
+Under RH, the target Xi quotient is holomorphic and zero-free in the upper
+half-plane; the finite-aperture `W` is also zero-free there, and `lambda=0`
+is admissible. Therefore `F/W` has an analytic logarithm, which makes the
+normalized limit an exact identity at every aperture. Combined with B3-87,
+the stated existence condition is equivalent to RH, while giving no
+independent spectral approximation because the normalization can encode the
+target. Details: B3-88. Next require a normalization derived from the
+finite-aperture boundary data and investigate estimates for that choice.
