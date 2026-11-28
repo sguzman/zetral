@@ -1385,6 +1385,21 @@ check; do not assume ACG's finite-transform zero theorem transfers. Current
 result is qualitative and fixed-window. Record:
 `research/operators/B3-74-antiperiodic-odd-form-core.md`.
 
+**PWPB-03.87 cutoff-angle obstruction:** The exact periodic/antiperiodic
+cross-Gram matrix implies equal-rank edge cutoffs have projection gap bounded
+below by `sqrt(1/2-4/pi^2)` asymptotically. Hypothesis tested: the new finite
+spaces could inherit ACG's real-zero property by being a small perturbation
+of its spaces; this is false in operator norm. Prerequisites: B3-72/74 and
+the source periodic basis. Information gain: separates shared form-core
+convergence from finite-subspace structural properties. Design: derive the
+Cauchy cross-Gram matrix and edge limit, then test any proposed transfer
+criterion against this bound. Dependencies: CCM Theorem 1.1/Proposition 3.4
+and B3-74. Acceptance: prove a direct real-zero property for the alternate
+finite transforms or document that the perturbative transfer route fails.
+Verification: independent overlap derivation and dominated-convergence
+audit; no numerical evidence needed. No claim of eigenvalue disagreement.
+Record: `research/operators/B3-75-antiperiodic-periodic-cutoff-gap.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its

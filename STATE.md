@@ -1763,3 +1763,17 @@ gives no joint-window rate, Schur-block sign, certified computation, or
 transfer of ACG's finite-transform real-zero theorem. The source form-core
 and multiplier facts are imported, not independently audited. Details: B3-74.
 Next compare the new and source Galerkin matrices on common test vectors.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.87 (2026-11-28)
+
+Derived the exact cross-Gram matrix between periodic and antiperiodic odd
+Fourier bases. In equal-rank first-N cutoffs, the top antiperiodic vector has
+projection norm squared tending to `1/2+4/pi^2` onto the periodic cutoff.
+Therefore the projection gap has positive liminf at least
+`sqrt(1/2-4/pi^2)`. The form-core result remains valid for each basis, so
+both variational minima still converge to the same odd-sector bottom; the
+cutoffs simply are not close in operator norm. This prevents transferring
+ACG's special finite-cutoff zero theorem by a small-subspace perturbation
+argument, but does not show a spectral discrepancy or failure of the new
+scheme. Details: B3-75. Next compare form values on common test functions and
+look for a direct structural theorem for the alternate finite transforms.

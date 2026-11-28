@@ -2149,3 +2149,20 @@ dependencies: `research/operators/B3-74-antiperiodic-odd-form-core.md`.
 Next compare the alternate Galerkin matrices to the ACG truncations on common
 test vectors and investigate whether their edge block estimates are better
 conditioned.
+
+### PWPB-03.87 — The finite cutoffs are not close in projection norm
+
+Computed the exact cross-Gram matrix between ACG's periodic odd basis and the
+antiperiodic odd sine basis: `U_kj=8k/(pi(4k^2-(2j+1)^2))`. For equal-rank
+cutoffs of dimension `N`, the projection of the top antiperiodic vector onto
+the first `N` periodic modes has squared norm tending to
+`1/2+4/pi^2`; dominated convergence uses the edge limit
+`2/(pi|2r-1|)`. Hence the two finite projections stay separated in operator
+norm by at least `sqrt(1/2-4/pi^2)>0`. Both sequences are still form cores
+and converge variationally to the same odd-sector bottom. This blocks a
+simple small-projection-perturbation transfer of ACG's finite-cutoff theorem;
+it does not imply a spectral discrepancy or invalidate the alternative
+Galerkin scheme. Exact derivation and scope:
+`research/operators/B3-75-antiperiodic-periodic-cutoff-gap.md`. Next compare
+the form matrices on common test functions and seek a direct structural
+property for the alternate finite transforms.
