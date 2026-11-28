@@ -90,7 +90,8 @@ was retrieved at commit `9db814aa2693ce25870b1f9a05aeffc0a0df98cd`.
 Its equation (1) defines the boundary function from regularized zeta values on
 the critical line and the Gamma factor, without supplying zeros as input. It
 claims the exact measure formula (2), the atom-layer construction, and the
-moment comparison (3). B3-142 verifies only the conditional spectral
-consequences of (2); it does not yet independently verify the analytic
-factorization, measure identification, moment bound, Lean claims, or novelty.
-The next task is an independent derivation of (2) and a separate audit of (3).
+moment comparison (3). B3-142 hand-rederives the measure identity using
+standard Hardy factorization and the paired Xi product, and checks its
+conditional spectral consequences. The full growth hypotheses are not
+machine-checked or independently reviewed; the moment bound, Lean claims and
+novelty remain unaudited. Next is an independent audit of (3).

@@ -3159,18 +3159,26 @@ Source: https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/docs/ST
 Public issue grwtsk/math#124, in updates through 2026-11-23, describes a
 logarithmic boundary-Herglotz function and a self-adjoint multiplication
 operator. The exact `XiBoundaryResolventMeasure.md` source is now retrieved at
-its pinned commit. B3-142 independently checks the spectral consequences of
-its proposed measure formula: the measure definition itself uses only the
-regularized critical-line boundary function; conditional on the formula, the
-maximal real-coordinate multiplier is self-adjoint, RH is equivalent to a
-spectral gap and compact resolvent, one off-line zero forces full real-line
-support, and boundary-defined atom layers recover the integer multiplicities.
-Under RH, classical zero counting and the paired Hadamard product give the
-claimed inverse-Hilbert–Schmidt property and `det_2` identity, conditional on
-the source's multiplicity formula. This is a source-specific conditional
-operator model, not an RH proof. The manuscript's derivation of the Herglotz
-measure from its boundary integral, its affine/singular-inner exclusions, and
-its one-moment criterion have not been independently verified. Next derive the
-measure identity from the pinned boundary function and audit its moment error
-bound. Full scope and derivation: `research/operators/B3-142-boundary-herglotz-spectral-audit.md`;
-source pins and acceptance conditions: `research/operators/B3-141-boundary-herglotz-lead.md`.
+its pinned commit. B3-142 hand-rederives its measure formula from standard
+Hardy factorization and the paired Xi divisor product; the derivative sign,
+lower-pole doubling and Poisson normalization check. Full Hardy-space growth
+details and the derivation have not been machine checked or independently
+reviewed by another mathematician. The measure definition itself uses only
+the regularized critical-line boundary function. The real-coordinate
+multiplier is self-adjoint; RH is equivalent to a gap and compact resolvent;
+one off-line zero forces full real-line support; boundary-defined atom layers
+recover integer multiplicities; and under RH the inverse-Hilbert–Schmidt and
+`det_2` statements follow from classical zero counting and the paired
+Hadamard product. This is a source-specific candidate model, not an RH proof.
+Next independently audit the proposed one-moment inequality and error bound.
+Prior-art check: Suzuki (2023), Theorem 1.2, already identifies
+`Q_xi=i xi'/xi` as Nevanlinna exactly under RH and gives its conditional zeta
+string. The candidate `M` reduces to `Q_xi` under RH; only the proposed
+unconditional boundary correction is potentially distinct, with no novelty
+claim. Full scope and derivation: `research/operators/B3-142-boundary-herglotz-spectral-audit.md`;
+the positive-index moment error and general-measure falsification are in
+`research/operators/B3-143-boundary-moment-error-audit.md`. The same coarse
+coefficient bounds lower the stated `400` remainder constant to `321`; no
+moment equality has been established. Next audit the signed base-moment
+identity and claimed interval. Source pins and acceptance conditions:
+`research/operators/B3-141-boundary-herglotz-lead.md`.

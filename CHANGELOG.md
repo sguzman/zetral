@@ -2,16 +2,32 @@
 
 ## 2026-11-28 — PWPB-03.142 conditional boundary-Herglotz spectral audit
 
-Retrieved the exact pinned boundary-resolvent manuscript and independently
-checked the spectral consequences of its proposed Herglotz measure: the
-zero-independent measure definition yields a self-adjoint coordinate
-multiplier; conditional on the source measure identity, RH is equivalent to
-the gap and compact-resolvent alternatives, an off-line zero forces full
-support, atom layers recover integer multiplicities, and the conditional
-Hilbert–Schmidt inverse and paired `det_2` identity follow. The measure
-identification and one-moment criterion remain unaudited. No RH proof or
-completed operator correspondence is claimed. Details:
+Retrieved the exact pinned boundary-resolvent manuscript and hand-rederived
+its measure formula from standard Hardy factorization and the paired Xi
+product, checking derivative sign, lower-pole doubling and Poisson
+normalization. The maximal coordinate multiplier is self-adjoint; RH is
+equivalent to the gap and compact-resolvent alternatives; an off-line zero
+forces full support; atom layers recover multiplicities; and the conditional
+Hilbert–Schmidt inverse and paired `det_2` identity follow. Full Hardy growth
+details are not machine checked or independently reviewed. The one-moment
+criterion remains unaudited. No RH proof or novelty claim. Details:
 `research/operators/B3-142-boundary-herglotz-spectral-audit.md`.
+
+Prior-art comparison: Suzuki (2023), Theorem 1.2, already gives the RH
+equivalence for the Nevanlinna property of `Q_xi=i xi'/xi` and its conditional
+zeta-string realization. The proposed boundary function reduces to `Q_xi`
+under RH; only its proposed unconditional correction is potentially distinct.
+No novelty claim is made.
+
+The positive-index resolvent-moment error estimate was algebraically
+rederived, including the binomial coefficient bounds and its `400 W/T^2`
+remainder. The same coarse bounds give `<321 W/T^2`. Conditional on the
+source's boundary identities and the published Platt–Trudgian finite-height
+result, equality of any one positive resolvent moment with its Euler-side
+coefficient is equivalent to RH. A symmetric continuous-measure countermodel
+shows why this is special to the zeta-derived measure. No actual equality has
+been shown. Details:
+`research/operators/B3-143-boundary-moment-error-audit.md`.
 
 ## 2026-11-28 — PWPB-03.54 scale-explicit isolated tail
 

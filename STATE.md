@@ -2502,19 +2502,26 @@ logarithmic boundary function, with a continuous component if RH fails and
 discrete critical-line spectrum in a gap case. The issue itself says its
 source identification, arithmetic operator, determinant and RH remain open;
 and the primary notes are now retrieved at their pinned commits. B3-142
-independently checks the consequences of the proposed measure formula: the
-real-coordinate multiplication operator is self-adjoint; conditional on the
-measure identity, RH is equivalent to a gap and compact resolvent; one
-off-line zero forces full real-line support; boundary-defined atom layers
-recover the integer multiplicities; and the conditional inverse-Hilbert–Schmidt
-and `det_2` statements follow from the classical zero count and paired
-Hadamard product. The measure definition is zero-independent, but the
-manuscript's identification of that measure with the full divisor formula is
-not independently verified. No moment identity, RH proof, or completed
-Hilbert–Pólya construction is accepted. Next rederive the Herglotz measure
-from the pinned boundary function, checking singular-inner and affine terms,
-then audit the proposed one-moment inequality. Details:
+hand-rederives the boundary-measure formula from Hardy factorization and the
+paired Xi divisor product, using standard theorems; the derivative sign, lower
+pole doubling and Poisson normalization were checked. It also checks that the
+real-coordinate multiplication operator is self-adjoint, that RH is
+equivalent to a gap and compact resolvent, that one off-line zero forces full
+real-line support, and that boundary-defined atom layers recover integer
+multiplicities. The conditional inverse-Hilbert–Schmidt and `det_2` statements
+follow from classical zero counting and the paired Hadamard product. This is
+an unaided-by-Lean hand derivation, not independent human review; complete
+Hardy-space growth details remain unchecked. The boundary definition is
+zero-independent, but there is no RH proof. Next independently audit the
+one-moment inequality and its error constant. Suzuki's 2023 RH-conditional
+Nevanlinna/zeta-string construction is prior art; the proposed `M` reduces to
+its `Q_xi` under RH. No novelty claim attaches to the unconditional boundary
+correction. Details:
 `research/operators/B3-142-boundary-herglotz-spectral-audit.md`;
-source provenance and acceptance conditions:
+the coefficient audit is in
+`research/operators/B3-143-boundary-moment-error-audit.md`. It rederives the
+positive-index error bound and finds the same argument gives the slightly
+sharper constant `321` in place of `400`; no exact moment equality is known.
+Next audit the signed base-moment identity and interval. Source provenance and acceptance conditions:
 `research/operators/B3-141-boundary-herglotz-lead.md` and
 `research/BACKLOG.md`.

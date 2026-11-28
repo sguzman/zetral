@@ -74,10 +74,11 @@ analytic theorems and from any RH implication.
   exclude an RH proof and exact source/determinant identification.
 - **Prerequisites / design:** Exact pinned `XiBoundaryResolventMeasure`,
   `XiTimeAveragedSpectrum` and `XiContourTraceForm` notes are now available.
-  The conditional spectral consequences of the proposed measure formula are
-  audited in B3-142. Next derive the Herglotz measure from the boundary
-  integral, checking singular-inner and affine terms; then independently check
-  the stated moment at `s=3/2` and every tail/normalization error.
+  B3-142 derives the Herglotz measure using standard Hardy/Hadamard results
+  and checks its operator consequences. B3-143 independently checks the
+  positive-index moment expansion and error constant. Next audit the signed
+  base-moment integral identity, its `4/3` normalization and reported numeric
+  interval.
 - **Expected information gain:** A source-derived self-adjoint model and
   exact spectral/determinant map would be a concrete HP candidate; a
   zero-dependence or missing positivity step would identify the barrier.
@@ -89,11 +90,13 @@ analytic theorems and from any RH implication.
   supporting-declaration checks as verification of its manuscript claims.
 - **Source and status:** [issue #124](https://github.com/grwtsk/math/issues/124),
   updated through 2026-11-23. The exact boundary-resolvent note is pinned at
-  `9db814aa2693ce25870b1f9a05aeffc0a0df98cd`. B3-142 conditionally verifies
-  the spectral consequences of its stated measure identity; the identification
-  of that measure with the divisor, the one-moment criterion, and all
-  manuscript-only claims remain unverified. This campaign does not assume
-  novelty.
+  `9db814aa2693ce25870b1f9a05aeffc0a0df98cd`. B3-142 hand-derives the
+  boundary measure and its conditional spectral correspondence; B3-143
+  verifies the positive-index coefficient/error algebra and obtains a
+  `<321 W/T^2` bound by the same coarse estimates. Full analytic growth detail,
+  independent human/formal review, the base-moment interval and any actual
+  moment equality remain open. Suzuki 2023 and earlier logarithmic-integral RH
+  criteria are prior art; no novelty claim is made.
 - **PWPB-03.28 fixed-window cutoff:** CCM Proposition 3.4 gives qualitative
   convergence of the Fourier-truncated minimum to the full Weil-form bottom
   at each fixed `lambda`; compact resolvent yields subsequential minimizer
