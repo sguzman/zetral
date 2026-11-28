@@ -1286,19 +1286,22 @@ Campaign file: `research/CAMPAIGN-94.md`.
   A derived transform remains open but is deprioritized absent a source
   identity; see B3-69/70. **Next bounded question:** does `k_lambda` approach
   the actual lowest eigenvector of `A_lambda` strongly enough for the
-  Mellin/determinant bridge? **Hypothesis/prerequisites:** the required vector
-  error is controlled by a residual divided by a spectral gap; the imported
-  prolate-to-Hermite bound controls only the candidate, while the lower
-  Fuchs-ladder estimate is RH-strength. **Information gain:** a residual/gap
-  theorem would close the central candidate bridge; a precise obstruction
-  would explain why existing upper Rayleigh estimates cannot do so.
-  **Design/falsification:** derive an operator/form residual for the explicit
-  trial vector, seek a lower gap from existing arithmetic inequalities, and
-  test whether the required lower ladder already implies Weil positivity.
+  Mellin/determinant bridge? **Hypothesis/prerequisites:** under Weil
+  positivity, a unit trial vector with Rayleigh quotient `m_lambda` and a
+  spectral gap `g_lambda` above the ground line satisfies
+  `dist(v,ground)^2<=m_lambda/g_lambda`. The imported candidate bound controls
+  `m_lambda`; the unproved lower Fuchs-ladder estimate supplies `g_lambda` and
+  is RH-strength. **Information gain:** a lower gap would close the central
+  candidate bridge; a precise obstruction would explain why upper Rayleigh
+  estimates alone cannot do so. **Design/falsification:** derive a lower gap
+  from the finite Schur block or weaker arithmetic inequalities; test whether
+  the required lower ladder already implies Weil positivity, and retain the
+  positive two-dimensional small-Rayleigh countermodel as a falsification of
+  upper-bound-only reasoning.
   **Dependencies:** Campaign 97 PWPB-01–03, CCM's exact boundary
   normalization, and the Schur-block audit. **Acceptance:** prove
-  `r_lambda/(gap_lambda)=o(lambda^-b)` on each target strip with normalization
-  control, or exhibit a countermodel showing the current upper estimates
+  `m_lambda/g_lambda -> 0` with boundary-normalization control on each target
+  strip, or exhibit a countermodel showing the current upper estimates
   insufficient. **Verification:** second proof derivation, primary-source
   normalization audit, and independent review; formalize compact lemmas where
   practical. Continue the independent Suzuki operator correspondence audit.

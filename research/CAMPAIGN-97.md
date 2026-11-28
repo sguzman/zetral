@@ -2040,3 +2040,41 @@ This closes the direct match test, not the entire arithmetic route. Pivot back
 to the more substantive candidate-to-ground-state bridge; the PWPB-02 tail
 estimate has now received a second derivation, while residual/gap and
 normalization estimates remain the bottleneck.
+
+## XCVII PWPB-03.82 — Ground-state convergence reduces to positivity plus a gap (2026-11-28)
+
+Independently rederived the Rayleigh/gap mechanism in Andrews–Connes–La
+Gatta, Lemma 6.1. Let `A_lambda` be compact-resolvent self-adjoint with
+eigenvalues `epsilon_0 <= epsilon_1 <= ...`, let `v_lambda` be a unit trial
+vector with Rayleigh quotient `m_lambda`, and assume `A_lambda >= 0` and
+`epsilon_1 >= g_lambda > 0`. Decompose `v = c e_0 + omega`,
+`omega ⟂ e_0`. If `m_lambda/g_lambda<1`, then
+`epsilon_0<=m_lambda<g_lambda<=epsilon_1`, so the ground eigenvalue is
+simple; then
+\[
+ m_\lambda=\langle A_\lambda v,v\rangle
+ \geq \epsilon_0|c|^2+g_\lambda\|\omega\|^2
+ \geq g_\lambda\|\omega\|^2,
+ \qquad \|\omega\|^2\leq m_\lambda/g_\lambda.
+\]
+If `m_lambda/g_lambda -> 0`, the normalized trial vector converges to the
+ground eigenspace; when the ratio is below a fixed threshold, the lowest
+eigenvalue is simple and the phase can be chosen by positive overlap. With
+the ACG upper estimate `m_lambda <= C delta_4(lambda)(log lambda)^3`, the
+assumed full gap `g_lambda >= c delta_6(lambda)` yields
+`||omega||=O(lambda^-2(log lambda)^(3/2))`; the even-sector gap
+`g_lambda >= c delta_8(lambda)`, with a separate odd-component bound,
+yields `O(lambda^-4(log lambda)^(3/2))`. These match the source's
+conditional rates.
+
+Falsification of deriving convergence from the upper Rayleigh estimate
+alone: the positive matrices `A_delta=diag(0,2 delta)` and unit vectors
+`v_delta=(1/sqrt(2),1/sqrt(2))` have Rayleigh quotient `delta -> 0` but
+constant distance `1/sqrt(2)` from the ground line. This abstract model is
+not the Weil operator; it shows why a gap is essential to this argument.
+The ACG lower Fuchs-ladder half supplies the gap but remains a hypothesis
+stronger than Weil positivity. Formal RH gives positivity at theorem level,
+not this stronger gap. Thus no operator residual estimate is needed once
+positivity and a quantitative gap are known; proving the gap is the
+bottleneck. The spectral-gap lemma is standard and no novelty is claimed.
+Exact source: [ACG arXiv:2611.13129v1, Lemma 6.1 and Hypothesis 3.4](https://arxiv.org/html/2611.13129).

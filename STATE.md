@@ -1688,3 +1688,20 @@ confirmed Suzuki v1 (Nov. 25) is already recorded and supplied no new direct
 bridge. Pivot to the candidate-to-ground-state bridge: the tail/Mellin estimate
 has been rederived, but the actual ground-state residual, gap, simplicity,
 and boundary normalization remain unproved. Details: B3-70 and Campaign 97.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.82 (2026-11-28)
+
+Re-derived the source's ground-state projection estimate: if `QW_lambda>=0`,
+the unit candidate has Rayleigh quotient `m_lambda`, and every eigenvalue
+above the ground line is at least `g_lambda`, then squared distance to that
+line is at most `m_lambda/g_lambda`. The ACG upper estimate with the assumed
+Fuchs full gap gives `O(lambda^-2(log lambda)^(3/2))` vector error; the even
+gap plus odd-component control gives `O(lambda^-4(log lambda)^(3/2))`, in
+agreement with its conditional lemma. A positive two-dimensional
+countermodel shows that a small Rayleigh quotient alone does not imply
+ground-state convergence. Formal RH supplies Weil positivity, but not the
+stronger unproved Fuchs lower-gap hypothesis. Therefore the residual estimate
+is optional under a gap; the gap is the bottleneck. This is a standard
+spectral-gap argument, not a novelty claim. Primary source: ACG
+arXiv:2611.13129v1, Lemma 6.1 / Hypothesis 3.4. Next target the lower
+Schur-block estimate without reusing RH-equivalent hypotheses.
