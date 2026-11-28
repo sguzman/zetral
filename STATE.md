@@ -2478,5 +2478,17 @@ Any candidate must specify its Hilbert space, domain, self-adjointness,
 resolvent class, and theorem mapping spectrum and multiplicity to zero data.
 Use the updated reconstruction status as evidence about the classical
 exposition boundary, not as evidence against the formal theorem. No spectral
-correspondence is currently known from these data. See `research/BACKLOG.md`
-and `research/CAMPAIGN-97.md`.
+correspondence is currently known from these data. B3-140 further shows that
+the natural twisted/untwisted relative compression is exactly scalar on each
+finite lift subspace, so it carries no nontrivial internal spectral
+resolution. Even an abstract orthogonal direct sum needs its scalar blocks to
+escape to infinity for compact resolvent (or to zero for a compact
+resolvent-like operator); the source supplies neither asymptotic nor an
+assignment to zero ordinates. Also, after finite-group averaging the
+Poincare-map orbit `P_g=rho(g)P_1` has identical source Gram operators for
+every `g`, so that finite label adds no singular spectrum. Next test whether
+the theta-lift chain or a trace pairing adds an independent spectral parameter;
+absent that, record the common-space limit-data gap and prioritize the separate
+prime-defined operator. See
+`research/operators/B3-140-theta-lift-relative-compression.md`,
+`research/BACKLOG.md` and `research/CAMPAIGN-97.md`.

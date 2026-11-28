@@ -44,6 +44,20 @@ analytic theorems and from any RH implication.
   available from the external checked Lean theorem. Independent audit of the
   full construction, boundary realization and multiplicity match remains
   open; this is not a Zetral novelty claim.
+- **B3-140 relative-compression test:** the exact twisted/untwisted compressed
+  forms are scalar multiples, so after normalization the relative operator is
+  `rho_vartheta I` on the entire finite lift space. Its determinant is nonzero
+  on admissible twists and has no complex spectral parameter. This rules out
+  the natural relative-compression encoding, not other lifts or limits. An
+  abstract direct sum of scalar blocks has compact resolvent only if their
+  values escape to infinity; a compact resolvent-like block sum needs them to
+  tend to zero with exact zero ordinates and multiplicities. The source gives
+  no such sequence or assignment. The finite-group Poincare orbit `P_g=rho(g)P_1`
+  also yields the same source Gram operator for each `g` after invariantizing
+  the target metric. Next test theta-chain compositions/adjoints for a new
+  spectral parameter and common-space action; if absent, spell out the
+  limit-data gap and prioritize the prime-defined operator. Details:
+  `research/operators/B3-140-theta-lift-relative-compression.md`.
 - **PWPB-03.28 fixed-window cutoff:** CCM Proposition 3.4 gives qualitative
   convergence of the Fourier-truncated minimum to the full Weil-form bottom
   at each fixed `lambda`; compact resolvent yields subsequential minimizer

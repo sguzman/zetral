@@ -549,6 +549,25 @@ and theta-lift definitions at source level, identify which data could form a
 canonical Hilbert space/operator, and compare that object with PWPB and the
 existing Suzuki/Weil constructions.
 
+**PWPB-03.4 follow-up (B3-140): exact relative-compression test.** For the
+source's common lift-domain, the twisted comparison compression satisfies
+`C_vartheta = rho_vartheta C_0` with `C_0` positive definite. Thus its
+relative operator is exactly `rho_vartheta I`: one eigenvalue of full
+multiplicity, not the distinct zero ordinates. The twist determinant is
+nonzero on admissible twists and the displayed Hecke values have no complex
+spectral parameter. This rejects the natural relative-compression and direct
+determinant candidates, without ruling out a different transfer or a
+renormalized common-space limit. An abstract block sum of these scalars has
+compact resolvent only when the block values escape to infinity (or tends to
+zero when treated as a compact resolvent candidate); neither has a source-given
+assignment to zero ordinates. After invariantizing the finite-group target
+metric, the Poincare orbit `P_g=rho(g)P_1` also gives identical source Gram
+operators for every translate. Exact derivation and scope: B3-140. Next
+inspect the pinned lift-chain modules for any additive parameter or trace
+pairing not present in the inspected comparison construction; otherwise close
+this natural-composition subroute and return priority to the prime-defined
+Suzuki operator.
+
 ### PWPB-03.5 — Exact scope of the proof's comparison operator
 
 At the pinned compact-source revision
