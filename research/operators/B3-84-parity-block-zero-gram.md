@@ -39,6 +39,13 @@ denominator is positive and the trace comparison is termwise strict:
       = (8/L) sum_gamma w_gamma sum_j
            (gamma^2-omega_j^2)/d_j(gamma)^2 > 0.
 
+Strictness uses existence of a positive weight. This follows from Conrey's
+unconditional positive proportion of simple critical-line zeros: if all but
+finitely many ordinates had `w_gamma=0`, those distinct simple ordinates
+would lie on one fixed arithmetic progression, which has only `O(T)` points
+up to height `T`, contradicting their `Omega(T log T)` count. See the
+corrected existence argument in B3-83.
+
 The difference of the blocks agrees with the B3-82 coupling formula:
 
     (T_odd-T_even)_jk

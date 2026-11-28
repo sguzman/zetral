@@ -1521,6 +1521,7 @@ Verification: independently audit the zero pairing, denominator signs, and
 **PWPB-03.95 strict indefiniteness of H:** Under RH and
 `L>(2N-1)pi/gamma1`, the coupling matrix has positive coordinate directions
 and negative difference directions term by term in its zero-kernel sum.
+Conrey's positive proportion of simple critical-line zeros with
 Riemann–von Mangoldt ensures a positive weight occurs. Thus neither parity
 block dominates the other as a quadratic form in this low-frequency range.
 Hypothesis to test: a minimizer-specific comparison can still order their
@@ -1551,6 +1552,38 @@ ground sectors. Verification: independently rederive transform constants,
 check removable poles and convergence, and audit any matrix inequality.
 Conditional on RH; no numerical evidence or novelty claim. Artifact:
 `research/operators/B3-84-parity-block-zero-gram.md`.
+
+**PWPB-03.97 principal-minor comparison:** Under RH and with all selected
+frequencies below the first zero, Cauchy–Binet yields strict dominance of
+each corresponding odd-block principal minor over the even-block minor.
+Thus all elementary symmetric eigenvalue coefficients are larger, but an
+exact 2x2 positive-definite example proves this alone need not order the
+least eigenvalue. Prerequisites: B3-84 Gram representation and a valid
+positive-weight existence argument. Information gain: strengthens trace
+comparison while falsifying a direct coefficient-to-ground-state inference.
+Design: seek a variational inequality exploiting Cauchy structure; test
+candidate claims against exact matrices. Acceptance: applicable least-
+eigenvalue ordering/counterexample, or a rigorously delimited obstruction.
+Verification: audit Cauchy–Binet, infinite-row convergence, nonzero Cauchy
+minors and exact matrix eigenvalues. No numerical zeta data or novelty
+claim. Artifact: `research/operators/B3-85-principal-minor-parity-dominance.md`.
+
+**PWPB-03.98 audit of the numerical Suzuki operator realization:** A recent
+paper reports P1 finite-element/Richardson computations for Suzuki's
+Archimedean Weil-form operator and says zeta zeros occur in the explicit-
+formula error term, not as eigenvalues. Audit which results are numerical,
+which inherit source theorems, and whether the reported discretization has
+certified error bounds useful for the arithmetic correspondence. Prerequisite:
+read arXiv:2607.24830 and Suzuki arXiv:2606.09096. Information gain: determine
+whether this numerical direction can strengthen the existing operator
+construction or should remain separate from the Hilbert–Pólya spectral
+target. Design: check the operator/domain definition, Rayleigh–Ritz direction,
+mesh convergence, extrapolation error, and role of prime terms; attempt to
+falsify any claim of certified spectral approximation. Acceptance: a scoped
+source audit with exact theorem/evidence distinctions and a clear next
+research action. Verification: primary-source equations and no reproductions
+of unsupported numerical claims. No claim that RH remains open/closed based
+on this paper. Source: https://arxiv.org/abs/2607.24830.
 
 ## Selection rule
 

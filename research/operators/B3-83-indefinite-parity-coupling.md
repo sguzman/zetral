@@ -32,12 +32,13 @@ For any distinct indices `j,k`, the difference vector satisfies termwise
       = K_gamma(j,j)+K_gamma(k,k)-2K_gamma(j,k)
       = -(omega_j-omega_k)^2/(d_j*d_k) < 0.
 
-Therefore `(e_j-e_k)^T H(e_j-e_k)<0` as long as some `w_gamma>0`. Such a
-zero must exist: if `w_gamma=0` for every ordinate, all positive zero
-ordinates would lie in the arithmetic progression
-`gamma=(2m+1)pi/L`, which has `O(T)` members up to height `T`, contradicting
-the Riemann–von Mangoldt count `N(T)~(T/(2pi))log(T/(2pi))`. This proves both
-signs.
+Therefore `(e_j-e_k)^T H(e_j-e_k)<0` as long as some `w_gamma>0`. In fact
+infinitely many such ordinates exist. If only finitely many had positive
+weight, all but finitely many simple positive zero ordinates would satisfy
+`gamma=(2m+1)pi/L`. That fixed lattice has only `O(T)` points up to height
+`T`, contradicting Conrey's unconditional positive proportion of simple
+critical-line zeros, which together with Riemann–von Mangoldt gives
+`Omega(T log T)` distinct positive ordinates. Thus both strict signs follow.
 
 ## Consequence and scope
 
@@ -50,10 +51,16 @@ does not determine which block has the smaller minimum and does not obstruct
 the rank-one theorem itself. The conclusion is conditional on RH and only
 covers `L>(2N-1)pi/gamma_1`.
 
-The argument uses the RH modewise explicit-formula decomposition in B3-82
-and the classical Riemann–von Mangoldt zero count. It supplies no numerical
-matrix values, no RH proof, and no claim about windows outside the stated
-range. No novelty claim is made.
+The argument uses the RH modewise explicit-formula decomposition in B3-82,
+Riemann–von Mangoldt, and Conrey's unconditional positive proportion of
+simple critical-line zeros. The last input is needed because the Riemann–von
+Mangoldt count includes multiplicity. It supplies no numerical matrix
+values, no RH proof, and no claim about windows outside the stated range. No
+novelty claim is made.
+
+Primary source for the simple-zero input: [Conrey, *More than two fifths of
+the zeros of the Riemann zeta function are on the critical line*, J. reine
+angew. Math. 399 (1989)](https://www.maths.dur.ac.uk/users/herbert.gangl/morethan2_5.PDF).
 
 Next seek a minimizing-vector comparison or a zero-side variational estimate
 that decides the parity of the true lowest block despite the indefinite

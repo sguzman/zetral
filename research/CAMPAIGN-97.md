@@ -2283,12 +2283,16 @@ Next analyze the summed kernel or seek source-specific block estimates.
 For `N>=2` and `L>(2N-1)pi/gamma_1`, all selected frequencies lie below the
 first zero. The zero-kernel representation then has positive diagonal
 quadratic values, while every mode-difference vector `e_j-e_k` has strictly
-negative value term by term. Riemann–von Mangoldt guarantees some positive
-weight `1+cos(gamma L)`, so `H` is strictly indefinite. Therefore neither
+negative value term by term. Conrey's unconditional positive proportion of
+simple critical-line zeros, together with Riemann–von Mangoldt, guarantees
+infinitely many positive weights `1+cos(gamma L)`, so `H` is strictly
+indefinite. The original lattice-counting justification using only
+Riemann–von Mangoldt did not account for multiplicities; B3-83 now uses the
+simple-zero input. Therefore neither
 parity block dominates the other in Loewner order in this RH-conditional
 regime. This does not decide their lowest eigenvalues, but it rules out a
 whole-space quadratic-form domination proof of the needed parity ordering.
-Exact argument: `research/operators/B3-83-indefinite-parity-coupling.md`.
+Corrected argument: `research/operators/B3-83-indefinite-parity-coupling.md`.
 Next seek a minimizing-vector or eigenvalue-specific comparison.
 
 ### PWPB-03.96 — Both parity blocks are zero-sampling Gram matrices under RH
@@ -2304,3 +2308,21 @@ normalization of the previous zero-side calculation. No numerical data were
 used. Details: `research/operators/B3-84-parity-block-zero-gram.md`. Next
 investigate total positivity/interlacing for the Cauchy sampling map and its
 least singular value.
+
+### PWPB-03.97 — Principal-minor dominance and a ground-eigenvalue counterexample
+
+Cauchy–Binet strengthens the RH-conditional comparison: when all selected
+frequencies lie below the first zero, every corresponding principal minor of
+the odd Gram block strictly exceeds that of the even block. The same holds
+for each elementary symmetric eigenvalue coefficient, and both blocks are
+positive definite. This still does not order the least eigenvalues: an exact
+2-by-2 positive-definite counterexample satisfies all corresponding
+principal-minor inequalities but reverses the least-eigenvalue inequality.
+The counterexample is matrix-theoretic, not a zeta-block counterexample.
+During the independent audit, the earlier positive-weight argument was
+corrected: Riemann–von Mangoldt counts multiplicity, so the O(T)-lattice
+contradiction needs Conrey's positive proportion of simple critical-line
+zeros. The corrected proof is in B3-83; full derivation and exact falsifier:
+`research/operators/B3-85-principal-minor-parity-dominance.md`. Next seek a
+least-eigenvalue result using specific Cauchy structure, or rigorously
+falsify candidate inequalities.

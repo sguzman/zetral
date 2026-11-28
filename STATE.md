@@ -1868,10 +1868,13 @@ analyze the full summed kernel or derive source-specific block bounds.
 Under RH and `L>(2N-1)pi/gamma1`, proved the parity-coupling matrix `H` is
 strictly indefinite: coordinate vectors give positive quadratic values and
 mode-difference vectors give negative values term by term in the zero sum;
-Riemann–von Mangoldt ensures a positive weight. Consequently neither parity
-block dominates the other in Loewner order in this regime. This rules out a
-whole-space quadratic-form domination argument but does not decide the lowest
-eigenvalue ordering. Details: B3-83. Next seek a minimizing-vector comparison.
+Conrey's positive proportion of simple critical-line zeros plus
+Riemann–von Mangoldt ensures infinitely many positive weights. Consequently
+neither parity block dominates the other in Loewner order in this regime.
+This rules out a whole-space quadratic-form domination argument but does not
+decide the lowest eigenvalue ordering. Independent audit corrected the
+original multiplicity-counting gap in the lattice argument. Details: B3-83.
+Next seek a minimizing-vector comparison.
 
 ## Latest continuation checkpoint — XCVII / PWPB-03.96 (2026-11-28)
 
@@ -1882,3 +1885,28 @@ difference means this does not settle the lowest eigenvalues. Details:
 B3-84. Next test total positivity/interlacing for the weighted Cauchy
 sampling maps, using exact small-matrix counterexamples as a falsification
 step.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.97 (2026-11-28)
+
+Cauchy–Binet gives strict dominance of every corresponding principal minor
+of the odd Gram block over the even block when all selected frequencies lie
+below the first zero. This also orders all elementary symmetric eigenvalue
+coefficients and proves positive definiteness. It does not imply least-
+eigenvalue ordering; an exact 2x2 positive-definite counterexample shows
+that inference fails in general. Independent audit also corrected the B3-83
+positive-weight argument: Riemann–von Mangoldt alone counts multiplicity;
+Conrey's positive proportion of simple critical-line zeros supplies the
+needed distinct-ordinate growth. Details: B3-85 and corrected B3-83.
+Next investigate variational inequalities using the specific Cauchy structure.
+
+## Literature refresh — 2026-11-28
+
+Screened Kim et al., *A Numerical Realization of Suzuki's Weil-Quadratic-
+Form Operator* (arXiv:2607.24830). The paper reports P1 finite-element and
+Richardson numerical work on the Archimedean operator, and explicitly says
+the nontrivial zeros enter its explicit-formula error term rather than as
+operator eigenvalues; it does not claim an RH proof. This is relevant to
+operator positivity numerics but does not close the zeta spectral
+correspondence. Source: https://arxiv.org/abs/2607.24830. Next backlog item
+is a bounded audit of what the discretized operator actually certifies and
+whether its error analysis can support a rigorous prime-side extension.
