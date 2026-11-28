@@ -2078,3 +2078,20 @@ not this stronger gap. Thus no operator residual estimate is needed once
 positivity and a quantitative gap are known; proving the gap is the
 bottleneck. The spectral-gap lemma is standard and no novelty is claimed.
 Exact source: [ACG arXiv:2611.13129v1, Lemma 6.1 and Hypothesis 3.4](https://arxiv.org/html/2611.13129).
+
+### PWPB-03.83 — Pole estimates must include the transition coupling
+
+ACG §8.6 leaves the final transition-and-pole Schur block as the positivity
+bottleneck. Reflection splits this block into even and odd sectors, each with
+transition modes and one pole direction, but does not remove coupling within
+each sector. In a parity sector, write the block as `[[C,b],[b*,a]]`. If
+`C>0`, positivity is equivalent to `a-b*C^{-1}b>=0`; for a lower bound
+`-eta`, apply this to the shifted block with `C+eta I` and `a+eta`. Thus a
+positive pole Rayleigh quotient alone is insufficient; the effective pole
+quantity must include the transition coupling. A positive 2x2 countermodel
+with unit diagonal and off-diagonal `1+epsilon` has least eigenvalue
+`-epsilon`, falsifying a diagonal-only criterion. This is not a Weil-form
+counterexample and does not establish the source's missing bound. Exact
+derivation and qualifications: `research/operators/B3-71-transition-pole-schur-criterion.md`.
+Next obtain source-normalized transition/pole matrices and investigate a
+rigorous bound for the mixed Schur term with Gram and truncation errors.
