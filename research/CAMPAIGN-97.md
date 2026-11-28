@@ -2831,3 +2831,17 @@ construct it. Details:
 `research/operators/B3-116-metric-quotient-multiplicity-criterion.md`.
 Next ask whether the prime-side local Weil form can construct such a
 reducing semidefinite field without encoding the zero set by hand.
+
+### PWPB-03.129 — Scalar spectral commutant audit
+
+The scalar prime-defined spectral representation is multiplicity one even
+when its atom at a zero has mass `m_gamma`. Its bounded commutant consists
+of scalar multiplication fields; a positive quotient can retain or delete
+each one-dimensional atom but cannot make a higher-dimensional fiber. On
+`r` copies, a matrix-valued reducing field could have variable rank, but the
+scalar trace measure does not determine that field (B3-61). Therefore any
+same-spectrum geometric multiplicity lift must add arithmetic channels
+before scalar spectral decomposition, or insert a zero-dependent projection.
+Details: `research/operators/B3-117-commutant-of-scalar-weil-spectrum.md`.
+Next test a specified non-congruence positive matrix form on the arithmetic
+test core; do not revisit scalar commuting post-processing.

@@ -2016,27 +2016,33 @@ only arise through a reducing semidefinite spectral subbundle, whose fiber
 ranks must be constructed arithmetically. See
 `research/operators/B3-116-metric-quotient-multiplicity-criterion.md`.
 
-**PWPB-03.129 — Prime-side construction of a reducing channel field (next):**
-Hypothesis: the arithmetic local Weil forms may canonically induce a
-positive operator-valued field (G(t)) commuting with the scalar spectral
-operator, with variable fiber rank, without using zero data. Literature and
-prerequisites: Suzuki, arXiv:2611.33001v1, local Weil forms and de Branges
-chain; B3-38, B3-61, B3-64, B3-108–116; direct-integral spectral theorem.
-Expected information gain: either identify the missing intrinsic arithmetic
-field or establish that the scalar form supplies only a trace measure and
-no rank data. Design: derive the commutant of the multiplicity-one scalar
-spectral operator; trace candidate channel maps from the prime-side local
-core through its RKHS embeddings; test whether any map induces a
-zero-independent reducing subbundle, rather than an arbitrary measurable
-projection chosen after spectral decomposition. Dependencies: specify a
-common arithmetic Hilbert completion and channel map first. Acceptance: an
-explicit prime-defined (G) with positivity, commutation, and a theorem
-identifying `rank G(gamma)` with the target eigenspace multiplicity, or a
-precise no-go for the source's scalar RKHS/feature-map category. Verification:
-prove domain and closure conditions, do not infer rank from scalar weights,
-and independently audit the decomposition theorem. If the only available
-fiber field is the trivial identity or a scalar projection, close that
-subcategory and move to a genuinely new matrix form whose generator changes.
+**PWPB-03.129 COMPLETE — scalar commutant route closed:** In the scalar
+multiplicity-one spectral representation, bounded commuting positive
+operators are multiplication by scalar functions, and quotient fibers have
+dimension at most one. Finite-copy matrix fields can vary rank, but their
+rank is extra data not determined by the scalar trace measure. See
+`research/operators/B3-117-commutant-of-scalar-weil-spectrum.md`.
+
+**PWPB-03.130 — Non-congruence positive matrix form (next):** Hypothesis: a
+zero-independent matrix form not obtained by scalar compression, channel
+gauge, or a commuting metric quotient may produce a new generator with the
+zeta zeros as spectrum. Literature/prerequisites: Suzuki's arithmetic local
+Weil form and explicit formula, arXiv:2611.33001v1; B3-13, B3-38,
+B3-61–66, B3-108–117; positivity and closed-form representation theory.
+Expected information gain: either define the first genuinely new
+matrix-valued arithmetic core, or obtain a scoped obstruction showing the
+scalar Weil distribution alone supplies no such canonical coupling. Design:
+propose an explicit channel involution and off-diagonal prime-power term
+that is not a bounded gauge, translation, fixed analytic symbol, or scalar
+compression; derive the full Hermitian form and test finite exact core
+vectors for negativity; if positive, prove closability and define the
+self-adjoint generator and domain. Dependencies: all coefficients and
+channels must be fixed without zero data. Acceptance: a prime-defined
+positive closable form and a proved spectral correspondence, or an exact
+negative vector/domain obstruction for the fully stated candidate.
+Verification: check the full prime-power and archimedean terms, core density,
+closure, and operator theorem independently; distinguish conditional RH
+consequences from an RH proof. Do not claim novelty without prior-art review.
 
 ## Selection rule
 

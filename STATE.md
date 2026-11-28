@@ -2278,3 +2278,15 @@ whose fiber rank is the target multiplicity. No prime-side construction of
 this field is known in Zetral; the scalar Weyl measure does not determine it.
 Details: B3-116. Next determine whether Suzuki's local prime-side forms can
 induce such a field without using zero locations or multiplicities.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.129 (2026-11-28)
+
+Classified the bounded commutant of the scalar Weil spectral representation.
+Each distinct zero is a one-dimensional fiber even though its measure mass
+is `m_gamma`; a positive commuting quotient can only retain or delete that
+one dimension. On finitely many copies, variable-rank fields are possible,
+but the scalar measure does not determine the field, as B3-61 illustrates.
+Thus scalar commuting post-processing cannot supply geometric multiplicity;
+an arithmetic channel space must be added before spectral decomposition, or
+the generator and its spectral proof must change. Details: B3-117. Next test
+a concrete non-congruence positive matrix form on the arithmetic core.
