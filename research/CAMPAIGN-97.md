@@ -2535,3 +2535,22 @@ Details: `research/operators/B3-98-shifted-determinant-criterion.md`.
 Next audit the finite-interval inverse-compression spectral correspondence
 for multiplicity loss and possible arithmetic augmentation; see
 PWPB-03.110 in the backlog.
+
+### PWPB-03.110 — Finite spectral correspondence and multiplicity scope
+
+Scoped audit of Suzuki arXiv:2610.32704v1 confirms that Theorem 3.3's
+inverse-compression proof identifies a distinguished local extension, and
+Theorems 1.1–1.2 give monotone convergence to the distinct zero ordinates
+and a locally uniform product over distinct zeros. In `ell^2(Gamma,m)`,
+each distinct ordinate is one coordinate and one eigendirection; the
+multiplicity weight changes the norm but not the geometric dimension. The
+factor `G=prod (1-z^2/gamma^2)^(m_gamma-1)` accounts for the difference
+between the distinct-zero product and xi. The finite scalar operator is a
+rigorous conditional spectral model of the set, but does not provide a
+multiplicity-sensitive arithmetic operator. The proof audit imports the
+source's global sampling, form-core, boundary-classification and de Branges
+theorems; no complete independent source audit is claimed. Details:
+`research/operators/B3-99-finite-spectral-correspondence-audit.md`.
+Next derive the exact matrix-valued residue-rank condition for any proposed
+finite-order canonical-system lift, and test it against available arithmetic
+data without assuming zero simplicity.

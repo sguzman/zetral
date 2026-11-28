@@ -2031,7 +2031,7 @@ finite nonzero Xi target. Thus any possible negative shift must satisfy
 `limsup log L(a)/a<=0`. Details: B3-96. Next study subexponential shifts
 with `L(a)/lambda_a->infinity`.
 
-## Latest continuation checkpoint — XCVII / PWPB-03.109 (2026-11-28)
+## Latest continuation checkpoint — XCVII / PWPB-03.110 (2026-11-28)
 
 The subexponential negative shift must suppress the zero-shift evaluation
 mass at `z=0`: any target-convergent family requires
@@ -2047,7 +2047,10 @@ limit. Details: B3-97. The exact shifted Gram-determinant identity reduces
 the off-diagonal issue to
 `||(I-P_0)M^(1/2)r_z||^2/J_{a,-L}(0,0)`. Existing estimates control only
 `o(J_{a,0}(0,0))`; they do not control this smaller scale and give no second
-channel either. The bounded reduction is recorded in B3-98. Next audit the
-finite-interval inverse-compression spectral correspondence for multiplicity
-loss and possible arithmetic augmentation; see PWPB-03.110 in Campaign
-XCVII and BACKLOG.
+channel either. The bounded reduction is recorded in B3-98. The finite
+inverse-compression audit confirms convergence to distinct ordinates and
+proves the local simple-spectrum/multiplicity-weight distinction; it does
+not construct higher-dimensional fibers. Details: B3-99. Next derive the
+matrix-Weyl residue-rank constraint and identify what arithmetic data a
+multiplicity-aware lift would need; see PWPB-03.111 in Campaign XCVII and
+BACKLOG.

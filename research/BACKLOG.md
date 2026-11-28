@@ -1689,23 +1689,33 @@ evaluation bound do not decide it when the anchor is `~2a/L`. No claim is
 made that a second channel exists. Details:
 `research/operators/B3-98-shifted-determinant-criterion.md`.
 
-**PWPB-03.110 — Multiplicity-aware audit of finite-interval spectral
-correspondence:** Independently audit Suzuki arXiv:2610.32704v1 Theorems 1.1,
-1.2 and 3.3 and the inverse-compression chain. Determine precisely which
-statements identify distinct zero ordinates, which retain analytic
-multiplicities, and whether an arithmetic augmentation could encode the
-missing multiplicity without using zero data. Hypothesis: the finite scalar
-extension recovers only distinct ordinates because its eigenvalues are
-simple, while source weights enter the global sampling space but not as
-geometric eigenspace multiplicity. Prerequisites: B3-10, B3-13, B3-18,
-B3-39, current Suzuki source. Information gain: separate an existing
-rigorous set-spectrum correspondence from the stronger Hilbert–Pólya goal.
-Design: trace each theorem and map, test the multiplicity claim against the
-sampling model, and attempt counterexamples to any inference from spectral
-weights to eigenvalue multiplicity. Acceptance: source-cited dependency
-graph, exact obstruction/augmentation criterion, and clear statement of
-what remains unconstructed. Verify formulas against the primary source; no
-numerical zeros, formal proof, or novelty claim.
+**PWPB-03.110 COMPLETE (scoped audit) — finite spectral correspondence:**
+Suzuki arXiv:2610.32704v1 gives local spectral convergence to distinct zero
+ordinates and a distinct-zero canonical product. Multiplicity weights in
+`ell^2(Gamma,m)` do not become geometric eigenspace dimensions. The source's
+inverse-compression logic was reconstructed, with dependencies and audit
+limits stated. No arithmetic multiplicity-sensitive lift is known here.
+Details: `research/operators/B3-99-finite-spectral-correspondence-audit.md`.
+
+**PWPB-03.111 — Residue-rank constraint for matrix operator lifts:** For a
+matrix-valued Herglotz/Weyl function arising from a finite-order canonical
+system, derive the exact relationship between residue ranks, geometric
+eigenspace multiplicities, and system dimension. Test whether scalar
+`Q_xi=i xi'/xi`, whose poles have residues set by analytic zero
+multiplicities, can be represented as a scalar compression/trace of a
+matrix Weyl function with arithmetic-defined Hamiltonian and no zero data.
+Hypothesis: matching multiplicities geometrically requires a residue-rank
+budget at least the largest zero multiplicity, while matching only the
+scalar Weyl measure can encode multiplicities as weights without such
+fibers. Prerequisites: B3-13, B3-15, B3-18, B3-99; canonical-system
+spectral-measure theory. Expected information gain: a sharp design constraint
+for the most promising operator lift and a test of whether existing scalar
+data are sufficient. Design: prove the rank bound from Green identity and
+eigenspace traces; compare with spectral measure uniqueness and construct
+finite-dimensional countermodels separating weight from rank. Acceptance:
+exact theorem with assumptions, counterexample to any false implication,
+and explicit arithmetic input still needed. Verify against primary sources;
+no numerical zeros, Lean claim, or novelty claim.
 
 ## Selection rule
 
