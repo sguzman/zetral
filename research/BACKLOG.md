@@ -2088,11 +2088,20 @@ Progress: the first explicit candidate `J_p f=(f,U_p f)` with
 `U_p=exp(i x^2 log p)` yields a positive closed stacked pullback under the
 local hypotheses, but its graph is not invariant under the common
 `D direct_sum D`; exact defect `(0,-2x log(p)U_p f)` is recorded in B3-124.
-This rejects only the direct restriction route. The spectrum of its distinct
-form-associated operator is unidentified. Next derive that operator's form
-and test for a zero-independent spectral characterization; if none emerges,
-move to a different operator construction rather than generalizing this
-commutator alone.
+This rejects only the direct restriction route. The associated (L^2)
+operator is the form sum `A_a+U_p^*A_aU_p`; under compact form-domain
+embedding it has compact resolvent and satisfies
+`lambda_n >= 2 lambda_ceil(n/2)(A_a)` and `N(E) <= 2 N_A(E/2)`. A finite
+two-dimensional swap example rules out the tempting stronger same-index
+bound. Suzuki's local Fourier sampling isometry further identifies the
+associated operator with `S_p x=lambda Gx`, where `G` is the compact Gram
+operator of the `L2` inclusion in sampling coordinates and
+`S_p=I+V_p^*V_p` for the transported phase multiplier. Its spectrum is the
+reciprocal spectrum of `S_p^(-1/2)G S_p^(-1/2)`. This is exact and checked
+on a finite-dimensional swap model, but no explicit arithmetic formula or
+zeta-zero correspondence for `G,V_p` is known. Full derivation: B3-126.
+Next test whether those matrices admit a zero-independent arithmetic formula
+or useful limiting structure; otherwise pivot to another operator design.
 
 ## Selection rule
 

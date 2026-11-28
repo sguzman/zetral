@@ -2339,6 +2339,17 @@ not invariant under the common generator `D direct_sum D`: the exact defect
 is `(0,-2x log(p)U_p f)`. This blocks the direct restriction construction;
 it does not identify the spectrum of the different form-associated operator
 or prove a general obstruction. Details and the finite-dimensional
-compression caution: B3-124. Next derive the associated operator's form and
-test for an independent spectral characterization. PWPB-03.134 remains
-active; no zero correspondence or RH result established.
+compression caution: B3-124. The associated operator's form has now been
+identified and bounded below at the eigenvalue-counting level. The (L^2) operator is
+the form sum `A_a+U_p^*A_aU_p`; its compact-resolvent eigenvalues obey
+`lambda_n >= 2 lambda_ceil(n/2)(A_a)` and `N(E) <= 2 N_A(E/2)` under the
+stated compactness assumptions. This is a min-max constraint only, with no
+zero correspondence. Details: B3-125. Transporting Suzuki's local Fourier
+sampling isometry gives an exact compact generalized eigenproblem
+`S_p x=lambda Gx`, equivalently reciprocals of the eigenvalues of
+`S_p^(-1/2)G S_p^(-1/2)`, with `S_p=I+V_p^*V_p`. This isolates the data still
+needed: usable arithmetic formulas or asymptotics for the ambient Gram
+matrix `G` and transported multiplier `V_p`. Details: B3-126. PWPB-03.134
+remains active; investigate those matrices, then pivot if no
+zero-correspondence route is apparent. No zero correspondence or RH result
+established.

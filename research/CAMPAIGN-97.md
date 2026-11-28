@@ -2953,6 +2953,28 @@ self-adjoint realization. The associated operator for `q_p` on the original
 `L^2` space is different, and no zeta-zero correspondence for it is known.
 This is a scoped obstruction, not a general no-go. Full derivation and
 limitations: `research/operators/B3-124-nonlinear-graph-invariance-obstruction.md`.
-Next derive and analyze the form-associated operator, testing whether it has
-any independent spectral characterization before moving to a qualitatively
-different operator construction.
+The form-associated operator and first min-max analysis are recorded in the
+follow-up below; the candidate remains open pending a zero-independent
+spectral characterization.
+
+Follow-up: the (L^2) operator is the closed-form sum
+`C_p=A_a+U_p^*A_aU_p`, where `A_a` is the operator associated with one local
+Weil form. Under compact embedding of the form domain into `L^2`, it has
+compact resolvent and satisfies the exact min-max bound
+`lambda_n(C_p) >= 2 lambda_ceil(n/2)(A_a)`, equivalently
+`N_Cp(E) <= 2 N_Aa(E/2)`. A two-dimensional swap example falsifies the
+tempting stronger same-index bound. This constrains the candidate spectrum
+but supplies no zero correspondence. Details and hypotheses: B3-125.
+PWPB-03.134 remains open. Next investigate the arithmetic structure and
+limits of the two matrices in the local spectral coordinate model, then pivot
+if they provide no route to a zero correspondence.
+
+Second follow-up: transport Suzuki's local Fourier evaluation isometry to
+`ell2(Gamma_(a,theta))`. The `L2` inclusion has compact Gram operator `G`,
+while the prime multiplier becomes bounded `V_p`; the form-sum operator is
+the generalized eigenproblem `(I+V_p^*V_p)x=lambda Gx`. Equivalently its
+eigenvalues are reciprocals of those of the compact positive operator
+`(I+V_p^*V_p)^(-1/2) G (I+V_p^*V_p)^(-1/2)`. A two-dimensional exact check
+confirms the congruence and reciprocal direction. This is an exact
+coordinate characterization, not a zero correspondence. Full derivation:
+B3-126.
