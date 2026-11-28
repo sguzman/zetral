@@ -2845,3 +2845,23 @@ before scalar spectral decomposition, or insert a zero-dependent projection.
 Details: `research/operators/B3-117-commutant-of-scalar-weil-spectrum.md`.
 Next test a specified non-congruence positive matrix form on the arithmetic
 test core; do not revisit scalar commuting post-processing.
+
+### PWPB-03.130 — Independent audit of the global screw/Weyl equivalence
+
+Audited Suzuki arXiv:2206.03682v4, Theorems 1.1–1.2, at the transform,
+growth, and implication-chain level. For `g=-Psi`, the prime-side transform
+is `+xi'(1/2-iz)/xi(1/2-iz)/z^2`, exactly `-i Q_xi(z)/z^2` for
+`Q_xi=i xi'/xi(1/2-iz)`. The growth estimate justifies the transform in the
+stated half-plane. On `z=iy`, the logarithmic derivative asymptotic gives
+`Q_xi(iy)/y -> 0`; the cited Krein–Langer correspondence and Lagarias
+criterion then give both implications of the RH/screw equivalence. Identity
+theorem continuation handles the converse from the transform half-plane to
+the meromorphic `Q_xi` on C+. No sign, convergence, or continuation gap was
+found. The classical correspondence, transform uniqueness, Lagarias
+criterion, and Suzuki Theorem 1.1 remain imported, so this is a bounded
+source-chain audit rather than a proof of those inputs. Details:
+`research/operators/B3-118-global-screw-weyl-identity-audit.md`.
+The arXiv metadata has a preserved date discrepancy (record v4: 2023-05-30;
+HTML title block: “Version of August 24, 2026”). Next return to the
+non-congruence matrix-form campaign; the global screw identity is consistent
+and no longer the immediate uncertainty.

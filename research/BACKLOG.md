@@ -2023,7 +2023,13 @@ dimension at most one. Finite-copy matrix fields can vary rank, but their
 rank is extra data not determined by the scalar trace measure. See
 `research/operators/B3-117-commutant-of-scalar-weil-spectrum.md`.
 
-**PWPB-03.130 — Non-congruence positive matrix form (next):** Hypothesis: a
+**PWPB-03.130 COMPLETE — Global screw/Weyl identity audit:** The sign,
+transform convergence, high-energy condition and converse continuation in
+Suzuki's Theorem 1.2 were independently checked. No mismatch was found;
+classical Krein–Langer and Lagarias results and Suzuki Theorem 1.1 remain
+imported. See `research/operators/B3-118-global-screw-weyl-identity-audit.md`.
+
+**PWPB-03.131 — Non-congruence positive matrix form (next):** Hypothesis: a
 zero-independent matrix form not obtained by scalar compression, channel
 gauge, or a commuting metric quotient may produce a new generator with the
 zeta zeros as spectrum. Literature/prerequisites: Suzuki's arithmetic local

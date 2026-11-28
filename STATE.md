@@ -2290,3 +2290,14 @@ Thus scalar commuting post-processing cannot supply geometric multiplicity;
 an arithmetic channel space must be added before spectral decomposition, or
 the generator and its spectral proof must change. Details: B3-117. Next test
 a concrete non-congruence positive matrix form on the arithmetic core.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.130 (2026-11-28)
+
+Independently audited the sign, transform domain, high-energy condition, and
+analytic continuation in Suzuki's RH/global-screw equivalence. They are
+consistent; no defect found. The cited Krein–Langer correspondence,
+transform uniqueness, Lagarias criterion, and Suzuki Theorem 1.1 remain
+imported, so this is a bounded audit of an existing equivalent criterion,
+not a new operator or RH proof. Full record: B3-118. Next resume the
+zero-independent non-congruence matrix-form investigation; see the final
+prioritized item in `research/BACKLOG.md`.
