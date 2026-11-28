@@ -72,12 +72,12 @@ analytic theorems and from any RH implication.
   resolvent moment comparison. These are self-reported research notes, not
   peer-reviewed or Zetral-verified results. The issue's explicit nonclaims
   exclude an RH proof and exact source/determinant identification.
-- **Prerequisites / design:** Read the exact pinned `XiTimeAveragedSpectrum`
-  and `XiContourTraceForm` notes and source definitions. Derive the Herglotz
-  measure, operator domain, spectrum and determinant independently. Audit
-  whether atomic layers insert zero locations/multiplicities, and distinguish
-  scalar spectral weights from geometric multiplicities. Check the stated
-  moment at `s=3/2` and every tail/normalization term.
+- **Prerequisites / design:** Exact pinned `XiBoundaryResolventMeasure`,
+  `XiTimeAveragedSpectrum` and `XiContourTraceForm` notes are now available.
+  The conditional spectral consequences of the proposed measure formula are
+  audited in B3-142. Next derive the Herglotz measure from the boundary
+  integral, checking singular-inner and affine terms; then independently check
+  the stated moment at `s=3/2` and every tail/normalization error.
 - **Expected information gain:** A source-derived self-adjoint model and
   exact spectral/determinant map would be a concrete HP candidate; a
   zero-dependence or missing positivity step would identify the barrier.
@@ -88,10 +88,12 @@ analytic theorems and from any RH implication.
   conditional theorem must name all premises. Do not treat the issue's Lean
   supporting-declaration checks as verification of its manuscript claims.
 - **Source and status:** [issue #124](https://github.com/grwtsk/math/issues/124),
-  updated through 2026-11-23. Direct note links are pinned in
-  `research/operators/B3-141-boundary-herglotz-lead.md`; primary files were
-  not accessible in the 2026-11-28 web retrieval, so no source result is yet
-  accepted. This campaign does not assume novelty.
+  updated through 2026-11-23. The exact boundary-resolvent note is pinned at
+  `9db814aa2693ce25870b1f9a05aeffc0a0df98cd`. B3-142 conditionally verifies
+  the spectral consequences of its stated measure identity; the identification
+  of that measure with the divisor, the one-moment criterion, and all
+  manuscript-only claims remain unverified. This campaign does not assume
+  novelty.
 - **PWPB-03.28 fixed-window cutoff:** CCM Proposition 3.4 gives qualitative
   convergence of the Fourier-truncated minimum to the full Weil-form bottom
   at each fixed `lambda`; compact resolvent yields subsequential minimizer

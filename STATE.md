@@ -2501,9 +2501,20 @@ grwtsk/math#124. The lead claims a self-adjoint multiplication model from a
 logarithmic boundary function, with a continuous component if RH fails and
 discrete critical-line spectrum in a gap case. The issue itself says its
 source identification, arithmetic operator, determinant and RH remain open;
-its primary note files were not retrievable in the previous scan. Treat all
-claims as unverified. Next inspect the exact pinned notes and determine whether
-the measure and atom multiplicities are zero-independent, then audit the
-resolvent moment and determinant bridge. No result from this lead is accepted
-yet. Full acceptance conditions and access record: `research/BACKLOG.md` and
-`research/operators/B3-141-boundary-herglotz-lead.md`.
+and the primary notes are now retrieved at their pinned commits. B3-142
+independently checks the consequences of the proposed measure formula: the
+real-coordinate multiplication operator is self-adjoint; conditional on the
+measure identity, RH is equivalent to a gap and compact resolvent; one
+off-line zero forces full real-line support; boundary-defined atom layers
+recover the integer multiplicities; and the conditional inverse-Hilbert–Schmidt
+and `det_2` statements follow from the classical zero count and paired
+Hadamard product. The measure definition is zero-independent, but the
+manuscript's identification of that measure with the full divisor formula is
+not independently verified. No moment identity, RH proof, or completed
+Hilbert–Pólya construction is accepted. Next rederive the Herglotz measure
+from the pinned boundary function, checking singular-inner and affine terms,
+then audit the proposed one-moment inequality. Details:
+`research/operators/B3-142-boundary-herglotz-spectral-audit.md`;
+source provenance and acceptance conditions:
+`research/operators/B3-141-boundary-herglotz-lead.md` and
+`research/BACKLOG.md`.

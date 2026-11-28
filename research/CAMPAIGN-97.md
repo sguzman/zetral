@@ -3158,21 +3158,19 @@ Source: https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/docs/ST
 
 Public issue grwtsk/math#124, in updates through 2026-11-23, describes a
 logarithmic boundary-Herglotz function and a self-adjoint multiplication
-operator. The owner reports continuous spectral density from an off-line zero,
-a central spectral gap equivalent to RH, an inverse-Hilbert–Schmidt statement
-in the gap case, atom layers for multiplicities, and a resolvent-moment test.
-These are unverified issue claims, not established literature results or
-Zetral derivations. The issue explicitly leaves source identification, the
-arithmetic operator and determinant open and disclaims an RH proof.
-
-The central audit is whether the measure and all its atoms/multiplicities are
-defined from zero-independent data. Scalar multiplication on `L^2(mu)` gives
-one-dimensional fibers at atoms; a vector-valued lift would need a separately
-proved rank/multiplicity identity. Also test whether compact resolvent is
-equivalent to the claimed RH gap or requires the stronger absence of every
-continuous component, and whether the moment at `s=3/2` is enough to force
-that absence. Exact source references, access limitations, hypothesis,
-acceptance requirements and tests are in
-`research/operators/B3-141-boundary-herglotz-lead.md`. The linked primary
-notes were not retrievable in the initial web pass; next obtain them at their
-pinned commits and reconstruct the formula before accepting any conclusion.
+operator. The exact `XiBoundaryResolventMeasure.md` source is now retrieved at
+its pinned commit. B3-142 independently checks the spectral consequences of
+its proposed measure formula: the measure definition itself uses only the
+regularized critical-line boundary function; conditional on the formula, the
+maximal real-coordinate multiplier is self-adjoint, RH is equivalent to a
+spectral gap and compact resolvent, one off-line zero forces full real-line
+support, and boundary-defined atom layers recover the integer multiplicities.
+Under RH, classical zero counting and the paired Hadamard product give the
+claimed inverse-Hilbert–Schmidt property and `det_2` identity, conditional on
+the source's multiplicity formula. This is a source-specific conditional
+operator model, not an RH proof. The manuscript's derivation of the Herglotz
+measure from its boundary integral, its affine/singular-inner exclusions, and
+its one-moment criterion have not been independently verified. Next derive the
+measure identity from the pinned boundary function and audit its moment error
+bound. Full scope and derivation: `research/operators/B3-142-boundary-herglotz-spectral-audit.md`;
+source pins and acceptance conditions: `research/operators/B3-141-boundary-herglotz-lead.md`.

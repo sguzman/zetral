@@ -81,12 +81,16 @@ analytic estimates; report Lean verification only for exact declarations
 actually rebuilt/replayed, not from the issue's self-report. No RH conclusion
 or novelty claim is authorized by this lead alone.
 
-## Access limitation in this batch
+## Source retrieval update (2026-11-28)
 
-The issue page was accessible and supplied commit/path references, but the
-web reader returned cache misses for the two linked primary note files, and a
-sandboxed GitHub API read also failed on network access. Accordingly this note
-records a candidate and its audit plan only; none of the operator formulas or
-computational claims above have been verified. Next action: obtain and inspect
-the exact pinned notes, then either advance the derivation or preserve a
-source-specific obstruction.
+The previous web and sandboxed API retrievals failed, but the read-only
+GitHub connector subsequently returned the pinned primary files. In addition
+to the two notes listed above, `GRWTSK/NumberTheory/ZetaAndLFunctionsAnalyticTheory/XiBoundaryResolventMeasure.md`
+was retrieved at commit `9db814aa2693ce25870b1f9a05aeffc0a0df98cd`.
+Its equation (1) defines the boundary function from regularized zeta values on
+the critical line and the Gamma factor, without supplying zeros as input. It
+claims the exact measure formula (2), the atom-layer construction, and the
+moment comparison (3). B3-142 verifies only the conditional spectral
+consequences of (2); it does not yet independently verify the analytic
+factorization, measure identification, moment bound, Lean claims, or novelty.
+The next task is an independent derivation of (2) and a separate audit of (3).

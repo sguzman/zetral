@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-11-28 — PWPB-03.142 conditional boundary-Herglotz spectral audit
+
+Retrieved the exact pinned boundary-resolvent manuscript and independently
+checked the spectral consequences of its proposed Herglotz measure: the
+zero-independent measure definition yields a self-adjoint coordinate
+multiplier; conditional on the source measure identity, RH is equivalent to
+the gap and compact-resolvent alternatives, an off-line zero forces full
+support, atom layers recover integer multiplicities, and the conditional
+Hilbert–Schmidt inverse and paired `det_2` identity follow. The measure
+identification and one-moment criterion remain unaudited. No RH proof or
+completed operator correspondence is claimed. Details:
+`research/operators/B3-142-boundary-herglotz-spectral-audit.md`.
+
 ## 2026-11-28 — PWPB-03.54 scale-explicit isolated tail
 
 Derived a finite-rank Taylor bound for prolate singular values beyond the
