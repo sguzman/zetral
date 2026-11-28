@@ -1746,6 +1746,29 @@ with explicit constants/moduli, plus a proof whether published inputs do or
 do not furnish an aperture rate. No numerical zeros, Lean claim or novelty
 claim.
 
+**PWPB-03.113 COMPLETE:** Canonical-product and Weyl-numerator errors are
+bounded by explicit local displacement `D_a` and coefficient `l^1` error
+`C_a`; weighted averages have a split initial/tail error. The source proves
+only qualitative convergence of these moduli, so the moving negative-shift
+scale remains unresolved. Details: `research/operators/B3-101-quantitative-kernel-error-moduli.md`.
+
+**PWPB-03.114 — Independent derivation of the prime-side screw transform:**
+Starting from Suzuki's explicit arithmetic formula for `Psi(t)`, rederive
+`integral_0^infinity Psi(t)e^(izt)dt=-z^-2 xi'/xi(1/2-iz)` for
+`Im z>1/2`. Audit rational/pole, prime-power Dirichlet, and Hurwitz–Lerch/
+gamma terms separately; justify Tonelli/Fubini and uniform convergence;
+check Fourier signs, normalization, and `g=-Psi` to Weyl `Q_xi`. Hypothesis:
+the published termwise derivation is correct, but an independent calculation
+may expose a normalization or convergence gap in this central operator
+input. Prerequisites: B3-41, Suzuki arXiv:2206.03682v4 §§1–2, and
+B3-13/99–101. Information gain: verify the prime-defined candidate's
+spectral transform instead of extending another local shift regime. Design:
+derive each elementary integral and interchange bound; compare with the
+Hadamard representation; attempt endpoint/sign counterchecks. Acceptance:
+complete exact derivation with domains of absolute convergence, or a precise
+flaw and its consequence. No numerical zeros, novelty claim, or inference
+from RH to a new proof.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its

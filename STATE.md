@@ -2031,7 +2031,7 @@ finite nonzero Xi target. Thus any possible negative shift must satisfy
 `limsup log L(a)/a<=0`. Details: B3-96. Next study subexponential shifts
 with `L(a)/lambda_a->infinity`.
 
-## Latest continuation checkpoint — XCVII / PWPB-03.112 (2026-11-28)
+## Latest continuation checkpoint — XCVII / PWPB-03.113 (2026-11-28)
 
 The subexponential negative shift must suppress the zero-shift evaluation
 mass at `z=0`: any target-convergent family requires
@@ -2069,3 +2069,12 @@ qualitative and supplies no rate. See B3-100. The next investigation will
 derive explicit aperture-error bounds in terms of the local zero-convergence
 modulus and determine whether those bounds can reach the negative-shift
 residual scale.
+
+PWPB-03.113 completes that reduction. It gives explicit product and spectral
+series errors in terms of `D_a` and `C_a`, and a weighted-average error bound
+in terms of an initial integral plus a tail modulus. The cited theorems show
+these moduli vanish but do not give their aperture rates. A sufficient rate
+for shifted transverse collapse is `eta_a=o(J_(a,-L)(0,0)/m_a)`; no such rate
+or lower-bound obstruction is established. Details: B3-101. Next audit the
+prime-side screw transform from Suzuki's explicit arithmetic formula; see
+PWPB-03.114.

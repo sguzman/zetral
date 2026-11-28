@@ -2573,3 +2573,17 @@ PWPB-03.111 is retired as redundant with B3-15, B3-58, B3-61–64 and B3-99.
 Next derive an explicit canonical-product error in terms of the local
 zero-convergence modulus and trace how the missing Weyl-tail rate affects
 the shifted residual; see PWPB-03.113.
+
+PWPB-03.113 result: define `D_a=sum_n(gamma_n^-2-gamma_(a,n)^-2)` and
+`P_r=prod_n(1+r^2/gamma_n^2)`. Then
+`||A_a-A_infinity||_r<=r^2P_rD_a`. For the finite spectral series define
+`C_a=sum_n|2/(gamma_(a,n)^2J_a(gamma_(a,n),gamma_(a,n)))
+-2m_(gamma_n)/gamma_n^2|`. Pointwise weight and total mass convergence give
+`C_a->0` by Scheffe, and
+`||U_(a,12)-Q_xi A_infinity||_r<=rP_rC_a+r^3P_r ell_infinity D_a`.
+Weighted averages have error at most the initial-segment integral divided
+by `m_a` plus the uniform tail modulus. The cited sources supply convergence
+but no aperture rates. Hence no conclusion on the `a/L` shifted residual
+scale follows. Details: `research/operators/B3-101-quantitative-kernel-error-moduli.md`.
+Next independently derive the prime-side screw transform in B3-41 from the
+explicit arithmetic formula, auditing convergence and normalization.
