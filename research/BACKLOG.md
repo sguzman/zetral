@@ -1681,24 +1681,31 @@ The RH source bound `Q_W^a(1)<=4 ell_infinity` gives
 automatic there. This does not determine the off-diagonal kernel. Details:
 `research/operators/B3-97-necessary-spectral-cutoff.md`.
 
-**PWPB-03.109 — Off-diagonal negative-shift kernel:** For subexponential
-`L(a)` with `L(a)/lambda_a->infinity` and `aL(a)->infinity`, determine
-whether the shifted kernel off-diagonal is also `o(J_{a,0}(0,0))` or instead
-produces a second channel after the anchor shrinks to `2a/L`. Hypothesis:
-the target would require a non-rank-one residual whose scale is comparable
-to `a/L`, while the zero-shift residual is only known as `o(m_a)`. Prerequisites:
-B3-92–97 and local spectral measures for the evaluation vectors. Expected
-information gain: decide whether the remaining negative-shift route has
-enough spectral mass to form the target's nontrivial analytic shape. Design:
-decompose `J_{a,-L}(w,z)` into its constant-function channel and orthogonal
-spectral remainder; derive compact-uniform bounds using Stieltjes transforms
-and the explicit form energy. Dependencies: quantitative aperture-dependent
-spectral measures and residual kernel rates. Acceptance: prove rank-one
-collapse at the `a/L` scale or construct/identify a non-rank-one limiting
-kernel on a compact in the upper half-plane. Verification: separate the
-anchor estimate from off-diagonal control; state RH dependence; no numerical
-zeros or FEM. No novelty claim. Primary sources:
-https://arxiv.org/html/2606.09096 and https://arxiv.org/html/2611.33001.
+**PWPB-03.109 COMPLETE (reduction only) — shifted Gram determinant:** The
+off-diagonal question has the exact criterion
+`sup_K ||(I-P_0) M^(1/2)r_z||^2/J_{a,-L}(0,0)->0` for rank-one collapse.
+The existing `o(m_a)` zero-shift residual and elementary exponential
+evaluation bound do not decide it when the anchor is `~2a/L`. No claim is
+made that a second channel exists. Details:
+`research/operators/B3-98-shifted-determinant-criterion.md`.
+
+**PWPB-03.110 — Multiplicity-aware audit of finite-interval spectral
+correspondence:** Independently audit Suzuki arXiv:2610.32704v1 Theorems 1.1,
+1.2 and 3.3 and the inverse-compression chain. Determine precisely which
+statements identify distinct zero ordinates, which retain analytic
+multiplicities, and whether an arithmetic augmentation could encode the
+missing multiplicity without using zero data. Hypothesis: the finite scalar
+extension recovers only distinct ordinates because its eigenvalues are
+simple, while source weights enter the global sampling space but not as
+geometric eigenspace multiplicity. Prerequisites: B3-10, B3-13, B3-18,
+B3-39, current Suzuki source. Information gain: separate an existing
+rigorous set-spectrum correspondence from the stronger Hilbert–Pólya goal.
+Design: trace each theorem and map, test the multiplicity claim against the
+sampling model, and attempt counterexamples to any inference from spectral
+weights to eigenvalue multiplicity. Acceptance: source-cited dependency
+graph, exact obstruction/augmentation criterion, and clear statement of
+what remains unconstructed. Verify formulas against the primary source; no
+numerical zeros, formal proof, or novelty claim.
 
 ## Selection rule
 

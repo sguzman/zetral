@@ -2031,7 +2031,7 @@ finite nonzero Xi target. Thus any possible negative shift must satisfy
 `limsup log L(a)/a<=0`. Details: B3-96. Next study subexponential shifts
 with `L(a)/lambda_a->infinity`.
 
-## Latest continuation checkpoint — XCVII / PWPB-03.108 (2026-11-28)
+## Latest continuation checkpoint — XCVII / PWPB-03.109 (2026-11-28)
 
 The subexponential negative shift must suppress the zero-shift evaluation
 mass at `z=0`: any target-convergent family requires
@@ -2043,5 +2043,11 @@ function, so the measure must concentrate at `mu=o(L)`. More sharply,
 `J_{a,-L}(0,0)~2a/L` whenever `aL->infinity`. Together with
 `J_{a,0}(0,0)>=a^2/ell_infinity`, this proves denominator suppression on
 that range. It does not control off-diagonal kernels or establish a target
-limit. Details: B3-97. Next estimate the off-diagonal spectral mass relative
-to this shrinking denominator.
+limit. Details: B3-97. The exact shifted Gram-determinant identity reduces
+the off-diagonal issue to
+`||(I-P_0)M^(1/2)r_z||^2/J_{a,-L}(0,0)`. Existing estimates control only
+`o(J_{a,0}(0,0))`; they do not control this smaller scale and give no second
+channel either. The bounded reduction is recorded in B3-98. Next audit the
+finite-interval inverse-compression spectral correspondence for multiplicity
+loss and possible arithmetic augmentation; see PWPB-03.110 in Campaign
+XCVII and BACKLOG.

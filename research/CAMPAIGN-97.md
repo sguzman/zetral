@@ -2515,3 +2515,23 @@ including many subexponential scales. This only controls the anchor value;
 the off-diagonal kernel may be larger on the `o(J_{a,0}(0,0))` scale and
 remains unresolved. Full derivation: `research/operators/B3-97-necessary-spectral-cutoff.md`.
 Next estimate the off-diagonal residual in the shifted RKHS norm.
+
+### PWPB-03.109 — Exact transverse determinant criterion
+
+The shifted kernel is the Gram kernel of
+`v_z=(A_a+L)^(-1/2)e_{bar z}`. Its exact two-point Gram determinant obeys
+
+    d*K(z,z)-|K(0,z)|^2 = d*||(I-P_0)v_z||^2,
+
+where `d=K(0,0)` and `P_0` projects onto the anchor vector. Under the
+zero-shift decomposition, the transverse component is exactly
+`(I-P_0)M^(1/2)r_z`, with `M=A_a(A_a+L)^(-1)`. Hence rank-one collapse is
+equivalent to the transverse residual being `o(sqrt(d))` uniformly on
+compacts. The available source estimate is only `o(sqrt(m_a))`; because
+`d/m_a->0` on `aL->infinity`, it does not decide the question. The elementary
+resolvent bound also loses an exponential aperture factor. This closes the
+bounded reduction but leaves existence or absence of a second channel open.
+Details: `research/operators/B3-98-shifted-determinant-criterion.md`.
+Next audit the finite-interval inverse-compression spectral correspondence
+for multiplicity loss and possible arithmetic augmentation; see
+PWPB-03.110 in the backlog.
