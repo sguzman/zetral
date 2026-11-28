@@ -1839,3 +1839,16 @@ bounds give `A_L>0.915` and `R_L<0.900`. This falsifies the required odd
 simple-bottom premise for `N=1` on this range only. No RH counterexample or
 claim for larger windows/higher cutoffs. Details and rational-bound audit:
 B3-80. Next investigate after the first prime cutoff and for `N>=2`.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.93 (2026-11-28)
+
+Derived an absolutely convergent zero-side formula for `b0` by applying the
+Weil explicit formula to the compactly supported sine test. Under RH, each
+pair of zero ordinates contributes nonpositively once `L>=pi/gamma1`. The
+certified first-zero bound makes this threshold smaller than `log 2`; B3-80
+covers smaller windows unconditionally. Thus under RH `b0>=0` for all
+windows, so the `N=1` odd-simple-full-bottom hypothesis fails everywhere
+(either the even block is lower or the minimum is tied/nonsimple). This is
+conditional, not a proof of RH, and says nothing about `N>=2`. Details:
+B3-81. Next seek a zero-side matrix decomposition for the higher parity
+blocks.

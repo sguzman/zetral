@@ -2246,3 +2246,20 @@ counter-range for the parity hypothesis of B3-76/79, not an RH
 counterexample and not a claim about larger windows or higher cutoffs.
 Proof with outward rational bounds: `research/operators/B3-80-small-window-parity-obstruction.md`.
 Next determine what happens after the first prime cutoff and for `N>=2`.
+
+### PWPB-03.93 — Zero-side sign formula rules out the N=1 odd ground under RH
+
+Applied the explicit formula to the compactly supported Weil-class test
+`f_L(x)=x^(-1/2) sin(pi log(x)/L)` on `[1,exp(L)]`. This gives the absolutely
+convergent identity
+`b0=-(1/pi) sum_rho omega*(1+exp((rho-1/2)L))/((rho-1/2)^2+omega^2)`, with
+removable values understood. Under RH, pairing ordinates `+gamma,-gamma`
+makes each pair nonpositive once `L>=pi/gamma_1`. The rigorously computed
+first-zero bound gives `pi/gamma_1<log 2`; B3-80 covers the remaining smaller
+windows unconditionally. Thus under RH, `b0>=0` for every `L>0`, and the
+`N=1` odd sine vector is never a simple full-matrix bottom (strictly higher
+when `b0>0`, tied and nonsimple when `b0=0`). This is a conditional
+consequence, not a proof of RH; it only eliminates this specific rank-one
+odd-ground construction at `N=1`. Exact derivation and convergence audit:
+`research/operators/B3-81-zero-side-parity-criterion.md`. Next seek a
+zero-side decomposition for the full parity blocks at `N>=2`.

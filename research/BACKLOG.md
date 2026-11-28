@@ -1486,6 +1486,22 @@ the Si series remainder, rational constants, endpoint prime term, and block
 sign. No RH counterexample or conclusion for larger windows. Artifact:
 `research/operators/B3-80-small-window-parity-obstruction.md`.
 
+**PWPB-03.93 zero-side parity test:** The exact explicit-formula identity
+expresses `b0` as the negative of an absolutely convergent sum over zeros
+with kernel `omega*(1+exp((rho-1/2)L))/((rho-1/2)^2+omega^2)`. Under RH,
+each conjugate ordinate pair is nonpositive when `L>=pi/gamma1`. The
+certified first-zero lower bound places this threshold below `log 2`, and
+B3-80 covers smaller `L`; hence under RH `b0>=0` for all windows and the
+N=1 odd-simple-full-bottom hypothesis always fails. This is conditional on
+RH and does not address N>=2. Prerequisites: Weil explicit formula, test
+class verification, and a certified first-zero bound. Information gain:
+turns a prime/residue balance into a sign-transparent spectral criterion.
+Design: audit endpoint support, absolute convergence, signs and multiplicity
+pairing; extend to higher sine modes. Acceptance: exact source identity and
+conditional sign theorem, with no RH proof claim. Verification: independent
+Mellin transform calculation and source sign audit. Artifact:
+`research/operators/B3-81-zero-side-parity-criterion.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
