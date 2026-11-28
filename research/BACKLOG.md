@@ -1238,6 +1238,12 @@ Campaign file: `research/CAMPAIGN-94.md`.
   canonical-system limit or a genuinely infinite-channel construction;
   enlarging the fixed finite symbol class within these assumptions cannot
   evade the result.
+  PWPB-03.67 further shows that fixed finite evaluation/derivative features
+  of Suzuki's scalar chain collapse to a rank-one normalized Gram limit.
+  Thus any remaining channel extraction must use a stable window-dependent
+  renormalization with a proved rate, features escaping compact sets, or a
+  genuinely matrix-valued prime-side form. Prioritize auditing the source
+  convergence/embedding assumptions before designing such a renormalization.
 - **Information gain / acceptance:** Either provide an explicit local
   arithmetic operator and rigorous spectral identity, prove a canonical
   operator-limit/intertwining theorem from the local weighted spectra, or

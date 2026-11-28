@@ -1427,3 +1427,23 @@ and limitations: `research/operators/B3-64-cartwright-finite-channel-rank-obstru
 Next pivot from finite symbols to the zero-independent canonical-system
 limit or infinite-channel operator route. Campaign B9 retains source audit of
 Skelly/Suzuki and construction of an arithmetic matrix channel as open.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.67 (2026-11-28)
+
+Extended B3-16 from one-point derivative jets to any fixed finite family of
+evaluation/derivative features at fixed points of the scalar de Branges
+spaces. Suzuki's RH-conditional locally uniform kernel limit implies, by
+Cauchy estimates, that the normalized finite Gram matrix tends to an outer
+product; every secondary eigenvalue tends to zero. Thus fixed analytic
+features of the scalar chain cannot supply independent limiting channels
+under normalization by `J_a(0,0)`. Window-dependent rescaling, growing
+derivative order, escaping points, and separate matrix-valued Weil forms
+remain outside scope. No rate for the collapsing directions is available,
+and no arithmetic matrix construction is ruled out.
+
+The source theorem is Suzuki 2611.33001v1, Theorem 8.2; the finite-feature
+corollary is manually checked, not Lean-verified. Full proof and caveats:
+`research/operators/B3-65-fixed-feature-channel-collapse.md`.
+
+Next examine a stable prime-side subleading-channel renormalization or
+independently audit Skelly's global embedding and Riesz convergence.

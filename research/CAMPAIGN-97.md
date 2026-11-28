@@ -1696,3 +1696,25 @@ Next investigate the zero-independent canonical-system limit or an
 infinite-channel construction. The finite-channel analytic route is exhausted
 within the present fixed-symbol class; do not expand it by dropping the
 Cartwright assumptions without a new zero-density argument.
+
+## XCVII PWPB-03.67 — Fixed analytic features collapse to one channel (2026-11-28)
+
+Extended the one-point derivative-jet calculation B3-16. Under RH, Suzuki's
+Theorem 8.2 gives `J_a(w,z)/J_a(0,0) -> conjugate(A_infinity(w))
+A_infinity(z)` locally uniformly. Cauchy estimates give convergence of all
+fixed mixed derivatives, so the normalized Gram matrix of any fixed finite
+family of evaluation/derivative features at fixed points converges to an
+outer product. All secondary eigenvalues vanish. This confirms that the
+prime-defined scalar de Branges chain cannot generate independent channels
+through fixed finite analytic features in that normalization. The result
+does not cover window-dependent renormalization, growing derivative order,
+escaping sample points, or independent matrix-valued Weil forms; no rate for
+the vanishing directions is known. Full scope and explicit escape routes:
+`research/operators/B3-65-fixed-feature-channel-collapse.md`.
+
+The kernel limit is imported from Suzuki v1 (Nov. 24, 2026), whose proof
+imports the cited spectral-convergence theorem. The finite-feature consequence
+is checked directly; no Lean proof, computation, independent source-proof
+audit, or novelty claim. Next investigate whether a subleading channel can
+be defined stably from prime-side data, or pivot to source-auditing Skelly's
+global embedding. Do not infer a matrix operator from this scalar limit.
