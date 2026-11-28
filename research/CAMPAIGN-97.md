@@ -2263,3 +2263,17 @@ consequence, not a proof of RH; it only eliminates this specific rank-one
 odd-ground construction at `N=1`. Exact derivation and convergence audit:
 `research/operators/B3-81-zero-side-parity-criterion.md`. Next seek a
 zero-side decomposition for the full parity blocks at `N>=2`.
+
+### PWPB-03.94 — Higher parity coupling is a sum of indefinite zero kernels
+
+Extended the zero-side formula to each sine coefficient `b_j`. Under RH and
+when all selected frequencies lie below the first zero, every `b_j>=0` and
+the coupling block has an exact positive-weight sum representation with
+kernel
+`K_gamma(j,k)=(gamma^2-omega_j*omega_k)/((gamma^2-omega_j^2)(gamma^2-omega_k^2))`.
+Each two-frequency principal determinant is strictly negative for distinct
+frequencies, so these individual zero contributions are indefinite. This
+rules out proving `H>=0` by termwise PSD of the zero contributions; it does
+not determine the sign of their sum or the parity ordering. No numerical
+eigenvalues were computed. Full derivation: `research/operators/B3-82-zero-kernel-parity-coupling.md`.
+Next analyze the summed kernel or seek source-specific block estimates.

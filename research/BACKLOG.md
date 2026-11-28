@@ -1502,6 +1502,22 @@ conditional sign theorem, with no RH proof claim. Verification: independent
 Mellin transform calculation and source sign audit. Artifact:
 `research/operators/B3-81-zero-side-parity-criterion.md`.
 
+**PWPB-03.94 higher zero kernels:** Under RH, for selected frequencies below
+the first zero, `b_j` has a positive zero-pair sum, and `H_jk` is a positive-
+weight sum of kernels `K_gamma(j,k)=(gamma^2-omega_j omega_k)/(d_j d_k)`.
+Each two-frequency principal determinant is negative, so individual zero
+terms are indefinite and cannot yield a termwise PSD proof of `H>=0`.
+Hypothesis to test: the full sum has a useful Loewner/moment sign or gives a
+parity obstruction. Prerequisites: B3-81 zero-side identity and exact
+antiperiodic block formula. Information gain: rules out a tempting analytic
+shortcut while providing a spectral decomposition. Design: analyze the sum
+as a signed rank-two series or derive a source-specific eigenvalue bound;
+attempt counterexamples to any PSD conjecture. Acceptance: a rigorous sign
+criterion for the sum or documented failure of termwise positivity.
+Verification: independently audit the zero pairing, denominator signs, and
+2x2 determinant; no RH proof or finite numerical claim. Artifact:
+`research/operators/B3-82-zero-kernel-parity-coupling.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its

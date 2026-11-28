@@ -1852,3 +1852,13 @@ windows, so the `N=1` odd-simple-full-bottom hypothesis fails everywhere
 conditional, not a proof of RH, and says nothing about `N>=2`. Details:
 B3-81. Next seek a zero-side matrix decomposition for the higher parity
 blocks.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.94 (2026-11-28)
+
+Extended the zero-side identity to the higher sine coefficients and expressed
+the parity-coupling matrix as a positive-weight sum of explicit zero kernels
+under RH when the selected frequencies lie below the first zero. Each
+individual two-frequency kernel has negative determinant for distinct modes,
+so termwise PSD cannot prove the desired coupling sign. The weighted sum
+remains unresolved, and no eigenvalues were computed. Details: B3-82. Next
+analyze the full summed kernel or derive source-specific block bounds.
