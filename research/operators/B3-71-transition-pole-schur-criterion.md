@@ -53,6 +53,15 @@ coupling and the transition inverse (when `C+eta I>0`):
 
     C+eta I > 0,   a+eta - b*(C+eta I)^(-1)b >= 0.
 
+There is also a convenient sufficient condition: if `C>=0` and the unshifted
+effective scalar `t=a-b*C^(-1)b` satisfies `t>=-eta`, then completion of
+squares gives
+`(x,y)*S(x,y) >= -eta |y|^2 >= -eta (||x||^2+|y|^2)`.
+For semidefinite `C`, this statement uses the range condition and
+`C^†`. This sufficient condition can be easier to estimate than the exact
+shifted Schur criterion, but it still requires the transition-to-pole mixed
+term and an inverse/Gram bound.
+
 Thus a positive pole diagonal, even combined with a positive transition
 diagonal, does not establish the required lower bound. Reflection removes
 even/odd cross terms; it does not remove the within-sector vector `b`.

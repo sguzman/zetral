@@ -2088,7 +2088,9 @@ each sector. In a parity sector, write the block as `[[C,b],[b*,a]]`. If
 `C>0`, positivity is equivalent to `a-b*C^{-1}b>=0`; for a lower bound
 `-eta`, apply this to the shifted block with `C+eta I` and `a+eta`. Thus a
 positive pole Rayleigh quotient alone is insufficient; the effective pole
-quantity must include the transition coupling. A positive 2x2 countermodel
+quantity must include the transition coupling. A useful sufficient variant
+is `C>=0` and unshifted effective scalar `a-b*C^{-1}b>=-eta`, by completing
+the square and using `|y|^2<=||(x,y)||^2`. A positive 2x2 countermodel
 with unit diagonal and off-diagonal `1+epsilon` has least eigenvalue
 `-epsilon`, falsifying a diagonal-only criterion. This is not a Weil-form
 counterexample and does not establish the source's missing bound. Exact
