@@ -1245,13 +1245,23 @@ Campaign file: `research/CAMPAIGN-94.md`.
   add genuinely new arithmetic spectral degrees of freedom. PWPB-03.69's
   newly published `Roadmap.lean` clarifies the formal RH proof's three-input
   interface (`Green`, `VWin`, `HypsAlt`) but contributes no operator itself.
-  New source navigation finds operator-bearing-looking fields inside
-  `HypsAlt` (`B.Q`, matrix families, Hermitian identities and norm bounds),
-  but the available descriptions are draft and explicitly unverified, and
-  `DefiniteSideCondition` does not assert definiteness. Prioritize exact
-  inspection of those pinned Lean types for a common space, operator domain,
-  spectral parameter and trace identity before pursuing the more diffuse
-  windowed prime-sum route. B3-68 records the scope and falsification tests.
+  Targeted exact-source audit at the 2026-11-20 release commit confirms
+  `B.Q : IndefiniteRealisation`; `RealTBAlt` packages that arithmetic record
+  with weight, vector, Fourier/bar, `OMDat` and `OMPins` fields. `OMDat.lev`
+  is an algebraic group action on a lattice module and `OMDat.xi` is a
+  character-valued map, not a complex spectral parameter. These records do
+  not directly specify an HP operator, domain, resolvent or zero trace.
+  Direct identification is falsified; extraction from the wider package
+  remains open. `RowsU` gives an exact positive-definite finite metric
+  factorization `HV = (X0⁻¹)ᴴ X0⁻¹` at each infinite place and a bound on a
+  selected column-chain matrix. This is not a self-adjointness or zero-trace
+  identity. Next audit `RealDat3`/`FWTie`/`OMPins` for metric symmetry and
+  spectral identities. The exact `FWTie` record ties cusp-form and Weil
+  modules with local weight/normalization and vector-evaluation identities;
+  it is representation data, not itself a self-adjoint spectral family.
+  `LawsJ`, `OMPins`, and `OneMapTieC` are the next targeted source checks.
+  B3-68 contains exact source links and the limited
+  conclusion; no full archive build was done.
   PWPB-03.68 has now checked Skelly's conditional sampling-to-compression
   chain and found no internal gap in §§5.1–5.5/Theorem 1.6; the classical
   sampling inputs and the zero-indexed global model remain imported. Further

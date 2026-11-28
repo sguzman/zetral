@@ -1,6 +1,6 @@
 # Research state
 
-## Current investigation checkpoint — XCVII / PWPB-03 (2026-11-27)
+## Campaign context — XCVII / PWPB-03 (research status through 2026-11-27)
 
 ### Major external development (2026-11-27)
 
@@ -1510,3 +1510,47 @@ Pontryagin space, closed operator/domain, complex spectral parameter and
 trace or resolvent identity. The scoped question, acceptance tests and
 negative-result criteria are in
 `research/operators/B3-68-hypsalt-operator-bearing-interface.md`.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.71 (2026-11-28)
+
+Targeted exact-source inspection of four declarations from the Alpöge release
+at commit `9110120cdc195ee8d2fb08d2adac8b1747912d8f` refined the .70 lead.
+`B.Q` is an `IndefiniteRealisation` data record; the larger `RealTBAlt`
+package includes weights, vectors, Fourier/bar ties, and `OMDat`/`OMPins`.
+In `OMDat`, `lev` is an algebraic group action on a lattice module and `xi`
+is an automorphic character map, not a complex spectral variable. Those
+records do not themselves declare a self-adjoint operator domain, resolvent
+or zero-counting trace/determinant. This rules out only identifying the
+records directly with the desired HP operator; extraction from the package
+remains open. The archive was not downloaded or built. Exact source scope and
+links are in `research/operators/B3-68-hypsalt-operator-bearing-interface.md`.
+
+Next inspect `RowsU` and the `RealDat3`/`FWTie`/`OMPins` dependencies for a
+hidden operator-valued identity and trace its use into the prime-sum estimate.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.72 (2026-11-28)
+
+Exact `RowsU` source inspection reveals a positive-definite finite metric
+factorization: at each infinite place, an invertible matrix `X0(v)` satisfies
+`(X0(v)⁻¹)ᴴ X0(v)⁻¹ = HV.map(v.embedding)`. Hence the embedded Hermitian
+matrix is positive definite, since its quadratic form is
+`‖X0(v)⁻¹ z‖²` for nonzero `z`. `RowsU` also gives a norm bound on a selected
+column-chain matrix. This is useful operator-relevant arithmetic structure,
+but not a self-adjoint operator or zero correspondence: no spectral
+parameter/resolvent/zero trace is present in this identity, and symmetry of
+the chain map in this metric has not been established. See B3-68 and
+PWPB-03.72. Next audit the `RealDat3`/`FWTie`/`OMPins` conditions for such
+symmetry or spectral identities.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.73 (2026-11-28)
+
+Read the exact `FWTie` record from the same pinned Alpöge release. It packages
+linear equivalences between cusp-form modules and Weil modules, local-place
+and weight matching, normalization identities, and evaluation identities
+against selected vectors; its `ev`/`ev0` fields concern existence and
+uniqueness of an intertwining evaluation map. This is substantial
+representation-theoretic data but the record itself declares no self-adjoint
+one-parameter family or spectral trace. The `LawsJ`, `OMPins`, and
+`OneMapTieC` contents remain unexpanded, so no general obstruction follows.
+Source details are in B3-68. Next inspect those exact fields and test whether
+any produce metric symmetry or a complex spectral parameter.

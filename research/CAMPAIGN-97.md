@@ -1802,3 +1802,66 @@ complex spectral parameter, trace formula or zero correspondence. An
 indefinite form is not itself a no-go because an additional Krein/Pontryagin
 realization could exist. Full question, criteria and sources:
 `research/operators/B3-68-hypsalt-operator-bearing-interface.md`.
+
+## XCVII PWPB-03.71 — Type audit of the `HypsAlt` realization (2026-11-28)
+
+Read four targeted files from the 2026-11-20 Alpöge release at source commit
+`9110120cdc195ee8d2fb08d2adac8b1747912d8f`; no archive download or Lean
+build was performed. In `DefiniteSideCondition.lean`, `qRealOfBundle b` is
+definitionally `b.B.Q`, typed as `IndefiniteRealisation`; the condition is a
+universal implication ending in `RowsU` and does not assert positive
+definiteness of that realization. `IndefRRealT.lean` defines the realization
+as a record with `RealDat3`, a semilinear map, weak characterization, and
+identifications/arithmetic data. `IndefRRealTB.lean` packages it with a
+`CoreJ`, weights, vectors, Fourier/bar ties, and `OMDat`/`OMPins` fields.
+`OneMapT.lean` defines `OMDat`; its `lev` is an algebraic group action on a
+lattice module, while its `xi` is an automorphic character-valued map, not a
+complex spectral variable. These records do not themselves declare a
+self-adjoint operator domain, resolvent, or trace/determinant with the zeta
+zero divisor.
+
+This falsifies the direct identification of `B.Q` or `OMDat` with a
+Hilbert–Pólya operator. It does not falsify constructing one from this richer
+package: the missing step would be a common Hilbert/Pontryagin realization,
+an operator extracted from the algebraic action, and an analytic theorem
+linking its spectral parameter to zeros. The exact `RowsU` and the
+`RealDat3`/`FWTie`/`OMPins` dependency chain remain to be audited. Full scope
+and source links:
+`research/operators/B3-68-hypsalt-operator-bearing-interface.md`.
+
+## XCVII PWPB-03.72 — Positive metric hidden in the `RowsU` certificate (2026-11-28)
+
+Read the exact `RowsU` definition in `PtKOfReal.lean` at the pinned
+2026-11-20 source commit. It includes, at every infinite place `v`, a complex
+matrix `X0(v)` with unit determinant and
+
+    (X0(v)⁻¹)ᴴ X0(v)⁻¹ = HV.map(v.embedding).
+
+Writing `M = X0(v)⁻¹`, for every nonzero vector `z` the right-hand Hermitian
+form satisfies `zᴴ Mᴴ M z = ‖Mz‖² > 0`. Thus `RowsU` explicitly certifies a
+positive-definite finite-dimensional metric at the archimedean places. This
+is a source-verified structural contribution that the prior unverified prose
+had not exposed precisely. The same row gives height/lattice conditions and
+an operator-norm bound on a selected column-chain matrix.
+
+This does not produce an HP operator: the factorized metric is finite
+dimensional, and the bounded chain matrix is not asserted self-adjoint in
+that metric, nor does the identity provide a complex spectral parameter,
+resolvent trace, or zero divisor. The useful next check is whether
+`RealDat3`/`FWTie`/`OMPins` impose metric symmetry or spectral identities on
+those chain maps. Exact derivation and source pin are in
+`research/operators/B3-68-hypsalt-operator-bearing-interface.md`.
+
+## XCVII PWPB-03.73 — The Fourier/Weil tie is representation data (2026-11-28)
+
+Targeted inspection of `FWTie.lean` at the same pinned source commit shows
+that `FWTie` consists of algebra compatibility, linear equivalences between
+cusp-form modules and Weil modules, local-place/weight and normalization
+identities, and evaluation identities against selected vectors. The `ev` and
+`ev0` fields control whether an intertwining linear map realizes those
+evaluations. This is genuine representation-theoretic compatibility
+structure and may be a starting point for an operator derived from the
+arithmetic family. The record itself does not state a self-adjoint
+one-parameter family or a spectral trace. The further `LawsJ`, `OMPins` and
+`OneMapTieC` fields have not yet been expanded, so no broader no-go is
+claimed. Exact source link and scope are recorded in B3-68.

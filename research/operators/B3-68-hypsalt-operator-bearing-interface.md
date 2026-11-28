@@ -1,8 +1,7 @@
 # B3-68 — Operator-bearing fields in the formal RH proof interface
 
-Date: 2026-11-28. Status: source-navigation lead and falsification plan.
-This note does not establish a Hilbert–Pólya construction or independently
-audit the Alpöge Lean archive.
+Date: 2026-11-28. Status: targeted exact-source type audit (not a build or
+proof audit). This note does not establish a Hilbert–Pólya construction.
 
 ## Question
 
@@ -14,17 +13,52 @@ operator with a complex spectral parameter and a proved zero correspondence?
 
 The pinned `Roadmap.lean` interface proves RH from `Green`, `VWin` and a
 nonempty `HypsAlt ... DefiniteSideCondition` witness. Its top-level theorem
-does not itself state an operator. The upstream roadmap repository documents
-the three-input implication and describes `HypsAlt` as a 46-field record. A
-separate source-navigation site for the 2026-11-20 archive describes its
-bundle `B` as containing an indefinite realization `B.Q`; it says the
-resulting `RowsU` data include matrix families at infinite places, a Hermitian
-identity, operator-norm bounds and column bounds. It also explicitly says
-that `DefiniteSideCondition` is a name only: the condition does not assert
-that the form is definite. These descriptions are marked drafted and
-not human-checked against the code. Zetral has not unfolded or compiled the
-large archive. They are leads to exact declarations, not verified source
-theorems.
+does not itself state an operator. I inspected targeted Lean source files at
+release commit `9110120cdc195ee8d2fb08d2adac8b1747912d8f`, without downloading
+or compiling the archive:
+
+* `DefiniteSideCondition.lean` defines `qRealOfBundle b := b.B.Q` and gives
+  its type as `IndefiniteRealisation ...`. `DefiniteSideCondition` is a
+  universal implication whose conclusion is `RowsU`; this declaration does
+  not itself assert that `Q` is positive definite.
+* `IndefRRealT.lean` shows that `IndefiniteRealisation` is a data record. It
+  contains a `RealDat3`, a semilinear map `sEE`, a weak-characterization
+  field, identifications with the selected row-side data, and arithmetic and
+  frame data. This is a structured realization package, not by itself a
+  self-adjoint-operator declaration.
+* `IndefRRealTB.lean` defines `RealTBAlt`, containing a `CoreJ`, that
+  realization package, weight-family and vector data, `FWTie`/`BarTie`, and
+  `OMDat`/`OMPins` fields.
+* `OneMapT.lean` defines `OMDat`. Its `lev` field is a group action
+  `G → (lattice module) →ₗ (lattice module)`. Other fields concern coefficient
+  extensions, finite-rank arithmetic data, polynomial maps and models. Its
+  `xi` field is a character-valued map on an adelic unit group, not a complex
+  spectral variable. The record has no declared operator domain, resolvent,
+  self-adjointness predicate, or trace/determinant with zero divisor.
+* The exact `RowsU` definition in `PtKOfReal.lean` asks for a finite column
+  chain and an invertible complex matrix `X0(v)` at each infinite place, with
+  `(X0(v)⁻¹)* X0(v)⁻¹ = HV.map(v.embedding)`, plus height, norm and lattice
+  bounds. Thus the embedded Hermitian matrix is positive definite: for every
+  nonzero vector `z`, its quadratic form is
+  `‖X0(v)⁻¹ z‖² > 0`. This is a genuine finite-dimensional positive metric
+  certificate in the arithmetic package. The accompanying norm estimate is
+  on a selected chain matrix; neither statement gives its self-adjointness or
+  a zero-counting trace.
+* `FWTie.lean` ties algebraic cusp-form modules to Weil modules by linear
+  equivalences, local-place/weight and normalization identities, and
+  evaluation identities against selected vectors. Its `ev` and `ev0` fields
+  concern existence and uniqueness of an intertwining map for those
+  evaluations. This is substantial representation-theoretic compatibility
+  data, but the inspected `FWTie` record itself does not declare a
+  one-parameter self-adjoint operator or a spectral trace.
+
+These exact type statements rule out identifying `B.Q` or an `OMDat` record
+itself with the desired Hilbert–Pólya operator. `RowsU` does supply a
+positive-definite finite-dimensional metric factorization, which is a
+concrete operator-relevant structural fact; it does not yet turn the chain
+maps into self-adjoint operators or connect their spectra to zeros. The
+source-navigation site's broader prose remains draft and unverified; the
+conclusions above are taken from targeted Lean source text instead.
 
 The three inputs appear structurally different: `Green` is documented as a
 finite-field cuspidal-character classification; `VWin` as a family of
@@ -35,10 +69,15 @@ turn `Green` or `VWin` directly into an operator. That prioritization is an
 inference from the documented interfaces, not a proved obstruction for the
 other inputs.
 
-## Falsification criteria
+## Falsification and remaining extraction problem
 
-The candidate route fails as a direct Hilbert–Pólya construction if the exact
-Lean types show any of the following without an additional construction:
+The direct-object proposal is falsified at the type level: the inspected
+records are arithmetic realization and group-action data, not a
+self-adjoint operator with the required spectrum. The positive metric
+factorization provides a possible setting for further finite-dimensional
+operator analysis. The broader route would fail within these data if exact
+inspection and proof tracing show any of the following with no way to supply
+the missing structure:
 
 1. `B.Q` is only an indefinite quadratic/Hermitian datum, with no specified
    Hilbert or Pontryagin completion and no closed densely defined operator.
@@ -57,17 +96,13 @@ not establish self-adjointness or spectral correspondence.
 
 ## Next exact inspection
 
-Inspect the pinned release declarations named by the roadmap for
-`BundleCondition`, `qRealOfBundle`, `IndefiniteRealisation`,
-`IndefiniteRealisationJoin`, `RowsU`, and `DefiniteSideCondition`. For each,
-record the coefficient field, form signature, underlying space, domain,
-adjoint/symmetry statements, index parameters, and all dependence on the
-family variables. Trace the exact theorem path from those data into the
-windowed prime-sum estimate. Do not download or build the full archive merely
-to obtain a source map; use the small theorem interface and targeted source
-readback if available. Then attempt either (a) a common-space operator
-construction with a sourced trace identity or (b) a precise obstruction to
-extracting one from these fields alone.
+Next audit the exact `RealDat3` / `FWTie` / `OMPins` dependencies, especially
+the unreduced `LawsJ`, `OMPins`, and `OneMapTieC` fields, for invariance or
+symmetry of the selected chain maps under the positive metric. Then trace the
+exact path into the windowed prime-sum estimate. Any proposed operator must
+explain the finite algebraic group action's passage to an unbounded
+self-adjoint operator and identify its spectral parameter and zero divisor.
+Do not download or build the full archive merely for source navigation.
 
 ## Acceptance and verification
 
@@ -78,4 +113,4 @@ theorem identifying its spectral data with zeta zeros. Accept a negative
 result only within the class actually represented by the audited fields.
 Separately record every imported theorem, unstated assumption and gap.
 
-Sources: [pinned roadmap Lean interface](https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/lean/Roadmap.lean), [upstream roadmap and build scope](https://github.com/rh-lean-roadmap/rh-lean-roadmap), [source-navigation description of `DefiniteSideCondition`](https://riemann.tamnd.com/step/definite-side-condition-def/), [source-navigation description of `HypsAlt`](https://riemann.tamnd.com/step/hyps-alt-def/), [three-input reduction description](https://riemann.tamnd.com/step/zero-free-all-of-green-v-win/). The latter site's pages explicitly say the text is draft and has not been checked against the Lean code; Zetral treats it only as a navigation aid.
+Sources: [pinned `DefiniteSideCondition.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DefiniteSideCondition.lean), [pinned `IndefRRealT.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/IndefRRealT.lean), [pinned `IndefRRealTB.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/IndefRRealTB.lean), [pinned `OneMapT.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/IndefiniteReal/OneMapT.lean), [pinned `PtKOfReal.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/PtKOfReal.lean), [pinned `FWTie.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/IndefiniteReal/FWTie.lean), [pinned RH roadmap theorem](https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/lean/Roadmap.lean). The exact files were read from the source repository at the given commit; Zetral did not build or kernel-check them.
