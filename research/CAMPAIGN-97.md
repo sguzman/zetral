@@ -1778,3 +1778,27 @@ The useful next question is whether the windowed prime-sum inequality
 complex spectral parameter and an explicit trace identity. Do not infer that
 from the conditional implication to RH alone. Full literature and scope note:
 `research/operators/B3-67-alpoge-roadmap-operator-interface.md`.
+
+## XCVII PWPB-03.70 — Operator-bearing fields inside `HypsAlt` (2026-11-28)
+
+Targeted follow-up on the three-input interface found a more precise place to
+look for operator structure. A source-navigation description of the released
+archive says the 46-field `HypsAlt` record selects bundles whose `B` field
+contains an indefinite realization `B.Q`; its row conditions include matrix
+families with Hermitian identities and operator-norm/column bounds. It also
+explicitly says the name `DefiniteSideCondition` does not assert definiteness.
+This makes the selected realization a better source-inspection target than
+trying to manufacture an operator directly from the proposition-level
+`Green` or `VWin` inputs. This prioritization is an inference from the
+documented type descriptions.
+
+Important limitation: the source-navigation pages label these descriptions
+draft and not human-checked against the Lean code. The exact small
+`Roadmap.lean` interface was inspected, but the large archive declarations
+were not unfolded, compiled or audited. Thus .70 establishes only an
+operator-bearing-source lead and a crisp falsification design; it establishes
+no common Hilbert/Pontryagin space, operator domain, self-adjointness,
+complex spectral parameter, trace formula or zero correspondence. An
+indefinite form is not itself a no-go because an additional Krein/Pontryagin
+realization could exist. Full question, criteria and sources:
+`research/operators/B3-68-hypsalt-operator-bearing-interface.md`.

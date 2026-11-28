@@ -1245,8 +1245,13 @@ Campaign file: `research/CAMPAIGN-94.md`.
   add genuinely new arithmetic spectral degrees of freedom. PWPB-03.69's
   newly published `Roadmap.lean` clarifies the formal RH proof's three-input
   interface (`Green`, `VWin`, `HypsAlt`) but contributes no operator itself.
-  Test whether the windowed prime-sum inequality admits an operator family
-  with a complex spectral parameter and an explicit trace identity.
+  New source navigation finds operator-bearing-looking fields inside
+  `HypsAlt` (`B.Q`, matrix families, Hermitian identities and norm bounds),
+  but the available descriptions are draft and explicitly unverified, and
+  `DefiniteSideCondition` does not assert definiteness. Prioritize exact
+  inspection of those pinned Lean types for a common space, operator domain,
+  spectral parameter and trace identity before pursuing the more diffuse
+  windowed prime-sum route. B3-68 records the scope and falsification tests.
   PWPB-03.68 has now checked Skelly's conditional sampling-to-compression
   chain and found no internal gap in §§5.1–5.5/Theorem 1.6; the classical
   sampling inputs and the zero-indexed global model remain imported. Further

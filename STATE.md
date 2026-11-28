@@ -1491,3 +1491,22 @@ exact scope and next design question are in
 whether the windowed prime-sum inequality can yield an operator family with
 a complex spectral parameter and a trace identity; do not infer one from the
 implication to RH.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.70 (2026-11-28)
+
+Follow-up source navigation found a more specific operator-extraction lead
+inside the formal proof's `HypsAlt` input: the source-navigation description
+reports an indefinite realization `B.Q` and associated matrix-family,
+Hermitian-identity and norm-bound data. The same description explicitly
+warns that `DefiniteSideCondition` is only a name and does not imply
+definiteness. These descriptions are draft and not human-checked against the
+Lean archive, so this is a lead and falsification plan, not a verified
+operator result. No archive build or full-source audit was run.
+
+Next inspect the exact pinned types for `BundleCondition`, `qRealOfBundle`,
+`IndefiniteRealisation`, `IndefiniteRealisationJoin`, `RowsU` and
+`DefiniteSideCondition`. Determine whether they supply a common Hilbert or
+Pontryagin space, closed operator/domain, complex spectral parameter and
+trace or resolvent identity. The scoped question, acceptance tests and
+negative-result criteria are in
+`research/operators/B3-68-hypsalt-operator-bearing-interface.md`.
