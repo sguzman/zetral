@@ -2757,3 +2757,33 @@ test, not a matrix Weil form. Details:
 `research/operators/B3-111-prime-correlation-matrix-kernel-test.md`.
 Next require a genuinely enlarged arithmetic core, not another fixed finite
 Gram symbol.
+
+### PWPB-03.124 — Countable positive prime-phase extension
+
+Extended the preceding rank calculation to countably many prime phases with
+arbitrary positive summable coefficients of total mass one. Equality in the
+triangle inequality forces all supported prime phases to align; any two
+distinct supported primes therefore confine rank-one points to one
+arithmetic progression, with only `O(T)` points up to height `T`. This still
+cannot cover the `Omega(T log T)` simple zero ordinates under RH. Three
+supported primes give only `t=0`. No finite-type or numerical input is used.
+The result concerns the spectral symbol; for infinite support, the translated
+test sum may leave the local compact-support domain, so it is not a
+construction or no-go for all prime-side forms. Details:
+`research/operators/B3-112-summable-prime-phase-rank-obstruction.md`.
+Next change the architecture to a non-translation-invariant arithmetic core
+or find a different positivity mechanism.
+
+### PWPB-03.125 — Independent audit of the global Weyl-limit step
+
+Reconstructed Suzuki Proposition 7.2's transfer and half-line limit under
+RH. The interval transfer is `U_a^{-1}U_b`; right boundary parameter zero
+gives its `12/22` quotient. Since `det H=1`, the trace coordinate has length
+at least `2(b-a)`, so the normalized tail is a true half-line and the cited
+limit-point theorem applies. Pointwise Weyl convergence upgrades to local
+uniform convergence by Cayley transforms and Montel's theorem. No sign,
+transfer, or endpoint mismatch was found. The global screw/Weyl identity,
+Hamiltonian recovery theorem, and classical limit-point result remain
+imported. Details: `research/operators/B3-113-suzuki-global-weyl-limit-audit.md`.
+Next focus on a genuinely enlarged arithmetic channel core; the outstanding
+operator gap is multiplicity rather than this scalar Weyl-limit step.

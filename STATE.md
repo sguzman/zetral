@@ -2213,3 +2213,30 @@ against the zero-side scalar measure, not a prime-side matrix Weil operator;
 the fixed-symbol obstruction B3-64 already covers its class. Details:
 B3-111. Next pursue genuinely enlarged arithmetic test states and first
 prove positivity and closability before making spectral claims.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.124 (2026-11-28)
+
+Extended the positive prime-phase rank obstruction from finite to countable
+supports with arbitrary positive summable coefficients. With at least two
+prime shifts, equality in the triangle inequality—and hence rank one—can
+occur only on a single arithmetic progression, containing `O(T)` points up
+to height `T`. This cannot cover the `Omega(T log T)` simple zero ordinates
+under RH. Three prime shifts give rank two at every nonzero ordinate. The
+proof uses no finite-type hypothesis or numerical zero data. It concerns a
+spectral-symbol postprocessing family; the infinite translated sum is not
+shown to define a local Weil form. Details: B3-112. Next investigate
+non-translation-invariant arithmetic channels or a distinct positivity
+mechanism.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.125 (2026-11-28)
+
+Independently audited the transfer, boundary, and limit-point steps in
+Suzuki's Proposition 7.2 under RH. `U_a^{-1}U_b` has the correct interval
+orientation, and right boundary parameter zero yields the stated `U_12/U_22`
+quotient. `det H=1` forces trace length to infinity; the cited half-line
+limit-point theorem gives pointwise convergence, and Cayley/Montel supplies
+locally uniform convergence. No algebraic or boundary-sign mismatch was
+found. The global screw/Weyl identity, Hamiltonian recovery, and cited
+canonical-system theorem remain imported; this is not a full source-proof
+audit. Details: B3-113. Next prioritize a zero-independent enlarged
+arithmetic channel core and its positivity/domain problem.

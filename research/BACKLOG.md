@@ -1980,27 +1980,42 @@ nonzero ordinate. This is a concrete instance of B3-64's fixed-symbol
 obstruction, not a new operator. Details:
 `research/operators/B3-111-prime-correlation-matrix-kernel-test.md`.
 
-**PWPB-03.124 — Matrix Weil form on an enlarged arithmetic core (next):**
-Hypothesis: the scalar Weil distribution can be extended to a positive
-matrix form with independent arithmetic test states without factoring
-through bounded observations of the scalar spectral space. Literature and
-prerequisites: Suzuki, arXiv:2611.33001v1, local prime-power form and
-canonical-system construction; B3-13, B3-38, B3-61–66, B3-108–111; standard
-closed-form and matrix-valued canonical-system theory. Expected information
-gain: a legitimate operator interface with a testable positivity/domain
-proof, or a precise obstruction for the smallest natural coupling. Design:
-take a two-channel compactly supported core; specify an arithmetic action of
-prime-power translations on channel indices and the involution; derive the
-full Hermitian form including archimedean terms; compare it to tensor and
-scalar-compression constructions; attempt positivity falsification on
-finite core combinations before any closure. Dependencies: fix the exact
-local Weil normalization and prove the arithmetic action respects the
-involution. Acceptance: a positive closable form plus densely defined
-self-adjoint realization and a proved link to `Q_xi`, or a rigorous
-counterexample to positivity/closability for the stated candidate. Required
-verification: independent derivation of all prime-power coefficients,
-closure/domain audit, no imported zero data, and explicit separation between
-proved operator facts and conditional spectral correspondence.
+**PWPB-03.124 COMPLETE — countable positive prime-phase family rejected:**
+The O(T)-rank-one-locus bound extends to countably many prime phases with
+positive summable coefficients; it still cannot cover the Omega(T log T)
+simple-zero ordinates. This uses no finite-type assumption, but remains a
+spectral-symbol result and not a local form construction. See
+`research/operators/B3-112-summable-prime-phase-rank-obstruction.md`.
+
+**PWPB-03.125 COMPLETE — Suzuki global Weyl-limit audit:** Independently
+checked transfer orientation, boundary parameter, infinite trace length,
+limit-point applicability, and the Montel upgrade in Proposition 7.2.
+No mismatch was found. The analytic global screw/Weyl identity, Hamiltonian
+recovery theorem, and standard canonical-system limit theorem remain imported.
+See `research/operators/B3-113-suzuki-global-weyl-limit-audit.md`.
+
+**PWPB-03.126 — Non-translation-invariant arithmetic channel core (next):**
+Hypothesis: an enlarged two-channel local Weil form can avoid the scalar
+compression and positive phase-correlation barriers if channel coupling
+depends on the test functions or local endpoint, rather than only on one
+fixed Fourier multiplier. Literature/prerequisites: Suzuki,
+arXiv:2611.33001v1 (prime-power local Weil form and de Branges chain); the
+scalar rank obstructions B3-38, B3-61–66, B3-108–112; and the B3-113
+Weyl-limit audit. Expected information gain: find
+the first genuine arithmetic state-space enlargement with a verifiable
+positivity/domain route, or prove the natural local coupling is only a
+scalar compression. Design: define two channels as distinct compactly
+supported test-function components; let prime-power translations act by
+explicit channel matrices depending on the local variable; derive the
+Hermitian form from the full Weil distribution; compute a finite test Gram
+matrix and attempt to falsify positivity. Do not feed in zero locations or
+ordinates. Dependencies: specify an involution preserving the Weil pairing
+and a common core before taking a closure. Acceptance: a positive closable
+form, a densely defined self-adjoint realization and an explicit spectral
+identity, or an exact negative direction/domain obstruction for the fully
+specified candidate. Verify prime powers, archimedean term, boundary form,
+and core density independently. If only a scalar compression or fixed
+finite-channel symbol results, reject it and record the exact obstruction.
 
 ## Selection rule
 
