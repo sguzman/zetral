@@ -2161,3 +2161,41 @@ close real zero pairs, forcing arbitrarily small disks for the derivative
 roots. This is not a model of zeta and makes no claim about actual zeta gaps.
 Details: B3-107. This closes the small-shift scalar-Weyl subcampaign. Next
 pivot to arithmetic matrix Weyl data and the multiplicity-rank bottleneck.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.120 (2026-11-28)
+
+Closed the unbounded-feature escape for the scalar-compression route: any
+linear feature defined on a simple eigenstate yields a Gram atom of rank at
+most one, whether or not the feature is bounded on the ambient Hilbert space.
+A feature undefined on that state provides no finite atom. This is an
+elementary extension of B3-38, not a new operator or novelty claim. It leaves
+open genuinely enlarged arithmetic state spaces and matrix local Weil forms.
+Details: B3-108. Next investigate whether the prime-side local Weil
+distribution supplies a zero-independent positive form on a genuinely
+enlarged channel core, tracking closability and the spectral correspondence.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.121 (2026-11-28)
+
+Proved a weighted cluster lemma: if scalar rank-one atoms of bounded total
+mass coalesce and their finite-dimensional feature vectors converge uniformly
+to one common vector, the matrix cluster limit has rank at most one. A sharp
+two-atom counterexample shows that higher cluster rank can appear only when
+channel directions vary at the shrinking cluster scale (or norms blow up).
+For moving prime phases this singles out `delta_a log p_a`; no zeta-specific
+width/scale estimate is available yet. This is an abstract design criterion,
+not an arithmetic matrix construction. Details: B3-109. Next compare actual
+finite-window cluster widths against zero-independent prime scales and test
+whether the required variation is compatible with positivity and finite mass.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.122 (2026-11-28)
+
+Retired the moving-prime cluster-rank route for the existing scalar local
+operators. Under Skelly's Hypothesis 1.5 and Theorems 1.6–1.7, each fixed
+isolating neighborhood of a distinct zero contains one simple local
+eigenvalue branch for all sufficiently large windows; its scalar weight
+tends to the analytic multiplicity. A moving or unbounded feature cannot
+raise the rank of that single spectral projection. This uses a source theorem
+not independently audited in full; B3-66 audited parts of its inference
+chain. Details: B3-110. Next seek a genuinely enlarged arithmetic channel
+space defined before spectral decomposition, or establish a positivity or
+domain obstruction to such a lift.

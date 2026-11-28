@@ -2698,3 +2698,46 @@ This closes the small-shift scalar-Weyl subcampaign. Pivot next to whether an
 arithmetic local Weil form can supply a multiplicity-sensitive matrix Weyl
 function without zero data, starting from the existing prime-feature rank
 obstructions.
+
+### PWPB-03.120 — Unbounded-feature escape test
+
+The scalar-compression rank obstruction does not depend on boundedness once
+the feature map is defined on the simple eigenstate and its positive Gram
+atom is finite. Restricting any linear map to a one-dimensional eigenspace
+still gives one channel vector, hence an outer-product atom of rank at most
+one. A partially defined feature that omits the eigenstate supplies no atom
+there; filling that gap by extra channels is additional spectral data.
+Details: `research/operators/B3-108-unbounded-feature-rank-obstruction.md`.
+This retires singular/unbounded observations of the existing scalar state as
+a way to obtain variable geometric multiplicity. It does not exclude a new
+arithmetic Hilbert space or a genuinely matrix-valued local Weil form. Next
+formulate a positive arithmetic channel core whose extra states arise before
+the spectral decomposition, or give an exact positivity/domain obstruction.
+
+### PWPB-03.121 — Cluster rank under moving arithmetic features
+
+For a bounded-mass cluster of rank-one atoms collapsing to one ordinate,
+locally equicontinuous channel features have a rank-at-most-one matrix limit.
+Rank can grow only if feature directions change on the shrinking cluster
+scale or their norms become unbounded. For moving prime phases this exposes
+the scale product `delta_a log p_a`; its required control depends on the
+actual cluster width `delta_a`. This is an abstract sharp lemma, not yet an
+application to Suzuki's finite-window spectrum. Details:
+`research/operators/B3-109-equicontinuous-cluster-rank-obstruction.md`.
+Next determine from the source's finite-window eigenvalue/weight estimates
+whether any zero-independent prime scale can produce controlled directional
+variation without destroying positivity or finite matrix mass.
+
+### PWPB-03.122 — Moving-prime scale test in the source local model
+
+The proposed `delta_a log p_a` escape is unnecessary in the existing scalar
+local-operator model. Under Skelly's Hypothesis 1.5 and Theorems 1.6–1.7, a
+fixed isolating neighborhood of each distinct zero contains exactly one
+simple local eigenvalue branch for all sufficiently large windows. A
+moving-feature Gram atom on that eigenspace is still rank one, even when its
+feature oscillates or is renormalized; only the atom's trace weight tends to
+the analytic multiplicity. Details: `research/operators/B3-110-moving-features-local-branch-obstruction.md`.
+This retires moving-prime features of the source scalar local operator as a
+geometric-multiplicity lift. It relies on the cited local eigenvalue
+bijection and does not independently audit the full source proof. Next
+require genuinely enlarged arithmetic states before spectral decomposition.

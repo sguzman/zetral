@@ -1906,6 +1906,71 @@ Cartwright and rank-one compression obstructions in B3-64–67. Formulate a
 specific arithmetic matrix kernel or retire the route with an exact
 obstruction; do not reuse prescribed zero ordinates as input.
 
+**PWPB-03.120 COMPLETE — unbounded scalar-feature rank test:** The rank-one
+compression obstruction persists for any linear feature map defined on a
+simple eigenstate and producing a finite positive Gram atom: restriction to
+the one-dimensional eigenspace gives one outer-product channel vector.
+Unboundedness does not add rank; omitting the eigenstate omits its atom. This
+does not rule out enlarging the arithmetic state space before spectral
+decomposition. See `research/operators/B3-108-unbounded-feature-rank-obstruction.md`.
+
+**Next — arithmetic channel core:** Define a positive matrix-valued local
+Weil form on a zero-independent enlarged test core, prove closability and a
+self-adjoint realization, and test whether its fibers can vary in dimension
+without simply appending scalar copies. Literature/prerequisites: Suzuki's
+prime-power local Weil distribution and matrix canonical-system theory;
+existing scalar-compression obstructions B3-38, B3-61–65, and finite-matrix
+obstruction B3-64. Information gain: either obtain a concrete construction
+with a trace/compression identity or isolate an exact positivity/domain
+obstruction. Design: start with two genuinely distinct arithmetic channels
+on the test-function core, compute the full 2x2 Weil kernel from the
+prime-power distribution (no zero input), then test positivity on the common
+core and identify the closed-form domain. Acceptance requires a proved
+positive/closable form and explicit spectral comparison, or a rigorous
+counterexample to positivity/closability for the proposed kernel. Verify
+independently all conjugations, prime-power terms, and boundary signs; do not
+infer multiplicity matching from scalar trace data alone.
+
+**PWPB-03.121 COMPLETE — equicontinuous cluster rank:** A bounded-mass
+cluster of scalar rank-one atoms has a rank-at-most-one matrix limit whenever
+its feature vectors converge uniformly to a common vector. A two-atom
+counterexample proves the regularity condition is substantive: rank two can
+emerge only from directions varying at the shrinking cluster scale (or
+unbounded norms). For prime phases the first scale to compare is
+`delta_a*log(p_a)`, where `delta_a` is the actual cluster width. No
+zeta-specific width bound or construction is claimed. See
+`research/operators/B3-109-equicontinuous-cluster-rank-obstruction.md`.
+
+**PWPB-03.122 COMPLETE — moving-prime route retired in scalar model:**
+Skelly's cited local eigenvalue bijection gives exactly one simple finite-
+window eigenvalue branch in an isolating neighborhood of each distinct zero.
+No moving feature can give a one-dimensional spectral projection a higher-
+rank Gram atom; the multiplicity remains in the limiting scalar weight.
+This is conditional on the source theorem and is not a new matrix-operator
+obstruction. See `research/operators/B3-110-moving-features-local-branch-obstruction.md`.
+
+**Next — enlarged arithmetic channel space (PWPB-03.123):** Hypothesis: the
+current scalar prime-side Weil distribution admits a positive matrix-valued
+extension only after adding genuinely independent test states, not by
+post-processing its simple spectral fibers. Prerequisites: Suzuki's
+prime-power local form, B3-13/38/58–66, and the source-conditioned single-
+branch result B3-110. Expected information gain: either produce the missing
+intrinsic matrix form/operator interface or locate an exact obstruction at
+the form level. Design: define a two-component core with a nontrivial
+arithmetic coupling (including all prime powers and the archimedean term),
+compute its quadratic form on elementary compactly supported tests, and test
+whether it is a Gram pullback of the scalar form (which would force rank one)
+or has independent positive directions. Then prove closability and specify
+the self-adjoint domain before claiming any spectral correspondence.
+Dependencies: the proposed coupling must be explicit and zero-independent;
+no matrix canonical-system theorem can supply positivity by itself.
+Acceptance: an explicit positive closable matrix form with a theorem relating
+its operator-valued spectral measure to `Q_xi`, or a rigorous sign/domain
+counterexample for the proposed coupling. Verification: derive prime-power
+and involution terms independently, test positivity on a separating finite
+set of core vectors, audit all imported closure/domain theorems, and record
+whether the spectral-rank statement is proved or remains conjectural.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
