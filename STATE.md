@@ -1945,3 +1945,15 @@ the stated existence condition is equivalent to RH, while giving no
 independent spectral approximation because the normalization can encode the
 target. Details: B3-88. Next require a normalization derived from the
 finite-aperture boundary data and investigate estimates for that choice.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.101 (2026-11-28)
+
+Suzuki's Riesz identity fixes the evaluation vector; the equal-norm
+deficiency vectors retain phases and a common scale, with relative phase
+absorbed into the extension parameter. The finite boundary data therefore
+give `W` only projectively, not up to arbitrary analytic rescaling. A fixed
+large-real base point in the upper half-plane yields nonzero target and
+finite-aperture values, defining a natural anchored normalization. The
+resulting compact-local convergence is still open. Details: B3-89. Next
+derive stability estimates for the anchored characteristic functions and
+select parameters independently of the Xi target.

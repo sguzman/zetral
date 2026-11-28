@@ -1595,23 +1595,32 @@ B3-87, the stated existence condition is equivalent to RH and is not an
 independent spectral approximation. Full argument:
 `research/operators/B3-88-normalization-tautology-suzuki-limit.md`.
 
-**PWPB-03.101 canonical boundary normalization and Fredholm stability:**
-Determine whether Suzuki's boundary-form definition of `W` forces a
-normalization at a base point (or through deficiency-vector norms) that is
-independent of the Xi target and disallows arbitrary analytic rescaling.
-Then test the associated first-kind Fredholm equations for a uniform
-resolvent or compact-local stability estimate as aperture grows. Prerequisites:
-B3-86–88 and Suzuki Sections 6–8. Information gain: distinguish a
-mathematically meaningful operator limit from a tautological target
-normalization, and locate the actual analytic barrier. Design: derive the
-normalization from boundary maps and deficiency-vector choices, identify
-which transformations are gauge-equivalent, and bound the inverse on the
-specific exponential right-hand sides (not the whole L2 space). Acceptance:
-a unique/canonical normalization with a rigorous convergence estimate, or
-a proof that the remaining first-kind equation is unstable on the required
-data. Verification: track parameter lambda and all constants; independent
-boundary-form and complex-analysis audit. No RH or novelty claim. Primary
-source: https://arxiv.org/html/2606.09096.
+**PWPB-03.101 COMPLETE — projective normalization from boundary data:**
+The Riesz identity fixes `v_z`; equal-norm one-dimensional deficiency
+vectors leave phase and common-scale gauge only, with relative phase
+absorbed into `theta`. The boundary construction thus defines `W`
+projectively, while Corollary 1.6's analytic `phi` is much freer. A fixed
+large-real anchor `z_*` gives a normalized family `W_a(z)/W_a(z_*)` and
+target `F(z)/F(z_*)`; convergence remains open. Details:
+`research/operators/B3-89-projective-normalization-suzuki.md`.
+
+**PWPB-03.102 anchored limit estimates:** Fix a large real `s_*` and
+`z_*=i(s_*-1/2)`, normalize `W(a,theta;z_*)=1`, and determine admissible
+`lambda(a),theta(a)` from operator data only. Use the Section 8 first-kind
+Fredholm equations to bound `W(a,theta;z)` uniformly on compact subsets of
+the upper half-plane and compare the limit with `F(z)/F(z_*)`. Prerequisites:
+B3-86–89 and Suzuki Sections 6–8. Information gain: replace arbitrary
+analytic gauge by a testable scalar normalization and isolate whether the
+finite-interval operators converge in the required characteristic data.
+Design: prove norm/resolvent bounds for the two exponential right-hand sides,
+track the nuisance affine coefficients and `lambda`, and use normal-family
+compactness plus an identifying equation; attempt to falsify compactness
+using singular-value estimates for the compact first-kind kernels.
+Acceptance: locally uniform convergence under assumptions weaker than RH, or
+a rigorous failure of this anchored route. Verification: retain all
+normalization constants, domain hypotheses and imported source results; no
+finite-element or zero-data substitution for proof. No RH/novelty claim.
+Primary source: https://arxiv.org/html/2606.09096.
 
 ## Selection rule
 

@@ -2377,3 +2377,18 @@ of the target to serve as a substantive operator approximation. Details and
 assumptions: `research/operators/B3-88-normalization-tautology-suzuki-limit.md`.
 Next identify a canonical normalization forced by the finite-aperture
 boundary forms and seek uniform Fredholm estimates for that restricted choice.
+
+### PWPB-03.101 — Boundary data determine only a projective normalization
+
+Suzuki's Riesz identity fixes each evaluation vector, while the two
+one-dimensional deficiency vectors are chosen with equal norms and retain
+phases plus a common scale. The relative phase is the extension parameter;
+the remaining common gauge multiplies `W` only by a scalar. Thus the
+arbitrary analytic factor in Corollary 1.6 is not supplied by the boundary
+construction. A fixed base point `z_*=i(s_*-1/2)` with sufficiently large
+real `s_*` has both `F(z_*)` and `W(a,theta;z_*)` nonzero, so
+`W(a,theta;z)/W(a,theta;z_*)` is a natural projective normalization. The
+corresponding limit to `F(z)/F(z_*)` remains unproved and is not forced by
+the earlier tautology. Full gauge audit: `research/operators/B3-89-projective-normalization-suzuki.md`.
+Next establish quantitative estimates for this anchored family and fix
+admissible parameters independently of the target.
