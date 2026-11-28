@@ -2176,7 +2176,7 @@ operator domains. Thus the string operator is unitarily equivalent to one
 grading sector of `T^2`, not identical on components. Imported Weyl/string
 spectral theorems remain; no new correspondence or multiplicity claim.
 
-**PWPB-03.141 — Critical-aperture kernel and string degeneration (active):**
+**PWPB-03.141 — Critical-aperture kernel and string degeneration (closed):**
 Question: at the first aperture `a_*` where local Weil positivity fails (if
 RH is false), does the bottom eigenvalue crossing create a quantifiable pole
 in prime-side reproducing kernels and a diagnostic degeneration of the
@@ -2191,6 +2191,27 @@ of the operator family, a gap above the ground state, endpoint conditions.
 Acceptance: prove a conditional asymptotic or a rigorous non-implication
 stating the missing overlap. Falsify with an abstract null-vector overlap
 model. Verify against the source; no RH proof or unqualified rate claim.
+
+**Disposition:** accepted as a conditional result plus scoped countermodel in
+B3-139. Norm-resolvent continuity and a simple isolated crossing yield the
+rank-one residue `lambda_a J_a(w,z)->c_w conjugate(c_z)`. Some real diagonal
+probe detects the nonzero critical vector, but the fixed string probes can
+have zero residue; no string-parameter rate follows. The source does not prove
+the simplicity/nonzero-overlap hypotheses. See
+`research/operators/B3-139-critical-aperture-resolvent-pole.md`.
+
+**PWPB-03.4 literature refresh (2026-11-28):** The independent Alpöge–Claude
+reconstruction's current 26 November status identifies unresolved classical
+exposition obligations including theta-lift normalization and odd transfer,
+and records corrections to earlier exposition arguments. The status separates
+those gaps from the independently reported Lean certification; it is not
+evidence against the formal theorem. Re-enter this campaign through the
+operator question: can the theta-lift/Gram data support a zero-independent
+self-adjoint realization with a proved zero spectral map? Direct finite
+comparison and determinant routes were already rejected in PWPB-03.5–.6.
+Next investigate a precisely defined transfer/composition or common-space
+limit, while auditing prerequisites and possible obstructions. Source:
+https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/docs/STATUS.md
 
 ## Selection rule
 

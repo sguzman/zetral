@@ -2447,11 +2447,36 @@ Details: B3-138. Source canonical/string spectral theorems remain imported;
 the exact atom weights are `2m_gamma`, not geometric multiplicities. No RH
 proof, Lean check or human review.
 
-## Active campaign — XCVII / PWPB-03.141 (2026-11-28)
+## Latest continuation checkpoint — XCVII / PWPB-03.141 (2026-11-28)
 
-Study the first critical aperture at which local Weil-form positivity fails
-if RH is false. The question is whether the bottom eigenvalue crossing
-produces a precise pole in prime-side reproducing kernels and a detectable
-degeneration of the local string parameters, beyond the existing qualitative
-kernel-unboundedness criterion. See the backlog for assumptions, design,
-possible null-overlap counterexamples, acceptance criteria, and literature.
+B3-139 establishes norm-resolvent continuity of the rescaled source family
+from its common-domain bounded-perturbation decomposition. Under a simple
+isolated zero crossing, the reproducing kernel has rank-one leading residue
+`lambda_a J_a(w,z) -> c_w conjugate(c_z)`. At least one real diagonal
+evaluation detects the null vector, but an abstract compact-resolvent model
+shows the fixed coordinates `J_a(i,0)` and `J_a(i,i)` can miss it. No
+asymptotic for the string coefficients follows without arithmetic overlap
+information; the source does not establish simplicity or those overlaps.
+Details: `research/operators/B3-139-critical-aperture-resolvent-pole.md`.
+
+The latest literature check found the 2026-11-26 status of the independent
+Alpöge–Claude human reconstruction. It lists unresolved conventional-exposition
+obligations for theta-lift normalization/odd transfer among other blocks and
+corrects earlier exposition arguments. This is distinct from the Lean-checked
+RH result and supplies no operator. PWPB-03.141 is closed at this conditional
+pole/obstruction result; the next campaign returns to the operator-extraction
+question in PWPB-03.4, with focus on whether any lift/Gram construction yields
+a natural self-adjoint operator and provable zero spectral correspondence.
+
+## Active campaign — XCVII / PWPB-03.4 (2026-11-28)
+
+Resume the source-pinned audit of the formal RH proof's theta-lift and Gram
+data for an operator construction. The direct finite comparison operator and
+its determinant have already failed as direct encodings (PWPB-03.5–.6); seek
+an explicit common-space limit, transfer/composition, or a scoped obstruction.
+Any candidate must specify its Hilbert space, domain, self-adjointness,
+resolvent class, and theorem mapping spectrum and multiplicity to zero data.
+Use the updated reconstruction status as evidence about the classical
+exposition boundary, not as evidence against the formal theorem. No spectral
+correspondence is currently known from these data. See `research/BACKLOG.md`
+and `research/CAMPAIGN-97.md`.

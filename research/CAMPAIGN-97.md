@@ -3104,3 +3104,33 @@ conditions. Acceptance: prove a precise conditional asymptotic or a rigorous
 non-implication with the missing overlap stated. Falsify with an abstract
 null-vector overlap model before asserting kernel blow-up rates. Verify
 against Suzuki's theorem and keep all conclusions conditional; no RH proof.
+
+### PWPB-03.141 disposition — conditional pole and coordinate obstruction
+
+B3-139 proves norm-resolvent continuity for the source's rescaled common-domain
+family from the §6.4 decomposition: its uniformly bounded perturbations are
+strongly continuous, and multiplication by a compact fixed resolvent turns
+that convergence into norm convergence. If the first zero eigenvalue is simple
+and isolated, Riesz projection decomposition gives
+`lambda_a J_a(w,z) -> c_w conjugate(c_z)`, with `c_z` the evaluation overlap
+of the critical null vector. The nonzero compactly supported null vector has a
+nonzero Fourier transform at some real frequency, so at least one real
+diagonal coordinate has a `1/lambda_a` pole under these hypotheses.
+
+The pole is not forced in the fixed coordinates `J_a(i,0)` and `J_a(i,i)`
+used by the local string normalization: their leading residues are respectively
+`c_i conjugate(c_0)` and `|c_i|^2`. A compact-resolvent abstract crossing with
+null vector orthogonal to both selected probes makes these coordinates finite
+while another diagonal evaluation diverges. This is not an arithmetic Weil
+operator model. Therefore no asymptotic for `kappa`, string length or mass is
+proved; source simplicity and nonzero-overlap premises are not established.
+Full statement and derivation: `research/operators/B3-139-critical-aperture-resolvent-pole.md`.
+
+Literature refresh (2026-11-28): the current Alpöge–Claude reconstruction
+status, dated 26 November, lists specific human-exposition gaps in theta-lift
+normalization/odd transfer and other arithmetic inputs, and records corrections
+to earlier arguments. It explicitly distinguishes this working reconstruction
+from the kernel-checked Lean theorem and does not allege a defect in that formal
+proof. This makes operator extraction from the lift/Gram data a live separate
+question; no operator or zero correspondence follows from the RH theorem.
+Source: https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/docs/STATUS.md
