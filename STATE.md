@@ -2030,3 +2030,18 @@ different heights tend exponentially to zero or infinity, unlike the
 finite nonzero Xi target. Thus any possible negative shift must satisfy
 `limsup log L(a)/a<=0`. Details: B3-96. Next study subexponential shifts
 with `L(a)/lambda_a->infinity`.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.108 (2026-11-28)
+
+The subexponential negative shift must suppress the zero-shift evaluation
+mass at `z=0`: any target-convergent family requires
+`J_{a,-L}(0,0)/J_{a,0}(0,0)->0`. This ratio is exactly the mean of
+`mu/(mu+L)` under the inverse-weighted spectral measure of the constant
+function, so the measure must concentrate at `mu=o(L)`. More sharply,
+`Q_W^a(1)<=4 ell_infinity`; form Cauchy–Schwarz and
+`(A_a+L)^-1<=L^-1I` give
+`J_{a,-L}(0,0)~2a/L` whenever `aL->infinity`. Together with
+`J_{a,0}(0,0)>=a^2/ell_infinity`, this proves denominator suppression on
+that range. It does not control off-diagonal kernels or establish a target
+limit. Details: B3-97. Next estimate the off-diagonal spectral mass relative
+to this shrinking denominator.

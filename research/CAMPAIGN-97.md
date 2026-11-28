@@ -2496,3 +2496,22 @@ negative shift that could yield the target must satisfy
 `limsup log L(a)/a<=0`. Subexponential negative shifts remain open. Full estimates and scope:
 `research/operators/B3-96-superexponential-negative-shift-obstruction.md`.
 Next study subexponential shifts with `L(a)/lambda_a->infinity`.
+
+### PWPB-03.108 — Necessary spectral cutoff for negative shifts
+
+For `lambda=-L`, the zero-shift rank-one approximation implies that any
+projective family with a different limit must have
+`J_{a,-L}(0,0)/J_{a,0}(0,0)->0`; otherwise a subsequence retains the B3-92
+rank-one shape. The ratio is exactly the expectation of `mu/(mu+L)` under
+the inverse-weighted spectral measure of the constant function. Under RH,
+`Q_W^a(1)<=4 ell_infinity`; form Cauchy–Schwarz and the operator bound
+`(A_a+L)^-1<=L^-1I` yield
+
+    2a/L * (1+2 ell_infinity/(aL))^-1
+      <= J_{a,-L}(0,0) <= 2a/L.
+
+Thus the necessary cutoff condition is automatically met if `aL->infinity`,
+including many subexponential scales. This only controls the anchor value;
+the off-diagonal kernel may be larger on the `o(J_{a,0}(0,0))` scale and
+remains unresolved. Full derivation: `research/operators/B3-97-necessary-spectral-cutoff.md`.
+Next estimate the off-diagonal residual in the shifted RKHS norm.

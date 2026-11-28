@@ -1672,21 +1672,31 @@ anchored ratios across different heights, excluding the target. Therefore
 a viable negative shift must be subexponential. Details:
 `research/operators/B3-96-superexponential-negative-shift-obstruction.md`.
 
-**PWPB-03.108 — Subexponential negative-shift scales:** Analyze
-`lambda(a)=-L(a)` with `L(a)/lambda_a->infinity` and
-`limsup log L(a)/a<=0` (allowing `L(a)` to tend to zero). Hypothesis:
-the evaluation-vector spectral measure may have a nontrivial cutoff at
-eigenvalues comparable to `L(a)`, producing a new kernel distinct from both
-the zero-shift rank-one limit and the L2 Gram limit. Prerequisites: B3-89–96
-and RH-conditional form spectral representation. Expected information gain:
-determine whether any non-edge negative shift can escape the projective
-obstruction. Design: express `J_{a,-L}` through the Stieltjes transform of
-the spectral measures of `e_z`; derive uniform bounds for their tails and
-possible scaling limits. Dependencies: aperture-uniform spectral measures
-and high-energy estimates for exponential vectors. Acceptance: either prove
-a locally uniform limiting kernel and test it against the target, or prove
-the anchored ratio obstruction for a nonempty class of intermediate scales.
-Verification: explicit tail estimates and compact dependence; no numerical
+**PWPB-03.108 COMPLETE — necessary negative-shift spectral cutoff:** Any
+shifted family escaping the zero-shift projective limit must have
+`J_{a,-L}(0,0)/J_{a,0}(0,0)->0`; this ratio is the expectation of
+`mu/(mu+L)` under the inverse-weighted spectral measure of the constant.
+The RH source bound `Q_W^a(1)<=4 ell_infinity` gives
+`J_{a,-L}(0,0)~2a/L` if `aL->infinity`, so denominator suppression is
+automatic there. This does not determine the off-diagonal kernel. Details:
+`research/operators/B3-97-necessary-spectral-cutoff.md`.
+
+**PWPB-03.109 — Off-diagonal negative-shift kernel:** For subexponential
+`L(a)` with `L(a)/lambda_a->infinity` and `aL(a)->infinity`, determine
+whether the shifted kernel off-diagonal is also `o(J_{a,0}(0,0))` or instead
+produces a second channel after the anchor shrinks to `2a/L`. Hypothesis:
+the target would require a non-rank-one residual whose scale is comparable
+to `a/L`, while the zero-shift residual is only known as `o(m_a)`. Prerequisites:
+B3-92–97 and local spectral measures for the evaluation vectors. Expected
+information gain: decide whether the remaining negative-shift route has
+enough spectral mass to form the target's nontrivial analytic shape. Design:
+decompose `J_{a,-L}(w,z)` into its constant-function channel and orthogonal
+spectral remainder; derive compact-uniform bounds using Stieltjes transforms
+and the explicit form energy. Dependencies: quantitative aperture-dependent
+spectral measures and residual kernel rates. Acceptance: prove rank-one
+collapse at the `a/L` scale or construct/identify a non-rank-one limiting
+kernel on a compact in the upper half-plane. Verification: separate the
+anchor estimate from off-diagonal control; state RH dependence; no numerical
 zeros or FEM. No novelty claim. Primary sources:
 https://arxiv.org/html/2606.09096 and https://arxiv.org/html/2611.33001.
 
