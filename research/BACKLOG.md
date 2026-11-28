@@ -1971,6 +1971,37 @@ and involution terms independently, test positivity on a separating finite
 set of core vectors, audit all imported closure/domain theorems, and record
 whether the spectral-rank statement is proved or remains conjectural.
 
+**PWPB-03.123 COMPLETE — positive prime-correlation kernel rejected:** For
+the PSD two-channel Gram matrix built from a positive convex combination of
+prime phases, rank one occurs at at most `O(T)` parameters, while the simple
+zeta ordinates have `Omega(T log T)` density. Under RH it therefore fails
+rank matching at some simple zero; three prime phases give rank two at every
+nonzero ordinate. This is a concrete instance of B3-64's fixed-symbol
+obstruction, not a new operator. Details:
+`research/operators/B3-111-prime-correlation-matrix-kernel-test.md`.
+
+**PWPB-03.124 — Matrix Weil form on an enlarged arithmetic core (next):**
+Hypothesis: the scalar Weil distribution can be extended to a positive
+matrix form with independent arithmetic test states without factoring
+through bounded observations of the scalar spectral space. Literature and
+prerequisites: Suzuki, arXiv:2611.33001v1, local prime-power form and
+canonical-system construction; B3-13, B3-38, B3-61–66, B3-108–111; standard
+closed-form and matrix-valued canonical-system theory. Expected information
+gain: a legitimate operator interface with a testable positivity/domain
+proof, or a precise obstruction for the smallest natural coupling. Design:
+take a two-channel compactly supported core; specify an arithmetic action of
+prime-power translations on channel indices and the involution; derive the
+full Hermitian form including archimedean terms; compare it to tensor and
+scalar-compression constructions; attempt positivity falsification on
+finite core combinations before any closure. Dependencies: fix the exact
+local Weil normalization and prove the arithmetic action respects the
+involution. Acceptance: a positive closable form plus densely defined
+self-adjoint realization and a proved link to `Q_xi`, or a rigorous
+counterexample to positivity/closability for the stated candidate. Required
+verification: independent derivation of all prime-power coefficients,
+closure/domain audit, no imported zero data, and explicit separation between
+proved operator facts and conditional spectral correspondence.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its

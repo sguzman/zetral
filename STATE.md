@@ -2199,3 +2199,17 @@ not independently audited in full; B3-66 audited parts of its inference
 chain. Details: B3-110. Next seek a genuinely enlarged arithmetic channel
 space defined before spectral decomposition, or establish a positivity or
 domain obstruction to such a lift.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.123 (2026-11-28)
+
+Falsified a concrete positive two-channel prime-correlation matrix symbol.
+For `phi(t)=sum c_p exp(i t log p)` with positive coefficients on at least
+two primes, the PSD Gram matrix `[[1,phi],[conj(phi),1]]` has rank one only
+on an arithmetic progression with `O(T)` points up to height `T`. Conrey's
+simple-zero density gives `Omega(T log T)` distinct ordinates, so under RH it
+cannot have rank one at every simple zeta zero. With three primes, the only
+rank-one point is zero. This is a zero-independent prime-phase filter tested
+against the zero-side scalar measure, not a prime-side matrix Weil operator;
+the fixed-symbol obstruction B3-64 already covers its class. Details:
+B3-111. Next pursue genuinely enlarged arithmetic test states and first
+prove positivity and closability before making spectral claims.

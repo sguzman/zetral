@@ -2741,3 +2741,19 @@ This retires moving-prime features of the source scalar local operator as a
 geometric-multiplicity lift. It relies on the cited local eigenvalue
 bijection and does not independently audit the full source proof. Next
 require genuinely enlarged arithmetic states before spectral decomposition.
+
+### PWPB-03.123 — Positive prime-correlation kernel falsification
+
+Tested the concrete PSD symbol `B(t)=[[1,phi(t)],[conj(phi(t)),1]]`, where
+`phi(t)` is a positive convex combination of prime phases
+`exp(i t log p)`. For support on at least two primes, rank one occurs only
+on an arithmetic progression with `O(T)` points up to height `T`, whereas
+Conrey plus Riemann–von Mangoldt give `Omega(T log T)` distinct simple zero
+ordinates. Under RH the exact rank-one requirement at all simple zeros is
+therefore impossible. With at least three prime phases, the only rank-one
+point is `t=0`. One-prime support has constant rank one and cannot address
+multiple zeros if any exist. This is a scalar spectral-measure postprocessing
+test, not a matrix Weil form. Details:
+`research/operators/B3-111-prime-correlation-matrix-kernel-test.md`.
+Next require a genuinely enlarged arithmetic core, not another fixed finite
+Gram symbol.
