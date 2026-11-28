@@ -1699,7 +1699,8 @@ Cartwright assumptions without a new zero-density argument.
 
 ## XCVII PWPB-03.67 — Fixed analytic features collapse to one channel (2026-11-28)
 
-Extended the one-point derivative-jet calculation B3-16. Under RH, Suzuki's
+Specialized the one-point derivative-jet calculation B3-16 to any fixed
+finite family of evaluation/derivative features at fixed points. Under RH, Suzuki's
 Theorem 8.2 gives `J_a(w,z)/J_a(0,0) -> conjugate(A_infinity(w))
 A_infinity(z)` locally uniformly. Cauchy estimates give convergence of all
 fixed mixed derivatives, so the normalized Gram matrix of any fixed finite
@@ -1712,7 +1713,11 @@ escaping sample points, or independent matrix-valued Weil forms; no rate for
 the vanishing directions is known. Full scope and explicit escape routes:
 `research/operators/B3-65-fixed-feature-channel-collapse.md`.
 
-The kernel limit is imported from Suzuki v1 (Nov. 24, 2026), whose proof
+This source-specific kernel calculation is subsumed as a rank obstruction by
+B3-38's general bounded-observation lemma for scalar multiplicity-one
+operators. It is useful as an explicit kernel-level asymptotic, not a stronger
+general no-go or a novelty claim. The kernel limit is imported from Suzuki
+v1 (Nov. 24, 2026), whose proof
 imports the cited spectral-convergence theorem. The finite-feature consequence
 is checked directly; no Lean proof, computation, independent source-proof
 audit, or novelty claim. Next investigate whether a subleading channel can
@@ -1746,3 +1751,30 @@ Next pivot to the zero-independent arithmetic/operator extraction from the
 formal RH proof or a rate-controlled subleading-channel construction. Avoid
 repeating the already verified scalar compression argument; any viable new
 route must supply channels before introducing zero-indexed fibers.
+
+## XCVII PWPB-03.69 — New formal-proof roadmap clarifies the operator interface (2026-11-28)
+
+A new external roadmap now includes a small Lean file, `Roadmap.lean`, whose
+exact theorem chain is `rh_of_three_inputs`: `Green`, `VWin`, and a nonempty
+`HypsAlt` witness imply primitive zero-freeness, then all-character zero
+freeness, and finally Mathlib's `RiemannHypothesis`. This is a dependency
+reduction, not a new operator result. The theorem signature exposes the
+arithmetic interface but contains no self-adjoint operator, spectral
+measure, or zero/operator correspondence. The archive may contain other
+operator-relevant structure; absence from this top-level interface does not
+prove absence from the full development.
+
+The accompanying 1,617-page exposition describes Green as a classification
+input, VWin as a Tate–Shafarevich-type window bound, and HypsAlt as a large
+family witness. Those descriptions are secondary, AI-assisted and explicitly
+not human-expert reviewed; the exact Lean theorem statement was read, but its
+imported type definitions and proof were not independently audited or
+compiled by Zetral. This new source does not change the prior finding that the
+finite theta-lift comparison operator is not itself an HP operator and its
+direct determinant is nonzero on admissible twists (PWPB-03.5–.6).
+
+The useful next question is whether the windowed prime-sum inequality
+`Green/VWin/HypsAlt` can be reformulated as a positive operator family with a
+complex spectral parameter and an explicit trace identity. Do not infer that
+from the conditional implication to RH alone. Full literature and scope note:
+`research/operators/B3-67-alpoge-roadmap-operator-interface.md`.

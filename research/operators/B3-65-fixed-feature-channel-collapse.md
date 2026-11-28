@@ -78,4 +78,8 @@ fixed finite evaluation/derivative Gram matrices is checked here directly
 by Cauchy's estimates and finite-dimensional matrix convergence. This is
 manual verification, not an independent audit of Suzuki's full source proof.
 No novelty claim is made; B3-16 already covers the one-point derivative-jet
-special case.
+special case. More broadly, B3-38's spectral-projection argument for any
+bounded finite-channel observation of a scalar multiplicity-one model already
+subsumes the rank-at-most-one conclusion. B3-65 is a source-specific
+verification of how Suzuki's normalized kernel realizes that collapse for
+fixed analytic evaluation features; it is not a stronger general obstruction.

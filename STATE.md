@@ -1430,9 +1430,9 @@ Skelly/Suzuki and construction of an arithmetic matrix channel as open.
 
 ## Latest continuation checkpoint — XCVII / PWPB-03.67 (2026-11-28)
 
-Extended B3-16 from one-point derivative jets to any fixed finite family of
-evaluation/derivative features at fixed points of the scalar de Branges
-spaces. Suzuki's RH-conditional locally uniform kernel limit implies, by
+Specialized B3-16 to any fixed finite family of evaluation/derivative
+features at fixed points of the scalar de Branges spaces. Suzuki's
+RH-conditional locally uniform kernel limit implies, by
 Cauchy estimates, that the normalized finite Gram matrix tends to an outer
 product; every secondary eigenvalue tends to zero. Thus fixed analytic
 features of the scalar chain cannot supply independent limiting channels
@@ -1440,6 +1440,10 @@ under normalization by `J_a(0,0)`. Window-dependent rescaling, growing
 derivative order, escaping points, and separate matrix-valued Weil forms
 remain outside scope. No rate for the collapsing directions is available,
 and no arithmetic matrix construction is ruled out.
+
+This is subsumed as a general rank obstruction by B3-38's bounded-observation
+lemma for scalar multiplicity-one operators. B3-65 is a source-specific
+kernel-limit calculation, not a stronger general no-go.
 
 The source theorem is Suzuki 2611.33001v1, Theorem 8.2; the finite-feature
 corollary is manually checked, not Lean-verified. Full proof and caveats:
@@ -1468,3 +1472,22 @@ Full audit and dependency limits:
 to the formal RH proof's zero-independent arithmetic operator extraction or
 a rate-controlled subleading channel. Do not repeat the scalar compression
 route without new arithmetic data.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.69 (2026-11-28)
+
+Reviewed the newly published external RH-proof roadmap's exact `Roadmap.lean`
+interface. It states `rh_of_three_inputs`: the Lean inputs `Green`, `VWin`,
+and a nonempty `HypsAlt` witness imply primitive zero-freeness, then RH.
+This supplies a cleaner source-navigation point for the existing formal-proof
+operator-extraction campaign, but exposes no operator or spectral
+correspondence in the top-level theorem. Absence at this interface does not
+prove the full archive contains no operator-relevant structures.
+
+The roadmap's accompanying long exposition is AI-assisted and says it has not
+received human-expert review. Zetral read the small theorem file but did not
+compile it, unfold imported definitions, or audit its proof dependencies. The
+exact scope and next design question are in
+`research/operators/B3-67-alpoge-roadmap-operator-interface.md`. Next test
+whether the windowed prime-sum inequality can yield an operator family with
+a complex spectral parameter and a trace identity; do not infer one from the
+implication to RH.

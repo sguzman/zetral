@@ -1,6 +1,6 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-11-27. This is a prioritized queue, not a claim that any open
+Updated: 2026-11-28. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
@@ -1238,12 +1238,15 @@ Campaign file: `research/CAMPAIGN-94.md`.
   canonical-system limit or a genuinely infinite-channel construction;
   enlarging the fixed finite symbol class within these assumptions cannot
   evade the result.
-  PWPB-03.67 further shows that fixed finite evaluation/derivative features
-  of Suzuki's scalar chain collapse to a rank-one normalized Gram limit.
-  Thus any remaining channel extraction must use a stable window-dependent
-  renormalization with a proved rate, features escaping compact sets, or a
-  genuinely matrix-valued prime-side form. Prioritize auditing the source
-  convergence/embedding assumptions before designing such a renormalization.
+  PWPB-03.67 gives a kernel-level demonstration that fixed finite
+  evaluation/derivative features collapse to a rank-one normalized Gram
+  limit; this is subsumed as an obstruction by B3-38's broader
+  bounded-observation lemma. Any remaining channel extraction must therefore
+  add genuinely new arithmetic spectral degrees of freedom. PWPB-03.69's
+  newly published `Roadmap.lean` clarifies the formal RH proof's three-input
+  interface (`Green`, `VWin`, `HypsAlt`) but contributes no operator itself.
+  Test whether the windowed prime-sum inequality admits an operator family
+  with a complex spectral parameter and an explicit trace identity.
   PWPB-03.68 has now checked Skelly's conditional sampling-to-compression
   chain and found no internal gap in §§5.1–5.5/Theorem 1.6; the classical
   sampling inputs and the zero-indexed global model remain imported. Further
