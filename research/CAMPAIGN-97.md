@@ -2217,3 +2217,32 @@ bounds lose the cancellation. This heuristic is not an asymptotic theorem.
 Exact formulas and limits: `research/operators/B3-78-first-antiperiodic-parity-test.md`.
 Next seek explicit-formula-based coupled bounds for this difference; even a
 successful `N=1` result will not settle larger cutoffs.
+
+### PWPB-03.91 — Antiperiodic operator and Mellin spectrum under the parity hypothesis
+
+Completed the operator-level normalization for PWPB-03.88. The antiperiodic
+derivative `-i d/dx` on `[0,L]`, with `f(L)=-f(0)`, has basis eigenvalues
+`2 pi(j+1/2)/L`; its truncated endpoint vector is the actual evaluation
+functional. Under the conditional simple full-bottom hypothesis with
+odd-sine parity, the CCM rank-one modification is self-adjoint on the
+finite Weil-form quotient plus the unmodified antiperiodic Fourier
+complement. Direct integration expresses the Mellin transform as a common
+antiperiodic lattice factor times the quotient resolvent polynomial, so its
+zeros with multiplicity equal the full perturbed operator spectrum. This
+closes the finite conditional spectral correspondence, not its hypothesis or
+the limiting Xi correspondence. Exact domain and transform proof:
+`research/operators/B3-79-antiperiodic-spectral-triple.md`. Next prove or
+disprove the odd-sector full-bottom condition and then investigate uniform
+cutoff/window convergence.
+
+### PWPB-03.92 — Analytic wrong-parity range below the first prime
+
+Proved `b_0>0` for every `0<L<=log 2` (`1<lambda<=sqrt(2)`) using only
+elementary inequalities: the prime sum vanishes (the endpoint `n=2` term is
+zero), `A_L >= Si(pi)/2 > 0.915`, and `R_L<0.900` by explicit rational
+bounds. Hence the `N=1` odd sine block lies strictly above the even cosine
+block throughout this interval. This is a rigorous, source-specific
+counter-range for the parity hypothesis of B3-76/79, not an RH
+counterexample and not a claim about larger windows or higher cutoffs.
+Proof with outward rational bounds: `research/operators/B3-80-small-window-parity-obstruction.md`.
+Next determine what happens after the first prime cutoff and for `N>=2`.

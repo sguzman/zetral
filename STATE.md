@@ -1815,3 +1815,27 @@ At a heuristic PNT level, the prime sum and `R_L` share leading
 not a proved asymptotic. Details: B3-78. Next seek explicit-formula-based
 coupled bounds; this one-dimensional diagnostic does not settle higher
 cutoffs or RH.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.91 (2026-11-28)
+
+Completed the conditional finite operator correspondence for the
+antiperiodic scheme. The base `-i d/dx` with antiperiodic endpoint condition
+is self-adjoint; under the odd simple full-bottom hypothesis, the CCM
+rank-one modification is self-adjoint on the finite Weil-form quotient plus
+the Fourier complement. The endpoint vector is evaluation at the interval
+endpoint, and direct integration identifies the Mellin-transform zeros,
+including complementary lattice spectrum and multiplicities, with the
+perturbed operator spectrum. This is finite and conditional: sector ordering,
+simplicity, and convergence to Riemann Xi remain open. Details: B3-79. Next
+attack the parity premise and uniform N/window limit.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.92 (2026-11-28)
+
+Proved an analytic source-specific wrong-parity range at the first cutoff:
+for `0<L<=log 2` (`1<lambda<=sqrt(2)`), `b0>0`, so the physically even
+cosine block is strictly below the physically odd sine block. The prime sum
+vanishes on this range (the endpoint `n=2` term is zero); explicit elementary
+bounds give `A_L>0.915` and `R_L<0.900`. This falsifies the required odd
+simple-bottom premise for `N=1` on this range only. No RH counterexample or
+claim for larger windows/higher cutoffs. Details and rational-bound audit:
+B3-80. Next investigate after the first prime cutoff and for `N>=2`.

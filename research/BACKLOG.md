@@ -1454,6 +1454,38 @@ factors, endpoint terms, and exponential integral; record error bounds for
 any computation. No RH or continuum conclusion. Artifact:
 `research/operators/B3-78-first-antiperiodic-parity-test.md`.
 
+**PWPB-03.91 antiperiodic spectral realization:** Under the odd simple
+full-bottom hypothesis, the antiperiodic derivative with `f(L)=-f(0)` plus
+the CCM rank-one correction is self-adjoint on the finite Weil-form quotient
+and Fourier complement. Its endpoint vector is exact, and direct Mellin
+integration identifies the transform zeros with the full perturbed spectrum.
+Hypothesis: this gives a viable finite spectral model whose limit can approach
+Xi. Prerequisites: PWPB-03.88 parity/simple-bottom and exact CCM quotient
+lemma. Information gain: removes an operator-domain/finite correspondence
+gap, leaving the substantive parity and limit issues exposed. Design: audit
+the direct-sum domain, scaling, endpoint normalization, removable lattice
+zeros and multiplicities; then seek uniform N,L estimates or a counterexample
+to convergence. Dependencies: B3-76/79, CCM Theorem 1.1. Acceptance: exact
+finite correspondence under explicit assumptions, followed by a quantified
+convergence theorem or a proved failure. Verification: independent boundary
+form and transform calculation; no numerical evidence substitutes for the
+limit. No RH or novelty claim. Artifact:
+`research/operators/B3-79-antiperiodic-spectral-triple.md`.
+
+**PWPB-03.92 small-window parity obstruction:** For `0<L<=log 2`, the
+source coefficient `b0` is strictly positive. The prime sum vanishes (the
+endpoint `n=2` term is zero); elementary bounds give `A_L>=Si(pi)/2>0.915`
+and `R_L<0.900`. Thus at `N=1` the physically even sector is strictly lower
+throughout `1<lambda<=sqrt(2)`, falsifying the odd-simple-bottom hypothesis
+on this range. Prerequisites: B3-78 exact source coefficient. Information
+gain: a rigorous source-specific parity counter-range. Design: continue the
+balance past `log 2` and derive higher-cutoff block estimates. Acceptance:
+prove a crossing or persistent obstruction, or delimit ranges with rigorous
+signs; numerical evidence needs certified intervals. Verification: audit
+the Si series remainder, rational constants, endpoint prime term, and block
+sign. No RH counterexample or conclusion for larger windows. Artifact:
+`research/operators/B3-80-small-window-parity-obstruction.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
