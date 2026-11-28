@@ -2938,3 +2938,21 @@ The broader search remains open: find or obstruct a nonstationary
 prime-defined positive matrix kernel that does not factor through a scalar
 surjection or an equivalent finite direct sum, and prove its spectral
 operator correspondence. Continue with PWPB-03.134 in the backlog.
+
+### PWPB-03.134 — Nonlinear stacked graph and common-generator obstruction
+
+Tested the explicit two-output candidate `J_p f=(f,U_p f)` with
+`U_p f(x)=exp(i x^2 log p)` and form
+`q_p(f)=Q_W^a(f)+Q_W^a(U_p f)`. Under the stated RH/local Weil hypotheses,
+the smooth multiplier bounds make the pullback positive and closed, with
+form space isometric to the closed graph of `U_p`. But the graph fails the
+necessary invariance condition for the common generator:
+`(D direct_sum D)J_p-J_pD=(0,-2x log(p)U_p)`, where `D=i d/dx`.
+Thus the common generator cannot be restricted to this graph to obtain a
+self-adjoint realization. The associated operator for `q_p` on the original
+`L^2` space is different, and no zeta-zero correspondence for it is known.
+This is a scoped obstruction, not a general no-go. Full derivation and
+limitations: `research/operators/B3-124-nonlinear-graph-invariance-obstruction.md`.
+Next derive and analyze the form-associated operator, testing whether it has
+any independent spectral characterization before moving to a qualitatively
+different operator construction.

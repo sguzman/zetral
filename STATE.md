@@ -2330,3 +2330,15 @@ multiplicities. A nonstationary spectral metric test likewise shows that
 keeping the same generator forces a diagonal metric; transporting it is only
 unitary equivalence. Details: B3-121–123. The fully nonfactorable local
 matrix-kernel question remains open; PWPB-03.134 is next.
+## Latest continuation checkpoint — XCVII / PWPB-03.134 (2026-11-28)
+
+Tested a prime-labelled two-output nonlinear pullback `J_p f=(f,U_p f)`,
+`U_p=exp(i x^2 log p)`, with the sum of two local Weil forms. Under the
+stated RH/local form hypotheses it is positive and closed, but its graph is
+not invariant under the common generator `D direct_sum D`: the exact defect
+is `(0,-2x log(p)U_p f)`. This blocks the direct restriction construction;
+it does not identify the spectrum of the different form-associated operator
+or prove a general obstruction. Details and the finite-dimensional
+compression caution: B3-124. Next derive the associated operator's form and
+test for an independent spectral characterization. PWPB-03.134 remains
+active; no zero correspondence or RH result established.

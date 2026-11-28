@@ -2057,7 +2057,7 @@ only scalar pullbacks and unitary gauges, not general nonstationary kernels.
 The explicit off-diagonal spectral-metric test in B3-121 also shows why a
 nonstationary metric cannot keep the original multiplication generator.
 
-**PWPB-03.134 — Nonfactorable local matrix-kernel test (next):** Hypothesis:
+**PWPB-03.134 — Nonfactorable local matrix-kernel test (in progress):** Hypothesis:
 a finite sum of two or more nonstationary scalar Weil forms with channel
 maps whose joint range is a proper nonreducing subspace may yield an
 operator not unitarily equivalent to scalar compression or a fixed direct
@@ -2083,6 +2083,16 @@ for the fully specified candidate. Verification: independently check the
 kernel expansion, form core, generator domain, and eigenvalue/multiplicity
 claim. Keep RH-conditional results separate from an RH proof; no novelty
 claim without literature review.
+
+Progress: the first explicit candidate `J_p f=(f,U_p f)` with
+`U_p=exp(i x^2 log p)` yields a positive closed stacked pullback under the
+local hypotheses, but its graph is not invariant under the common
+`D direct_sum D`; exact defect `(0,-2x log(p)U_p f)` is recorded in B3-124.
+This rejects only the direct restriction route. The spectrum of its distinct
+form-associated operator is unidentified. Next derive that operator's form
+and test for a zero-independent spectral characterization; if none emerges,
+move to a different operator construction rather than generalizing this
+commutator alone.
 
 ## Selection rule
 
