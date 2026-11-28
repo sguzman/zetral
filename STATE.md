@@ -2148,3 +2148,16 @@ checked on `Q(z)=z`; local uniformity extends to fixed finite sets, but not
 to growing zero heights. Innerness and the positive-measure interpretation
 remain RH-conditional. Details: B3-106. Next identify the spacing and
 derivative estimates required for growing-window uniformity.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.119 (2026-11-28)
+
+For each finite set of interlacing roots, the B3-106 expansions are uniform
+after taking the minimum local implicit-function radius and maximum error
+constant. A diagonal argument therefore yields a non-effective growing
+window `T(omega)->infinity`. No effective rate follows from the
+Riemann–von Mangoldt count and RH-style zero reality alone: an abstract even
+canonical product can have the same leading counting law and arbitrarily
+close real zero pairs, forcing arbitrarily small disks for the derivative
+roots. This is not a model of zeta and makes no claim about actual zeta gaps.
+Details: B3-107. This closes the small-shift scalar-Weyl subcampaign. Next
+pivot to arithmetic matrix Weyl data and the multiplicity-rank bottleneck.

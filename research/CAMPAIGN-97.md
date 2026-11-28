@@ -2679,3 +2679,22 @@ Next determine what zero-spacing, derivative, and complex-neighborhood
 estimates would be needed to make these expansions uniform for growing
 spectral windows; attempt to derive any such bounds from the product and
 known zero-counting estimates without numerical zero input.
+
+### PWPB-03.119 — Growing-window uniformity of Clark atoms
+
+Every fixed finite set of interlacing gaps admits uniform constants by
+minimizing the individual implicit-function radii and maximizing the
+remainders. A diagonal choice therefore gives some non-effective
+`T(omega)->infinity` with uniform expansions below `T(omega)`. No explicit
+growth rate follows from pointwise estimates plus Riemann–von Mangoldt
+counting: a symmetric real canonical product can preserve that counting law
+while containing arbitrarily close zero pairs, forcing arbitrarily small
+implicit-function radii for its logarithmic derivative. This is a limitation
+of those general inputs, not a counterexample involving zeta. No numerical
+zero or RH claim is made. Details:
+`research/operators/B3-107-growing-window-atom-range.md`.
+
+This closes the small-shift scalar-Weyl subcampaign. Pivot next to whether an
+arithmetic local Weil form can supply a multiplicity-sensitive matrix Weyl
+function without zero data, starting from the existing prime-feature rank
+obstructions.

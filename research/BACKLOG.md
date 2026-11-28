@@ -1891,6 +1891,21 @@ an explicit admissible growth rate `T(omega)` with all hypotheses, or a
 precise obstruction showing why current zero-spacing/derivative inputs cannot
 support one. No numerical zeros, Lean claim, or novelty claim.
 
+**PWPB-03.119 COMPLETE (non-effective diagonal / effective-input gap):**
+Finite-set uniformity gives a non-effective growing window by diagonalization.
+Riemann–von Mangoldt counting does not control local zero-free radii; a
+synthetic even canonical product preserves its leading count while arbitrary
+close pairs force derivative roots arbitrarily near poles. No zeta-specific
+counterexample or explicit growth rate is claimed. Details:
+`research/operators/B3-107-growing-window-atom-range.md`.
+
+The local small-shift scalar-Weyl subcampaign is closed. Next bounded
+investigation: test whether the existing prime-translation feature maps can
+produce a multiplicity-sensitive matrix Weyl function despite the
+Cartwright and rank-one compression obstructions in B3-64–67. Formulate a
+specific arithmetic matrix kernel or retire the route with an exact
+obstruction; do not reuse prescribed zero ordinates as input.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
