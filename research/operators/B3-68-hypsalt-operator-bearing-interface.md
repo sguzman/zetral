@@ -182,21 +182,45 @@ cuspidal norms and a fixed-rank lattice target, but the bridge between those
 norms and lattice maps, and the limit as the arithmetic datum varies, remains
 unproved. Exact sources: [pinned `CuspidalL2Subspace.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/CuspidalL2Subspace.lean), [pinned `PetersonNormSubspace.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/PetersonNormSubspace.lean), [pinned `FamilyUniformisationBasePointOrthogonalBis.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Formalism/LocalToGlobal/ProjectiveLattices/FamilyUniformisationBasePointOrthogonalBis.lean).
 
-## Follow-up: theorem path into the prime-sum window argument (PWPB-03.77)
+## Follow-up: theorem path through arithmetic summability and family connectivity (PWPB-03.77)
 
 At the same pinned release, `TopPlug.zero_free_all_of_green_v_win` eliminates
 the `HypsAlt` witness, applies `shape_closed_link_n_of_green`, derives the
 remaining arithmetic conditions, and then applies `zeroFreeAll_of_topG`.
-Within `TopShape.shape_closed_link_n_of_green`, the derived `hE` and
-`hGreen`-induced link irreducibility are passed with the `VWin` bounds and
-other scalar/arithmetic bounds to `topDesWin`, yielding `TopG`. Thus this
-audited theorem path uses the package in a prime-sum window inequality proof;
-it does not produce a self-adjoint operator or a spectral trace. This is a
-statement about the inspected path only, not a whole-archive obstruction.
-The next precise question is whether `topDesWin`'s window hypotheses admit an
-operator-valued positivity formulation with a genuinely zero-related trace.
+`TopShape.shape_closed_link_n_of_green` constructs the inputs to
+`DesWin.topDesWin`. Correction: `topDesWin` is not a prime-sum inequality;
+it combines design existence, `HypV` and closed link certificates to prove
+`FamilyClassConnected`. `TopG` packages this for character classes, and
+`zeroFreeAll_of_topG` then invokes the tied-window zero-free theorem.
+`HypV` is an eventual pointwise `VVle` bound. `DivinNOfHypV.vvRecord`
+derives summability and a total-series bound for nonnegative `vvTerm`, whose
+prime-indexed terms are bounded by log-prime times sums of Sha lengths. The
+inspected path is arithmetic/summability and family connectivity; it states
+no positive operator, self-adjointness, or spectral trace. This is not a
+whole-archive obstruction. Next test whether the `VVle`/`vvTerm` bound has a
+natural positive-form or spectral-measure interpretation without adding
+unsupported data.
 
 Exact sources: [pinned `TopPlug.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean), [pinned `TopShape.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean).
 
 The full source list for PWPB-03.70–.76 follows below. The PWPB-03.77
 source links are given immediately above.
+
+Exact dependency detail for PWPB-03.77: `DesWin.topDesWin`
+does not prove a prime-sum inequality. It takes `DesignExists`, implications
+from the design class into the target/`HypV` classes, and closed certificates
+for `LinkN`, `LinkEta`, `LinkIRR`, `SmallLevelRankEq`, `LinkDIVt`, rank,
+`LinkG`, `LinkS`, and `LinkGLOBAL`; it returns `FamilyClassConnected`.
+`TopShape.shape_closed_link_n_of_green` constructs these inputs, including
+the `HypV` input, from the package and the cited link theorems.
+`HypV` is an eventual pointwise `VVle` bound. `DivinNOfHypV.vvRecord`
+derives summability and a total-series bound for nonnegative `vvTerm`, whose
+prime-indexed terms are bounded by log-prime times sums of Sha lengths.
+`ZeroFreeAllOfTopG.zeroFreeAll_of_topG` subsequently converts `TopG` and
+character-class host-existence assumptions into `ZeroFreeAll` via
+`zeroFreeOn_of_tiedWin_cyc`. This is an arithmetic/summability and
+family-connectivity route; no positive operator, self-adjointness, or spectral
+trace is stated in these inspected declarations. This limited source audit
+does not exclude another construction elsewhere.
+
+Exact sources at the same pin: [pinned `DesWin.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean), [pinned `DivinNOfHypV.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/CharacterBoxes/DivinNOfHypV.lean), and [pinned `ZeroFreeAllOfTopG.lean`](https://github.com/tamnd/riemann-lean/blob/9110120cdc195ee8d2fb08d2adac8b1747912d8f/lean/src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean).

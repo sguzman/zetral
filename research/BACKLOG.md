@@ -1268,13 +1268,15 @@ Campaign file: `research/CAMPAIGN-94.md`.
   declarations are finite frame-indexed presentation data; `CoreJ` has
   lattice maps into a common fixed-rank module within each datum. This does
   not give norm-compatible Hilbert embeddings or an unbounded generator.
-  PWPB-03.77 traced the selected zero-free theorem path: the package feeds
-  arithmetic/scalar bounds into `topDesWin`'s prime-sum window inequality,
-  which yields `TopG`; no operator or trace is output on that path. Next inspect
-  `topDesWin`'s exact hypotheses for an operator-valued positivity
-  generalization, and independently pursue a zero-independent spectral
-  construction. Downstream `ActBC`/`OneMapRow` proofs may still contain
-  analytic content; no complex zero-related spectral
+  PWPB-03.77 traced the selected zero-free theorem path: `topDesWin` combines
+  design existence, closed link certificates and `HypV` to prove family
+  connectivity; `HypV` yields summability/bounds for nonnegative `vvTerm`
+  values controlling weighted Sha lengths. The resulting `TopG` feeds a tied-
+  window zero-free theorem. This is arithmetic summability, not operator
+  positivity or a spectral trace. Next test whether the `VVle`/`vvTerm` bound
+  has a natural positive-form or spectral-measure interpretation, and continue
+  the independent zero-free operator construction. Downstream `ActBC` and
+  `OneMapRow` proofs may still contain analytic content; no complex zero-related spectral
   parameter has been found.
   B3-68 contains exact source links and the limited
   conclusion; no full archive build was done.

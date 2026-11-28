@@ -1925,17 +1925,21 @@ space. The remaining mathematical possibility is a controlled limit across
 the growing arithmetic data, with a proved norm-compatible embedding and
 zero-related trace. Exact sources and limitations are in B3-68.
 
-## XCVII PWPB-03.77 — The operator-bearing package feeds a prime-sum inequality (2026-11-28)
+## XCVII PWPB-03.77 — Arithmetic summability feeds a design/connectivity theorem (2026-11-28)
 
-Traced `zero_free_all_of_green_v_win` through `TopPlug.lean` and
-`TopShape.lean` at the pinned source commit. The proof decomposes the
-`HypsAlt` package, derives arithmetic and scalar bounds, and applies the
-`topDesWin` prime-sum window result to obtain `TopG`; the final theorem then
-uses `zeroFreeAll_of_topG`. This confirms a concrete role for the audited
-realization and intertwining data in the zero-free proof: they contribute to
-inequalities used by a prime-sum window argument. This path does not output a
-self-adjoint operator or a trace formula. It does not rule out a separate
-operator extraction elsewhere in the archive. Next inspect the exact
-`topDesWin`/window inequality hypotheses for an operator-valued positivity
-generalization, while retaining the independent zero-free operator-construction
-campaign. The source trace is recorded in B3-68; no Lean build was run.
+Traced `zero_free_all_of_green_v_win` through `TopPlug.lean`, `TopShape.lean`,
+`DesWin.lean`, `ZeroFreeAllOfTopG.lean`, and `DivinNOfHypV.lean` at the pinned
+source commit. Correction to the initial reading: `topDesWin` is not itself a
+prime-sum inequality theorem. It combines a design-existence premise with
+closed link certificates and `HypV` to prove `FamilyClassConnected`; the
+top-level `TopG` packages this connectivity assertion for each character
+class, and `zeroFreeAll_of_topG` then invokes the tied-window zero-free
+theorem. `HypV` is an eventual bound on `VVle`; `vvRecord` turns this into
+summability and an upper bound for a series of nonnegative `vvTerm` values,
+whose prime terms bound weighted Sha lengths. This is an arithmetic
+summability route, not an operator positivity or spectral trace. The detailed
+record definitions and dependency links are in B3-68. No archive build was
+run. Next audit whether the `VVle`/`vvTerm` bound has a natural positive-form
+or spectral-measure interpretation without assuming extra data; retain the
+independent zero-free operator-construction track. This conclusion is limited
+to the inspected theorem path and is not a whole-archive obstruction.

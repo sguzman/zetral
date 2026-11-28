@@ -1601,14 +1601,17 @@ that uses these structures to establish the prime-sum window bound.
 ## Latest continuation checkpoint — XCVII / PWPB-03.77 (2026-11-28)
 
 The theorem-path audit traced `zero_free_all_of_green_v_win` through
-`TopPlug.lean` and `TopShape.lean`: the `HypsAlt` realization/intertwining
-package supplies arithmetic and scalar bounds, which feed `topDesWin` and its
-prime-sum window argument to obtain `TopG`; `zeroFreeAll_of_topG` then yields
-the stated zero-free result. This identifies the package's role in that
-proof path as upstream input to an inequality argument, not as a constructed
-self-adjoint operator or spectral trace. It does not exclude operator
-extraction from other archive components. Next inspect the precise
-`topDesWin` window inequality hypotheses for an operator-valued positivity
-generalization, and continue the independent zero-free construction track.
-Exact source links and the scope of the audit are in B3-68; no archive build
-was run.
+`TopPlug.lean`, `TopShape.lean`, `DesWin.lean`,
+`ZeroFreeAllOfTopG.lean`, and `DivinNOfHypV.lean`. Correction to the first
+reading: `topDesWin` proves `FamilyClassConnected` from design existence,
+closed link certificates, and `HypV`; it is not itself a prime-sum inequality
+theorem. `TopG` packages this connectivity property across character classes,
+and `zeroFreeAll_of_topG` then invokes the tied-window zero-free theorem.
+`HypV` bounds `VVle` eventually, and `vvRecord` derives summability and a
+series bound for nonnegative `vvTerm` values that bound weighted Sha lengths
+at primes. This is arithmetic summability, not operator positivity or a
+spectral trace. Exact source links, theorem flow, and scope are recorded in
+B3-68. Next test whether the `VVle`/`vvTerm` bound admits a natural positive
+form or spectral-measure interpretation without adding unsupported data, and
+continue the independent operator-construction campaign. No archive build was
+run.
