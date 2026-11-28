@@ -2097,3 +2097,18 @@ counterexample and does not establish the source's missing bound. Exact
 derivation and qualifications: `research/operators/B3-71-transition-pole-schur-criterion.md`.
 Next obtain source-normalized transition/pole matrices and investigate a
 rigorous bound for the mixed Schur term with Gram and truncation errors.
+
+### PWPB-03.84 — Exact pole coordinates and an odd endpoint-adapted basis
+
+Derived the pole functional coefficients in ACG's periodic log-Fourier basis.
+The even coefficients decay as `j^-2`; the odd coefficients decay as `j^-1`,
+with exact constants. Replacing only the odd coordinate basis by the complete
+antiperiodic sine basis at frequencies `(2j+1)pi/L` makes the endpoint values
+match and gives exact pole coefficients decaying as `j^-2`. The resulting
+fixed-window odd pole-matrix truncation error improves from `O_L(N^-1/2)` to
+`O_L(N^-3/2)` in operator norm. This controls only the rank-one pole part,
+not the full Weil block, and does not preserve ACG's finite-transform zero
+theorem without a new proof. Full derivation and exact tail constants:
+`research/operators/B3-72-pole-vector-endpoint-adapted-basis.md`. Next derive
+the prime and archimedean matrix entries in the altered basis and bound the
+complete block error before treating it as a scalable Schur method.

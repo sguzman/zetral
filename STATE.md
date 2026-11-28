@@ -1719,3 +1719,20 @@ sign. This is standard Schur-complement algebra, not a new Weil-form result
 or RH progress. Exact note: B3-71. Next derive source-normalized transition
 and pole blocks and bound the mixed Schur term with rigorous Gram and
 truncation control. No test, Lean build, or numerical computation was run.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.84 (2026-11-28)
+
+Derived exact pole-functional Fourier coefficients from ACG Appendix D. In
+the source's periodic log basis, even pole coefficients decay as `j^-2`,
+but odd coefficients decay as `j^-1`; explicit squared-tail bounds give
+fixed-window pole-matrix errors `O_L(N^-3/2)` and `O_L(N^-1/2)`, respectively.
+An alternative complete antiperiodic sine basis for the odd subspace matches
+the endpoint values of `sinh(t/2)` and changes its pole coefficients to
+`j^-2`, improving the odd rank-one pole-matrix tail to `O_L(N^-3/2)`. The
+constants depend on `L=2 log(lambda)`. This is an exact basis/tail result for
+the pole term alone, not a bound on the prime/archimedean pieces or the full
+Schur block; the source's zero theorem for its canonical Galerkin spaces does
+not automatically transfer. Details: B3-72. Next compare complete-form
+matrix and Gram tails in the altered basis, with a rigorous operator-norm
+error before making any scalability claim. No numerical experiment or Lean
+build was run.

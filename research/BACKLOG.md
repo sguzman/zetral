@@ -1334,6 +1334,24 @@ bound for the effective pole term with Gram and truncation errors. Acceptance
 requires a bound tending to zero for the full transition/pole block or a
 source-specific obstruction. Record: `research/operators/B3-71-transition-pole-schur-criterion.md`.
 
+**PWPB-03.84 endpoint-adapted pole coordinates:** Exact pole coefficients in
+the source's periodic log basis have odd tail `O_L(N^-1/2)` in vector norm.
+The complete odd antiperiodic sine basis makes the endpoint values match and
+improves that rank-one pole term's vector tail to `O_L(N^-3/2)`. Hypothesis:
+the basis change can reduce the cost of rigorous pole-block truncation.
+Prerequisites: ACG Appendix D normalization, exact finite-window Mellin
+functional, and full-form domain. Information gain: isolates whether the odd
+pole term is a computational bottleneck or can be made cheap independently.
+Design/falsification: derive prime and archimedean entries and Gram matrix in
+the new basis; check endpoint/domain conditions and compare complete operator
+tails, not only the rank-one term. Dependencies: B3-71, ACG §8.6 and Appendix
+D. Acceptance: explicit complete-block operator-norm error with constants
+and no loss of the required form-domain inclusion, or document a concrete
+obstruction. Verification: independent coefficient derivation and exact
+tail audit; any numeric use requires rigorous enclosures. Current status:
+pole term alone is proved; complete block is open. Record:
+`research/operators/B3-72-pole-vector-endpoint-adapted-basis.md`.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its
