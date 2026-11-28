@@ -1717,6 +1717,35 @@ exact theorem with assumptions, counterexample to any false implication,
 and explicit arithmetic input still needed. Verify against primary sources;
 no numerical zeros, Lean claim, or novelty claim.
 
+**Superseding status for PWPB-03.111:** RETIRED as redundant. The
+residue-rank and scalar-measure non-identifiability results are already
+recorded in B3-15, B3-58, B3-61–64 and B3-99; do not execute the older
+proposal above without a new arithmetic matrix form.
+
+**PWPB-03.112 COMPLETE (scoped source audit) — rank-one kernel limit:**
+Reconstructed the normal-family, identity-theorem, weighted-average and
+diagonal-extension steps in Suzuki arXiv:2611.33001v1, Theorem 8.2. No flaw
+found given its RH-conditional ordered-spectrum and canonical-system inputs;
+the proof remains qualitative with no rate. Details:
+`research/operators/B3-100-audit-rank-one-kernel-limit.md`.
+
+**PWPB-03.113 — Quantitative aperture error for the kernel factors:** Derive
+an explicit compact-local error bound for `A_a-A_infinity` in terms of
+`D_a=sum_n(gamma_n^-2-gamma_(a,n)^-2)`, and determine which additional
+finite-end Weyl and weighted-average moduli are needed to bound the full
+normalized kernel error. Hypothesis: the product part admits the bound
+`r^2 P_r D_a`, while the source provides no rate for `D_a` or the Weyl tail;
+the full bound may therefore remain conditional. Prerequisites: B3-37,
+B3-97–100 and Suzuki arXiv:2610.32704v1 / 2611.33001v1. Information gain:
+quantify the gap between qualitative kernel collapse and the
+`o(J_{a,-L}(0,0))` transverse requirement. Design: telescope the canonical
+products; express the matrix entry error using its spectral sum; propagate
+through the weighted average and divided differences; attempt to extract a
+rate from monotone min–max convergence. Acceptance: correct uniform bound
+with explicit constants/moduli, plus a proof whether published inputs do or
+do not furnish an aperture rate. No numerical zeros, Lean claim or novelty
+claim.
+
 ## Selection rule
 
 Finish the current bounded investigation in `STATE.md`, persist and verify its

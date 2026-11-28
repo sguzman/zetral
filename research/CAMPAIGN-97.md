@@ -2554,3 +2554,22 @@ theorems; no complete independent source audit is claimed. Details:
 Next derive the exact matrix-valued residue-rank condition for any proposed
 finite-order canonical-system lift, and test it against available arithmetic
 data without assuming zero simplicity.
+
+### PWPB-03.112 — Audit of the RH-conditional rank-one kernel limit
+
+Theorem 8.2's global rank-one kernel limit is supported by the audited
+steps: dominated canonical-product convergence; a finite spectral-series
+bound that makes `U_(a,12)` a normal family on the entire plane; upper
+half-plane Weyl convergence plus the identity theorem; a weighted-average
+lemma for the remaining fundamental-matrix entries; and a divided-difference
+argument that includes diagonal kernel pairs. The limiting matrix has a
+nonvanishing column and a rank-one row factor. No gap was found in this
+passage given the source inputs. The ordered spectral convergence,
+canonical-system integral identities and local spectral formula remain
+imported; no rate is supplied, so the smaller shifted residual scale in
+PWPB-03.109 remains open. Full scoped audit:
+`research/operators/B3-100-audit-rank-one-kernel-limit.md`.
+PWPB-03.111 is retired as redundant with B3-15, B3-58, B3-61–64 and B3-99.
+Next derive an explicit canonical-product error in terms of the local
+zero-convergence modulus and trace how the missing Weyl-tail rate affects
+the shifted residual; see PWPB-03.113.

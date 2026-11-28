@@ -2031,7 +2031,7 @@ finite nonzero Xi target. Thus any possible negative shift must satisfy
 `limsup log L(a)/a<=0`. Details: B3-96. Next study subexponential shifts
 with `L(a)/lambda_a->infinity`.
 
-## Latest continuation checkpoint — XCVII / PWPB-03.110 (2026-11-28)
+## Latest continuation checkpoint — XCVII / PWPB-03.112 (2026-11-28)
 
 The subexponential negative shift must suppress the zero-shift evaluation
 mass at `z=0`: any target-convergent family requires
@@ -2052,5 +2052,20 @@ inverse-compression audit confirms convergence to distinct ordinates and
 proves the local simple-spectrum/multiplicity-weight distinction; it does
 not construct higher-dimensional fibers. Details: B3-99. Next derive the
 matrix-Weyl residue-rank constraint and identify what arithmetic data a
-multiplicity-aware lift would need; see PWPB-03.111 in Campaign XCVII and
-BACKLOG.
+multiplicity-aware lift would need; see B3-99. The subsequent audit of
+Suzuki's RH-conditional Theorem 8.2 checked the global normal-family bound,
+identity-theorem extension, weighted-average limit and diagonal kernel
+extension. It found no gap given the imported ordered-spectrum and
+canonical-system results, and found no quantitative rate. Details: B3-100.
+PWPB-03.111 is retired as redundant with B3-15, B3-58, B3-61–64 and B3-99.
+Next derive an explicit canonical-product error in terms of the local
+zero-convergence modulus and trace how the missing Weyl-tail rate affects
+the shifted residual; see PWPB-03.113 in the active campaign backlog.
+
+Checkpoint update: PWPB-03.111 is retired as redundant with B3-15, B3-58,
+B3-61–64 and B3-99. PWPB-03.112 audited the rank-one kernel proof and found
+no gap given its imported spectral and canonical-system results; it is
+qualitative and supplies no rate. See B3-100. The next investigation will
+derive explicit aperture-error bounds in terms of the local zero-convergence
+modulus and determine whether those bounds can reach the negative-shift
+residual scale.
