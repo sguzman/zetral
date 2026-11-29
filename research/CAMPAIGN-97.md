@@ -3544,3 +3544,21 @@ atom ranks have no finite-N certificate yet. Seek a quantitative spline/dual
 Gram estimate and propagate it to trace powers, or prove a sharp obstruction
 from qualitative density alone. The acceptance criteria and rate design
 are in `research/BACKLOG.md`.
+
+### PWPB-03.161 preliminary result — qualitative density has no universal rate (2026-11-29)
+
+For `C e_j=2^-j e_j` on `ell^2`, nested projections onto the first `K_N`
+coordinates give trace error `(1/3)4^-K_N`. Since `K_N` may tend to infinity
+arbitrarily slowly, qualitative density plus Hilbert--Schmidt compactness
+does not imply a universal rate. This is not the actual spline sequence.
+For the actual dyadic splines, the interpolation/correction proof gives an
+explicit sampled-norm rate for each fixed mean-zero `C_c^2` test `f`, of
+order `h^(1/2)` with constants depending on `f`. The missing step is uniform
+control on the spectral basis/weighted tail; the fixed-core rate does not
+bound trace moments. Full computation and qualification:
+`research/operators/B3-161-preliminary-no-rate-from-density.md`.
+
+Continue PWPB-03.161 by auditing the exact finite Gram matrices for a
+zero-free dual certificate/conditioning bound on the projection tail. Keep
+the spline-specific question active; the abstract slow-convergence model
+does not settle it.

@@ -2778,7 +2778,7 @@ known direct lift. Full design and acceptance requirements are in
 review, Lean verification, RH proof, or new Hilbert–Pólya correspondence is
 claimed.
 
-## Latest continuation checkpoint — XCVII / PWPB-03.160 (2026-11-29)
+## Latest continuation checkpoint — XCVII / PWPB-03.161 (2026-11-29)
 
 PWPB-03.160 derived the spectral-resolvent atom matrix
 `W_lambda=B^*P_lambda B` for `d` observed channels. Its rank is at most the
@@ -2802,3 +2802,14 @@ the trace-power identity; alternatively prove that the present hypotheses
 allow arbitrarily slow convergence. Full design and acceptance criteria are
 in `research/BACKLOG.md`. No finite-N rate, independent human review, Lean
 verification, RH proof, or new Hilbert--Pólya construction is claimed.
+
+PWPB-03.161 preliminary result: for `C e_j=2^-j e_j` and nested coordinate
+projections onto the first `K_N` basis vectors, the trace error is
+`(1/3)4^-K_N`; choosing `K_N` to grow arbitrarily slowly shows qualitative
+density alone gives no universal convergence rate. This is not the actual
+Zetral spline sequence. For those splines the fixed mean-zero `C_c^2` core
+has an explicit sampled-norm interpolation estimate of order `h^(1/2)`, but
+the constants depend on `f` and do not control the weighted spectral-basis
+tail. Continue with a dual-Gram estimate for the actual projections; the
+campaign remains active. Full derivation:
+`research/operators/B3-161-preliminary-no-rate-from-density.md`.

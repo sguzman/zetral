@@ -2653,7 +2653,7 @@ about that structure until its interval artifact is read.
   note. Rank formula and countermodel were directly derived; no human or
   Lean audit.
 
-## PWPB-03.161 — Effective recovery of multiplicity atoms from finite arithmetic data (ready)
+## PWPB-03.161 — Effective recovery of multiplicity atoms from finite arithmetic data (active)
 
 - **Precise question:** Can B3-148's qualitative convergence
   `C_N -> C` in Hilbert--Schmidt norm be upgraded to explicit rates for
@@ -2681,4 +2681,14 @@ about that structure until its interval artifact is read.
   zero-free atom/rank certification scheme, or a rigorous obstruction to
   obtaining such a rate from current hypotheses. Numerical convergence
   plots alone do not count.
-- **Status:** Next investigation. No rate or obstruction claimed yet.
+- **Preliminary result:** An abstract diagonal compact Hilbert--Schmidt
+  countermodel shows nested dense projections can converge arbitrarily slowly,
+  so B3-148's qualitative density argument alone supplies no rate. For the
+  actual dyadic splines, a fixed `C_c^2` test has an explicit
+  `O_f(h^(1/2))` sampled-norm interpolation bound, but the constants are not
+  uniform on spectral basis vectors and do not control the weighted
+  projection tail. Full estimate and scope:
+  `research/operators/B3-161-preliminary-no-rate-from-density.md`.
+- **Status:** Active. Next derive a dual-Gram or spline-specific estimate for
+  `sum_gamma gamma^-2 ||(I-P_N)e_gamma||^2`, or quantify failure of that route.
+  The generic countermodel does not settle the actual projections.
