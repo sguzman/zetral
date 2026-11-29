@@ -3482,3 +3482,9 @@ about that structure until its interval artifact is read.
 - **Verification:** Independently check the metric normalization, matrix
   block signs, interval lower bound, and zero simplicity evidence. No local
   expensive computation or large data download.
+- **Correction checkpoint:** The first runner result was invalid for this
+  question because the implementation used the arithmetic Weil Gram as the
+  L2 Gram. It is preserved but explicitly rejected at
+  `research/workbench/WB-0009/v1/reproductions/run-46298599566/README.md`.
+  The corrected code constructs the exact triangular-hat L2 Gram separately
+  and must be rerun before any verdict is reported.

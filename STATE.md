@@ -3285,12 +3285,15 @@ specific pair is supplied, and the resulting lower bound is not useful as
 RH or novelty claim. Derivation and source:
 `research/operators/B3-177-simple-zero-close-pair-existence.md`.
 
-B3-178 is active. The N=1 Arb/FLINT experiment and pinned free-runner
-workflow are committed at `7d08de4`; Actions run `46298599566` was confirmed
-live and queued against that exact source commit at the latest poll. It will
-certify an interval lower bound for the generalized arithmetic Gram
-eigenvalue, an upper bound from a basis vector, and the first simple-zero gap.
-No computation result is claimed yet. A duplicate push-triggered run was
-cancelled to avoid redundant runner use. The runner wait is external state;
-continue analytic/operator research if it remains queued rather than treating
-the enqueue as a result.
+B3-178 exposed and corrected a metric bug. Run `46298599566` completed on
+Actions, but its first script version incorrectly reused the arithmetic Weil
+Gram as the ordinary L2 Gram; its reported `lambda_1` and verdict are
+explicitly rejected and preserved at
+`research/workbench/WB-0009/v1/reproductions/run-46298599566/README.md`.
+The indexed first-zero enclosures and gap are still valid, but no B3-176
+bound follows from that run. The corrected script now constructs the exact
+L2 Gram `[[1/2,1/6],[1/6,1/2]]` from triangular-hat overlaps, cross-checks
+two polarizations, and uses `det(Q)/tr(adj(L)Q)` as a certified lower bound
+for the least generalized eigenvalue. It has not yet run. Its pinned
+workflow is dispatch-only to prevent duplicate push-triggered jobs. Do not
+accept numerical conclusions until corrected runner output is inspected.

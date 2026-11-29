@@ -4010,10 +4010,12 @@ there is no explicit cutoff, arithmetic coercivity certificate, or pair
 enclosure, and `T^-2` tends to zero. Source, constants, quantifiers, and
 limitations: `research/operators/B3-177-simple-zero-close-pair-existence.md`.
 
-B3-178 is active: a pinned N=1 Arb/FLINT workflow is committed at
-`7d08de4`, with run `46298599566` confirmed live and queued on that exact
-source revision at the latest poll. It computes interval bounds for the
-2-by-2 arithmetic generalized eigenvalue and uses FLINT's indexed,
-simple-zero-verified first pair. No output is yet available. The duplicate
-push-triggered copy was cancelled. Continue other analytic/operator work if
-the standard runner queue persists; enqueue alone is not a result.
+B3-178 is active. Run `46298599566` completed, but its first script
+incorrectly used the arithmetic Weil Gram as the L2 metric; that interval
+and verdict are rejected and preserved in the run folder. The first two
+indexed FLINT zero enclosures and their gap remain valid. The corrected
+script now constructs `L2=[[1/2,1/6],[1/6,1/2]]` directly and computes a
+valid determinant/trace lower bound for the generalized eigenvalue, with a
+second polarization check. The workflow is dispatch-only to avoid duplicate
+runner jobs. Corrected output is pending and no coercivity conclusion is
+accepted yet.
