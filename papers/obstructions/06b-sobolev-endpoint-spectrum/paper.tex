@@ -1,0 +1,447 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\HS}{\mathcal H_S}
+\newcommand{\Hp}{\mathcal H_+}
+\newcommand{\F}{\mathcal F}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\tr}{\operatorname{tr}}
+\title{Sobolev Endpoint Couplings and Indexed Spectral Growth of the Paired Weil Form}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the generalized spectrum of the paired Weil zero form in the
+Dirichlet Sobolev metric on $H_0^1(-a,a)$. A half-line Riesz
+representation gives explicit endpoint profiles. After maximal
+exponential normalization, the physical operator is approximated in
+trace norm by an off-diagonal coupling of the profiles at the largest
+zero deviation. The approximation remains valid when the maximal
+deviation is not attained and when infinitely many ordinates approach
+it. An injective synthesis map proves nondegeneracy for an infinite
+maximal set. Finally, exact finite-cardinal interpolation gives an
+all-window exponential rate for each fixed negative eigenvalue index.
+The rates are unconditional within this generalized Sobolev metric,
+but the matching ordinary $L^2$ upper bound remains open without an
+additional local density hypothesis. No off-critical-line zero is
+asserted to exist, and no conclusion about RH is claimed.
+\end{abstract}
+
+\section{Setting and scope}
+Let $\Gamma$ be the distinct nontrivial zero ordinates in the coordinate
+\[
+ z=\frac{\rho-\frac12}{i}=u+id,
+\]
+with analytic multiplicity $m_z$. The set is invariant under
+$z\mapsto\bar z$ and $z\mapsto-z$, and $|d|<1/2$. We use the
+classical local zero count
+\[
+ \sum_{\substack{z\in\Gamma\\u\in[n,n+1)}}m_z
+ \leq C\log(2+|n|).
+\]
+The paired form on compact smooth tests is
+\[
+ q_a(f,g)=\sum_{z\in\Gamma}m_z\,
+       \F f(z)\overline{\F g(\bar z)},\qquad
+ \F f(z)=\int_{-a}^a f(x)e^{izx}\,dx .
+\]
+We take the inner product linear in its first argument and use
+\[
+ \HS=H_0^1(-a,a),\qquad
+ \langle f,g\rangle_S=\int_{-a}^a(f\bar g+f'\bar g')\,dx .
+\]
+The paired explicit-formula identity and the compact-smooth core
+are imported from the local Weil-form framework of Suzuki
+\cite{Suzuki}. This paper concerns the operator representing $q_a$
+in the Sobolev metric. Its nonzero eigenvalues are not the ordinary
+$L^2$ eigenvalues of the closed Weil form.
+
+The Riesz vector $k_z$ for Fourier evaluation satisfies
+\[
+ (1+|z|^2)|\F f(z)|^2
+ \leq \left(\int_{-a}^a e^{-2dx}\,dx\right)\norm f_S^2
+ \leq 2ae^a(1+u^2)^{-1}\norm f_S^2 .
+\]
+Thus
+\[
+ Q_S(a)=\sum_{z\in\Gamma}m_z\,k_{\bar z}\otimes k_z,
+ \qquad (v\otimes w)f=\langle f,w\rangle_Sv,
+\]
+converges absolutely in trace norm and is self-adjoint. Write
+$n_j(Q_S(a))$ for the decreasing magnitudes of the negative
+eigenvalues and $p_j(Q_S(a))$ for the decreasing positive
+eigenvalues, each padded by zeros. The metric is fixed on each
+physical interval, but the interval expands with $a$.
+
+Put
+\[
+ B=\sup_{z\in\Gamma}|d_z|.
+\]
+The maximal-scale analysis below is substantive only for $B>0$.
+If no off-critical-line pairs exist, the paired form is nonnegative
+and there is no negative endpoint spectrum. All results use the
+unconditional paired formula and local zero count; no RH assumption
+is made.
+
+\section{The half-line endpoint profiles}
+Let $\Hp=H_0^1(0,\infty)$ with norm
+\[
+ \norm g_+^2=\int_0^\infty(|g|^2+|g'|^2)\,ds .
+\]
+For $\alpha=d+iu$, $0<d\leq1/2$, the Riesz representer of the
+half-line evaluation density $e^{-\alpha s}$ is
+\begin{equation}\label{eq:k}
+ k_\alpha(s)=\frac{e^{-\alpha s}-e^{-s}}{1-\alpha^2}.
+\end{equation}
+It has zero trace at $0$, belongs to $\Hp$, and solves
+\[
+ (-\partial_s^2+1)k_\alpha=e^{-\alpha s}.
+\]
+Integration by parts gives
+\[
+ \norm{k_\alpha}_+^2=\frac{1}{2d|1+\alpha|^2},
+\]
+and the mixed Gram is
+\begin{equation}\label{eq:gram}
+ \langle k_{\alpha_j},k_{\alpha_i}\rangle_+
+ =\frac{1}{(1+\bar\alpha_i)(1+\alpha_j)(\bar\alpha_i+\alpha_j)}.
+\end{equation}
+In particular
+\[
+ \sum_{z=u+id,\ d\geq\delta}
+     m_z\norm{k_{d+iu}}_+^2<\infty
+ \qquad(\delta>0),
+\]
+by the local zero count. This is the summability that makes the
+endpoint operator trace class.
+
+For the physical interval, let $P_R$ be the orthogonal projection
+in $\Hp$ onto the zero-extended subspace $H_0^1(0,R)$, let
+$S_cg(x)=g(x-c)$, and let $R$ denote reflection of a zero-extended
+half-line function. The exact physical evaluation vector uses a
+projection at length $2a$; for endpoint coupling it is replaced by
+a profile truncated at length $a$. A smooth cutoff on the final
+unit interval and \eqref{eq:k} give, uniformly for
+$\delta\leq d\leq1/2$,
+\begin{equation}\label{eq:tail}
+ \norm{(I-P_a)k_{d+iu}}_+
+ \leq C_\delta\frac{e^{-da}}{\sqrt{1+u^2}} .
+\end{equation}
+The left and right truncated profiles occupy disjoint half-intervals
+and have zero trace at the midpoint. Since the Sobolev metric is
+local, their physical images are orthogonal.
+
+Define the fixed boundary Hilbert space
+\[
+ \mathcal H_*=\Hp\oplus\Hp
+\]
+and the partial isometry
+\[
+ J_a(g,h)=S_{-a}P_ag+S_aRP_ah.
+\]
+Then
+\[
+ J_a^*J_a=P_a\oplus P_a.
+\]
+Its physical range is the codimension-one subspace of
+$\HS$ consisting of functions with value zero at the midpoint.
+Let $w_a$ be the normalized Riesz vector of midpoint evaluation.
+Reflection fixes $w_a$, so this missing coordinate is even.
+The map
+\begin{equation}\label{eq:Va}
+ V_af=(J_a^*f,\langle f,w_a\rangle_S)
+       \in\mathcal H_*\oplus\mathbb C
+\end{equation}
+is an isometry onto $\operatorname{ran}(P_a\oplus P_a)\oplus\mathbb C$.
+The final scalar coordinate is essential: omitting it invalidates
+a comparison of the full physical operator on a common Hilbert space.
+
+\section{Maximal-deviation trace-norm model}
+Let $\mathcal U_B$ be the set of signed real ordinates $u$ for which
+$u+iB\in\Gamma$, with one element for each signed ordinate and
+multiplicity $m_u$. It is symmetric under $u\mapsto-u$. Define
+\[
+ T_B(a)=\sum_{u\in\mathcal U_B}
+     m_u e^{2iua}\,k_{B+iu}\otimes k_{B-iu},
+ \qquad
+ D_B(a)=\begin{pmatrix}0&T_B(a)\\T_B(a)^*&0\end{pmatrix}
+\]
+on $\mathcal H_*$. The series is absolutely trace-norm convergent,
+uniformly in $a$, since
+$\norm{k_{B+iu}}\norm{k_{B-iu}}\leq C_B/(1+u^2)$.
+Conjugation and reflection symmetry imply $T_B(a)=T_B(a)^*$.
+The nonzero spectrum of $D_B(a)$ consists of the pairs
+$\pm\sigma_j(T_B(a))$, where $\sigma_j$ are the singular values.
+
+\begin{theorem}[Maximal endpoint approximation]\label{th:max}
+Assume $B>0$. For every fixed $0<\delta<B$ there is a constant
+$C_\delta$ such that
+\begin{align}
+ &\norm{e^{-2Ba}V_aQ_S(a)V_a^*
+                    -(D_B(a)\oplus0)}_1 \notag\\
+ &\quad\leq C_\delta\left[
+ a e^{-2(B-\delta)a}+e^{-Ba}
+ +\sum_{\substack{z=u+id\in\Gamma\\\delta<d<B}}
+       \frac{m_z e^{-2(B-d)a}}{1+u^2}\right]
+ =:\eta_B(a)\longrightarrow0 .
+ \label{eq:trace}
+\end{align}
+No finite maximal-set assumption and no positive gap below $B$
+are required. If $\mathcal U_B$ is empty, then
+\[
+ e^{-2Ba}\norm{Q_S(a)}_1\longrightarrow0.
+\]
+\end{theorem}
+
+\begin{proof}
+Split the paired operator into three groups. The real ordinates
+and all pairs with $d\leq\delta$ have, by the Sobolev Riesz bound,
+trace norm at most $Ca e^{2\delta a}$ before normalization; after
+multiplication by $e^{-2Ba}$ this is bounded by
+$Ca e^{-2(B-\delta)a}$.
+
+For $\delta<d<B$, the endpoint estimates and the local zero count
+give the normalized trace-norm majorant
+\[
+ C_\delta\sum_{\delta<d<B}
+ \frac{m_z e^{-2(B-d)a}}{1+u^2}.
+\]
+The unweighted sum is finite. For each fixed summand $d<B$,
+the exponential tends to zero and is bounded by one, so dominated
+convergence applies even if deviations accumulate at $B$.
+
+For $d=B$, the exact physical left/right Riesz vectors differ
+from the truncated endpoint profiles by the tails in
+\eqref{eq:tail}. The rank-one trace-norm inequality
+$\norm{v\otimes w}_1=\norm v\norm w$ and the summable bound
+$C_Bm_u/(1+u^2)$ show that the total replacement error is
+$O(e^{-Ba})$. The range of $J_a$ omits the midpoint-evaluation
+direction; the isometry $V_a$ inserts that one-dimensional even
+coordinate. The complementary projection error for $D_B(a)$ is
+also $O(e^{-Ba})$. Summing the three estimates proves
+\eqref{eq:trace}.
+\end{proof}
+
+For compact self-adjoint operators, the positive and negative
+eigenvalue lists are 1-Lipschitz in operator norm under zero
+padding. Since operator norm is bounded by trace norm, Theorem
+\ref{th:max} gives, uniformly in the index $j$,
+\begin{align}
+ e^{-2Ba}n_j(Q_S(a))&=\sigma_j(T_B(a))+o(1),\\
+ e^{-2Ba}p_j(Q_S(a))&=\sigma_j(T_B(a))+o(1).
+ \label{eq:individual}
+\end{align}
+The full $l^1$ comparison also holds:
+\begin{align}
+ \sum_{j\geq1}|e^{-2Ba}n_j(Q_S(a))-\sigma_j(T_B(a))|&\to0,\\
+ \sum_{j\geq1}|e^{-2Ba}p_j(Q_S(a))-\sigma_j(T_B(a))|&\to0.
+ \label{eq:l1}
+\end{align}
+To obtain \eqref{eq:l1}, first truncate $T_B(a)$ to finitely many
+ordinates; its trace-norm tail is uniformly small. Compare the
+first finitely many eigenvalues by \eqref{eq:individual}. The
+remaining signed tails are bounded by twice the trace-norm error
+of the finite-rank approximation, using the variational
+characterization of sums of positive and negative eigenvalues.
+Then let the finite ordinate cutoff tend to infinity.
+
+Reflection sectors are obtained by identifying the two endpoint
+copies through endpoint swap. Because $T_B(a)$ is self-adjoint,
+the even sector has boundary coupling $+T_B(a)$ and the odd
+sector $-T_B(a)$. The midpoint coordinate belongs to the even
+sector. Hence the negative list in the even sector is asymptotic
+to the negative list of $T_B(a)$, while the negative list in the
+odd sector is asymptotic to its positive list; the corresponding
+positive lists are exchanged. No convergence to one fixed
+operator is asserted: the phase factors $e^{2iua}$ remain
+$a$-dependent.
+
+\section{Infinite maximal sets and nondegeneracy}
+The trace-norm approximation does not alone imply that each
+fixed singular value of $T_B(a)$ is bounded away from zero.
+For an infinite maximal set this requires injectivity of a
+synthesis map.
+
+Let $\mathcal U_B$ contain both signs of every maximal conjugate
+pair and define
+\[
+ E:\ell^2(\mathcal U_B)\to\Hp,\qquad
+ Ec=\sum_{u\in\mathcal U_B}\sqrt{m_u}\,c_u k_{B+iu}.
+\]
+Equation \eqref{eq:gram} and the local zero count show that $E$
+is Hilbert--Schmidt. It is injective. Indeed, if $Ec=0$, set
+\[
+ b_u=\frac{\sqrt{m_u}c_u}{1-(B+iu)^2}.
+\]
+Cauchy--Schwarz gives $\sum_u|b_u|<\infty$, and the explicit
+profile formula yields
+\[
+ \sum_u b_u e^{-ius}=e^{-(1-B)s}\sum_u b_u,\qquad s\geq0.
+\]
+For any fixed $v\in\mathcal U_B$, multiply by $e^{ivs}$ and
+average over $[0,T]$. Absolute summability permits termwise
+Cesaro limits: the left side tends to $b_v$, while the right
+side tends to zero because $1-B\geq1/2$. Hence every $b_v=0$.
+
+For phases satisfying $\theta_{-u}=\overline{\theta_u}$, define
+the self-adjoint unitary
+\[
+ (J_\theta c)_u=\theta_u c_{-u}.
+\]
+Then
+\[
+ T(\theta)=EJ_\theta E^*,\qquad
+ T_B(a)=T(\theta(a)),\quad\theta_u(a)=e^{2iua}.
+\]
+The positive and negative indices of $J_\theta$ both equal the
+number of maximal conjugate pairs. Since $E$ is injective,
+$\operatorname{ran}E^*$ is dense. Approximating each finite
+positive or negative subspace of $J_\theta$ by vectors in
+$\operatorname{ran}E^*$ shows that $T(\theta)$ has the same
+positive and negative indices, including infinite indices.
+
+The allowed phase space is compact in the product topology.
+The map $\theta\mapsto T(\theta)$ is trace-norm continuous:
+truncate the absolutely summable rank-one series to finitely
+many ordinates, use finite-dimensional continuity there, and
+bound the remaining tail uniformly. Thus each fixed nonzero
+signed eigenvalue magnitude is a positive continuous function
+on this compact phase space and has a positive minimum, provided
+the maximal set contains at least that many pairs. This lower
+bound depends on the fixed zero set and the index; it is not
+uniform over different zero systems or over all indices.
+
+\section{Exact indexed Sobolev growth}
+For each distinct nonreal conjugate pair let $d=|\Im z|>0$.
+Define the order statistic without assuming a decreasing
+enumeration:
+\[
+ b_j=\sup_{\substack{S\text{ finite set of pairs}\\|S|=j}}
+                 \min_{z\in S}|\Im z|,
+ \qquad \sup\varnothing=0.
+\]
+It handles ties, infinite sets and an unattained maximal deviation.
+Let $n_j(a)=n_j(Q_S(a))$.
+
+\begin{theorem}[Indexed generalized Sobolev rates]\label{th:index}
+For every fixed integer $j\geq1$,
+\[
+ \lim_{a\to\infty}\frac{\log(1+n_j(a))}{a}=2b_j.
+\]
+This is an exact rate for the generalized $H_0^1$ spectrum. It
+does not assert the matching upper rate for the ordinary
+$L^2$ eigenvalues.
+\end{theorem}
+
+\begin{proof}[Proof outline]
+For the upper bound, fix $b>b_j$. At most $j-1$ distinct
+conjugate pairs have deviation exceeding $b$. For each such pair,
+impose one complex constraint
+\[
+ \F f(z)-\F f(\bar z)=0.
+\]
+This removes its one negative direction in the paired sample
+space. On the constrained space, the remaining negative form
+satisfies the log-energy bound
+\[
+ -q_a(f,f)\leq C(a+1)^6e^{2ba}\,\mathcal L(f),
+ \qquad
+ \mathcal L(f)=\frac1{2\pi}\int_{\mathbb R}
+ (1+\log(2+|t|))|\F f(t)|^2\,dt.
+\]
+Since $\mathcal L(f)\leq C\norm f_S^2$, the minmax principle
+gives $n_j(a)\leq C(a+1)^6e^{2ba}$. Letting $b\downarrow b_j$
+proves the upper exponent. If $b_j=0$, there are fewer than $j$
+nonreal pairs and the $j$th negative depth is identically zero.
+
+For the lower bound, choose any fixed set of $j$ pairs with
+minimum deviation $d_{\min}>0$. The finite-cardinal construction
+of NIR01 uses exact Fourier interpolation on a finite ordinate
+band. For a target $w=u+id$, choose a smooth bump $\chi$ and
+the cardinal polynomial
+\[
+ p_w(\zeta)=\prod_{\substack{v\in\Gamma_R\\v\ne w}}(\zeta-v),
+ \qquad
+ k_w=\frac{p_w(i\partial_x)\chi}
+          {p_w(w)\F\chi(w)}.
+\]
+Here $\partial_x\) is the ordinary derivative, so
+$\F(i\partial_x\chi)(\zeta)=\zeta\F\chi(\zeta)$ for our
+$+i\zeta x$ convention. A compactly supported box filter
+\[
+ g_w(x)=\frac{e^{-iux}}{2h}\mathbf 1_{[-h,h]}(x)
+\]
+has Fourier multiplier $\operatorname{sinc}(h(\zeta-u))$ and
+target value $L_w=\sinh(hd)/(hd)>1$. After normalization,
+convolution powers preserve the exact finite-band cardinal
+samples while their tails outside the band decay geometrically
+like $(r/L_w)^n$. Antisymmetrizing a conjugate pair gives a
+negative sample direction; for $j$ pairs the Gram margin can
+be made uniformly strict. Young's inequality applies both to
+the function and its derivative, so the Sobolev synthesis norm
+is at most $C L_{\min}^{-n}$, where
+$L_{\min}=\sinh(hd_{\min})/(hd_{\min})$.
+Take $n=\lfloor(a-h_0)/h\rfloor$ so the tests fit in $(-a,a)$.
+Minmax gives a lower exponential rate
+\[
+ \frac2h\log\frac{\sinh(hd_{\min})}{hd_{\min}}.
+\]
+First let $a\to\infty$ with $h$ fixed, then let $h\to\infty$;
+the rate tends to $2d_{\min}$. Supremizing over finite sets of
+$j$ pairs proves the lower bound $2b_j$.
+\end{proof}
+
+The same cardinal tests give the lower rate in ordinary $L^2$.
+A matching ordinary $L^2$ upper rate is available under the
+additional condition
+\[
+ \sup_{n\in\mathbb Z}
+ \sum_{\substack{z=u+id\\u\in[n,n+1)\\0<d\leq b}}
+      m_zd^2<\infty
+\]
+for the remaining deviations at each threshold $b>b_j$.
+Without this uniform weighted local density condition, the
+ordinary $L^2$ upper exponent for interior rates remains open.
+
+If the supremum $B$ is attained by no pair but $B>0$, then
+$b_j=B$ for every finite $j$: infinitely many pairs must lie
+arbitrarily close to $B$. The indexed rates are still $2B$,
+although Theorem \ref{th:max} says the maximal endpoint operator
+is empty and the normalized trace norm tends to zero. Thus
+exponential rate and nonzero normalized leading prefactor are
+different questions.
+
+\section{Scope and related work}
+The statements are specific to the generalized Dirichlet Sobolev
+metric. Equality of negative indices with the ordinary closed
+form does not identify nonzero eigenvalues or their asymptotic
+prefactors. The ordinary $L^2$ upper rate is conditional on the
+extra density hypothesis above and remains open in general.
+
+The construction uses the exact zero ordinates in finite bands
+to form cardinal test functions. It is an existence proof, not
+a zero-independent numerical algorithm. No actual off-line zero
+is known from these arguments; if RH holds, there are no negative
+directions and the positive-deviation results are vacuous. The
+maximal-scale and indexed-rate theorems are internal candidate
+deductions using the classical paired explicit formula and local
+zero count. Independent mathematical review and originality
+assessment remain outstanding.
+
+Related windowed Weil-form operator methods include
+Andrews--Connes--La Gatta \cite{ACL}; their semilocal uncertainty
+operator is not the Sobolev endpoint coupling constructed here.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, \emph{Weil's quadratic form via the screw
+function}, arXiv:2606.09096v4 (2026).
+\bibitem{ACL} R. Andrews, A. Connes and A. La Gatta,
+\emph{The uncertainty operator, the Weil ground state and the zeros
+of zeta}, arXiv:2611.13129v1 (2026).
+\end{thebibliography}
+\end{document}

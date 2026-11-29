@@ -44,3 +44,5 @@ The STS and SES source packages were reviewed in [06-sobolev-parity-trace/AUDIT.
 P06 prior-art boundary: contemporary semilocal trace formula (Andrews–Connes–La Gatta, arXiv:2611.13129v1) and Laplace smoothing criteria (Sra, 2026) inspected. P06-A must not claim broad trace-formula or Laplace-smoothing novelty; see the expanded audit.
 
 P06-A manuscript source now exists at [06-sobolev-parity-trace/paper.tex](06-sobolev-parity-trace/paper.tex); its exact-rational benchmark is a required publication CI step. P06-B endpoint-spectrum manuscript remains pending after NIR01/NIR03 proof review.
+
+P06-B endpoint-spectrum candidate is drafted in [06b-sobolev-endpoint-spectrum/paper.tex](06b-sobolev-endpoint-spectrum/paper.tex), separate from P06-A trace-inverse manuscript. The manuscript is explicitly H0^1; ordinary L2 matching upper rates remain unresolved without extra density hypothesis.
