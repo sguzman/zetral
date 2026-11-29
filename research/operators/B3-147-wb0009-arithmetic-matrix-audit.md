@@ -1,8 +1,8 @@
 # B3-147 — Arithmetic matrix and first certificate replay
 
-Date: 2026-11-28/29. Status: hand equation-to-code audit complete; the
-smallest row was reproduced on GitHub Actions, and the full six-row replay is
-running.
+Date: 2026-11-28/29. Status: hand equation-to-code audit complete; all six
+rows were reproduced on GitHub Actions with the pinned submitted program.
+Independent implementation review remains open.
 
 ## Question
 
@@ -60,6 +60,16 @@ metadata for [python-flint 0.9.0](https://pypi.org/project/python-flint/0.9.0/),
 [SymPy 1.14.0](https://pypi.org/project/sympy/1.14.0/) and
 [mpmath 1.3.0](https://pypi.org/project/mpmath/1.3.0/).
 
+Also vendored the note's separately written direct-formula mpmath replay,
+`replay_floating_point_mpmath.py`, from the same repository pin. Its SHA-256
+is `903e23befb3901a25680bc5648e5c795154ba13ce831d26dda5c35874cc31ea7`,
+matching the pinned manifest; the manifest also pins the submitted mpmath
+output at `a4d92749e3dfc2bcdbc1a306da531eab7d30b9159038c1a2a45f51c9f08f4340`.
+Unlike the Arb enclosure program, it evaluates direct piecewise formulas with
+40-digit adaptive floating-point quadrature, so it is a numerical
+cross-check, not a rigorous interval certificate. The Actions workflow now
+runs it for N=1 in small scope and N=1..4 in full scope; results are pending.
+
 ## Acceptance and next step
 
 The bounded hand audit is accepted only as an algebraic consistency check.
@@ -82,8 +92,14 @@ height 14.134. Raw runner output and environment record are preserved at
 `research/workbench/WB-0009/v1/reproductions/run-46211019126/`; artifact run
 URL: https://github.com/sguzman/zetral/actions/runs/46211019126 .
 
-The six-row replay is now running as Actions run `46211227013`; no outcome is
-claimed. Next independently reconstruct the N=1 Gram/primitive matrices and
-compare all entries before accepting the source's larger certificate. No RH
-proof, global simplicity result, human review, or Hilbert–Pólya multiplicity
-correspondence follows.
+Actions run `46211227013` succeeded for all six rows, through
+`N=6,k=3,T=97.632`, with each Arb strict comparison true. All displayed
+centers in the source's Table 1 agree with this run. Output, including each
+row and Python environment, is preserved under
+`research/workbench/WB-0009/v1/reproductions/run-46211227013/`; run URL:
+https://github.com/sguzman/zetral/actions/runs/46211227013 . This reproduces
+the same submitted program and does not independently validate its matrix
+construction or integration enclosures. Next audit/run the separately written
+implementation and reconstruct the N=1 Gram and primitive matrices before
+accepting the source's arithmetic claim. No RH proof, new global simplicity
+result, human review, or Hilbert–Pólya multiplicity correspondence follows.

@@ -38,7 +38,7 @@ jobs:
           nix develop --command python3 -m pip install --disable-pip-version-check \
             --require-hashes --target "$RUNNER_TEMP/wb0009-python" \
             -r research/workbench/WB-0009/v1/requirements.txt
-      - name: Replay N=1 certificate using pinned source artifact
+      - name: Replay Arb trace-defect certificate using pinned source artifact
         env:
           PYTHONPATH: ${{ runner.temp }}/wb0009-python
           AUDIT_SCOPE: ${{ inputs.scope || 'small' }}
@@ -72,6 +72,30 @@ jobs:
             grep -hE '^(N |S_k |trace |D_\{N,k\}|2/T\^2k|strict test)' \
               research/workbench/WB-0009/v1/runner-output/N*-k*.txt
           } > research/workbench/WB-0009/v1/runner-output/summary.txt
+      - name: Cross-check with separately written mpmath implementation
+        env:
+          PYTHONPATH: ${{ runner.temp }}/wb0009-python
+          AUDIT_SCOPE: ${{ inputs.scope || 'small' }}
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' \
+            903e23befb3901a25680bc5648e5c795154ba13ce831d26dda5c35874cc31ea7 \
+            research/workbench/WB-0009/v1/replay_floating_point_mpmath.py \
+            | sha256sum --check --status
+          run_row() {
+            local N="$1" k="$2" name="mpmath-N${1}-k${2}"
+            nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+              research/workbench/WB-0009/v1/replay_floating_point_mpmath.py "$N" "$k" \
+              | tee "research/workbench/WB-0009/v1/runner-output/${name}.txt"
+          }
+          if [[ "$AUDIT_SCOPE" == full ]]; then
+            run_row 1 9
+            run_row 2 3
+            run_row 3 3
+            run_row 4 2
+          else
+            run_row 1 9
+          fi
       - name: Preserve detailed runner output
         if: always()
         uses: actions/upload-artifact@v4

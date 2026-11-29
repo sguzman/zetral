@@ -78,12 +78,14 @@ analytic theorems and from any RH implication.
   conditional on RH and dense Hilbert–Schmidt compressions. This is a useful
   bridge between the simple spectrum of Suzuki's scalar operator and analytic
   multiplicity diagnostics, but not geometric multiplicity or a global
-  simplicity proof. The finite-element density and 97.632-height certificate
-  remain unverified. B3-147 hand-audits the matrix/sign formulas and reproduced
-  the smallest row with pinned code/dependencies on Actions; the exact Arb
-  intervals match the paper's displayed row. This is a code replay, not an
-  independent algorithm. A full six-row replay is running; next independently
-  reconstruct the small matrices. Do not use the unrelated arXiv
+  simplicity proof. The finite-element density proof and independent
+  validation remain open. B3-147 hand-audits the matrix/sign formulas and
+  reproduced all six rows with pinned code/dependencies on Actions; the Arb
+  intervals match the paper's displayed values through height 97.632. This is
+  the same submitted algorithm, not independent validation. A separately
+  written mpmath implementation is now in the workflow as a floating-point
+  cross-check for N=1..4. Next compare its output and reconstruct the N=1
+  matrices. Do not use the unrelated arXiv
   identifier embedded in the PDF as its bibliographic source. Details:
   `research/operators/B3-146-trace-power-multiplicity-defect.md`.
 

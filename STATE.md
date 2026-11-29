@@ -2537,8 +2537,8 @@ B3-147 matches the WB-0009 matrix formulas against the published definitions:
 `G_ij=g(j-i)-g(j)-g(i)+g(0)`, `H=iB`, and the finite-basis compression
 `iG^{-1}B`, giving `tr(C_N^(2k))=(-1)^k tr((G^{-1}B)^(2k))`. Also checked
 the submitted piecewise correlation/primitive formulas, removable-zero
-regularization and prime-power support cutoff algebraically. No numerical
-computation or independent implementation has yet been run. Vendored the
+regularization and prime-power support cutoff algebraically. The six Arb
+rows have now been reproduced with the pinned program on Actions. Vendored the
 exact source script at SHA-256
 `5496d3d60be685df15fcb55b3b5f2e836f8903ea09164bca21fd3eb8f3346591` and
 added hash-pinned Python requirements plus a read-only Actions workflow under
@@ -2549,6 +2549,11 @@ the smallest row. Run `46211019126` succeeded: Arb certified
 submitted table's displayed digits. This is a pinned-code replay, not a
 second implementation. Raw output and environment are committed under
 `research/workbench/WB-0009/v1/reproductions/run-46211019126/`. Full six-row
-Actions run `46211227013` is in progress. Next audit the original matrix
-entries independently. No RH/simplicity proof or Hilbert–Pólya geometric
-multiplicity match.
+run `46211227013` also succeeded; all six comparisons are certified true and
+their centers match Table 1 through height 97.632. Full output is committed
+under `research/workbench/WB-0009/v1/reproductions/run-46211227013/`. These
+are replays of one submitted algorithm, not independent verification. The
+separately written mpmath program is now vendored and added to the workflow as
+a floating-point cross-check for rows N=1..4; this check is pending. Next
+compare its outputs and reconstruct the N=1 matrices independently. No
+RH/simplicity proof or Hilbert–Pólya geometric multiplicity match.

@@ -1,0 +1,7 @@
+N 6 k 3 dim 766 prime powers 15040 largest prime power 162751
+S_k [2.88347862801946559390763112190e-7 +/- 3.59e-37]
+trace [2.88345553531030462154005773287e-7 +/- 3.73e-37]
+D_{N,k} [2.3092709160972367573e-12 +/- 3.90e-32]
+2/T^2k [2.3092815186888443092e-12 +/- 3.36e-32]
+strict test D < 2/T^2k certified: True
+time 61.4 s (functionals 21.1 s)

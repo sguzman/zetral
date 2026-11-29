@@ -1,0 +1,7 @@
+N 5 k 2 dim 318 prime powers 2532 largest prime power 22013
+S_k [7.43451985705393723297325249435e-5 +/- 1.89e-35]
+trace [7.42133962131351619536536991634e-5 +/- 5.93e-36]
+D_{N,k} [1.3180235740421037608e-7 +/- 1.18e-27]
+2/T^2k [1.3180435571884268042e-7 +/- 2.96e-27]
+strict test D < 2/T^2k certified: True
+time 7.0 s (functionals 3.3 s)

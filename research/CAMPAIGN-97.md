@@ -3233,12 +3233,11 @@ finite-height multiplicity excess using arithmetic matrices, while the scalar
 operator itself still has one-dimensional eigenspaces. This does not prove
 global simplicity or resolve multiplicity as geometric dimension.
 
-The new note's finite-element density proof and claimed strict ball-arithmetic
-certificate through height 97.632 remain unaudited and unreplayed. Its exact
+The new note's finite-element density proof remains unaudited. Its exact
 deposited manifest and selected artifact hashes have been verified; the
 enclosure source is vendored. B3-147 hand-checks the Gram and primitive matrix
-formulas and sets up a Nix-backed Actions replay, beginning with the smallest
-row. Full derivation and limits:
+formulas and reproduced all six claimed ball-arithmetic rows on Nix-backed
+Actions. Full derivation and limits:
 `research/operators/B3-146-trace-power-multiplicity-defect.md`.
 
 ## XCVII PWPB-03.4 follow-up — Arithmetic matrix audit (B3-147)
@@ -3261,7 +3260,15 @@ an artifact, including failure logs. Run `46211019126` succeeded: Arb gave
 comparison certified true. The displayed center matches Table 1 in the
 submitted note. This reproduces its source code, not an independent algorithm.
 The detailed output/environment are preserved in
-`research/workbench/WB-0009/v1/reproductions/run-46211019126/`; Actions run
-`46211227013` is replaying all six rows. Next derive the smallest matrix
-entries independently. This does not prove zero simplicity globally or
-resolve the Hilbert–Pólya multiplicity correspondence.
+`research/workbench/WB-0009/v1/reproductions/run-46211019126/`. Full Actions
+run `46211227013` also succeeded for all six rows. Dimensions are
+`2,14,46,126,318,766`; prime-power counts are `5,24,98,465,2532,15040`; all
+strict comparisons are certified true. The interval centers match Table 1
+through height 97.632. Full row files and environment are preserved in
+`research/workbench/WB-0009/v1/reproductions/run-46211227013/`. Next audit/run
+the separately written implementation and independently derive the N=1
+matrix entries. This does not prove zero simplicity globally or resolve the
+Hilbert–Pólya multiplicity correspondence. The separately pinned mpmath
+implementation uses direct piecewise formulas rather than the Arb program's
+polynomial interpolation. It is now configured as an N=1..4 numerical
+cross-check; its execution remains pending and cannot certify intervals.
