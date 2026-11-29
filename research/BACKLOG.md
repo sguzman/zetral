@@ -4071,3 +4071,43 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
 - **Next:** Pivot to a fresh operator-construction audit: compare the
   Suzuki Weyl spectral measure atom weights with geometric eigenspace
   multiplicity and audit the stored arithmetic multiplicity lift.
+
+## PWPB-03.176 / B3-197 — Boundary rank required to expose lifted multiplicities
+
+- **Question:** Can the B3-58/B3-151 multiplicity-fiber operator retain a
+  faithful finite-channel Weyl correspondence, and how many boundary
+  observations are required to see each lifted eigenspace?
+- **Hypotheses:** Self-adjoint compact-resolvent operator `T`; bounded
+  observation map `B:C^p -> H`; for the arithmetic application, the imported
+  conditional Suzuki correspondence and B3-58/151/152 construction.
+- **Prerequisites:** Spectral theorem/resolvent expansion; B3-15, B3-58,
+  B3-61, B3-152 and B3-174.
+- **Expected information gain:** Separate validity of the abstract
+  multiplicity lift from the stronger claim that its added directions are
+  visible in an arithmetic boundary Weyl function; obtain a quantitative
+  channel-dimension requirement.
+- **Experimental design:** Expand the compressed resolvent at an isolated
+  eigenvalue; calculate the positive residue and its rank; test whether
+  scalar observation, fixed finite channels, or an observation restricted
+  to the Suzuki summand can detect every fiber. Attempt to falsify each
+  conclusion with an explicit finite-dimensional example.
+- **Dependencies:** None computational; uses only spectral projections and
+  finite-dimensional rank identities. No expensive local computation.
+- **Acceptance criteria:** Correct pole sign; prove
+  `rank(B^*P_lambda B)=rank(P_lambda B)<=min(p,dim E_lambda)` and the exact
+  surjectivity criterion for full visibility; apply with explicit caveats
+  to B3-58/151 without claiming the lift invalid or multiplicities
+  unbounded.
+- **Verification requirements:** Check the resolvent convention, positivity,
+  rank factorization, and distinction between a bounded resolvent
+  observation and Suzuki's boundary functional. Compare with established
+  finite-dimensional Weyl theory; no novelty claim.
+- **Disposition:** The lemma holds. Extra B3-58/151 fibers are invisible if
+  observations act only on the Suzuki summand. Complete multiplicity-visible
+  residue data require at least `dim E_lambda` channels at each eigenvalue.
+  This is standard abstract theory and does not provide the needed
+  arithmetic matrix channels. Artifact:
+  `research/operators/B3-197-boundary-residue-rank-and-fiber-visibility.md`.
+- **Next:** Identify a zero-independent prime-side feature map that gives
+  multiple independent directions at a spectral atom, avoiding the already
+  rejected fixed finite analytic-symbol classes B3-61–67.
