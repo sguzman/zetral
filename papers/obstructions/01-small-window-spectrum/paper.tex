@@ -1,0 +1,353 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Si}{\operatorname{Si}}
+\newcommand{\Cin}{\operatorname{Cin}}
+\newcommand{\sinc}{\operatorname{sinc}}
+\title{Small-Window Asymptotics for Weil-Form Differentiation Spectra}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the local self-adjoint differentiation extensions in the Hilbert
+spaces of the Weil quadratic form as the support radius tends to zero.
+For each fixed positive eigenvalue index, we derive a two-term logarithmic
+correction to the limiting half-integer lattice at phase $\pi$.
+We also obtain a first-order expansion uniform in the extension phase,
+including the transition near phase $\pi$. The proof uses a bounded
+perturbation of a fixed logarithmic form and scalar resolvent pairings,
+without assuming the Riemann hypothesis. These are local differentiation
+eigenvalues, not eigenvalues of the ordinary $L^2$ form operator or
+asserted zeta-zero approximations.
+\end{abstract}
+
+\section{Setting and statements}
+Let $A_a$ denote the self-adjoint operator in $L^2(-a,a)$ associated
+with the closed localized Weil form of Suzuki \cite{Suzuki}.
+All scalar products are linear in the first variable; write
+$F[v](z)=\int_{-a}^a v(x)e^{izx}\,dx$. For sufficiently small $a$,
+the form is strictly positive. Fix the deficiency basis
+$v_\pm=A_a^{-1}e^{\pm x}$, which has equal form norms by reflection.
+The phase $\theta$ used here refers to this particular basis, not
+the ordinary $L^2$ endpoint boundary phase. Suzuki's Theorem 1.5
+and Section 6 identify the real simple differentiation eigenvalues
+with zeros of
+\[
+ W_{a,\theta}(z)=(z-i)F[v_+](z)
+      +e^{i\theta}(z+i)F[v_-](z).
+\]
+The compact-resolvent assertion for these local extensions is also
+given in \cite[Proposition 2.2]{Local}. We use only the local positive
+form theory, not its global RH-dependent counterpart.
+Write $t_{a,\theta,n}$ for the $n$th strictly positive eigenvalue,
+excluding zero, and $\ell=\log(1/a)$.
+
+\begin{theorem}\label{th:second}
+Put $s_n=(n-\tfrac12)\pi$. For each fixed $n\geq1$,
+\[
+ a t_{a,\pi,n}=s_n+\frac{d_n}{\ell}
+       +\frac{q_n}{\ell^2}+o_n(\ell^{-2}),\qquad
+ d_n=\frac12\Si(2s_n)>0.
+\]
+The coefficient $q_n$ is given by the convergent integral formula
+in Section~\ref{sec:second}.
+\end{theorem}
+
+\begin{theorem}\label{th:phase}
+For $0<\theta<2\pi$, let
+$\alpha=\arg(\cos(\theta/2)+ia\sin(\theta/2))\in(0,\pi)$
+and $r_n=(n-1)\pi+\alpha$. For $\theta=0$ let $r_n=n\pi$.
+For fixed $n\geq1$, uniformly in $\theta\in[0,2\pi)$,
+\[
+ a t_{a,\theta,n}
+   = r_n+\frac{\Si(2r_n)-\sin(2r_n)}{2\ell}
+       +O_n(\ell^{-2}).
+\]
+For fixed $\theta\ne\pi$ the signed central eigenvalue satisfies, with
+$\tau=\tan(\theta/2)$,
+\[
+ t_*(a)=\tau-\frac{a^2\tau(1+\tau^2)}{3}
+           +O_\theta(a^2/\ell+a^4).
+\]
+\end{theorem}
+Here $\Si(z)=\int_0^z(\sin t)/t\,dt$ and
+$\Cin(z)=\int_0^z(1-\cos t)/t\,dt$ are entire, with removable integrands
+at zero. All asymptotics are as $a\downarrow0$.
+
+\section{A fixed logarithmic operator}
+Let $L=2a<\log2$, $K(t)=e^{t/2}/(2\sinh t)$ and let $S_t$ be
+the sum of the two truncated zero-extended shifts on the interval.
+The arithmetic explicit formula \cite[Section 1.1]{Suzuki} has no
+prime terms on this support. Splitting the subtracted integral at $L$
+gives the following form identity:
+\begin{align*}
+ A_a&=cI+\int_0^L K(t)(2I-S_t)\,dt
+       +\int_0^L2\cosh(t/2)S_t\,dt+d_a I,\\
+ c&=-\log(4\pi)-\gamma_E-\log\tanh a,\\
+ d_a&=\int_0^L2(e^{-t/2}-1)K(t)\,dt .
+\end{align*}
+The first operator integral is understood as a form. The scalar
+tail follows from $\int_L^\infty(\sinh t)^{-1}dt=-\log\tanh a$.
+The operator $2I-S_t$ is nonnegative, since each shift is a
+contraction. For $L\leq1/2$, $K(t)\leq1/t$, $-L\leq d_a\leq0$,
+and the last shift integral has norm at most $8\sinh a$.
+Thus the lower bound $c-2a-8\sinh a$ is positive for small $a$.
+
+Under $U_a v(y)=\sqrt a\,v(ay)$ on $(-1,1)$ the identity becomes
+\begin{equation}\label{eq:scale}
+ U_a A_a U_a^{-1}=cI+B+E_a,\qquad \|E_a\|=O(a),
+\end{equation}
+where $B\geq0$ is the operator of the closed form
+\[
+ b(g,h)=\frac12\int_0^2
+       \langle(2I-S_u)g,h\rangle\,\frac{du}{u}
+\]
+on the scaled interval. Indeed $K(t)-1/(2t)$ is bounded at zero,
+so its integral after scaling is a bounded operator of norm $O(a)$.
+The remaining terms obey the preceding bounded estimates.
+To identify domains, subtract the bounded terms in
+\eqref{eq:scale} from the scaled closed Weil form at a fixed small
+radius. This preserves closedness and its compact-test form core.
+The resulting form agrees with $b$ on that core and is nonnegative
+there. Uniqueness of closure at each radius gives the common form
+domain and, by bounded self-adjoint perturbation, the operator identity
+on $\operatorname{Dom}B$. In particular, no maximal singular-integral
+domain is assumed.
+
+\begin{lemma}\label{lem:domain}
+Every bounded Lipschitz function $g$ on $(-1,1)$ belongs to
+$\operatorname{Dom}B$, and
+\[
+ (Bg)(y)=b_0(y)g(y)+\frac12\int_{-1}^1
+            \frac{g(y)-g(v)}{|y-v|}\,dv,\qquad
+ b_0(y)=\log2-\frac12\log(1-y^2).
+\]
+\end{lemma}
+\begin{proof}
+The zero extension has bounded variation and its Fourier transform is
+$O((1+|z|)^{-1})$ for real $z$. Consequently it lies in the
+logarithmic form domain characterized in \cite[Section 3 and
+equation (2.8)]{Suzuki}, after the fixed dilation.
+The bound
+\[
+ \|(2I-S_u)g\|_2
+ \leq 2\sqrt2\,\operatorname{Lip}(g)u
+          +2\|g\|_\infty\sqrt u
+\]
+follows by separating the interior differences and the endpoint
+strips. Hence the vector integral against $du/(2u)$ exists in $L^2$.
+To see that it represents the closed form, approximate a form-domain
+vector by compact tests in the form norm. The map
+$h\mapsto (2I-S_u)^{1/2}h$ converges in the weighted $L^2$ space
+of $u$ under this approximation; a subsequence and pointwise bounded
+operators identify its limit. Thus the integral pairing extends
+to every form-domain test and the representation theorem places
+$g$ in $\operatorname{Dom}B$. Splitting the vector integral at the
+two boundary distances gives the stated expression.
+\end{proof}
+In particular $B1=b_0$ and $By=y(b_0+1)$.
+The logarithmic form itself is not new: its kernel already appears
+in \cite[equation (2.3)]{Suzuki}, with a scalar normalization change.
+
+\section{Scalar resolvent expansion}
+Set $R_c=(cI+B)^{-1}$ and $R_a=(cI+B+E_a)^{-1}$.
+Their norm bounds are $1/c$ and $1/(c-\|E_a\|)$ respectively, so
+$\|cR_a-cR_c\|=O(a/c)$. Also $cR_c\to I$ strongly by spectral
+calculus. For $g,h\in\operatorname{Dom}B$ the exact identity
+\begin{equation}\label{eq:res}
+ \langle cR_cg-g+c^{-1}Bg,h\rangle
+       =c^{-2}\langle Bg,cR_cBh\rangle
+\end{equation}
+follows from $cR_cg-g=-R_cBg$ and self-adjointness.
+This requires no membership in $\operatorname{Dom}B^2$.
+For $h_s(y)=e^{-i\overline{s}y}$, Lemma~\ref{lem:domain} and
+the vector bound show that $s\mapsto Bh_s$ is continuous in $L^2$.
+On compact sets of complex $s$, strong convergence of $cR_c$ is
+uniform on this compact image by the finite-net argument. Hence
+\[
+ \langle cR_cg,h_s\rangle=\langle g,h_s\rangle
+   -c^{-1}\langle Bg,h_s\rangle+
+        c^{-2}\langle Bg,Bh_s\rangle+o(c^{-2})
+\]
+locally uniformly in $s$.
+
+Write $u_e=A_a^{-1}\cosh x$, $u_o=A_a^{-1}\sinh x$ and
+$F_1[g](s)=\tfrac12\int_{-1}^1g(y)e^{isy}\,dy$. Put
+\[
+ E(s)=F_1[cu_e(a\,\cdot)](s),\qquad
+ O(s)=F_1[cu_o(a\,\cdot)/a](s).
+\]
+The scaled forcings are $\cosh(ay)$ and $\sinh(ay)/a$, with
+errors $O(a^2)$ from $1$ and $y$ in $L^2$.
+Since $c=\ell-\log(4\pi)-\gamma_E+O(a^2)$, both forcing and
+resolvent perturbation errors are $o(c^{-2})$.
+Let $f=\sinc s=\sin(s)/s$ and $H=F_1[b_0]$. We obtain
+\begin{align*}
+ E&=f-H/c+O(c^{-2}),\\
+ O&=-i\{f'-(H'+f')/c\}+O(c^{-2}).
+\end{align*}
+The estimates hold locally uniformly in the complex plane.
+In particular the phase-$\pi$ characteristic is, up to a nonzero
+constant, $Y=E+isO$. Put $G=(sH)'+sf'$. The second-order identity is
+\begin{equation}\label{eq:char}
+ Y(s)=\cos s-G(s)/c+H_2(s)/c^2+o(c^{-2}),
+\end{equation}
+where $H_2(s)=\tfrac12\langle B1,Bh_s\rangle+
+                  \tfrac{is}{2}\langle By,Bh_s\rangle$.
+All these coefficients are entire, by local uniform integrability,
+and the real-axis characteristic has real values by parity.
+
+\section{Explicit coefficients and fixed-index roots}\label{sec:second}
+Using reflection, $H(s)=-\tfrac12\int_0^2\log(t/2)
+\cos(s(1-t))\,dt$. Integration by parts with primitive
+$[\sin s-\sin(s(1-t))]/s$ has zero boundary contributions.
+It gives
+\begin{align}
+ sH(s)&=\tfrac12\{\sin s\,\Cin(2s)+\cos s\,\Si(2s)\},\label{eq:H}\\
+ G(s)&=\cos s\{1+\tfrac12\Cin(2s)\}
+                      -\tfrac12\sin s\,\Si(2s). \label{eq:G}
+\end{align}
+The expression at $s=0$ is interpreted by continuity.
+Applying Lemma~\ref{lem:domain} to $e^{isy}$ gives
+\begin{align*}
+ Q_s(y)&=e^{isy}\bigl[b_0(y)
+   +\tfrac12\{\Cin(s(1+y))+\Cin(s(1-y))\}\\
+ &\hspace{30mm}
+   +\tfrac i2\{\Si(s(1+y))-\Si(s(1-y))\}\bigr],\\
+ H_2(s)&=\tfrac12\int_{-1}^1
+       [b_0(y)+isy(b_0(y)+1)]Q_s(y)\,dy .
+\end{align*}
+The endpoint singularity is at most logarithm squared.
+The sign of the imaginary term follows from the differences
+$1-e^{-ist}$ to the left and $1-e^{ist}$ to the right.
+The last integral agrees with the scalar pairing in
+\eqref{eq:char}, since $B$ preserves conjugation.
+
+For fixed $n$, a rectangle with real sides $0$ and a point strictly
+between $s_n$ and $s_{n+1}$ and nonzero imaginary height contains
+exactly the first $n$ positive cosine roots. Rouch\'e's theorem
+applied to \eqref{eq:char} on its boundary and small disjoint
+disks around those roots gives the same counts for $Y$.
+The imported real-simple-zero theorem ensures these are exactly
+the first $n$ positive roots, not just nearby selected roots.
+Write the last root as $s_n+\delta$. Since $\cos'(s_n)\ne0$,
+first $\delta=O(c^{-1})$, then Taylor expansion gives
+\[
+ \delta=d_n/c+e_n/c^2+o(c^{-2}),\qquad
+ d_n=\frac{G(s_n)}{\cos'(s_n)}.
+\]
+As $\cos''(s_n)=0$, comparing second-order terms yields
+$e_n=(d_nG'(s_n)-H_2(s_n))/\cos'(s_n)$. By \eqref{eq:G},
+\begin{align*}
+ d_n&=\tfrac12\Si(2s_n),\\
+ q_n&=d_n[1+\tfrac12\Cin(2s_n)+\log(4\pi)+\gamma_E]
+                       +\frac{H_2(s_n)}{\sin s_n}.
+\end{align*}
+The conversion from $c$ to $\ell$ accounts for the last scalar
+normalization shift in $q_n$.
+The absolute integrals of $\sin t/t$ on successive half-periods
+decrease strictly. At $(2n-1)\pi$ the alternating sum has positive
+pairs and a last positive term. Thus $d_n>0$, completing
+Theorem~\ref{th:second}.
+
+\section{Uniform phase expansion}
+Define $X=sE-ia^2O$ and $Y=E+isO$. The characteristic equation,
+after removing a nonzero scalar, is
+\[
+  \cos(\theta/2)X-a\sin(\theta/2)Y=0 .
+\]
+The pair is real on the real axis, with $X$ odd and $Y$ even.
+On compact sets
+\[
+ X=\sin s-sH(s)/c+O(c^{-2}),\qquad
+ Y=\cos s-G(s)/c+O(c^{-2}).
+\]
+On any bounded real interval, the ratio
+$e^{-is}(Y+iX)$ lies near $1$. Its logarithm defines the
+continuous angle $\beta(s)=\arg(Y+iX)$ starting at $\beta(0)=0$.
+By \eqref{eq:H}--\eqref{eq:G},
+\begin{align*}
+ \beta(s)&=s+\{\sin s\,G(s)-\cos s\,sH(s)\}/c+O(c^{-2})\\
+         &=s-D(s)/\ell+O(\ell^{-2}),\\
+ D(s)&=\tfrac12\{\Si(2s)-\sin(2s)\}.
+\end{align*}
+This cancellation of the cosine-integral terms controls the
+moving-phase correction.
+
+There are no common real zeros of $X,Y$: at such a zero, one
+could choose a nonzero real coefficient vector annihilating their
+derivative pair, contrary to simplicity of every phase's zeros.
+Likewise $X'Y-XY'$ never vanishes, since a coefficient vector
+perpendicular to $(X,Y)$ would otherwise annihilate both the
+characteristic and its derivative. Every real projective
+coefficient direction is attained by the phase family for $a>0$.
+At zero the Wronskian is positive by the compact estimates and
+Cauchy's derivative estimate. It is therefore positive throughout
+the real axis, giving a global increasing angle lift.
+
+The exact angle targets are $\beta(s)=\alpha$ modulo $\pi$.
+For $\theta=0$, zero is omitted from the positive indexing.
+On $[0,(n+1)\pi]$, the angle starts at zero and eventually exceeds
+$n\pi$ at the right endpoint. Consequently it crosses each first
+$n$ positive target exactly once. Substitution into the uniform
+expansion first gives $s-r_n=O_n(\ell^{-1})$ and then, by bounded
+$D'$ on this interval, the asserted first-order formula. This is
+an absolute error, including phases for which $r_1$ approaches
+zero; no uniform relative displacement assertion follows.
+
+For fixed $\theta\ne\pi$ the characteristic on the original
+$t$ scale is
+\[
+ (t-\tau)E(at)=ia(t\tau+1)O(at).
+\]
+It has one root near $\tau$ by compact convergence and Rouch\'e,
+and the monotone angle identifies this as the signed central
+branch. Parity and the compact expansion give
+$E(at)=1+O(c^{-1}+a^2)$ and
+$O(at)=iat/3+O_\theta(a/c+a^3)$ on bounded $t$ sets.
+The equation first implies $t-\tau=O_\theta(a^2)$ and then the
+stated bounded-branch expansion. At $\theta=0$ the root is
+exactly zero. This proves Theorem~\ref{th:phase}.
+
+\section{Discussion and verification boundary}
+The two coefficients in the phase-$\pi$ expansion have approximate
+values from the historical quadrature in Campaign 05:
+\[
+\begin{array}{c|rr}
+ n&d_n&q_n\\ \hline
+ 1&0.925969&1.410144\\
+ 2&0.837381&0.354103\\
+ 3&0.816982&-0.095768\\
+ 4&0.808043&-0.381980
+\end{array}
+\]
+These numbers are illustrative, not interval enclosures; no
+numerical sign theorem for $q_n$ is asserted. The proof concerns
+fixed indices, with no growing-index or large-window uniformity.
+The form construction and deficiency theory are imported;
+the scalar expansion and explicit coefficient calculations are
+candidate deductions from Campaigns 05--06.
+The related local explicit-formula and canonical-system theory
+in \cite{Local} and the numerical study \cite{Kim} require
+further comparison before a priority claim. The available search
+does not establish originality.
+This manuscript is AI-assisted under human direction; the
+derivations have received internal reconstruction only.
+No full Lean proof, independent human review, or external
+submission is claimed.
+
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, \emph{Weil's quadratic form via the screw
+function}, arXiv:2606.09096v4 (2026).
+\bibitem{Local} M. Suzuki, \emph{The local Weil explicit formula and
+related structures}, arXiv:2611.33001v1 (2026).
+\bibitem{Kim} \emph{A Numerical Realization of Suzuki's
+Weil-Quadratic-Form Operator: The Archimedean Spectral Law,
+its Universality, and an Operator Form of Weil's Positivity Criterion},
+arXiv:2607.24830 (2026).
+\end{thebibliography}
+\end{document}
