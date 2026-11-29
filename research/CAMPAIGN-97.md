@@ -4013,11 +4013,13 @@ limitations: `research/operators/B3-177-simple-zero-close-pair-existence.md`.
 B3-178 is active. Run `46298599566` completed, but its first script
 incorrectly used the arithmetic Weil Gram as the L2 metric; that interval
 and verdict are rejected and preserved in the run folder. The first two
-indexed FLINT zero enclosures and their gap remain valid. The corrected
-script now constructs `L2=[[1/2,1/6],[1/6,1/2]]` directly and computes a
-valid determinant/trace lower bound for the generalized eigenvalue, with a
-second polarization check. The workflow is dispatch-only to avoid duplicate
-runner jobs. Corrected run `46299623500` targets source
+indexed FLINT zero enclosures, their gap, and arithmetic `Q00` remain valid.
+They imply `lambda_1<=Q00/(1/2)<0.004324`, whereas the first pair requires
+`lambda_1>delta^2/3>15.8117`; its positive-part bound is therefore zero.
+The corrected script now constructs `L2=[[1/2,1/6],[1/6,1/2]]` directly
+and computes a valid determinant/trace lower bound for the generalized
+eigenvalue, with a second polarization check. The workflow is dispatch-only
+to avoid duplicate runner jobs. Corrected run `46299623500` targets source
 `8533251f39918f125e7445df6b09bdc6f9bdaa83` and remained queued at the latest
 poll. No coercivity conclusion is accepted yet. Detailed derivation and
 scope: `research/operators/B3-178-lambda1-feasibility.md`.

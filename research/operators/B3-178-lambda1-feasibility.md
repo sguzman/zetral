@@ -70,3 +70,21 @@ not an RH proof, a global spacing theorem, or a new Hilbert–Pólya operator.
 If the first pair fails, one larger small finite sample may be checked; stop
 this branch after a quantitative feasibility decision and return to
 operator/multiplicity work.
+
+## First-pair no-go from valid components of the rejected run
+
+Although the generalized-eigenvalue comparison in run `46298599566` is
+invalid, its interval for the single arithmetic entry `Q00` and its FLINT
+enclosures of the first two zeros are unaffected by that mistake. B3-147
+identifies `Q00` as the Weil-form value on basis vector `b_-1`. The exact
+ordinary L2 norm of this vector is `L2_00=1/2`, so the Rayleigh principle
+alone yields
+
+`lambda_1 <= Q00/L2_00 < 0.004324`.
+
+The same run encloses `delta^2/3 > 15.8117`. Therefore
+`delta^2/3 > lambda_1`, and the positive-part term in B3-176 is exactly zero
+for the first pair. This uses valid raw interval components, not the rejected
+printed `lambda1_lower`, `lambda1_upper`, or verdict. The corrected full
+matrix run is still required to check the complete `Q` construction and
+certify its lower bound independently of this one-sided Rayleigh argument.

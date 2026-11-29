@@ -3493,3 +3493,10 @@ about that structure until its interval artifact is read.
   `research/operators/B3-178-lambda1-feasibility.md`. Corrected run
   `46299623500` targets commit `8533251f39918f125e7445df6b09bdc6f9bdaa83`
   and remained queued at the last authoritative poll.
+- **Partial result:** The first runner's `Q00` and indexed first-pair gap
+  intervals are valid despite the metric mix-up. With exact `L2_00=1/2`,
+  they give `lambda_1<=Q00/L2_00<0.004324`, while
+  `delta^2/3>15.8117`; thus the B3-176 bracket vanishes for the first pair.
+  This is a one-sided Rayleigh no-go for that pair only, not the rejected
+  eigenvalue verdict. The corrected run remains necessary for a full lower
+  bound and matrix audit.

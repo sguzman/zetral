@@ -3290,8 +3290,12 @@ Actions, but its first script version incorrectly reused the arithmetic Weil
 Gram as the ordinary L2 Gram; its reported `lambda_1` and verdict are
 explicitly rejected and preserved at
 `research/workbench/WB-0009/v1/reproductions/run-46298599566/README.md`.
-The indexed first-zero enclosures and gap are still valid, but no B3-176
-bound follows from that run. The corrected script now constructs the exact
+The indexed first-zero enclosures, gap, and arithmetic entry `Q00` are valid.
+Together with the exact L2 norm `1/2` of the first basis vector, they give
+`lambda_1<=Q00/L2_00<0.004324`, while the first pair has
+`delta^2/3>15.8117`. Thus the B3-176 positive-part bound is zero for this
+pair. This uses valid subcomponents, not the rejected eigenvalue verdict.
+The corrected script now constructs the exact
 L2 Gram `[[1/2,1/6],[1/6,1/2]]` from triangular-hat overlaps, cross-checks
 two polarizations, and uses `det(Q)/tr(adj(L)Q)` as a certified lower bound
 for the least generalized eigenvalue. It has not yet run. Its pinned
@@ -3299,5 +3303,5 @@ workflow is dispatch-only to prevent duplicate push-triggered jobs. Corrected
 run `46299623500` targets source commit
 `8533251f39918f125e7445df6b09bdc6f9bdaa83` and remained queued at the latest
 poll. Full derivation and scope:
-`research/operators/B3-178-lambda1-feasibility.md`. Do not accept numerical
-conclusions until corrected runner output is inspected.
+`research/operators/B3-178-lambda1-feasibility.md`. The corrected runner is
+still required to certify a full lower bound and verify all matrix entries.
