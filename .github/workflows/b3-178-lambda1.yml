@@ -1,0 +1,51 @@
+name: B3-178 N=1 Weil coercivity and first simple-zero gap
+on:
+  push:
+    branches: [c21-analytic]
+    paths:
+      - .github/workflows/b3-178-lambda1.yml
+      - research/workbench/WB-0009/v1/certify_b3_178_lambda1.py
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: b3-178-lambda1
+  cancel-in-progress: false
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: b3-178-pip-${{ runner.os }}-${{ hashFiles('research/workbench/WB-0009/v1/requirements.txt') }}
+      - name: Install pinned Python dependencies
+        run: |
+          set -euo pipefail
+          nix develop --command python3 --version | tee environment.txt
+          nix develop --command python3 -m pip install --disable-pip-version-check \
+            --require-hashes --target "$RUNNER_TEMP/b3-178-python" \
+            -r research/workbench/WB-0009/v1/requirements.txt
+      - name: Certify N=1 coercivity and indexed first gap
+        env:
+          PYTHONPATH: ${{ runner.temp }}/b3-178-python
+        run: |
+          set -euo pipefail
+          sha256sum research/workbench/WB-0009/v1/residual_localization_arb.py \
+            research/workbench/WB-0009/v1/certify_b3_178_lambda1.py
+          nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+            research/workbench/WB-0009/v1/certify_b3_178_lambda1.py \
+            | tee b3-178-summary.txt
+      - name: Preserve compact summary and detailed failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b3-178-lambda1-${{ github.run_id }}
+          path: |
+            b3-178-summary.txt
+            environment.txt
+          if-no-files-found: warn

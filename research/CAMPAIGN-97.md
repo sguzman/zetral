@@ -3997,7 +3997,21 @@ is conditional and not an RH result or novelty claim. Full derivation,
 normalization checks and limitations:
 `research/operators/B3-176-close-pair-projection-obstruction.md`.
 
-Next B3-177 will estimate whether finite arithmetic coercivity bounds and
-certified finite-window gaps can make this inequality nontrivial at any
-tractable scale. Use Actions for interval arithmetic if needed; if the scale
-is unfavorable, pivot to a different operator construction question.
+### B3-177 result — simple-zero density forces close pairs
+
+Conrey's unconditional `kappa*>=0.401` theorem gives a positive proportion
+of simple critical-line zeros. Together with Riemann--von Mangoldt and
+pigeonholing the ordered simple ordinates up to `T`, it yields a simple pair
+with gap at most `(5 pi+o(1))/log T`. For each fixed `N` with
+`lambda_N>0`, the B3-176 bracket is therefore positive for some finite pair,
+and the projection tail has an existential bound `E_N>1/(2T^2)` at that
+pair's height cutoff. This is non-effective and not practically useful:
+there is no explicit cutoff, arithmetic coercivity certificate, or pair
+enclosure, and `T^-2` tends to zero. Source, constants, quantifiers, and
+limitations: `research/operators/B3-177-simple-zero-close-pair-existence.md`.
+
+Next B3-178 is one bounded feasibility attempt for `N=1`: certify its finite
+arithmetic coercivity and compare the resulting threshold with a small
+independently verified simple-zero set. Do not download large zero datasets;
+if the necessary scale or verification is impractical, end this numerical
+branch and pivot to a qualitatively different operator construction.

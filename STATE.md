@@ -3271,9 +3271,23 @@ or actual close-pair instance is established. This is a direct conditional
 projection obstruction, not a novelty claim or an RH result. Full audit and
 checks: `research/operators/B3-176-close-pair-projection-obstruction.md`.
 
-Next investigate whether arithmetic lower bounds for `lambda_N` and certified
-finite-window minimum gaps can produce any nontrivial instance at tractable
-scales. Use free standard GitHub Actions for interval computations if needed;
-first estimate the inequality's attainable regime. If coercivity defeats
-the bound, pivot to a qualitatively different operator question rather than
-extend numerical work by default.
+### B3-177 result — simple-zero density guarantees a close pair (2026-11-29)
+
+Conrey's unconditional theorem gives at least 40% of nontrivial zeta zeros
+simple, and Riemann--von Mangoldt gives `N(T)~T log(T)/(2 pi)`. Pigeonholing
+the simple ordinates in `[0,T]` yields some pair with gap at most
+`(5 pi+o(1))/log T`. Thus for each fixed `N` with `lambda_N>0`, some
+finite-height simple pair eventually satisfies the B3-176 positivity
+threshold and gives `E_N>1/(2T^2)` for its height cutoff. This is
+non-effective: neither the asymptotic cutoff, a certified `lambda_N`, nor a
+specific pair is supplied, and the resulting lower bound is not useful as
+`T` grows. It is a qualitative realization of the spacing premise, not an
+RH or novelty claim. Derivation and source:
+`research/operators/B3-177-simple-zero-close-pair-existence.md`.
+
+Next B3-178 makes one bounded feasibility attempt at `N=1`: rigorously bound
+the smallest arithmetic Weil-form generalized eigenvalue and compare its
+threshold with a small certified set of simple ordinates. Avoid large zero
+downloads. If even this smallest space requires impractical scales or
+certification, close the numerical branch and return to a qualitatively
+different operator construction question.

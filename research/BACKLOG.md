@@ -3415,7 +3415,7 @@ about that structure until its interval artifact is read.
   novelty. Full note:
   `research/operators/B3-176-close-pair-projection-obstruction.md`.
 
-## PWPB-03.176 / B3-177 — Test the attainable regime of the close-pair bound (active)
+## PWPB-03.176 / B3-177 — Simple-zero density and close-pair realizability (complete)
 
 - **Question:** Can any tractable dyadic scale and finite ordinate window
   make B3-176's lower bound positive using certified arithmetic coercivity
@@ -3442,3 +3442,43 @@ about that structure until its interval artifact is read.
 - **Verification:** Independently check the generalized eigenvalue
   normalization and gap certificate provenance; distinguish a certified
   finite example from a universal theorem.
+- **Result:** Conrey's Theorem 1 gives `kappa*>=0.401`, hence for all
+  sufficiently large `T` the count of simple positive ordinates is at least
+  `(2/5+o(1))N(T)`. Since `N(T)~T log T/(2 pi)`, the sum of gaps in this
+  ordered subset is at most `T`, so some pair has gap at most
+  `(5 pi+o(1))/log T`. For each fixed `N` with `lambda_N>0`, this eventually
+  makes B3-176's bracket at least `1/2`, yielding an existential
+  `E_N>1/(2T^2)` bound.
+- **Disposition:** This proves qualitative occurrence of the close-simple-
+  pair premise but gives no effective cutoff, certified finite gap, or
+  numerical `lambda_N`. The decaying `T^-2` factor gives no useful new
+  projection lower bound; finite-dimensionality already implies `E_N>0`.
+  No RH or novelty claim. Derivation:
+  `research/operators/B3-177-simple-zero-close-pair-existence.md`.
+
+## PWPB-03.177 / B3-178 — Smallest-space feasibility check for the close-pair bound (active)
+
+- **Question:** Is B3-176's direct lower bound quantitatively nontrivial at
+  the smallest spline space `N=1` for any small, certified pair of simple
+  zeta ordinates?
+- **Hypotheses:** The B3-148 arithmetic Weil Gram and L2 Gram on `V_1`,
+  rigorous lower bound for their smallest generalized eigenvalue
+  `lambda_1>0`, and certified isolating intervals/counting evidence for the
+  selected simple ordinates.
+- **Expected information gain:** One actual finite instance, or a clear
+  quantitative reason the inequality is too weak at tractable scales.
+- **Design:** Derive the real symmetric block form of the complex arithmetic
+  Gram and the L2 metric; certify a lower bound for the least generalized
+  eigenvalue using outward-rounded LDL/congruence or another independently
+  auditable finite method. Compare with a small set of existing/retrievable
+  rigorously certified zero intervals. Do not download large datasets. Any
+  runner computation must use a free standard GitHub Actions runner with
+  pinned Nix dependencies, compact summary and detailed failure artifacts.
+- **Dependencies:** B3-148, B3-173, B3-176, B3-177; WB-0009 arithmetic and
+  L2 Gram formulas; existing zero-isolation evidence if applicable.
+- **Acceptance:** A rigorous positive instance with complete provenance, or
+  a quantitative no-go at `N=1` that ends this close-pair numerical branch.
+  Do not infer a global spacing theorem or RH result.
+- **Verification:** Independently check the metric normalization, matrix
+  block signs, interval lower bound, and zero simplicity evidence. No local
+  expensive computation or large data download.
