@@ -15,18 +15,18 @@ All 95 campaign plan files confirmed present at the pinned baseline. Assignment 
 | [09](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-09.md) | P12 | Screened consolidated sources; proof audit pending |
 | [10](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-10.md) | P13 | Screened consolidated sources; proof audit pending |
 | [11](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-11.md) | P13 | Screened consolidated sources; proof audit pending |
-| [12](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-12.md) | P14 | Pending source-level audit |
-| [13](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-13.md) | P14 | Pending source-level audit |
-| [14](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-14.md) | P15 | Pending source-level audit |
-| [15](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-15.md) | P15 | Pending source-level audit |
-| [16](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-16.md) | P15 | Pending source-level audit |
-| [17](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-17.md) | P16 | Pending source-level audit |
-| [18](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-18.md) | P16 | Pending source-level audit |
-| [19](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-19.md) | P17 | Pending source-level audit |
-| [20](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-20.md) | P17 | Pending source-level audit |
-| [21](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-21.md) | P17 | Pending source-level audit |
-| [22](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-22.md) | P06 | Pending source-level audit |
-| [23](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-23.md) | P06 | Pending source-level audit |
+| [12](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-12.md) | P14 | Screened consolidated sources; proof audit pending |
+| [13](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-13.md) | P14 | Screened consolidated sources; proof audit pending |
+| [14](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-14.md) | P15 | Screened consolidated sources; proof audit pending |
+| [15](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-15.md) | P15 | Screened consolidated sources; proof audit pending |
+| [16](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-16.md) | P15 | Screened consolidated sources; proof audit pending |
+| [17](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-17.md) | P16 | Screened consolidated sources; proof audit pending |
+| [18](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-18.md) | P16 | Screened consolidated sources; proof audit pending |
+| [19](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-19.md) | P17 | Screened consolidated sources; proof audit pending |
+| [20](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-20.md) | P17 | Screened consolidated sources; proof audit pending |
+| [21](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-21.md) | P17 | Screened consolidated sources; proof audit pending |
+| [22](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-22.md) | P06 | Screened consolidated sources; proof audit pending |
+| [23](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-23.md) | P06 | Screened consolidated sources; proof audit pending |
 | [24](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-24.md) | P03 | Pending source-level audit |
 | [25](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-25.md) | P03 | Pending source-level audit |
 | [26](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-26.md) | P03 | Pending source-level audit |
