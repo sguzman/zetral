@@ -3713,3 +3713,32 @@ single-atom isolation from residual size alone. The separate count closes
 this gap for the one low window only; it is not a uniform or zero-free
 isolation theorem. Detailed assumptions, falsification, and runner output:
 `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
+
+### PWPB-03.163 / B3-164 formula and independent-norm audit — 2026-11-29
+
+The sign and normalization audit now matches the implemented explicit-formula
+kernel term by term with §5/Lemma 9 of Hexagon `2611.00996v1`, including the
+removable archimedean kernel at zero and the prime-power minus sign. The
+regularized expression reduces to
+`e^(-x/2)(-3h(0)E(-3x/2)-s_1(x))/(2E(-2x))`,
+`E(z)=(e^z-1)/z`; the separate tail is
+`-h(0)log(1-e^(-2h))`. The source identifier is Hexagon-namespaced, not an
+arXiv identifier. This checks source/code consistency, not the entire
+Bombieri source chain.
+
+Actions run `46285443036` passes the N=1/N=2 Arb calculation and an independent
+N=2 primitive-norm replay. The latter uses exact rational cell-overlap
+integration and interpolation, followed by direct 60-digit mpmath quadrature
+of the displayed formula. Its value
+`0.0008875934046670943287430483470184072088547770711962791957` is within the
+Arb ball by `2.29288037208043e-44` (radius `2.30e-44`). This is a high-precision
+numeric cross-check without a rigorous quadrature error bound, not a second
+certificate. The first run `46285343724` exposed and preserved a mesh-extent
+bug; the corrected source and both run artifacts are committed. Full audit:
+`research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
+
+Next bounded question: independently certify the zero count in
+`0<=Re(s)<=1`, `62/5<=Im(s)<=83/5` by an Arb argument-principle contour, with
+no zero ordinates or `zeta_nzeros` call as input. Design and acceptance
+criteria are in PWPB-03.164 in `research/BACKLOG.md`. Residual localization
+still requires RH and the imported global spectral correspondence.

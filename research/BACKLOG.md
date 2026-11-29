@@ -2845,9 +2845,57 @@ about that structure until its interval artifact is read.
   isolation theorem. The primitive correlation now has an interval-cell
   containment guard, a seventh-point interpolation check, and a second
   all-cell-pairs overlap decomposition; run `46284349692` passed those checks.
-  Both paths share polynomial integration primitives, and the Weil-kernel
-  sign/normalization still needs a source-level audit plus an independent
-  primitive-norm calculation. Full lemma and two-point counterexample:
+  B3-164 now audits the archimedean regularization, prime-power sign and
+  strict support cutoff against §5/Lemma 9 of the deposited Hexagon
+  `2611.00996v1` text and its stated Bombieri derivation. An independent
+  exact-rational cell-overlap/multiprecision-quadrature replay of the fixed
+  N=2 primitive gives `0.000887593404667094328743048347018407208854777...`,
+  within the Arb interval from run `46285443036`. This second result is
+  numerical, not interval-certified; a first run `46285343724` failed on a
+  mesh extent off-by-factor-of-two, now preserved and corrected. Full lemma,
+  two-point counterexample and audit:
   `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
-  Do not perform expensive local computation or use zeros as construction
-  data.
+  Next investigate an independent certified zero count for the same
+  reciprocal band, or audit FLINT's imported Turing count. Do not perform
+  expensive local computation or use zeros as construction data.
+
+## PWPB-03.164 / B3-165 — independent certified count of the localized band (ready)
+
+- **Question:** Can the number of zeros of the completed zeta function in
+  `0<=Re(s)<=1`, `62/5<=Im(s)<=83/5` be certified directly by an Arb
+  argument-principle contour, without calling `zeta_nzeros` or using known
+  zero ordinates as input?
+- **Hypothesis and scope:** The contour boundary has no zero. This will be
+  established by the interval computation, not assumed. The target count is
+  with analytic multiplicity and does not assume RH; combining it with the
+  B3-164 localization will still require RH and Suzuki's global spectral
+  correspondence.
+- **Prerequisites:** Complex-ball evaluation of
+  `xi(s)=s(s-1)pi^(-s/2)Gamma(s/2)zeta(s)/2`; interval-continuous boundary
+  enclosures; a certified winding-number method; rational contour endpoints.
+- **Expected information gain:** Replace the imported FLINT Turing count for
+  this one band with an independent finite certificate. The residual/
+  spectral argument then has a separate arithmetic localization and
+  analytic zero-count overlay at this height.
+- **Design:** Subdivide the positively oriented rectangle. On each segment,
+  enclose the complete image of `xi` in a complex ball, prove it avoids zero
+  and lies in a disk around the initial endpoint value that excludes zero;
+  enclose the endpoint ratio's argument. Sum certified argument increments
+  and isolate the total divided by `2pi` to one integer. Repeat at higher
+  precision and with reversed orientation as checks. If interval images keep
+  meeting zero or the branch increments cannot be certified, preserve that
+  as a precision/conditioning obstruction and pivot to an audit of FLINT's
+  Turing-count source.
+- **Dependencies:** python-flint/Arb already pinned by the Nix Actions
+  workflow; B3-164 interval reciprocal band; exact complex contour identity.
+- **Acceptance:** A reproducible runner artifact with source/environment
+  hashes, exact contour subdivision, lower bounds excluding zero, a rigorous
+  integer winding interval containing exactly `1`, a second-precision or
+  orientation replay, and failure artifacts retained. The result verifies
+  only this rectangle and does not imply RH or a general count theorem.
+- **Verification:** Independently derive the argument-principle orientation
+  and check that the chosen contour encloses precisely the stated rectangle;
+  compare the result with the existing FLINT output only after obtaining the
+  certificate. Do not feed known zeros into contour construction.
+- **Status:** Ready; selected as the next bounded investigation after the
+  source-form and independent primitive-norm audit in B3-164.

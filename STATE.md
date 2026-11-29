@@ -2759,6 +2759,41 @@ gap, not all possible prime-side formulas. Note and sources:
 `research/operators/B3-158-prime-resolvent-and-center-barrier.md` and
 `literature/prime-resolvent-and-operator-audit-2026-11-29.md`.
 
+## Latest continuation checkpoint — PWPB-03.163 / B3-164 (2026-11-29)
+
+The pending source/code audit is complete: the implemented Weil kernel's
+archimedean regularization, prime-power sign, and support cutoff match §5 and
+Lemma 9 of Hexagon `2611.00996v1`. At zero the regularized kernel is
+`e^(-x/2)(-3h(0)E(-3x/2)-s_1(x))/(2E(-2x))`, with
+`E(z)=(e^z-1)/z`; the separate tail is
+`-h(0)log(1-e^(-2h))`. This is a manual formula-to-code check against the
+deposited note and its stated Bombieri derivation, not an independent audit
+of the full source chain. The identifier is Hexagon-namespaced, not arXiv.
+
+A new independent calculation reads the fixed N=2 trial vector from the
+archived Arb output, constructs the primitive using exact rational values,
+forms its autocorrelation via all cell intersections, interpolates each
+degree-five piece exactly, and evaluates the displayed formula with direct
+60-digit mpmath quadrature. Actions run `46285443036` passed; the result
+`0.0008875934046670943287430483470184072088547770711962791957` differs from
+the Arb printed center by `2.29288037208043e-44`, within the reported
+`2.30e-44` radius. The independent quadrature has no rigorous error bound,
+so this is numerical agreement rather than a second interval certificate.
+The first run `46285343724` failed on an off-by-factor-of-two support-cell
+extent; the full failed artifact and corrected run are preserved under
+`research/workbench/WB-0009/v1/reproductions/`. Script hash:
+`d0e3e6117a71e0f72783508e4fd168ae7549e88bbd61a62a7378c57eb480125e`.
+
+PWPB-03.163 remains active. The residual/count result is still a one-window
+conditional consequence of RH plus Suzuki's imported global spectral
+correspondence; the count currently imports FLINT's Turing method. Selected
+next: PWPB-03.164 / B3-165, independently count zeros in the rectangle
+`0<=Re(s)<=1`, `62/5<=Im(s)<=83/5` via a complex-ball argument-principle
+contour, without known zeros or `zeta_nzeros` as input. Full hypothesis,
+design, failure handling and acceptance criteria are in
+`research/BACKLOG.md`. No RH proof, exact multiplicity-sensitive
+Hilbert--Pólya operator, Lean proof, or mathematical novelty claim is made.
+
 PWPB-03.159 read Suzuki arXiv:2611.33001v1 §§1, 2.1, 4.3, 7.1–7.2,
 8.1–8.2. The prime-defined local canonical system has simple extension
 eigenspaces; under RH the global Weyl function has scalar spectral measure

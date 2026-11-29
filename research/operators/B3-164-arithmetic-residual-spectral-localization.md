@@ -250,9 +250,84 @@ an independent check of the cell-overlap assembly, while sharing polynomial
 integration primitives with the main path; it does not independently audit
 the full Weil explicit-formula kernel or Turing-count routine.
 
-Next bounded investigation: independently audit the primitive
-explicit-formula kernel's sign and normalization against Suzuki's primary
-equations and B3-147, then perform one genuinely independent evaluation of
-the N=2 primitive norm. This low-window count imports FLINT's Turing-count
-implementation and provides no uniform zero-free isolation procedure for
-later windows.
+The next bounded investigation is to remove or audit the imported FLINT
+Turing-count step, ideally by an independent certified count for this same
+band. That is separate from the arithmetic residual computation and does
+not provide a uniform isolation method for later windows.
+
+## Weil-kernel source-to-code audit
+
+The formula is checked against §5 of *A finite arithmetic test for simplicity
+of the Riemann zeros, after Suzuki*, Hexagon item `2611.00996v1` (24 Nov 2026,
+§5, “The explicit formula” and Lemma 9), including that text's derivation
+from Bombieri's Guinand–Weil formula. This identifier is in the Hexagon
+namespace; it must not be confused with an arXiv identifier. The Fourier
+convention there is `hat u(t)=int u(x)e^{itx} dx`, and for
+`h=u*tilde v` the source writes
+
+```text
+W(h) = int_R h(x)(e^(x/2)+e^(-x/2)) dx
+       -(log pi + gamma_E)h(0)
+       + int_0^infty [2e^(-2x)h(0)-e^(-x/2)(h(x)+h(-x))]
+                    /(1-e^(-2x)) dx
+       - sum_(n>=2) Lambda(n)/sqrt(n) [h(log n)+h(-log n)].
+```
+
+Term-by-term comparison with `W` in
+`research/workbench/WB-0009/v1/residual_localization_arb.py` finds matching
+normalization and signs:
+
+1. The two full-line gamma factors, pole constant `-(log pi+gamma_E)h(0)`,
+   and prime-power minus sign match directly.
+2. For `0<x<h`, write `h(x)+h(-x)=2h(0)+x s_1(x)` and
+   `E(z)=(e^z-1)/z`. The source archimedean integrand reduces exactly to
+   `e^(-x/2)(-3h(0)E(-3x/2)-s_1(x))/(2E(-2x))`. The code uses
+   `E(z) = 1F1(1;2;z)` in `g0`, so its removable-zero formula has the same
+   sign and factor. The remaining `2h(0)e^(-2x)/(1-e^(-2x))` term is
+   integrated from `h` to infinity as
+   `-h(0) log(1-e^(-2h))`, exactly the separate tail term in the code.
+3. For cells beyond the first, `g1` integrates the remaining
+   `-e^(-x/2)(h(x)+h(-x))/(1-e^(-2x))` term. The strict prime-power cutoff
+   `p^k<e^(2N)` matches the support bound; endpoint values vanish, so strict
+   versus weak inclusion at the support boundary does not change the sum.
+
+This closes the manual source-to-code sign/normalization audit for the
+implemented formula. The argument uses the deposited paper's displayed
+explicit formula and its stated Bombieri source derivation; it is not a new
+proof of the explicit formula, nor an audit of the paper's entire source
+chain. The direct N=2 replay was added as a second implementation: it forms
+the autocorrelation through exact-rational cell intersections and evaluates
+this displayed formula directly with mpmath. Its numerical result, runner
+status, and hash are recorded below. It is not an interval certificate.
+
+The count overlay still imports FLINT's Turing-count implementation and is
+not a uniform zero-free isolation procedure for later windows.
+
+### Independent N=2 primitive-norm replay
+
+The second implementation reads the fixed trial coefficients from the
+archived Arb output, reconstructs the piecewise-quadratic primitive using
+exact `Fraction` arithmetic, and computes each correlation value by directly
+intersecting all pairs of mesh cells. Six rational shifts determine each
+degree-five cell polynomial by exact Lagrange interpolation, with an exact
+seventh-point check. It then evaluates the displayed source formula above
+directly with 60-digit mpmath quadrature and enumerates the finite prime-power
+sum. It does not reuse the Arb script's correlation interpolation,
+polynomial-overlap decomposition, or Arb integration code.
+
+The first run, `46285343724`, failed because the new script initially
+under-counted the number of mesh cells in `[-2N,2N]`; the support endpoint
+was indexed at cell 16 for `N=2`, while the script had built through cell 7.
+That run is preserved as a failed artifact, not treated as evidence. After
+correcting the extent to `2N*2^N` cells on each side, Actions run
+`46285443036` succeeded. Its independent value is
+`0.0008875934046670943287430483470184072088547770711962791957`; the distance
+to the printed Arb center is `2.29288037208043e-44`, within its reported
+radius `2.30e-44`. This confirms agreement for the fixed trial at displayed
+precision, but the mpmath quadrature carries no rigorous error bound and
+therefore is not a second interval certificate.
+
+The passing script SHA-256 is
+`d0e3e6117a71e0f72783508e4fd168ae7549e88bbd61a62a7378c57eb480125e`.
+Detailed output and environment are preserved at
+`research/workbench/WB-0009/v1/reproductions/run-46285443036/`.

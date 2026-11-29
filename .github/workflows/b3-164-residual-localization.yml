@@ -6,6 +6,7 @@ on:
       - .github/workflows/b3-164-residual-localization.yml
       - research/workbench/WB-0009/v1/residual_localization_arb.py
       - research/workbench/WB-0009/v1/independent_primitive_mpmath.py
+      - research/workbench/WB-0009/v1/xi_rectangle_argument_count.py
       - research/workbench/WB-0009/v1/requirements.txt
   workflow_dispatch:
 permissions:
@@ -41,6 +42,7 @@ jobs:
           sha256sum research/workbench/WB-0009/v1/residual_localization_arb.py \
             research/workbench/WB-0009/v1/count_reciprocal_interval_arb.py \
             research/workbench/WB-0009/v1/independent_primitive_mpmath.py \
+            research/workbench/WB-0009/v1/xi_rectangle_argument_count.py \
             | tee research/workbench/WB-0009/v1/runner-output/source-sha256.txt
           for N in 1 2; do
             nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
@@ -55,15 +57,23 @@ jobs:
             research/workbench/WB-0009/v1/independent_primitive_mpmath.py \
             research/workbench/WB-0009/v1/runner-output/residual-N2.txt 60 \
             | tee research/workbench/WB-0009/v1/runner-output/independent-primitive-N2.txt
+          nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+            research/workbench/WB-0009/v1/xi_rectangle_argument_count.py 80 12 \
+            | tee research/workbench/WB-0009/v1/runner-output/argument-count-forward.txt
+          nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+            research/workbench/WB-0009/v1/xi_rectangle_argument_count.py 100 12 reverse \
+            | tee research/workbench/WB-0009/v1/runner-output/argument-count-reverse.txt
       - name: Preserve compact summary and detailed artifact
         if: always()
         run: |
           set -euo pipefail
           if [[ -f research/workbench/WB-0009/v1/runner-output/residual-N1.txt ]]; then
-            grep -hE '^(N=|Q_W\(u\)|Q_W\(u\)_direct|rayleigh_lambda|Q_W\(primitive\)|residual_|elapsed_|t_interval=|reciprocal_interval|N\(|zero_count_|independent_primitive_norm=|method=|status=)' \
+            grep -hE '^(N=|Q_W\(u\)|Q_W\(u\)_direct|rayleigh_lambda|Q_W\(primitive\)|residual_|elapsed_|t_interval=|reciprocal_interval|N\(|zero_count_|independent_primitive_norm=|method=|status=|precision_dps=|rectangle=|certified_segments=|minimum_disk_margin=|total_argument=|winding_number_interval=)' \
               research/workbench/WB-0009/v1/runner-output/residual-N*.txt \
               research/workbench/WB-0009/v1/runner-output/zero-count-N2.txt \
               research/workbench/WB-0009/v1/runner-output/independent-primitive-N2.txt \
+              research/workbench/WB-0009/v1/runner-output/argument-count-forward.txt \
+              research/workbench/WB-0009/v1/runner-output/argument-count-reverse.txt \
               > research/workbench/WB-0009/v1/runner-output/summary.txt || true
           fi
       - uses: actions/upload-artifact@v4
