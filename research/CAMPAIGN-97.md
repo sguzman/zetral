@@ -3742,3 +3742,30 @@ Next bounded question: independently certify the zero count in
 no zero ordinates or `zeta_nzeros` call as input. Design and acceptance
 criteria are in PWPB-03.164 in `research/BACKLOG.md`. Residual localization
 still requires RH and the imported global spectral correspondence.
+
+### PWPB-03.164 / B3-165 completion — 2026-11-29
+
+The independent argument-principle count passed on the pinned free Actions
+runner. On the positively oriented rational rectangle, 80-dps Acb enclosure
+and 830 certified contour pieces give winding interval
+`[1 +/- 2.18e-75]`; reversing orientation at 100 dps over 1138 pieces gives
+`[-1 +/- 2.31e-95]`. Every segment image is contained in a zero-avoiding
+disk about its initial endpoint; minimum margins are greater than
+`8.30999e-6` and `6.73630e-8`. Thus exactly one zero, counted with analytic
+multiplicity, lies in the rectangle. No zero ordinates or `zeta_nzeros` value
+entered either run. This independently agrees with the earlier library
+count but remains a single-band computation relying on Arb/FLINT ball
+enclosures; the two orientations use the same implementation. Exact proof
+reduction and artifact: `research/operators/B3-165-independent-xi-rectangle-count.md`,
+run `46286220990`.
+
+Combining this count with B3-164 removes the FLINT Turing-count dependency
+from the one-window conclusion: under RH and Suzuki's imported global
+spectral correspondence, the residual-localized cluster is the unique
+simple zero in this band, and carries more than `0.6881` of normalized mass.
+This does not provide a uniform isolation theorem, independent source proof,
+or RH proof. The bounded PWPB-03.163/164 investigations are complete at this
+scope; PWPB-03.165 / B3-166 is selected next to audit the zero-independent
+arithmetic excess-multiplicity fiber lift from B3-151 and its equivalence to
+B3-58. The detailed hypothesis, verification plan and acceptance criteria
+are in `research/BACKLOG.md`.

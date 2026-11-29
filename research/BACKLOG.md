@@ -2821,7 +2821,7 @@ about that structure until its interval artifact is read.
   weight. The raw-defect obstruction implies the current bound cannot pass
   for a multiple target, so any success certifies simplicity. This scheme
   has not been implemented or run.
-- **Status:** Active. The first-moment defect route is obstructed for
+- **Status:** Complete at bounded scope (2026-11-29). The first-moment defect route is obstructed for
   multiple target zeros. B3-164 supplies an alternative residual route: for
   a normalized finite trial spline and its compression Rayleigh quotient,
   `rho^2=Q_W(q_N)/Q_W(u_N)-lambda_N^2`, where `q_N` is the compact
@@ -2857,9 +2857,14 @@ about that structure until its interval artifact is read.
   `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
   Next investigate an independent certified zero count for the same
   reciprocal band, or audit FLINT's imported Turing count. Do not perform
-  expensive local computation or use zeros as construction data.
+  The source/kernel audit, independent primitive-norm cross-check and a
+  separate count of the one localized band now complete this bounded
+  investigation. The finite one-zero conclusion still assumes RH and
+  Suzuki's global spectral correspondence. The generic finite-parameter
+  weight-rate question remains open and is tracked separately; no global
+  theorem or RH proof is claimed.
 
-## PWPB-03.164 / B3-165 — independent certified count of the localized band (ready)
+## PWPB-03.164 / B3-165 — independent certified count of the localized band (complete, one band)
 
 - **Question:** Can the number of zeros of the completed zeta function in
   `0<=Re(s)<=1`, `62/5<=Im(s)<=83/5` be certified directly by an Arb
@@ -2897,5 +2902,60 @@ about that structure until its interval artifact is read.
   and check that the chosen contour encloses precisely the stated rectangle;
   compare the result with the existing FLINT output only after obtaining the
   certificate. Do not feed known zeros into contour construction.
-- **Status:** Ready; selected as the next bounded investigation after the
-  source-form and independent primitive-norm audit in B3-164.
+- **Result:** Actions run `46286220990` certified the positive-orientation
+  winding as `1` at 80 digits over 830 leaves and the reversed winding as
+  `-1` at 100 digits over 1138 leaves. All segment image disks avoid zero;
+  minimum certified margins exceed `8.30999e-6` and `6.73630e-8`,
+  respectively. This gives exactly one zero with analytic multiplicity in
+  the rectangle, without zero ordinates or `zeta_nzeros` as inputs. Details
+  and the proof reduction are in
+  `research/operators/B3-165-independent-xi-rectangle-count.md`.
+- **Status:** Complete for this fixed band only. The same implementation was
+  replayed at two precisions/orientations; an independent code review,
+  adaptive multi-band method and general zero-counting theorem remain open.
+
+## PWPB-03.165 / B3-166 — audit and exact assembly of the arithmetic fiber lift (ready)
+
+- **Question:** Does B3-151's moment-defined excess measure, together with
+  Suzuki's scalar prime-defined operator, define a zero-independent
+  self-adjoint operator whose eigenspace dimension equals each analytic zero
+  multiplicity, and is this exactly B3-58's existing lift?
+- **Hypotheses:** RH and the precise sampling/compression trace-limit
+  hypotheses of B3-148; Suzuki's stated global spectral correspondence.
+  Separate these imported theorems from the new arithmetic-measure
+  construction. Do not use zero locations or multiplicities to define the
+  moments, measure, fibers, or operator.
+- **Prerequisites:** B3-147 finite Gram formulas and pinned runner; B3-148
+  dense sampling and trace limit; B3-150 moment-measure uniqueness;
+  B3-151 fiber blueprint; B3-153 zero-free Xi Taylor coefficient formula;
+  B3-152 comparison with B3-58; current B3-164/165 audit artifacts.
+- **Expected information gain:** Determine whether the repository already
+  has a rigorously specified zero-independent multiplicity-sensitive
+  Hilbert–Pólya operator conditional on RH, or only a blueprint whose
+  arithmetic source/domain is incomplete. A proof of equivalence to B3-58
+  would rule out novelty while validating an alternate explicit arithmetic
+  reconstruction; a source gap would give a concrete next target.
+- **Design:** Independently derive `d_k=lim_N(S_k-tr(C_N^(2k)))` from the
+  pinned finite arithmetic matrices and Xi Taylor data; prove existence and
+  uniqueness of the positive compact moment measure under RH; derive the
+  atom-ratio integer; verify the fiber dimensions, self-adjoint domain and
+  compact resolvent; then construct the unitary equivalence with B3-58 or
+  identify the exact obstruction. Audit whether the definition is
+  zero-independent but only Xi/prime-and-archimedean explicit, rather than
+  prime-only. Attempt counterexamples to each step if a hypothesis is
+  weakened.
+- **Dependencies:** No expensive local computation expected. If numerical
+  checks are needed, use pinned Nix/GitHub Actions. Any source proof imported
+  from Suzuki or B3-148 must remain explicit.
+- **Acceptance:** Either an audited conditional theorem assembling the
+  operator with exact spectrum and geometric multiplicities and a prior-art
+  disposition, or a precise counterexample/gap proving the blueprint does
+  not yet meet that claim. Record the RH premise, trace-limit assumptions,
+  zero-independent definition, self-adjointness, resolvent compactness and
+  relation to B3-58 separately. No RH proof or novelty claim.
+- **Verification:** Independently check the moment index/factor `2x`, atom
+  multiplicity ratio, both signs of each ordinate, compact-resolvent
+  criterion and equality of spectral measures; cite pinned versions for all
+  imported source theorems. Review exact formulas and proof line-by-line.
+- **Status:** Ready; selected as the next operator-construction direction
+  after closure of the bounded B3-164/165 localization/count package.

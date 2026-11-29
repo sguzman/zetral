@@ -250,10 +250,10 @@ an independent check of the cell-overlap assembly, while sharing polynomial
 integration primitives with the main path; it does not independently audit
 the full Weil explicit-formula kernel or Turing-count routine.
 
-The next bounded investigation is to remove or audit the imported FLINT
-Turing-count step, ideally by an independent certified count for this same
-band. That is separate from the arithmetic residual computation and does
-not provide a uniform isolation method for later windows.
+The subsequent independent count for this same band is recorded in
+`research/operators/B3-165-independent-xi-rectangle-count.md`; it removes
+the FLINT Turing-count call from this one-window multiplicity inference.
+Neither result supplies a uniform isolation method for later windows.
 
 ## Weil-kernel source-to-code audit
 
@@ -300,8 +300,10 @@ the autocorrelation through exact-rational cell intersections and evaluates
 this displayed formula directly with mpmath. Its numerical result, runner
 status, and hash are recorded below. It is not an interval certificate.
 
-The count overlay still imports FLINT's Turing-count implementation and is
-not a uniform zero-free isolation procedure for later windows.
+The original count overlay imported FLINT's Turing method. The subsequent
+B3-165 argument-principle certificate independently counts this same band;
+it does not furnish a uniform zero-count or isolation procedure for later
+windows.
 
 ### Independent N=2 primitive-norm replay
 

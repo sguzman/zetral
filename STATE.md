@@ -2794,6 +2794,38 @@ design, failure handling and acceptance criteria are in
 `research/BACKLOG.md`. No RH proof, exact multiplicity-sensitive
 Hilbert--Pólya operator, Lean proof, or mathematical novelty claim is made.
 
+## Latest continuation checkpoint — B3-164/165 complete; B3-166 selected (2026-11-29)
+
+The independent B3-165 argument-principle count certifies exactly one zero
+with analytic multiplicity in `0<=Re(s)<=1`, `62/5<=Im(s)<=83/5`. The
+counterclockwise 80-dps run has winding `[1 +/- 2.18e-75]` over 830 leaves;
+the clockwise 100-dps replay has `[-1 +/- 2.31e-95]` over 1138 leaves. Every
+leaf image lies in a certified zero-avoiding disk; the smallest disk margins
+exceed `8.30999e-6` and `6.73630e-8`. This uses no known zero ordinates or
+`zeta_nzeros` call; it trusts the pinned Arb/FLINT interval evaluations and
+is a single-band count. Full proof reduction and output are in
+`research/operators/B3-165-independent-xi-rectangle-count.md` and
+`research/workbench/WB-0009/v1/reproductions/run-46286220990/`.
+
+Together with B3-164's Arb residual and the separate exact-rational
+cell-overlap/multiprecision primitive-norm replay (Actions `46285443036`),
+this yields, conditional on RH and Suzuki's imported global spectral
+correspondence, a unique simple zero in the residual-localized band carrying
+more than `0.6881` normalized spectral mass. The source-to-code sign and
+normalization audit matched Hexagon `2611.00996v1` §5/Lemma 9. This is a
+finite-window result, not a uniform theorem. PWPB-03.163/164 are closed at
+that bounded scope; their limitations and exact artifacts are recorded in
+the backlog and B3-164/165 notes.
+
+Next: PWPB-03.165 / B3-166 audits B3-151's arithmetic excess-multiplicity
+moment lift, its zero-independent definition and self-adjoint operator
+assembly, and whether it is exactly the already-known B3-58 construction.
+This prioritizes the Hilbert–Pólya operator objective and is a qualitative
+operator-construction investigation rather than another numerical frontier
+extension. Hypotheses, expected information gain, design, dependencies,
+acceptance and verification requirements are in `research/BACKLOG.md`.
+No RH proof, new operator novelty claim, or human/Lean verification is made.
+
 PWPB-03.159 read Suzuki arXiv:2611.33001v1 §§1, 2.1, 4.3, 7.1–7.2,
 8.1–8.2. The prime-defined local canonical system has simple extension
 eigenspaces; under RH the global Weyl function has scalar spectral measure

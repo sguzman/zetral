@@ -1,0 +1,3 @@
+independent_primitive_norm=0.0008875934046670943287430483470184072088547770711962791957
+method=Fraction cell-overlap correlation; direct source-formula quadrature
+status=high-precision numerical cross-check; not an interval certificate
