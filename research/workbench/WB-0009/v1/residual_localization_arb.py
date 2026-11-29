@@ -131,6 +131,36 @@ def spline_cells(real_coeffs):
     }
 
 
+def autocorrelation_by_cell_pairs(qcells, s):
+    """Second correlation formula: intersect every unshifted/shifted cell."""
+    total = arb(0)
+    for i, qi in qcells.items():
+        left_i, right_i = i * h, (i + 1) * h
+        for j, qj in qcells.items():
+            left_j, right_j = j * h + s, (j + 1) * h + s
+            if right_i <= left_j or right_j <= left_i:
+                continue
+            if left_i < left_j:
+                left = left_j
+            elif left_j < left_i:
+                left = left_i
+            else:
+                raise ArithmeticError("ambiguous left cell intersection endpoint")
+            if right_i < right_j:
+                right = right_i
+            elif right_j < right_i:
+                right = right_j
+            else:
+                raise ArithmeticError("ambiguous right cell intersection endpoint")
+            if not left < right:
+                continue
+            qi_shift = shifted_quad(qi, left - i * h)
+            qj_shift = shifted_quad(qj, left - s - j * h)
+            product = multiply_poly(qi_shift, qj_shift)
+            total += integrate_poly(product, arb(0), right - left)
+    return total
+
+
 def autocorrelation(qcells):
     def phi(s, l=None):
         if s >= 2 * N or s <= -2 * N:
@@ -151,6 +181,12 @@ def autocorrelation(qcells):
             if i in qcells and j in qcells:
                 qj_shift = shifted_quad(qj, h - th)
                 total += integrate_poly(multiply_poly(qi, qj_shift), arb(0), th)
+        independent = autocorrelation_by_cell_pairs(qcells, s)
+        if (total - independent).abs_lower() > 0:
+            raise ArithmeticError(
+                f"two autocorrelation decompositions disagree at shift {s}: "
+                f"{total} vs {independent}"
+            )
         return total
     return phi
 
