@@ -22,10 +22,15 @@ one radius ulp before arithmetic.
 
 The general truncated Hausdorff moment problem is classical. Andô's Theorem 3
 in *Truncated moment problems for operators*, Acta Sci. Math. (Szeged) 31
-(1970), 319–334, characterizes finite Hausdorff moment sequences by Hankel
-matrix inequalities. The current experiment checks several necessary PSD
-conditions directly; a positive result will not be promoted to a full
-finite-sequence feasibility theorem or a novelty claim.
+(1970), 319–334, gives the even-degree criterion: the order-2 Hankel matrix
+`H0` is PSD, and for the order-1 shifted Hankel matrices `K=(m_(i+j+1))`
+and `L=(m_(i+j+2))`, one has `K-L` PSD and `L` PSD. These are precisely the
+conditions from nonnegative quadratic forms `p^2`, `x(1-x)q^2`, and `x^2q^2`
+for degrees `deg(p)<=2`, `deg(q)<=1`. The experiment additionally checks
+the necessary `x` and `1-x` localizers as cross-checks. A certified positive
+result for the complete Andô criterion would establish existence of a
+representing measure for these five values only, not for the full defect
+sequence and not as a novel theorem.
 
 ## Experiment
 
@@ -34,15 +39,17 @@ of the following matrices using outward-rounded Arb:
 
 * `H0 = (m_(i+j))_(i,j=0..2)`;
 * `Hx = (m_(i+j+1))_(i,j=0..1)`;
+* `Hx2 = (m_(i+j+2))_(i,j=0..1)`;
 * `H1-x = (m_(i+j)-m_(i+j+1))_(i,j=0..1)`;
 * `Hx(1-x) = (m_(i+j+1)-m_(i+j+2))_(i,j=0..1)`.
 
-These are moment/localizing matrices for `1`, `x`, `1-x`, and `x(1-x)` on
-`[0,1]`; positive measures supported there must make them positive
-semidefinite. A determinant interval strictly above zero certifies the
-corresponding principal minor. An interval touching zero or extending below
-zero is inconclusive for strict positivity; it is not automatically a
-counterexample to moment feasibility.
+The full truncated Hausdorff criterion uses `H0`, `Hx2`, and `Hx(1-x)`;
+`Hx` and `H1-x` are extra necessary cross-checks. A determinant interval
+strictly above zero certifies the corresponding principal minor. An interval
+touching zero or extending below zero is inconclusive for strict positivity;
+it is not automatically a counterexample to moment feasibility. Any use of
+Andô's criterion will name it as an imported theorem; the task is only to
+verify its exact scalar specialization and the numerical matrix signs.
 
 The script pins the SHA-256 of each original N=1 row and the free Actions
 workflow pins the script hash. Python-flint dependencies and Python runtime
@@ -53,10 +60,11 @@ completion.
 ## Falsification and scope
 
 A certified negative quadratic form would falsify a positive `[0,1]` measure
-representation for these five raw values. Strictly positive checked minors
-would be low-order evidence only; higher-degree tests, all rows, and the
-infinite sequence remain open. No RH statement or Hilbert–Pólya spectral
-correspondence follows from this finite calculation.
+representation for these five raw values. Strict positivity of all principal
+minors in `H0`, `Hx2`, and `Hx(1-x)` would, by Andô's theorem, certify a
+representing measure for the five-value truncation. It would not establish a
+measure for further moments or for all N, and would not prove RH or a
+Hilbert–Pólya spectral correspondence.
 
 ## Sources
 

@@ -32,7 +32,7 @@ for k, expected_hash in INPUTS.items():
     actual_hash = hashlib.sha256(raw).hexdigest()
     if actual_hash != expected_hash:
         raise RuntimeError(f"input hash mismatch for {path.name}: {actual_hash}")
-    match = re.search(rb"D_\{N,k\} \[([^ ]+) \+/- ([^]]+)\]", raw)
+    match = re.search(rb"D_\{N,k\} \[([^ ]+) \+/- ([^\]]+)\]", raw)
     if not match:
         raise RuntimeError(f"could not parse certified D interval in {path.name}")
     midpoint_text, radius_text = (part.decode("ascii") for part in match.groups())
@@ -74,12 +74,14 @@ def principal_minors(label, matrix):
 m = moments
 H0 = [[m[i + j] for j in range(3)] for i in range(3)]
 H_x = [[m[i + j + 1] for j in range(2)] for i in range(2)]
+H_x2 = [[m[i + j + 2] for j in range(2)] for i in range(2)]
 H_1mx = [[m[i + j] - m[i + j + 1] for j in range(2)] for i in range(2)]
 H_x1mx = [[m[i + j + 1] - m[i + j + 2] for j in range(2)] for i in range(2)]
 
 checks = []
 checks += principal_minors("H0", H0)
 checks += principal_minors("H_x", H_x)
+checks += principal_minors("H_x2", H_x2)
 checks += principal_minors("H_1-x", H_1mx)
 checks += principal_minors("H_x(1-x)", H_x1mx)
 

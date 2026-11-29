@@ -3383,11 +3383,13 @@ corresponding interval determinant signs and the shifted blocks.
 ### PWPB-03.154 setup — raw-defect interval moment tests (2026-11-29)
 
 Prior-art check located Andô's Theorem 3, which gives finite Hausdorff moment
-conditions via Hankel matrix inequalities. The new audit is deliberately
-limited to necessary tests: it reconstructs and widens the five printed
-`D_(1,k)` Arb balls, then checks all principal minors of the 3x3 moment
-Hankel matrix and 2x2 `x`, `1-x`, and `x(1-x)` localizers on `[0,1]`. The
-source artifacts are individually hash-pinned. A successful set of minor
-checks would remain finite evidence, not a proof about all moments. The code
-and Actions run are pending; see
+conditions via Hankel matrix inequalities. For five moments `m_0..m_4`, the
+scalar even-degree criterion uses the 3x3 Hankel matrix `H0`, the 2x2 shifted
+matrix `L=(m_(i+j+2))`, and `K-L` for `K=(m_(i+j+1))`, all positive
+semidefinite. The audit also checks `x` and `1-x` localizers. It reconstructs
+and widens the five printed `D_(1,k)` Arb balls, and pins input and script
+hashes. The first workflow `46218883969` checked the extra necessary blocks
+but omitted `L`; it remains queued. A corrected workflow, triggered after
+adding `L`, is queued behind it. A positive complete criterion would
+establish a representing measure for this truncation only. See
 `research/operators/B3-154-raw-defect-hankel-audit.md`.

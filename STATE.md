@@ -2649,13 +2649,13 @@ remain open. Active next question: PWPB-03.154, raw-defect Hankel audit.
 
 ## Latest continuation checkpoint — XCVII / PWPB-03.154 (2026-11-29)
 
-PWPB-03.154 has been translated into a reproducible Arb interval audit of
-N=1 defects `D_(1,1)..D_(1,5)`. The script verifies hashes of the five
-retained Actions input rows and widens each short printed ball for midpoint
-and radius formatting before recomputing. It checks all principal minors for
-the order-3 Hankel matrix and the order-2 support localizers for `x`, `1-x`,
-and `x(1-x)` on `[0,1]`. These are necessary finite moment tests, not a
-standalone claim of full sequence feasibility. Prior art is Andô's Theorem 3
-in the 1970 paper on truncated moment problems for operators. The implementation
-and hash-pinned Actions workflow are committed; the first free-runner result is
-pending. No RH or Hilbert–Pólya result follows from this finite test.
+PWPB-03.154 now targets the complete scalar specialization of Andô's
+truncated Hausdorff criterion for N=1 defects `D_(1,1)..D_(1,5)`: positivity
+of the order-3 Hankel matrix, the order-2 shifted `x^2` matrix, and the
+order-2 `x(1-x)` localizer. Additional `x` and `1-x` localizers are checked
+as necessary cross-checks. The script verifies hashes of the five retained
+Actions input rows and widens each short printed ball for midpoint and radius
+formatting before recomputing. Initial workflow `46218883969` is still
+queued; an updated workflow adds the shifted `x^2` matrix and is queued behind
+it. A positive result can establish feasibility for this five-value
+truncation only. No RH or Hilbert–Pólya result follows from this finite test.

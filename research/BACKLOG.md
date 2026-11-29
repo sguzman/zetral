@@ -2464,17 +2464,19 @@ about that structure until its interval artifact is read.
   exploratory floating-point evidence, not a certificate.
 - **Prerequisites / experiment:** The classical finite Hausdorff problem is
   covered by Ando, *Truncated moment problems for operators*, Acta Sci. Math.
-  (Szeged) 31 (1970), Theorem 3. Use retained intervals from run
-  `46214051106`; widen for printed-center/radius rounding, then check all
-  principal minors of the moment matrix and localizers for `x`, `1-x`, and
-  `x(1-x)` with outward-rounded Arb on a free runner. Preserve input hashes,
-  script hash, and output.
+  (Szeged) 31 (1970), Theorem 3. Its even-degree criterion in scalar form is
+  `H0 >= 0`, `K-L >= 0`, `L >= 0`, where `H0=(m_(i+j))_(i,j<=2)`,
+  `K=(m_(i+j+1))_(i,j<=1)`, and `L=(m_(i+j+2))_(i,j<=1)`. Use retained
+  intervals from run `46214051106`; widen for printed-center/radius rounding,
+  then check all principal minors of these matrices with outward-rounded Arb
+  on a free runner. Also check `x` and `1-x` localizers as cross-checks.
+  Preserve input hashes, script hash, and output.
 - **Expected information gain:** A negative certified minor falsifies raw
   defect moment positivity at this truncation; positive minors establish only
   low-order finite evidence and do not prove an infinite moment
   representation.
 - **Falsification / acceptance:** Rebuild interval inputs from stored output
   and verify determinant signs. If an interval straddles zero, report
-  inconclusive. These are necessary finite tests and do not by themselves
-  establish a full moment representation. Literature: Ando 1970; no novelty
-  claim.
+  inconclusive. Positive signs for the full Ando criterion certify a measure
+  only for this five-value truncation; the cross-checks and higher moments
+  are not a full-sequence claim. Literature: Ando 1970; no novelty claim.
