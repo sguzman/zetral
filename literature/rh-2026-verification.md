@@ -28,3 +28,20 @@ failure. Sources: https://math.mit.edu/~drew/grh/,
 https://math.mit.edu/~drew/shortgrh/,
 https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/ and
 https://github.com/leanprover-community/riemann-hypothesis.
+
+## Update — 2026-11-29
+
+A fresh check found no new Hilbert--Pólya operator construction relevant to
+the current campaigns. The public status page for the conventional
+reconstruction, last updated 2026-11-26, records corrections/qualifications
+to earlier prose at subgroup index three, a Frobenius character-separation
+step, and an overlap in the identity/non-generic term classification; it
+continues to describe the manuscript as a work in progress with explicit
+remaining assumptions. These are exposition-audit findings, not revisions
+to the separately kernel-checked Lean theorem. Jiewen Wang's 2026-11-28
+preprint describes an AI-generated natural-language reconstruction and an
+AI multi-agent review of its main line. It is a new proof-auditing workflow,
+not independent human validation and not an operator construction. Zetral
+has not audited either manuscript. Sources:
+https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/docs/STATUS.md
+and https://hexagonmath.org/pdf/2611.01238v1.

@@ -2679,6 +2679,15 @@ environment are archived in
 revisions `46218883969` and `46219206986` were superseded/cancelled; all
 corrections have now been verified in the successful final run.
 
+Literature refresh (2026-11-29): the latest public status of the conventional
+Alpöge--Claude reconstruction (2026-11-26) still records explicit open
+assumptions and corrections to earlier exposition steps. A new 2026-11-28
+preprint describes an AI-generated proof-dependency reconstruction with AI
+multi-agent review, not independent human validation or an operator
+construction. These updates do not change the separately checked Lean RH
+result and provide no new HP architecture. Zetral has not audited these
+manuscripts; detail and links are in `literature/rh-2026-verification.md`.
+
 PWPB-03.155 proves an abstract necessary-and-sufficient criterion for raw
 compression defects: if `F_N(t)=n_C(t)-n_(PCP)(t)` and
 `f_N(x)=F_N(sqrt(x))`, then the raw defects are moments of the finite signed
@@ -2704,3 +2713,35 @@ the next branch is a certified noncoincidence test between a compressed
 singular value and source reciprocal zero ordinates. Neither the theorem nor
 this experiment supplies an RH proof, a new Hilbert--Pólya correspondence,
 Lean formalization, novelty claim, or human review.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.157 (2026-11-29)
+
+PWPB-03.156 completed. Free GitHub Actions run `46273031218` used locked Nix,
+Python 3.12.12 and Arb at 250 dps to certify all 46 degree-eight Hausdorff
+principal minors strictly positive: the first nine N=1 raw defects therefore
+have a positive representing measure. The same run's certified `D_(1,1)`
+trace determines the two-dimensional compression singular value and gives
+`44 < 1/lambda < 45`. The preserved LMFDB consecutive zero rows and its
+rigorous Turing-count documentation put `gamma_8<44<45<gamma_9`; by B3-155
+the full N=1 raw-defect signed measure has a negative atom. Thus the complete
+sequence has no positive representing measure, conditional on RH and the
+source sampling/compression identification in B3-148/B3-150. This is
+compatible with positive finite prefixes and B3-151's positive limiting
+excess measure. Report, interval outputs, environment and source snapshot:
+`research/operators/B3-156-degree8-and-signed-atom-audit.md` and
+`research/workbench/WB-0009/v1/reproductions/run-46273031218/`.
+
+PWPB-03.157 proves that the canonical finite-stage signed defect measures
+have common compact support, uniformly bounded variation, and converge weakly
+to B3-151's positive atomic excess measure under B3-148's conditional
+trace-limit hypotheses. This is a standard compact moment argument, not a
+new operator architecture. Proof:
+`research/operators/B3-157-weak-limit-signed-defect-measures.md`.
+
+Next active question PWPB-03.158: determine whether the Xi Taylor moments in
+the existing conditional multiplicity lift admit a rigorous prime-power
+explicit-formula representation, with all convergence, pole and archimedean
+terms controlled. This is not yet a Hilbert--Pólya construction. The full
+question, design and acceptance criteria are in `research/BACKLOG.md` and
+`research/CAMPAIGN-97.md`. No RH proof, novel operator, or independent human
+review is claimed.

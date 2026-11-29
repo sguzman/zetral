@@ -3449,5 +3449,39 @@ defects. Strict positivity or interval ambiguity through k=9 remains only a
 finite truncation result. If no decisive minor appears, the next attempt is
 certified noncoincidence between a compressed singular value and all source
 zero ordinates in its window, conditional on the imported source
-identification. No run result is yet claimed; the workflow is ready for the
-first pushed checkpoint.
+identification. The run result is recorded below.
+
+### PWPB-03.156 result — degree-eight feasibility and full-sequence obstruction (2026-11-29)
+
+Actions run `46273031218` succeeded with Arb at 250 dps. All 46 principal
+minors for the degree-eight `H0` and `x(1-x)` localizer intervals are strictly
+positive, so the first nine values have a positive representing measure.
+Separately, the two-dimensional N=1 compression has eigenvalues `±lambda`,
+and its certified trace puts `1/lambda` strictly in `(44,45)`. The LMFDB
+Turing-complete consecutive rows give `gamma_8<44<45<gamma_9`; hence the
+compression singular value is not in Suzuki's full singular spectrum. By
+B3-155 this gives a negative atom in the complete finite-stage signed defect
+measure and rules out a positive representing measure for all N=1 raw
+defects, conditional on RH and the source sampling/compression
+identification. This does not contradict the positive finite prefixes or the
+positive limiting excess measure. Full certificate and limits:
+`research/operators/B3-156-degree8-and-signed-atom-audit.md`.
+
+### PWPB-03.157 — Weak limit of signed defect measures (2026-11-29)
+
+Under B3-148's hypotheses, the finite-stage signed measures
+`sigma_N=mu_C-mu_(P_N C P_N)` have uniformly bounded total variation and
+common compact support. Their polynomial moments converge by the trace-limit
+theorem to the moments of B3-151's positive atomic excess measure. Polynomial
+density therefore proves weak convergence to that measure. This reconciles
+the negative finite-stage atom from B3-156 with the positive limiting measure;
+it is a conditional standard compact-support argument, not a new operator
+architecture. Proof and explicit hypotheses:
+`research/operators/B3-157-weak-limit-signed-defect-measures.md`.
+
+Next investigate whether the Xi Taylor moments in the limit can be expressed
+through an absolutely convergent prime-power explicit formula with every
+archimedean and pole term controlled. Do not assume a formal interchange of
+the inverse-square moment expansion and prime-power sum; justify convergence
+or record a precise obstruction. This is PWPB-03.158, an arithmetic-input
+question for the existing conditional lift, not an operator construction.

@@ -2519,3 +2519,60 @@ about that structure until its interval artifact is read.
 - **Verification:** Independent interval replay and source-identity review;
   cite exact theorem/version for the zero counter. No novelty, RH proof, or
   HP correspondence claim.
+
+## PWPB-03.156 — N=1 raw-defect moment obstruction (complete, conditional)
+
+- **Finding:** Actions run `46273031218` certified all 46 degree-eight
+  Hausdorff principal minors strictly positive, so the first nine values
+  admit a positive representing measure. A separate certified trace enclosure
+  puts the reciprocal compressed singular value in `(44,45)`. LMFDB's
+  rigorous Turing-complete consecutive zero list brackets this interval
+  between `gamma_8` and `gamma_9`, yielding a negative atom in the full
+  finite-stage signed defect measure by B3-155.
+- **Scope:** This rules out a positive representing measure for the complete
+  N=1 raw-defect sequence, conditional on RH and B3-148/B3-150 source
+  sampling/compression identification. It does not contradict finite-prefix
+  positivity or B3-151's positive limit. No RH proof, new operator, or
+  novelty claim.
+- **Artifacts:** B3-156 report, two-row LMFDB source snapshot, Arb outputs and
+  environment are retained in the repository; see
+  `research/operators/B3-156-degree8-and-signed-atom-audit.md`.
+
+## PWPB-03.157 — Weak convergence of signed finite-stage measures (complete, conditional)
+
+- **Question/result:** Under B3-148's trace-limit assumptions, the canonical
+  signed measures `sigma_N=mu_C-mu_(P_N C P_N)` have common compact support
+  and uniformly bounded total variation. Their moments converge to those of
+  the positive atomic excess measure, hence polynomial density gives weak
+  convergence. This explains how signed approximants can converge to a
+  positive measure.
+- **Verification/scope:** Standard distributional integration by parts,
+  Hilbert--Schmidt ideal bound, trace convergence and compact polynomial
+  approximation are spelled out in B3-157. Conditional; no Lean proof or
+  novelty claim.
+
+## PWPB-03.158 — Prime-power explicit formula for Xi Taylor moments (ready)
+
+- **Precise question:** Can the `S_k` used in the limiting excess-multiplicity
+  moments be expressed as an absolutely convergent prime-power sum plus
+  explicit archimedean and pole terms, without inserting zero ordinates?
+- **Prerequisites:** B3-153 eta-series formula, B3-151 moment indexing, Weil's
+  explicit formula and a test-function class with proved transform and
+  convergence bounds.
+- **Expected information gain:** A positive result would specify the
+  conditional multiplicity lift from prime-side data; a negative result
+  would locate the obstruction (nonabsolute convergence, interchange failure,
+  or residual zero data). It does not create the missing spectral
+  correspondence.
+- **Design/falsification:** Start from `gamma^-2k` as an integral or a
+  convergent expansion of `(1+gamma^2)^-j`; test admissible smooth test
+  functions in the explicit formula. Include trivial-zero, pole, and
+  archimedean terms, and prove every sum/interchange. Seek a counterexample to
+  proposed dominated convergence; do not infer convergence from numerical
+  partial sums.
+- **Dependencies/acceptance:** Depends on B3-151/153 and exact source
+  normalizations. Accept only a theorem with explicit test space, decay,
+  prime-power weights and rigorous absolute/conventional convergence, checked
+  independently against the eta-series identity at finite orders. Otherwise
+  record the precise gap and pivot to operator source correspondence.
+- **Status:** Next bounded investigation; no result claimed.

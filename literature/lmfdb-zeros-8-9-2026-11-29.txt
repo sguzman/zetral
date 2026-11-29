@@ -1,0 +1,25 @@
+LMFDB zeta-zero comparison data retrieved 2026-11-29
+
+Small-query URL:
+https://www.lmfdb.org/zeros/zeta/list?N=8&limit=2&format=plain
+
+Response:
+8 43.3270732809149995194961221654068
+9 48.0051508811671597279424727494277
+
+The LMFDB Source page credits David Platt and says the zero ordinates are
+stored to absolute precision 2^-102. Its Reliability page says completeness
+was checked using a rigorous version of Turing's method and that the results
+were checked against Jan Büthe's independent list. The Completeness page says
+the dataset lists the first 103,800,788,359 zeros through height
+30,610,046,000. Only the two-row query above was retrieved; no bulk data were
+downloaded. We use only the coarse rational consequences
+gamma_8 < 44 < 45 < gamma_9 and the consecutiveness of gamma_8,gamma_9.
+
+Sources:
+https://www.lmfdb.org/zeros/zeta/Source
+https://www.lmfdb.org/zeros/zeta/Reliability
+https://www.lmfdb.org/zeros/zeta/Completeness
+
+This is external spectral comparison data, not an input to the prime-side
+WB-0009 arithmetic construction.
