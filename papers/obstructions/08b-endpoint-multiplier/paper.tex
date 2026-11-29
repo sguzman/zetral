@@ -1,0 +1,137 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\title{Exponential Type of a Smoothed First-Prime Endpoint Multiplier}
+\author{Zetral research project}
+\date{Working draft --- not independently reviewed}
+\begin{document}
+\maketitle
+Fix $L>0$ and a real smooth compactly supported cutoff $\eta$
+equal to one on $[0,2L]$. Define the signed measure
+\[
+ \Delta_h=\sum_p\frac{\log p}{\sqrt p}\eta(h-\log p)
+ \delta_{h-\log p}-e^{h/2}e^{-v/2}\eta(v)\,dv,
+ \qquad h\geq0.
+\]
+Use the Fourier convention $\widehat\Delta_h(\xi)=
+\int e^{i\xi v}d\Delta_h(v)$ and put
+$c_h=\sup_\xi|\widehat\Delta_h(\xi)|/\log(2+|\xi|)$.
+\begin{theorem}
+Writing $\Theta=\sup_\rho\Re\rho$ over nontrivial zeta zeros,
+\[
+ \limsup_{h\to\infty}\frac{\log(1+c_h)}h=\Theta-\frac12.
+\]
+Moreover, RH is equivalent to $\sup_{h\geq0}c_h<\infty$.
+\end{theorem}
+\section{Lower bound}
+For real $g\in C_c^\infty(0,L)$ let $\phi=g*g$ and
+$\Phi(z)=\int\phi(v)e^{-zv}dv$. Fourier inversion gives
+\[
+ D(h)=\langle\phi,\Delta_h\rangle,\qquad
+ |D(h)|\leq\frac{c_h}{2\pi}\int
+ \log(2+|\xi|)|\widehat g(\xi)|^2d\xi.
+\]
+Since $\eta=1$ on the support of $\phi$, termwise integration
+for $\Re z>1/2$ gives
+\[
+ \int_0^\infty D(h)e^{-zh}dh
+ =\Phi(z)F(z+1/2)-\frac{\Phi(1/2)}{z-1/2},
+ \quad F(q)=\sum_p(\log p)p^{-q}.
+\]
+The substitution $v=h-\log p$ is valid because $\phi$
+is supported in $(0,2L)$. The classical prime-zeta
+M\"obius identity gives
+\[
+ F(q)=\sum_{k\geq1}\mu(k)(-\zeta'/\zeta)(kq).
+\]
+The tail $k\geq2$ converges normally on $\Re q>1/2$:
+on compact subsets its large-$k$ terms are bounded by
+$C2^{-k\Re q}$ via the absolutely convergent Dirichlet series.
+The pole at $q=1$ has residue one and cancels the subtraction.
+For each zero $\rho$ with $\Re\rho>1/2$, choose a nonnegative
+nonzero bump $g$ of sufficiently narrow support that the
+phase of $e^{-(\rho-1/2)x}$ varies by less than $\pi/2$.
+Then $\Phi(\rho-1/2)\ne0$, since it is the square of the
+transform of $g$. The continued transform has a genuine pole
+at $\rho-1/2$ with residue $-m_\rho\Phi(\rho-1/2)$.
+If the limsup rate of $c_h$ were less than $\Re\rho-1/2$,
+the pairing estimate would make the integral holomorphic
+in a half-plane containing that pole, a contradiction.
+Taking the supremum gives the lower bound; when $\Theta=1/2$
+nonnegativity of the logarithm suffices.
+\section{Upper bound}
+Let $\widetilde\eta(s)=\int\eta(v)e^{sv}dv$.
+Fourier inversion on a vertical line $\Re s=c<-1/2$
+and absolute convergence give the prime measure transform
+\[
+ \frac{e^{i\xi h}}{2\pi i}\int_{(c)}
+ \widetilde\eta(s)e^{-sh}F(1/2+i\xi-s)\,ds.
+\]
+If $\Theta<1$, choose $\Theta<\sigma<1$ and shift to
+$\Re s=1/2-\sigma$. Only the pole $q=1$ is crossed.
+Its contribution is exactly
+$e^{h/2}\widetilde\eta(-1/2+i\xi)$, the subtracted main term.
+The classical local partial-fraction estimate for $\zeta'/\zeta$
+and the unit-interval zero count give
+$|F(\sigma+it)|\leq C_{\sigma,\Theta}\log(2+|t|)$:
+every nearby zero denominator is bounded below by
+$\sigma-\Theta$, and the $k\geq2$ tail is bounded.
+Horizontal integrals vanish by rapid decay of
+$\widetilde\eta$ on fixed vertical strips and the same
+logarithmic-derivative estimate away from the pole.
+Using
+$\log(2+|\xi-t|)\leq\log(2+|\xi|)+\log(2+|t|)$
+in the shifted integral yields
+$c_h\leq C_{\sigma,\Theta,\eta}e^{(\sigma-1/2)h}$.
+Let $\sigma$ decrease to $\Theta$.
+If $\Theta=1$, Chebyshev's estimate
+$\sum_{p\leq X}\log p=O(X)$ and the fixed cutoff support
+give $\|\Delta_h\|_{\rm TV}=O_\eta(e^{h/2})$ directly.
+This suffices for the matching upper exponent.
+\section{Uniform bound under RH}
+Assume RH. Start on $\Re s=-a$, $0<a<1/4$, after
+the main pole has been removed as above. Shift further to
+$\Re s=b$, $1/8<b<1/6$. The $k\geq3$ tail is normally
+convergent since $3(1/2-b)>1$. The $k=2$ zeros have
+real part $1/4$ in the $q$ variable and are not crossed.
+The crossed poles are the $k=1$ zeros and the $k=2$
+pole at $q=1/2$, whose $q$-residue is $-1/2$.
+The reversal $q=1/2+i\xi-s$ and contour orientation give
+\[
+ \widehat\Delta_h(\xi)=
+ -\sum_\gamma m_\gamma e^{i\gamma h}
+ \widetilde\eta(i(\xi-\gamma))
+ -\tfrac12\widetilde\eta(i\xi)+R_{h,b}(\xi).
+\]
+Here the remainder is the same shifted integral on $(b)$.
+The local partial-fraction formula, fixed gaps from the
+zero lines and the functional equation bound
+$F(1/2-b+it)$ by $C_b\log(2+|t|)$.
+For each fixed $\xi$, horizontal contours can be chosen
+with $q$-imaginary parts avoiding the zero ordinates by
+a constant times $1/\log(2+|t|)$, using the local zero count.
+The resulting polylogarithmic growth is dominated by
+the Schwartz transform. The residue series converges
+absolutely, and the same local count gives
+\[
+ \sum_\gamma m_\gamma|\widetilde\eta(i(\xi-\gamma))|
+ \leq C_\eta\log(2+|\xi|).
+\]
+The shifted integral satisfies
+$|R_{h,b}(\xi)|\leq C_{b,\eta}e^{-bh}\log(2+|\xi|)$.
+Thus $c_h$ is uniformly bounded. Conversely uniform
+boundedness forces zero exponential type, hence RH by
+the functional equation and the first assertion.
+\section{Scope}
+The proof reconstructs pinned Zetral notes B1-09, B1-11,
+B1-12 and B1-17--19. It uses classical prime-zeta continuation,
+the local logarithmic-derivative estimate (Titchmarsh,
+Theorem 9.6(A)), and local zero counts. The mechanism belongs
+to the classical Mellin/convolution criterion tradition,
+including B\'aez-Duarte (arXiv:math/0504402, Theorem 3.1).
+No novelty claim is made. The multiplier concerns only
+the first-prime endpoint component; its bound does not
+give full-form positivity, coercivity or an RH proof.
+The complete packet remainder bounds require separate review.
+\end{document}
