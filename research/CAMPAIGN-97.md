@@ -3270,5 +3270,8 @@ the separately written implementation and independently derive the N=1
 matrix entries. This does not prove zero simplicity globally or resolve the
 Hilbert–Pólya multiplicity correspondence. The separately pinned mpmath
 implementation uses direct piecewise formulas rather than the Arb program's
-polynomial interpolation. It is now configured as an N=1..4 numerical
-cross-check; its execution remains pending and cannot certify intervals.
+polynomial interpolation. Small Actions run `46211878696` agrees with Arb's
+N=1 values to the 12 significant digits it prints for the defect. Its output
+is preserved in `research/workbench/WB-0009/v1/reproductions/run-46211878696/`.
+Full N=1..4 cross-check run `46211904923` is in progress; mpmath cannot certify
+intervals.

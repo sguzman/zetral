@@ -68,7 +68,12 @@ output at `a4d92749e3dfc2bcdbc1a306da531eab7d30b9159038c1a2a45f51c9f08f4340`.
 Unlike the Arb enclosure program, it evaluates direct piecewise formulas with
 40-digit adaptive floating-point quadrature, so it is a numerical
 cross-check, not a rigorous interval certificate. The Actions workflow now
-runs it for N=1 in small scope and N=1..4 in full scope; results are pending.
+runs it for N=1 in small scope and N=1..4 in full scope. Small run
+`46211878696` agrees with Arb on the printed `S_9`, trace and `D_(1,9)` values
+(the defect agrees to 12 significant digits). Its output is preserved under
+`research/workbench/WB-0009/v1/reproductions/run-46211878696/`. This cross-check
+is floating point and not a proof enclosure. Full N=1..4 run `46211904923` is
+in progress.
 
 ## Acceptance and next step
 

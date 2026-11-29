@@ -2553,7 +2553,9 @@ run `46211227013` also succeeded; all six comparisons are certified true and
 their centers match Table 1 through height 97.632. Full output is committed
 under `research/workbench/WB-0009/v1/reproductions/run-46211227013/`. These
 are replays of one submitted algorithm, not independent verification. The
-separately written mpmath program is now vendored and added to the workflow as
-a floating-point cross-check for rows N=1..4; this check is pending. Next
-compare its outputs and reconstruct the N=1 matrices independently. No
+separately written mpmath program is now vendored and added to the workflow.
+Small run `46211878696` independently reproduces the N=1 `S_k`, trace and
+defect values to the output's printed precision, but provides no interval
+bound. Full mpmath comparisons for N=1..4 are running in `46211904923`. Next
+compare all rows and reconstruct the N=1 matrices independently. No
 RH/simplicity proof or Hilbert–Pólya geometric multiplicity match.
