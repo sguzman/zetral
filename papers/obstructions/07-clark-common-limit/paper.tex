@@ -223,18 +223,33 @@ through real intervals away from the zero set. Stirling and the
 absolutely convergent logarithmic derivative of zeta on the positive
 real axis give $q(iy)=O(\log y)$, so
 $\lim_{y\to\infty}\operatorname{Im}q(iy)/y=0$ and there is no linear
-Herglotz mass at infinity. Thus the Clark measure is
+Herglotz mass at infinity. Thus the real-line Herglotz measure is
 \[
 \mu_0=\sum_{F(r)=0}m_r\delta_r.
 \]
-Clark's model theorem identifies the corresponding unitary with
-multiplication by the disk coordinate on $L^2(\mu_0)$; after Cayley
-transformation this is a self-adjoint multiplication operator on the
-real zero divisor. Each distinct zero gives one eigendirection; analytic
-multiplicity is the atom weight, not geometric dimension. This is the
-zero-defined scalar model already present in the prior B3-09/B3-10
-construction, not a new zero-independent operator.
-
+Let $\sigma_{-1}$ be the standard finite disk Clark measure. Under
+the Cayley boundary map $\xi=(r-i)/(r+i)$, its Poisson kernel satisfies
+\[
+P_w(\xi)=\frac{(1+r^2)\operatorname{Im}z}{|z-r|^2},
+\qquad w=\frac{z-i}{z+i}.
+\]
+Therefore the pushforward of the disk Clark measure to the real line is
+\[
+d\sigma_{-1}(r)=\frac{d\mu_0(r)}{1+r^2}
+=\sum_{F(r)=0}\frac{m_r}{1+r^2}\delta_r.
+\]
+The Clark unitary is multiplication by $\xi$ on $L^2(\sigma_{-1})$;
+after Cayley transformation it is multiplication by $r$ on
+$L^2(\sigma_{-1})$. This is also unitarily equivalent to multiplication
+by $r$ on $L^2(\mu_0)$: the map $f(r)\mapsto\sqrt{1+r^2}f(r)$
+is a unitary from $L^2(\mu_0)$ onto $L^2(\sigma_{-1})$ and commutes
+with multiplication by $r$. Hence the real-line Herglotz measure
+has atom masses $m_r$, while the standard disk Clark measure has
+masses $m_r/(1+r^2)$. Each distinct zero gives one eigendirection;
+analytic multiplicity is represented by the cyclic spectral weight,
+not geometric dimension. This is the zero-defined scalar model
+already present in the prior B3-09/B3-10 construction, not a new
+zero-independent operator.
 The finite-shift Herglotz measures also converge vaguely to $\mu_0$.
 Around a limiting zero of order $m$, choose a small contour with no
 boundary zeros. Hurwitz gives exactly $m$ simple real zeros of the

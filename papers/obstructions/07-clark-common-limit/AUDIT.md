@@ -84,3 +84,23 @@ This conclusion is RH-conditional and zero-divisor based. It does not give a fin
 The shifted-xi HB/canonical family is Suzuki 2012 prior art. De Bruijn–Newman heat flow, Rodgers–Tao's nonnegativity theorem, de Branges canonical-system inverse theory, Clark's unitary model, Cayley transforms and Langer–Pruckner–Woracek regular-variation theory are established ingredients. The P07 candidate value lies in the particular normalized pair, the finite/high-energy obstruction comparisons, and the common-Hardy-space Clark strong-resolvent deduction from those classical ingredients. This is a scoped synthesis, not a new canonical-system or general Clark theorem. Targeted source review does not establish priority; no novelty claim is made.
 
 Editorially this is likely one compact paper with four sections: exact shift/heat symbol comparison and scoped no-go results; normalized HB/model-space and Clark endpoint measure; endpoint canonical primitive asymptotics; common Hardy-space strong-resolvent theorem. B5-03/04 can be a short conditional appendix. Keep B3-12's augmented multiplicity-fiber model separate, not conflated with the scalar Clark limit. No RH proof, no actual multiple zero, no off-line zero, no independent human proof review or external submission.
+
+
+## Clark normalization correction — 2026-11-29
+The real-line Herglotz measure of \(q\) is
+\(\mu_0=\sum m_r\delta_r\), with
+\(\operatorname{Im}q(x+iy)=\int y/|t-(x+iy)|^2\,d\mu_0(t)\).
+The *standard disk* Clark measure is a different normalization. For
+\(w=(z-i)/(z+i)\) and \(\xi=(r-i)/(r+i)\), the disk Poisson kernel is
+\[
+P_w(\xi)=(1+r^2)\frac{\operatorname{Im}z}{|z-r|^2}.
+\]
+Hence the pushforward of the disk Clark measure to the real line is
+\(\sigma_{-1}=\mu_0/(1+r^2)\), with atom weights \(m_r/(1+r^2)\).
+The disk Clark unitary is multiplication by \(\xi\) on \(L^2(\sigma_{-1})\);
+after Cayley it is multiplication by \(r\). This real-line operator is
+unitarily equivalent to multiplication by \(r\) on \(L^2(\mu_0)\) via
+\(f(r)\mapsto\sqrt{1+r^2}f(r)\). The manuscript now distinguishes the
+two measures and retains the valid operator equivalence.
+The Clark rank-one formula coefficient remains the exact Bessonov formula
+(16), independently verified from the full PDF.
