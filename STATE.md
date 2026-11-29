@@ -3332,3 +3332,26 @@ and remained authoritatively queued. Do not restart it. After its terminal
 result, close B3-178 and resume the operator-focused PWPB-03.83 question:
 derive source-normalized transition/pole blocks and bound the mixed Schur
 term `b*C^(-1)*b`, including truncation and Gram errors.
+
+### B3-180 — transition/pole block metric audit
+
+Continued with PWPB-03.83 and inspected ACG arXiv:2611.13129v1 §§8.6 and
+8.8, especially Lemma 8.16 and (73). The source states block bounds in an
+orthonormal basis of `V_low` and combines them by Weyl's inequality; its
+surrounding discussion also flags Gram conditioning, and it may intend an
+orthogonalized decomposition. To make the obligation exact, derived the
+concatenated-frame Gram correction: with separate orthonormal block frames,
+`g=lambda_min([[I,R],[R*,I]])=1-||R||`; the block estimate is
+`-(max(alpha,eta)+beta)/g`, not the angle-free form unless `g=1`.
+An exact near-parallel 2D countermodel shows blow-up `-beta/g` with zero
+diagonal restrictions. This is a generic finite-dimensional obstruction,
+not a counterexample or proof gap in the ACG Weil form. The actual source
+subspace angle is not yet evaluated. Full derivation, falsification and next
+checks: `research/operators/B3-180-schur-block-gram-correction.md`.
+
+Next isolate the ACG generators in (67), (73), Proposition 2.3 and 8.18;
+establish whether the low/transition-pole splitting is orthogonal or find a
+lower bound for its concatenated Gram. Only after that should computational
+Schur estimates be attempted. B3-178 Actions run `46299623500` was last
+authoritatively polled at 2026-11-29 19:33 UTC and remains queued; do not
+restart it.

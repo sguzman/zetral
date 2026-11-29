@@ -3532,3 +3532,40 @@ about that structure until its interval artifact is read.
   useful rate. Finish queued B3-178 once its Actions run is terminal, then
   pivot to PWPB-03.83's source-normalized transition/pole Schur estimate,
   retaining its explicit mixed-term obligation.
+
+## PWPB-03.83 / B3-180 — Gram correction for the transition/pole Schur block (active)
+
+- **Question:** Do ACG's separate low-sector, transition/pole-sector, and
+  mixed estimates control the least Hilbert-space Rayleigh quotient if the
+  two subspaces are not orthogonal?
+- **Hypothesis:** The three estimates in ACG §8.8 (73) imply the Weyl bound
+  only in an orthogonal block decomposition, or with enough concatenated
+  Gram conditioning to control the change from coordinate norm to Hilbert
+  norm.
+- **Prerequisites:** B3-71; ACG arXiv:2611.13129v1 §§8.6 and 8.8; the actual
+  generators from (67), (73), and Proposition 8.18.
+- **Expected information gain:** Identify a necessary metric factor before
+  spending effort on prime/archimedean interval evaluation of the final
+  transition/pole block.
+- **Completed derivation:** For separate orthonormal frames, the synthesis
+  Gram is `G=[[I,R],[R*,I]]`, so `g=lambda_min(G)=1-||R||`. Bounds
+  `H00>=-alpha`, `H11>=-eta`, `||H01||<=beta` imply the corrected lower
+  bound `-(max(alpha,eta)+beta)/g`. An exact two-dimensional near-parallel
+  example attains the blow-up `-beta/g` while both diagonal restrictions
+  vanish.
+- **Remaining experiment/design:** Identify whether the source's
+  `V_low` and `V'` are orthogonal, the basis in which (73) is stated, and
+  whether its quoted Gram lower bound controls the concatenated synthesis
+  map rather than only conditioning-vector independence. If not, derive
+  `g_lambda` from the actual low and transition/pole generators and test
+  whether the error is `o(g_lambda)`.
+- **Acceptance / falsification:** Either show the source estimates are
+  already in an orthogonalized basis with correct transformed blocks, prove
+  an adequate `g_lambda` bound, or document a precise missing hypothesis in
+  the conditional argument. The generic counterexample is not a Weil-form
+  counterexample and does not by itself invalidate ACG.
+- **Verification:** Recheck the 2x2 generalized eigenvalues exactly;
+  independently trace every normalization and Gram term back to ACG (67),
+  (73), and Proposition 2.3/8.18. No positivity claim without an actual
+  arithmetic block enclosure.
+- **Artifact:** `research/operators/B3-180-schur-block-gram-correction.md`.

@@ -4041,3 +4041,21 @@ full derivation is `research/operators/B3-179-dyadic-simple-gap-aggregate.md`.
 This closes the aggregate analytical extension, not B3-178's still-pending
 finite feasibility check. After B3-178, pivot away from further gap searches
 to the arithmetic Hamiltonian / spectral-correspondence gap.
+
+### B3-180 result — metric correction for the transition/pole block estimates
+
+ACG §8.8 combines the three low/transition-pole block estimates by Weyl's
+inequality. If the decomposition is orthogonal, its stated bound is valid in
+orthonormal coordinates. For two merely direct-sum subspaces, the exact
+finite-dimensional estimate is instead
+`lambda_min >= -(max(alpha,eta)+beta)/g`, where `g` is the least eigenvalue
+of the concatenated basis Gram; with separately orthonormal block bases,
+`g=1-||P_low P_prime||`. A two-dimensional example with unit vectors at
+angle `theta` has both diagonal form restrictions zero and mixed term `beta`,
+but least Rayleigh quotient `-beta/(1-cos(theta))`. This falsifies an
+angle-free generic inference, not the arithmetic Weil form. ACG's text may
+already intend orthogonalized blocks or include the needed conditioning; this
+has not been resolved. Exact derivation and checklist:
+`research/operators/B3-180-schur-block-gram-correction.md`. Next extract
+the actual generator Gram and determine whether the required `g_lambda`
+bound is supplied before attempting a full Schur computation.
