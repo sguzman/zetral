@@ -3544,3 +3544,22 @@ follows. Details: `research/operators/B3-186-cutoff-compression-degeneration.md`
 whether `P_t` is a core for the weighted form, then separately determine if
 the selected near-self-dual pair span captures a low-Rayleigh vector. Keep
 the full mixed/cross-index/pole Gram open.
+
+### 2026-11-29 continuation — B3-187 regularity and form-core countermodels
+
+ACG describes the fixed Hardy `H^2` Mellin boundary as smooth, but these
+labels alone do not imply boundedness: a convergent sum of separated Hardy
+reproducing kernels gives a smooth, unbounded `H^2` boundary function. Also,
+strongly exhaustive cutoffs need not be a form core: the Dirichlet sine
+subspaces are dense in `L^2(0,1)` yet retain Rayleigh floor `pi^2` for the
+Neumann energy form, whose true bottom is zero. These generic examples do
+not model ACG's special eigenvectors, but they show why B3-186 cannot be
+applied from Hardy smoothness and strong convergence alone. ACG's singular
+vector equation or selected-frame localization must add the missing control.
+Details: `research/operators/B3-187-regularity-and-form-core-obstructions.md`.
+
+**Next:** Attempt to extract global boundary bounds or a weighted form-core
+estimate from `(1-P_(1/t)) U P_t`'s singular-vector equation. In parallel,
+test low-weight localization directly on the finite selected pair frame.
+If neither transfer emerges, pivot back to the full mixed Gram and keep the
+full-range conditional result separate.

@@ -4262,3 +4262,20 @@ was computed. Details: `research/operators/B3-186-cutoff-compression-degeneratio
 **Next:** Audit multiplier boundedness or the weighted form core, and the
 pair-span transfer independently. Do not use full-range degeneration as a
 finite-frame counterexample.
+
+### PWPB-03.85 / B3-187 regularity and form-core obstructions (2026-11-29)
+
+Two generic counterexamples delimit B3-186's hypotheses. A sum of separated
+upper-half-plane Hardy kernels gives an unbounded but smooth `H^2` boundary,
+so the source's Hardy plus smoothness statements do not alone imply the
+bounded-multiplier case. The first `N` Dirichlet sine modes are strongly
+exhaustive in `L^2(0,1)` but keep the Neumann energy-form minimum at `pi^2`
+instead of zero, so strong cutoff convergence does not alone give a form
+core. These are not ACG counterexamples. The singular-vector equation or a
+direct selected-frame localization estimate may provide extra structure;
+neither has been proved. Details:
+`research/operators/B3-187-regularity-and-form-core-obstructions.md`.
+
+**Next:** Seek the missing weighted regularity/core estimate from the ACG
+singular-vector equation, while separately testing concentration on the
+actual selected pair span. Otherwise return to direct mixed-Gram bounds.

@@ -3792,3 +3792,26 @@ correspondence.
   `research/operators/B3-186-cutoff-compression-degeneration.md`.
 - **Next:** Resolve multiplier regularity/form core and selected-span transfer
   separately; preserve cross-index, e/f, transition and pole obligations.
+
+### PWPB-03.85 / B3-187 — Hardy regularity and form-core gap audit
+
+- **Question:** Do ACG's Hardy and smoothness facts establish the bounded
+  multiplier or form-core hypotheses needed for cutoff degeneration?
+- **Prerequisites:** B3-186; ACG §8.3, Remark 8.15(c), singular-vector equation.
+- **Expected information gain:** Determine whether the conditional
+  full-cutoff result can be applied or whether a direct selected-frame
+  estimate is necessary.
+- **Design:** Falsify generic implications from `H^2` plus boundary smoothness
+  to boundedness and from strong projection exhaustion to a form core; then
+  identify any ACG-specific regularity beyond those generic hypotheses.
+- **Acceptance:** Give exact countermodels, inspect source statements, and
+  distinguish them from claims about ACG eigenvectors.
+- **Disposition:** A separated-kernel series gives an unbounded smooth `H^2`
+  boundary; Dirichlet sine cutoffs are strongly exhaustive but not a form
+  core for the Neumann form. ACG source statements inspected here do not
+  provide a global `L^infinity` bound or weighted form-core estimate. The
+  special singular-vector equation could still supply either. No actual
+  ACG counterexample or finite-frame result. Artifact:
+  `research/operators/B3-187-regularity-and-form-core-obstructions.md`.
+- **Next:** Derive ACG-specific weighted regularity/core or directly estimate
+  the selected low-weight concentration and full mixed Gram.
