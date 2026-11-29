@@ -2456,20 +2456,25 @@ about that structure until its interval artifact is read.
 ## PWPB-03.154 — Raw finite-defect Hankel audit (active)
 
 - **Question/hypothesis:** Do the WB-0009 arithmetic defects at N=1,
-  `D_(1,k)`, k=1..5, pass the first Stieltjes/Hausdorff Hankel positivity
+  `D_(1,k)`, k=1..5, pass first Hankel and `[0,1]` support-localizing PSD
   tests, beyond the general `D_(N,k)/k` moment theorem?
 - **Evidence:** Completed Actions output contains certified Arb intervals for
   all five defects. Midpoint-only 2x2 and 3x3 Hankel determinants are
   positive, including the 3x3 determinant near `1.68736e-21`; this is
   exploratory floating-point evidence, not a certificate.
-- **Prerequisites / experiment:** Use the retained intervals from run
-  `46214051106` and evaluate determinants with outward-rounded Arb on a free
-  runner. Check unshifted and shifted Hankel blocks allowed by five moments.
-  Preserve source hashes, code, and output.
+- **Prerequisites / experiment:** The classical finite Hausdorff problem is
+  covered by Ando, *Truncated moment problems for operators*, Acta Sci. Math.
+  (Szeged) 31 (1970), Theorem 3. Use retained intervals from run
+  `46214051106`; widen for printed-center/radius rounding, then check all
+  principal minors of the moment matrix and localizers for `x`, `1-x`, and
+  `x(1-x)` with outward-rounded Arb on a free runner. Preserve input hashes,
+  script hash, and output.
 - **Expected information gain:** A negative certified minor falsifies raw
   defect moment positivity at this truncation; positive minors establish only
   low-order finite evidence and do not prove an infinite moment
   representation.
-- **Falsification / acceptance:** Rebuild interval inputs from stored Arb
-  output and verify determinant signs. If an interval straddles zero, report
-  inconclusive. Check prior literature before any novelty claim.
+- **Falsification / acceptance:** Rebuild interval inputs from stored output
+  and verify determinant signs. If an interval straddles zero, report
+  inconclusive. These are necessary finite tests and do not by themselves
+  establish a full moment representation. Literature: Ando 1970; no novelty
+  claim.

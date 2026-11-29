@@ -2646,3 +2646,16 @@ Actions run `46217895070` succeeded. Earlier WB-0009 moment run
 `46214051106` also succeeded and supplies certified intervals for D_(1,1)..
 D_(1,5). Midpoint Hankel minors are positive through 3x3; interval signs
 remain open. Active next question: PWPB-03.154, raw-defect Hankel audit.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.154 (2026-11-29)
+
+PWPB-03.154 has been translated into a reproducible Arb interval audit of
+N=1 defects `D_(1,1)..D_(1,5)`. The script verifies hashes of the five
+retained Actions input rows and widens each short printed ball for midpoint
+and radius formatting before recomputing. It checks all principal minors for
+the order-3 Hankel matrix and the order-2 support localizers for `x`, `1-x`,
+and `x(1-x)` on `[0,1]`. These are necessary finite moment tests, not a
+standalone claim of full sequence feasibility. Prior art is Andô's Theorem 3
+in the 1970 paper on truncated moment problems for operators. The implementation
+and hash-pinned Actions workflow are committed; the first free-runner result is
+pending. No RH or Hilbert–Pólya result follows from this finite test.

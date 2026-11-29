@@ -1,0 +1,58 @@
+name: B3-154 N=1 defect Hankel interval audit
+on:
+  push:
+    branches: [c21-analytic]
+    paths:
+      - .github/workflows/b3-154-hankel-audit.yml
+      - research/workbench/WB-0009/v1/audit_raw_defect_hankel_arb.py
+      - research/workbench/WB-0009/v1/reproductions/run-46214051106/N1-k*.txt
+      - research/workbench/WB-0009/v1/requirements.txt
+      - flake.nix
+      - flake.lock
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: b3-154-hankel-audit
+  cancel-in-progress: false
+jobs:
+  interval-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: b3-154-pip-${{ runner.os }}-${{ hashFiles('research/workbench/WB-0009/v1/requirements.txt') }}
+      - name: Prepare artifact directory
+        run: mkdir -p research/workbench/WB-0009/v1/runner-output
+      - name: Install hash-pinned dependencies in locked Nix shell
+        run: |
+          set -euo pipefail
+          nix develop --command python3 --version | tee research/workbench/WB-0009/v1/runner-output/environment.txt
+          nix develop --command python3 -m pip install --disable-pip-version-check \
+            --require-hashes --target "$RUNNER_TEMP/wb0009-python" \
+            -r research/workbench/WB-0009/v1/requirements.txt
+      - name: Reconstruct and audit moment Hankel minors
+        env:
+          PYTHONPATH: ${{ runner.temp }}/wb0009-python
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' \
+            6f83ca8355097f3829c8668085a3d173827e95fb7dfcfc5a05db666c14d51f2a \
+            research/workbench/WB-0009/v1/audit_raw_defect_hankel_arb.py \
+            | sha256sum --check --status
+          nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+            research/workbench/WB-0009/v1/audit_raw_defect_hankel_arb.py \
+            research/workbench/WB-0009/v1/reproductions/run-46214051106 \
+            | tee research/workbench/WB-0009/v1/runner-output/hankel-audit.txt
+      - name: Preserve full output, including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b3-154-hankel-${{ github.run_id }}
+          path: research/workbench/WB-0009/v1/runner-output/
+          if-no-files-found: warn
