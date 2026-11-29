@@ -86,6 +86,8 @@ jobs:
           expected = {
               "ZetralPublication.shift_heat_moment_obstruction",
               "ZetralPublication.theta_kernel_obstruction",
+              "ZetralPublication.finite_moment_compensation",
+              "ZetralPublication.finite_moment_mass_positive",
           }
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           assert "sorryAx" not in report and "declaration uses 'sorry'" not in report

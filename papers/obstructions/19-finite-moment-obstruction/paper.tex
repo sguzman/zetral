@@ -1,0 +1,234 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{Finite Moment Data and Interior Resolvent Values: A Compensation Obstruction}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+We contrast convergent finite-moment bounds for a resolvent
+evaluated below a certified spectral lower bound with the
+failure of finite moments to bound an interior real resolvent
+value. A Lagrange compensation construction preserves prescribed
+moments and positivity while inserting an atom approaching the
+evaluation point. Under an explicit atom-count hypothesis the
+set of possible real resolvent values is the whole real line.
+The construction clarifies a limitation of moment-based
+rank-one spectral tests. It is an elementary contribution to
+the exposition of classical truncated moment theory, not a
+claim of a new general moment theorem or a zeta-zero result.
+\end{abstract}
+
+\section{Exterior moment bounds}
+Let $\mu$ be a finite positive measure on $[\ell,\infty)$ with
+$\int e^{r(t-\ell)}\,d\mu(t)<\infty$ for some $r>0$.
+Translate the measure by $x=t-\ell$ and write the translated
+measure as $\nu$. Its moments are $M_j=\int x^j\,d\nu(x)$.
+For a real evaluation point $z<\ell$, put $d=\ell-z>0$ and
+\[
+ C(d)=\int\frac{d\nu(x)}{x+d}.
+\]
+For a real polynomial $p$ the identity
+\begin{align*}
+ 2\int p\,d\nu-\int(x+d)p^2\,d\nu
+ &=C(d)\\
+ &\quad-\int(x+d)\left(p-\frac1{x+d}\right)^2\,d\nu
+\end{align*}
+gives a lower bound. Define $L_n$ as the supremum of the
+left side over polynomials of degree at most $n$.
+With $G_{ij}=M_{i+j+1}+dM_{i+j}$ and $b_i=M_i$ for
+$0\leq i,j\leq n$, the finite optimization gives
+$L_n=b^\top G^\dagger b$. Here $G^\dagger$ is the
+Moore--Penrose inverse: a null polynomial of $G$ vanishes
+$\nu$-almost everywhere and its integral against $\nu$
+is zero, so $b$ is orthogonal to the nullspace.
+
+Polynomials are dense in $L^2((x+d)\,d\nu)$, and also in
+$L^2(x(x+d)\,d\nu)$. Indeed, a vector orthogonal to all
+polynomials gives a finite signed or complex measure
+with all moments zero, by multiplying the vector by the
+corresponding weight. Cauchy--Schwarz and the exponential
+moment give this measure a finite absolute exponential
+moment of some smaller positive radius. Its Laplace
+transform is analytic in a strip about the imaginary axis,
+vanishes near zero by its power series, and hence
+vanishes on that axis. Fourier uniqueness makes the
+measure zero. This proves density, including when the
+second weight vanishes at an atom at zero.
+
+Thus $L_n$ increases to $C(d)$. Applying the same lower
+bound to $x\,d\nu$ gives $L_n^{(x)}$ increasing to
+$\int x/(x+d)\,d\nu$. Consequently
+\[
+ 0\leq L_n\leq C(d)\leq U_n
+   :=\frac{M_0-L_n^{(x)}}{d}\leq\frac{M_0}{d}.
+\]
+The upper bounds decrease to $C(d)$.
+The lower and upper bounds use moments through degrees
+$2n+1$ and $2n+2$, respectively. This is a variational
+version of the classical exterior Stieltjes moment
+and quadrature framework \cite{DLMF,Schmudgen}.
+
+\section{Interior obstruction}
+\begin{theorem}\label{th:int}
+Let $\mu$ be a finite positive measure on $[\ell,\infty)$
+with a finite positive exponential moment. Let $z>\ell$
+lie at positive distance from its support. Suppose $\mu$
+has at least $N+1$ distinct atoms of positive mass,
+where $N\geq0$ is an integer.
+Among finite positive measures on $[\ell,\infty)$ that
+agree with $\mu$ in moments of degrees $0,\ldots,N$,
+retain a finite positive exponential moment, and have
+$z$ outside their closed support, the possible values of
+\[
+ m(z)=\int\frac{d\mu(t)}{t-z}
+\]
+fill $\mathbb R$. If the original support is discrete and
+locally finite, the competing measures may be taken
+with discrete locally finite support.
+\end{theorem}
+\begin{proof}
+Choose distinct positive-mass atoms $x_0,\ldots,x_N$ and
+write $w_j=\mu(\{x_j\})>0$. Let $L_j$ denote the cardinal
+polynomials for those nodes,
+\[
+ L_j(x)=\prod_{i\ne j}\frac{x-x_i}{x_j-x_i}.
+\]
+Choose a closed interval $I=[z-\delta,z+\delta]$ contained
+in $(\ell,\infty)$ and disjoint from the support of $\mu$.
+The finitely many polynomials $L_j$ are bounded on $I$.
+Fix $\varepsilon>0$ sufficiently small that
+$\varepsilon\sup_I|L_j|<w_j$ for every $j$.
+For $x\in I\setminus\{z\}$ define
+\[
+ \mu_x=\mu+\varepsilon\delta_x
+                -\varepsilon\sum_{j=0}^N L_j(x)\delta_{x_j},
+\]
+where $\delta_x$ denotes unit mass at $x$.
+All modified old masses stay positive and the new mass
+is positive. The perturbation is finite and confined to
+a fixed compact set, so the original exponential-moment
+radius is retained. In fact the exponential integrals at
+that radius remain uniformly bounded as $x$ varies.
+For any polynomial $p$ of degree at most $N$,
+\[
+ \int p\,d\mu_x-\int p\,d\mu
+     =\varepsilon\left(p(x)-\sum_j L_j(x)p(x_j)\right)=0
+\]
+by polynomial interpolation. In particular total mass is
+unchanged. Each individual support avoids $z$ by a
+positive distance, but there is no uniform gap as $x$
+approaches $z$.
+
+The resolvent value is
+\[
+ m_x(z)=m(z)+\frac{\varepsilon}{x-z}
+                -\varepsilon\sum_j\frac{L_j(x)}{x_j-z}.
+\]
+The last term is bounded uniformly on $I$. Therefore
+$m_x(z)\to+\infty$ from above $z$ and $m_x(z)\to-\infty$
+from below. Given a real target $R$, choose two such
+measures whose values bracket $R$. A convex combination
+has exactly the target value by linearity, preserves the
+moments, positivity and exponential moment, and its support
+is contained in the union of the two supports. That union
+still avoids $z$ by a positive distance. The discrete
+locally finite property, when present initially, survives
+these finite modifications. This proves the assertion.
+\end{proof}
+
+This theorem requires the stated number of atoms; it
+does not claim the result for every truncated moment
+sequence, especially degenerate sequences with unique
+representing measures. It neither preserves a prescribed
+common spectral gap around $z$ nor guarantees a prescribed
+number of eigenvalues below $z$.
+
+\section{An exact example}
+Take $\ell=-1$, $z=0$ and
+$\mu=\delta_{-1}+\delta_2$, so that $N=1$ is allowed.
+For $0<|x|<1/2$ define
+\[
+ \mu_x=\left(1-\frac{2-x}{12}\right)\delta_{-1}
+       +\left(1-\frac{x+1}{12}\right)\delta_2
+       +\frac14\delta_x .
+\]
+Every weight is strictly positive and every measure has
+zeroth moment $2$ and first moment $1$.
+Yet its resolvent value at zero is
+\[
+ m_x(0)=-\frac38-\frac{x}{8}+\frac1{4x}.
+\]
+It diverges with opposite signs on the two sides.
+The example uses only bounded supports; no high-energy
+tail is responsible for the obstruction.
+
+\section{Operator consequences and verification boundary}
+A positive finite measure with discrete locally finite
+support in $[\ell,\infty)$ is the spectral measure of
+a vector for the diagonal self-adjoint multiplication
+operator on the corresponding sequence space: the vector
+coordinates are square roots of the atomic masses.
+The natural operator domain is the set of square-summable
+coordinates after multiplication by the support points.
+If there are infinitely many atoms, local finiteness and
+the lower bound force the points to escape to $+\infty$,
+so the resolvent is compact. Finite support also gives
+compact resolvent, or one may append an uncoupled diagonal
+sequence tending to infinity. The exponential moment makes
+all vector moments well defined.
+
+For rank-one perturbations, the scalar resolvent enters
+the secular equation; for example a zero of the
+characteristic factor $1-\lambda m(z)$ is relevant to
+a perturbation by $-\lambda uu^*$ at a point in the
+unperturbed resolvent set. Theorem~\ref{th:int} means
+finite moments with only the stated support and integrability
+information cannot determine even the sign of that factor.
+Additional information, such as a certified spectral
+separation, can change the problem. It is not an
+obstruction to every finite certificate.
+
+The contrast with the exterior bounds is not a
+contradiction to determinacy. With an exponential moment,
+all exact moments determine the measure: any positive
+representing measure on the same lower-bounded half-line
+has a finite exponential moment by monotone convergence
+of the positive exponential series after translation.
+Its Laplace transform agrees near zero and hence its
+Fourier transform agrees on the imaginary axis. Uniqueness
+then gives equality. Theorem~\ref{th:int} concerns a
+finite truncation, not the complete sequence.
+
+The general truncated moment problem and resolvent
+parameterizations are classical; see \cite{Schmudgen,DLMF}.
+This note reconstructs the elementary compensation and
+exterior variational arguments of Zetral Campaign 39,
+and records the whole-real-line conclusion by convexity.
+It is best regarded as an explanatory technical note
+pending a fuller prior-art assessment. The accompanying
+Lean source isolates finite compensation algebra and
+positivity under supplied interpolation identities; it
+does not formalize measure existence, interpolation,
+the limit, or the spectral theorem.
+This is AI-assisted work under human direction, not
+independently reviewed, and no external submission or
+novelty claim is made. The application motivating the
+note is the interior secular test for a pole-free
+parity operator; no claim about the actual zeta operator
+is inferred from these synthetic measures.
+
+\begin{thebibliography}{9}
+\bibitem{DLMF} NIST Digital Library of Mathematical Functions,
+Section 18.40(ii), \emph{The Classical Moment Problem}.
+\url{https://dlmf.nist.gov/18.40}.
+\bibitem{Schmudgen} K. Schm\"udgen, \emph{The Moment Problem},
+Springer, 2017.
+\href{https://doi.org/10.1007/978-3-319-64546-9}{DOI: 10.1007/978-3-319-64546-9}.
+\end{thebibliography}
+\end{document}
