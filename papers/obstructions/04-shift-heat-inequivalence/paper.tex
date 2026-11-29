@@ -6,7 +6,7 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \title{A Positive-Mixture Obstruction for Symmetric Shifts of the Riemann Xi Function}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -14,23 +14,25 @@ We compare the symmetric imaginary-translation deformation of the
 critical-line xi function with the rescaled de Bruijn--Newman heat
 deformation. Their Fourier multipliers agree to second order in the
 shift parameter after a time rescaling, but differ at fourth order.
-A moment inequality excludes a positive mixture of real heat times
-representing the symmetric-shift multiplier. The obstruction is
+A log-convexity inequality excludes a positive mixture of real heat times
+representing the symmetric-shift multiplier, without a moment assumption. The obstruction is
 unconditional and concerns this particular representation, not zero-set
 equivalence or a general operator intertwiner.
 \end{abstract}
 
 \section{Normalization and motivation}
 Let \(F(z)=\xi(1/2-iz)\). Use Suzuki's symmetric shift
-\cite{Suzuki} and the normalization of the heat family in \cite{Polymath}:
+\cite[eq.~(1.1)]{Suzuki} and the heat normalization of
+\cite[eqs.~(1)--(4)]{Polymath}:
 \[
  A_\omega(z)=\frac{F(z+i\omega)+F(z-i\omega)}2,\qquad
  F_t(z)=8H_t(2z).
 \]
 Here \(H_t(y)=\int_0^\infty e^{tu^2}\Phi(u)\cos(yu)\,du\)
 with \(H_0(y)=\xi(1/2+iy/2)/8\).
-The functional equation gives \(F_0=F\). The classical real kernel
-\(\Phi\) is nonzero and decays faster than \(e^{-cu^2}\) for every \(c>0\).
+The functional equation gives \(F_0=F\). The classical real kernel \(\Phi\) is continuous and nonzero (indeed,
+its defining series has positive summands on \(u\geq0\)) and decays
+faster than \(e^{-cu^2}\) for every \(c>0\).
 Consequently imaginary translations and differentiation of the
 integrals below are justified locally uniformly in the parameters.
 The symmetric shift has multiplier
@@ -73,7 +75,6 @@ the locally uniform remainders.
 \begin{theorem}
 Let \(\omega\in\mathbb R\setminus\{0\}\).
 There is no finite positive Borel measure \(\nu\) on \(\mathbb R\)
-with \(\int e^{\epsilon |t|}\,d\nu(t)<\infty\) for some \(\epsilon>0\)
 such that
 \[
  \cosh(2\omega u)=\int_{\mathbb R} e^{tu^2}\,d\nu(t)
@@ -82,7 +83,29 @@ for every real \(u\) in a neighborhood of zero.
 \end{theorem}
 \begin{proof}
 Setting \(u=0\) shows that \(\nu\) is a probability measure.
-Put \(x=u^2\). The exponential moment assumption justifies
+For sufficiently small \(x>0\), the asserted identity implies that
+\(M(x)=\int e^{tx}\,d\nu(t)=\cosh(2\omega\sqrt{x})\), and
+also that \(M(2x)\) is finite. Cauchy--Schwarz applied to \(1\)
+and \(e^{tx}\) in \(L^2(\nu)\) gives
+\[
+ M(x)^2\leq M(0)M(2x)=M(2x).
+\]
+However, the power series of the hyperbolic cosine gives
+\[
+ \cosh^2(2\omega\sqrt{x})-\cosh(2\omega\sqrt{2x})
+ =\frac83\omega^4 x^2+O(x^3).
+\]
+The right-hand side is strictly positive for all sufficiently small
+positive \(x\) when \(\omega\ne0\), a contradiction. No integrability
+condition on negative heat times beyond the stated identity is needed.
+\end{proof}
+
+\paragraph{Alternative moment proof under a stronger assumption.}
+Assume additionally that, for some \(\epsilon>0\),
+\[
+ \int_{\mathbb R} e^{\epsilon|t|}\,d\nu(t)<\infty.
+\]
+Put \(x=u^2\). This assumption justifies
 differentiation twice at \(x=0\), for example by domination on
 \(|x|\le\epsilon/2\). The power series
 \[
@@ -97,7 +120,6 @@ therefore yields
 \]
 But positivity gives \(m_2-m_1^2=\int(t-m_1)^2\,d\nu(t)\ge0\),
 whereas substitution gives \(-8\omega^4/3<0\).
-\end{proof}
 
 \begin{corollary}
 In particular, a finite convex combination of heat multipliers
@@ -106,7 +128,7 @@ even allowing negative heat times.
 \end{corollary}
 \begin{proof}
 A finite convex combination corresponds to a finite-support
-probability measure and satisfies the exponential moment hypothesis.
+probability measure, so the theorem applies.
 \end{proof}
 
 \section{Scope and verification boundary}
@@ -118,10 +140,12 @@ preservation of real-rootedness. The elementary moment inequality is
 classical; whether the particular comparison is already in the
 literature remains to be established. No novelty or publication claim
 is made. The accompanying Lean file targets the algebraic contradiction
-from the moment equations and nonnegative variance only, not the
-measure-theoretic or Fourier-analytic arguments.
+in the alternative moment proof only. Neither the stronger
+Cauchy--Schwarz argument nor the measure and Fourier steps are
+formalized.
 
-This working draft reconstructs Zetral Campaign 88, B5-01 and B5-02.
+This working draft reconstructs Zetral Campaign 88 (B5-01 and B5-02)
+and strengthens the positive-mixture argument using Cauchy--Schwarz.
 It is AI-assisted research under human direction. Independent
 mathematical review, literature comparison, and authorship decisions
 remain outstanding.
@@ -129,10 +153,11 @@ remain outstanding.
 \begin{thebibliography}{9}
 \bibitem{Suzuki} M. Suzuki, \emph{A canonical system of differential
 equations arising from the Riemann zeta-function},
-\href{https://arxiv.org/abs/1204.1827}{arXiv:1204.1827}.
+\href{https://arxiv.org/abs/1204.1827v2}{arXiv:1204.1827v2}.
 \bibitem{Polymath} D. H. J. Polymath, \emph{Effective approximation of heat
 flow evolution of the Riemann xi function, and a new upper bound for the
-de Bruijn--Newman constant},
+de Bruijn--Newman constant}, Research in the Mathematical Sciences
+\textbf{6}, 31 (2019).
 \href{https://arxiv.org/abs/1904.12438}{arXiv:1904.12438}.
 \end{thebibliography}
 \end{document}
