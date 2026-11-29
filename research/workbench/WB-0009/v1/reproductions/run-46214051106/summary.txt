@@ -1,0 +1,32 @@
+source_sha256=5496d3d60be685df15fcb55b3b5f2e836f8903ea09164bca21fd3eb8f3346591
+scope=moments
+N 1 k 1 dim 2 prime powers 5 largest prime power 7
+S_k [0.0462099862308379415778676208607 +/- 2.20e-32]
+trace [0.000995772275175698630623332490858 +/- 1.21e-34]
+D_{N,k} [0.045214213955662242947 +/- 2.45e-22]
+2/T^2k [0.010011515445295487776 +/- 5.04e-23]
+strict test D < 2/T^2k certified: False
+N 1 k 2 dim 2 prime powers 5 largest prime power 7
+S_k [7.43451985705393723297325249435e-5 +/- 1.89e-35]
+trace [4.95781212004293637645615466904e-7 +/- 4.25e-37]
+D_{N,k} [7.3849417358535078692e-5 +/- 8.71e-26]
+2/T^2k [5.0115220755695054445e-5 +/- 2.73e-25]
+strict test D < 2/T^2k certified: False
+N 1 k 3 dim 2 prime powers 5 largest prime power 7
+S_k [2.88347862801946559390763112190e-7 +/- 3.59e-37]
+trace [2.46842592733440432682165320653e-10 +/- 8.39e-41]
+D_{N,k} [2.8810102020921311896e-7 +/- 1.92e-27]
+2/T^2k [2.5086465332001702221e-7 +/- 4.36e-27]
+strict test D < 2/T^2k certified: False
+N 1 k 4 dim 2 prime powers 5 largest prime power 7
+S_k [1.32606336050598173974654416392e-9 +/- 2.72e-39]
+trace [1.22899505088223176875841280330e-13 +/- 6.25e-44]
+D_{N,k} [1.3259404610008935166e-9 +/- 3.04e-29]
+2/T^2k [1.2557676756960241920e-9 +/- 2.57e-29]
+strict test D < 2/T^2k certified: False
+N 1 k 5 dim 2 prime powers 5 largest prime power 7
+S_k [6.42732830123320243220423319967e-12 +/- 6.90e-43]
+trace [6.11899598998336716468349800981e-17 +/- 1.53e-47]
+D_{N,k} [6.4272671112733025985e-12 +/- 3.26e-32]
+2/T^2k [6.2860687404667806603e-12 +/- 2.27e-32]
+strict test D < 2/T^2k certified: False

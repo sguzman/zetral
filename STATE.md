@@ -2575,17 +2575,18 @@ multiplicity match.
 The WB-0009 route now has a conditional analytic density/trace limit, six
 replayed interval rows, a separate nonrigorous cross-check, an exact positive
 spectral-shift measure for normalized defects, and a conditional excess-fiber
-operator blueprint. The N=1, k=1..5 Actions run remains pending; it tests
-whether raw arithmetic defects have additional moment structure. B3-151
+operator blueprint. The N=1, k=1..5 Actions run completed; midpoint Hankel
+minors of raw arithmetic defects are positive through 3x3, pending interval
+certification. B3-151
 reconstructs excess multiplicities from limiting moments and combines them
 with Suzuki's simple scalar realization. B3-152 proves this has the same
 pure-point spectrum, eigenspace dimensions and compact-resolvent domain class
 as B3-58's direct measure lift, so it is not a new operator architecture.
 B3-153 gives a zero-free alternating eta-series formula for the Taylor
-moments `S_k`; a fast certified implementation and a prime-only formula
-remain open. The next bounded investigation is rigorous eta-series
-enclosures for `S_1..S_5` on Actions, compared with the existing Arb zeta-series
-path. Then assess whether the arithmetic moment recipe contributes beyond
+moments `S_k`; its certified Actions implementation now overlaps the direct
+Arb zeta-series path for k=1..5. A prime-only formula remains open. The next
+bounded investigation is interval certification of the N=1 raw-defect Hankel
+minors, then assess whether the arithmetic moment recipe contributes beyond
 B3-58. No RH proof or novelty claim.
 
 ## Latest continuation checkpoint — XCVII / PWPB-03.151 (2026-11-29)
@@ -2631,13 +2632,17 @@ so the input avoids zero ordinates and a black-box zeta derivative. B3-153
 also derives an Euler transform with explicit tail radius
 `2^-Q sum_(r<=j) binom(j,r)|g^(j-r)(1/2)|(2^(r+1)+1)r!`, `g=1/Gamma`.
 An Arb implementation and separate hash-checked Actions workflow are now
-committed but have not yet run. The formula is not prime-only and carries no
-novelty claim. Next inspect the runner result and compare `S_1..S_5` with the
-current Arb path. Details:
+committed and passed run `46217895070` at Q=256, 120 dps, k=1..5. All five
+eta-derived enclosures overlap the direct Arb `zeta()` path. Full output is
+archived at `research/workbench/WB-0009/v1/reproductions/run-46217895070/`.
+This checks two paths within one Arb library, not the derivation itself. The
+formula is not prime-only and carries no novelty claim. Details:
 `research/operators/B3-152-excess-lift-unitary-equivalence.md` and
 `research/operators/B3-153-eta-series-for-xi-moments.md`.
 
 The eta implementation source hash is
 `4868fc68b42cc10bd03c336d349d4d13323e88099619fa978eb5fee1ef692a67`.
-Its first Actions run has not yet been dispatched. The older WB-0009 moment
-run `46214051106` has one queued job and remains unverified.
+Actions run `46217895070` succeeded. Earlier WB-0009 moment run
+`46214051106` also succeeded and supplies certified intervals for D_(1,1)..
+D_(1,5). Midpoint Hankel minors are positive through 3x3; interval signs
+remain open. Active next question: PWPB-03.154, raw-defect Hankel audit.

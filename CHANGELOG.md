@@ -1848,3 +1848,13 @@ or numerical comparison is available. This may independently specify the moment
 input, but it is not prime-only and carries no novelty claim. Details:
 `research/operators/B3-152-excess-lift-unitary-equivalence.md` and
 `research/operators/B3-153-eta-series-for-xi-moments.md`.
+
+2026-11-29 continuation: B3-153's hash-pinned eta/Euler-transform Arb replay
+passed Actions run `46217895070` (Q=256, 120 dps, k=1..5); each result
+overlaps the direct `zeta()` Arb-series interval. Complete output is archived
+under `research/workbench/WB-0009/v1/reproductions/run-46217895070/`. This is
+a two-path computational check, not an independent proof audit or novelty
+claim. The N=1 raw-defect Actions run `46214051106` also completed; midpoint
+Hankel minors through 3x3 are positive but not yet interval-certified.
+PWPB-03.154 is opened to certify those signs and test shifted blocks. No RH
+proof or new Hilbert–Pólya operator architecture.

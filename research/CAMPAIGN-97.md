@@ -3365,3 +3365,17 @@ vendored `zeta()` path. This is integer-series verification, not a prime-only
 formula or novelty claim. Full notes:
 `research/operators/B3-152-excess-lift-unitary-equivalence.md` and
 `research/operators/B3-153-eta-series-for-xi-moments.md`.
+
+### B3-153 Actions verification and next test (2026-11-29)
+
+Actions run `46217895070` succeeded with Q=256, 120 dps, and kmax=5. For
+each k=1..5, the eta/Euler-transform interval overlaps the direct Arb
+`zeta()`-series interval; the printed centers/radii match. Exact output and
+Python version are archived in
+`research/workbench/WB-0009/v1/reproductions/run-46217895070/`. This is a
+reproducible numerical cross-check within python-flint/Arb, not an independent
+formal audit of the eta tail derivation. The N=1 defect run `46214051106` also
+completed successfully. Midpoint-only Hankel determinants for raw defects
+through the 3x3 unshifted block are positive (the 3x3 value is approximately
+`1.68736e-21`); this is not a certificate. PWPB-03.154 now audits the
+corresponding interval determinant signs and the shifted blocks.

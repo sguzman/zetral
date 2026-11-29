@@ -2428,7 +2428,7 @@ about that structure until its interval artifact is read.
   source spectral hypotheses. This is a negative result about novelty of the
   operator architecture, not about the alternate arithmetic definition.
 
-## PWPB-03.153 — Certified zero-free evaluation of Xi Taylor moments (active)
+## PWPB-03.153 — Certified zero-free evaluation of Xi Taylor moments (closed)
 
 - **Question/hypothesis:** Can the moments `S_1..S_5` be independently
   enclosed from the alternating eta derivative series, avoiding the current
@@ -2443,12 +2443,33 @@ about that structure until its interval artifact is read.
   `g=1/Gamma`. An Arb implementation and separate Actions workflow are now
   committed at source SHA
   `4868fc68b42cc10bd03c336d349d4d13323e88099619fa978eb5fee1ef692a67`.
-  Compute derivatives through order 10, propagate interval balls through the
-  log-series division, then compare `S_1..S_5` against the vendored Arb path.
-  Preserve full artifacts and a compact summary; do not run a large summation
-  locally.
+  Actions run `46217895070` completed successfully at Q=256, 120 dps, and
+  kmax=5. Each eta-derived interval overlaps the direct `zeta()` Arb interval;
+  all five printed centers/radii match. Full output is preserved under
+  `research/workbench/WB-0009/v1/reproductions/run-46217895070/`.
 - **Falsification/acceptance:** Check eta derivative signs, local nonzero
   branch, `(-1)^(k+1)/(2k-1)!` factor, rigorous remainder and interval
-  overlap. A floating-point match without an error bound is not acceptance.
-  This remains an integer-series method, not a prime-only formula or
-  novelty claim.
+  overlap. Acceptance is limited to this pinned numerical replay; the
+  analytic tail derivation is not independently formalized or audited. This
+  remains an integer-series method, not a prime-only formula or novelty claim.
+
+## PWPB-03.154 — Raw finite-defect Hankel audit (active)
+
+- **Question/hypothesis:** Do the WB-0009 arithmetic defects at N=1,
+  `D_(1,k)`, k=1..5, pass the first Stieltjes/Hausdorff Hankel positivity
+  tests, beyond the general `D_(N,k)/k` moment theorem?
+- **Evidence:** Completed Actions output contains certified Arb intervals for
+  all five defects. Midpoint-only 2x2 and 3x3 Hankel determinants are
+  positive, including the 3x3 determinant near `1.68736e-21`; this is
+  exploratory floating-point evidence, not a certificate.
+- **Prerequisites / experiment:** Use the retained intervals from run
+  `46214051106` and evaluate determinants with outward-rounded Arb on a free
+  runner. Check unshifted and shifted Hankel blocks allowed by five moments.
+  Preserve source hashes, code, and output.
+- **Expected information gain:** A negative certified minor falsifies raw
+  defect moment positivity at this truncation; positive minors establish only
+  low-order finite evidence and do not prove an infinite moment
+  representation.
+- **Falsification / acceptance:** Rebuild interval inputs from stored Arb
+  output and verify determinant signs. If an interval straddles zero, report
+  inconclusive. Check prior literature before any novelty claim.

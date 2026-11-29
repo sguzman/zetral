@@ -1,0 +1,7 @@
+N 1 k 3 dim 2 prime powers 5 largest prime power 7
+S_k [2.88347862801946559390763112190e-7 +/- 3.59e-37]
+trace [2.46842592733440432682165320653e-10 +/- 8.39e-41]
+D_{N,k} [2.8810102020921311896e-7 +/- 1.92e-27]
+2/T^2k [2.5086465332001702221e-7 +/- 4.36e-27]
+strict test D < 2/T^2k certified: False
+time 0.2 s (functionals 0.2 s)

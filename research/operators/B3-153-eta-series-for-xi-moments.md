@@ -1,7 +1,7 @@
 # B3-153 — Zero-free alternating-series formula for Xi Taylor moments
 
-Date: 2026-11-29. Status: analytic identity derived; no numerical interval
-implementation or novelty claim.
+Date: 2026-11-29. Status: analytic identity derived and first certified
+implementation replay completed on GitHub Actions; no novelty claim.
 
 ## Question
 
@@ -47,9 +47,11 @@ elementary constants, gamma derivatives and alternating sums over integers.
   cannot be substituted termwise without a separate continuation or
   regularization proof.
 - The raw series is conditionally convergent and slow. B3-153 derives an
-  Arb-usable Euler tail bound; the implementation is now vendored at
-  `research/workbench/WB-0009/v1/eta_series_moments_arb.py`, but it has not
-  yet run successfully or produced enclosures.
+  Arb-usable Euler tail bound. The vendored implementation ran successfully
+  on Actions (run `46217895070`, Q=256, 120 decimal digits, k=1..5); all five
+  eta-derived Arb enclosures overlap the direct `zeta()` Arb enclosures. The
+  full output is under
+  `research/workbench/WB-0009/v1/reproductions/run-46217895070/`.
 - The formula does not prove positivity of the excess moments; that uses RH
   and B3-148's compression limit. It does not by itself produce a
   Hilbert–Pólya operator.
@@ -96,7 +98,23 @@ must verify interval widths rather than assume the bound alone ensures a
 useful enclosure. The first Arb implementation and separate free Actions
 workflow are in place, source hash
 `4868fc68b42cc10bd03c336d349d4d13323e88099619fa978eb5fee1ef692a67`.
-Execution and numerical comparison remain pending.
+Run `46217895070` succeeded in 0.05 seconds and returned:
+
+| k | `S_k` interval (center +/- radius) |
+|---:|---|
+| 1 | `0.046209986230837941577867620860678028 +/- 6.78e-39` |
+| 2 | `7.4345198570539372329732524943481157e-5 +/- 9.29e-41` |
+| 3 | `2.8834786280194655939076311218964181e-7 +/- 4.08e-42` |
+| 4 | `1.3260633605059817397465441639227145e-9 +/- 3.06e-45` |
+| 5 | `6.4273283012332024322042331996693103e-12 +/- 1.69e-47` |
+
+Each eta-derived interval overlaps the direct zeta-series interval; their
+printed centers and radii coincide at the emitted precision. This checks two
+computational paths within the same Arb/python-flint environment, not an
+independent proof audit. The analytic tail inequality remains manually
+derived mathematics. The results agree with the `S_k` values in the earlier
+N=1 finite-defect run. Full runner output is under
+`research/workbench/WB-0009/v1/reproductions/run-46217895070/`.
 
 ## Next verification
 
@@ -105,3 +123,7 @@ and failures, then fix the implementation or bound as needed. Compare the
 resulting enclosures of `S_k` with the vendored `acb_series` path for `k=1..5`.
 Keep this integer-series check distinct from any prime-only trace formula.
 Do not claim independent verification from unbounded floating-point summation.
+
+The first Actions run and overlap check passed. Remaining verification is an
+independent audit of the analytic tail derivation and prior art; the next
+computational question is raw-defect Hankel positivity.
