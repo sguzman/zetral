@@ -46,3 +46,5 @@ P06 prior-art boundary: contemporary semilocal trace formula (Andrewsâ€“Connesâ€
 P06-A manuscript source now exists at [06-sobolev-parity-trace/paper.tex](06-sobolev-parity-trace/paper.tex); its exact-rational benchmark is a required publication CI step. P06-B endpoint-spectrum manuscript remains pending after NIR01/NIR03 proof review.
 
 P06-B endpoint-spectrum candidate is drafted in [06b-sobolev-endpoint-spectrum/paper.tex](06b-sobolev-endpoint-spectrum/paper.tex), separate from P06-A trace-inverse manuscript. The manuscript is explicitly H0^1; ordinary L2 matching upper rates remain unresolved without extra density hypothesis.
+
+Prior-art update: Suzuki arXiv:2611.33001v1 provides a local spectral formula for differentiation extensions in H(A_a) and a de Branges/canonical-system chain. P06-A/B concern a distinct bounded trace-class zero-sample operator in the Dirichlet H0^1 metric. Exact theorem-level distinction is recorded in both manuscripts and audit files; no broad novelty claim.
