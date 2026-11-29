@@ -2914,7 +2914,18 @@ about that structure until its interval artifact is read.
   replayed at two precisions/orientations; an independent code review,
   adaptive multi-band method and general zero-counting theorem remain open.
 
-## PWPB-03.165 / B3-166 — audit and exact assembly of the arithmetic fiber lift (ready)
+## PWPB-03.165 / B3-166 — arithmetic fiber lift assembly (superseded before start)
+
+- **Disposition:** This proposed audit duplicated completed records. B3-152
+  proves the B3-151 direct-sum candidate unitarily equivalent to B3-58;
+  B3-160 derives the scalar-moment matrix-rank obstruction and reaches the
+  same lift; B3-153 supplies zero-free eta-series Taylor data; and B3-158
+  states the ordinary prime-resolvent continuation barrier. No second
+  assembly is needed. The moment-defined construction remains conditional on
+  RH and the imported source correspondence, and is not a new architecture.
+- **Status:** Closed as a duplicate investigation without new mathematical
+  work. Retain the original question and verification design below as its
+  historical record; do not count it as a completed independent audit.
 
 - **Question:** Does B3-151's moment-defined excess measure, together with
   Suzuki's scalar prime-defined operator, define a zero-independent
@@ -2957,5 +2968,91 @@ about that structure until its interval artifact is read.
   multiplicity ratio, both signs of each ordinate, compact-resolvent
   criterion and equality of spectral measures; cite pinned versions for all
   imported source theorems. Review exact formulas and proof line-by-line.
-- **Status:** Ready; selected as the next operator-construction direction
-  after closure of the bounded B3-164/165 localization/count package.
+- **Status:** Superseded by the findings above before work began.
+
+## PWPB-03.166 / B3-167 — independent eta derivative-tail audit (complete at bounded scope)
+
+- **Question:** Are the Euler-transformed eta remainder and differentiated
+  coefficient bounds used for the zero-free Xi moments correctly derived,
+  normalized, and implemented?
+- **Prerequisites:** B3-153's formula and pinned script; the alternating
+  series Euler transform; the Mellin integral for n^(-s).
+- **Expected information gain:** Validate or falsify the analytic tail that
+  makes finite Xi Taylor moments zero-free and rigorously enclosable, and
+  compare it with recently published overlapping work.
+- **Design and verification:** Independently derive the geometric remainder
+  integral from the Mellin formula; justify differentiating at s=1/2;
+  bound the log-moment integral by splitting at 1; translate the DLMF
+  forward-difference sign convention; inspect the exact script order and
+  coefficient widening; check recent prior art before novelty statements.
+- **Result:** The exact remainder starts at q=Q and is 2^(-Q) times the
+  integral kernel with denominator 1+exp(-t). Leibniz's rule gives
+  `2^(-Q) sum_r binom(j,r)|g^(j-r)(1/2)| I_r`, and the split integral gives
+  `I_r <= (2^(r+1)+1)r!`. The existing script uses the matching difference
+  convention, q range and j! conversion. No mathematical or indexing error
+  was found by manual audit; no second interval implementation or Lean proof
+  was run. Recent Ghosh–Cox arXiv:2611.23356v1 §6.1, Theorem 6.6, gives the
+  same base Euler transform and a geometric pointwise error, so no novelty
+  is claimed for that acceleration. Its stated result does not include the
+  derivative-specific center bound used here. Full derivation and limits:
+  `research/operators/B3-167-eta-derivative-tail-audit.md`.
+- **Status:** Complete for the displayed tail proof and static code path.
+  Same-Arb moment overlaps are retained as numerical consistency evidence,
+  not independent verification.
+
+## PWPB-03.167 / B3-168 — effective rate for the actual dyadic sampling projections (active)
+
+- **Question:** Can B3-148's qualitative convergence of the specified
+  dyadic spline projections be upgraded to an explicit bound for
+  `E_N=sum_(gamma!=0 distinct signed) gamma^(-2)|| (I-P_N)e_gamma ||^2`, and hence for fixed-k
+  arithmetic trace-defect moments, without zero ordinates as construction
+  inputs?
+- **Hypotheses:** RH and B3-148's sampling model and Hilbert--Schmidt
+  compression identity. Keep the generic countermodel in B3-161 separate:
+  it rules out a rate from abstract density alone but says nothing decisive
+  about these concrete projections.
+- **Prerequisites:** Exact B3-147 Gram matrix and sampling map; B3-148's
+  density proof; B3-161's fixed-core approximation estimate; classical
+  zero-counting bounds for the high-frequency contribution.
+- **Expected information gain:** A constructive rate would make the
+  conditional excess-moment operator recoverable from finite arithmetic
+  matrices. A precise obstruction would isolate the needed conditioning or
+  zero-separation hypothesis rather than relying on qualitative density.
+- **Design:** Split E_N at a tunable ordinate T. Derive the high-frequency
+  bound from the zero-counting law. For ordinates below T, express projection
+  error through the explicit finite Gram dual problem and seek a uniform
+  interpolation or inverse-Gram estimate from spline geometry, not known
+  zero values. Attempt to falsify any proposed bound by near-dependent
+  sample rows and distinguish an abstract obstruction from one realized by
+  zeta zeros. Propagate any valid weighted Hilbert--Schmidt estimate through
+  the trace-power telescoping bound. Do not claim a zero-free multiplicity
+  certificate unless all inputs are arithmetic and zero-independent.
+- **Dependencies:** B3-147/148/150/151/161 and the finite matrix scripts in
+  `research/workbench/WB-0009/v1/`.
+- **Acceptance:** Either an explicit `N,k,epsilon` enclosure for the actual
+  projection trace error with all constants and assumptions stated, or a
+  rigorous obstruction showing which concrete quantitative datum is
+  missing. The generic slow-projection example alone is insufficient.
+  Numerical plots and finite observed convergence do not count.
+- **Verification:** Independently derive the projection/Gram identities;
+  use only pinned source formulas; if interval computations are required,
+  run them on the free Nix/GitHub Actions environment and preserve raw output
+  and failure artifacts. Audit all zero-count and separation assumptions.
+- **Initial result:** Since `||(I-P_N)e_gamma||<=1`, the high-frequency part
+  above T is bounded by the multiplicity-counted tail
+  `sum_(gamma>T) gamma^(-2)`. Partial summation in the
+  Riemann--von Mangoldt formula gives
+  `(log(T/(2pi))+1)/(pi T)+O(log(T)/T^2)`, hence `O(N 2^(-N))` for T=2^N.
+  Brent--Platt--Trudgian Theorem 1 / Example 1 gives the explicit positive-
+  ordinate tail main term `(log(T/(2pi))+1)/(2pi T)` with error at most
+  `(0.14+0.56log(T))/T^2` for T>=2pi e away from an endpoint zero; double
+  both terms for signed ordinates. Block orthogonality, with Q_N=I-P_N,
+  also gives `E_N=||C Q_N||_2^2` and
+  `E_N<=||C-P_NCP_N||_2^2<=2E_N`. The raw arithmetic defect is still
+  `d_1+||C-P_NCP_N||_2^2`, so unknown d_1 prevents reading this as a
+  zero-free vanishing rate. The low-frequency part remains open.
+  The low-frequency part still requires a concrete inverse-Gram or
+  interpolation bound; dimension surplus alone gives no conditioning
+  estimate. Details: `research/operators/B3-168-dyadic-projection-tail.md`.
+- **Status:** Active. High-frequency contribution bounded; the actual
+  low-frequency projection error and full trace rate remain open.

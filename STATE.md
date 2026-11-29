@@ -3029,3 +3029,56 @@ repository itself labels the expanded assembly as pending expert review and
 not end-to-end Lean-formalized. This is an unaudited evolving draft and adds
 no Hilbert--Pólya construction; details are recorded in
 `literature/prime-resolvent-and-operator-audit-2026-11-29.md`.
+
+### Latest continuation checkpoint — B3-165/167 complete; B3-168 selected (2026-11-29)
+
+B3-165's independent complex-ball argument-principle contour certifies one
+zero, counted with analytic multiplicity, in
+`0<=Re(s)<=1`, `62/5<=Im(s)<=83/5`. The positive orientation encloses winding
+`[1 +/- 2.18e-75]` at 80 dps over 830 leaves; the reversed orientation gives
+`[-1 +/- 2.31e-95]` at 100 dps over 1138 leaves. All segment images lie in
+zero-avoiding disks, with margins exceeding `8.30999e-6` and `6.73630e-8`.
+No known ordinates or `zeta_nzeros` values were inputs. It is a one-band
+certificate using Arb/FLINT enclosures, not a general count theorem. Together
+with B3-164, it isolates the single simple zero in that residual-localized
+band only under RH and Suzuki's imported global spectral correspondence.
+Details and the raw runner artifact are in
+`research/operators/B3-165-independent-xi-rectangle-count.md` and
+`research/workbench/WB-0009/v1/reproductions/run-46286220990/`.
+
+The selected B3-166 assembly audit was redundant with completed B3-152 and
+B3-160, so it is closed before start and not counted as new work. B3-167 then
+independently rederived the eta Euler-tail derivative estimate in B3-153 and
+checked the finite-difference convention and coefficient indexing in the
+static script. The bound is correct at this scope. Recent Ghosh–Cox
+arXiv:2611.23356v1 §6.1/Theorem 6.6 gives the same base Euler acceleration
+and a geometric pointwise remainder; no novelty is claimed for it. This
+audit did not run a second interval implementation or Lean proof. Full scope
+and literature comparison: `research/operators/B3-167-eta-derivative-tail-audit.md`.
+
+Next: PWPB-03.167 / B3-168 investigates an explicit weighted projection-tail
+rate for the actual dyadic spline sampling spaces, addressing the remaining
+effective-data gap in the conditional excess-multiplicity operator. The
+generic slow-density countermodel is already B3-161; the new work must use
+the concrete Gram structure or identify a concrete conditioning/separation
+barrier. Exact design and acceptance requirements are in
+`research/BACKLOG.md`. No RH proof, novel operator architecture, or
+independent human/Lean verification is claimed.
+
+### B3-168 initial result — high-frequency tail bound (2026-11-29)
+
+For the weighted projection error E_N, each `||(I-P_N)e_gamma||` is at most
+one. Therefore its part above ordinate T is bounded by the multiplicity-
+counted sum of gamma^(-2). Riemann--von Mangoldt plus Stieltjes partial
+summation gives `(log(T/(2pi))+1)/(pi T)+O(log(T)/T^2)`, hence
+O(N 2^(-N)) when T=2^N. The number of low signed ordinates is asymptotically
+smaller than dim(V_N)=2N2^N-2 by a constant-factor margin, but that dimension
+count does not bound the sampling matrix's least singular value. Brent,
+Platt, and Trudgian's 2021 Theorem 1 / Example 1 provides an explicit
+positive-tail estimate `(log(T/(2pi))+1)/(2pi T)` with error at most
+`(0.14+0.56log(T))/T^2` for T>=2pi e away from a zero ordinate. Also
+`E_N<=||C-P_NCP_N||_2^2<=2E_N` by block orthogonality, while the raw defect
+adds the unknown excess term d_1. Thus the high-frequency portion is
+controlled and the low-frequency projection error remains the main obstacle.
+Full derivation:
+`research/operators/B3-168-dyadic-projection-tail.md`.

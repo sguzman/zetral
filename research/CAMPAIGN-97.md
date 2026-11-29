@@ -3769,3 +3769,52 @@ scope; PWPB-03.165 / B3-166 is selected next to audit the zero-independent
 arithmetic excess-multiplicity fiber lift from B3-151 and its equivalence to
 B3-58. The detailed hypothesis, verification plan and acceptance criteria
 are in `research/BACKLOG.md`.
+
+### Continuation checkpoint — arithmetic lift disposition and eta-tail audit (2026-11-29)
+
+The previously queued B3-166 exact-assembly audit was redundant: B3-152
+already proves unitary equivalence of the B3-151 excess-fiber sum with B3-58,
+and B3-160 has already treated scalar-moment residue-rank information. Its
+prime-resolvent question is separately bounded by B3-158. The item is marked
+closed before start; it is not counted as new work or as an independent
+verification.
+
+B3-167 independently rederived B3-153's differentiated eta Euler-tail bound.
+The remainder starts at q=Q with factor 2^(-Q); differentiating gives the
+binomial convolution with reciprocal-gamma derivatives, and splitting the
+log-moment integral at one gives `I_r <= (2^(r+1)+1)r!`. Static inspection
+confirms that the script's finite-difference sign convention, q range and
+Taylor factorial agree. No proof or implementation error was found in this
+bounded audit; no second interval implementation or Lean proof was run.
+The 17 Nov 2026 Ghosh–Cox preprint arXiv:2611.23356v1, §6.1, Theorem 6.6,
+contains the same Euler-transformed eta series and a geometric pointwise tail
+bound. The basic acceleration is therefore not novel. Its inspected theorem
+does not state the derivative-specific center-coefficient bound used in
+B3-153. See `research/operators/B3-167-eta-derivative-tail-audit.md`.
+
+Next: PWPB-03.167 / B3-168 investigates an effective weighted projection-tail
+rate for the actual dyadic spline sampling spaces. It must go beyond the
+abstract slow-convergence countermodel in B3-161 by using the concrete
+finite Gram structure; either a zero-independent finite rate or a
+spline-specific obstruction is useful. Full hypothesis, design and
+acceptance checks are in `research/BACKLOG.md`.
+
+### B3-168 initial estimate — high-frequency tail (2026-11-29)
+
+For any T, the high-frequency part of the weighted projection error is at
+most the multiplicity-counted sum of gamma^(-2) above T, because each
+orthogonal-projection residual of a unit coordinate has norm at most one.
+Partial summation in Riemann--von Mangoldt gives
+`(log(T/(2pi))+1)/(pi T)+O(log(T)/T^2)`, so T=2^N yields O(N 2^(-N)).
+Brent--Platt--Trudgian's 2021 Theorem 1 / Example 1 also supplies an explicit
+bound for the positive tail when T>=2pi e and T is not an ordinate:
+`(log(T/(2pi))+1)/(2pi T)` with error at most
+`(0.14+0.56log(T))/T^2`; double this for both signs.
+This is an explicit bound for the high tail only. The number of low
+ordinates is below the spline dimension by a constant-factor asymptotic
+margin, but this does not control the least singular value of the concrete
+sampling/Gram matrix. Low-frequency projection errors remain unresolved.
+By block orthogonality the full distinct-coordinate tail E_N and the
+compression Hilbert--Schmidt error satisfy
+`E_N<=||C-P_NCP_N||_2^2<=2E_N`; the raw defect adds the unknown d_1.
+Derivation and scope: `research/operators/B3-168-dyadic-projection-tail.md`.

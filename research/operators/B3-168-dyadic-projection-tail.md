@@ -1,0 +1,135 @@
+# B3-168 — Effective tail for the dyadic sampling projections
+
+Date: 2026-11-29. Status: active, partial result. The high-ordinate part of
+the weighted projection error has an explicit asymptotic bound from the
+classical zero-counting law. The low-ordinate projection error, and hence a
+rate for the actual dyadic spaces, remain open.
+
+## Precise question
+
+For the B3-148 Hilbert space and its orthogonal projections P_N onto the
+sampled mean-zero dyadic spline spaces, can one bound
+
+  E_N = sum_(gamma!=0 distinct signed) gamma^(-2)
+        ||(I-P_N)e_gamma||^2
+
+with explicit dependence on N, using the actual finite Gram matrices rather
+than qualitative density alone? Here e_gamma is the normalized coordinate
+at a distinct signed ordinate. Multiplicity weights are incorporated in
+the sampling-space norm as in B3-148.
+
+Assume RH and B3-148's sampling model. This note gives only a bound on the
+part of E_N above a freely chosen threshold T.
+
+## High-frequency tail
+
+Let N_+(t) count positive nontrivial zero ordinates up to t with analytic
+multiplicity. The Riemann--von Mangoldt formula is
+
+  N_+(t) = t/(2 pi) log(t/(2 pi)) - t/(2 pi) + O(log t).
+
+Let N_dist(t) count distinct positive ordinates. Since
+N_dist(t)<=N_+(t), and P_N is an orthogonal projection,
+
+  E_N^(>T) <= 2 sum_(gamma>T distinct) gamma^(-2)
+            <= 2 sum_(gamma>T with multiplicity) gamma^(-2).
+
+For T not itself an ordinate, Stieltjes partial summation gives
+
+  sum_(gamma>T with multiplicity) gamma^(-2)
+    = -N_+(T)/T^2 + 2 integral_T^infinity N_+(t)t^(-3)dt.
+
+Substitution of the main term and integration yield
+
+  2 sum_(gamma>T with multiplicity) gamma^(-2)
+    = (log(T/(2 pi))+1)/(pi T) + O(log(T)/T^2).
+
+There is also an explicit version. Brent, Platt, and Trudgian's Lehman-tail
+bound (Theorem 1, Example 1) applies to phi(t)=t^(-2): for T>=2 pi e that is
+not a zero ordinate,
+
+  | sum_(gamma>T with multiplicity) gamma^(-2)
+       - (log(T/(2 pi))+1)/(2 pi T) |
+    <= (0.14+0.56 log(T))/T^2.
+
+Consequently the signed high-frequency part obeys the same right-hand main
+term doubled, with error at most `(0.28+1.12 log(T))/T^2`. This yields an
+explicit numerical tail once a nonzero boundary is selected. If T is itself
+a zero ordinate, use a one-sided threshold or add the endpoint multiplicity
+correction; the asymptotic O(log(T)/T^2) absorbs that correction because
+the Riemann--von Mangoldt formula bounds a single ordinate's multiplicity by
+O(log(T)).
+
+The identity and asymptotic can be extended across ordinate values by the
+usual one-sided convention; changing T across a single zero contributes
+O(T^(-2)) per multiplicity. In particular,
+
+  E_N^(>T) = O(log(T)/T),
+
+uniformly in N, because the projection error of a unit vector is at most
+one. Taking T=2^N gives E_N^(>2^N)=O(N 2^(-N)). This controls only the
+discarded high-frequency part. It says nothing quantitative about
+|| (I-P_N)e_gamma || for |gamma|<=T.
+
+There is an exact relation to the compression error. Put Q_N=I-P_N and
+C_N=P_N C P_N. Since C is self-adjoint Hilbert--Schmidt,
+
+  C-C_N = Q_N C + P_N C Q_N,
+
+and the two terms are Hilbert--Schmidt orthogonal. Also
+`E_N=||C Q_N||_2^2=||Q_N C||_2^2`, while
+`||P_N C Q_N||_2<=||C Q_N||_2`. Therefore
+
+  E_N <= ||C-C_N||_2^2 <= 2 E_N.
+
+This makes E_N equivalent, within a factor of two, to the distinct-coordinate
+compression error. The zero-free raw defect satisfies
+`D_(N,1)=d_1+||C-C_N||_2^2`; the unknown excess-multiplicity term d_1 is
+exactly why D_(N,1) is not itself a vanishing zero-free rate for E_N.
+
+As an algebraic check on the constants, take the B3-149 model
+C=diag(1,1/2), with P projecting onto (1,1)/sqrt(2). Then
+E=||C(I-P)||_2^2=5/8, while ||C-PCP||_2^2=11/16, and
+5/8 <= 11/16 <= 10/8. This tests the block decomposition on a noncommuting
+compression, but is not zeta-specific evidence.
+
+The source zero-counting asymptotic is classical; see Titchmarsh,
+*The Theory of the Riemann Zeta-Function*, 2nd ed., §9.3, and the NIST
+[DLMF §25.10](https://dlmf.nist.gov/25.10) for zero-counting context. The
+explicit reciprocal-square tail estimate above is a direct specialization
+of Brent, Platt, and Trudgian, *Accurate Estimation of Sums over Zeros of the
+Riemann Zeta-Function*, Math. Comp. 90 (2021), [Theorem 1 and Example
+1](https://doi.org/10.1090/mcom/3652). Its use here is only an upper bound;
+no zero values are supplied to the projection construction.
+
+## Dimension check and remaining barrier
+
+For the B3-148 spaces, dim(V_N)=2N 2^N-2. The multiplicity-counted number
+of signed ordinates with |gamma|<=T is asymptotic to
+(T/pi)log(T/(2pi)); the number of distinct coordinates is no larger. At
+T=2^N, the spline dimension is therefore at least a constant-factor larger
+than this upper bound on the coordinate count (the ratio tends to
+2pi/log(2)). This is only a dimension count: it gives no lower bound for
+the smallest singular value of the sampling matrix or its dual Gram matrix.
+Near dependence among sample rows could still make coordinate interpolation
+very ill-conditioned.
+
+An explicit bound for the low-frequency part
+
+  E_N^(<=T)=sum_(0<|gamma|<=T distinct) gamma^(-2)
+             ||(I-P_N)e_gamma||^2
+
+requires a quantitative dual-Gram/interpolation estimate for the concrete
+dyadic spline samples. B3-161's abstract slowly convergent projection model
+does not settle that question. No lower eigenvalue bound, effective
+interpolation estimate, zero-separation theorem, or finite-N rate for E_N
+has been established here.
+
+## Disposition
+
+The high-frequency tail is reduced to O(log(T)/T), with an explicit leading
+asymptotic from zero counting. The actual projection-rate problem remains
+open and is still the active question. This standard partial-summation
+consequence is not a novelty claim, does not produce a multiplicity
+certificate, and does not improve the conditional operator's spectral
+correspondence.
