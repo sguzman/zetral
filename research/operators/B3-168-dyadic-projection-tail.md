@@ -93,6 +93,36 @@ E=||C(I-P)||_2^2=5/8, while ||C-PCP||_2^2=11/16, and
 5/8 <= 11/16 <= 10/8. This tests the block decomposition on a noncommuting
 compression, but is not zeta-specific evidence.
 
+## Exact finite-Gram leverage formula
+
+This identifies the unresolved low-frequency quantity more concretely. Let
+h=2^(-N), M=N 2^N, t_j(x)=t_0(x-jh), and b_j=t_j-t_0 for
+0<|j|<M, the basis used in B3-148. With Fourier convention
+`hat f(gamma)=integral f(x)exp(i gamma x)dx`,
+
+  hat b_j(gamma) = h sinc^2(gamma h/2)(exp(i j h gamma)-1),
+  sinc(z)=sin(z)/z.
+
+Put a_gamma=(hat b_j(gamma))_j as a row and define the weighted sampling
+matrix A by A_(gamma,j)=sqrt(m_gamma) hat b_j(gamma). Its Gram matrix is
+G=A* A, which is the finite Weil Gram matrix from the explicit formula.
+Because the basis is independent, G is positive definite and the orthogonal
+projection onto the sampled spline space is A G^(-1) A*. Consequently the
+coordinate leverage and projection error are exactly
+
+  ell_gamma = m_gamma a_gamma G^(-1) a_gamma*,
+  ||(I-P_N)e_gamma||^2 = 1-ell_gamma,
+  E_N = sum_(gamma!=0 distinct signed) gamma^(-2)(1-ell_gamma).
+
+The low-frequency problem is therefore uniform control of these leverage
+scores for |gamma|<=T. The dimension comparison only says there is enough
+rank in principle; it does not force individual ell_gamma close to one.
+Moreover, a_gamma and m_gamma use the zeros themselves, whereas the finite
+arithmetic computation supplies G through an explicit-formula identity.
+Thus this formula diagnoses the missing estimate but is not a zero-free
+certificate. No quantitative lower bound for ell_gamma, uniform over this
+low band and derived from the arithmetic Gram alone, is currently known.
+
 The source zero-counting asymptotic is classical; see Titchmarsh,
 *The Theory of the Riemann Zeta-Function*, 2nd ed., §9.3, and the NIST
 [DLMF §25.10](https://dlmf.nist.gov/25.10) for zero-counting context. The

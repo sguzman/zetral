@@ -3080,5 +3080,11 @@ positive-tail estimate `(log(T/(2pi))+1)/(2pi T)` with error at most
 `E_N<=||C-P_NCP_N||_2^2<=2E_N` by block orthogonality, while the raw defect
 adds the unknown excess term d_1. Thus the high-frequency portion is
 controlled and the low-frequency projection error remains the main obstacle.
+For B3-148's hats the exact Fourier sample row is
+`h*sinc^2(gamma*h/2)*(exp(i*j*h*gamma)-1)`. The projection diagonal is the
+weighted leverage `m_gamma*a_gamma*G^(-1)*a_gamma*`, with G the finite Weil
+Gram matrix. This identifies the unresolved low-band task as a uniform
+leverage estimate; the row itself depends on zero ordinates and cannot serve
+as a zero-free construction input.
 Full derivation:
 `research/operators/B3-168-dyadic-projection-tail.md`.

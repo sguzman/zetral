@@ -3050,9 +3050,13 @@ about that structure until its interval artifact is read.
   also gives `E_N=||C Q_N||_2^2` and
   `E_N<=||C-P_NCP_N||_2^2<=2E_N`. The raw arithmetic defect is still
   `d_1+||C-P_NCP_N||_2^2`, so unknown d_1 prevents reading this as a
-  zero-free vanishing rate. The low-frequency part remains open.
-  The low-frequency part still requires a concrete inverse-Gram or
-  interpolation bound; dimension surplus alone gives no conditioning
-  estimate. Details: `research/operators/B3-168-dyadic-projection-tail.md`.
+  zero-free vanishing rate. The hat basis has exact sample rows
+  `h*sinc^2(gamma*h/2)*(exp(i*j*h*gamma)-1)`; the diagonal leverage is
+  `m_gamma*a_gamma*G^(-1)*a_gamma*`, with G the arithmetic Gram matrix.
+  This pins the missing estimate to uniform low-band leverage control, but
+  its row data use the zero ordinates. The low-frequency part still requires
+  a concrete inverse-Gram or interpolation bound; dimension surplus alone
+  gives no conditioning estimate. Details:
+  `research/operators/B3-168-dyadic-projection-tail.md`.
 - **Status:** Active. High-frequency contribution bounded; the actual
   low-frequency projection error and full trace rate remain open.

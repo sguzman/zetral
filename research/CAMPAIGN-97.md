@@ -3817,4 +3817,11 @@ sampling/Gram matrix. Low-frequency projection errors remain unresolved.
 By block orthogonality the full distinct-coordinate tail E_N and the
 compression Hilbert--Schmidt error satisfy
 `E_N<=||C-P_NCP_N||_2^2<=2E_N`; the raw defect adds the unknown d_1.
+For the hat basis, exact Fourier evaluation gives sample rows
+`h*sinc^2(gamma*h/2)*(exp(i*j*h*gamma)-1)`. The projection diagonal is the
+leverage `m_gamma*a_gamma*G^(-1)*a_gamma*`, where G is the finite Weil Gram
+matrix. This expresses the low-frequency obstruction directly: dimension
+surplus does not imply leverage near one, and the row values require zero
+ordinates even though G is computable arithmetically. No uniform leverage
+estimate has been obtained.
 Derivation and scope: `research/operators/B3-168-dyadic-projection-tail.md`.
