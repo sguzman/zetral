@@ -3823,3 +3823,37 @@ Details: `research/operators/B3-200-strong-exhaustion-of-selected-prolate-spaces
 actual B3-182 form domain and transported vectors, or produce a counterexample
 from those actual generators. Then resume cross-index, e/f and pole Gram
 blocks. B3-199 has removed the mixed-space component.
+
+### 2026-11-29 continuation — B3-201 weighted Hardy polynomial core
+
+For any fixed Hardy multiplier `E`, let `w=1+|E|^2` and choose its outer
+factor `D` with `|D|^2=w`. The graph domain of multiplication by `E` is
+exactly `D^(-1)H^2`, with graph norm `||DF||_2`; analytic polynomials are
+dense there by the classical weighted polynomial approximation theorem.
+Thus B3-198's zero ambient infimum can be witnessed on the Cayley-polynomial
+core. This does not show ACG's selected prolate spaces approximate that core
+in weighted form norm. Details: `research/operators/B3-201-weighted-hardy-polynomial-core.md`.
+
+**Next:** For each fixed Cayley-polynomial `P`, prove or refute existence of
+selected ACG vectors `v_t` with `||v_t-P||_2+||E(v_t-P)||_2 -> 0`. This
+source-specific weighted density is the remaining one-index transfer target;
+afterward return to cross-index, e/f and pole Gram blocks.
+
+### 2026-11-29 source-window correction to B3-182
+
+Before the checkpoint was pushed, a source audit corrected B3-182: ACG
+equation (67) tests generators only against functions supported on
+`[lambda^-1,lambda]`, so their Riesz representatives are the generators
+restricted to that window. B3-182's prior full-line Plancherel expressions
+are unwindowed convolution-kernel products and are not the ACG conditioning
+Gram without an additional argument; even their finiteness is not automatic
+from two `H^2` boundary factors. The weighted angle criterion remains
+abstract, but its transfer to ACG's frame and the claimed same-index frame
+independence are withdrawn pending the windowed calculation. This is not an
+ACG counterexample. See the correction and exact local Gram formula at the
+start of `research/operators/B3-182-transported-conditioning-gram.md`.
+
+**Next:** Establish local square integrability of the ACG generators,
+derive their window-restricted Gram (including cross-index and `e/f` blocks),
+then resume the form-density and conditioning questions using those actual
+Riesz vectors. B3-201 remains an ambient Hardy-space result only.

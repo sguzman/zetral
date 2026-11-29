@@ -3,6 +3,39 @@
 Date: 2026-11-29. Status: exact formula and sufficient angle criterion for a
 fixed smoothing index; the full ACG concatenated Gram remains open.
 
+## Source-window correction (2026-11-29)
+
+An audit of ACG Proposition 8.12 / equation (67) found that the full-line
+Plancherel Gram identities below are not, as written, the Riesz Gram of the
+source's conditioning functionals. ACG tests these functionals only on
+`f` supported in `[lambda^-1,lambda]`. In log coordinates this is
+`J=[-log(lambda),log(lambda)]`, and the functional is
+`alpha_i(f)=<f,g_i>` with `g_i=e_m^lambda * e_n^*` (or the corresponding
+`e/f` generator). On the supported test space `L^2(J)`, its Riesz vector is
+`1_J g_i`. Hence the actual Gram is
+
+    G^J_(i,j) = integral_J g_i(u) conjugate(g_j(u)) du/u,
+
+when the restricted generators are in `L^2(J)`. Equivalently it is the
+Fourier-side inner product of the transforms of the windowed log-generators;
+the window multiplication must be applied before Plancherel. The full-line
+integrals below instead describe unwindowed convolution-generator inner
+products, when those products are in `L^2` at all (the `H^2` boundary
+products alone do not guarantee this). They cannot be identified with
+`G^J` without an additional support or restriction argument. Thus the
+earlier assertion that these were the exact Gram entries of ACG (67), and
+the resulting same-index weighted formula as an ACG conditioning Gram, is
+withdrawn. The finite-dimensional angle criterion remains valid abstractly
+for a genuinely specified positive weight, but has not been transferred to
+the source's window-restricted generators. The qualitative independence
+argument below likewise applies only to unwindowed products and does not
+establish independence of their restrictions to `J`.
+
+This is a correction to the prior derivation, not a counterexample to ACG's
+result. The source-specific next task is to prove local square integrability
+and derive the windowed Gram (including cross-index and `e/f` blocks), then
+test density or conditioning on those actual restricted generators.
+
 ## Question
 
 How does the convolution by a fixed scale-`sigma` pair vector change the
@@ -205,6 +238,19 @@ This calculation is not an ACG counterexample. It makes explicit that the
 fixed-`K` Hermite injectivity statement and the generic same-`n` oscillation
 criterion do not establish the needed growing-frame inequality. No actual
 source-generator smallest eigenvalue or asymptotic rate has been computed.
+
+## Ambient weighted-form core (B3-201)
+
+For every fixed Hardy multiplier `E in H^2`, the domain of
+`||EF||_2^2` has analytic polynomials as a graph-norm core. With
+`w=1+|E|^2` and outer `D` satisfying `|D|^2=w`, the domain is
+`D^(-1)H^2` and its graph norm is `||DF||_2`; the classical weighted
+polynomial approximation theorem gives the core. Combined with B3-198,
+this shows the ambient zero infimum can be witnessed by Cayley-polynomials.
+The remaining B3-182 task is now concrete: approximate each fixed such test
+vector by the actual selected prolate spans in weighted form norm. B3-200's
+strong exhaustion only gives the unweighted approximation. Details and
+classical source scope: `research/operators/B3-201-weighted-hardy-polynomial-core.md`.
 
 ## Relation to the prolate-only conditioning in §5.3
 

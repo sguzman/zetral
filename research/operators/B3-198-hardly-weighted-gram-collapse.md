@@ -81,8 +81,8 @@ questions at (66), (67), and (73).
 
 ## Next test
 
-For the actual selected vectors, determine whether the union along a
-specified `lambda` path approximates normalized Hardy kernels in the
-weighted form norm. If not, derive a source-specific localization or
-finite-dimensional Remez estimate; do not infer the selected-frame result
-from ambient Hardy collapse.
+Use B3-201's analytic-polynomial form core to ask whether each fixed
+Cayley-polynomial test vector can be approximated by the actual selected
+prolate spans in weighted form norm. If not, derive a source-specific
+localization or finite-dimensional Remez estimate; do not infer the
+selected-frame result from ambient Hardy collapse or unweighted density.

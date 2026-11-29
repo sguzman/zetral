@@ -4490,7 +4490,7 @@ pole argument. At each archimedean pole `z=-2n`, every finite local factor
 `rho_p` is finite and nonzero, so the poles persist in the full product.
 Their Cayley preimages `x_n=1-4/(4n+3)` violate the Blaschke condition;
 therefore the full finite-product off-diagonal Hardy block has trivial
-kernel. ACG's scale factor `t^(2z)` has no zeros or poles and preserves the
+kernel. ACG's scale factor `t^(2s)` has no zeros or poles and preserves the
 argument, giving `Range(P_t) intersect Ker(P_hat_t)={0}`. This is a
 source-backed deduction, not a novelty claim; it removes the mixed-space
 completeness obstacle but does not establish weighted-form approximation or
@@ -4500,6 +4500,25 @@ a finite Gram decay rate. Details and the precise Hardy-space scope:
 **Next:** In B3-182, test weighted-form approximation of normalized
 Hardy-kernel minimizers by the actual selected prolate spans along a fixed
 growing-scale path.
+
+### 2026-11-29 B3-182 source-window audit correction
+
+ACG equation (67) pairs generators only with functions supported in the
+finite window `[lambda^-1,lambda]`. Consequently the Riesz representatives
+in that source space are the window-restricted generators, and their Gram
+is the integral over the window in log measure (when locally square
+integrable). The earlier full-line Plancherel expressions in the B3-182
+artifact describe unwindowed products and do not establish the ACG frame
+Gram; their L2 finiteness is also not automatic from H2 boundary factors.
+The source-specific same-index independence conclusion is withdrawn as
+well, since nonvanishing before restriction does not imply independence
+after restriction. This is a correction to our derivation, not a
+counterexample to ACG. B3-201 remains valid only for the ambient Hardy form.
+
+**Next:** Derive the windowed Gram for actual ACG generators, prove their
+local square integrability, and audit cross-index and e/f blocks before
+resuming weighted-density or conditioning claims. Exact corrected formula:
+`research/operators/B3-182-transported-conditioning-gram.md`.
 
 ### B3-200 strong exhaustion of selected prolate spaces (2026-11-29)
 
@@ -4519,6 +4538,23 @@ lambda-rate follows. Full proof and caveats:
 **Next:** Control `||E(I-Q_t)F||_2` for the actual fixed-index Mellin
 multiplier and transported vectors, or construct an ACG-specific sequence
 showing failure of this weighted-form approximation.
+
+### B3-201 weighted Hardy polynomial core (2026-11-29)
+
+For any fixed Hardy multiplier `E`, set `w=1+|E|^2` and let `D` be the
+outer factor with `|D|^2=w`. Since `w>=1`, `1/D` is bounded analytic, and
+the graph domain of multiplication by `E` is exactly `D^(-1)H^2` with norm
+`||DF||_2`. Srivastava's weighted polynomial approximation theorem (Theorem
+0.6.5, 2022 lecture notes) gives analytic polynomials as a graph-norm core.
+Therefore B3-198's ambient weighted-form infimum zero can be witnessed on
+the Cayley-polynomial core. This is a standard weighted-Hardy consequence,
+not a novelty claim; it does not imply selected-frame form density.
+Independent proof audit, prior-art scope and the explicit next condition:
+`research/operators/B3-201-weighted-hardy-polynomial-core.md`.
+
+**Next:** For each fixed Cayley-polynomial `P`, construct selected ACG vectors
+`v_t` with `||v_t-P||_2+||E(v_t-P)||_2 -> 0`, or produce an obstruction
+using actual ACG generators. B3-200 gives only the first norm.
 
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 

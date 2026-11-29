@@ -4164,7 +4164,7 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   `n>=1`, because each local `rho_p(-2n)` is finite and nonzero. Their disk
   images form a non-Blaschke sequence, so the Connes--Consani Remark 2.1
   Hardy-pole argument forces every kernel vector to vanish. ACG's scale
-  factor `t^(2z)` does not change the poles. Thus the mixed space vanishes
+  factor `t^(2s)` does not change the poles. Thus the mixed space vanishes
   for every scale. This is an extension of prior art, not a novelty claim;
   no finite Gram counterexample or weighted-form core follows.
 - **Artifact:** `research/operators/B3-199-semilocal-mixed-kernel-audit.md`.
@@ -4202,3 +4202,69 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   `research/operators/B3-200-strong-exhaustion-of-selected-prolate-spaces.md`.
 - **Next dependency:** Prove a source-specific weighted-form approximation
   bound or construct an actual ACG sequence that falsifies it.
+
+### PWPB-03.85 / B3-201 — Weighted Hardy polynomial form core
+
+- **Question:** For the fixed-index ACG Hardy multiplier `E`, is the form
+  domain of `q_E(F)=||EF||_2^2` exactly an outer-weighted Hardy space with
+  analytic polynomials as a graph-norm core, and can this simplify the
+  selected-frame transfer question?
+- **Prerequisites:** B3-198; weighted polynomial approximation in `L^2(w)`;
+  outer factorization and the Smirnov boundary theorem.
+- **Expected information gain:** Replace normalized Poisson-kernel test
+  vectors by a countable explicit algebraic core and reduce the remaining
+  transfer obligation to approximation of fixed core vectors by ACG's
+  selected spans.
+- **Design:** Set `w=1+|E|^2`, factor `w=|D|^2` with `D` outer, identify
+  `D(q_E)=D^(-1)H^2`, and use weighted polynomial density; combine with
+  B3-198 to test the ambient zero infimum on polynomials.
+- **Dependencies:** B3-198, B3-200; Srivastava, *Lecture Notes on Hardy
+  Spaces* (2022), Theorems 0.6.5 and 0.6.19.
+- **Acceptance:** Prove the exact graph-domain identification and density;
+  explicitly check the Cayley unitary and distinguish it from density in
+  the ACG selected frame.
+- **Verification:** Audit outer-factor integrability, boundedness of `1/D`
+  and `E/D`, Smirnov hypotheses, and graph-norm identity. No novelty claim.
+- **Disposition:** `w=1+|E|^2` has integrable logarithm; the outer factor `D`
+  satisfies `D^(-1) in H^infinity`, and `E/D in H^infinity`. The graph
+  domain is `D^(-1)H^2`, with norm `||DF||_2`; weighted polynomial density
+  proves analytic polynomials are a form core. Hence B3-198's zero infimum
+  also holds over the Cayley-polynomial test class. This is a classical
+  weighted-Hardy consequence, not a novel theorem.
+- **Artifact:** `research/operators/B3-201-weighted-hardy-polynomial-core.md`.
+- **Next dependency:** For each fixed Cayley-polynomial `P`, prove or refute
+  approximation by actual selected ACG vectors in `D(q_E)`; strong density
+  from B3-200 alone is insufficient.
+
+### PWPB-03.85 / B3-202 — Source-window Gram correction and derivation
+
+- **Question:** Are the actual ACG equation (67) generators locally square
+  integrable on its finite test window, and what are the corresponding
+  restricted Riesz-Gram blocks?
+- **Prerequisites:** ACG v1 Proposition 8.12/equation (67); B3-182 source
+  audit correction; Mellin Plancherel with finite-window restriction.
+- **Expected information gain:** Recover the true finite-scale synthesis
+  metric before any conditioning or weighted-form transfer claim; expose
+  whether the prior full-line calculation can be repaired by a separate
+  source theorem.
+- **Design:** Establish local L2 for each convolution generator or find a
+  source-specific obstruction; compute `integral_J g_i conjugate(g_j)` for
+  `J=[-log(lambda),log(lambda)]`, all cross-index and e/f types; compare to
+  the unwindowed Mellin product only under explicit hypotheses.
+- **Dependencies:** Active B3-182; ACG Proposition 8.12, equations (60),(67),
+  and Theorem 8.14; no reliance on unwindowed H2 products being L2.
+- **Acceptance:** Prove the restricted Riesz identity and local integrability
+  or document a rigorous failure; retract any source-frame conclusion that
+  does not follow; specify the corrected form-density target.
+- **Verification:** Independent derivation of the functional's Riesz vector,
+  measure/scale normalization, and each claimed Fourier transform. No claim
+  about an ACG counterexample or RH follows from a representation mismatch.
+- **Disposition:** The elementary Riesz calculation confirms the source
+  Gram must be window-restricted; B3-182's prior full-line identities and
+  same-index independence transfer are withdrawn. Local L2 and the actual
+  block estimates remain unproved. This is a negative audit correction,
+  not evidence against ACG.
+- **Artifact:** `research/operators/B3-182-transported-conditioning-gram.md`.
+- **Next dependency:** Verify the exact source window/normalization and derive
+  its full restricted Gram before continuing B3-201's selected-space form
+  approximation question.

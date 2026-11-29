@@ -2028,3 +2028,21 @@ convergence of the cutoff projections and a spectral-projection error bound.
 It narrows the B3-198 transfer gap to weighted-form convergence and the
 transported synthesis map; it gives no Gram lower bound or decay rate. Full
 proof: `research/operators/B3-200-strong-exhaustion-of-selected-prolate-spaces.md`.
+
+2026-11-29 B3-201 identifies the form domain of a Hardy multiplier `E` with
+the outer-weighted space `D^(-1)H^2`, where `|D|^2=1+|E|^2`, and applies the
+classical weighted polynomial approximation theorem to show analytic
+polynomials form a graph-norm core. Hence the ambient zero weighted-Gram
+infimum from B3-198 has finite algebraic Cayley-polynomial witnesses. This
+does not prove weighted approximation by ACG's selected prolate spaces.
+Details: `research/operators/B3-201-weighted-hardy-polynomial-core.md`.
+
+2026-11-29 source audit correction to B3-182: ACG's equation (67) acts on
+test functions supported in a finite multiplicative window, making the
+Riesz representatives window-restricted generators. The earlier full-line
+Plancherel Gram is not the source conditioning Gram absent an additional
+argument, and `H^2` boundary factors alone do not ensure its finiteness. The
+angle criterion remains abstract; its ACG transfer and same-index frame
+independence claims are withdrawn. This corrects a derivation, not ACG's
+result. Next derive and audit the actual windowed Gram. See
+`research/operators/B3-182-transported-conditioning-gram.md`.
