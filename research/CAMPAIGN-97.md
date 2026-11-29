@@ -3178,7 +3178,11 @@ unconditional boundary correction is potentially distinct, with no novelty
 claim. Full scope and derivation: `research/operators/B3-142-boundary-herglotz-spectral-audit.md`;
 the positive-index moment error and general-measure falsification are in
 `research/operators/B3-143-boundary-moment-error-audit.md`. The same coarse
-coefficient bounds lower the stated `400` remainder constant to `321`; no
-moment equality has been established. Next audit the signed base-moment
-identity and claimed interval. Source pins and acceptance conditions:
+coefficient bounds lower the stated `400` remainder constant to `<321`; no
+moment equality has been established. B3-144 derives the exact `u_0-C_0`
+logarithmic-integral identity and proves `0<=u_0-C_0<=2D`; the source's
+640-bit interval was not independently replayed. This interval cannot settle
+the exact moment equality. Next disposition this bounded candidate audit with
+that limitation explicit, then resume the independent prime-defined/operator
+extraction route. Source pins and acceptance conditions:
 `research/operators/B3-141-boundary-herglotz-lead.md`.

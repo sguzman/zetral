@@ -29,6 +29,13 @@ shows why this is special to the zeta-derived measure. No actual equality has
 been shown. Details:
 `research/operators/B3-143-boundary-moment-error-audit.md`.
 
+B3-144 derives the exact signed base-moment integral identity, checks the
+`4/3` normalization through the Poisson derivative kernel, and proves the
+source's positive divisor sum satisfies `0<=u_0-C_0<=2D`. The quoted 640-bit
+numeric interval was not independently replayed and does not establish exact
+equality. Details:
+`research/operators/B3-144-boundary-base-moment-audit.md`.
+
 ## 2026-11-28 — PWPB-03.54 scale-explicit isolated tail
 
 Derived a finite-rank Taylor bound for prolate singular values beyond the

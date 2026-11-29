@@ -2511,9 +2511,14 @@ real-line support, and that boundary-defined atom layers recover integer
 multiplicities. The conditional inverse-Hilbert–Schmidt and `det_2` statements
 follow from classical zero counting and the paired Hadamard product. This is
 an unaided-by-Lean hand derivation, not independent human review; complete
-Hardy-space growth details remain unchecked. The boundary definition is
-zero-independent, but there is no RH proof. Next independently audit the
-one-moment inequality and its error constant. Suzuki's 2023 RH-conditional
+Hardy-space growth details remain unchecked. B3-143 audits the positive-index
+moment error and sharpens the same coarse constant from `400` to `<321`;
+B3-144 checks the signed base-moment identity, the `4/3` normalization, and
+`0<=u_0-C_0<=2D`. The source's 640-bit interval is not independently
+reproduced and cannot prove exact equality. The boundary definition is
+zero-independent, but there is no RH proof. Next disposition this bounded
+candidate audit with its numeric limitation explicit, then resume the
+independent prime-defined/operator-extraction campaign. Suzuki's 2023 RH-conditional
 Nevanlinna/zeta-string construction is prior art; the proposed `M` reduces to
 its `Q_xi` under RH. No novelty claim attaches to the unconditional boundary
 correction. Details:
@@ -2522,6 +2527,8 @@ the coefficient audit is in
 `research/operators/B3-143-boundary-moment-error-audit.md`. It rederives the
 positive-index error bound and finds the same argument gives the slightly
 sharper constant `321` in place of `400`; no exact moment equality is known.
-Next audit the signed base-moment identity and interval. Source provenance and acceptance conditions:
+The base-moment audit is
+`research/operators/B3-144-boundary-base-moment-audit.md`. Source provenance
+and acceptance conditions:
 `research/operators/B3-141-boundary-herglotz-lead.md` and
 `research/BACKLOG.md`.

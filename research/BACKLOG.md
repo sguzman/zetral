@@ -76,9 +76,11 @@ analytic theorems and from any RH implication.
   `XiTimeAveragedSpectrum` and `XiContourTraceForm` notes are now available.
   B3-142 derives the Herglotz measure using standard Hardy/Hadamard results
   and checks its operator consequences. B3-143 independently checks the
-  positive-index moment expansion and error constant. Next audit the signed
-  base-moment integral identity, its `4/3` normalization and reported numeric
-  interval.
+  positive-index moment expansion and error constant; B3-144 derives the
+  signed base-moment integral and its `4/3` normalization. The author-reported
+  numeric interval has not been independently replayed and does not establish
+  exact equality. Next disposition this conditional candidate audit and resume
+  the independent prime-defined/operator-extraction route.
 - **Expected information gain:** A source-derived self-adjoint model and
   exact spectral/determinant map would be a concrete HP candidate; a
   zero-dependence or missing positivity step would identify the barrier.
@@ -93,7 +95,8 @@ analytic theorems and from any RH implication.
   `9db814aa2693ce25870b1f9a05aeffc0a0df98cd`. B3-142 hand-derives the
   boundary measure and its conditional spectral correspondence; B3-143
   verifies the positive-index coefficient/error algebra and obtains a
-  `<321 W/T^2` bound by the same coarse estimates. Full analytic growth detail,
+  `<321 W/T^2` bound by the same coarse estimates; B3-144 verifies the signed
+  base-moment identity and positivity. Full analytic growth detail,
   independent human/formal review, the base-moment interval and any actual
   moment equality remain open. Suzuki 2023 and earlier logarithmic-integral RH
   criteria are prior art; no novelty claim is made.
