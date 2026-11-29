@@ -245,15 +245,33 @@ for I, i in enumerate(idx):
         G[I, J] = g(j - i) - g(j) - g(i) + g(0)
         B[I, J] = a(j - i) - a(j) + a(i)
 
-# Rational trial vector x=(1,i): Q_W(u)=tr(G), and
-# <C_N u,u>/Q_W(u)=-2 B_01/tr(G) in the B3-147 convention.
-Q_u = G[0, 0] + G[1, 1]
-lam = -2 * B[0, 1] / Q_u
-q_real = primitive_cells([arb(1), arb(0)])
-q_imag = primitive_cells([arb(0), arb(1)])
-Q_q = W(autocorrelation(q_real), -2 * M, 2 * M) + W(autocorrelation(q_imag), -2 * M, 2 * M)
-u_real = spline_cells([arb(1), arb(0)])
-u_imag = spline_cells([arb(0), arb(1)])
+# For this 2x2 compression, the positive eigenvector has
+# x=(1,(-G_01-i sign(B_01)*sqrt(det G))/G_11). Take interval midpoints of
+# those coefficients; these are exact dyadic rationals and are only trial
+# vector coefficients, not zero data.
+detG = G[0, 0] * G[1, 1] - G[0, 1] ** 2
+if detG <= 0:
+    raise ArithmeticError("could not certify a positive 2x2 Gram determinant")
+if B[0, 1] > 0:
+    sign_b = 1
+elif B[0, 1] < 0:
+    sign_b = -1
+else:
+    raise ArithmeticError("could not certify the sign of the 2x2 skew entry")
+alpha = (-G[0, 1] / G[1, 1]).mid()
+beta = (-sign_b * detG.sqrt() / G[1, 1]).mid()
+Q_u = G[0, 0] + 2 * alpha * G[0, 1] + (alpha**2 + beta**2) * G[1, 1]
+lam = -2 * B[0, 1] * beta / Q_u
+q0 = primitive_cells([arb(1), arb(0)])
+q1 = primitive_cells([arb(0), arb(1)])
+qsum = primitive_cells([arb(1), arb(1)])
+Q_q0 = W(autocorrelation(q0), -2 * M, 2 * M)
+Q_q1 = W(autocorrelation(q1), -2 * M, 2 * M)
+Q_qsum = W(autocorrelation(qsum), -2 * M, 2 * M)
+Gq01 = (Q_qsum - Q_q0 - Q_q1) / 2
+Q_q = Q_q0 + 2 * alpha * Gq01 + (alpha**2 + beta**2) * Q_q1
+u_real = spline_cells([arb(1), alpha])
+u_imag = spline_cells([arb(0), beta])
 Q_u_direct = W(autocorrelation(u_real), -2 * M, 2 * M) + W(autocorrelation(u_imag), -2 * M, 2 * M)
 if Q_u - Q_u_direct > 0 or Q_u - Q_u_direct < 0:
     raise ArithmeticError(f"direct autocorrelation check disagrees with B3-147 Gram: {Q_u} vs {Q_u_direct}")
@@ -262,11 +280,12 @@ if rho2.upper() <= 0:
     raise ArithmeticError(f"residual-square upper bound is not positive: {rho2}")
 rho_upper = rho2.upper().sqrt()
 
-print(f"N={N} precision_dps={ctx.dps} dim={d} vector=(1,i) prime_powers={len(pps)} qmax={qmax}")
+print(f"N={N} precision_dps={ctx.dps} dim={d} vector=(1,{alpha}+i*{beta}) prime_powers={len(pps)} qmax={qmax}")
 print("Q_W(u)", Q_u.str(40, radius=True))
 print("Q_W(u)_direct", Q_u_direct.str(40, radius=True))
 print("rayleigh_lambda", lam.str(40, radius=True))
 print("Q_W(primitive)", Q_q.str(40, radius=True))
+print("primitive_gram_diagonals", Q_q0.str(20, radius=True), Q_q1.str(20, radius=True))
 print("residual_squared", rho2.str(40, radius=True))
 print("residual_upper", rho_upper.str(40, radius=True))
 print("elapsed_seconds", round(time.time() - t0, 2))
