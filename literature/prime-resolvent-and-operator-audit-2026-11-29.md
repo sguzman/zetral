@@ -68,3 +68,21 @@ operator construction or novelty claim is recorded.
   `research/operators/B3-162-local-spectral-weights-literature-audit.md`;
   they may be typographical and are not treated as a disproof of the intended
   result. No peer-review status or independent audit report was verified.
+
+## Literature refresh — 2026-11-29
+
+- The public repository [`trmdy/zeta-simple-zeros-673137`](https://github.com/trmdy/zeta-simple-zeros-673137)
+  currently advertises a `67.331274%` candidate, while its linked paper source
+  still displays an August 2026 title/date and a `67.3200117%` candidate. The
+  repository describes the later assembly as not yet end-to-end formalized in
+  Lean and pending expert review. This is an evolving research-draft claim,
+  not independently verified here. It concerns proportions of simple zeros;
+  no Hilbert--Pólya operator construction is claimed, so it does not change
+  the active operator route.
+- Refreshed the FLINT zero-counting documentation while adding the
+  a-posteriori count in B3-164. The pinned python-flint 0.9.0 `zeta_nzeros`
+  interface exposes the count API; the current FLINT algorithm documentation
+  says its zeta zero indexing/counting uses Turing's method. Zetral has
+  reproduced the low-height count but has not audited FLINT's implementation
+  or Turing's proof. See the versioned dependency and exact run record in
+  B3-164.

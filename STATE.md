@@ -2954,3 +2954,11 @@ full artifact is under
 cell geometry and polynomial-shift assembly but shares the polynomial
 integration primitives; the full Weil-kernel sign/normalization and a fully
 independent primitive-norm evaluation remain open.
+
+Literature refresh: the public `trmdy/zeta-simple-zeros-673137` repository
+now advertises a 67.331274% simple-zero density candidate, while its linked
+paper source displays an older August 2026 version and lower figure. The
+repository itself labels the expanded assembly as pending expert review and
+not end-to-end Lean-formalized. This is an unaudited evolving draft and adds
+no Hilbert--Pólya construction; details are recorded in
+`literature/prime-resolvent-and-operator-audit-2026-11-29.md`.
