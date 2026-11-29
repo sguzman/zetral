@@ -98,6 +98,19 @@ mixed bound. The Gram-corrected estimate gives the exact negative scale
 `-beta/(1-c)` in this model. This falsifies only an angle-free generic
 inference; it is not a counterexample to ACG's arithmetic form.
 
+An exact rational instance avoids trigonometric rounding. Take
+`v_0=(1,0)`, `v_1=(3/5,4/5)`, and `beta=1`. Then
+
+    G = [[1,3/5],[3/5,1]],
+    H = [[0,1],[1,0]],
+    S = [[0,5/4],[5/4,-15/8]].
+
+Both diagonal restrictions are zero and the mixed pairing is one, while the
+ordinary Euclidean eigenvalues of `S` are `5/8` and `-5/2`. The Gram-corrected
+lower eigenvalue is exactly `-1/(1-3/5)=-5/2`; the angle-free bound `-1`
+fails. All entries and eigenvalues are rational, so this is an exact check of
+the conditioning factor, not a numerical example.
+
 ## Application checklist for ACG
 
 Before using (73) to conclude a lower bound for the actual reduced block,

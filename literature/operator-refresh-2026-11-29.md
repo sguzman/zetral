@@ -58,3 +58,13 @@ conditional on the central operator premise; the second is a reconstruction
 guide for an existing formal RH proof; the third self-reports fatal errors.
 Keep them as literature leads only. Do not cite any as an established RH
 proof or as a solution to the multiplicity/operator gap.
+
+## Follow-up source check (2026-11-29)
+
+Checked the primary arXiv record and HTML for Suzuki, *The Local Weil
+Explicit Formula and Related Structures*, [arXiv:2611.33001v1](https://arxiv.org/abs/2611.33001), submitted 2026-11-24. The record still lists only v1. The paper is already incorporated in Zetral's PWPB-03.4/B3-13 and B3-159 audits, so it does not open a new campaign. Its key distinctions remain: local positive forms give phase-dependent simple spectra and a local explicit formula; the zero ordinates and multiplicity weights arise in the RH-conditional global limit, and weights `m_gamma` are not eigenspace dimensions of the scalar model. The new targeted work here was the independent countable-Cartwright extension (B3-181) and the ACG transported Gram follow-up (B3-182), not a new attribution to Suzuki.
+
+Also rechecked the primary arXiv record for Andrews--Connes--La Gatta,
+[arXiv:2611.13129v1](https://arxiv.org/abs/2611.13129); the record still lists
+v1 only. No later revision was found in this targeted screen. This is not a
+systematic literature review.

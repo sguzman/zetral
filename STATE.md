@@ -1,6 +1,6 @@
 # Research state
 
-## Campaign context — XCVII / PWPB-03 (research status through 2026-11-27)
+## Campaign context — XCVII / PWPB-03 (historical summary through 2026-11-27; current checkpoints appended through 2026-11-29)
 
 ### Major external development (2026-11-27)
 
@@ -3311,6 +3311,47 @@ audit remains open. Raw hosted artifact is preserved under
 `research/workbench/WB-0009/v1/reproductions/run-46299623500/`. Full
 derivation and scope: `research/operators/B3-178-lambda1-feasibility.md`.
 
+### PWPB-03.83–03.85 checkpoint (2026-11-29)
+
+B3-180 isolated the exact metric omission in applying Weyl's inequality to
+ACG's internal low/transition-pole split: either the blocks must be
+orthogonal after the stated basis changes, or their concatenated Gram needs
+a lower bound `g_lambda` and the errors must be `o(g_lambda)`. The source
+itself specifies orthogonality for the outer `V ⊕ W` Schur split, but does not
+state it for `V_low` and `V'` at (73). ACG may intend further orthogonalization;
+no actual Weil-form counterexample or proof error is claimed. The exact
+rational frame countermodel and derivation are in
+`research/operators/B3-180-schur-block-gram-correction.md`.
+
+B3-181 extended the finite-channel Cartwright rank obstruction to countable
+coordinate matrices: if each fixed entry is bounded on the real line and of
+finite exponential type, every fixed 2x2 minor is Cartwright. Rank one on
+Conrey's `Omega(T log T)` simple critical-line set forces all such minors to
+vanish identically, so algebraic rank is at most one on the real axis. A
+zero-defined canonical-product countermodel leaves finite exponential type,
+showing the growth condition matters. This is an analytic scope extension of
+B3-64, not a novelty claim or operator construction. Full result:
+`research/operators/B3-181-countable-cartwright-rank-obstruction.md`.
+
+B3-182 is active. For a fixed smoothing index `n`, ACG's convolved
+conditioning Gram is the unsmoothed pair-mode Gram weighted by
+`|M(e_n)|^2`. After separate normalization, the low/transition cross-Gram
+obeys an explicit bound by the compressed weight oscillation divided by the
+two post-transport minimum singular values. A positive weight alone can
+make previously orthogonal modes arbitrarily close; an exact 2D example is
+recorded. Exact formulas for all `(m,n,e/f)` Gram entries are now derived;
+cross-index, e/f, pole, and actual ACG frame norm bounds remain open. Next,
+look for vanishing/decay of cross blocks and see whether the source's Gram
+estimate controls the entire concatenated frame. See
+`research/operators/B3-182-transported-conditioning-gram.md` and
+`research/BACKLOG.md`.
+
+Targeted 2026-11-29 literature refresh checked Suzuki arXiv:2611.33001 and
+ACG arXiv:2611.13129 primary records; both still list only v1. Suzuki's local
+Weil/Hamiltonian correspondence is already audited in B3-13/B3-159, so it
+was not duplicated. Details and scope of the screen:
+`literature/operator-refresh-2026-11-29.md`.
+
 ### 2026-11-29 literature update and B3-179 checkpoint
 
 Targeted literature refresh found Alpöge--Furman (2026), Theorem A:
@@ -3358,8 +3399,9 @@ or source subspace angle is evaluated yet. Full derivation, falsification and
 next checks: `research/operators/B3-180-schur-block-gram-correction.md`.
 
 Next isolate the ACG generators in (67), (73), Proposition 2.3 and 8.18;
-establish whether the low/transition-pole splitting is orthogonal or find a
-lower bound for its concatenated Gram. Only after that should computational
-Schur estimates be attempted. B3-178 Actions run `46299623500` was last
-authoritatively polled at 2026-11-29 19:38:52 UTC and remains queued; do not
-restart it.
+The source-text acceptance criterion is met by identifying the missing
+orthogonality-or-Gram alternative; the exact rational test confirms the
+conditioning factor. This is not a finding that ACG's actual arithmetic
+block fails. The next refinement is to derive the transported generator
+Gram from (67), starting with the same-index weighted block, before any
+computational Schur estimate.

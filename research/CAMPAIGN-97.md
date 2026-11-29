@@ -4010,7 +4010,7 @@ there is no explicit cutoff, arithmetic coercivity certificate, or pair
 enclosure, and `T^-2` tends to zero. Source, constants, quantifiers, and
 limitations: `research/operators/B3-177-simple-zero-close-pair-existence.md`.
 
-B3-178 is active. Run `46298599566` completed, but its first script
+B3-178 was active at this checkpoint. Run `46298599566` completed, but its first script
 incorrectly used the arithmetic Weil Gram as the L2 metric; that interval
 and verdict are rejected and preserved in the run folder. The first two
 indexed FLINT zero enclosures, their gap, and arithmetic `Q00` remain valid.
@@ -4021,8 +4021,9 @@ and computes a valid determinant/trace lower bound for the generalized
 eigenvalue, with a second polarization check. The workflow is dispatch-only
 to avoid duplicate runner jobs. Corrected run `46299623500` targets source
 `8533251f39918f125e7445df6b09bdc6f9bdaa83` and remained queued at the latest
-poll. No coercivity conclusion is accepted yet. Detailed derivation and
-scope: `research/operators/B3-178-lambda1-feasibility.md`.
+poll. No coercivity conclusion had yet been accepted at this checkpoint.
+This status is superseded by the corrected-run closure below. Detailed
+derivation and scope: `research/operators/B3-178-lambda1-feasibility.md`.
 
 ### B3-179 result — aggregate dyadic close-pair bound
 
@@ -4038,9 +4039,9 @@ non-effective, and gives no numerical improvement over `E_N>0`; the newer
 density theorem does not remove the finite-cutoff or spacing barrier. Source
 screen and qualifications are in `literature/operator-refresh-2026-11-29.md`;
 full derivation is `research/operators/B3-179-dyadic-simple-gap-aggregate.md`.
-This closes the aggregate analytical extension, not B3-178's still-pending
-finite feasibility check. After B3-178, pivot away from further gap searches
-to the arithmetic Hamiltonian / spectral-correspondence gap.
+This closes the aggregate analytical extension. B3-178's finite feasibility
+check was subsequently completed and closed; the campaign then pivoted to
+the arithmetic Hamiltonian and spectral-correspondence gaps.
 
 ### B3-180 result — metric correction for the transition/pole block estimates
 
@@ -4091,3 +4092,50 @@ metric remains rejected and preserved. Independent implementation review of
 the WB-0009 evaluator remains open. The next active investigation stays the
 ACG transition/pole generator cross-Gram and its coercivity bound, before
 any Schur computation.
+
+### PWPB-03.83 / B3-180 exact source disposition
+
+The source-text check was completed against ACG v1 §§8.6, 8.8, (61), (67),
+and (73). The authors explicitly specify an orthogonal `V ⊕ W` for the
+infinite-dimensional Schur reduction, but for the internal `V_low ⊕ V'`
+split they mention an orthonormal basis of `V_low` and then use Weyl's
+inequality without stating that the two blocks are mutually orthogonal or
+giving the concatenated Gram lower bound. The generic exact correction is
+`-(max(alpha,eta)+beta)/g`, with `g=1-||R||`. A rational frame example
+`(1,0),(3/5,4/5)` gives physical matrix `[[0,5/4],[5/4,-15/8]]` and exact
+least eigenvalue `-5/2`, while the angle-free estimate incorrectly gives
+`-1`. The source-level acceptance test is met by identifying the missing
+metric alternative; no actual flaw in the Weil form or in ACG's intended
+orthogonalization is claimed. Details in
+`research/operators/B3-180-schur-block-gram-correction.md`.
+
+### PWPB-03.84 / B3-181 countable-channel analytic obstruction
+
+Extended B3-64's fixed finite-matrix Cartwright argument to a countable
+coordinate matrix, assuming each fixed entry is real-axis bounded and of
+finite exponential type. Each fixed rectangular `2 x 2` minor is then a
+Cartwright function. Rank one at the `Omega(T log T)` simple positive
+critical-line ordinates forces every such minor to vanish identically by
+Cartwright--Levinson, so the countable matrix has algebraic rank at most one
+on the whole real axis. No uniform exponential-type bound across channel
+indices is needed. A canonical product over simple ordinates gives a
+zero-defined PSD rank-two-at-multiple-zero model outside finite exponential
+type, showing why the growth assumption matters but supplying no arithmetic
+construction. This is a coordinatewise extension of an existing proof, not
+a novelty claim. Full proof and limitations:
+`research/operators/B3-181-countable-cartwright-rank-obstruction.md`.
+
+### PWPB-03.85 / B3-182 transported conditioning Gram — initial result
+
+For a fixed smoothing index `n`, the Mellin Gram of the ACG generators
+`e_m^lambda * e_n^*` is the untransported Halmos-mode Gram weighted by
+`|M(e_n)|^2`. For disjoint orthonormal low and transition modes, after
+separate transport and normalization the cross-Gram satisfies
+`||R|| <= inf_c ||P(W_n-cI)P||/(s_low s_tr)`, where `s_low,s_tr` are the
+post-transport minimum singular values. Thus positive angle requires both a
+lower frame bound and small variation of the weight on the selected span.
+An exact two-dimensional positive weight makes orthogonal modes nearly
+parallel, so positivity alone does not give the missing `g_lambda`. This
+handles only a single `n` and one pair family; cross-`n`, e/f, pole, and
+actual source bounds remain open. Derivation:
+`research/operators/B3-182-transported-conditioning-gram.md`.

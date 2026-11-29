@@ -3456,7 +3456,7 @@ about that structure until its interval artifact is read.
   No RH or novelty claim. Derivation:
   `research/operators/B3-177-simple-zero-close-pair-existence.md`.
 
-## PWPB-03.177 / B3-178 — Smallest-space feasibility check for the close-pair bound (active)
+## PWPB-03.177 / B3-178 — Smallest-space feasibility check for the close-pair bound (complete; scoped negative)
 
 - **Question:** Is B3-176's direct lower bound quantitatively nontrivial at
   the smallest spline space `N=1` for any small, certified pair of simple
@@ -3487,19 +3487,22 @@ about that structure until its interval artifact is read.
   L2 Gram. It is preserved but explicitly rejected at
   `research/workbench/WB-0009/v1/reproductions/run-46298599566/README.md`.
   The corrected code constructs the exact triangular-hat L2 Gram separately
-  and must be rerun before any verdict is reported.
-- **Derivation/status:** The exact N=1 metric and 2x2 determinant/trace
-  eigenvalue bound are documented in
-  `research/operators/B3-178-lambda1-feasibility.md`. Corrected run
-  `46299623500` targets commit `8533251f39918f125e7445df6b09bdc6f9bdaa83`
-  and remained queued at the last authoritative poll.
+  and has now been rerun successfully; see the completed derivation below.
+- **Derivation/status:** Corrected Actions run `46299623500` succeeded from
+  `8533251f39918f125e7445df6b09bdc6f9bdaa83`; its artifact and environment
+  record are committed under `research/workbench/WB-0009/v1/reproductions/`.
+  The exact N=1 metric and interval derivation are in
+  `research/operators/B3-178-lambda1-feasibility.md`.
 - **Partial result:** The first runner's `Q00` and indexed first-pair gap
   intervals are valid despite the metric mix-up. With exact `L2_00=1/2`,
   they give `lambda_1<=Q00/L2_00<0.004324`, while
   `delta^2/3>15.8117`; thus the B3-176 bracket vanishes for the first pair.
-  This is a one-sided Rayleigh no-go for that pair only, not the rejected
-  eigenvalue verdict. The corrected run remains necessary for a full lower
-  bound and matrix audit.
+  This is a no-go for that pair only, not other close pairs. The corrected
+  Arb intervals establish `0.00168488 < lambda_1 < 0.00432327`; exact
+  reflection symmetry sharpens this by entry postprocessing to
+  `0.00248 < lambda_1 < 0.00249`. The evaluator has not been independently
+  reimplemented. This closes the N=1 first-pair feasibility question; stop
+  incremental pair searches and return to operator/spectral correspondence.
 
 ## B3-179 — Aggregate dyadic close-pair bound (complete; bounded negative)
 
@@ -3529,11 +3532,11 @@ about that structure until its interval artifact is read.
 - **Artifact:** `research/operators/B3-179-dyadic-simple-gap-aggregate.md`;
   literature provenance in `literature/operator-refresh-2026-11-29.md`.
 - **Disposition / dependency:** Closes the aggregate gap route without a
-  useful rate. Finish queued B3-178 once its Actions run is terminal, then
-  pivot to PWPB-03.83's source-normalized transition/pole Schur estimate,
-  retaining its explicit mixed-term obligation.
+  useful rate. B3-178's corrected Actions run is complete. The operator
+  investigation then pivoted to PWPB-03.83's source-normalized
+  transition/pole Schur estimate.
 
-## PWPB-03.83 / B3-180 — Gram correction for the transition/pole Schur block (active)
+## PWPB-03.83 / B3-180 — Gram correction for the transition/pole Schur block (complete; source hypothesis isolated)
 
 - **Question:** Do ACG's separate low-sector, transition/pole-sector, and
   mixed estimates control the least Hilbert-space Rayleigh quotient if the
@@ -3556,19 +3559,113 @@ about that structure until its interval artifact is read.
   transport, but Eq. (67) gives coefficient-representer generators whose
   Mellin inner products acquire a factor `|M(e_n)|^2`; original
   orthogonality does not automatically persist.
-- **Remaining experiment/design:** Identify whether the source's
-  `V_low` and `V'` are orthogonal, the basis in which (73) is stated, and
-  whether its quoted Gram lower bound controls the concatenated synthesis
-  map rather than only conditioning-vector independence. If not, derive
-  `g_lambda` from the actual low and transition/pole generators and test
-  whether the error is `o(g_lambda)`.
-- **Acceptance / falsification:** Either show the source estimates are
-  already in an orthogonalized basis with correct transformed blocks, prove
-  an adequate `g_lambda` bound, or document a precise missing hypothesis in
-  the conditional argument. The generic counterexample is not a Weil-form
-  counterexample and does not by itself invalidate ACG.
+- **Exact falsification check:** With frame vectors `(1,0)` and `(3/5,4/5)`,
+  the Gram is `[[1,3/5],[3/5,1]]`, the form matrix in the frame is
+  `[[0,1],[1,0]]`, and the physical matrix is
+  `[[0,5/4],[5/4,-15/8]]` with least eigenvalue `-5/2`. The angle-free bound
+  `-1` fails exactly; the Gram-corrected bound is attained.
+- **Follow-up experiment/design:** The bounded text audit found no explicit
+  orthogonalization or concatenated Gram estimate at (73); actual source
+  vectors may nevertheless satisfy one. B3-182 now owns deriving their
+  transported low/transition/pole Gram and checking whether the quoted Gram
+  lower bound controls the whole synthesis map.
+- **Acceptance / falsification:** Completed the bounded source-text audit.
+  In ACG §8.6 the authors explicitly name an orthogonal decomposition for
+  the Schur complement `V ⊕ W`; for the internal low/transition-pole split
+  in §8.6 after (73), they specify an orthonormal basis of `V_low` but do
+  not state orthogonality to `V'` or a concatenated Gram lower bound before
+  applying Weyl's inequality. Thus the precise missing alternative is an
+  orthogonalized block estimate or a bound `g_lambda` with the errors
+  `o(g_lambda)`. This identifies an unstated metric obligation in the
+  written conditional reduction, not a counterexample or established error
+  in the actual Weil form; the authors may intend further orthogonalization.
 - **Verification:** Recheck the 2x2 generalized eigenvalues exactly;
   independently trace every normalization and Gram term back to ACG (67),
   (73), and Proposition 2.3/8.18. No positivity claim without an actual
   arithmetic block enclosure.
+- **Disposition:** The source-level acceptance criterion is met by isolating
+  the missing metric hypothesis. Actual cross-Gram values and a corrected
+  full reduction remain open and belong in any future reproduction of the
+  ACG positivity argument. Do not spend on a full Schur computation until
+  those values or an orthogonalization are supplied.
 - **Artifact:** `research/operators/B3-180-schur-block-gram-correction.md`.
+
+## PWPB-03.84 / B3-181 — Countable-channel Cartwright rank obstruction (complete; analytic scope)
+
+- **Question:** Does countably infinite channel dimension evade B3-64 if each
+  fixed matrix entry remains bounded on the real line and of finite
+  exponential type, while residue rank is required to equal zero
+  multiplicity?
+- **Hypotheses:** RH for a real spectral correspondence; a Hermitian PSD
+  countable matrix symbol `B(t)`; each entry entire, real-axis bounded, and
+  finite exponential type; `rank B(gamma)=1` at each simple positive zero.
+- **Expected information gain:** Determine whether merely taking infinitely
+  many channels escapes the fixed finite-channel Cartwright obstruction,
+  and isolate which analytic hypothesis a viable construction must violate.
+- **Design:** Apply Cartwright–Levinson to each fixed `2 x 2` coordinate
+  minor separately. No uniform type bound across all channel indices is
+  needed. Attempt falsification by constructing a PSD zero-defined symbol
+  that has the desired variable rank but necessarily leaves the Cartwright
+  class. Search prior art and do not claim novelty for a coordinatewise
+  corollary.
+- **Dependencies:** B3-64, Cartwright–Levinson, Conrey's simple critical-line
+  zero density; B3-61/B3-62 for the distinction between scalar weights and
+  matrix residue rank.
+- **Acceptance:** Prove every fixed `2 x 2` minor vanishes identically from
+  the `Omega(T log T)` simple-zero set, conclude algebraic rank at most one
+  everywhere, and document the growth-class countermodel and scope.
+- **Result:** Complete. The proof applies Cartwright–Levinson independently
+  to every minor, with no global uniformity in channel index. The canonical
+  product over simple ordinates gives a zero-defined PSD countermodel outside
+  finite exponential type; it establishes sharpness of the stated growth
+  boundary, not an arithmetic construction.
+- **Artifact:** `research/operators/B3-181-countable-cartwright-rank-obstruction.md`.
+- **Disposition:** Countably many coordinate channels with Cartwright entries
+  do not evade the fixed-rank obstruction. Any viable infinite-channel
+  arithmetic construction must use non-Cartwright growth, nonstationary or
+  window-dependent channels, or a different multiplicity notion. No
+  novelty, RH proof, operator construction, or multiple-zero existence
+  claim.
+- **Later follow-up:** After active B3-182 resolves the transported ACG
+  conditioning question, derive the actual growth class of a prime-power
+  convolution channel kernel and test it against this obstruction before
+  investing in a new operator construction. The existing Suzuki local-Weil
+  paper is already audited at source level in PWPB-03.4/B3-13/B3-159; do not
+  duplicate it.
+
+## PWPB-03.85 / B3-182 — ACG transported conditioning Gram (active)
+
+- **Question:** For the actual ACG conditioning vectors
+  `e_m^lambda * e_n^*` and `f_m^lambda * f_n^*`, can one control the Gram of
+  the concatenated low/transition-pole frame after transport, rather than
+  only the Gram of the untransported pair modes or the low block alone?
+- **Hypotheses/prerequisites:** ACG arXiv:2611.13129v1 (61), (67), (73),
+  §§5.3 and 8.6; B3-180's exact Gram-corrected Schur bound; B3-182's
+  one-index weighted-Plancherel identity. Keep the source's conditional
+  positivity and H2'/R1/R2 assumptions explicit.
+- **Expected information gain:** Determine whether the missing
+  `g_lambda` factor is bounded below or whether the transition/pole Schur
+  estimates need an additional hypothesis; identify whether the ACG source
+  already includes this control in its conditioning estimates.
+- **Design:** First derive all cross-Gram blocks indexed by `(m,n,e/f)` in
+  Mellin coordinates. Separate same-`n` weighted blocks from cross-`n` and
+  e/f blocks. Search for exact orthogonality, a commutator/oscillation bound,
+  or a lower frame bound for the total synthesis map. Only then decide
+  whether an Actions-based interval experiment can resolve the finite-scale
+  question. No local high-cost computation before an analytic norm estimate.
+- **Dependencies:** B3-71, B3-180, B3-181, ACG primary source, the exact
+  generator definitions in Proposition 8.18 and (67).
+- **Acceptance:** Either prove an orthogonalization with recomputed form
+  blocks, establish `g_lambda>0` with the ACG errors `o(g_lambda)`, or give
+  an actual source-generator counterexample/vanishing-angle sequence. A
+  generic 2D model or the one-index identity alone does not satisfy
+  acceptance.
+- **Verification:** Independently check each Mellin normalization and
+  cross-index product, and distinguish subspace conditioning from the
+  concatenated low/transition/pole Gram. Any numerical matrix must have
+  outward-rounded entries, precision/error bounds, raw runner artifacts and
+  pinned Nix environment.
+- **Artifact:** `research/operators/B3-182-transported-conditioning-gram.md`.
+- **Status:** Active; exact same-index and full cross-index/e-f Gram entries
+  are derived, along with a sufficient same-index angle criterion. Cross-
+  block norm estimates, pole blocks and actual source coercivity remain open.
