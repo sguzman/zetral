@@ -35,3 +35,8 @@ See [INDEX.md](INDEX.md) for the screened 95-campaign snapshot and editorial pri
 ## P16 integrity audit
 
 The arithmetic-certificate campaign has a separate evidence/limitations review at [16-arithmetic-certification/AUDIT.md](16-arithmetic-certification/AUDIT.md). It distinguishes the corrected h=1.95 frozen comparison, the h=2.51 compressed 52x52 candidate, and Campaign 76's four direct original-form entry enclosures. No full 52x52 original-form evaluation is claimed; publication drafting is deferred pending the stated core-continuity and independent full-matrix gates.
+
+
+## P06 Sobolev trace and endpoint spectrum audit
+
+The STS and SES source packages were reviewed in [06-sobolev-parity-trace/AUDIT.md](06-sobolev-parity-trace/AUDIT.md). Keep the trace inverse and endpoint-spectrum results as two connected manuscript candidates. Both concern the generalized H0^1 metric; neither transfers the indexed asymptotics to ordinary L2. The SES03 lower-rate dependency on NIR01's Fourier multiplier convention remains an acceptance gate.
