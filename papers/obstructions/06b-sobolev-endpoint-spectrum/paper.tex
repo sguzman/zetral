@@ -65,8 +65,8 @@ $L^2$ eigenvalues of the closed Weil form.
 The Riesz vector $k_z$ for Fourier evaluation satisfies
 \[
  (1+|z|^2)|\F f(z)|^2
- \leq \left(\int_{-a}^a e^{-2dx}\,dx\right)\norm f_S^2
- \leq 2ae^a(1+u^2)^{-1}\norm f_S^2 .
+ \leq \left(\int_{-a}^a e^{-2dx}\,dx\right)\norm{f}_S^2
+ \leq 2ae^a(1+u^2)^{-1}\norm{f}_S^2 .
 \]
 Thus
 \[
@@ -92,7 +92,7 @@ is made.
 \section{The half-line endpoint profiles}
 Let $\Hp=H_0^1(0,\infty)$ with norm
 \[
- \norm g_+^2=\int_0^\infty(|g|^2+|g'|^2)\,ds .
+ \norm{g}_+^2=\int_0^\infty(|g|^2+|g'|^2)\,ds .
 \]
 For $\alpha=d+iu$, $0<d\leq1/2$, the Riesz representer of the
 half-line evaluation density $e^{-\alpha s}$ is
@@ -219,7 +219,7 @@ convergence applies even if deviations accumulate at $B$.
 For $d=B$, the exact physical left/right Riesz vectors differ
 from the truncated endpoint profiles by the tails in
 \eqref{eq:tail}. The rank-one trace-norm inequality
-$\norm{v\otimes w}_1=\norm v\norm w$ and the summable bound
+$\norm{v\otimes w}_1=\norm{v}\norm{w}$ and the summable bound
 $C_Bm_u/(1+u^2)$ show that the total replacement error is
 $O(e^{-Ba})$. The range of $J_a$ omits the midpoint-evaluation
 direction; the isometry $V_a$ inserts that one-dimensional even
@@ -269,7 +269,18 @@ For an infinite maximal set this requires injectivity of a
 synthesis map.
 
 Let $\mathcal U_B$ contain both signs of every maximal conjugate
-pair and define
+pair. There is no zero ordinate $u=0$: such a point would correspond
+to a real nontrivial zero $\rho=\frac12-B\in(0,1)$, whereas for
+$0<\sigma<1$ the alternating series
+$\eta(\sigma)=\sum_{n\geq1}(-1)^{n-1}n^{-\sigma}$ is strictly
+positive and $\zeta(\sigma)=\eta(\sigma)/(1-2^{1-\sigma})\ne0$.
+Thus $\mathcal U_B$ is a disjoint union of pairs $\{u,-u\}$ with
+$u\ne0$. Multiplicity $m_u$ is a weight on each distinct ordinate;
+it does not create additional independent sample coordinates.
+Each conjugate pair contributes one positive and one negative
+direction to the phase involution below.
+
+Define
 \[
  E:\ell^2(\mathcal U_B)\to\Hp,\qquad
  Ec=\sum_{u\in\mathcal U_B}\sqrt{m_u}\,c_u k_{B+iu}.
@@ -355,7 +366,7 @@ satisfies the log-energy bound
  \mathcal L(f)=\frac1{2\pi}\int_{\mathbb R}
  (1+\log(2+|t|))|\F f(t)|^2\,dt.
 \]
-Since $\mathcal L(f)\leq C\norm f_S^2$, the minmax principle
+Since $\mathcal L(f)\leq C\norm{f}_S^2$, the minmax principle
 gives $n_j(a)\leq C(a+1)^6e^{2ba}$. Letting $b\downarrow b_j$
 proves the upper exponent. If $b_j=0$, there are fewer than $j$
 nonreal pairs and the $j$th negative depth is identically zero.

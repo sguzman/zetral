@@ -32,3 +32,7 @@ Date: 2026-11-29. This manuscript consolidates Campaign XXIII (SES01–04) and t
 - Related semilocal trace work (Andrews–Connes–La Gatta, arXiv:2611.13129v1) is distinct in construction; novelty is not established.
 
 Disposition: strong candidate mathematical manuscript pending full independent proof review and detailed prior-art comparison. No external submission.
+
+
+## Additional index convention check — 2026-11-29
+The maximal upper-line ordinates are indexed as signed real ordinates u with the symmetry u↦-u. A possible fixed point u=0 would correspond to a real nontrivial zeta zero rho=1/2-B in (0,1), which is excluded because eta(sigma)>0 for real 0<sigma<1 by pairing consecutive terms of its alternating Dirichlet series and zeta(sigma)=eta(sigma)/(1-2^(1-sigma)). This justifies the two-element blocks of J_theta. Multiplicity m_u is a scalar weight on each distinct ordinate, not an independent fiber dimension; therefore each distinct nonreal conjugate pair contributes one positive and one negative direction, not m_u of each. The manuscript now states this before the phase-involution argument. Sobolev norm notation was also corrected to put the subscript on the norm, not the function variable.
