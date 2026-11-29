@@ -3105,3 +3105,13 @@ cannot control this construction; this is not evidence of a close pair among
 zeta zeros and gives no lower bound on the actual projection error. The
 estimate remains zero-dependent and does not close B3-168. Details and
 assumptions are in `research/operators/B3-168-dyadic-projection-tail.md`.
+
+Literature refresh for the separation question: Lamzouri's 2026-11-10
+preprint proves unconditionally that a positive proportion of consecutive
+zero ordinates counted with multiplicity have gap at most
+`2 pi*0.7892/log(gamma)` (arXiv:2611.14486v1, Theorem 1.1). This is an
+upper-gap result, and the multiset may include zero gaps from multiplicity;
+it supplies no lower separation for the distinct interpolation nodes and no
+control of their Lagrange products. The source and scope are logged in the
+B3-168 note. The conditional bound therefore remains unquantified from
+zero-independent arithmetic data.

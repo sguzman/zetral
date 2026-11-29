@@ -216,6 +216,19 @@ cluster or that their projection error is large. No lower bound for `E_N`
 or counterexample to a zero-free bound for the concrete zeta sampling
 spaces follows.
 
+## Literature check: small-gap results do not supply the needed separation
+
+The 2026-11-10 preprint by Lamzouri, arXiv:2611.14486v1, proves
+unconditionally that a positive proportion of consecutive ordinates counted
+with multiplicity have gap at most `2 pi*0.7892/log(gamma)`; see Theorem 1.1
+and the paper's definitions. This is a new explicit upper bound on a positive
+proportion of gaps, not a lower bound on the minimum gap. Since the sequence
+is counted with multiplicity, some zero gaps can also represent multiple
+zeros at the same ordinate. It therefore gives no positive lower bound for
+the phase-separation product in the Lagrange estimate, nor does it show that
+the actual distinct ordinates produce a large projection error. Source:
+[arXiv:2611.14486v1](https://arxiv.org/abs/2611.14486v1).
+
 ## Disposition
 
 The high-frequency tail is reduced to O(log(T)/T), with an explicit leading

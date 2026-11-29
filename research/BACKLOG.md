@@ -3069,4 +3069,8 @@ about that structure until its interval artifact is read.
   rigorous conditional estimate, not a zero-independent rate. A two-node
   coalescence example falsifies dimension-only conditioning for this
   interpolation construction but is not a counterexample about zeta zeros.
+  The recent Lamzouri preprint (arXiv:2611.14486v1, Theorem 1.1) gives an
+  unconditional positive-proportion upper bound on gaps counted with
+  multiplicity, not a lower separation bound for distinct phases, so it does
+  not improve this coefficient estimate.
   Full derivation and scope: `research/operators/B3-168-dyadic-projection-tail.md`.
