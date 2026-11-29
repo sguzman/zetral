@@ -1,0 +1,45 @@
+# Targeted Hilbert–Pólya literature refresh — 2026-11-29
+
+This is a targeted screen of recent search results, not a systematic review or
+independent proof audit. The search was prompted by the active question of
+whether any recent arithmetic operator construction changes Zetral's known
+spectral barriers.
+
+## Results with direct relevance
+
+### Setiawan, “The Primacohedron and the Hilbert–Pólya Program” (2026-11-06)
+
+[Preprints.org version 1](https://www.preprints.org/frontend/manuscript/8fd51787750cc501d791331f8c5f1645/download_pub), DOI
+10.20944/preprints202611.0738.v1. The abstract states a conditional
+implication from axioms that include existence of the associated self-adjoint
+zeta operator and exact spectral correspondence. It therefore does not supply
+the operator construction or correspondence missing from a Hilbert–Pólya
+proof. The source labels the paper not peer reviewed. Only the abstract and
+opening formulation were screened; no novelty or correctness audit is made.
+
+### Setiawan, “The Primacohedron Trace Formulation … A Guide to Reconstructing
+the Alpöge–Claude Proof in Lean” (version 2, posted 2026-11-25)
+
+[Preprints.org record](https://www.preprints.org/manuscript/202611.0738). The
+record describes a guide to reconstructing the existing Alpöge–Claude Lean
+proof and a proposed trace/sampling formulation. It is not presented as an
+independent Hilbert–Pólya operator construction. Only the record and abstract
+were checked; no source-proof audit was done.
+
+### Shimizu, “Proof of the Riemann Hypothesis,” Zenodo version 2.4
+
+[Zenodo record](https://zenodo.org/records/21108581), modified 2026-11-08.
+The record's own disclaimer says the manuscript is a working draft containing
+fatal proof errors and directs readers to a revised framework. Its abstract
+claims a self-adjoint Hilbert–Schmidt determinant model, but the self-disclosed
+proof status is sufficient to exclude it as verified progress. The version
+record and disclaimer were inspected; the manuscript itself was not audited.
+
+## Disposition
+
+No screened item supplies a verified new operator construction or a proved
+spectral correspondence that changes the active plan. The first is
+conditional on the central operator premise; the second is a reconstruction
+guide for an existing formal RH proof; the third self-reports fatal errors.
+Keep them as literature leads only. Do not cite any as an established RH
+proof or as a solution to the multiplicity/operator gap.

@@ -16,3 +16,4 @@ The convergence source is pinned to v1 and its screw-function antecedent to v4. 
 
 ## Campaign II verification
 - [V02 targeted novelty assessment](../research/verification/V02-novelty-assessment.md): exact operator comparisons, recovered Kim v3, direct Suzuki 2025 basis antecedent and new multiplicity-test lead. Novelty remains unresolved.
+- [Targeted operator literature refresh (2026-11-29)](operator-refresh-2026-11-29.md) — two recent Primacohedron preprints screened as conditional/reconstruction work, and a Zenodo RH claim whose own record discloses fatal proof errors.
