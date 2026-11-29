@@ -91,6 +91,7 @@ jobs:
               "ZetralPublication.sampling_norm_bound_transfer",
               "ZetralPublication.pick_pole_diagonal_negative",
               "ZetralPublication.finite_pick_margin",
+              "ZetralPublication.all_window_exponential_lower_bound",
           }
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           assert "sorryAx" not in report and "declaration uses 'sorry'" not in report
