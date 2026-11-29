@@ -1,0 +1,24 @@
+# Publication intake index and triage
+
+Pinned research snapshot: c304f72329654027a41faa273eb9b8fa0474941d. All 95 campaign records screened at plan/consolidated-result level; 235 editorial entries across seven inventories. This is a completed preliminary screening, not exhaustive proof-level enumeration of every constituent lemma. Campaign 95 is active at the snapshot. No claim of independent mathematical review, originality or publication acceptance.
+
+| Inventory | Entries |
+|---|---:|
+| [01–11](INTAKE-01-11.md) | 30 |
+| [12–23](INTAKE-12-23.md) | 36 |
+| [24–35](INTAKE-24-35.md) | 40 |
+| [36–43](INTAKE-36-43.md) | 26 |
+| [44–57](INTAKE-44-57.md) | 33 |
+| [58–76](INTAKE-58-76.md) | 28 |
+| [77–95](INTAKE-77-95.md) | 42 |
+| Total | 235 |
+
+## Next execution order
+1. Finish P04 pilot: fix overfull hbox, strengthen axiom allowlist, verify tracked PDF and inspect rendering; independently check primary normalization and literature.
+2. P01 small-window spectrum: reconstruct precise domain, remainder and comparison with Suzuki; draft if verified.
+3. P02 theta-pencil no-go: audit local-weight differential calculation, domain obstruction and explicit restricted-span escape; selective Lean abstract algebra.
+4. P03 fixed discrete countermodel: reconstruct lacunary density, quantile discretization, canonical product and projection bounds; decide standalone scope.
+5. P19 finite-moment obstruction and P05 derivative-sampling: self-contained candidates, assess classical overlap and formalize selected algebra.
+6. Remaining clusters in catalogue: proof-level constituent notes and prior art, disposition (retain/consolidate/retire), manuscript and selective formalization if warranted. P16 requires separate integrity gate and original-form distinction. P22 primarily context.
+
+These priorities are editorial decisions, not an expansion of scope. The full 22-cluster catalogue is provisional; final manuscript count may be smaller or larger after merging/splitting justified themes. No manuscript submission or merging to main. 

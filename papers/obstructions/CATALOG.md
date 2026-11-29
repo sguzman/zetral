@@ -26,3 +26,7 @@
 | P20 | 41–43 | Certified arithmetic moments and singularity-lift acceleration | computational/methodological | Reproduce enclosures and compare numerical prior art |
 | P21 | 78–82, 89–90 | Paired-packet endpoint cancellation, prime-only norm and phase-orbit criteria | mixed | Full-form sign unresolved; conditional bounds and classical mechanisms |
 | P22 | 77 | External RH proof-status and source audit | not standalone by default | Source audit only; no Zetral independent proof; separate external verification claims |
+
+## Detailed intake complete
+
+See [INDEX.md](INDEX.md) for the screened 95-campaign snapshot and editorial priorities. The preliminary cluster count is not a final paper count. Proof-level constituent review and originality assessment remain pending.
