@@ -78,10 +78,11 @@ analytic theorems and from any RH implication.
   conditional on RH and dense Hilbert–Schmidt compressions. This is a useful
   bridge between the simple spectrum of Suzuki's scalar operator and analytic
   multiplicity diagnostics, but not geometric multiplicity or a global
-  simplicity proof. The finite-element density, exact Gram/trace matrices,
-  code, and 97.632-height ball certificate are unverified. Next retrieve the
-  deposited v1 manifest/programs, audit the formulas, then reproduce the
-  certificate on free Nix-backed Actions. Do not use the unrelated arXiv
+  simplicity proof. The finite-element density and 97.632-height certificate
+  remain unverified. B3-147 hand-audits the matrix/sign formulas; exact code is
+  vendored and a hash-pinned Nix/Actions replay of the smallest row is pending.
+  On success, expand to all six rows and independently reconstruct the small
+  matrix case. Do not use the unrelated arXiv
   identifier embedded in the PDF as its bibliographic source. Details:
   `research/operators/B3-146-trace-power-multiplicity-defect.md`.
 

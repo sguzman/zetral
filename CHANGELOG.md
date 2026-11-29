@@ -59,6 +59,15 @@ HP operator or proof of global simplicity. The PDF's apparent arXiv number
 resolves to an unrelated paper. Details:
 `research/operators/B3-146-trace-power-multiplicity-defect.md`.
 
+For B3-147, hand-matched the proposal's finite Gram and primitive matrices to
+the published formulas, including the even-trace sign, removable singularity
+regularization and prime-power support cutoff. Vendored the exact submitted
+enclosure script with its hash, pinned the Python wheel hashes, extended the
+Nix shell with Python 3.12, and added a read-only Actions workflow for the
+smallest certificate row. The runner result is pending; no numerical result
+is claimed yet. Details:
+`research/operators/B3-147-wb0009-arithmetic-matrix-audit.md`.
+
 ## 2026-11-28 — PWPB-03.54 scale-explicit isolated tail
 
 Derived a finite-rank Taylor bound for prolate singular values beyond the

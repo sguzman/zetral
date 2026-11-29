@@ -3233,9 +3233,30 @@ finite-height multiplicity excess using arithmetic matrices, while the scalar
 operator itself still has one-dimensional eigenspaces. This does not prove
 global simplicity or resolve multiplicity as geometric dimension.
 
-The new note's finite-element density proof, matrix-entry formulas, code and
-claimed strict ball-arithmetic certificate through height 97.632 remain
-unaudited and unreplayed. Next fetch its exact deposited manifest and
-computation artifacts, independently reconstruct a small matrix case, then
-use a free Nix-backed Actions runner for the reported interval test. Full
-derivation and limits: `research/operators/B3-146-trace-power-multiplicity-defect.md`.
+The new note's finite-element density proof and claimed strict ball-arithmetic
+certificate through height 97.632 remain unaudited and unreplayed. Its exact
+deposited manifest and selected artifact hashes have been verified; the
+enclosure source is vendored. B3-147 hand-checks the Gram and primitive matrix
+formulas and sets up a Nix-backed Actions replay, beginning with the smallest
+row. Full derivation and limits:
+`research/operators/B3-146-trace-power-multiplicity-defect.md`.
+
+## XCVII PWPB-03.4 follow-up — Arithmetic matrix audit (B3-147)
+
+The paper's basis autocorrelation gives the four-term Gram formula, while
+the mean-zero primitive gives `H=iB` and therefore the factor `(-1)^k` in the
+even trace. The vendored enclosure program's piecewise cubic/cumulative
+quartic formulas, translated beta function, regularized zero-end integrand,
+and finite prime-power cutoff were matched algebraically to the paper's
+definitions. This is a hand derivation, not independent execution or a formal
+proof. Exact source and dependency hashes are recorded in
+`research/operators/B3-147-wb0009-arithmetic-matrix-audit.md` and
+`research/workbench/WB-0009/v1/`.
+
+A read-only, hash-pinned workflow replays `(N,k,T)=(1,9,14.134)` on a free
+GitHub Actions runner under the locked Nix flake and preserves full output as
+an artifact, including failure logs. The numerical enclosure and strict
+inequality are not yet verified by Zetral. Next inspect the runner result;
+only if it passes, expand to all six rows and add an independent small-matrix
+implementation. This does not prove zero simplicity globally or resolve the
+Hilbert–Pólya multiplicity correspondence.

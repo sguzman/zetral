@@ -2519,11 +2519,30 @@ certificate on a free Actions runner under Nix. Details:
 Audit the newly surfaced trace-power multiplicity-defect proposal. The
 abstract Schatten/Hadamard identity is rederived in B3-146, but the arithmetic
 matrix construction and recent reported finite certificate remain
-unverified. Retrieve exact source and code artifacts; falsify matrix-coordinate
-and rounding claims; delegate heavy arithmetic to free GitHub Actions under
-Nix. Do not treat the AI-authored, unreviewed manuscript as accepted. If
-validated, the result would be a finite arithmetic test for simplicity and a
-multiplicity-sensitive trace diagnostic, not a multiple-eigenspace
-Hilbert–Pólya operator or a proof of global simplicity. B3-145 records the
-separate theta-chain Gram family. See `research/CAMPAIGN-97.md` and
+unverified. Exact source artifacts are hash-checked and vendored. B3-147
+hand-audits the basis Gram, primitive matrix and trace sign, and configures a
+read-only, hash-pinned Nix/Actions replay of the smallest certificate row.
+Inspect its artifact before expanding to all six rows and constructing an
+independent small-matrix implementation. Do not treat the AI-authored,
+unreviewed manuscript as accepted. If validated, the result would be a finite
+arithmetic test for simplicity and a multiplicity-sensitive trace diagnostic,
+not a multiple-eigenspace Hilbert–Pólya operator or a proof of global
+simplicity. B3-145 records the separate theta-chain Gram family. See
+`research/CAMPAIGN-97.md` and
 `research/operators/B3-146-trace-power-multiplicity-defect.md`.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.147 (2026-11-28)
+
+B3-147 matches the WB-0009 matrix formulas against the published definitions:
+`G_ij=g(j-i)-g(j)-g(i)+g(0)`, `H=iB`, and the finite-basis compression
+`iG^{-1}B`, giving `tr(C_N^(2k))=(-1)^k tr((G^{-1}B)^(2k))`. Also checked
+the submitted piecewise correlation/primitive formulas, removable-zero
+regularization and prime-power support cutoff algebraically. No numerical
+computation or independent implementation has yet been run. Vendored the
+exact source script at SHA-256
+`5496d3d60be685df15fcb55b3b5f2e836f8903ea09164bca21fd3eb8f3346591` and
+added hash-pinned Python requirements plus a read-only Actions workflow under
+the locked Nix Python 3.12 shell. The initial workflow is configured to run
+only the smallest row. Next verify the runner artifact; on success extend to
+the other five rows, and independently reconstruct the N=1 matrices. No
+RH/simplicity proof or Hilbert–Pólya geometric multiplicity match.

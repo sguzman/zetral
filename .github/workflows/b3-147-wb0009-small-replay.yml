@@ -1,0 +1,81 @@
+name: B3-147 WB-0009 small trace-defect replay
+on:
+  push:
+    branches: [c21-analytic]
+    paths:
+      - .github/workflows/b3-147-wb0009-small-replay.yml
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Certificate rows to replay
+        type: choice
+        options: [small, full]
+        default: small
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: b3-147-wb0009-small-replay
+  cancel-in-progress: false
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: wb0009-pip-${{ runner.os }}-${{ hashFiles('research/workbench/WB-0009/v1/requirements.txt') }}
+      - name: Prepare result directory
+        run: mkdir -p research/workbench/WB-0009/v1/runner-output
+      - name: Install pinned Python dependencies in the Nix environment
+        run: |
+          set -euo pipefail
+          nix develop --command python3 --version | tee research/workbench/WB-0009/v1/runner-output/environment.txt
+          nix develop --command python3 -m pip install --disable-pip-version-check \
+            --require-hashes --target "$RUNNER_TEMP/wb0009-python" \
+            -r research/workbench/WB-0009/v1/requirements.txt
+      - name: Replay N=1 certificate using pinned source artifact
+        env:
+          PYTHONPATH: ${{ runner.temp }}/wb0009-python
+          AUDIT_SCOPE: ${{ inputs.scope || 'small' }}
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' \
+            5496d3d60be685df15fcb55b3b5f2e836f8903ea09164bca21fd3eb8f3346591 \
+            research/workbench/WB-0009/v1/enclose_trace_defect.py \
+            | sha256sum --check --status
+          run_row() {
+            local N="$1" k="$2" T="$3" name="N${1}-k${2}"
+            nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+              research/workbench/WB-0009/v1/enclose_trace_defect.py "$N" "$k" "$T" 150 \
+              | tee "research/workbench/WB-0009/v1/runner-output/${name}.txt"
+            grep -Fqx 'strict test D < 2/T^2k certified: True' \
+              "research/workbench/WB-0009/v1/runner-output/${name}.txt"
+          }
+          if [[ "$AUDIT_SCOPE" == full ]]; then
+            run_row 1 9 14.134
+            run_row 2 3 20.704
+            run_row 3 3 26.782
+            run_row 4 2 39.913
+            run_row 5 2 62.413
+            run_row 6 3 97.632
+          else
+            run_row 1 9 14.134
+          fi
+          {
+            printf 'source_sha256=%s\n' 5496d3d60be685df15fcb55b3b5f2e836f8903ea09164bca21fd3eb8f3346591
+            printf 'scope=%s\n' "$AUDIT_SCOPE"
+            grep -hE '^(N |S_k |trace |D_\{N,k\}|2/T\^2k|strict test)' \
+              research/workbench/WB-0009/v1/runner-output/N*-k*.txt
+          } > research/workbench/WB-0009/v1/runner-output/summary.txt
+      - name: Preserve detailed runner output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b3-147-wb0009-runner-${{ github.run_id }}
+          path: research/workbench/WB-0009/v1/runner-output/
+          if-no-files-found: warn
