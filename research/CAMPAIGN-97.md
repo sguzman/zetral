@@ -3338,3 +3338,27 @@ formula for every `S_k`. Complete source arithmetic, moment problem,
 operator-domain and prior-art audits remain. No novelty or accepted new HP
 construction is claimed. Full derivation and falsification list:
 `research/operators/B3-151-arithmetic-excess-moment-lift.md`.
+
+## XCVII PWPB-03.4 follow-up — Equivalence and zero-free Taylor input (B3-152–153)
+
+B3-152 shows that `H_Suz direct_sum H_exc` from B3-151 and the B3-58
+integer-weighted Weyl-measure lift have identical signed eigenvalues with
+identical finite-dimensional eigenspaces. Mapping orthonormal eigenbases
+gives a unitary intertwiner with matching domains. Thus the moment route does
+not give a new operator architecture; only its alternate arithmetic input
+could be distinct. This is conditional on the same imported RH/spectral
+theorems, not an RH proof.
+
+B3-153 derives a zero-free formula for `S_k`: convert the Xi coefficient to
+`(-1)^(k+1) (log xi)^(2k)(1/2)/(2k-1)!`, write
+`zeta=eta/(1-2^(1-s))`, and evaluate eta derivatives by their alternating
+Dirichlet series. B3-153 also derives a rigorously bounded Euler transform:
+the derivative remainder through order `j` is at most
+`2^-Q sum_(r=0)^j binom(j,r)|(1/Gamma)^(j-r)(1/2)|(2^(r+1)+1)r!`.
+Direct partial sums are too slow, but this gives a rigorous exponentially
+small tail for the transformed series. No implementation or numerical
+cross-check has been produced. Next implement the Euler sum in Arb and
+compare `S_1..S_5` to the vendored `zeta()` path on Actions. This is
+integer-series verification, not a prime-only formula or novelty claim. Full notes:
+`research/operators/B3-152-excess-lift-unitary-equivalence.md` and
+`research/operators/B3-153-eta-series-for-xi-moments.md`.

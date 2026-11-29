@@ -2577,13 +2577,16 @@ replayed interval rows, a separate nonrigorous cross-check, an exact positive
 spectral-shift measure for normalized defects, and a conditional excess-fiber
 operator blueprint. The N=1, k=1..5 Actions run remains pending; it tests
 whether raw arithmetic defects have additional moment structure. B3-151
-reconstructs excess multiplicities from the limiting moments and combines
-them with Suzuki's simple scalar realization. This may simply be an alternate
-presentation of B3-58's direct measure lift; source arithmetic and prior-art
-checks are open, and the Xi Taylor input has not been reduced to a prime-only
-formula. Next audit those gaps and test whether the resulting operator
-contributes anything beyond B3-58. Audit against B3-58–64 before proposing
-another scalar-channel lift. No claim that this proves RH.
+reconstructs excess multiplicities from limiting moments and combines them
+with Suzuki's simple scalar realization. B3-152 proves this has the same
+pure-point spectrum, eigenspace dimensions and compact-resolvent domain class
+as B3-58's direct measure lift, so it is not a new operator architecture.
+B3-153 gives a zero-free alternating eta-series formula for the Taylor
+moments `S_k`; a fast certified implementation and a prime-only formula
+remain open. The next bounded investigation is rigorous eta-series
+enclosures for `S_1..S_5` on Actions, compared with the existing Arb zeta-series
+path. Then assess whether the arithmetic moment recipe contributes beyond
+B3-58. No RH proof or novelty claim.
 
 ## Latest continuation checkpoint — XCVII / PWPB-03.151 (2026-11-29)
 
@@ -2611,3 +2614,25 @@ definition, complete matrix/source audit, Xi-to-prime formula and prior art
 are not closed. It is a conditional blueprint, not an accepted new
 Hilbert–Pólya construction or an RH proof. Details:
 `research/operators/B3-151-arithmetic-excess-moment-lift.md`.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.153 (2026-11-29)
+
+B3-152 proves the B3-151 direct-sum candidate is unitarily equivalent to
+B3-58's lift from Suzuki's integer-weighted Weyl measure: both have the same
+signed pure-point spectrum and multiplicity at each ordinate; matching
+eigenbases gives a unitary intertwiner with domain equality. Thus no new
+operator architecture has been found. B3-151 remains potentially useful as
+an alternate arithmetic moment recipe.
+
+B3-153 expresses `S_k=-2k[z^(2k)]log Xi(z)` through derivatives of
+`log xi(s)` at `s=1/2`, then uses `zeta(s)=eta(s)/(1-2^(1-s))`. Each required
+eta derivative is a convergent alternating Dirichlet series over integers,
+so the input avoids zero ordinates and a black-box zeta derivative. B3-153
+also derives an Euler transform with explicit tail radius
+`2^-Q sum_(r<=j) binom(j,r)|g^(j-r)(1/2)|(2^(r+1)+1)r!`, `g=1/Gamma`.
+This gives rigorous exponential convergence in principle, but no Arb
+implementation or numerical cross-check yet. The formula is not prime-only
+and carries no novelty claim. Next implement and compare `S_1..S_5` with the
+current Arb path on Actions. Details:
+`research/operators/B3-152-excess-lift-unitary-equivalence.md` and
+`research/operators/B3-153-eta-series-for-xi-moments.md`.

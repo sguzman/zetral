@@ -19,12 +19,11 @@ where `S_k` is the `2k`th paired Taylor moment of `log Xi` and `C_N` is the
 finite Weil-compression matrix. Each finite-stage term is specified without
 zero ordinates: `S_k` is obtained from the Taylor series of the completed
 zeta function, and `C_N` from finite Gram/primitive formulas with finitely
-many prime powers. The current Arb replay evaluates `S_k` through the
-analytic zeta function, not a standalone prime-only formula. Thus it is
-zero-input-free, but a stronger prime-side characterization of all `d_k`
-still needs explicit derivation. The exact arithmetic matrix identification
-also needs a complete independent audit. B3-148 proves the limit under RH
-and its sampling hypotheses.
+many prime powers. B3-153 now gives an exact zero-free alternating eta-series
+formula for `S_k`; its rigorously accelerated numerical implementation and
+any prime-only formula remain open. The exact arithmetic matrix
+identification also needs a complete independent audit. B3-148 proves the
+limit under RH and its sampling hypotheses.
 
 ## Conditional moment measure
 
@@ -62,11 +61,12 @@ RH-conditional spectral theorem gives each distinct signed ordinate with
 one-dimensional eigenspace, then
 `H_candidate=H_Suz direct_sum H_exc` has eigenspace dimension `m_gamma` at
 each signed ordinate. Both components are specified without zero ordinates;
-the correction measure currently uses Taylor data of `Xi` plus finite
-compression traces, and is not yet reduced to a prime-only formula. Equality
-to the zero spectrum is conditional on the RH moment identity and Suzuki's
-global Weyl/spectral theorem. This combines standard constructions and is
-not a proof of RH.
+the correction measure uses Taylor data of `Xi` plus finite compression
+traces, with a zero-free eta-series formula for the Taylor part now derived
+in B3-153. It is not yet reduced to a prime-only formula. Equality to the
+zero spectrum is conditional on the RH moment identity and Suzuki's global
+Weyl/spectral theorem. This combines standard constructions and is not a
+proof of RH.
 
 ## Falsification and open verification
 
@@ -89,8 +89,10 @@ not a proof of RH.
   its convergence or regularization. The finite matrix's prime-power support
   alone does not make the whole defect prime-only.
 - Independently derive all `C_N` arithmetic entries and verify that the
-  entire sequence `(d_k)` is specified without zero locations. Audit the
-  moment measure's uniqueness and the direct-sum operator domains.
+  entire sequence `(d_k)` is specified without zero locations. B3-153
+  supplies the eta representation for the Taylor part, but not a fast
+  certified summation. Audit the moment measure's uniqueness and the
+  direct-sum operator domains.
 
 ## Disposition
 

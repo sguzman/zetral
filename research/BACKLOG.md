@@ -2358,7 +2358,7 @@ positive moment sequence for exact compressions. The queued N=1 run can still
 test extra structure of the unnormalized arithmetic defects. No conclusion
 about that structure until its interval artifact is read.
 
-## PWPB-03.150 — Limit of normalized compression-defect measures (active)
+## PWPB-03.150 — Limit of normalized compression-defect measures (closed)
 
 - **Precise question:** Does the normalized finite trace defect define a
   positive measure, and does that measure converge to one that encodes zero
@@ -2377,13 +2377,14 @@ about that structure until its interval artifact is read.
   nonnegative density, all moments, common support and weak convergence.
   Keep RH/source assumptions explicit; compare existing spectral-shift
   literature before any novelty statement.
-- **Current result:** B3-150 establishes the conditional theorem at the
-  stated level. B3-151 gives a conditional moment-based excess-fiber
-  blueprint to combine with Suzuki's simple scalar operator. It may duplicate
-  B3-58's direct spectral-measure lift; source arithmetic, Xi-to-prime
-  representation and prior-art audit remain open.
+- **Disposition:** B3-150 establishes the conditional positive-measure and
+  weak-convergence theorem. A literature refresh found the established
+  spectral-shift/trace-formula framework (see the survey linked in B3-150);
+  no novelty claim is made. B3-152 closes the separate new-architecture
+  question negatively. Continue only the moment-based arithmetic-input
+  audit under PWPB-03.153.
 
-## PWPB-03.151 — Moment reconstruction of excess multiplicity (active)
+## PWPB-03.151 — Moment reconstruction of excess multiplicity (candidate; architecture closed)
 
 - **Hypothesis/question:** Limits of finite arithmetic defects define a
   positive compactly supported moment measure whose atoms recover
@@ -2409,3 +2410,43 @@ about that structure until its interval artifact is read.
   and uniqueness of the measure, self-adjoint domain, exact multiplicity
   correspondence under stated hypotheses, and source/prior-art audit. Do not
   claim this proves RH.
+
+- **Disposition:** B3-152 proves this direct sum is unitarily equivalent to
+  B3-58's direct lift because the signed eigenvalues and multiplicities agree.
+  It is not a new spectral architecture. The possible contribution is only
+  the alternate moment-based arithmetic recipe; keep investigating that
+  input path, not the same direct sum.
+
+## PWPB-03.152 — Compare the excess-fiber lift with B3-58 (closed)
+
+- **Question:** Does B3-151 define a different operator architecture from
+  Suzuki's integer-weighted Weyl-measure lift?
+- **Evidence/design:** Match signed spectra and fiber dimensions, then use
+  pure-point spectral decomposition to build a unitary intertwiner and check
+  the domains.
+- **Disposition:** B3-152 proves unitary equivalence under shared RH and
+  source spectral hypotheses. This is a negative result about novelty of the
+  operator architecture, not about the alternate arithmetic definition.
+
+## PWPB-03.153 — Certified zero-free evaluation of Xi Taylor moments (active)
+
+- **Question/hypothesis:** Can the moments `S_1..S_5` be independently
+  enclosed from the alternating eta derivative series, avoiding the current
+  direct Arb zeta-series evaluation and any zero input?
+- **Prerequisites:** B3-153's coefficient identity and eta derivative
+  series; python-flint 0.9.0 and the pinned Nix/Actions environment.
+- **Expected information gain:** Independently validate the Taylor moments
+  used by the finite arithmetic defect and make the correction measure's
+  moment inputs explicitly zero-free.
+- **Experiment:** B3-153 derives an Euler transform whose order-j derivative
+  tail is bounded by `2^-Q sum_r binom(j,r)|g^(j-r)(1/2)|(2^(r+1)+1)r!`,
+  `g=1/Gamma`. Implement this bound in Arb. Compute derivatives through order 10,
+  propagate interval balls through the log-series division, then compare
+  `S_1..S_5` against the vendored Arb path. Preserve full artifacts and a
+  compact summary on a free Actions runner; do not run a large summation
+  locally.
+- **Falsification/acceptance:** Check eta derivative signs, local nonzero
+  branch, `(-1)^(k+1)/(2k-1)!` factor, rigorous remainder and interval
+  overlap. A floating-point match without an error bound is not acceptance.
+  This remains an integer-series method, not a prime-only formula or
+  novelty claim.
