@@ -12,3 +12,5 @@ P07 candidate manuscript created at papers/obstructions/07-clark-common-limit/pa
 P07 normalization correction: distinguish real-line Herglotz measure μ0=Σm_rδ_r from the standard disk Clark measure after Cayley, σ_-1=μ0/(1+r²), atom masses m_r/(1+r²). The disk Clark unitary becomes multiplication by r on L²(σ), unitarily equivalent to multiplication by r on L²(μ0) via f↦sqrt(1+r²)f. Paper and audit corrected; rank-one Clark coefficient checked against Bessonov (2012), formula 16.
 
 P08 fixed-width positivity proof reconstructed from B1-24 and campaigns 83,89–92; audit saved in 08-fixed-width-positivity/AUDIT.md. Next draft short fixed-width Landau/Baire criterion paper; multiplier and boundedness audits remain separate. No novelty or RH proof.
+
+P08 fixed-width positivity manuscript drafted; includes eventual positivity extension already present in B1-24's Landau argument, explicit Taylor radius and exact packet factor. Primary-source comparison remains preliminary; no new Lean proof. Build pending.

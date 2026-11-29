@@ -1,0 +1,139 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{A Fixed-Width Reflection-Packet Criterion for the Riemann Hypothesis}
+\author{Zetral research project}
+\date{November 29, 2026 --- working draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every fixed positive width, positivity of the Weil form on
+equal reflected packets of that width is equivalent to the
+Riemann hypothesis. The converse uses a generic smooth profile
+and Landau's singularity principle for nonnegative Laplace
+transforms. The profile selection is existential, and no
+rightmost zero assumption is required. This is a criterion,
+not a proof of the hypothesis.
+\end{abstract}
+\section{Statement and conventions}
+For a compactly supported smooth function $f$, write
+$H_f(z)=\int_{\mathbb R} f(x)e^{zx}\,dx$.
+Let $Z$ denote the distinct centered nontrivial zeros
+$z=\rho-1/2$ with multiplicities $m_z$. Use the unconditional
+zero-side Weil form
+\[
+ B(f,k)=\sum_{z\in Z}m_z H_f(z)
+ \overline{H_k(-\bar z)},\qquad Q(f)=B(f,f).
+\]
+The zero count and rapid vertical transform decay on the bounded
+real strip give absolute convergence. The zero symmetries make
+this form Hermitian. This is the normalization used in the
+two-interval formulation of Danesh \cite{Danesh}.
+\begin{theorem}
+Fix $L>0$. RH holds if and only if
+\[
+ Q\left(\frac{g(x)+g(H-x)}{\sqrt2}\right)\geq0
+\]
+for every real $g\in C_c^\infty(0,L)$ and every $H\geq0$.
+The converse still holds if the inequality is required only
+eventually in $H$ for each fixed profile.
+\end{theorem}
+Under RH, $-\bar z=z$ at every zero, so the form is a sum
+of nonnegative squared moduli. We prove the converse below.
+\section{One fixed profile}
+Choose $0<d<L/2$. The real Fr\'echet space of smooth functions
+supported in $[-d,d]$ is complete in its derivative seminorms.
+For each $z\in Z$, the continuous real-linear map
+$h\mapsto H_h(-z)$ has a proper closed kernel: a sequence
+of narrow real unit-mass bumps centered at zero has transform
+tending to one at that point. Each kernel is nowhere dense.
+By Baire's theorem, there is a single real $h$ outside their
+countable union. Thus $H_h(-z)\ne0$ for all $z\in Z$.
+No parity condition is imposed on $h$.
+
+Set $c=L/2$, $g(x)=\sqrt2 h(x-c)$, and
+$(\tau_t h)(x)=h(x-t)$, $(Rh)(x)=h(-x)$.
+The profile belongs to $C_c^\infty(0,L)$ and for $t\geq0$
+the packet at $H=L+t$ equals $\tau_c(h+\tau_t Rh)$.
+Translation invariance follows from
+$H_{\tau_t f}(z)=e^{tz}H_f(z)$ and cancellation of the two
+translation factors in $B$. For real $h$, reflection preserves
+$Q$, and
+\[
+ F(t)=B(\tau_t Rh,h)=
+ \sum_{z\in Z}m_z H_h(-z)^2 e^{tz}.
+\]
+Conjugation symmetry makes $F$ real. Expansion of the packet
+form gives $2(Q(h)+F(t))$. Consequently the assumed positivity
+implies $G(t)=Q(h)+F(t)\geq0$ for all sufficiently large $t$.
+\section{The convergence abscissa}
+Suppose RH fails and put $\alpha=\sup_{z\in Z}\Re z>0$,
+using the functional equation. Absolute summability of
+$m_z|H_h(-z)|^2$ gives $|F(t)|\leq C e^{\alpha t}$.
+For $\Re s>\alpha$ the Laplace transform of $G$ is
+\[
+ M(s)=\frac{Q(h)}s+
+ \sum_{z\in Z}\frac{m_z H_h(-z)^2}{s-z}.
+\]
+The sum converges normally on compact sets avoiding its
+discrete poles: outside a sufficiently large bounded region
+the denominators have modulus at least one, and the
+numerators are absolutely summable. Every centered zero is
+a genuine simple pole, with nonzero residue. No centered
+zero is real, since the alternating eta series is positive
+for real $0<\sigma<1$ and
+$\zeta(\sigma)=\eta(\sigma)/(1-2^{1-\sigma})$.
+
+Choose $T\geq0$ so that $G$ is nonnegative on $[T,\infty)$.
+Deleting the initial interval subtracts an entire function
+from $M$. The resulting nonnegative Laplace integral has
+abscissa $\sigma_c\leq\alpha$. It cannot converge in a
+half-plane containing any of the genuine poles, by the
+identity theorem for meromorphic functions. Hence
+$\sigma_c\geq\sup_{z\in Z}\Re z=\alpha$. This also excludes
+the possibility of convergence for every real parameter.
+\begin{lemma}
+A nonnegative locally integrable function on $[T,\infty)$,
+$T\geq0$, with finite Laplace abscissa $\sigma_c$ has a
+singularity at the real point $\sigma_c$.
+\end{lemma}
+\begin{proof}
+Suppose the transform extends holomorphically to a disk of
+radius $r>0$ about $\sigma_c$. Put $s_0=\sigma_c+r/4$.
+The Taylor expansion of the transform at $s_0-x$ in $x$
+has radius at least $r/2$ and coefficients
+\[
+ \frac1{n!}\int_T^\infty t^n G(t)e^{-s_0t}\,dt\geq0.
+\]
+Differentiation under the integral is justified by convergence
+at a real parameter strictly between $\sigma_c$ and $s_0$.
+For $r/4<x<r/2$, monotone convergence sums the exponential
+series inside the integral, proving convergence at
+$s_0-x<\sigma_c$, a contradiction.
+\end{proof}
+The lemma forces a singularity at $\alpha$. But $M$ is
+holomorphic there: $\alpha>0$, no centered zero is real,
+and the pole set is discrete. Subtracting the entire
+initial-interval correction changes nothing. This contradiction
+proves the theorem, without assuming that $\alpha$ is attained.
+\section{Scope and prior art}
+The proof is an application of the classical Weil criterion,
+Baire category and Landau's Laplace singularity principle.
+Danesh \cite{Danesh} uses a related pole-transform argument
+with a normalized bound on arbitrary separated pairs.
+The hypothesis here instead uses positivity on equal reflected
+profiles. The unrestricted-width version includes all real
+even compact smooth tests by translation, whereas the fixed
+width does not give that reduction directly.
+The generic profile is not a constructive zero-independent
+test algorithm. No priority claim, quantitative profile
+selection, independent review or proof of RH is made.
+\begin{thebibliography}{9}
+\bibitem{Danesh} Danesh, \emph{A quantitative two-interval
+criterion for the Riemann hypothesis}, arXiv:2611.10726 (2026),
+equations (1)--(5). Source comparison remains preliminary.
+\end{thebibliography}
+\end{document}
