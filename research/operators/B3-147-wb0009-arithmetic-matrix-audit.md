@@ -1,7 +1,8 @@
 # B3-147 — Arithmetic matrix and first certificate replay
 
-Date: 2026-11-28. Status: equation-to-code audit complete; Actions replay
-configured, pending runner result.
+Date: 2026-11-28/29. Status: hand equation-to-code audit complete; the
+smallest row was reproduced on GitHub Actions, and the full six-row replay is
+running.
 
 ## Question
 
@@ -64,7 +65,25 @@ metadata for [python-flint 0.9.0](https://pypi.org/project/python-flint/0.9.0/),
 The bounded hand audit is accepted only as an algebraic consistency check.
 The certificate is not accepted until the Actions job succeeds, the full
 reported enclosure overlaps the pinned author output, and a second route
-independently checks the N=1 entries. If the small row reproduces, expand the
-runner to all six rows; if not, isolate the first divergent functional or
-matrix entry before any larger computation. No RH proof, global simplicity
-result, human review, or Hilbert–Pólya multiplicity correspondence follows.
+independently checks the N=1 entries. Run `46211019126` succeeded using the
+vendored script and pinned Python dependencies. It certified
+
+`D_(1,9) = [3.9465301437298266590e-21 +/- 1.84e-41]`
+
+below
+
+`2/(14.134)^18 = [3.9469209657407017402e-21 +/- 3.67e-41]`.
+
+The reported `D` enclosure agrees with the displayed row in the note's Table
+1; the interval comparison itself is certified by Arb. This is a replay of
+the deposited code, not an independent implementation. Under the note's RH
+premise, its theorem interprets this finite inequality as simplicity through
+height 14.134. Raw runner output and environment record are preserved at
+`research/workbench/WB-0009/v1/reproductions/run-46211019126/`; artifact run
+URL: https://github.com/sguzman/zetral/actions/runs/46211019126 .
+
+The six-row replay is now running as Actions run `46211227013`; no outcome is
+claimed. Next independently reconstruct the N=1 Gram/primitive matrices and
+compare all entries before accepting the source's larger certificate. No RH
+proof, global simplicity result, human review, or Hilbert–Pólya multiplicity
+correspondence follows.

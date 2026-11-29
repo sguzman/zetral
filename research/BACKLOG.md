@@ -79,10 +79,11 @@ analytic theorems and from any RH implication.
   bridge between the simple spectrum of Suzuki's scalar operator and analytic
   multiplicity diagnostics, but not geometric multiplicity or a global
   simplicity proof. The finite-element density and 97.632-height certificate
-  remain unverified. B3-147 hand-audits the matrix/sign formulas; exact code is
-  vendored and a hash-pinned Nix/Actions replay of the smallest row is pending.
-  On success, expand to all six rows and independently reconstruct the small
-  matrix case. Do not use the unrelated arXiv
+  remain unverified. B3-147 hand-audits the matrix/sign formulas and reproduced
+  the smallest row with pinned code/dependencies on Actions; the exact Arb
+  intervals match the paper's displayed row. This is a code replay, not an
+  independent algorithm. A full six-row replay is running; next independently
+  reconstruct the small matrices. Do not use the unrelated arXiv
   identifier embedded in the PDF as its bibliographic source. Details:
   `research/operators/B3-146-trace-power-multiplicity-defect.md`.
 

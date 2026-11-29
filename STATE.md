@@ -2543,6 +2543,12 @@ exact source script at SHA-256
 `5496d3d60be685df15fcb55b3b5f2e836f8903ea09164bca21fd3eb8f3346591` and
 added hash-pinned Python requirements plus a read-only Actions workflow under
 the locked Nix Python 3.12 shell. The initial workflow is configured to run
-only the smallest row. Next verify the runner artifact; on success extend to
-the other five rows, and independently reconstruct the N=1 matrices. No
-RH/simplicity proof or Hilbert–Pólya geometric multiplicity match.
+the smallest row. Run `46211019126` succeeded: Arb certified
+`D_(1,9)=[3.9465301437298266590e-21 +/- 1.84e-41]` below
+`2/(14.134)^18=[3.9469209657407017402e-21 +/- 3.67e-41]`, matching the
+submitted table's displayed digits. This is a pinned-code replay, not a
+second implementation. Raw output and environment are committed under
+`research/workbench/WB-0009/v1/reproductions/run-46211019126/`. Full six-row
+Actions run `46211227013` is in progress. Next audit the original matrix
+entries independently. No RH/simplicity proof or Hilbert–Pólya geometric
+multiplicity match.

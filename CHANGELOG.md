@@ -68,6 +68,14 @@ smallest certificate row. The runner result is pending; no numerical result
 is claimed yet. Details:
 `research/operators/B3-147-wb0009-arithmetic-matrix-audit.md`.
 
+Actions run `46211019126` then reproduced the smallest row with the pinned
+source and dependency hashes. Arb certified `D_(1,9)=[3.9465301437298266590e-21
+ +/- 1.84e-41] < 2/(14.134)^18=[3.9469209657407017402e-21 +/- 3.67e-41]`,
+matching the paper's displayed digits. Detailed stdout and Python environment
+are retained in `research/workbench/WB-0009/v1/reproductions/`. This is a
+replay, not an independently implemented computation; the six-row Actions
+run is pending. No global simplicity or Hilbert–Pólya conclusion.
+
 ## 2026-11-28 — PWPB-03.54 scale-explicit isolated tail
 
 Derived a finite-rank Taylor bound for prolate singular values beyond the

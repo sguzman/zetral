@@ -3255,8 +3255,13 @@ proof. Exact source and dependency hashes are recorded in
 
 A read-only, hash-pinned workflow replays `(N,k,T)=(1,9,14.134)` on a free
 GitHub Actions runner under the locked Nix flake and preserves full output as
-an artifact, including failure logs. The numerical enclosure and strict
-inequality are not yet verified by Zetral. Next inspect the runner result;
-only if it passes, expand to all six rows and add an independent small-matrix
-implementation. This does not prove zero simplicity globally or resolve the
-Hilbert–Pólya multiplicity correspondence.
+an artifact, including failure logs. Run `46211019126` succeeded: Arb gave
+`D_(1,9)=[3.9465301437298266590e-21 +/- 1.84e-41]` and
+`2/(14.134)^18=[3.9469209657407017402e-21 +/- 3.67e-41]`, with the strict
+comparison certified true. The displayed center matches Table 1 in the
+submitted note. This reproduces its source code, not an independent algorithm.
+The detailed output/environment are preserved in
+`research/workbench/WB-0009/v1/reproductions/run-46211019126/`; Actions run
+`46211227013` is replaying all six rows. Next derive the smallest matrix
+entries independently. This does not prove zero simplicity globally or
+resolve the Hilbert–Pólya multiplicity correspondence.
