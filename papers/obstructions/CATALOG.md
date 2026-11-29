@@ -48,3 +48,8 @@ P06-A manuscript source now exists at [06-sobolev-parity-trace/paper.tex](06-sob
 P06-B endpoint-spectrum candidate is drafted in [06b-sobolev-endpoint-spectrum/paper.tex](06b-sobolev-endpoint-spectrum/paper.tex), separate from P06-A trace-inverse manuscript. The manuscript is explicitly H0^1; ordinary L2 matching upper rates remain unresolved without extra density hypothesis.
 
 Prior-art update: Suzuki arXiv:2611.33001v1 provides a local spectral formula for differentiation extensions in H(A_a) and a de Branges/canonical-system chain. P06-A/B concern a distinct bounded trace-class zero-sample operator in the Dirichlet H0^1 metric. Exact theorem-level distinction is recorded in both manuscripts and audit files; no broad novelty claim.
+
+
+## P07 normalized Clark common-limit audit
+
+See [07-clark-common-limit/AUDIT.md](07-clark-common-limit/AUDIT.md). Campaigns 86–88 yield a compact candidate paper on scalar shift/heat obstructions and RH-conditional common Hardy-space Clark strong-resolvent endpoint. It is not Suzuki's original arithmetic Hamiltonian, not zero-independent, and not an RH proof. B3-12 multiplicity-fiber model remains separate.
