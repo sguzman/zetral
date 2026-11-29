@@ -3488,3 +3488,8 @@ about that structure until its interval artifact is read.
   `research/workbench/WB-0009/v1/reproductions/run-46298599566/README.md`.
   The corrected code constructs the exact triangular-hat L2 Gram separately
   and must be rerun before any verdict is reported.
+- **Derivation/status:** The exact N=1 metric and 2x2 determinant/trace
+  eigenvalue bound are documented in
+  `research/operators/B3-178-lambda1-feasibility.md`. Corrected run
+  `46299623500` targets commit `8533251f39918f125e7445df6b09bdc6f9bdaa83`
+  and remained queued at the last authoritative poll.

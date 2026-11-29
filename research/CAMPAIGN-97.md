@@ -4017,5 +4017,7 @@ indexed FLINT zero enclosures and their gap remain valid. The corrected
 script now constructs `L2=[[1/2,1/6],[1/6,1/2]]` directly and computes a
 valid determinant/trace lower bound for the generalized eigenvalue, with a
 second polarization check. The workflow is dispatch-only to avoid duplicate
-runner jobs. Corrected output is pending and no coercivity conclusion is
-accepted yet.
+runner jobs. Corrected run `46299623500` targets source
+`8533251f39918f125e7445df6b09bdc6f9bdaa83` and remained queued at the latest
+poll. No coercivity conclusion is accepted yet. Detailed derivation and
+scope: `research/operators/B3-178-lambda1-feasibility.md`.

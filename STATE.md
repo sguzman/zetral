@@ -3295,5 +3295,9 @@ bound follows from that run. The corrected script now constructs the exact
 L2 Gram `[[1/2,1/6],[1/6,1/2]]` from triangular-hat overlaps, cross-checks
 two polarizations, and uses `det(Q)/tr(adj(L)Q)` as a certified lower bound
 for the least generalized eigenvalue. It has not yet run. Its pinned
-workflow is dispatch-only to prevent duplicate push-triggered jobs. Do not
-accept numerical conclusions until corrected runner output is inspected.
+workflow is dispatch-only to prevent duplicate push-triggered jobs. Corrected
+run `46299623500` targets source commit
+`8533251f39918f125e7445df6b09bdc6f9bdaa83` and remained queued at the latest
+poll. Full derivation and scope:
+`research/operators/B3-178-lambda1-feasibility.md`. Do not accept numerical
+conclusions until corrected runner output is inspected.
