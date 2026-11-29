@@ -48,3 +48,23 @@ not a claim of a comprehensive survey.
 
 No later version of the 2026 Suzuki paper was found in this check. No new
 operator construction or novelty claim is recorded.
+
+## Local spectral weights and multiplicities
+
+- B. M. Skelly, *Localized Weil Operators Across the Spectral Edge:
+  Bottom-Edge Characteristics, Pontryagin Continuation, Spectral Weights,
+  and Schur Comparison for Suzuki's Differentiation Operators*,
+  alphaXiv-exclusive preprint, submitted 2026-11-06, document dated November
+  2026/revised 2026-11-05,
+  [paper](https://www.alphaxiv.org/abs/2611.localized-weil-spectral-edge).
+  Theorem 1.6 extends the local compression/spectral convergence framework
+  under the hypothesis of finitely many off-critical-line zeros; Theorem 1.7
+  claims that local simple-eigenvalue norm weights converge to the analytic
+  zero multiplicities. The global comparison Pontryagin space is explicitly
+  built on the zero set and multiplicities. Zetral independently rederived
+  the real-axis rank-one weight-limit calculation, but did not verify the
+  full Pontryagin construction or imported local spectral theory. Apparent
+  conjugation/index errors in the accessible text are catalogued in
+  `research/operators/B3-162-local-spectral-weights-literature-audit.md`;
+  they may be typographical and are not treated as a disproof of the intended
+  result. No peer-review status or independent audit report was verified.

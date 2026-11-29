@@ -3562,3 +3562,101 @@ Continue PWPB-03.161 by auditing the exact finite Gram matrices for a
 zero-free dual certificate/conditioning bound on the projection tail. Keep
 the spline-specific question active; the abstract slow-convergence model
 does not settle it.
+
+### PWPB-03.161 disposition — parked, still unresolved (2026-11-29)
+
+The generic slow-convergence example and fixed-test interpolation estimate do
+not settle the actual dyadic-spline rate question. No finite-`N` rate or
+spline-specific obstruction was established. Park this line while auditing a
+newly identified local spectral-weight approach; return to the dual-Gram
+projection-tail question if the new route does not close a more useful gap.
+
+### PWPB-03.162 initial result — local weights and the multiplicity gap (2026-11-29)
+
+The newly identified Skelly preprint, *Localized Weil Operators Across the
+Spectral Edge* (alphaXiv-exclusive, November 2026), claims under the hypothesis
+of finitely many off-critical-line zeros that Suzuki's local eigenvalues
+converge to all distinct zeros and their reciprocal eigenvector norm weights
+converge to analytic multiplicities. The real-axis rank-one calculation was
+independently rederived: local Riesz projection weights tend to `m_gamma`
+when the local eigenvalue tends to a real zero and the projections converge.
+This bypasses the generic scalar-moment rank ambiguity of PWPB-03.160 without
+giving the simple local eigenspace geometric multiplicity `m_gamma`.
+
+Crucial scope: the global comparison space in the paper is
+`ell^2(Z,m)`, constructed from the full zero set and multiplicities; the
+result therefore does not by itself provide an independently defined
+zero-free global arithmetic operator. The weight limit is qualitative, with
+no finite-window error rate, so PWPB-03.161 is not solved. In the accessible
+source text, the conjugate-pair Pontryagin pairing, the coordinate projection
+formula, and a complex conjugation identity appear to have omitted/misplaced
+bars. The natural corrected formulas are coherent, but the complex/off-line
+case is not independently audited and these apparent typos are not treated
+as a disproof. Full scoped audit and literature record:
+`research/operators/B3-162-local-spectral-weights-literature-audit.md` and
+`literature/prime-resolvent-and-operator-audit-2026-11-29.md`.
+
+PWPB-03.162 is active. Next verify the canonical/corrected source if available,
+rederive the complex-pair sequence-space form and compression identity, and
+audit the weight convergence proof against the exact assumptions. Do not
+promote this to an exact arithmetic Hilbert--Pólya correspondence or novelty
+claim. No Lean verification, RH proof, or human review is claimed.
+
+### PWPB-03.162 closure — bounded source/formula audit (2026-11-29)
+
+The real-axis weight limit and qualitative compact-compression convergence
+were independently rederived at the stated conditional level. The accessible
+text's §5.1 conjugation map is antilinear, not a Pontryagin fundamental
+symmetry; its §5.3 coordinate Riesz formula has a zero denominator for an
+off-line coordinate; and the self-adjointness line treats a nonreal zero as
+real. The natural linear conjugate-pair pairing repairs these displays, but
+no canonical corrected TeX or correction note was found in this pass. This is
+a literal-text defect and a reason not to accept the off-line theorem as
+independently audited, not a counterexample to an intended corrected result.
+The conditional weights do not give finite-parameter bounds, and the global
+comparison space is defined from the zeros, so no exact zero-free global
+arithmetic operator follows. See B3-162 for corrected identities and the
+full scope.
+
+Next active PWPB-03.163 asks whether the local weight limit can be made
+effective with explicit zero-free finite-parameter certificates. Begin with
+a Riesz-projection perturbation bound and expose dependence on zero
+separation, projection-tail size, and evaluation-functional norms before
+attempting computation. The precise acceptance criteria are in
+`research/BACKLOG.md`. PWPB-03.161 remains parked and unresolved. No RH proof,
+Lean verification, human review, or novelty claim.
+
+### PWPB-03.163 preliminary result — explicit dependency reduction (2026-11-29)
+
+Under RH, write `C` for the normal diagonal global inverse,
+`mu=1/gamma`, and `epsilon_a=||Pi_a C Pi_a-C||`. If the target eigenvalue is
+isolated by a circle of radius `r` and `epsilon_a<r/2`, a direct contour
+resolvent estimate gives `||P_a-P_gamma||<=epsilon_a/(r-epsilon_a)` and
+`|t_a-gamma|<=epsilon_a/(|mu|(|mu|-epsilon_a))`. Testing the rank-one
+projection identity on a real-even `u` yields a conditional bound for
+`|w_a-m_gamma|` involving only these terms, `m_gamma`, and upper/lower
+bounds for `hat u` and its derivative. The exact inequalities and proof are
+in `research/operators/B3-163-riesz-weight-perturbation-bound.md`. The
+existing raw defect certificate also has a useful exact split:
+`D_(N,1)=d_1+||C-C_N||_2^2`, where `d_1` is total excess multiplicity mass.
+It bounds the compression error from above, but does not yield a vanishing
+modulus when `d_1` is unknown; in fact that residual is the quantity under
+investigation. The B3-150 expanded model is now explicitly realized as
+`direct_sum_gamma C^(m_gamma)` with the B3-148 space embedded diagonally;
+this validates the finite positive spectral-shift measure while keeping the
+expanded ambient operator distinct from the one-coordinate global operator
+used for weight convergence. Further, if a target has `m_gamma>=2`, then
+`sqrt(D_(N,1))>=sqrt(2)/gamma`, larger than any isolation radius around
+`1/gamma`. Thus this first-moment bound cannot meet the Riesz perturbation
+criterion for certifying that multiple target. The sharper obstruction and
+ambient-space reconciliation are in B3-163 and the clarified B3-150.
+
+This is not yet a certificate: Skelly's dominated-convergence argument gives
+no numerical modulus for `epsilon_a`, and the contour radius depends on
+separation from neighboring reciprocal zeros. The finite local matrices do
+not presently bound either quantity without an additional zero-free
+isolation argument. Next investigate the arithmetic Gram representation
+for an effective projection-tail bound or prove a sharper obstruction to
+obtaining one from qualitative density alone. PWPB-03.163 remains active;
+no numerical computation, finite multiplicity certificate, or RH result is
+claimed.

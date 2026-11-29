@@ -11,12 +11,27 @@ sequence, and what is its limit as the dyadic spaces become dense?
 
 ## Hypotheses and notation
 
-Assume RH and the sampling model of B3-148. Let `C` be the compact
-self-adjoint inverse-ordinate operator on the multiplicity-weighted space,
-so its singular values are `1/|gamma|`, repeated `m_gamma` times. Assume
-`sum_gamma m_gamma/gamma^2<infinity`. Let `P_N` be the orthogonal projection
-onto the sampled finite-dimensional space and `C_N=P_N C P_N`, extended by
-zero on the orthogonal complement. Define
+Assume RH and the sampling model of B3-148. To make the multiplicity
+bookkeeping explicit, let
+
+`H_mult = direct_sum_(gamma in Gamma) C^(m_gamma)`,
+`(C_mult x)_(gamma,j) = x_(gamma,j)/gamma`.
+
+Here `Gamma` is the set of distinct signed ordinates. The singular values of
+`C_mult` are `1/|gamma|`, repeated `m_gamma` times, and
+`sum_gamma m_gamma/gamma^2<infinity`. The isometry
+`U: ell^2(Gamma,m) -> H_mult`, `(Uc)_(gamma,j)=c_gamma`, identifies
+B3-148's one-coordinate space with the reducing diagonal subspace
+`H_diag={x: x_(gamma,1)=...=x_(gamma,m_gamma) for every gamma}`; the
+restriction of `C_mult` to `H_diag` is unitarily equivalent to B3-148's
+operator `C`.
+
+Let `P_N` in `H_mult` be the orthogonal projection onto the sampled
+finite-dimensional space `U S(V_N) subset H_diag`, and let
+`C_N=P_N C_mult P_N`, extended by zero on the orthogonal complement.
+On `H_diag`, this is exactly B3-148's compression, and it is zero on
+`H_diag^perp`, so its finite matrix trace powers are the WB-0009 values.
+Define
 
 `D_(N,k)=tr(C^(2k))-tr(C_N^(2k))`, for `k>=1`.
 
@@ -75,6 +90,16 @@ analytic multiplicity excess. It is generally absolutely continuous, not an
 atomic eigenspace measure. It does not construct a new operator with
 geometric multiplicities, and its identification is conditional on RH and
 the source sampling/compression hypotheses.
+
+The ambient-space distinction matters: the projection sequence is dense in
+`H_diag`, not in all of `H_mult` when any `m_gamma>1`. Consequently
+`D_(N,1)` converges to the squared Hilbert--Schmidt norm of `C_mult` on the
+unseen multiplicity directions, namely the total excess mass
+`2 sum_(gamma>0)(m_gamma-1)gamma^(-2)`, rather than to zero in that expanded
+space. In B3-148's distinct-coordinate space the corresponding compression
+error does tend to zero. This reconciles the positive finite-stage
+compression measure here with B3-148's rank-one global operator and B3-151's
+excess-multiplicity limit; the two ambient operators must not be conflated.
 
 ## Falsification and scope
 

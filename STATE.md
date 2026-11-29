@@ -2813,3 +2813,67 @@ the constants depend on `f` and do not control the weighted spectral-basis
 tail. Continue with a dual-Gram estimate for the actual projections; the
 campaign remains active. Full derivation:
 `research/operators/B3-161-preliminary-no-rate-from-density.md`.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.162 (2026-11-29)
+
+PWPB-03.161 is parked unresolved: the generic countermodel does not settle
+the specified dyadic-spline rate. A newly identified November 2026
+alphaXiv-exclusive preprint by Brian M. Skelly claims that, assuming only
+finitely many off-critical-line zeros, Suzuki's local eigenvalues converge
+to distinct zero locations and their eigenvector norm weights converge to
+analytic multiplicities. Zetral independently rederived the rank-one weight
+limit on the real axis. This offers a conditional route around the scalar
+moment/rank ambiguity in B3-160, but it does not make local eigenspaces have
+the multiplicity as geometric dimension or supply a finite-parameter rate.
+
+The comparison Pontryagin space in that proof is indexed by the full zero
+set and multiplicities, so it is not an independently defined zero-free
+global arithmetic operator. The accessible text appears to have conjugation
+and coordinate-index inconsistencies in the complex-pair model (§§5.1, 5.3,
+Theorem 1.7(ii)); natural corrected formulas are coherent, but Zetral has not
+verified that the source's full complex/off-line argument is valid as
+rendered. This is an audit item, not a counterexample to the intended result.
+PWPB-03.162 is now active: verify the sequence-space pairing and compressed
+operator identities independently, track all hypotheses/imported results,
+and state exactly what this does and does not close. Full record:
+`research/operators/B3-162-local-spectral-weights-literature-audit.md` and
+`literature/prime-resolvent-and-operator-audit-2026-11-29.md`. No RH proof,
+exact arithmetic Hilbert–Pólya operator, Lean verification, or novelty claim.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.163 (2026-11-29)
+
+PWPB-03.162 closed as a bounded source/formula audit. The real-axis
+rank-one weight limit and the qualitative Hilbert--Schmidt compression
+convergence were independently rederived. The accessible preprint's
+complex comparison-space definition displays an antilinear map where a
+linear fundamental symmetry is required, and its off-line coordinate
+projection formula has a zero denominator. Natural conjugate-pair
+corrections repair the formulas, but no canonical corrected text or audit
+note was located; the intended off-line theorem remains unverified, not
+disproved. The comparison space is zero-indexed, so it is not an independent
+zero-free global arithmetic operator. Details and exact scope are in
+`research/operators/B3-162-local-spectral-weights-literature-audit.md`.
+
+PWPB-03.163 derived an explicit conditional Riesz-projection bound for
+local multiplicity weights. With `mu=1/gamma` normal isolated in the
+RH-case global inverse `C`, compression error
+`epsilon_a=||Pi_a C Pi_a-C||`, and separation radius `r`, the projection
+error is at most `epsilon_a/(r-epsilon_a)` when `epsilon_a<r/2`; the
+eigenvalue displacement and weight error then obey the explicit bounds in
+`research/operators/B3-163-riesz-weight-perturbation-bound.md`. This exposes
+the missing data: no effective compression-error modulus is supplied, and
+the isolation radius depends on neighboring zeros. The WB-0009 raw defect
+has the exact split `D_(N,1)=d_1+||C-C_N||_2^2` for B3-148's
+one-coordinate-per-distinct-zero operator, where `d_1` is total excess
+multiplicity mass. Thus it gives only a one-sided error bound; its unknown
+residual is exactly the target phenomenon, and the bound need not vanish.
+For a target multiple zero, the bound is at least `sqrt(2)/gamma`, larger
+than any Riesz contour radius around `1/gamma`, so it cannot certify that
+target by the current perturbation argument. B3-150's
+multiplicity-expanded trace model has now been explicitly reconciled with
+B3-148's diagonal weighted subspace; the ambient operators remain distinct.
+No finite certificate has been obtained. PWPB-03.163 remains active; next
+seek a distinct-coordinate projection-tail bound that removes `d_1`, or a
+different finite moment/resolvent method. No new numerical experiment,
+finite multiplicity certificate, Lean verification, RH proof, or novelty
+claim.

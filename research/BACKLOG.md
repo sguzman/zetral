@@ -2653,7 +2653,7 @@ about that structure until its interval artifact is read.
   note. Rank formula and countermodel were directly derived; no human or
   Lean audit.
 
-## PWPB-03.161 — Effective recovery of multiplicity atoms from finite arithmetic data (active)
+## PWPB-03.161 — Effective recovery of multiplicity atoms from finite arithmetic data (parked, unresolved)
 
 - **Precise question:** Can B3-148's qualitative convergence
   `C_N -> C` in Hilbert--Schmidt norm be upgraded to explicit rates for
@@ -2689,6 +2689,142 @@ about that structure until its interval artifact is read.
   uniform on spectral basis vectors and do not control the weighted
   projection tail. Full estimate and scope:
   `research/operators/B3-161-preliminary-no-rate-from-density.md`.
-- **Status:** Active. Next derive a dual-Gram or spline-specific estimate for
-  `sum_gamma gamma^-2 ||(I-P_N)e_gamma||^2`, or quantify failure of that route.
-  The generic countermodel does not settle the actual projections.
+- **Status:** Parked while the newly identified local spectral-weight route is
+  audited in PWPB-03.162. The actual dyadic-spline rate is unresolved; return
+  to a dual-Gram or spline-specific estimate for
+  `sum_gamma gamma^-2 ||(I-P_N)e_gamma||^2`. The generic countermodel does not
+  settle the actual projections.
+
+## PWPB-03.162 — Audit local spectral weights as a multiplicity mechanism (complete; source formula defect)
+
+- **Precise question:** Does Skelly's 2026 localized-Weil extension give a
+  rigorously valid arithmetic local-operator mechanism whose eigenvector
+  norm weights converge to zeta-zero multiplicities, and exactly which
+  conclusions depend on the zero-indexed global comparison space?
+- **Hypotheses:** Source Theorems 1.6–1.7 assume only finitely many zeros off
+  the critical line; RH is the special case with none. All source statements
+  retain their stated assumptions. The full source preprint is not
+  independently verified.
+- **Prerequisites:** Suzuki's local Weil-form operator and compression
+  theorem; Pontryagin-space spectral projections; the exact form of the
+  Weil explicit formula for complex zero pairs; compact-operator Riesz
+  projection convergence; distinction between spectral weights and
+  geometric multiplicity.
+- **Expected information gain:** Determine whether the local norm-weight
+  limit genuinely bypasses B3-160's scalar-moment rank obstruction, and
+  whether it advances the arithmetic Hilbert–Pólya program or only provides
+  a conditional approximation based on a global space already indexed by
+  the zeros.
+- **Design:** Independently derive the conjugate-pair Hermitian form and
+  coordinate Riesz projections; check the self-adjointness of the diagonal
+  comparison operator; rederive the real-axis weight limit from local Riesz
+  projections; identify all uses of the finite-off-line-zero hypothesis and
+  imported Suzuki results. Inspect the reported November 2026 correction
+  history or canonical source if accessible. Seek counterexamples to any
+  stronger interpretation (exact finite-a multiplicity, zero-free global
+  operator, or RH-free spectral correspondence).
+- **Dependencies:** `research/operators/B3-159-suzuki-weighted-spectrum-vs-eigenspaces.md`,
+  B3-160 scalar-rank obstruction, primary Skelly preprint §§1, 5.1–5.5 and
+  Suzuki arXiv:2610.32704 / arXiv:2611.33001.
+- **Acceptance criteria:** A source-anchored independent audit of the
+  sequence-space pairing, compression identity and weight limit, including
+  exact assumptions and any formula gaps; a clear determination of what is
+  local/arithmetic, what is zero-indexed/conditional, and what is not an
+  exact multiplicity eigenspace. Preserve unresolved source notation issues
+  without overstating them as a counterexample. State whether the mechanism
+  closes any existing Zetral gap and define a follow-up only from verified
+  findings.
+- **Initial finding:** The paper's conditional weight limit is a promising
+  alternative to a matrix lift: under its finite-off-line-zero hypothesis,
+  simple local eigenvalues have weights tending to the analytic
+  multiplicities. Its global Pontryagin space is constructed from the full
+  zero set and multiplicities, so this is not an independent zero-free
+  global operator. The accessible text has apparent conjugation/index
+  inconsistencies in §§5.1, 5.3 and the proof of Theorem 1.7(ii); intended
+  corrections are algebraically natural but require source confirmation.
+  Note: `research/operators/B3-162-local-spectral-weights-literature-audit.md`.
+- **Result:** The real-axis rank-one weight limit and qualitative
+  Hilbert--Schmidt compression convergence were independently derived under
+  the source hypotheses. The accessible source's global Pontryagin-space
+  definition uses an antilinear map as a fundamental symmetry, and its
+  displayed projection formula divides by a zero norm at nonreal zeros. The
+  natural linear conjugate-pair correction repairs these formulas but was
+  not confirmed in a canonical alternate text. The theorem's extension to
+  off-line zeros remains unverified; this is a scoped textual/algebraic
+  audit, not a disproof of corrected intended results. No exact zero-free
+  global operator or finite-parameter rate follows. Full note:
+  `research/operators/B3-162-local-spectral-weights-literature-audit.md`.
+- **Status:** Complete as a bounded audit. Return only if a canonical
+  corrected source or erratum becomes available.
+
+## PWPB-03.163 — Effective certification of local spectral weights (active)
+
+- **Precise question:** Under RH (or the explicitly stated finite-off-line
+  hypothesis), can the local Weil-form eigenvector weight near a zero be
+  bounded with an explicit finite-parameter error using only prime-defined
+  local matrices and zero-free construction data?
+- **Hypotheses:** Separate RH from finite-off-line-zero assumptions. For each
+  fixed target zero, allow it only to state the theorem being tested, not as
+  input to a construction or certificate. Use the local arithmetic
+  characteristic and certified finite matrices as construction inputs.
+- **Prerequisites:** B3-159 Suzuki source audit; B3-160 scalar rank
+  obstruction; B3-162 real-axis weight limit and corrected-form audit;
+  resolvent perturbation bounds for isolated simple eigenvalues and Riesz
+  projections; explicit zero separation or an arithmetic substitute.
+- **Expected information gain:** An effective bound would make the local
+  weight mechanism computationally testable and could identify when a finite
+  prime window certifies a multiplicity. A separation/conditioning barrier
+  would explain why the current theorem is only qualitative and connect
+  directly to parked PWPB-03.161.
+- **Design:** Derive a perturbation inequality for the local eigenvalue,
+  Riesz projection, and weight from the compressed inverse approximation.
+  Track the dependence on the target spectral gap, the projection tail, and
+  the norm of the evaluation functional. Attempt to eliminate all
+  zero-dependent constants using arithmetic enclosures of the finite local
+  characteristic; test where the argument requires an unproved separation
+  bound. Seek counterexamples to any claimed uniform rate from qualitative
+  strong/HS convergence alone.
+- **Dependencies:** Corrected sequence-space formulas must be stated
+  explicitly; do not assume PWPB-03.162's displayed off-line source formulas
+  are valid. Existing exact finite arithmetic Gram-matrix scripts are
+  available under `research/workbench/WB-0009/v1/`.
+- **Acceptance criteria:** Either provide a reproducible theorem giving
+  explicit finite input parameters and a certified `epsilon` bound for the
+  weight, without zeros as construction inputs, or prove a precise
+  obstruction identifying the missing separation/conditioning data. Audit
+  every bound and distinguish exact arithmetic certification, conditional
+  analysis, and numerical evidence. No RH claim or novelty claim from a
+  finite computation.
+- **Preliminary result:** Under RH, if `C` is the normal global inverse and
+  `epsilon_a=||Pi_a C Pi_a-C||`, then for a circle radius `r` around
+  `mu=1/gamma` separated from the rest of the spectrum and
+  `epsilon_a<r/2`, the Riesz projections satisfy
+  `||P_a-P_gamma||<=epsilon_a/(r-epsilon_a)`. Propagating the rank-one
+  identity gives an explicit conditional bound for
+  `|w_a-m_gamma|` in terms of `epsilon_a`, the reciprocal-zero separation,
+  `mu`, `m_gamma`, and a nonvanishing Fourier test. The raw arithmetic
+  defect splits as `D_(N,1)=d_1+||C-C_N||_2^2`, so it gives a zero-free
+  upper bound for `epsilon_N`, but the unknown limiting multiplicity excess
+  `d_1` prevents this bound from vanishing unless simplicity is already
+  known. If a target is multiple, `sqrt(D_(N,1))>=sqrt(2)/gamma`, larger
+  than any Riesz isolation radius about `1/gamma`; this particular bound
+  cannot certify its weight via perturbation. Full derivation:
+  `research/operators/B3-163-riesz-weight-perturbation-bound.md`.
+- **Finite-certificate design:** If an Arb-certified finite compression
+  eigenvalue `mu_N` has gap `g_N` and `sqrt(D_(N,1))<g_N/4`, a contour of
+  radius `g_N/2` isolates one simple eigenvalue of the distinct-coordinate
+  global operator and bounds its Riesz projection. A fixed-test quotient
+  `omega_N=<Q_N S u,S u>/|hat u(1/mu_N)|^2`, computable from a cross-Gram
+  vector, has an explicit error bound `A_N+B_N m_gamma`; for `B_N<1`, the
+  finite value `omega_N` eliminates the unknown multiplicity from that
+  bound. If the resulting error is `<1/2`, this would certify an integer
+  weight. The raw-defect obstruction implies the current bound cannot pass
+  for a multiple target, so any success certifies simplicity. This scheme
+  has not been implemented or run.
+- **Status:** Active. The first-moment defect route is obstructed for
+  multiple target zeros. Next assess the finite-centered contour criterion
+  on a free GitHub Actions runner for the smallest matrix sizes, with
+  rigorous interval eigenvalue gaps and cross-Gram weights; if the defect
+  bound is too coarse, derive a distinct-coordinate projection-tail bound
+  that removes the unknown excess term or pivot to a different method. Do
+  not perform expensive local computation or use zeros as construction data.
