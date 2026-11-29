@@ -1,7 +1,7 @@
 # B3-170 — Frequency-localized inverse-Gram tail
 
-Date: 2026-11-29. Status: active investigation; exact normalized Gram
-factorization established, uniform leakage estimate open.
+Date: 2026-11-29. Status: conditional aggregate rate derived under a
+uniform scaled-gap hypothesis; that hypothesis is unproved for zeta.
 
 ## Question
 
@@ -15,7 +15,7 @@ of `T log T`?
 Let `h=2^(-N)`, and let `Lambda_T` contain zero and the distinct signed
 ordinates with `|gamma|<=T`. Assume RH and the B3-148 sampling model. For a
 fixed smooth function `phi` supported in `(-1,1)`, set
-`w_N(x)=phi(x/N)`, with `phi>=c_w>0` on a plateau. Assume a conditional
+`w_N(x)=phi(x/N)`, with `0<=phi<=1` and `phi>=c_w>0` on a plateau. Assume a conditional
 separation bound `delta_T>=d/N` for `Lambda_T`, with `d>pi` and a plateau
 length `kappa N` satisfying `kappa d>2 pi`. The constants are held uniform
 in N. The low finite band then has bounded geometry in the scaled metric
@@ -38,9 +38,11 @@ off-diagonal decay
 
 for every fixed `p`. The frequency set is `d/N`-separated, so balls in the
 scaled metric contain O(R) points. Jaffard's inverse-closed localization
-theorem therefore suggests uniform polynomial decay for `H^(-1)`; the
-finite-section constants and exact exponent dependence still need to be
-checked.
+theorem therefore gives polynomial decay for `H^(-1)` with constants
+uniform over finite-band cardinality, depending on the scaled separation,
+the window, and the uniform spectral interval. This is an application of
+the cited general theorem; the resulting constant is not numerically
+optimized or Lean formalized.
 
 ## Exact target and leakage identity
 
@@ -61,32 +63,47 @@ may be small for targets well inside the cutoff. Targets within O(1/N) of
 the edge have large `gamma_l` and therefore small outer weight
 `gamma_l^(-2)` in `E_N`.
 
-## Candidate aggregate estimate
+## Cross-band decay and aggregate estimate
 
-The intended next lemma is a bound of the form
+Let `p>1` be an inverse-decay exponent. The cross-band matrix has kernel
+`hat(phi)(N(gamma-lambda))`; convolving its rapid decay with the inverse
+column decay, and using the bounded geometry of the low set, gives for some
+constant `C_p`
 
-  ||S_(>T)f_l||_H <= C (log(T+3))^q
-       (1+N(T-|gamma_l|))^(-r)
+  |(H_(>T,<=T)H_(<=T)^(-1)e_l)_gamma|
+    <= C_p(1+N|gamma-gamma_l|)^(-p).
 
-for some `r>1/2`, under the stated separation condition plus a local
-multiplicity-count estimate
+The Riemann--von Mangoldt formula gives a local multiplicity-count estimate
 
   sum_(gamma in J) m_gamma <= C_0 log(|center(J)|+3)
 
-for intervals `J` of length `1/N`. The latter should follow from an explicit
-Riemann--von Mangoldt remainder, but its constants and small-height range
-must be stated. If this leakage bound holds, partitioning low ordinates into
-`1/N` shells from the cutoff gives an aggregate contribution near the edge
-of order `polylog(T)/T^2`; the far interior is suppressed by the distance
-factor. The spline transfer contributes the B3-169 term
-`O(N h T^4)` under the same gap-controlled frame constants. The high target
-tail remains `R_2(T)=O(log(T)/T)`.
+for intervals `J` of length `1/N`; a fully explicit finite-height constant
+and small-height adjustment remain to be inserted. Partitioning high
+ordinates into those shells then yields
 
-Consequently `T=2^(alpha N)` with `0<alpha<1/4` would yield a decaying
-conditional rate if the localization lemma and local-count estimates have
-uniform constants. This is only a proposed implication; no such leakage
-bound has been proved yet. The separation hypothesis itself is stronger
-than available zeta theorems and is not asserted for the actual zeros.
+  ||S_(>T)f_l||_H^2
+    <= C log(NT+3)(1+N(T-|gamma_l|))^(1-2p).
+
+Because the low ordinates are `d/N`-separated, at most O(1) targets occur in
+each `1/N` shell from the band edge. Splitting at `|gamma_l|=T/2`, using
+`sum_(low distinct) gamma^(-2)<=sigma`, gives
+
+  E_N^(<=T, leakage)
+    <= C log(NT+3)/T^2
+       + C sigma log(NT+3)(NT)^(1-2p).
+
+The spline-transfer term is the B3-169 bound `O(N h T^4)` after summing
+target weights. The high target tail remains
+`R_2(T)=O(log(T)/T)`. Thus, conditionally,
+
+  E_N <= C log(T+3)/T + C log(NT+3)/T^2
+       + C sigma log(NT+3)(NT)^(1-2p) + C' N h T^4.
+
+Consequently `T=2^(alpha N)` with `0<alpha<1/4` yields a decaying
+conditional rate (for example, `alpha=1/5`) under the stated gap hypothesis.
+The constants are implicit in Jaffard's theorem and the local zero-count
+bound. The separation hypothesis itself is stronger than available zeta
+theorems and is not asserted for the actual zeros.
 
 ## Literature and falsification plan
 
@@ -104,10 +121,10 @@ Next steps:
 1. Prove a finite-section inverse-decay estimate uniform in band size from
    the scaled separation, `H`'s spectral interval, and the Fourier decay of
    `phi`; expose dependence on `a,b,d,p`.
-2. Derive the cross-band convolution bound with multiplicity weights using
-   an explicit local zero-count bound. Test whether inverse-column decay
-   alone controls arbitrarily close pairs straddling the cutoff; do not
-   silently assume a boundary gap that is absent from the hypotheses.
+2. Replace the symbolic local-count constant by an explicit bound from a
+   pinned Riemann--von Mangoldt remainder, including the small-height range.
+   Audit the shell sum at the band edge and test arbitrarily close pairs that
+   straddle the cutoff; do not assume a boundary gap.
 3. Sum target errors with `gamma^(-2)`, test a two-cluster near-collision
    configuration, and falsify any claim whose constants depend on the
    cardinality of `Lambda_T`.
@@ -116,5 +133,6 @@ Next steps:
    lower bound; pair-correlation heuristics suggest the uniform condition
    may ultimately fail, but that is not a theorem.
 
-No novelty claim, numerical evidence, Lean proof, or zeta-specific rate is
-claimed at this checkpoint.
+This is a conditional analytic estimate, not an unconditional zeta rate or
+a zero-free arithmetic certificate. No novelty claim, numerical evidence,
+or Lean proof is made.
