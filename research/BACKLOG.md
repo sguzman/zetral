@@ -3552,7 +3552,10 @@ about that structure until its interval artifact is read.
   `H00>=-alpha`, `H11>=-eta`, `||H01||<=beta` imply the corrected lower
   bound `-(max(alpha,eta)+beta)/g`. An exact two-dimensional near-parallel
   example attains the blow-up `-beta/g` while both diagonal restrictions
-  vanish.
+  vanish. Source check: the Halmos splitting (61) is orthogonal before
+  transport, but Eq. (67) gives coefficient-representer generators whose
+  Mellin inner products acquire a factor `|M(e_n)|^2`; original
+  orthogonality does not automatically persist.
 - **Remaining experiment/design:** Identify whether the source's
   `V_low` and `V'` are orthogonal, the basis in which (73) is stated, and
   whether its quoted Gram lower bound controls the concatenated synthesis

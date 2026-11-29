@@ -28,6 +28,24 @@ for a numerical audit. We therefore isolate the exact metric requirement;
 this is not an assertion that the source proof is wrong, since its intended
 basis or estimates may already include the required control.
 
+The source's preceding Halmos decomposition (61) is orthogonal in the
+ambient Mellin Hilbert space, but the generators in (67) are obtained after
+applying the window-scaling map and taking coefficient representers. In
+Mellin coordinates, a conditioning vector has transform
+`M(e_m^lambda * e_n^*) = M(e_m^lambda) conjugate(M(e_n))`. Thus for fixed `n`
+the inner product of two such vectors is
+
+`(1/(2 pi)) integral M(e_m^lambda) conjugate(M(e_mprime^lambda))
+                      |M(e_n)|^2 ds`.
+
+The unweighted orthogonality of `e_m^lambda` and `e_mprime^lambda` does not
+by itself make this weighted integral zero. The scaling map therefore does
+not automatically carry the orthogonal pair decomposition (61) to an
+orthogonal family of conditioning vectors. This calculation does not prove
+that any specific low/transition pair has nonzero inner product; it shows
+that orthogonality must be established from the actual generators or imposed
+by an explicit Gram-Schmidt step, whose form blocks must then be recomputed.
+
 Primary source: [Andrews–Connes–La Gatta, arXiv:2611.13129v1, §8.6 and §8.8](https://arxiv.org/html/2611.13129v1).
 
 ## Exact Gram-corrected estimate
@@ -94,9 +112,10 @@ one must establish one of the following:
    changes to its diagonal and mixed form blocks bounded.
 
 ACG's existing conditioning-vector Gram estimate may be part of this
-requirement, but a Gram bound for the individual `V_low` generators alone
-does not bound the angle between `V_low` and `V'`. No actual ACG Gram or
-principal angle was computed here, so the route remains open.
+requirement, but its text ties that estimate to the `V_low` generator Gram;
+it is not yet clear that it bounds the combined `V_low`/`V'` synthesis map.
+No actual low/transition cross Gram or principal angle was computed here,
+so the route remains open.
 
 No numerical experiment, Lean formalization, novelty claim, RH proof or
 counterexample to the zeta Weil form is claimed. The Schur/Gram calculation

@@ -3339,15 +3339,19 @@ Continued with PWPB-03.83 and inspected ACG arXiv:2611.13129v1 §§8.6 and
 8.8, especially Lemma 8.16 and (73). The source states block bounds in an
 orthonormal basis of `V_low` and combines them by Weyl's inequality; its
 surrounding discussion also flags Gram conditioning, and it may intend an
-orthogonalized decomposition. To make the obligation exact, derived the
+orthogonalized decomposition. Eq. (61)'s Halmos pair spaces are orthogonal
+before transport, but Eq. (67)'s coefficient-representer generators have
+Mellin inner products weighted by `|M(e_n)|^2`, so that original
+orthogonality does not automatically carry over. To make the obligation
+exact, derived the
 concatenated-frame Gram correction: with separate orthonormal block frames,
 `g=lambda_min([[I,R],[R*,I]])=1-||R||`; the block estimate is
 `-(max(alpha,eta)+beta)/g`, not the angle-free form unless `g=1`.
 An exact near-parallel 2D countermodel shows blow-up `-beta/g` with zero
 diagonal restrictions. This is a generic finite-dimensional obstruction,
-not a counterexample or proof gap in the ACG Weil form. The actual source
-subspace angle is not yet evaluated. Full derivation, falsification and next
-checks: `research/operators/B3-180-schur-block-gram-correction.md`.
+not a counterexample or proof gap in the ACG Weil form. No actual cross-Gram
+or source subspace angle is evaluated yet. Full derivation, falsification and
+next checks: `research/operators/B3-180-schur-block-gram-correction.md`.
 
 Next isolate the ACG generators in (67), (73), Proposition 2.3 and 8.18;
 establish whether the low/transition-pole splitting is orthogonal or find a

@@ -4059,3 +4059,13 @@ has not been resolved. Exact derivation and checklist:
 `research/operators/B3-180-schur-block-gram-correction.md`. Next extract
 the actual generator Gram and determine whether the required `g_lambda`
 bound is supplied before attempting a full Schur computation.
+
+Source-geometry follow-up: ACG's orthogonal Halmos decomposition (61) is
+before the window-scaling map. The vectors used in the finite constraints are
+the coefficient representers in (67), whose Mellin transforms are products
+`M(e_m^lambda) conjugate(M(e_n))`; their Gram entries therefore have the
+weight `|M(e_n)|^2`. Orthogonality of the unsmoothed `e_m^lambda` family does
+not itself imply orthogonality of these generators after smoothing. This
+rules out inferring `g_lambda=1` solely from (61), but does not prove a
+nonzero cross term or a failure of the actual Gram estimate. The combined
+low/transition cross Gram remains to be evaluated from the source vectors.
