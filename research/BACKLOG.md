@@ -3668,8 +3668,9 @@ about that structure until its interval artifact is read.
 - **Artifact:** `research/operators/B3-182-transported-conditioning-gram.md`.
 - **Status:** Active; exact same-index and full cross-index/e-f Gram entries
   are derived, along with a sufficient same-index angle criterion and a
-  qualitative fixed-scale nondegeneracy proof for each finite transported
-  e-family. Cross-block norm estimates, pole blocks and uniform source
+  qualitative fixed-scale nondegeneracy proof for each separate finite
+  transported e-family and f-family. Mixed e/f and cross-index block norm
+  estimates, pole blocks and uniform source
   coercivity remain open.
   ACG source audit confirms Proposition 2.3 is only a fixed-dimension
   Hermite-limit positivity statement; §8.8 explicitly leaves the growing

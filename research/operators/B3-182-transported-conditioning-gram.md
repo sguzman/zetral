@@ -151,7 +151,7 @@ only if `delta_lambda=o(g_lambda)`. This is the full-frame version of the
 two-block factor in B3-180; separate bounds on the low and transition blocks
 do not determine `g_lambda` or the generalized eigenvalue.
 
-## Qualitative same-index angle for the actual finite e-family
+## Qualitative same-index angles for the actual finite e/f families
 
 There is a qualitative source-specific result at each fixed scale. Fix a
 nonzero `e_n` and a finite set of distinct scale-`lambda sigma` modes. Before
@@ -171,17 +171,23 @@ particular, its separately normalized low and transition blocks have
 `||R_lambda,n||<1` and `g_lambda,n=1-||R_lambda,n||>0` for every fixed
 `lambda,n` and finite mode sets.
 
-The corresponding `f`-family conclusion follows whenever its smoothing
-factor `M(f_n)` is shown nonzero almost everywhere; that factor-specific
-Hardy-space identification is not established in this note. The proved
-`e`-family statement does not give independence after taking the union of
-e- and f-generators, or after mixing different smoothing indices `n`; those
-products have different multipliers and possible cross-family cancellations
-are not excluded by Hardy uniqueness alone. Nor does strict positivity at each fixed
-scale give a lower bound uniform in `lambda`, `n`, or the growing number of
-selected modes. Thus this closes only the fixed-scale same-family
-nondegeneracy question, while the quantitative `delta_lambda=o(g_lambda)`
-obligation in (73) remains open.
+The same conclusion holds for a fixed nonzero `f_n` smoothing the
+`f_m^lambda` family. ACG §8.3 gives
+`widehat P_sigma=U^*(1-P_(1/sigma))U`, with `U` multiplication by a
+unimodular Mellin symbol; the Mellin transforms of `Range(1-P_(1/sigma))`
+are a scale factor times `H^2_-`. Thus `M(f_n)` is a unimodular multiple of
+a nonzero `H^2_-` boundary function and is nonzero almost everywhere by the
+same Hardy uniqueness fact. Multiplying the orthonormal `f_m^lambda` modes
+by this common factor preserves their finite linear independence.
+
+These separate-family results do not give independence after taking the
+union of e- and f-generators, or after mixing different smoothing indices
+`n`; those products have different multipliers and possible cross-family
+cancellations are not excluded by Hardy uniqueness alone. Nor does strict
+positivity at each fixed scale give a lower bound uniform in `lambda`, `n`,
+or the growing number of selected modes. Thus the fixed-scale same-family
+nondegeneracy question is closed for both separate families, while the
+quantitative `delta_lambda=o(g_lambda)` obligation in (73) remains open.
 
 For this same-index family the exact least Gram eigenvalue has the variational
 form
@@ -192,7 +198,8 @@ form
 The missing uniform estimate is now an explicit weighted observability
 problem: lower-bound this integral over the growing selected prolate subspace.
 The mere a.e. nonvanishing of the weight proves strict positivity but gives
-no rate.
+no rate. For the f-family the same formula holds with `e_n,e_m^lambda`
+replaced by `f_n,f_m^lambda`.
 
 This calculation is not an ACG counterexample. It makes explicit that the
 fixed-`K` Hermite injectivity statement and the generic same-`n` oscillation

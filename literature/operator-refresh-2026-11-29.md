@@ -72,7 +72,9 @@ systematic literature review.
 ### ACG Gram-bound scope recheck (2026-11-29)
 
 Re-read the primary [arXiv:2611.13129v1](https://arxiv.org/html/2611.13129v1)
-at Proposition 2.3, (67), (73), and §8.8. Proposition 2.3 proves
+at §8.3, Proposition 2.3, (67), (73), and §8.8. The §8.3 identity
+`widehat P_sigma=U^*(1-P_(1/sigma))U` also gives the Hardy-space description
+needed for the separate f-family nondegeneracy proof. Proposition 2.3 proves
 `g_K^Herm>0` for each fixed Hermite-limit dimension `K`; it states no lower
 rate uniform as `K` grows. Section 8.8 explicitly leaves the extension beyond
 the Hermite regime (`k` comparable to `lambda^2`), the uniform R2 estimates,

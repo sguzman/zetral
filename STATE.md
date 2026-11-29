@@ -3433,12 +3433,15 @@ coefficient metric transfer is `G_lambda>=g_lambda I` and
 
 For any fixed nonzero `e_n` in `Range P_sigma`, its Mellin transform is a
 nonzero Hardy boundary function and hence nonzero almost everywhere by the
-Paley-Wiener identification and uniqueness property in ACG §8.3. Multiplication by its
-conjugate preserves linear independence of each finite `e_m^lambda` family.
-Therefore the actual fixed-index transported e-family Gram is positive
-definite and has a strictly positive finite low/transition angle at fixed
-scale. The exact smallest eigenvalue is the weighted observability infimum
-in `research/operators/B3-182-transported-conditioning-gram.md`. No
-scale-uniform rate is obtained; the e/f union, cross-index terms, pole block,
+Paley-Wiener identification and uniqueness property in ACG §8.3.
+Multiplication by its conjugate preserves linear independence of each finite
+`e_m^lambda` family. Likewise, `widehat P_sigma=U^*(1-P_(1/sigma))U` and
+Hardy uniqueness for `H^2_-` show that each fixed `f_n` multiplier is
+nonzero almost everywhere, so a separate finite `f_m^lambda` family also
+retains linear independence. Each of these fixed-index Gram matrices is
+positive definite and has a strictly positive finite low/transition angle
+at fixed scale. The exact smallest eigenvalues are weighted observability
+infima in `research/operators/B3-182-transported-conditioning-gram.md`. No
+scale-uniform rate is obtained; mixed e/f, cross-index terms, the pole block,
 and `delta_lambda=o(g_lambda)` remain open. Continue B3-182 with a
 quantitative growing-frame bound, not another same-index identity.

@@ -4161,13 +4161,17 @@ form is obtained. The source explicitly leaves the needed uniform input open.
 Details in
 `research/operators/B3-182-transported-conditioning-gram.md`.
 
-For a fixed nonzero smoothing mode `e_n`, ACG's Hardy uniqueness lemma
+For a fixed nonzero smoothing mode `e_n`, ACG's Hardy uniqueness property
 implies `M(e_n)` is nonzero almost everywhere. Mellin multiplication by its
 conjugate therefore preserves linear independence of any finite family of
 the orthonormal `e_m^lambda` modes. The actual fixed-`n` transported e-family
 Gram is strictly positive definite at every fixed scale, so its finite
-low/transition principal angle is positive. Its least eigenvalue is the
-weighted observability infimum over that prolate span. This gives no uniform
-lower rate as scale, mode count, or smoothing index grows; e/f and cross-`n`
-cancellations remain open. This is qualitative nondegeneracy only, not the
+low/transition principal angle is positive. The same proof applies to each
+separate f-family because ACG's identity
+`widehat P_sigma=U^*(1-P_(1/sigma))U` identifies its smoothing transform as
+a unimodular multiple of a nonzero `H^2_-` boundary function. Their least
+eigenvalues are the corresponding weighted observability infima. This gives
+no uniform lower rate as scale, mode count, or smoothing index grows; mixed
+e/f and cross-`n` cancellations remain open. This is qualitative
+nondegeneracy only, not the
 `delta_lambda=o(g_lambda)` estimate needed in (73).
