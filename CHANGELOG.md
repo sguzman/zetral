@@ -1884,3 +1884,11 @@ valid Gram lower bound instead requires controlling how all selected
 prolate modes concentrate on the low-weight set. The resulting exact
 conditional criterion does not establish such concentration for ACG.
 Details: `research/operators/B3-185-weight-sublevel-observability.md`.
+
+2026-11-29 follow-up: B3-186 proves that compressions of a bounded positive
+operator with zero spectral bottom to strongly exhaustive cutoff spaces
+have minima tending to zero; unbounded forms require a cutoff form core.
+ACG's support cutoffs are exhaustive, but its conditioning frame is a
+smaller selected pair space with mixed components retained. No transfer to
+the actual ACG Gram was established. Details:
+`research/operators/B3-186-cutoff-compression-degeneration.md`.

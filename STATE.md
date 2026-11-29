@@ -3526,3 +3526,21 @@ blocks. Details: `research/operators/B3-185-weight-sublevel-observability.md`.
 compressed sublevel concentration; do not infer frame degeneration from the
 infinite measure of the sublevel set. Then return to cross-index, mixed e/f,
 and pole terms in the actual concatenated Gram.
+
+### 2026-11-29 continuation — B3-186 cutoff exhaustion test
+
+An increasing strongly exhaustive family of cutoff projections compressing
+a bounded positive multiplier with bottom `0` has least Rayleigh values
+decreasing to `0`; the same is true for an unbounded multiplier if the cutoff
+union is a core for its quadratic form. ACG's `P_t` are support cutoffs and
+increase strongly to the identity. But the source's decomposition retains
+mixed `Range(P_t) intersect Ker(P_hat_t)` pieces, whereas its conditioning
+uses a finite selected near-self-dual pair span. Thus full-range degeneration
+would not itself imply degeneration of the selected Gram. Boundedness/form
+core and pair-span transfer remain unproved; no ACG finite-scale conclusion
+follows. Details: `research/operators/B3-186-cutoff-compression-degeneration.md`.
+
+**Next:** Check whether the fixed-index Mellin multipliers are bounded or
+whether `P_t` is a core for the weighted form, then separately determine if
+the selected near-self-dual pair span captures a low-Rayleigh vector. Keep
+the full mixed/cross-index/pole Gram open.

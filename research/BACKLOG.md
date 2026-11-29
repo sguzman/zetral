@@ -3768,3 +3768,27 @@ correspondence.
   `research/operators/B3-185-weight-sublevel-observability.md`.
 - **Next:** Seek a quantitative ACG prolate concentration estimate, then
   reinstate cross-index, mixed e/f, and pole blocks.
+
+### PWPB-03.85 / B3-186 — Cutoff exhaustion for the weighted Gram (conditional theorem)
+
+- **Question:** Does the vanishing essential lower edge of the fixed-index
+  Mellin multiplier force its compression to larger ACG cutoffs to degenerate?
+- **Prerequisites:** B3-185; spectral theorem for positive multipliers;
+  ACG §8.3 projection decomposition and §8.4 transport expansion.
+- **Expected information gain:** Distinguish full support-cutoff degeneration
+  from conditioning on the selected near-self-dual frame.
+- **Design:** Prove monotone convergence of restricted Rayleigh minima under
+  strongly exhaustive projections; for an unbounded weight, identify whether
+  the cutoff union is a form core. Audit the missing pair-span inclusion.
+- **Acceptance:** State bounded and unbounded-form hypotheses exactly, apply
+  only what ACG establishes, and try to transfer the result to the selected
+  frame without dropping mixed pieces.
+- **Disposition:** The abstract theorem proves the full-range minimum tends
+  to zero when the multiplier is bounded with bottom zero, or under a form
+  core hypothesis. ACG's `P_t` are strongly exhaustive, but the source keeps
+  mixed components and conditions on a smaller finite pair span; boundedness,
+  form core, and pair-span transfer were not established. Hence there is no
+  actual source-Gram degeneration claim. Artifact:
+  `research/operators/B3-186-cutoff-compression-degeneration.md`.
+- **Next:** Resolve multiplier regularity/form core and selected-span transfer
+  separately; preserve cross-index, e/f, transition and pole obligations.

@@ -4245,3 +4245,20 @@ the mixed/pole Gram. Details: `research/operators/B3-185-weight-sublevel-observa
 **Next:** Prove or refute a source-specific bound for the compressed
 low-weight concentration of the selected prolate modes, then include the
 cross-index, e/f and pole blocks. No ACG Gram computation was performed.
+
+### PWPB-03.85 / B3-186 cutoff exhaustion test (2026-11-29)
+
+For increasing projections `Q_t -> I` strongly and bounded `T>=0` with
+`inf spec(T)=0`, the bottom Rayleigh value on `Range(Q_t)` tends to zero;
+for unbounded `T`, the same proof requires the cutoff union to be a form
+core. ACG's support projections `P_t` are strongly exhaustive, but its
+transport decomposition includes mixed pieces and Theorem 8.14 conditions
+on a finite selected near-self-dual pair span. No source statement here
+establishes boundedness/form-core for `W_n=|M(e_n)|^2` or passage from the
+full range to that smaller span. Full-range degeneration therefore remains
+conditional and does not imply selected-Gram degeneration. No actual Gram
+was computed. Details: `research/operators/B3-186-cutoff-compression-degeneration.md`.
+
+**Next:** Audit multiplier boundedness or the weighted form core, and the
+pair-span transfer independently. Do not use full-range degeneration as a
+finite-frame counterexample.

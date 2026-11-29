@@ -93,7 +93,9 @@ For the actual ACG prolate subspaces, determine whether the compressed
 concentration operator on `A_a` has a useful upper bound, preferably from a
 quantitative uncertainty/localization estimate. If not, directly estimate
 the weighted Gram (including mixed blocks) rather than treating the
-infinite-measure sublevel set as evidence of degeneration.
+infinite-measure sublevel set as evidence of degeneration. B3-186 adds a
+conditional strong-exhaustion criterion for the full cutoff ranges and
+explains why it does not automatically pass to the selected pair modes.
 
 ## Literature
 
