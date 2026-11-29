@@ -3298,3 +3298,43 @@ interpreting arbitrary finite defects as positive-measure moments; it does
 not decide the WB-0009 arithmetic sequence or its infinite limit. Next test
 the actual N=1 sequence for Hankel positivity using interval arithmetic.
 Details: `research/operators/B3-149-finite-compression-defect-moments.md`.
+
+## XCVII PWPB-03.4 follow-up — Positive spectral-shift measures (B3-150)
+
+For `C_N=P_N C P_N`, singular-value ideal inequalities imply
+`s_j(C_N)<=s_j(C)` termwise. The difference of singular-value counting
+functions is therefore nonnegative. Layer-cake integration shows
+`D_(N,k)/k` is the `(k-1)`st moment of the finite positive measure with
+density `n_C(sqrt(x))-n_C_N(sqrt(x))`. This refines B3-149: raw `D_(N,k)`
+need not be moments, while dividing by `k` always yields compactly supported
+positive moments in the exact compression model.
+
+Using B3-148's fixed-k trace limit, these measures converge weakly to
+`2 sum_(gamma>0)(m_gamma-1) 1_(0,gamma^-2)(x) dx`. Its density is a tail count
+of multiplicity excess; the measure is not an atomic eigenspace lift. The
+argument is conditional on RH and the source sampling/compression hypotheses,
+and uses standard operator inequalities. A novelty search is still required.
+Next ask whether this tail-count measure can be expressed from
+zero-independent arithmetic data. Full proof and checks:
+`research/operators/B3-150-compression-spectral-shift-measures.md`.
+
+## XCVII PWPB-03.4 follow-up — Arithmetic excess-multiplicity lift (B3-151)
+
+Define `d_k=lim_N D_(N,k)`. Under RH and B3-148, these are the moments
+`2 sum_(gamma>0)(m_gamma-1)gamma^(-2k)` and determine the compact positive
+measure
+`rho=sum 2(m_gamma-1)gamma^-2 delta_(gamma^-2)`. Its atom ratio
+`rho({x})/(2x)` equals the integer excess `m_gamma-1`. A diagonal direct sum
+with signed eigenvalues `+/- x^-1/2` and this fiber dimension, appended to
+Suzuki's simple scalar canonical-system operator, therefore has the full
+analytic multiplicity under the imported RH-conditional Weyl theorem.
+
+This is a conditional operator blueprint assembled from the moment identity
+and the standard integer-measure lift; it is not a proof of RH and may be
+equivalent to B3-58's direct lift from Suzuki's weighted Weyl measure. The
+finite matrices and Taylor moments avoid zero ordinates as inputs, but the
+current replay evaluates Xi directly rather than providing a prime-only
+formula for every `S_k`. Complete source arithmetic, moment problem,
+operator-domain and prior-art audits remain. No novelty or accepted new HP
+construction is claimed. Full derivation and falsification list:
+`research/operators/B3-151-arithmetic-excess-moment-lift.md`.

@@ -2573,10 +2573,41 @@ multiplicity match.
 ## Active campaign — XCVII / PWPB-03.4 (2026-11-29)
 
 The WB-0009 route now has a conditional analytic density/trace limit, six
-replayed interval rows, a separate nonrigorous cross-check, and a generic
-finite-stage moment obstruction. First test whether the actual N=1 arithmetic
-defects have Hankel positivity. Then return to the operator gap: construct
-zero-independent matrix-valued prime-side data whose self-adjoint operator
-has eigenspace dimensions equal to analytic zero multiplicities. Audit
-against B3-58–64 before proposing another scalar-channel lift. Acceptance
-requires an explicit operator plus a proved spectral and multiplicity map.
+replayed interval rows, a separate nonrigorous cross-check, an exact positive
+spectral-shift measure for normalized defects, and a conditional excess-fiber
+operator blueprint. The N=1, k=1..5 Actions run remains pending; it tests
+whether raw arithmetic defects have additional moment structure. B3-151
+reconstructs excess multiplicities from the limiting moments and combines
+them with Suzuki's simple scalar realization. This may simply be an alternate
+presentation of B3-58's direct measure lift; source arithmetic and prior-art
+checks are open, and the Xi Taylor input has not been reduced to a prime-only
+formula. Next audit those gaps and test whether the resulting operator
+contributes anything beyond B3-58. Audit against B3-58–64 before proposing
+another scalar-channel lift. No claim that this proves RH.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.151 (2026-11-29)
+
+B3-150 proves, under RH and B3-148's sampling/compression hypotheses, that
+`D_(N,k)/k` is the moment sequence of the positive measure with density equal
+to the difference of singular-value counting functions for `C` and `P_N C
+P_N`. As `N` grows these measures converge weakly, on a common compact
+interval, to `2 sum_(gamma>0)(m_gamma-1) 1_(0,gamma^-2)(x) dx`. The proof uses
+the singular-value ideal inequality, layer-cake integration and polynomial
+approximation; the limit uses B3-148's trace convergence. This measure
+records multiplicity excess but is not atomic and does not lift it to
+geometric eigenspaces. No Lean proof, novelty claim or independent human
+review. Details: `research/operators/B3-150-compression-spectral-shift-measures.md`.
+
+## PWPB-03.151 — Excess-multiplicity moment lift (2026-11-29)
+
+B3-151 derives the conditional excess measure
+`rho=sum 2(m_gamma-1)gamma^-2 delta_(gamma^-2)` from the limiting arithmetic
+defects. Atom mass divided by twice its location is `m_gamma-1`, so a
+zero-input-free moment definition would supply the missing finite-dimensional
+fibers to Suzuki's scalar simple-spectrum operator. The resulting direct-sum
+candidate has the desired multiplicities under RH plus Suzuki's global Weyl
+theorem. This may be equivalent to the standard lift in B3-58; the arithmetic
+definition, complete matrix/source audit, Xi-to-prime formula and prior art
+are not closed. It is a conditional blueprint, not an accepted new
+Hilbert–Pólya construction or an RH proof. Details:
+`research/operators/B3-151-arithmetic-excess-moment-lift.md`.

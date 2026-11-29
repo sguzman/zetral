@@ -87,7 +87,11 @@ analytic theorems and from any RH implication.
   density and compression trace-limit argument under RH and the stated
   summability. B3-149 gives an exact generic compression counterexample to
   treating finite defects as positive moments. Next test the actual N=1
-  arithmetic defects for Hankel positivity; this has not yet been computed.
+  arithmetic defects for Hankel positivity; an Actions run was queued but is
+  still pending. B3-150 proves the normalized sequence `D_(N,k)/k` is already
+  a positive compact-interval moment sequence and converges weakly to an
+  explicit multiplicity-excess tail-count measure. Details are in
+  `research/operators/B3-150-compression-spectral-shift-measures.md`.
   Do not use the unrelated arXiv
   identifier embedded in the PDF as its bibliographic source. Details:
   `research/operators/B3-146-trace-power-multiplicity-defect.md`.
@@ -2347,3 +2351,61 @@ campaign transitions; do not imply background monitoring between sessions.
 - **Acceptance:** Auditable interval signs, reproducible workflow artifact,
   independently checked moment indexing. No implication for all N or
   geometric multiplicities.
+
+**Disposition:** The generic `D_(N,k)` moment question does not need the
+proposed Hankel experiment after B3-150: its normalization by `k` is always a
+positive moment sequence for exact compressions. The queued N=1 run can still
+test extra structure of the unnormalized arithmetic defects. No conclusion
+about that structure until its interval artifact is read.
+
+## PWPB-03.150 — Limit of normalized compression-defect measures (active)
+
+- **Precise question:** Does the normalized finite trace defect define a
+  positive measure, and does that measure converge to one that encodes zero
+  multiplicity excess?
+- **Hypotheses/prerequisites:** RH, compact self-adjoint inverse-ordinate
+  operator, `sum m_gamma/gamma^2<infinity`, sampled compression `C_N=P_NCP_N`,
+  and B3-148's trace-power limit.
+- **Expected information gain:** A positive spectral-shift representation
+  that links finite compressions to the analytic multiplicity excess while
+  clarifying what it cannot say about eigenspace dimensions.
+- **Design:** Apply singular-value compression inequality, layer-cake
+  identity, then identify the limiting density and use compact support plus
+  moment convergence for weak convergence. Falsify factors and indexing
+  against B3-149 and B3-148.
+- **Acceptance/verification:** Exact measure formulas, finite mass,
+  nonnegative density, all moments, common support and weak convergence.
+  Keep RH/source assumptions explicit; compare existing spectral-shift
+  literature before any novelty statement.
+- **Current result:** B3-150 establishes the conditional theorem at the
+  stated level. B3-151 gives a conditional moment-based excess-fiber
+  blueprint to combine with Suzuki's simple scalar operator. It may duplicate
+  B3-58's direct spectral-measure lift; source arithmetic, Xi-to-prime
+  representation and prior-art audit remain open.
+
+## PWPB-03.151 — Moment reconstruction of excess multiplicity (active)
+
+- **Hypothesis/question:** Limits of finite arithmetic defects define a
+  positive compactly supported moment measure whose atoms recover
+  multiplicity excess, allowing a direct-sum correction to Suzuki's scalar
+  simple-spectrum operator.
+- **Prerequisites:** B3-147 arithmetic matrix formulas, B3-148 trace limit,
+  B3-150 positive spectral-shift result, Suzuki's RH-conditional Weyl
+  theorem, and B3-58–64 rank/lift audits.
+- **Expected information gain:** An independent arithmetic reconstruction
+  of geometric multiplicity fibers, or evidence this is only a repackaging
+  of the known weighted-Weyl-measure lift.
+- **Design:** Define `d_k=lim_N D_(N,k)` from zero-free finite-stage data;
+  under RH identify its unique compact moment measure
+  `rho=sum 2(m_gamma-1)gamma^-2 delta_(gamma^-2)`. Recover integer fiber
+  sizes `rho({x})/(2x)`, build the signed inverse-square-root correction,
+  and direct-sum it with Suzuki's scalar operator.
+- **Falsification/dependencies:** Check moment indexing, positivity,
+  compact support, integer atom ratios, compact resolvent and exact signed
+  spectral map. Audit whether `S_k` has an explicit zero-free prime-side
+  representation; the current replay evaluates Xi directly. Compare B3-58
+  and WB-0009 before any novelty statement.
+- **Acceptance:** Fully specified zero-input-free data, rigorous existence
+  and uniqueness of the measure, self-adjoint domain, exact multiplicity
+  correspondence under stated hypotheses, and source/prior-art audit. Do not
+  claim this proves RH.

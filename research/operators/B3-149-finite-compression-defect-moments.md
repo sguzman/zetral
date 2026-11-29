@@ -36,12 +36,10 @@ sequence, so this counterexample does not contradict that limit theorem.
 The calculation is elementary and standard in spirit; no novelty claim,
 Lean formalization, or human review is claimed.
 
-## Next test
+## Follow-up
 
-Test the actual smallest arithmetic compression sequence at fixed `N=1` for
-Hankel positivity across several powers, with exact/interval arithmetic on a
-free Actions runner if the existing workflow can be extended cheaply. First
-derive a stable method for evaluating a range of `k` without changing the
-published certificate path. A failure would only block a positive-measure
-interpretation at that finite stage; success would not prove positivity for
-all `N,k` or supply geometric multiplicities.
+B3-150 shows that for an exact compression the normalized defects
+`D_(N,k)/k`, unlike the raw `D_(N,k)`, always form a positive moment sequence.
+The queued N=1 calculation remains useful only for testing extra properties
+of the unnormalized arithmetic sequence. Neither sequence identifies
+geometric multiplicity without a separate operator theorem.

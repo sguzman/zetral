@@ -97,6 +97,13 @@ assumptions. B3-149 records a generic finite-compression moment obstruction;
 testing the actual N=1 arithmetic moment sequence is the next experiment.
 No independent Zetral implementation has yet been written.
 
+B3-150 proves a positive measure representation for the normalized defects
+`D_(N,k)/k` of exact compressions and weak convergence to the multiplicity-
+excess tail-count measure from B3-148. The result is conditional on RH and
+the sampling/compression hypotheses. It provides no geometric multiplicity
+operator and carries no novelty claim. Full derivation:
+`research/operators/B3-150-compression-spectral-shift-measures.md`.
+
 ## 2026-11-28 — PWPB-03.54 scale-explicit isolated tail
 
 Derived a finite-rank Taylor bound for prolate singular values beyond the
@@ -1816,3 +1823,14 @@ rank two at any phase. This conditionally rules out that architecture if a
 multiple zero exists; it does not rule out all-simple zeros or general
 matrix operators. Details and limits:
 `research/operators/B3-63-one-prime-finite-range-matrix-rank-obstruction.md`.
+
+B3-150 proves that exact compression defects normalized by `k` form positive
+moments, with weak limit given by the multiplicity-excess tail-count density.
+B3-151 derives a conditional route from the unnormalized limiting defects to
+an atomic excess-multiplicity measure, then adds the corresponding signed
+fibers to Suzuki's simple scalar realization. This may be equivalent to
+B3-58's direct integer-weighted measure lift. The Xi Taylor input still lacks
+an independently derived prime-only evaluation, and source/prior-art audits
+remain open. No new Hilbert–Pólya construction or RH proof is claimed. Details:
+`research/operators/B3-150-compression-spectral-shift-measures.md` and
+`research/operators/B3-151-arithmetic-excess-moment-lift.md`.
