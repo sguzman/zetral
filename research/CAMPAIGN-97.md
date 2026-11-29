@@ -4454,7 +4454,13 @@ and a Hilbert--Pólya spectral theorem separate.
 **Correction:** This literature item was already covered by B3-86 and the
 2026-11-28 STATE refresh. The 2026-11-29 web check only reconfirmed the
 existing scope; it is not a new discovery or a separate campaign result.
-Resume with a genuinely open backlog item.
+
+**Next investigation:** Resume active B3-182 at its first source-specific
+quantitative target: for a fixed ACG smoothing vector, bound the Mellin mass
+of every unit vector in the growing selected prolate subspace on the
+low-weight set `{|M(e_n)|^2<a}`. Try an explicit inequality or a sequence
+showing the proposed uniform concentration bound fails. Keep separate
+`e`/`f`, cross-index and pole blocks outside the claim until they are proved.
 
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 

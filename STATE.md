@@ -3763,5 +3763,12 @@ audited in B3-86. The source distinguishes the Friedrichs form operator from
 the differentiation extension and says the zeta zeros are not eigenvalues
 of the former; the operator numerics and classical Weil criterion do not
 add a new multiplicity-sensitive HP correspondence. No new literature
-finding is claimed. Select the next investigation from the open active
-backlog rather than repeating this audit.
+finding is claimed.
+
+**Next selected investigation:** Continue active B3-182. First seek a
+source-specific uniform estimate for the Mellin mass of unit vectors in the
+growing selected prolate subspace on the low-weight set
+`{|M(e_n)|^2<a}`, or construct an actual source sequence that falsifies the
+needed concentration bound. This is the prerequisite for the exact
+weighted-observability lower bound in B3-185; later include cross-index,
+mixed `e/f`, and pole terms only after their separate estimates.

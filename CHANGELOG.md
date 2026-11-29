@@ -1999,4 +1999,7 @@ audit pointer; B3-160 remains authoritative. Details:
 
 The same follow-up's web search re-surfaced Kim et al. arXiv:2607.24830,
 already screened in B3-86 and the 2026-11-28 literature refresh. No new
-operator correspondence or literature result was found.
+operator correspondence or literature result was found. The next selected
+investigation is active B3-182's source-specific low-weight concentration
+bound for the growing prolate frame, with an actual-generator counterexample
+as the falsification target.

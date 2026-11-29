@@ -4109,4 +4109,7 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   `research/operators/B3-197-boundary-residue-rank-and-fiber-visibility.md`.
 - **Next:** The candidate numerical Suzuki-operator paper is already screened
   in B3-86 and the literature radar. Do not repeat that audit; choose the next
-  open operator question from the active backlog.
+  open operator question from the active backlog. Current selection:
+  continue B3-182 with a source-specific low-weight concentration estimate
+  for its growing selected prolate subspace, or a counterexample from the
+  actual ACG generators. See the active B3-182 entry above.
