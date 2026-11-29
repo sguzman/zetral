@@ -260,3 +260,15 @@ Hardy kernels in the weighted form norm; the source's selected, scale-varying
 spans and possible mixed range components are not shown to provide it. No
 finite-scale counterexample or decay rate follows. Full derivation:
 `research/operators/B3-198-hardly-weighted-gram-collapse.md`.
+
+## Mixed cutoff kernel (B3-199)
+
+The scale-`t` mixed space `Range(P_t) intersect Ker(P_hat_t)` is exactly
+`Ker((1-P_(1/t)) U P_t)` by ACG's identity
+`P_t P_hat_t P_t=Gamma_t^*Gamma_t`. The source retains this kernel in its
+pair decomposition and does not prove it vanishes. Prior results for the
+archimedean factor and for an individual prime do not decide the product
+symbol. Consequently the full Hardy-range result above cannot be transferred
+by treating the near-self-dual pair modes as a complete basis. Keep the mixed
+component explicit until a full-product kernel theorem or estimate is proved.
+Audit: `research/operators/B3-199-semilocal-mixed-kernel-audit.md`.

@@ -3791,3 +3791,20 @@ counterexample or lambda-rate follows. Details:
 the actual selected prolate spans along a specified growing-`lambda` path;
 otherwise derive a source-specific localization/Remez estimate. B3-182 stays
 active.
+
+### 2026-11-29 continuation — B3-199 semilocal mixed-kernel audit
+
+ACG's mixed cutoff summand is exactly `Ker((1-P_(1/t)) U P_t)`, the kernel
+of its compact Hankel block. The source retains this summand in its pair
+decomposition and does not establish its vanishing. Prior work proves the
+archimedean block injective and each individual prime block has an
+infinite-dimensional kernel; neither fact determines the full product's
+kernel because Hankel off-diagonal blocks do not multiply independently.
+This corrects the assumption that the near-self-dual pair modes automatically
+span the full support cutoff. It is a source-level reduction, not proof the
+mixed space is nonzero. Details: `research/operators/B3-199-semilocal-mixed-kernel-audit.md`.
+
+**Next:** Characterize `Ker((1-P) U P)` for the actual gamma-times-prime
+symbol. If its vanishing remains unresolved, return to the selected-frame
+weighted-form approximation with the mixed summand kept explicit; B3-182
+remains active.

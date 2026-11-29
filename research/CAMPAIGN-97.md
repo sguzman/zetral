@@ -4481,6 +4481,22 @@ selected prolate spans along a specified growing-scale path. If unavailable,
 derive a source-specific localization or finite-dimensional Remez estimate;
 then return to mixed, cross-index and pole Gram blocks.
 
+### B3-199 semilocal mixed-kernel audit (2026-11-29)
+
+The mixed term in ACG's pair expansion is exactly the kernel of its compact
+Hankel block `(1-P_(1/t)) U P_t`. ACG explicitly keeps the mixed summands
+and takes the pair eigenvectors only modulo them. Connes--Consani's
+arXiv:2008.10974v1 proves the archimedean block injective, but an individual
+prime block has the infinite-dimensional kernel `B_p H^2`; neither result
+settles the gamma-times-prime product because the Hankel block of a product
+contains additional mixed terms. This is an audited unresolved dependency,
+not evidence the actual semilocal kernel is nonzero. Details:
+`research/operators/B3-199-semilocal-mixed-kernel-audit.md`.
+
+**Next:** Characterize the kernel of the full product block from its
+analytic/coanalytic factorization; preserve the mixed space in all finite
+frame estimates until its status is proved.
+
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 
 An exact compact positive operator on `ell^2` has singular values exactly

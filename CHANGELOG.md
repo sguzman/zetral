@@ -2012,3 +2012,11 @@ does not transfer to ACG's finite scale-varying prolate frame without a
 weighted form-core approximation theorem. No actual-generator
 counterexample, lambda-rate, RH consequence or novelty claim. Full note:
 `research/operators/B3-198-hardly-weighted-gram-collapse.md`.
+
+2026-11-29 B3-199 identifies ACG's mixed support-cutoff subspace with the
+kernel of its compact semilocal Hankel block. The source retains this space;
+existing factor results (injective archimedean block, nontrivial single-prime
+kernel) do not decide the full gamma-times-prime product. This is a bounded
+source audit, not a proof the full kernel is nonzero or an ACG Gram
+counterexample. Details:
+`research/operators/B3-199-semilocal-mixed-kernel-audit.md`.

@@ -4140,3 +4140,28 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
 - **Next dependency:** Prove or disprove weighted-form approximation for the
   actual selected prolate spans along a specified growing-scale path, then
   resume the mixed and cross-index Gram obligations in B3-182.
+
+### PWPB-03.85 / B3-199 — Semilocal mixed-cutoff kernel (bounded audit)
+
+- **Question:** Is `Range(P_t) intersect Ker(P_hat_t)` zero for the actual
+  semilocal gamma-times-prime multiplier, or does it contain additional
+  directions beyond ACG's near-self-dual pair vectors?
+- **Prerequisites:** ACG v1 equation (60), decomposition (61), Proposition
+  8.12; Connes--Consani arXiv:2008.10974v1 §2 and Proposition 3.11.
+- **Expected information gain:** Decide whether the pair vectors can exhaust
+  the support-cutoff Hardy range and whether B3-198's ambient result can be
+  transferred through a complete pair basis.
+- **Design:** Reduce the mixed space to the kernel of
+  `(1-P_(1/t)) U P_t`; audit injectivity results for each factor and derive
+  the block-product identity, retaining all mixed Hardy-projection terms.
+- **Acceptance:** Prove injectivity for the full product, construct a
+  nonzero full-product kernel vector, or delimit the exact unresolved
+  factorization condition. Individual-factor results do not suffice.
+- **Disposition:** The exact kernel identity is established. ACG retains the
+  mixed summands; prior work gives an injective archimedean block and a
+  nontrivial infinite-dimensional kernel for an individual prime block, but
+  neither decides the full product. This is a source audit, not a result on
+  the actual kernel dimension or a finite Gram counterexample.
+- **Artifact:** `research/operators/B3-199-semilocal-mixed-kernel-audit.md`.
+- **Next dependency:** Characterize the full gamma-times-prime Hankel kernel;
+  until then, retain the mixed component in B3-182 weighted-frame estimates.
