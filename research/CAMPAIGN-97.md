@@ -3485,3 +3485,39 @@ archimedean and pole term controlled. Do not assume a formal interchange of
 the inverse-square moment expansion and prime-power sum; justify convergence
 or record a precise obstruction. This is PWPB-03.158, an arithmetic-input
 question for the existing conditional lift, not an operator construction.
+
+### PWPB-03.158 result — shifted prime resolvent and center barrier (2026-11-29)
+
+Under RH, the paired Hadamard product gives
+`xi'/xi(1/2+a)=2a sum_(gamma>0)m_gamma/(gamma^2+a^2)`. For real `a>1/2`,
+writing `s=1/2+a` and using the Euler series gives the exact absolutely
+convergent prime-power expression
+`1/s+1/(s-1)-log(pi)/2+psi(s/2)/2-sum Lambda(n)n^(-s)` for the numerator.
+The target moments `S_k` are the Taylor coefficients of the resolvent at
+`a=0`. The ordinary Dirichlet series only converges for `s>1`, so the
+center is reached only by analytic continuation or a separately proved
+regularization; the naive prime sum diverges there. This identifies a
+specific limitation of the direct resolvent route, not a no-go for all
+prime-side formulas. Derivation and source review are in
+`research/operators/B3-158-prime-resolvent-and-center-barrier.md` and
+`literature/prime-resolvent-and-operator-audit-2026-11-29.md`.
+
+### PWPB-03.159 result — source weights do not supply geometric multiplicities (2026-11-29)
+
+The statement-level audit of Suzuki arXiv:2611.33001v1 §§1, 2.1, 4.3,
+7.1–7.2, 8.1–8.2 confirms that the prime-defined local canonical system has
+simple local extension spectra; under RH its global scalar Weyl function is
+`i xi'/xi(1/2-iz)` and its Herglotz measure has atom mass `m_gamma` at each
+zero ordinate. Direct residue calculation confirms the sign and mass.
+The limiting characteristic factor contains each distinct ordinate once,
+while the Weyl residues retain analytic multiplicity. The source therefore
+provides support and weights, not geometric eigenspace dimensions. B3-151's
+fiber correction remains unitarily equivalent to the established B3-58
+measure lift, so no new operator architecture was found. This is a bounded
+source reading; proofs of Suzuki's cited global spectral theorem remain
+imported. Full audit: `research/operators/B3-159-suzuki-weighted-spectrum-vs-eigenspaces.md`.
+
+Next PWPB-03.160 tests whether the zero-free scalar excess moments determine
+canonical matrix-valued residue ranks or only their traces. Begin with a
+two-atom/two-channel countermodel, prove the finite-dimensional residue-rank
+fact, and compare any lift with B3-58 before claiming a new construction.

@@ -2551,7 +2551,7 @@ about that structure until its interval artifact is read.
   approximation are spelled out in B3-157. Conditional; no Lean proof or
   novelty claim.
 
-## PWPB-03.158 — Prime-power explicit formula for Xi Taylor moments (ready)
+## PWPB-03.158 — Prime-resolvent continuation for Xi Taylor moments (complete at bounded scope)
 
 - **Precise question:** Can the `S_k` used in the limiting excess-multiplicity
   moments be expressed as an absolutely convergent prime-power sum plus
@@ -2575,4 +2575,68 @@ about that structure until its interval artifact is read.
   prime-power weights and rigorous absolute/conventional convergence, checked
   independently against the eta-series identity at finite orders. Otherwise
   record the precise gap and pivot to operator source correspondence.
-- **Status:** Next bounded investigation; no result claimed.
+- **Result:** Under RH the paired Hadamard product gives
+  `xi'/xi(1/2+a)=2a sum_(gamma>0)m_gamma/(gamma^2+a^2)`. For real `a>1/2`,
+  the right side has the ordinary absolutely convergent prime expression
+  `1/s+1/(s-1)-log(pi)/2+psi(s/2)/2-sum Lambda(n)n^(-s)`, with
+  `s=1/2+a`. The inverse-zero moments are Taylor coefficients at `a=0`.
+  The prime series diverges for `s<=1` and the standard explicit-formula
+  analytic strip is lost at `a<=1/2`; continuation of the combined
+  zeta/gamma/pole expression is possible but does not supply an ordinarily
+  convergent prime series. This is a barrier to the direct route, not a
+  no-go for other regularizations. Full derivation: B3-158.
+- **Prior art:** Guinand (1948), Bombieri (2000, §V), Suzuki
+  arXiv:2611.33001v1, and Redmond--Ryavec arXiv:2209.10522v1 are recorded in
+  `literature/prime-resolvent-and-operator-audit-2026-11-29.md`. No novelty
+  claim.
+
+## PWPB-03.159 — Multiplicity weights versus eigenspace dimension in the Suzuki route (complete source-level audit)
+
+- **Precise question:** Does Suzuki's prime-defined 2x2 canonical system
+  realize analytic zero multiplicity as geometric eigenspace dimension?
+- **Evidence/design:** Inspect v1 §§1, 2.1, 4.3, 7.1–7.2 and 8.1–8.2. Check
+  local extension multiplicities, global Weyl function, Herglotz residues,
+  limiting characteristic function, and normalized kernel rank. Independently
+  verify the residue sign and compare a scalar measure weight with spectral
+  projection rank.
+- **Finding:** Local self-adjoint extension eigenspaces are one-dimensional.
+  Under RH the global Weyl function is `i xi'/xi(1/2-iz)` and its scalar
+  spectral measure has atom mass `m_gamma`; this is a weight, not geometric
+  multiplicity. The limiting characteristic factor uses each distinct
+  ordinate once, while the Weyl residue carries `m_gamma`. Hence the source
+  supplies support plus weights, not a multiplicity-sensitive eigenspace
+  construction. B3-151/152's conditional fiber correction is already
+  equivalent to the standard measure lift (B3-58), so this audit finds no
+  new architecture.
+- **Verification/scope:** Primary source v1 read at the cited sections; the
+  source proof and Suzuki 2023 global screw theorem remain imported. The Weyl
+  residue sign is checked directly. No independent human review, Lean proof,
+  novelty claim or RH proof. Details: B3-159.
+
+## PWPB-03.160 — Arithmetic matrix-valued multiplicity lift (ready)
+
+- **Precise question:** Can the zero-free excess moment measure from B3-151
+  be promoted to a canonical matrix-valued Herglotz/canonical-system object
+  whose residue ranks equal the multiplicities, without importing the zero
+  locations or simply restating the known direct-sum lift?
+- **Prerequisites:** B3-58 and B3-151/152; scalar Herglotz residues; spectral
+  multiplicity theory for boundary observation maps; source domain and
+  compact-resolvent results for Suzuki's system.
+- **Expected information gain:** A positive result would produce a genuine
+  multiplicity-sensitive HP operator from the arithmetic moment data; a
+  negative result could prove that scalar moments determine only trace
+  weights, leaving matrix residue directions unconstrained or equivalent to
+  the direct sum.
+- **Design/falsification:** First prove the finite-dimensional matrix
+  Herglotz fact that atom-residue rank is at most the corresponding
+  eigenspace dimension and characterize equality under a cyclic/observable
+  boundary map. Then test whether the moments `d_k` canonically determine
+  positive matrix residues or only their traces. Try a two-atom/two-channel
+  countermodel with identical scalar trace moments but inequivalent residue
+  ranks. Compare any construction to B3-58 by unitary equivalence.
+- **Acceptance:** Exact positivity, domains, compact resolvent, residue-rank
+  theorem, zero-free arithmetic specification, and a proof of equivalence or
+  non-equivalence to B3-58. Keep RH and Suzuki's source theorem explicit;
+  no claim that an operator alone proves RH.
+- **Status:** Next bounded investigation. Literature comparison and
+  counterexample attempt required before any novelty claim.

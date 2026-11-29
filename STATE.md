@@ -2745,3 +2745,35 @@ terms controlled. This is not yet a Hilbert--Pólya construction. The full
 question, design and acceptance criteria are in `research/BACKLOG.md` and
 `research/CAMPAIGN-97.md`. No RH proof, novel operator, or independent human
 review is claimed.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.159 (2026-11-29)
+
+PWPB-03.158 derived the RH-conditional resolvent identity
+`xi'/xi(1/2+a)=2a sum_(gamma>0)m_gamma/(gamma^2+a^2)`. For `a>1/2`, its
+completed-zeta logarithmic derivative has an absolutely convergent
+prime-power expansion with explicit pole and gamma terms. The desired `S_k`
+are Taylor coefficients at `a=0`; the ordinary Euler series stops at
+`Re(s)>1`, so continuation or a new regularization is required and the naive
+prime sum diverges at the center. This closes that direct route at a precise
+gap, not all possible prime-side formulas. Note and sources:
+`research/operators/B3-158-prime-resolvent-and-center-barrier.md` and
+`literature/prime-resolvent-and-operator-audit-2026-11-29.md`.
+
+PWPB-03.159 read Suzuki arXiv:2611.33001v1 §§1, 2.1, 4.3, 7.1–7.2,
+8.1–8.2. The prime-defined local canonical system has simple extension
+eigenspaces; under RH the global Weyl function has scalar spectral measure
+with atom weights `m_gamma`, verified by the residue sign. These weights do
+not establish geometric multiplicity. The limiting characteristic factor
+uses each distinct ordinate once, matching the existing multiplicity barrier.
+This is a bounded source-level audit; the cited global theorem remains
+imported. No new architecture or novelty claim. Details:
+`research/operators/B3-159-suzuki-weighted-spectrum-vs-eigenspaces.md`.
+
+Next active question PWPB-03.160: can scalar arithmetic excess moments
+canonically determine matrix-valued Herglotz residue ranks, rather than only
+trace weights? Begin with the atom-residue rank theorem and an explicit
+two-channel countermodel, then compare any construction against B3-58's
+known direct lift. Full design and acceptance requirements are in
+`research/BACKLOG.md` and `research/CAMPAIGN-97.md`. No independent human
+review, Lean verification, RH proof, or new Hilbert–Pólya correspondence is
+claimed.
