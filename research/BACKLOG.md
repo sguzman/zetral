@@ -3842,3 +3842,25 @@ correspondence.
   Artifact: `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
 - **Next:** Analyze the actual aggregate block's tail lower bound/cancellation;
   do not infer individual eigenvector regularity from singular-value decay.
+
+### PWPB-03.87 / B3-189 — Singular-value decay versus form regularity
+
+- **Question:** Can even sharp `s_n(K) ~ n^(-1/2)` force eigenvectors of
+  `K*K` into the weighted form domain needed for cutoff exhaustion?
+- **Prerequisites:** Closed-form domains; compact positive spectral theorem;
+  the ACG singular-vector equation.
+- **Expected information gain:** Falsify rate-only regularity arguments and
+  sharpen the required operator-specific estimate.
+- **Design:** Construct a compact positive diagonalizable operator with the
+  exact claimed rate and an eigenvector outside a chosen closed form domain.
+- **Acceptance:** Exact form, norm, compactness, singular values and
+  eigenvector calculations; explicitly separate the model from ACG.
+- **Disposition:** On `ell^2`, use `q[x]=sum n^2|x_n|^2` and a unit vector
+  proportional to `(1/n)`, which is outside `D(q)`. Extend it to an ONB and
+  assign `K` eigenvalues `n^(-1/2)` in that basis. Then its singular values
+  attain the exact rate while this vector remains a `K*K` eigenvector outside
+  `D(q)`. This proves rate-only form regularity fails abstractly, not for
+  ACG. Artifact:
+  `research/operators/B3-189-singular-rate-eigenvector-form-obstruction.md`.
+- **Next:** Prove operator-specific regularization/core for ACG's actual
+  block, or move to the selected-frame low-weight concentration estimate.

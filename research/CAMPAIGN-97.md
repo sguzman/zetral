@@ -4298,3 +4298,17 @@ regularity for individual singular vectors. Details:
 **Next:** Derive a direct tail lower bound for the actual several-prime
 Hankel block (or identify a cancellation mechanism); separately test whether
 its eigen-equation yields a weighted regularity estimate for fixed `e_n`.
+
+### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
+
+An exact compact positive operator on `ell^2` has singular values exactly
+`n^(-1/2)` while one eigenvector of `K*K` lies outside a prescribed closed
+weighted-form domain. Thus even sharp singular-value decay cannot supply the
+form-domain regularity missing in B3-186. This is an abstract countermodel,
+not the ACG operator; an operator-specific smoothing or core theorem remains
+necessary. Details:
+`research/operators/B3-189-singular-rate-eigenvector-form-obstruction.md`.
+
+**Next:** Seek a mapping property for the actual ACG block and its adjoint
+into the fixed-index Mellin form domain, or prove a direct support-cutoff
+form-core theorem. Continue the multi-prime tail audit independently.

@@ -3585,3 +3585,20 @@ Details: `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
 or cancellation, while keeping fixed-eigenvector weighted regularity as a
 separate open question. Do not claim RH or Hilbert--Pólya progress from this
 source audit alone.
+
+### 2026-11-29 continuation — B3-189 singular-rate form-domain countermodel
+
+An exact abstract model closes the rate-only inference: on `ell^2`, choose
+the closed form `q[x]=sum n^2|x_n|^2` and a unit vector proportional to
+`(1/n)`, which is not in its form domain. Extending this vector to an
+orthonormal basis and defining positive compact `K` diagonally with
+eigenvalues `n^(-1/2)` gives exactly that singular-value rate while the
+chosen vector is still an eigenvector of `K*K` outside `D(q)`. This does not
+model ACG; it proves only that the singular-value rate cannot establish the
+form regularity needed by B3-186 without an operator-specific mapping/core
+argument. Details:
+`research/operators/B3-189-singular-rate-eigenvector-form-obstruction.md`.
+
+**Next:** Prove ACG-specific smoothing/form-core control or return to a direct
+selected-frame low-weight concentration estimate; continue the separate
+multi-prime aggregate singular-value audit.

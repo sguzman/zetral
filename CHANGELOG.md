@@ -11,6 +11,15 @@ unresolved source-dependency audit, not a disproof or a new asymptotic; the
 multi-prime Hilbert--Schmidt conclusion is not settled by that upper bound.
 Details: `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
 
+## 2026-11-29 — PWPB-03.87 singular-value/form regularity obstruction
+
+An exact compact positive model has singular values `n^(-1/2)` and a
+`K*K` eigenvector outside a prescribed closed weighted-form domain. Therefore
+even a sharp rate cannot by itself justify the form-core step for the ACG
+cutoffs. This is an abstract limitation; no conclusion about ACG's actual
+operator follows. Details:
+`research/operators/B3-189-singular-rate-eigenvector-form-obstruction.md`.
+
 ## 2026-11-28 — PWPB-03.142 conditional boundary-Herglotz spectral audit
 
 Retrieved the exact pinned boundary-resolvent manuscript and hand-rederived
