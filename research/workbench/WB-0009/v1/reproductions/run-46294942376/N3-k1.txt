@@ -1,0 +1,7 @@
+N 3 k 1 dim 46 prime powers 98 largest prime power 401
+S_k [0.0462099862308379415778676208607 +/- 2.20e-32]
+trace [0.0280820846818795054178303879405 +/- 2.37e-32]
+D_{N,k} [0.018127901548958436160 +/- 3.73e-23]
+2/T^2k [0.010011515445295487776 +/- 5.04e-23]
+strict test D < 2/T^2k certified: False
+time 0.4 s (functionals 0.4 s)

@@ -1,8 +1,8 @@
 # B3-173 — Arithmetic first-moment bound for the projection tail
 
-Date: 2026-11-29. Status: analytic inequality established; N=2..6 Arb
-replay queued on GitHub Actions. No growing-N computation has yet been
-verified for this investigation.
+Date: 2026-11-29. Status: analytic inequality and N=1..6 Arb interval
+replay complete on GitHub Actions. This gives a useful finite-stage bound,
+not an asymptotic rate.
 
 ## Exact operator inequality
 
@@ -64,13 +64,33 @@ independent implementation, and is too coarse to give a small projection
 tail bound. A distinct mpmath implementation agrees at N=1 to its displayed
 precision but is not rigorous.
 
-The N=2..6 test runs the pinned Arb program at `k=1`, with Nix and pinned
-Python dependencies, on a free GitHub Actions runner. N=1 is repeated as a
-control. The separate mpmath implementation cross-checks N=1..4 at displayed
-precision only. Detailed output is uploaded even on failure; the compact
-summary records source hash, environment, dimensions, intervals and elapsed
-times. The workflow uses the existing WB-0009 source hash and cache.
+The first-moment scope of `.github/workflows/b3-147-wb0009-small-replay.yml`
+ran on a free standard runner with Python 3.12.12, Nix and the existing
+hash-pinned dependencies. Arb intervals were:
 
-The experiment asks whether the arithmetic upper bound materially decreases
-or stalls at an excess term; neither outcome is an asymptotic theorem. No
-local high-cost computation is used.
+| `N` | `dim(V_N)` | `D_(N,1)` (Arb enclosure center) |
+|---:|---:|---:|
+| 1 | 2 | 0.045214213955662242947 |
+| 2 | 14 | 0.028706170599814177314 |
+| 3 | 46 | 0.018127901548958436160 |
+| 4 | 126 | 0.011046245971598891237 |
+| 5 | 318 | 0.0067219816299294606892 |
+| 6 | 766 | 0.0040861100041472469694 |
+
+Each enclosure is narrower than `4.2e-22`; the exact radii, source hash,
+runtime environment and mpmath rows are in
+`research/workbench/WB-0009/v1/reproductions/run-46294942376/`. The separate
+mpmath implementation agrees with Arb at displayed precision for N=1..4;
+it is a floating-point cross-check, not a proof. The deposited Arb program
+was replayed with source hash
+`5496d3d60be685df15fcb55b3b5f2e836f8903ea09164bca21fd3eb8f3346591`; the
+runner output is a reproducible interval computation but not an independent
+implementation or human audit.
+
+The exact nested-compression argument gives monotonicity in N. Consequently,
+conditional on RH and the B3-148 sampling model, the N=5 interval proves
+`E_N<0.006722` for every `N>=5`, and N=6 proves `E_N<0.004087` for every
+`N>=6`. The same arithmetic inequality bounds the total multiplicity excess
+`d_1` by `0.004087`. These are finite global bounds on the weighted error,
+not a decay rate; `D_(N,1)` may tend to `d_1>0`. No extrapolation from the
+six finite rows is made.

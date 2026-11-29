@@ -3201,11 +3201,25 @@ limit already established by B3-148, not an effective or stronger rate: the
 finite-N threshold depends on the uncomputed `delta(T0)`. Full two-parameter
 argument: `research/operators/B3-172-fixed-window-gap-modulus.md`.
 
-Next B3-173 investigates an arithmetic finite-stage bound: since
-`E_N<=||C-C_N||_2^2<=D_(N,1)` under the RH sampling model, can a certified
-WB-0009 first-moment defect at a moderate N give a zero-free (conditional on
-RH) numerical upper bound for the whole projection tail? Nested compression
-monotonicity would extend any such finite bound to all later N. Existing
-N=1 first-moment evidence is too coarse (`D_(1,1)≈0.0452`); the next check is
-an exact interval replay at N=2…6 on GitHub Actions, with a clear stop if the
-defect plateaus at a non-negligible multiplicity excess.
+### B3-173 result — arithmetic first-moment projection bounds (2026-11-29)
+
+The first-moment relation `E_N<=||C-C_N||_2^2<=D_(N,1)` and nested-space
+monotonicity turn a single arithmetic interval into a bound for every later
+N. The pinned Arb GitHub Actions replay certified `D_(5,1)` with center
+`0.0067219816299294606892` and radius `3.81e-23`, and `D_(6,1)` with center
+`0.0040861100041472469694` and radius `2.09e-23`. Thus, conditional on RH
+and B3-148, `E_N<0.006722` for every `N>=5` and `E_N<0.004087` for every
+`N>=6`. Values decrease monotonically from `0.0452142` at N=1 through all
+six tested rows. The separate mpmath replay matches N=1..4 at printed
+precision but is non-rigorous. The Arb program is the deposited WB-0009 code,
+not an independent implementation; the run is no asymptotic decay proof
+because `D_(N,1)` may converge to multiplicity excess. Full environment,
+hash and outputs:
+`research/workbench/WB-0009/v1/reproductions/run-46294942376/`.
+
+Next B3-174 independently audits the primary-source link between Suzuki's
+prime-defined canonical system, its Weyl function `i xi'/xi`, and the
+multiplicity-weighted atomic spectral measure. In particular, verify exactly
+what is proved about pole residues, spectral weights, geometric eigenspace
+multiplicity, and imported hypotheses; no operator claim should conflate
+these.

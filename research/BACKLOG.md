@@ -3238,7 +3238,7 @@ about that structure until its interval artifact is read.
   manually; no numerical/Lean verification or novelty claim. Full proof:
   `research/operators/B3-172-fixed-window-gap-modulus.md`.
 
-## PWPB-03.172 / B3-173 — Arithmetic first-moment bound for projection error (active)
+## PWPB-03.172 / B3-173 — Arithmetic first-moment bound for projection error (complete, finite scope)
 
 - **Question:** Can the exact WB-0009 first-moment compression defect give a
   useful finite-stage upper bound on the actual weighted projection tail
@@ -3259,10 +3259,52 @@ about that structure until its interval artifact is read.
   asymptotic proof.
 - **Dependencies:** B3-147 through B3-150, B3-163, B3-168; pinned
   `enclose_trace_defect.py` and GitHub Actions workflow.
-- **Acceptance:** Exact interval outputs pass the arithmetic identity and
-  monotonicity audit, are persisted with reproducible commands/environment,
-  and give a stated conditional finite-stage bound for `E_N`; or a precise
-  computational/analytic stop condition is recorded. No RH proof or
-  simplicity claim.
-- **Verification:** Arb interval replay on GitHub Actions only; no expensive
-  local computation. Independent formula audit required before acceptance.
+- **Result:** Arb certifies `D_(5,1)=0.0067219816299294606892 +/- 3.81e-23`
+  and `D_(6,1)=0.0040861100041472469694 +/- 2.09e-23`; all N=1..6 rows are
+  monotonically decreasing. By nested compression and
+  `E_N<=||C-C_N||_2^2<=D_(N,1)`, these give conditional bounds
+  `E_N<0.006722` for all `N>=5` and `E_N<0.004087` for all `N>=6` under RH
+  and B3-148. mpmath cross-checks N=1..4 at displayed precision only.
+- **Verification/disposition:** Full outputs and Python 3.12.12 environment
+  are saved under
+  `research/workbench/WB-0009/v1/reproductions/run-46294942376/`; the
+  deposited Arb implementation hash is recorded there. It was not an
+  independent implementation or human audit. This closes the finite-stage
+  certificate question; the result does not prove decay because the defect
+  may converge to multiplicity excess. No RH proof or simplicity claim.
+
+## PWPB-03.173 / B3-174 — Canonical-system Weyl measure and multiplicities (active)
+
+- **Question:** Does Suzuki's prime-defined half-line canonical system prove
+  that the Weyl spectral measure has atoms of mass equal to analytic zero
+  multiplicity, and what does that imply for the operator's geometric
+  eigenspaces?
+- **Hypotheses:** Suzuki, *The Local Weil Explicit Formula and Related
+  Structures*, arXiv:2611.33001v1 (2026-11-24); RH for the global Weyl identity
+  and real spectral support. Local Hamiltonian construction assumes strict
+  positivity of the local Weil forms. Keep the external Lean RH theorem and
+  Suzuki's analytic source hypotheses explicit; Zetral has not composed or
+  independently proved them.
+- **Expected information gain:** An independent, source-pinned audit of the
+  candidate's strongest Hilbert--Pólya correspondence, including exact
+  residues, atom masses, spectrum support, continuous part, and the remaining
+  distinction between weights and eigenspace dimensions.
+- **Design:** Read arXiv v1 §§2–7 and §8. Verify the local explicit formula
+  and Hamiltonian recovery dependencies, the shared-system limit-point claim,
+  the endpoint/boundary-triple convention, and Proposition 7.2's Weyl
+  identity. Independently logarithmically differentiate the Hadamard product
+  with symmetric summation and compute each pole residue. Apply the canonical
+  system Weyl spectral theorem to determine pure-point support and atom
+  weights. Attempt to find a source-hypothesis mismatch or an unproved link;
+  compare scalar eigenspace dimension with atom mass. Do not present the
+  RH-conditional construction as an RH proof or as a multiplicity-preserving
+  operator unless the source proves geometric multiplicity.
+- **Dependencies:** `research/operators/B3-13-prime-defined-canonical-system.md`,
+  Suzuki arXiv:2611.33001v1, standard canonical-system spectral theory,
+  Hadamard factorization of xi.
+- **Acceptance:** A theorem-by-theorem audit table with exact source section
+  and hypothesis, an independent residue/mass derivation, and an explicit
+  statement of whether the result is source-verified or independently
+  re-proved. Record any gap or correction; no novelty claim.
+- **Verification:** Primary-source audit only; no Lean proof unless a
+  self-contained lemma emerges. No human peer review implied.

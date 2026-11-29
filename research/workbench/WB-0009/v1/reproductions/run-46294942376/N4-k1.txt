@@ -1,0 +1,7 @@
+N 4 k 1 dim 126 prime powers 465 largest prime power 2971
+S_k [0.0462099862308379415778676208607 +/- 2.20e-32]
+trace [0.0351637402592390503406377072819 +/- 2.23e-33]
+D_{N,k} [0.011046245971598891237 +/- 2.30e-22]
+2/T^2k [0.010011515445295487776 +/- 5.04e-23]
+strict test D < 2/T^2k certified: False
+time 1.3 s (functionals 1.0 s)

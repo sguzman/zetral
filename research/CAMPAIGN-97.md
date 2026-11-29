@@ -3940,15 +3940,28 @@ more simply in B3-148 and gives no effective rate because `delta(T0)` is not
 bounded explicitly. Detailed derivation:
 `research/operators/B3-172-fixed-window-gap-modulus.md`.
 
-### B3-173 selected — arithmetic first-moment certificate for E_N
+### B3-173 result — arithmetic first-moment certificate for E_N
 
-Under the RH sampling model, B3-148 gives
-`E_N<=||C-C_N||_2^2<=D_(N,1)`, where the WB-0009 first-moment defect is
-computable from the finite arithmetic Gram. The compression subspaces are
-nested, so `D_(N,1)` is nonincreasing in N and any certified finite upper
-bound persists for later N. The N=1 certificate gives only
-`D_(1,1)≈0.0452142`. The next bounded experiment is an exact Arb replay of
-`D_(N,1)` for N=2…6 on a free GitHub Actions runner, to see whether the
-arithmetic certificate yields a useful finite global tail bound or stalls
-at multiplicity excess. No computation may run locally and no asymptotic
-decay is inferred from a finite sweep.
+Under RH and B3-148, `E_N<=||C-C_N||_2^2<=D_(N,1)`. Nested compression
+makes `D_(N,1)` nonincreasing. The pinned Arb GitHub Actions replay
+certifies centers `D_(5,1)=0.0067219816299294606892` and
+`D_(6,1)=0.0040861100041472469694` with radii below `4e-23`. Thus
+`E_N<0.006722` for every `N>=5` and `E_N<0.004087` for every `N>=6`,
+conditional on RH and the sampling model. N=1..4 mpmath values match Arb at
+displayed precision; this is a floating-point cross-check only. The Arb
+program is the deposited WB-0009 implementation, not an independent code
+audit. The finite sequence gives no asymptotic rate because the limit can be
+the nonzero multiplicity-excess term. Full artifact:
+`research/workbench/WB-0009/v1/reproductions/run-46294942376/`.
+
+### B3-174 selected — audit of the canonical-system spectral measure
+
+Independently audit Suzuki, arXiv:2611.33001v1, for the exact chain from the
+prime/archimedean local Weil forms to the common half-line canonical system,
+its Weyl function `Q_xi(z)=i xi'(1/2-iz)/xi(1/2-iz)`, and its Nevanlinna
+measure under RH. Re-derive the logarithmic-derivative residues and check
+whether they prove spectral weights `m_gamma`, geometric eigenspace
+multiplicities, or only the former. Verify source theorem hypotheses,
+boundary convention and absence of continuous spectral mass; distinguish
+source theorem claims from Zetral's independent audit. The exact question,
+primary passages and acceptance requirements are in `research/BACKLOG.md`.
