@@ -3305,3 +3305,30 @@ run `46299623500` targets source commit
 poll. Full derivation and scope:
 `research/operators/B3-178-lambda1-feasibility.md`. The corrected runner is
 still required to certify a full lower bound and verify all matrix entries.
+
+### 2026-11-29 literature update and B3-179 checkpoint
+
+Targeted literature refresh found Alpöge--Furman (2026), Theorem A:
+unconditionally at least `(2/3-o(1))N(T,2T)` simple critical-line zeros occur
+in every high dyadic block; its paper reports a Lean 4 formalization. Zetral
+has not built that Lean repository or independently audited the analytic
+proof. The source screen is recorded in
+`literature/operator-refresh-2026-11-29.md`.
+
+B3-179 aggregates B3-176 over disjoint close pairs in each dyadic block. For
+fixed `N` with `lambda_N>0`, the number of adjacent gaps exceeding
+`d_N=sqrt(3 lambda_N/(2N^3))` is at most `T/d_N`; a matching among the rest
+gives
+`E_N >= (M(T)-1-T/d_N)/(16T^2) = (1/(48 pi)-o_N(1))log(T)/T`.
+This is a conditional, non-effective asymptotic consequence and its lower
+bound tends to zero; it does not improve the effective positivity frontier.
+Full derivation and falsification checks:
+`research/operators/B3-179-dyadic-simple-gap-aggregate.md`. The algebra and
+constants were independently rederived from B3-176 and Theorem A's displayed
+counting statement; the source theorem itself remains unaudited.
+
+Corrected Actions run `46299623500` was polled again at 2026-11-29 19:31 UTC
+and remained authoritatively queued. Do not restart it. After its terminal
+result, close B3-178 and resume the operator-focused PWPB-03.83 question:
+derive source-normalized transition/pole blocks and bound the mixed Schur
+term `b*C^(-1)*b`, including truncation and Gram errors.

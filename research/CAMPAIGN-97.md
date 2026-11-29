@@ -4023,3 +4023,21 @@ to avoid duplicate runner jobs. Corrected run `46299623500` targets source
 `8533251f39918f125e7445df6b09bdc6f9bdaa83` and remained queued at the latest
 poll. No coercivity conclusion is accepted yet. Detailed derivation and
 scope: `research/operators/B3-178-lambda1-feasibility.md`.
+
+### B3-179 result — aggregate dyadic close-pair bound
+
+The 2026 Alpöge--Furman theorem gives at least `(2/3-o(1))N(T,2T)` simple
+critical-line zeros in every high dyadic block. For fixed `N` with
+`lambda_N>0`, discard the at most `T/d_N` adjacent gaps larger than
+`d_N=sqrt(3 lambda_N/(2N^3))`, then select disjoint good pairs. B3-176
+therefore yields
+`E_N >= (M(T)-1-T/d_N)/(16T^2)`, and hence
+`E_N >= (1/(48 pi)-o_N(1)) log(T)/T`. Pair-coordinate contributions add
+because the selected pairs are disjoint. The bound tends to zero, is
+non-effective, and gives no numerical improvement over `E_N>0`; the newer
+density theorem does not remove the finite-cutoff or spacing barrier. Source
+screen and qualifications are in `literature/operator-refresh-2026-11-29.md`;
+full derivation is `research/operators/B3-179-dyadic-simple-gap-aggregate.md`.
+This closes the aggregate analytical extension, not B3-178's still-pending
+finite feasibility check. After B3-178, pivot away from further gap searches
+to the arithmetic Hamiltonian / spectral-correspondence gap.

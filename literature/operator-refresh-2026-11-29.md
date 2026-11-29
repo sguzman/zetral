@@ -7,6 +7,21 @@ spectral barriers.
 
 ## Results with direct relevance
 
+### Alpöge–Furman, “More than two thirds of the zeros of the Riemann zeta
+function are simple and on the critical line” (2026-08-21)
+
+[arXiv:2608.13637](https://arxiv.org/abs/2608.13637), Theorem A, proves an
+unconditional dyadic lower density of `2/3-o(1)` for simple zeros on the
+critical line in `(T,2T]`; the Montgomery–Taylor window improves this to
+`0.67250...`. The source reports a Lean 4 formalization. The paper separates
+its main formalized zero-density theorem from a finite numerical certificate
+used for a separate near-ceiling result. Zetral has not fetched/built the Lean
+repository or independently audited the analytic proof. This replaces
+Conrey's `0.401` density as the strongest input screened for B3-177/179, but
+does not give a finite effective cutoff or a universal minimum-gap bound.
+The bounded B3-179 consequence is recorded in
+`../research/operators/B3-179-dyadic-simple-gap-aggregate.md`.
+
 ### Setiawan, “The Primacohedron and the Hilbert–Pólya Program” (2026-11-06)
 
 [Preprints.org version 1](https://www.preprints.org/frontend/manuscript/8fd51787750cc501d791331f8c5f1645/download_pub), DOI

@@ -3500,3 +3500,35 @@ about that structure until its interval artifact is read.
   This is a one-sided Rayleigh no-go for that pair only, not the rejected
   eigenvalue verdict. The corrected run remains necessary for a full lower
   bound and matrix audit.
+
+## B3-179 — Aggregate dyadic close-pair bound (complete; bounded negative)
+
+- **Question / hypothesis:** Does the pairwise B3-176 projection obstruction
+  yield a more useful aggregate bound when applied to many disjoint close
+  pairs in a dyadic interval? Assume the RH sampling model and fixed
+  `lambda_N>0`.
+- **Prerequisites:** B3-148, B3-176; the Alpöge–Furman Theorem A dyadic
+  simple-zero density `2/3-o(1)`; Riemann–von Mangoldt.
+- **Expected information gain:** Determine whether positive-proportion
+  simple-zero data force a quantitative aggregate defect rather than only
+  one non-effective close pair.
+- **Design:** In `(T,2T]`, order simple ordinates, bound the number of gaps
+  exceeding `sqrt(3 lambda_N/(2N^3))` by total span divided by that cutoff,
+  choose a matching among the remaining adjacent pairs, and sum their
+  disjoint coordinate contributions. No numerical data needed.
+- **Result / acceptance:** Completed. The derivation gives
+  `E_N >= (M(T)-1-T/d_N)/(16T^2)` and asymptotically
+  `(1/(48 pi)-o_N(1)) log(T)/T`. Pair residual contributions add correctly
+  on disjoint coordinate supports; the bound vanishes as `T` grows and is
+  not effective at finite height.
+- **Falsification / verification:** Checked the B3-176 pair factor, the
+  path matching bound, `gamma<=2T` weight, and density-to-`M(T)` constant.
+  The source theorem is author-reported/formalized but not independently
+  audited or built in Zetral; the projection model and coercivity remain
+  conditional.
+- **Artifact:** `research/operators/B3-179-dyadic-simple-gap-aggregate.md`;
+  literature provenance in `literature/operator-refresh-2026-11-29.md`.
+- **Disposition / dependency:** Closes the aggregate gap route without a
+  useful rate. Finish queued B3-178 once its Actions run is terminal, then
+  pivot to PWPB-03.83's source-normalized transition/pole Schur estimate,
+  retaining its explicit mixed-term obligation.

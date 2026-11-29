@@ -83,3 +83,12 @@ small, independently certified finite set of simple ordinates. Stop this
 numerical branch if the required gap scale or certification cost is already
 impractical; pivot back to operator construction and multiplicity after that
 single go/no-go assessment.
+
+## Literature update (2026-11-29)
+
+Alpöge--Furman, Theorem A, now supplies the stronger unconditional dyadic
+estimate `N_0^s(T,2T)>=(2/3-o(1))N(T,2T)`; see the targeted source screen in
+`literature/operator-refresh-2026-11-29.md` and aggregate consequence B3-179.
+This improves the density input but does not make the cutoff or an individual
+small gap effective. The original B3-177 derivation is retained as the
+historical result based on the source then in use.
