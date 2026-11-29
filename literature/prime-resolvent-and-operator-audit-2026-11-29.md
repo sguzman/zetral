@@ -36,5 +36,15 @@ not a claim of a comprehensive survey.
   arXiv:2610.32704, is cited by the 2026 v1 paper for the local-to-global
   spectral convergence. Its proofs remain imported in this bounded audit.
 
+## Matrix-valued spectral measures
+
+- F. Gesztesy and E. Tsekanovskii, “On Matrix-Valued Herglotz Functions,”
+  arXiv:funct-an/9712004 (1997; current arXiv record),
+  [manuscript](https://arxiv.org/abs/funct-an/9712004). The paper sets out
+  the matrix Nevanlinna--Riesz--Herglotz representation and its applications
+  to self-adjoint systems and realization theory. Zetral derives the
+  particular atom identity `B^*P_lambda B` directly from the spectral
+  theorem in B3-160; no priority claim is made for this standard identity.
+
 No later version of the 2026 Suzuki paper was found in this check. No new
 operator construction or novelty claim is recorded.

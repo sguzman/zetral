@@ -2613,7 +2613,7 @@ about that structure until its interval artifact is read.
   residue sign is checked directly. No independent human review, Lean proof,
   novelty claim or RH proof. Details: B3-159.
 
-## PWPB-03.160 — Arithmetic matrix-valued multiplicity lift (ready)
+## PWPB-03.160 — Arithmetic matrix-valued multiplicity lift (complete; no new architecture)
 
 - **Precise question:** Can the zero-free excess moment measure from B3-151
   be promoted to a canonical matrix-valued Herglotz/canonical-system object
@@ -2638,5 +2638,47 @@ about that structure until its interval artifact is read.
   theorem, zero-free arithmetic specification, and a proof of equivalence or
   non-equivalence to B3-58. Keep RH and Suzuki's source theorem explicit;
   no claim that an operator alone proves RH.
-- **Status:** Next bounded investigation. Literature comparison and
-  counterexample attempt required before any novelty claim.
+- **Result:** For `M(z)=B^*(H-z)^(-1)B`, the atom matrix is
+  `W_lambda=B^*P_lambda B`; its rank is at most eigenspace dimension, with
+  equality iff the observed eigenspace is spanned by the `d` boundary
+  channels. Two exact positive 2x2 matrix measures with the same scalar
+  trace moments have atom ranks `(1,1)` versus `(2,1)`, so generic scalar
+  moments do not determine residue ranks. In the target RH-conditional
+  measure, the integer ratio `rho({x})/(2x)` does recover excess rank; the
+  resulting operator-valued measure and `x -> +/-x^(-1/2)` fiber transform
+  give exactly B3-151's direct sum, unitarily equivalent to B3-58. No new
+  architecture. Note: B3-160.
+- **Literature/verification:** Matrix-valued Herglotz theory is established;
+  Gesztesy--Tsekanovskii arXiv:funct-an/9712004 is recorded in the literature
+  note. Rank formula and countermodel were directly derived; no human or
+  Lean audit.
+
+## PWPB-03.161 — Effective recovery of multiplicity atoms from finite arithmetic data (ready)
+
+- **Precise question:** Can B3-148's qualitative convergence
+  `C_N -> C` in Hilbert--Schmidt norm be upgraded to explicit rates for
+  `D_(N,k) -> d_k`, sufficient to certify atoms and integer ratios in the
+  moment-defined excess measure using only finite arithmetic matrices?
+- **Prerequisites:** Exact dyadic spline sampling spaces and finite Gram
+  matrices; B3-148's density proof; B3-151 moment indexing and compact
+  support; polynomial approximation on the Hausdorff interval.
+- **Expected information gain:** Effective rates would turn the
+  conditional moment lift into a computationally extractable multiplicity
+  construction and improve reproducibility/scalability. A lower-bound
+  obstruction would explain why current trace-limit data provide only an
+  abstract infinite-data definition.
+- **Design:** First reduce a fixed-k moment error to a Schatten bound using
+  `C_N=P_N C P_N`; the dyadic sampling proof gives pointwise density but no
+  rate for approximating the spectral basis vectors. Seek explicit bounds
+  for `sum_gamma gamma^-2 ||(I-P_N)e_gamma||^2` from finite-support
+  interpolation or a dual Gram estimate. Propagate them through the
+  trace-power telescoping identity. Then test polynomial filters for one
+  isolated atom and quantify coefficient growth and separation dependence.
+  Attempt a counterexample showing qualitative density alone permits
+  arbitrarily slow convergence. No known-zero input to construction.
+- **Dependencies/acceptance:** Keep RH/source sampling assumptions explicit.
+  Accept either a verified explicit `N,k,epsilon` error bound and a
+  zero-free atom/rank certification scheme, or a rigorous obstruction to
+  obtaining such a rate from current hypotheses. Numerical convergence
+  plots alone do not count.
+- **Status:** Next investigation. No rate or obstruction claimed yet.

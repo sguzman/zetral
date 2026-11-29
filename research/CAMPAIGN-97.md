@@ -3521,3 +3521,26 @@ Next PWPB-03.160 tests whether the zero-free scalar excess moments determine
 canonical matrix-valued residue ranks or only their traces. Begin with a
 two-atom/two-channel countermodel, prove the finite-dimensional residue-rank
 fact, and compare any lift with B3-58 before claiming a new construction.
+
+### PWPB-03.160 result — scalar moment rank obstruction and existing lift (2026-11-29)
+
+For a self-adjoint `H` with compact resolvent and `d` observation channels,
+the compressed resolvent `B^*(H-z)^(-1)B` has positive atom matrix
+`W_lambda=B^*P_lambda B`; `rank W_lambda=rank(P_lambda B)` is at most
+`dim E_lambda`, with equality exactly when the channels span the eigenspace.
+An exact two-atom 2-by-2 countermodel shows that identical scalar trace
+moments of all orders can correspond to different atom-rank lists. Thus a
+scalar measure alone does not determine a generic matrix lift. For the
+target arithmetic excess measure, however, the RH-conditional integer ratio
+`rho({x})/(2x)=m_gamma-1` supplies the excess ranks; the operator-valued
+measure and inverse-square-root fiber transform reproduce B3-151's direct
+sum, already equivalent to B3-58. No new architecture. Full derivation and
+counterexample: `research/operators/B3-160-scalar-moments-do-not-determine-matrix-ranks.md`.
+
+PWPB-03.161 now tests effectivity. B3-148 proves qualitative density and
+Hilbert--Schmidt convergence but gives no rate for
+`sum_gamma gamma^-2 ||(I-P_N)e_gamma||^2`; consequently the moment-defined
+atom ranks have no finite-N certificate yet. Seek a quantitative spline/dual
+Gram estimate and propagate it to trace powers, or prove a sharp obstruction
+from qualitative density alone. The acceptance criteria and rate design
+are in `research/BACKLOG.md`.

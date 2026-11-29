@@ -2777,3 +2777,28 @@ known direct lift. Full design and acceptance requirements are in
 `research/BACKLOG.md` and `research/CAMPAIGN-97.md`. No independent human
 review, Lean verification, RH proof, or new Hilbert–Pólya correspondence is
 claimed.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.160 (2026-11-29)
+
+PWPB-03.160 derived the spectral-resolvent atom matrix
+`W_lambda=B^*P_lambda B` for `d` observed channels. Its rank is at most the
+geometric eigenspace dimension, with equality iff the channels span that
+eigenspace. An exact two-atom matrix-Herglotz countermodel has identical
+scalar trace moments at every order but differing atom ranks; generic scalar
+moments therefore do not determine a matrix multiplicity lift. For the
+RH-conditional Zetral excess measure, the extra structural integer ratio
+`rho({x})/(2x)=m_gamma-1` does recover the excess ranks. The resulting
+operator-valued measure and inverse-square-root transform are exactly
+B3-151's direct sum, already unitarily equivalent to B3-58. No new
+architecture. Full derivation: `research/operators/B3-160-scalar-moments-do-not-determine-matrix-ranks.md`.
+
+Next active question PWPB-03.161: establish an explicit rate for finite
+arithmetic trace defects to converge to the limiting moments, sufficient to
+certify a moment atom and its integer multiplicity ratio. B3-148 currently
+proves only qualitative density/dominated convergence; the needed quantity
+`sum_gamma gamma^-2 ||(I-P_N)e_gamma||^2` has no bound in `N`. Try a
+quantitative dyadic-spline or dual-Gram estimate, then propagate it through
+the trace-power identity; alternatively prove that the present hypotheses
+allow arbitrarily slow convergence. Full design and acceptance criteria are
+in `research/BACKLOG.md`. No finite-N rate, independent human review, Lean
+verification, RH proof, or new Hilbert--Pólya construction is claimed.
