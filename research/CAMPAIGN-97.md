@@ -4139,3 +4139,35 @@ parallel, so positivity alone does not give the missing `g_lambda`. This
 handles only a single `n` and one pair family; cross-`n`, e/f, pole, and
 actual source bounds remain open. Derivation:
 `research/operators/B3-182-transported-conditioning-gram.md`.
+
+### PWPB-03.85 / B3-182 source-Gram follow-up
+
+Rechecked ACG's cited Gram input against Proposition 2.3 and §8.8 of v1.
+Proposition 2.3 states `g_K^Herm>0` for each fixed finite Hermite-limit
+space, without a uniform bound in growing `K`. Section 8.8 explicitly leaves
+the Gram lower bound beyond the Hermite regime (`k` comparable to
+`lambda^2`), uniform low-mode estimates, and the transition/pole finite
+matrix audit open. Thus it does not supply the full transported
+`(m,n,e/f)` synthesis lower bound needed for the Schur reduction.
+
+For a synthesis map `S_lambda` with Gram `G_lambda=S_lambda^*S_lambda` and
+form matrix `H_lambda` in coefficient coordinates, `G_lambda>=g_lambda I`
+and `H_lambda>=-delta_lambda I` imply the Hilbert-space Rayleigh bound
+`Q(S_lambda x)>=-(delta_lambda/g_lambda)||S_lambda x||^2`. Hence one needs
+`delta_lambda=o(g_lambda)` for an error tending to zero. This is an exact
+metric conversion, not a source-generator estimate; no numerical or uniform
+smallest-Gram bound, counterexample, or positivity conclusion for the Weil
+form is obtained. The source explicitly leaves the needed uniform input open.
+Details in
+`research/operators/B3-182-transported-conditioning-gram.md`.
+
+For a fixed nonzero smoothing mode `e_n`, ACG's Hardy uniqueness lemma
+implies `M(e_n)` is nonzero almost everywhere. Mellin multiplication by its
+conjugate therefore preserves linear independence of any finite family of
+the orthonormal `e_m^lambda` modes. The actual fixed-`n` transported e-family
+Gram is strictly positive definite at every fixed scale, so its finite
+low/transition principal angle is positive. Its least eigenvalue is the
+weighted observability infimum over that prolate span. This gives no uniform
+lower rate as scale, mode count, or smoothing index grows; e/f and cross-`n`
+cancellations remain open. This is qualitative nondegeneracy only, not the
+`delta_lambda=o(g_lambda)` estimate needed in (73).

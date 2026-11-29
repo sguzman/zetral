@@ -68,3 +68,14 @@ Also rechecked the primary arXiv record for Andrews--Connes--La Gatta,
 [arXiv:2611.13129v1](https://arxiv.org/abs/2611.13129); the record still lists
 v1 only. No later revision was found in this targeted screen. This is not a
 systematic literature review.
+
+### ACG Gram-bound scope recheck (2026-11-29)
+
+Re-read the primary [arXiv:2611.13129v1](https://arxiv.org/html/2611.13129v1)
+at Proposition 2.3, (67), (73), and §8.8. Proposition 2.3 proves
+`g_K^Herm>0` for each fixed Hermite-limit dimension `K`; it states no lower
+rate uniform as `K` grows. Section 8.8 explicitly leaves the extension beyond
+the Hermite regime (`k` comparable to `lambda^2`), the uniform R2 estimates,
+and the finite transition/pole audit open. This independently confirms that
+the cited text does not provide the full transported conditioning Gram lower
+bound needed by B3-182. No later arXiv version was listed at this check.

@@ -3346,6 +3346,23 @@ estimate controls the entire concatenated frame. See
 `research/operators/B3-182-transported-conditioning-gram.md` and
 `research/BACKLOG.md`.
 
+### PWPB-03.85 follow-up — source Gram scope (2026-11-29)
+
+The ACG v1 source check sharpens the B3-182 boundary. Proposition 2.3 gives
+positive Gram minimum only for each fixed finite Hermite-limit space, with no
+uniform growing-dimension estimate. Section 8.8 explicitly leaves the Gram
+lower bound beyond the Hermite regime, uniform low-mode estimates, and the
+transition/pole finite-matrix audit open. For actual conditioning synthesis
+`S_lambda`, coefficient form matrix `H_lambda`, and Gram
+`G_lambda=S_lambda^*S_lambda`, the exact implication is
+`G_lambda>=g_lambda I` and `H_lambda>=-delta_lambda I` give physical lower
+Rayleigh bound `-delta_lambda/g_lambda`; thus `delta_lambda=o(g_lambda)` is
+needed for a vanishing error. This conversion is rigorous but supplies no
+actual `g_lambda` or arithmetic positivity result. B3-182 remains active;
+the next analytical target is a uniform growing-index frame bound for the
+actual `(m,n,e/f)` generators, including its cross-index and pole coupling.
+Details and derivation: `research/operators/B3-182-transported-conditioning-gram.md`.
+
 Targeted 2026-11-29 literature refresh checked Suzuki arXiv:2611.33001 and
 ACG arXiv:2611.13129 primary records; both still list only v1. Suzuki's local
 Weil/Hamiltonian correspondence is already audited in B3-13/B3-159, so it
@@ -3394,14 +3411,34 @@ concatenated-frame Gram correction: with separate orthonormal block frames,
 `-(max(alpha,eta)+beta)/g`, not the angle-free form unless `g=1`.
 An exact near-parallel 2D countermodel shows blow-up `-beta/g` with zero
 diagonal restrictions. This is a generic finite-dimensional obstruction,
-not a counterexample or proof gap in the ACG Weil form. No actual cross-Gram
-or source subspace angle is evaluated yet. Full derivation, falsification and
-next checks: `research/operators/B3-180-schur-block-gram-correction.md`.
+not a counterexample or proof gap in the ACG Weil form. At this B3-180
+checkpoint, no actual cross-Gram or source subspace angle had been evaluated;
+the fixed-index same-family angle was subsequently handled qualitatively in
+B3-182. Full derivation and falsification:
+`research/operators/B3-180-schur-block-gram-correction.md`.
 
-Next isolate the ACG generators in (67), (73), Proposition 2.3 and 8.18;
-The source-text acceptance criterion is met by identifying the missing
-orthogonality-or-Gram alternative; the exact rational test confirms the
-conditioning factor. This is not a finding that ACG's actual arithmetic
-block fails. The next refinement is to derive the transported generator
-Gram from (67), starting with the same-index weighted block, before any
-computational Schur estimate.
+Historical next step at the B3-180 checkpoint: isolate ACG's generators
+before any computational Schur estimate. This was superseded by the B3-182
+work recorded above; do not resume from this stale instruction.
+
+### Latest active checkpoint — XCVII / PWPB-03.85 (2026-11-29)
+
+The ACG v1 source audit confirms Proposition 2.3 gives a positive minimum
+only for each fixed finite Hermite-limit space, while §8.8 leaves the
+growing-index Gram lower bound and transition/pole audit open. The exact
+coefficient metric transfer is `G_lambda>=g_lambda I` and
+`H_lambda>=-delta_lambda I` imply physical lower bound
+`-delta_lambda/g_lambda`; an `o(1)` result needs
+`delta_lambda=o(g_lambda)`.
+
+For any fixed nonzero `e_n` in `Range P_sigma`, its Mellin transform is a
+nonzero Hardy boundary function and hence nonzero almost everywhere by the
+Paley-Wiener identification and uniqueness property in ACG §8.3. Multiplication by its
+conjugate preserves linear independence of each finite `e_m^lambda` family.
+Therefore the actual fixed-index transported e-family Gram is positive
+definite and has a strictly positive finite low/transition angle at fixed
+scale. The exact smallest eigenvalue is the weighted observability infimum
+in `research/operators/B3-182-transported-conditioning-gram.md`. No
+scale-uniform rate is obtained; the e/f union, cross-index terms, pole block,
+and `delta_lambda=o(g_lambda)` remain open. Continue B3-182 with a
+quantitative growing-frame bound, not another same-index identity.

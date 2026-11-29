@@ -3667,5 +3667,12 @@ about that structure until its interval artifact is read.
   pinned Nix environment.
 - **Artifact:** `research/operators/B3-182-transported-conditioning-gram.md`.
 - **Status:** Active; exact same-index and full cross-index/e-f Gram entries
-  are derived, along with a sufficient same-index angle criterion. Cross-
-  block norm estimates, pole blocks and actual source coercivity remain open.
+  are derived, along with a sufficient same-index angle criterion and a
+  qualitative fixed-scale nondegeneracy proof for each finite transported
+  e-family. Cross-block norm estimates, pole blocks and uniform source
+  coercivity remain open.
+  ACG source audit confirms Proposition 2.3 is only a fixed-dimension
+  Hermite-limit positivity statement; §8.8 explicitly leaves the growing
+  Gram lower bound and transition/pole numerical audit open. The exact
+  coefficient-to-Hilbert conversion requires `delta_lambda=o(g_lambda)`;
+  no actual generator bound is yet available.

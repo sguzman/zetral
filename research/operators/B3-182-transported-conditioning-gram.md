@@ -114,12 +114,98 @@ been estimated for the actual source vectors. Therefore this supplies a
 matrix target and a route to the missing `g_lambda`, but no positivity bound
 and no correction to ACG's claimed RH implication.
 
-Next derive the full block matrix indexed by `(m,n,e/f)` and determine
-whether the prime-side/archimedean structure makes cross-`n` blocks vanish,
-decay, or remain order one. Then test whether Proposition 2.3's stated Gram
-bound controls the least eigenvalue of the *whole* transported low block and
-the concatenated low/transition-pole frame. Do not run the final Schur
-calculation before this bound is available.
+## Source check: what the cited Gram bound does and does not supply
+
+The primary source is explicit about this remaining input. Proposition 2.3
+gives `g_K^Herm>0` for each fixed finite-dimensional Hermite-limit space
+`H_K^Herm`, by injectivity of the arithmetic map on that space. The
+proposition gives no lower bound uniform in `K` and concerns the Hermite
+limit. In §8.8 the authors separately say that extending the estimate beyond
+the Hermite regime (the range `k` comparable to `lambda^2`) requires a Gram
+lower bound and leave this open; they also call for a rigorous finite-cutoff
+audit of the transition-and-pole block. Thus a fixed-`K` positive minimum
+cannot be inserted as a uniform lower bound for the growing ACG conditioning
+family. The source invokes the Gram factor at (73), but does not provide the
+full lower bound for the transported `(m,n,e/f)` synthesis map derived
+above.
+
+The exact metric conversion is elementary and isolates what a future source
+estimate must prove. Let `S_lambda:C^d -> H` be the synthesis map whose
+columns are the actual conditioning generators, let `G_lambda=S_lambda^*
+S_lambda`, and let `H_lambda` be the Hermitian matrix of the restricted
+quadratic form in coefficient coordinates. If
+
+    G_lambda >= g_lambda I,     H_lambda >= -delta_lambda I,
+    g_lambda > 0,
+
+then for every coefficient vector `x`,
+
+    Q(S_lambda x) = x* H_lambda x
+      >= -delta_lambda ||x||^2
+      >= -(delta_lambda/g_lambda) ||S_lambda x||^2.
+
+Equivalently, the physical lower Rayleigh bound is the least generalized
+eigenvalue of `(H_lambda,G_lambda)`. A coefficient-space block estimate
+`H_lambda >= -delta_lambda I` therefore yields an `o(1)` physical error
+only if `delta_lambda=o(g_lambda)`. This is the full-frame version of the
+two-block factor in B3-180; separate bounds on the low and transition blocks
+do not determine `g_lambda` or the generalized eigenvalue.
+
+## Qualitative same-index angle for the actual finite e-family
+
+There is a qualitative source-specific result at each fixed scale. Fix a
+nonzero `e_n` and a finite set of distinct scale-`lambda sigma` modes. Before
+transport, the corresponding `e_m^lambda` are orthonormal, so every selected
+low-plus-transition family is linearly independent. In Mellin coordinates,
+transport multiplies each transform by the same boundary function
+`conjugate(M(e_n))`. Since `e_n` is a nonzero vector in `Range P_sigma`, its
+Mellin transform belongs (after the scale factor) to the Hardy space
+described in ACG §8.3. The Hardy uniqueness property used in the proof of
+Lemma 8.5 says it cannot vanish on a positive-measure subset of the boundary.
+Multiplication by it is therefore
+non-annihilating almost everywhere: any a.e. relation among the transported
+transforms implies the same relation among the original transforms. The
+transported finite family remains
+linearly independent, so its Gram matrix is positive definite. In
+particular, its separately normalized low and transition blocks have
+`||R_lambda,n||<1` and `g_lambda,n=1-||R_lambda,n||>0` for every fixed
+`lambda,n` and finite mode sets.
+
+The corresponding `f`-family conclusion follows whenever its smoothing
+factor `M(f_n)` is shown nonzero almost everywhere; that factor-specific
+Hardy-space identification is not established in this note. The proved
+`e`-family statement does not give independence after taking the union of
+e- and f-generators, or after mixing different smoothing indices `n`; those
+products have different multipliers and possible cross-family cancellations
+are not excluded by Hardy uniqueness alone. Nor does strict positivity at each fixed
+scale give a lower bound uniform in `lambda`, `n`, or the growing number of
+selected modes. Thus this closes only the fixed-scale same-family
+nondegeneracy question, while the quantitative `delta_lambda=o(g_lambda)`
+obligation in (73) remains open.
+
+For this same-index family the exact least Gram eigenvalue has the variational
+form
+
+    g_frame(lambda,n) = inf_{u in span{e_m^lambda}, ||u||_2=1}
+        (1/(2 pi)) integral |M(e_n)(it)|^2 |M(u)(it)|^2 dt > 0.
+
+The missing uniform estimate is now an explicit weighted observability
+problem: lower-bound this integral over the growing selected prolate subspace.
+The mere a.e. nonvanishing of the weight proves strict positivity but gives
+no rate.
+
+This calculation is not an ACG counterexample. It makes explicit that the
+fixed-`K` Hermite injectivity statement and the generic same-`n` oscillation
+criterion do not establish the needed growing-frame inequality. No actual
+source-generator smallest eigenvalue or asymptotic rate has been computed.
+
+Next derive quantitative estimates for the weighted observability infimum,
+starting in the archimedean prolate regime. In parallel, determine whether
+the prime-side/archimedean structure makes cross-`n` and e/f blocks vanish,
+decay, or remain order one, and whether Proposition 2.3 can be extended to
+the whole transported low block and concatenated low/transition-pole frame.
+Do not run the final Schur calculation before a scale-uniform Gram estimate
+is available.
 
 Prior art is ACG arXiv:2611.13129v1, equations (61), (67), (73), and the
 Gram-conditioning discussion in §§5.3 and 8.6. The weighted-Plancherel
