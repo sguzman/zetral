@@ -10,6 +10,7 @@ theorem pick_pole_diagonal_negative
     (hsmall : eps * M < m) :
     -m / eps + M < 0 := by
   have hdiv : M < m / eps := (lt_div_iff₀ heps).2 (by nlinarith)
+  rw [neg_div]
   linarith
 
 /-- Weyl's margin after a Hermitian perturbation bounded
@@ -17,7 +18,6 @@ by |epsilon| times C. The matrix inequality itself is
 a finite-dimensional input, not formalized here. -/
 theorem finite_pick_margin
     (lambda C eps : ℝ)
-    (hlambda : 0 < lambda) (hC : 0 ≤ C)
     (heps : |eps| * C < lambda / 2) :
     lambda - |eps| * C > lambda / 2 := by
   linarith
