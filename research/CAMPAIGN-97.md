@@ -3685,16 +3685,21 @@ successfully evaluated N=1 and N=2 with Arb. At N=2,
 `lambda≈0.0703402430` and `rho<0.005584`; a radius-`0.01` interval avoids zero
 and captures more than `0.6881` of normalized spectral mass, conditional on
 RH and the spectral correspondence. The direct autocorrelation result for
-`Q_W(u)` overlaps the existing B3-147 Gram enclosure. This is a cluster
-localization result, not a distinct-zero count or multiplicity certificate.
-Raw output and source hash are preserved under
-`research/workbench/WB-0009/v1/reproductions/run-46282550411/`.
+`Q_W(u)` overlaps the existing B3-147 Gram enclosure. A separate Arb
+`zeta_nzeros` call in run `46283383387` counted `N(12.4)=0`, `N(16.6)=1`; the
+reciprocal residual interval lies strictly inside that ordinate band.
+Therefore, conditional on RH and the imported global spectral
+correspondence, this particular localized cluster contains one simple zero
+and more than `0.6881` of normalized mass. The count uses pinned
+python-flint 0.9.0 / FLINT's documented Turing method as a posteriori
+isolation data; that library implementation is not independently audited
+here. Neither zero data nor the count selects the trial vector. Both raw runs
+are archived under `research/workbench/WB-0009/v1/reproductions/`.
 
-As before, the spectral theorem gives zero-free reciprocal-zero localization
-and a cluster mass interval, but a separate one-zero count is required to
-read off an individual analytic multiplicity. The exact two-point model
-falsifies single-atom isolation from residual size alone. This is an
-cluster certificate under the stated spectral assumptions, not an
-individual-zero or multiplicity certificate. Detailed assumptions,
-falsification, and runner output:
+The spectral theorem gives reciprocal-zero localization and a cluster mass
+interval; in general a separate one-zero count is required to read off an
+individual analytic multiplicity. The exact two-point model falsifies
+single-atom isolation from residual size alone. The separate count closes
+this gap for the one low window only; it is not a uniform or zero-free
+isolation theorem. Detailed assumptions, falsification, and runner output:
 `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.

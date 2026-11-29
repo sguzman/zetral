@@ -2836,12 +2836,14 @@ about that structure until its interval artifact is read.
   `46282550411`. At N=2 it gives `lambda≈0.0703402430`, `rho<0.005584`, and
   more than `0.6881` normalized mass in the radius-`0.01` interval,
   conditional on RH and spectral correspondence. Direct autocorrelation for
-  `Q_W(u)` overlaps the existing B3-147 Gram enclosure. Individual
-  multiplicity still requires a separate one-zero count; the primitive
-  autocorrelation code also needs independent formula-to-code audit. Next
-  obtain a rigorous count on a slightly larger reciprocal-ordinate interval,
-  using it only as an isolation verifier. Full lemma and two-point
-  counterexample:
+  `Q_W(u)` overlaps the existing B3-147 Gram enclosure. Separate run
+  `46283383387` used pinned Arb `zeta_nzeros` calls to obtain `N(12.4)=0` and
+  `N(16.6)=1`; the reciprocal residual interval lies strictly inside this
+  band. Thus this one cluster contains one simple zero under RH and the
+  imported spectral correspondence. This is an a posteriori library count,
+  not an independent audit of FLINT's Turing implementation or a uniform
+  isolation theorem. The primitive autocorrelation code still needs
+  independent formula-to-code audit. Full lemma and two-point counterexample:
   `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
   Do not perform expensive local computation or use zeros as construction
   data.

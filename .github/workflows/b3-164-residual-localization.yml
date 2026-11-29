@@ -56,6 +56,7 @@ jobs:
           if [[ -f research/workbench/WB-0009/v1/runner-output/residual-N1.txt ]]; then
             grep -hE '^(N=|Q_W\(u\)|Q_W\(u\)_direct|rayleigh_lambda|Q_W\(primitive\)|residual_|elapsed_|t_interval=|reciprocal_interval|N\(|zero_count_)' \
               research/workbench/WB-0009/v1/runner-output/residual-N*.txt \
+              research/workbench/WB-0009/v1/runner-output/zero-count-N2.txt \
               > research/workbench/WB-0009/v1/runner-output/summary.txt || true
           fi
       - uses: actions/upload-artifact@v4

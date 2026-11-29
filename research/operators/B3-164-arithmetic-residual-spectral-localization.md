@@ -195,10 +195,38 @@ are fixed and all reported forms and quotients are recomputed with Arb.
   implementation audit of the primitive autocorrelation / explicit-formula
   calculation.
 
-Next bounded investigation: obtain an independent rigorous count of zeta
-zeros in a slightly larger ordinate interval containing the reciprocal of
-the N=2 localization window. Use that count only as an isolation verifier,
-not as input to the arithmetic trial vector. In parallel, audit the primitive
-autocorrelation formula-to-code path independently. If the count cannot be
-reproduced with the pinned toolchain, retain the cluster result and record
-the source-level limitation rather than treating known-zero data as proof.
+## A posteriori zero-count overlay
+
+The radius-`0.01` reciprocal interval lies strictly inside
+`[5/83,5/62]`, equivalently its positive ordinate interval lies inside
+`(62/5,83/5)=(12.4,16.6)`. A separate pinned Arb call
+`arb(t).zeta_nzeros()` returned the unique integer counts `N(12.4)=0` and
+`N(16.6)=1`; hence the larger band contains exactly one nontrivial zero,
+counted with multiplicity. Run `46283383387` records the reciprocal-inclusion
+comparisons and both endpoint counts. The API is from pinned
+`python-flint==0.9.0`; the [Arb API documentation](https://python-flint.readthedocs.io/en/stable/arb.html)
+defines `zeta_nzeros`, and the [FLINT zero-counting algorithm documentation](https://flintlib.org/doc/algorithms/special-functions/zeta-zeros.html)
+describes its Turing-method implementation. These library routines are
+imported evidence here, not an independently audited implementation of
+Turing's theorem.
+
+Combining the count with the residual lemma: under RH and the existing global
+spectral correspondence, the inner radius-`0.01` interval contains a nonzero
+spectral point, and the outer ordinate band has exactly one zero counted with
+multiplicity. Thus the localized cluster consists of one simple zero, and
+the trial vector puts more than `0.6881` normalized spectral mass on that
+eigenspace. The zero count is strictly a posteriori isolation data; neither
+the count nor any zero ordinate selected the trial vector. This application
+to one low-lying zero is not a new zero-free operator or an RH result.
+
+The second run's complete artifact is preserved under
+`research/workbench/WB-0009/v1/reproductions/run-46283383387/`. The
+zero-counter source SHA-256 is
+`5ff79a172437b62cd311e46658d013f3eae6070d5737ea3a2bbba0e68268de32`.
+
+Next bounded investigation: independently audit the primitive
+autocorrelation formula-to-code path, including cell selection for interval
+prime logarithms, polynomial interpolation, and the sign/normalization in the
+explicit-formula kernel. This low-window count imports FLINT's Turing-count
+implementation and provides no uniform zero-free isolation procedure for
+later windows.

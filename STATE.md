@@ -2897,14 +2897,13 @@ Under RH, the spectral theorem implies
 `dist(lambda_N,sigma(C))<=rho_N` and at least
 `1-rho_N^2/delta^2` of normalized mass lies in a radius-`delta` interval
 when `rho_N<delta<|lambda_N|`. The unnormalized cluster mass is
-`sum_{1/gamma in I}m_gamma|hat u_N(gamma)|^2`. A separate one-zero count
-would convert it to an individual multiplicity interval; the two-point
-countermodel rules out deriving isolation from residual size alone. For the
-finite basis, the remaining norm is a primitive Gram form with degree-five
-piecewise-polynomial correlations and only finitely many prime powers. An
-Arb script and read-only Nix/Actions workflow implement the design; the
-generic autocorrelation evaluation of `Q_W(u)` overlaps the existing B3-147
-spline Gram.
+`sum_{1/gamma in I}m_gamma|hat u_N(gamma)|^2`. A separate count can turn this
+into a one-zero statement; the two-point countermodel shows isolation cannot
+come from residual size alone. For the finite basis, the remaining norm is a
+primitive Gram form with degree-five piecewise-polynomial correlations and
+only finitely many prime powers. An Arb script and read-only Nix/Actions
+workflow implement the design; the generic autocorrelation evaluation of
+`Q_W(u)` overlaps the existing B3-147 spline Gram.
 PWPB-03.163 remains active. Full derivation and scope:
 `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
 
@@ -2923,5 +2922,19 @@ At N=2, dimension 14 and 24 prime powers, Arb gives
 spectral correspondence. This localizes a cluster and does not count its
 distinct zeros or certify an individual multiplicity. The primitive
 autocorrelation implementation still needs an independent code-level audit.
-Next investigate a rigorous zero count on a slightly larger ordinate interval
-as an isolation verifier only; no zero data enter the arithmetic trial.
+
+### Zero-count overlay — PWPB-03.163 / B3-164 (2026-11-29)
+
+Added `count_reciprocal_interval_arb.py`, which reads the Arb Rayleigh
+enclosure, verifies with exact rational comparisons that its radius-`0.01`
+reciprocal band maps inside `(12.4,16.6)`, then applies pinned
+`python-flint==0.9.0` `zeta_nzeros` at both endpoints. Actions run `46283383387`
+returns `N(12.4)=0`, `N(16.6)=1`, with each count a unique integer ball.
+Combining this a posteriori count with the residual and RH-conditional
+spectral correspondence isolates one simple zero in the localized cluster;
+more than `0.6881` of normalized mass lies there. This uses the library's
+documented Turing-count implementation, which Zetral has not independently
+audited, and is a one-window result, not a uniform zero-free method. Neither
+the count nor zero data selected the arithmetic trial. Full artifact:
+`research/workbench/WB-0009/v1/reproductions/run-46283383387/`. The primitive
+autocorrelation implementation remains the next audit target.
