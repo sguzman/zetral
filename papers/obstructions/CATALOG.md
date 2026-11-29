@@ -1,0 +1,28 @@
+# Candidate catalogue — first-pass intake
+
+22 editorial clusters, not 22 publishable papers. All statuses are provisional; based on pinned CHANGELOG.md, STATE.md, PAPER-PIPELINE.md and campaign index. Each cluster must be decomposed into theorem-level entries during P1. Coverage ranges may overlap intentionally. No novelty or independent verification claim.
+
+| ID | Campaigns | Candidate | Type | Triage / verification |
+|---|---|---|---|---|
+| P01 | 05–06 | Small-window differentiation spectrum and phase asymptotics | positive candidate | High; audit Suzuki overlap, uniform remainder; analytic Lean selective |
+| P02 | 95 | Theta-pencil local density, kernel-domain and transported metric obstructions | negative candidates | High; common-core scope, nonlocal exceptions; algebraic lemmas first |
+| P03 | 24–35 | Spectral escape and synthetic zero-system countermodels | negative + positive candidates | High; consolidate fixed discrete countermodel; not actual zeta |
+| P04 | 88 | Horizontal xi shifts versus heat flow: scalar/positive mixture and Weyl obstructions | negative candidates | Pilot; elementary moment lemma suitable for Lean; RH-conditional Weyl extensions separate |
+| P05 | 84–85 | Derivative sampling and equivalent-renorming/standard Hermite barriers | negative candidates | Check exact interpolation hypotheses; not all nonuniform sampling |
+| P06 | 22–23 | Sobolev parity trace, inverse recovery, generalized endpoint spectrum | positive candidates | High; altered metric and classical explicit formula; analytic audit |
+| P07 | 86–88 | Common normalized Clark endpoint and conditional resolvent limits | conditional positive | Check embeddings, infinity atoms, no arithmetic Hamiltonian identification |
+| P08 | 83, 89–92 | Endpoint multiplier and fixed-width packet positivity criteria | equivalence candidates | Check prior Weil criteria; RH equivalence not RH proof |
+| P09 | 93–94 | Relative pencil convergence and moving-block Schur insufficiency | mixed | Appendix first; close-pair model not actual zeta gaps |
+| P10 | 87 | Finite Pick tests and unsampled-pole countermodel | negative candidate | Generic scope only; elementary interpolation/counterexample Lean possible |
+| P11 | 01–04 | Theta-cardinal bound, strict finite cutoff and residual certification | mixed | Existing theta-cardinal-bound.tex; distinguish conditional and imported estimates |
+| P12 | 07–09 | Phase spectra, kernel convergence and microscopic resonance | conditional positive | Check multiplicities, fixed-phase regime open |
+| P13 | 10–11 | Coercivity threshold obstruction and exceptional-set growth; bottom monotonicity | mixed | Check prolate inputs; distinguish revised threshold from original |
+| P14 | 12–13 | Derivative-chain multiplicity and quotient spectral edge | mixed | No general simplicity or individual-node convergence |
+| P15 | 14–16 | Global semiboundedness, indexed growth and localization/escape | mixed | Ordinary upper exponent unresolved |
+| P16 | 17–18, 44–76 | Exact compact/Schur arithmetic positivity certificates and methods | computational/methodological | Consolidate, check original Weil form independently; h=2.51 is candidate, no record claim; failed sufficient tests not negative eigenvalues |
+| P17 | 19–21 | Boundary profiles, inverse recovery, log-energy endpoint spectrum | conditional positive | Synthetic observations versus actual arithmetic data |
+| P18 | 25–32 | Prime-shift rigidity, phase limits, parity and spectral decoupling | mixed | Separate exact bounds from unattainable phase assumptions; overlap P03 |
+| P19 | 36–40 | Arithmetic jump/prime-power towers, relative heat and moments | mixed | Finite interior moment obstruction in 39; audit overlap with spectral shift |
+| P20 | 41–43 | Certified arithmetic moments and singularity-lift acceleration | computational/methodological | Reproduce enclosures and compare numerical prior art |
+| P21 | 78–82, 89–90 | Paired-packet endpoint cancellation, prime-only norm and phase-orbit criteria | mixed | Full-form sign unresolved; conditional bounds and classical mechanisms |
+| P22 | 77 | External RH proof-status and source audit | not standalone by default | Source audit only; no Zetral independent proof; separate external verification claims |
