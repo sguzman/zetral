@@ -175,8 +175,21 @@ which tends to zero. On the truncated interval the vector integral
 can be paired with $h$ directly. Consequently the closed form
 satisfies $b(g,h)=\langle v,h\rangle$ for every form-domain $h$.
 By the representation theorem, $g\in\operatorname{Dom}B$ and
-$Bg=v$. Splitting the vector integral at the two boundary
-distances gives the stated expression.
+$Bg=v$. For fixed $y$, split the two shifts at $u=1-y$ and
+$u=1+y$. The portions where both shifted points remain in the
+interval give
+\[
+ \frac12\int_0^{1-y}\frac{g(y)-g(y+u)}u\,du
+ +\frac12\int_0^{1+y}\frac{g(y)-g(y-u)}u\,du.
+\]
+The remaining endpoint pieces multiply $g(y)$ by
+\[
+ \frac12\int_{1-y}^{2}\frac{du}{u}
+ +\frac12\int_{1+y}^{2}\frac{du}{u}
+ =\log2-\frac12\log(1-y^2)=b_0(y).
+\]
+Changing variables $v=y+u$ and $v=y-u$ in the two difference
+integrals gives the displayed symmetric integral.
 \end{proof}
 In particular $B1=b_0$ and $By=y(b_0+1)$.
 The logarithmic form itself is not new: its kernel already appears
@@ -251,8 +264,15 @@ Applying Lemma~\ref{lem:domain} to $e^{isy}$ gives
        [b_0(y)+isy(b_0(y)+1)]Q_s(y)\,dy .
 \end{align*}
 The endpoint singularity is at most logarithm squared.
-The sign of the imaginary term follows from the differences
-$1-e^{-ist}$ to the left and $1-e^{ist}$ to the right.
+Indeed, the left and right difference integrals are
+\[
+ \frac12\int_0^{1+y}\frac{1-e^{-ist}}t\,dt,\qquad
+ \frac12\int_0^{1-y}\frac{1-e^{ist}}t\,dt.
+\]
+They evaluate to the two $\Cin$ terms and the signed
+$\Si(s(1+y))-\Si(s(1-y))$ difference shown above.
+This fixes both the argument order and the sign of the
+imaginary term.
 The last integral agrees with the scalar pairing in
 \eqref{eq:char}, since $B$ preserves conjugation.
 
