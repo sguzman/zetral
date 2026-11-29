@@ -57,3 +57,8 @@ See [07-clark-common-limit/AUDIT.md](07-clark-common-limit/AUDIT.md). Campaigns 
 P07 manuscript source now exists at [07-clark-common-limit/paper.tex](07-clark-common-limit/paper.tex), draft v0.1. RH-conditional normalized scalar Clark strong-resolvent endpoint shared by shifted and heat families; no arithmetic Hamiltonian convergence, finite-parameter intertwiner, or zero-independent construction.
 
 P07 publication complete as a working draft: the corrected Clark measure normalization compiled in PDF and passed strict publication CI (run 46315377404); research checks passed (46315377424). Ten PDFs are now tracked on the branch, with P06 comprising two companion manuscripts. P07's strong-resolvent result is RH-conditional and concerns normalized scalar Clark models only, not Suzuki's original arithmetic Hamiltonian.
+
+
+## P08 fixed-width packet criterion
+
+The combined audit is at [08-fixed-width-packet-criterion/AUDIT.md](08-fixed-width-packet-criterion/AUDIT.md). Recommend one manuscript centered on B1-24 fixed-width positivity; B1-17–22 are supporting formulations/bounds and B1-23 is the full even-test family in disguise. Danesh 2026 is close prior art but has a different hypothesis (uniform normalized Cauchy–Schwarz for arbitrary separated shrinking-support pairs). No novelty claim, RH proof or machine verification.
