@@ -22,3 +22,5 @@ Pinned research snapshot: c304f72329654027a41faa273eb9b8fa0474941d. All 95 campa
 6. Remaining clusters in catalogue: proof-level constituent notes and prior art, disposition (retain/consolidate/retire), manuscript and selective formalization if warranted. P16 requires separate integrity gate and original-form distinction. P22 primarily context.
 
 These priorities are editorial decisions, not an expansion of scope. The full 22-cluster catalogue is provisional; final manuscript count may be smaller or larger after merging/splitting justified themes. No manuscript submission or merging to main. 
+
+Publication infrastructure checkpoint 2026-11-29: seven current manuscript PDFs and all eight Lean statements passed the combined publication workflow (run 46312957532, source SHA b2028bd3ca059e306f77d2ef3f5b36398687d80b); separate research checks passed (46312957527). P06 audit commits do not affect those source files.
