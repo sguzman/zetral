@@ -1,8 +1,20 @@
-# B3-197 — Boundary residue rank and visibility of multiplicity fibers
+# B3-197 — Redundant cross-check of the multiplicity-lift boundary rank
 
-Date: 2026-11-29. Status: exact abstract operator lemma and application to
-the stored Suzuki multiplicity lift. This is standard spectral theory, not a
-new arithmetic construction or a novelty claim.
+Date: 2026-11-29. Status: redundant re-derivation; the central lemma and
+application were already established in B3-160. This note adds no new
+mathematical result and is retained only as a cross-reference for the
+campaign handoff.
+
+## Duplicate finding
+
+B3-160 already proves the exact identity
+`W_lambda=B^*P_lambda B`, its positivity, the rank equality
+`rank(W_lambda)=rank(P_lambda B)`, and the criterion that all eigenspace
+directions are visible exactly when `P_lambda B` is onto. It also applies
+the integer excess-atom ratio to B3-151 and identifies the resulting
+operator-valued measure and direct sum with B3-58/B3-152. The derivation
+below independently repeats part of that completed result. It must not be
+counted as a new milestone or as progress beyond B3-160.
 
 ## Question
 
@@ -89,19 +101,11 @@ on a bound for the channel count, as in B3-15.
   B3-58, B3-151, B3-152 and B3-174. No proof of RH, matrix Weil form,
   finite-channel construction, formalization or priority claim is made.
 
-## Disposition and next question
+## Disposition
 
-The stored multiplicity lift is valid as an abstract spectral
-post-processing under its conditional hypotheses, but its scalar Weyl
-function sees only the original simple summand. The unresolved constructive
-target is an arithmetic-defined vector/matrix boundary system whose
-positive residue matrices have rank `m_gamma` (or a rigorously justified
-infinite-channel analogue), with self-adjointness and the spectral
-correspondence proved from that arithmetic data. First test whether any
-existing prime-side feature spaces supply more than one independent
-eigenspace direction without inserting zero-indexed data; do not repeat the
-already rejected fixed finite analytic-symbol constructions B3-61–67.
-
-Prior-art comparison is covered by standard spectral-measure and
-finite-dimensional rank theory, B3-15, B3-58, B3-61 and B3-174. No novelty
-is asserted.
+Retire B3-197 as a separate research result. Use B3-160 as the authoritative
+record. The only application reminder is that adding fibers orthogonally to
+Suzuki's scalar summand leaves observations restricted to that summand
+unchanged. B3-160 already establishes the relevant rank and lift facts.
+The next campaign direction is not supplied here; select it from the
+persisted backlog after auditing active and completed work.

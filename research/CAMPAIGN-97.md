@@ -4440,27 +4440,21 @@ multiplicity and the arithmetic-defined multiplicity lift.
 
 ### B3-197 boundary-residue rank and multiplicity-fiber visibility (2026-11-29)
 
-For a self-adjoint compact-resolvent operator observed through a bounded
-`p`-channel map `B`, the positive residue of
-`B^*(T-z)^(-1)B` at `lambda` is `B^*P_lambda B`, with rank
-`rank(P_lambda B) <= min(p, dim ker(T-lambda))`. The observation sees the
-whole eigenspace exactly when `P_lambda B` is onto, requiring
-`p >= dim ker(T-lambda)`. Thus scalar Weyl atom weight is not geometric
-multiplicity. B3-58/B3-151's fiber lift remains a valid abstract
-multiplicity-sensitive operator under its imported conditional hypotheses,
-but retaining Suzuki's scalar Weyl function with observations only on the
-Suzuki summand leaves the added fibers invisible. A faithful matrix boundary
-correspondence needs additional arithmetic channel data and a residue-rank
-theorem; no such construction is established. The result is elementary
-resolvent linear algebra, standard prior art, and no novelty claim. It does
-not assert unbounded zeta multiplicity or invalidate the abstract lift.
-Details: `research/operators/B3-197-boundary-residue-rank-and-fiber-visibility.md`.
+An attempted follow-up on boundary visibility rederived B3-160's compressed
+resolvent residue-rank lemma and its fiber-lift application. It is fully
+subsumed by that earlier result and adds no new mathematical progress.
+Retained as an audit pointer only; see
+`research/operators/B3-197-boundary-residue-rank-and-fiber-visibility.md`.
 
-**Next:** Test whether any zero-independent prime-side feature space can
-produce multiple observable directions at one spectral atom without using
-zero-indexed vectors. Avoid repeating fixed finite analytic-symbol routes
-already obstructed in B3-61–67; require a concrete feature map and its
-operator domain before advancing a matrix construction.
+**Next:** Check the recent numerical Suzuki-operator literature for a
+zero/operator correspondence distinct from the source's scalar canonical
+system. Keep finite-element evidence, classical Weil-criterion identities,
+and a Hilbert--Pólya spectral theorem separate.
+
+**Correction:** This literature item was already covered by B3-86 and the
+2026-11-28 STATE refresh. The 2026-11-29 web check only reconfirmed the
+existing scope; it is not a new discovery or a separate campaign result.
+Resume with a genuinely open backlog item.
 
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 

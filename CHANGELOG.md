@@ -1991,11 +1991,12 @@ ACG's stated weak order 1/2; it does not prove the endpoint or make a
 novelty claim. Details:
 `research/operators/B3-196-contour-identification.md`.
 
-2026-11-29 operator follow-up: B3-197 proves that a bounded `p`-channel
-resolvent observation has residue rank at most `p` at each eigenvalue. The
-B3-58/B3-151 fiber lift remains an abstract multiplicity-sensitive
-operator, but its extra fibers are invisible to observations confined to
-Suzuki's scalar summand. A faithful arithmetic matrix correspondence still
-needs extra channels and a residue-rank theorem. This is standard operator
-theory, not a new arithmetic construction or novelty claim. Details:
+2026-11-29 audit correction: B3-197 rederived the compressed-resolvent
+residue-rank identity already proved and applied to the arithmetic fiber
+lift in B3-160. It adds no mathematical result and is retained only as an
+audit pointer; B3-160 remains authoritative. Details:
 `research/operators/B3-197-boundary-residue-rank-and-fiber-visibility.md`.
+
+The same follow-up's web search re-surfaced Kim et al. arXiv:2607.24830,
+already screened in B3-86 and the 2026-11-28 literature refresh. No new
+operator correspondence or literature result was found.

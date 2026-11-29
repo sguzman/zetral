@@ -4072,7 +4072,7 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   Suzuki Weyl spectral measure atom weights with geometric eigenspace
   multiplicity and audit the stored arithmetic multiplicity lift.
 
-## PWPB-03.176 / B3-197 — Boundary rank required to expose lifted multiplicities
+## B3-197 — Redundant boundary-rank cross-check (retired)
 
 - **Question:** Can the B3-58/B3-151 multiplicity-fiber operator retain a
   faithful finite-channel Weyl correspondence, and how many boundary
@@ -4102,12 +4102,11 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   rank factorization, and distinction between a bounded resolvent
   observation and Suzuki's boundary functional. Compare with established
   finite-dimensional Weyl theory; no novelty claim.
-- **Disposition:** The lemma holds. Extra B3-58/151 fibers are invisible if
-  observations act only on the Suzuki summand. Complete multiplicity-visible
-  residue data require at least `dim E_lambda` channels at each eigenvalue.
-  This is standard abstract theory and does not provide the needed
-  arithmetic matrix channels. Artifact:
+- **Disposition:** RETIRED AS REDUNDANT. B3-160 already proves the full
+  residue-rank identity, onto criterion, and application to the B3-151/B3-58
+  fiber lift. This follow-up rederived the same fact and adds no result.
+  Artifact retained only as an audit pointer:
   `research/operators/B3-197-boundary-residue-rank-and-fiber-visibility.md`.
-- **Next:** Identify a zero-independent prime-side feature map that gives
-  multiple independent directions at a spectral atom, avoiding the already
-  rejected fixed finite analytic-symbol classes B3-61–67.
+- **Next:** The candidate numerical Suzuki-operator paper is already screened
+  in B3-86 and the literature radar. Do not repeat that audit; choose the next
+  open operator question from the active backlog.

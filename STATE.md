@@ -3752,19 +3752,16 @@ required self-adjoint spectral correspondence.
 
 ### 2026-11-29 continuation — B3-197 boundary visibility of the multiplicity lift
 
-For a self-adjoint compact-resolvent operator observed through `p` bounded
-channels, the residue matrix at an eigenvalue is `B^*P_lambda B`, positive
-with rank `rank(P_lambda B) <= min(p,dim E_lambda)`. It sees the entire
-eigenspace only when the projected channel map is onto, requiring at least
-`dim E_lambda` channels. Hence Suzuki's scalar Weyl mass `m_gamma` cannot
-itself be interpreted as geometric multiplicity. B3-58/B3-151 remain valid
-abstract fiber lifts under their conditional hypotheses, but extra fibers
-are invisible to a scalar observation restricted to Suzuki's summand. A
-faithful matrix correspondence still requires arithmetic channel data and
-a residue-rank theorem. This is standard resolvent linear algebra, not a
-novelty claim, and does not assert unbounded zeta multiplicity.
-Artifact: `research/operators/B3-197-boundary-residue-rank-and-fiber-visibility.md`.
+An attempted B3-197 follow-up rederived the compressed-resolvent residue
+rank identity and fiber-lift application already proved in B3-160. It is
+retired as redundant and is not counted as a milestone. Artifact retained as
+an audit pointer: `research/operators/B3-197-boundary-residue-rank-and-fiber-visibility.md`.
 
-**Next:** Seek a zero-independent prime-side feature map with multiple
-observable directions at a spectral atom, while avoiding the fixed finite
-analytic-symbol classes already obstructed in B3-61–67.
+The targeted literature search also surfaced Kim et al., arXiv:2607.24830,
+but this is already screened in STATE's 2026-11-28 literature refresh and
+audited in B3-86. The source distinguishes the Friedrichs form operator from
+the differentiation extension and says the zeta zeros are not eigenvalues
+of the former; the operator numerics and classical Weil criterion do not
+add a new multiplicity-sensitive HP correspondence. No new literature
+finding is claimed. Select the next investigation from the open active
+backlog rather than repeating this audit.
