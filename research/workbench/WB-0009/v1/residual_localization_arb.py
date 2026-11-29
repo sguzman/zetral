@@ -51,7 +51,12 @@ def Bc_piece(s, kk):
 
 
 def cell(x):
-    return int((x / h).mid().floor().unique_fmpz())
+    scaled = x / h
+    lo = scaled.lower().floor().unique_fmpz()
+    hi = scaled.upper().floor().unique_fmpz()
+    if lo is None or hi is None or lo != hi:
+        raise ArithmeticError(f"argument ball crosses a spline-cell boundary: {x}")
+    return int(lo)
 
 
 def local_poly(phi, l):
@@ -59,7 +64,16 @@ def local_poly(phi, l):
     vand = arb_mat([[p**c for c in range(6)] for p in pts])
     vals = arb_mat([[phi(l * h + p, l)] for p in pts])
     sol = vand.solve(vals)
-    return [sol[r, 0] for r in range(6)]
+    coeffs = [sol[r, 0] for r in range(6)]
+    # Degree <= 5 follows analytically by integrating a product of
+    # piecewise-quadratic cells. Check a seventh point with a fresh direct
+    # autocorrelation evaluation to catch implementation/cell errors.
+    check_x = h / 2
+    predicted = sum(coeffs[r] * check_x**r for r in range(6))
+    actual = phi(l * h + check_x, l)
+    if (predicted - actual).abs_lower() > 0:
+        raise ArithmeticError(f"degree-five interpolation check failed on cell {l}")
+    return coeffs
 
 
 def peval(c, x):
