@@ -1,0 +1,138 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{A Positive-Mixture Obstruction for Symmetric Shifts of the Riemann Xi Function}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare the symmetric imaginary-translation deformation of the
+critical-line xi function with the rescaled de Bruijn--Newman heat
+deformation. Their Fourier multipliers agree to second order in the
+shift parameter after a time rescaling, but differ at fourth order.
+A moment inequality excludes a positive mixture of real heat times
+representing the symmetric-shift multiplier. The obstruction is
+unconditional and concerns this particular representation, not zero-set
+equivalence or a general operator intertwiner.
+\end{abstract}
+
+\section{Normalization and motivation}
+Let \(F(z)=\xi(1/2-iz)\). Use Suzuki's symmetric shift
+\cite{Suzuki} and the normalization of the heat family in \cite{Polymath}:
+\[
+ A_\omega(z)=\frac{F(z+i\omega)+F(z-i\omega)}2,\qquad
+ F_t(z)=8H_t(2z).
+\]
+Here \(H_t(y)=\int_0^\infty e^{tu^2}\Phi(u)\cos(yu)\,du\)
+with \(H_0(y)=\xi(1/2+iy/2)/8\).
+The functional equation gives \(F_0=F\). The classical real kernel
+\(\Phi\) is nonzero and decays faster than \(e^{-cu^2}\) for every \(c>0\).
+Consequently imaginary translations and differentiation of the
+integrals below are justified locally uniformly in the parameters.
+The symmetric shift has multiplier
+\[
+ A_\omega(z)=8\int_0^\infty \Phi(u)\cosh(2\omega u)
+             \cos(2zu)\,du,
+\]
+whereas the heat deformation has multiplier \(e^{tu^2}\).
+These distinct deformations motivate asking whether the first is a
+positive average of the second at the multiplier level.
+
+\section{Scalar time mismatch}
+\begin{theorem}
+For real \(\omega\ne0\), no real \(t\) satisfies \(A_\omega=F_t\)
+as entire functions. For \(t=2\omega^2\) the difference is
+\[
+ A_\omega(z)-F_{2\omega^2}(z)
+ =-\frac{\omega^4}{12}F^{(4)}(z)+O(\omega^6)
+\]
+locally uniformly in \(z\) as \(\omega\to0\).
+\end{theorem}
+\begin{proof}
+If equality holds, injectivity of the Fourier transform of the even
+integrable extension of the difference kernel implies
+\(\Phi(u)(\cosh(2\omega u)-e^{tu^2})=0\) almost everywhere.
+Since \(\Phi\) is continuous and nonzero on some interval, the two
+analytic multipliers coincide identically. Their coefficients of \(u^2\)
+force \(t=2\omega^2\); their coefficients of \(u^4\) would then force
+\(2\omega^4/3=2\omega^4\), impossible.
+For the expansion, Taylor's theorem for the symmetric shift gives
+\(A_\omega=F-\omega^2F''/2+\omega^4F^{(4)}/24+O(\omega^6)\).
+The heat integral satisfies
+\(\partial_tF_t=-\partial_z^2F_t/4\); expanding at \(t=0\) with
+\(t=2\omega^2\) gives the fourth-order coefficient \(1/8\).
+Subtracting gives the claimed expression. The integral decay ensures
+the locally uniform remainders.
+\end{proof}
+
+\section{Positive-mixture obstruction}
+\begin{theorem}
+Let \(\omega\in\mathbb R\setminus\{0\}\).
+There is no finite positive Borel measure \(\nu\) on \(\mathbb R\)
+with \(\int e^{\epsilon |t|}\,d\nu(t)<\infty\) for some \(\epsilon>0\)
+such that
+\[
+ \cosh(2\omega u)=\int_{\mathbb R} e^{tu^2}\,d\nu(t)
+\]
+for every real \(u\) in a neighborhood of zero.
+\end{theorem}
+\begin{proof}
+Setting \(u=0\) shows that \(\nu\) is a probability measure.
+Put \(x=u^2\). The exponential moment assumption justifies
+differentiation twice at \(x=0\), for example by domination on
+\(|x|\le\epsilon/2\). The power series
+\[
+ \cosh(2\omega\sqrt{x})=
+ 1+2\omega^2x+\frac23\omega^4x^2+O(x^3)
+\]
+holds as an analytic series in \(x\). Comparison of coefficients
+therefore yields
+\[
+ m_1=\int t\,d\nu(t)=2\omega^2,\qquad
+ m_2=\int t^2\,d\nu(t)=\frac43\omega^4.
+\]
+But positivity gives \(m_2-m_1^2=\int(t-m_1)^2\,d\nu(t)\ge0\),
+whereas substitution gives \(-8\omega^4/3<0\).
+\end{proof}
+
+\begin{corollary}
+In particular, a finite convex combination of heat multipliers
+cannot equal the symmetric-shift multiplier at nonzero shift,
+even allowing negative heat times.
+\end{corollary}
+\begin{proof}
+A finite convex combination corresponds to a finite-support
+probability measure and satisfies the exponential moment hypothesis.
+\end{proof}
+
+\section{Scope and verification boundary}
+The argument does not require RH. It neither asserts that the
+zero sets differ at every parameter, nor excludes signed mixtures,
+general operator intertwiners or other representations.
+A positive mixture, even if it existed, would not by itself prove
+preservation of real-rootedness. The elementary moment inequality is
+classical; whether the particular comparison is already in the
+literature remains to be established. No novelty or publication claim
+is made. The accompanying Lean file targets the algebraic contradiction
+from the moment equations and nonnegative variance only, not the
+measure-theoretic or Fourier-analytic arguments.
+
+This working draft reconstructs Zetral Campaign 88, B5-01 and B5-02.
+It is AI-assisted research under human direction. Independent
+mathematical review, literature comparison, and authorship decisions
+remain outstanding.
+
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, \emph{A canonical system of differential
+equations arising from the Riemann zeta-function},
+\href{https://arxiv.org/abs/1204.1827}{arXiv:1204.1827}.
+\bibitem{Polymath} D. H. J. Polymath, \emph{Effective approximation of heat
+flow evolution of the Riemann xi function, and a new upper bound for the
+de Bruijn--Newman constant},
+\href{https://arxiv.org/abs/1904.12438}{arXiv:1904.12438}.
+\end{thebibliography}
+\end{document}
