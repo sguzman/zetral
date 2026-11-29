@@ -6,7 +6,7 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-### PWPB-03.4 — Formal RH proof to operator extraction (open; secondary)
+### PWPB-03.4 — Formal RH proof to operator extraction (active)
 
 - **Precise question:** Does the theta-lift / arithmetic Gram mechanism in
   the independently kernel-checked Alpöge–Claude Lean proof admit a natural
@@ -59,7 +59,33 @@ analytic theorems and from any RH implication.
   limit-data gap and prioritize the prime-defined operator. Details:
   `research/operators/B3-140-theta-lift-relative-compression.md`.
 
-### PWPB-03.142 — Boundary-Herglotz operator lead (active)
+- **B3-145 theta-chain Gram audit:** the pinned source does define a genuine
+  common-domain positive Gram family `A_ϑ=Θ_ϑ†Θ_ϑ` on fixed finite-dimensional
+  `targetForms`; its determinant is the positive chain volume and the Gram
+  identity factors through a product of Rallis operators. The arithmetic
+  twist is not an additive complex spectral variable. The inspected source
+  supplies no common-space limit or trace/determinant identity with the Xi
+  zero divisor. This narrows B3-140's statement: compositions exist, but no
+  `F_s` zero-spectral family has been identified. Next audit the
+  prime-defined Suzuki canonical/string operator for analytic multiplicity
+  versus geometric eigenspace dimension. Details:
+  `research/operators/B3-145-theta-chain-gram-operator.md`.
+
+- **B3-146 recent multiplicity-defect lead:** an AI-authored, explicitly
+  unreviewed 24 November note proposes `D_(N,k)=S_k-tr(C_N^(2k))` from finite
+  arithmetic compressions. Zetral rederived the abstract identity
+  `S_k-tr|C|^(2k)=2Σ(m_γ-1)γ^(-2k)` and the first-multiple-height supremum
+  conditional on RH and dense Hilbert–Schmidt compressions. This is a useful
+  bridge between the simple spectrum of Suzuki's scalar operator and analytic
+  multiplicity diagnostics, but not geometric multiplicity or a global
+  simplicity proof. The finite-element density, exact Gram/trace matrices,
+  code, and 97.632-height ball certificate are unverified. Next retrieve the
+  deposited v1 manifest/programs, audit the formulas, then reproduce the
+  certificate on free Nix-backed Actions. Do not use the unrelated arXiv
+  identifier embedded in the PDF as its bibliographic source. Details:
+  `research/operators/B3-146-trace-power-multiplicity-defect.md`.
+
+### PWPB-03.142 — Boundary-Herglotz operator lead (closed at bounded audit)
 
 - **Question / hypothesis:** Does the public proposal in grwtsk/math#124
   define a zero-independent Herglotz measure whose multiplication operator
@@ -98,8 +124,9 @@ analytic theorems and from any RH implication.
   `<321 W/T^2` bound by the same coarse estimates; B3-144 verifies the signed
   base-moment identity and positivity. Full analytic growth detail,
   independent human/formal review, the base-moment interval and any actual
-  moment equality remain open. Suzuki 2023 and earlier logarithmic-integral RH
-  criteria are prior art; no novelty claim is made.
+  moment equality remain open. The bounded source audit is closed; it is not
+  an RH proof or exact operator correspondence. Suzuki 2023 and earlier
+  logarithmic-integral RH criteria are prior art; no novelty claim is made.
 - **PWPB-03.28 fixed-window cutoff:** CCM Proposition 3.4 gives qualitative
   convergence of the Fourier-truncated minimum to the full Weil-form bottom
   at each fixed `lambda`; compact resolvent yields subsequential minimizer

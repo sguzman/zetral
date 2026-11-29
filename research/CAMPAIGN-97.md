@@ -3154,7 +3154,7 @@ proof. This makes operator extraction from the lift/Gram data a live separate
 question; no operator or zero correspondence follows from the RH theorem.
 Source: https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/main/docs/STATUS.md
 
-## XCVII PWPB-03.142 — Boundary-Herglotz operator lead (active; 2026-11-28)
+## XCVII PWPB-03.142 — Boundary-Herglotz operator lead (bounded audit closed; 2026-11-28)
 
 Public issue grwtsk/math#124, in updates through 2026-11-23, describes a
 logarithmic boundary-Herglotz function and a self-adjoint multiplication
@@ -3186,3 +3186,56 @@ the exact moment equality. Next disposition this bounded candidate audit with
 that limitation explicit, then resume the independent prime-defined/operator
 extraction route. Source pins and acceptance conditions:
 `research/operators/B3-141-boundary-herglotz-lead.md`.
+
+## XCVII PWPB-03.4 follow-up — Common-domain theta-chain Gram (B3-145)
+
+The exact pinned Lean source at
+`lsernau/grh-lean@72fead102f663d5c7a407964a13dc0cf9d977207` defines the
+composed lift `Theta_ϑ` from the fixed finite-dimensional `D.targetForms` to
+a twist-dependent target. The positive Gram operator
+`A_ϑ=Theta_ϑ†Theta_ϑ` acts on the common source space, and its determinant is
+the positive `chainDeterminant ϑ`. The source's `exists_inner_chain_eq`
+identifies its Gram form up to a scalar with a product of Rallis spherical
+Hecke operators on that same source space. Thus a common-domain arithmetic
+operator family exists, refining B3-140's scalar-relative-compression result.
+
+The inspected source provides no additive complex spectral parameter, no
+compatible limit as the finite data spaces grow, and no trace or determinant
+identity whose divisor is the Xi zero divisor. The arithmetic twist is
+discrete data; `det(A_ϑ)` is a nonzero chain volume used in the arithmetic
+determinant inequality. Positivity and this determinant do not identify the
+individual eigenvalues with zero ordinates. No numeric instance, new Lean
+build, full source-proof audit, or novelty claim is included. The bounded
+PWPB-03.142 boundary-Herglotz audit is closed at its conditional derivation
+scope; the reported interval remains unreproduced. Next resume the pinned
+prime-defined Suzuki canonical/string operator audit, focusing on whether
+analytic multiplicities become geometric eigenspace dimensions or only Weyl
+measure weights. Full source/API evidence: `research/operators/B3-145-theta-chain-gram-operator.md`;
+correction to the earlier B3-140 wording is appended to
+`research/operators/B3-140-theta-lift-relative-compression.md`.
+
+## XCVII PWPB-03.4 follow-up — Trace-power multiplicity defect (B3-146)
+
+A literature refresh on 2026-11-28 surfaced the version-1 note *A finite
+arithmetic test for simplicity of the Riemann zeros, after Suzuki*, dated
+2026-11-24 and deposited/in moderation at its workbench record. The PDF
+explicitly discloses AI authorship/checking and that no human reviewed it; its
+numeric identifier is not an arXiv record (`2611.00996` there is an unrelated
+hep-ph paper). Zetral makes no priority or correctness claim.
+
+The abstract trace argument has been independently rederived: under RH,
+`S_k-tr|C|^(2k)=2Σ_(γ>0)(m_γ-1)γ^(-2k)` for the multiplicity-weighted Hilbert
+space and scalar inverse-ordinate operator. Schatten contraction for finite
+compressions gives a positive defect, and dense Hilbert–Schmidt convergence
+plus `ℓ^(2k)` limits yields the first multiple ordinate as the supremum of
+the inverse defect roots. Thus finite trace tests can in principle detect
+finite-height multiplicity excess using arithmetic matrices, while the scalar
+operator itself still has one-dimensional eigenspaces. This does not prove
+global simplicity or resolve multiplicity as geometric dimension.
+
+The new note's finite-element density proof, matrix-entry formulas, code and
+claimed strict ball-arithmetic certificate through height 97.632 remain
+unaudited and unreplayed. Next fetch its exact deposited manifest and
+computation artifacts, independently reconstruct a small matrix case, then
+use a free Nix-backed Actions runner for the reported interval test. Full
+derivation and limits: `research/operators/B3-146-trace-power-multiplicity-defect.md`.

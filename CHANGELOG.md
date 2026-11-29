@@ -36,6 +36,29 @@ numeric interval was not independently replayed and does not establish exact
 equality. Details:
 `research/operators/B3-144-boundary-base-moment-audit.md`.
 
+Closed the bounded boundary-Herglotz audit at B3-142–144 with the reported
+numerical interval still explicitly unreproduced. B3-145 inspected the exact
+pinned theta-lift chain declarations and identified the common-domain positive
+Gram family `A_ϑ=Θ_ϑ†Θ_ϑ`, whose determinant is the source chain volume and
+whose Gram is expressed through a product of Rallis operators. The source
+still provides no additive spectral parameter, compatible limit, or zero-
+divisor identity. Updated the B3-140 wording to distinguish absence of an
+`F_s` spectral family from absence of compositions. Next: audit the pinned
+prime-defined Suzuki operator chain, especially analytic versus geometric
+multiplicity. No RH proof or novelty claim. Details:
+`research/operators/B3-145-theta-chain-gram-operator.md`.
+
+Literature refresh found the 24 November v1 note *A finite arithmetic test
+for simplicity of the Riemann zeros, after Suzuki* (deposited/in moderation;
+AI-authored and explicitly not human-reviewed). Independently rederived its
+abstract trace-power defect and first-multiple-height limit conditional on RH
+and dense Hilbert–Schmidt compressions. Its finite matrix formulas, programs,
+and reported simplicity certificate through 97.632 remain unverified. This
+is a promising finite-height multiplicity diagnostic, not a multiple-spectrum
+HP operator or proof of global simplicity. The PDF's apparent arXiv number
+resolves to an unrelated paper. Details:
+`research/operators/B3-146-trace-power-multiplicity-defect.md`.
+
 ## 2026-11-28 — PWPB-03.54 scale-explicit isolated tail
 
 Derived a finite-rank Taylor bound for prolate singular values beyond the

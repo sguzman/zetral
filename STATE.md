@@ -2486,49 +2486,44 @@ escape to infinity for compact resolvent (or to zero for a compact
 resolvent-like operator); the source supplies neither asymptotic nor an
 assignment to zero ordinates. Also, after finite-group averaging the
 Poincare-map orbit `P_g=rho(g)P_1` has identical source Gram operators for
-every `g`, so that finite label adds no singular spectrum. Next test whether
-the theta-lift chain or a trace pairing adds an independent spectral parameter;
-absent that, record the common-space limit-data gap. This source-extraction
-subroute remains open and secondary while we audit a newer explicit
-boundary-Herglotz candidate. See
+every `g`, so that finite label adds no singular spectrum. B3-145 refines the
+chain assessment: the pinned source does define a common-domain positive Gram
+family `A_ϑ=Θ_ϑ†Θ_ϑ` with determinant `chainDeterminant ϑ`, expressed through
+a product of Rallis Hecke operators. The arithmetic twist is not an additive
+complex spectral parameter, and no common-space limit or zero-divisor trace
+identity is given. The bounded boundary-Herglotz audit B3-142–144 is closed
+with its numerical interval explicitly unreproduced. The prime-defined
+Suzuki audit remains a standing route; the next bounded investigation is the
+new unreviewed finite arithmetic simplicity test based on the trace-power
+defect between Suzuki compressions and multiplicity-counted Xi Taylor
+coefficients. Zetral independently rederived its abstract Schatten argument,
+and verified the pinned workbench manifest plus selected TeX, enclosure script,
+recorded output and checks file against its hashes. The script has been
+inspected, not executed. The finite-element density proof, arithmetic matrix
+identities and reported interval certificate remain unaudited/unreproduced.
+This may yield a finite-height multiplicity diagnostic, but it cannot make
+scalar eigenspaces multiple or prove that all zeros are simple. Next
+independently reconstruct a small matrix case, then attempt the strict
+certificate on a free Actions runner under Nix. Details:
 `research/operators/B3-140-theta-lift-relative-compression.md`,
+`research/operators/B3-145-theta-chain-gram-operator.md`,
+`research/operators/B3-142-boundary-herglotz-spectral-audit.md`,
+`research/operators/B3-143-boundary-moment-error-audit.md`,
+`research/operators/B3-144-boundary-base-moment-audit.md`,
+`research/operators/B3-141-boundary-herglotz-lead.md`,
+`research/operators/B3-146-trace-power-multiplicity-defect.md`,
 `research/BACKLOG.md` and `research/CAMPAIGN-97.md`.
 
-## Active campaign — XCVII / PWPB-03.142 (2026-11-28)
+## Active campaign — XCVII / PWPB-03.4 prime-defined operator audit (2026-11-28)
 
-Audit the boundary-Herglotz operator proposal summarized in public issue
-grwtsk/math#124. The lead claims a self-adjoint multiplication model from a
-logarithmic boundary function, with a continuous component if RH fails and
-discrete critical-line spectrum in a gap case. The issue itself says its
-source identification, arithmetic operator, determinant and RH remain open;
-and the primary notes are now retrieved at their pinned commits. B3-142
-hand-rederives the boundary-measure formula from Hardy factorization and the
-paired Xi divisor product, using standard theorems; the derivative sign, lower
-pole doubling and Poisson normalization were checked. It also checks that the
-real-coordinate multiplication operator is self-adjoint, that RH is
-equivalent to a gap and compact resolvent, that one off-line zero forces full
-real-line support, and that boundary-defined atom layers recover integer
-multiplicities. The conditional inverse-Hilbert–Schmidt and `det_2` statements
-follow from classical zero counting and the paired Hadamard product. This is
-an unaided-by-Lean hand derivation, not independent human review; complete
-Hardy-space growth details remain unchecked. B3-143 audits the positive-index
-moment error and sharpens the same coarse constant from `400` to `<321`;
-B3-144 checks the signed base-moment identity, the `4/3` normalization, and
-`0<=u_0-C_0<=2D`. The source's 640-bit interval is not independently
-reproduced and cannot prove exact equality. The boundary definition is
-zero-independent, but there is no RH proof. Next disposition this bounded
-candidate audit with its numeric limitation explicit, then resume the
-independent prime-defined/operator-extraction campaign. Suzuki's 2023 RH-conditional
-Nevanlinna/zeta-string construction is prior art; the proposed `M` reduces to
-its `Q_xi` under RH. No novelty claim attaches to the unconditional boundary
-correction. Details:
-`research/operators/B3-142-boundary-herglotz-spectral-audit.md`;
-the coefficient audit is in
-`research/operators/B3-143-boundary-moment-error-audit.md`. It rederives the
-positive-index error bound and finds the same argument gives the slightly
-sharper constant `321` in place of `400`; no exact moment equality is known.
-The base-moment audit is
-`research/operators/B3-144-boundary-base-moment-audit.md`. Source provenance
-and acceptance conditions:
-`research/operators/B3-141-boundary-herglotz-lead.md` and
-`research/BACKLOG.md`.
+Audit the newly surfaced trace-power multiplicity-defect proposal. The
+abstract Schatten/Hadamard identity is rederived in B3-146, but the arithmetic
+matrix construction and recent reported finite certificate remain
+unverified. Retrieve exact source and code artifacts; falsify matrix-coordinate
+and rounding claims; delegate heavy arithmetic to free GitHub Actions under
+Nix. Do not treat the AI-authored, unreviewed manuscript as accepted. If
+validated, the result would be a finite arithmetic test for simplicity and a
+multiplicity-sensitive trace diagnostic, not a multiple-eigenspace
+Hilbert–Pólya operator or a proof of global simplicity. B3-145 records the
+separate theta-chain Gram family. See `research/CAMPAIGN-97.md` and
+`research/operators/B3-146-trace-power-multiplicity-defect.md`.

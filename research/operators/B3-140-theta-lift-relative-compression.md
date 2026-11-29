@@ -166,3 +166,15 @@ composition or trace pairing with a nontrivial additive parameter. If that
 subroute also reduces to finite norm/index/determinant estimates, close it with
 the exact missing-data list and return priority to the prime-defined Suzuki
 operator.
+
+## Addendum B3-145 (2026-11-28)
+
+The pinned `NormOfChain.lean` audit refines the wording above: a composed map
+and common-domain Gram operator do exist. Namely, `Theta_vartheta` maps the
+fixed finite-dimensional `targetForms` into a twist-dependent target, and
+`Theta_vartheta^* Theta_vartheta` is positive definite with determinant
+`chainDeterminant vartheta`. It is related to a product of Rallis operators.
+What is still absent in the inspected source is an additive complex parameter,
+a common-space limiting theorem, or a trace/determinant identity with the Xi
+zero divisor. See `B3-145-theta-chain-gram-operator.md`. This narrows, rather
+than reverses, the scoped obstruction above.
