@@ -1,7 +1,8 @@
 # B3-178 — Smallest-space feasibility check for the close-pair bound
 
-Date: 2026-11-29. Status: corrected N=1 interval computation is queued on
-GitHub Actions; no corrected numerical result is accepted yet.
+Date: 2026-11-29. Status: corrected N=1 interval computation completed on
+GitHub Actions. The first-pair B3-176 bound is zero; the N=1 coercivity
+constant is certified positive but far below the first-pair threshold.
 
 ## Target inequality
 
@@ -56,9 +57,32 @@ preserved under
 
 The corrected implementation replaces `G` by the exact hat-overlap matrix
 above and includes a second-polarization check. Corrected Actions run
-`46299623500` is associated with source commit `8533251f39918f125e7445df6b09bdc6f9bdaa83`;
-at the time this note was written it remained queued. No corrected result,
-positive instance, or no-go conclusion is claimed.
+`46299623500` succeeded from source commit
+`8533251f39918f125e7445df6b09bdc6f9bdaa83`. Its raw artifact and Python
+environment record are preserved at
+`research/workbench/WB-0009/v1/reproductions/run-46299623500/`; the summary
+reports 160 decimal digits and an off-diagonal polarization discrepancy
+containing zero.
+
+The certified intervals give `0.00168488 < lambda_1 < 0.00432327` using the
+determinant/trace lower bound and the first-coordinate Rayleigh upper bound.
+There is a tighter elementary postprocessing: reflection exchanges the two
+basis vectors, so both forms have exact matrices `[[a,b],[b,a]]`. In the
+antisymmetric direction the generalized eigenvalue is `3(a-b)`. The printed
+entry enclosures therefore imply `0.00248 < lambda_1 < 0.00249` (the
+symmetric eigenvalue is larger). This postprocessing uses the certified entry
+balls and exact L2 matrix, not a new numerical run.
+
+For the first two indexed zeros the certified gap satisfies
+`delta^2/3 > 15.8117`, while the valid first-coordinate Rayleigh bound gives
+`lambda_1 < 0.004324`. Thus the B3-176 positive-part term for this pair is
+zero by a wide margin. This is a scoped negative feasibility result, not a
+no-go for other pairs: with the tighter lower bound, any pair with
+`delta < 0.086` would pass the N=1 bracket test. No such pair has been
+certified here. The run reuses the pinned WB-0009 evaluator; an independent
+implementation audit of that evaluator remains open, so this is an
+Arb-certified replay of the pinned program rather than an independent
+reimplementation.
 
 ## Prior art and scope
 
@@ -67,9 +91,9 @@ B3-176 is the direct projection inequality; this bounded computation only
 asks whether its constants are useful in the smallest finite spline space.
 Even a successful instance would be a finite conditional projection bound,
 not an RH proof, a global spacing theorem, or a new Hilbert–Pólya operator.
-If the first pair fails, one larger small finite sample may be checked; stop
-this branch after a quantitative feasibility decision and return to
-operator/multiplicity work.
+The N=1 first-pair feasibility decision is complete. Larger pair searches
+should not continue as an isolated numerical campaign; return to the
+source-normalized operator and spectral-correspondence questions.
 
 ## First-pair no-go from valid components of the rejected run
 
@@ -84,7 +108,6 @@ alone yields
 
 The same run encloses `delta^2/3 > 15.8117`. Therefore
 `delta^2/3 > lambda_1`, and the positive-part term in B3-176 is exactly zero
-for the first pair. This uses valid raw interval components, not the rejected
-printed `lambda1_lower`, `lambda1_upper`, or verdict. The corrected full
-matrix run is still required to check the complete `Q` construction and
-certify its lower bound independently of this one-sided Rayleigh argument.
+for the first pair. The corrected full-matrix run checks the complete pinned-
+program `Q` construction and certifies its entry intervals and lower bound.
+It does not independently reimplement the WB-0009 evaluator.

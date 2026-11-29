@@ -4069,3 +4069,25 @@ not itself imply orthogonality of these generators after smoothing. This
 rules out inferring `g_lambda=1` solely from (61), but does not prove a
 nonzero cross term or a failure of the actual Gram estimate. The combined
 low/transition cross Gram remains to be evaluated from the source vectors.
+
+### B3-178 closure — corrected N=1 hosted certificate
+
+GitHub Actions run `46299623500` completed successfully from source
+`8533251f39918f125e7445df6b09bdc6f9bdaa83`. The artifact is preserved under
+`research/workbench/WB-0009/v1/reproductions/run-46299623500/`; summary SHA256
+is `6e276afbb6efd7f1b2dbcba20f69372c1657a135590331c50234891528c79488`.
+Its 160-digit Arb enclosures and exact L2 hat Gram certify positive
+`lambda_1`; the generic determinant/trace bound is
+`0.00168488 < lambda_1 < 0.00432327`. Reflection symmetry of the two basis
+vectors diagonalizes both Gram matrices in the symmetric/antisymmetric
+directions, giving `0.00248 < lambda_1 < 0.00249` from the certified entry
+balls. This is postprocessing of the pinned evaluator output, not an
+independent evaluator implementation.
+
+For the first indexed zero pair, `delta^2/3 > 15.8117`, so B3-176's positive
+part vanishes. The check is complete and scoped to that pair; it is not a
+no-go for a pair with gap below `0.086`. The original run with the wrong L2
+metric remains rejected and preserved. Independent implementation review of
+the WB-0009 evaluator remains open. The next active investigation stays the
+ACG transition/pole generator cross-Gram and its coercivity bound, before
+any Schur computation.

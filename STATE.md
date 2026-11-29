@@ -3298,13 +3298,18 @@ pair. This uses valid subcomponents, not the rejected eigenvalue verdict.
 The corrected script now constructs the exact
 L2 Gram `[[1/2,1/6],[1/6,1/2]]` from triangular-hat overlaps, cross-checks
 two polarizations, and uses `det(Q)/tr(adj(L)Q)` as a certified lower bound
-for the least generalized eigenvalue. It has not yet run. Its pinned
-workflow is dispatch-only to prevent duplicate push-triggered jobs. Corrected
-run `46299623500` targets source commit
-`8533251f39918f125e7445df6b09bdc6f9bdaa83` and remained queued at the latest
-poll. Full derivation and scope:
-`research/operators/B3-178-lambda1-feasibility.md`. The corrected runner is
-still required to certify a full lower bound and verify all matrix entries.
+for the least generalized eigenvalue. Its pinned workflow is dispatch-only
+to prevent duplicate push-triggered jobs. Corrected run `46299623500`
+succeeded from source commit `8533251f39918f125e7445df6b09bdc6f9bdaa83`.
+The 160-digit Arb output certifies `0.00168488 < lambda_1 < 0.00432327`;
+exact reflection symmetry and the certified entries sharpen this to
+`0.00248 < lambda_1 < 0.00249`. For the first pair,
+`delta^2/3 > 15.8117`, so its positive-part bound is zero. This is not a
+no-go for other pairs; a gap below `0.086` would pass the N=1 bracket test.
+The run reuses the pinned WB-0009 evaluator, whose independent implementation
+audit remains open. Raw hosted artifact is preserved under
+`research/workbench/WB-0009/v1/reproductions/run-46299623500/`. Full
+derivation and scope: `research/operators/B3-178-lambda1-feasibility.md`.
 
 ### 2026-11-29 literature update and B3-179 checkpoint
 
@@ -3327,11 +3332,10 @@ Full derivation and falsification checks:
 constants were independently rederived from B3-176 and Theorem A's displayed
 counting statement; the source theorem itself remains unaudited.
 
-Corrected Actions run `46299623500` was polled again at 2026-11-29 19:31 UTC
-and remained authoritatively queued. Do not restart it. After its terminal
-result, close B3-178 and resume the operator-focused PWPB-03.83 question:
-derive source-normalized transition/pole blocks and bound the mixed Schur
-term `b*C^(-1)*b`, including truncation and Gram errors.
+Corrected Actions run `46299623500` completed successfully, closing the
+bounded N=1 B3-178 feasibility check. Resume the operator-focused PWPB-03.83
+question: derive source-normalized transition/pole blocks and bound the mixed
+Schur term `b*C^(-1)*b`, including truncation and Gram errors.
 
 ### B3-180 — transition/pole block metric audit
 
