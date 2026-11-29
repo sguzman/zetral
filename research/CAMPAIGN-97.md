@@ -3663,25 +3663,32 @@ claimed.
 
 ### PWPB-03.163 follow-up — arithmetic residual localization (2026-11-29)
 
-B3-164 derives an alternative a posteriori route that does not require a
-global compression-tail norm. For a normalized exact eigenvector `v_N=S u_N`
-of a finite compression `C_N` with eigenvalue `lambda_N`, the omitted-space
-residual has squared norm
-`Q_W(F_N-lambda_N u_N)/Q_W(u_N)`, where
-`F_N=-i int_{-infty}^x u_N`, conditional on the source sampling and
-explicit-formula identities for this piecewise-polynomial class. The
-self-adjoint spectral theorem then places some reciprocal zero within the
-residual norm and bounds the spectral mass outside a radius-`delta` interval
-by `rho_N^2/delta^2`. The interval mass is a sum
-`sum m_gamma |hat u_N(gamma)|^2`; only if a separate zero-counting
-certificate isolates exactly one distinct ordinate can this be converted
-into an individual multiplicity interval. An exact two-point countermodel
-shows why small residual alone does not establish single-atom isolation.
+B3-164 initially expressed the full residual through
+`Q_W(F_N-lambda_N u_N)`. A source-form audit then checked the logarithmic
+Fourier-weight domain in Suzuki arXiv:2610.32704v1 §2.2, Proposition 2.1:
+the continuous piecewise-linear splines and their compactly supported
+piecewise-quadratic primitives have Fourier decay `O(|t|^-2)` and belong to
+the local form domain. The prime-side formula extension is now justified by
+H1-mollification: the evenized autocorrelation is C2 with quadratic contact
+at zero, canceling the kernel's `1/x` singularity; the regular terms
+converge uniformly and the prime sum remains finite.
 
-This is an analytic design, not an implemented certificate. In particular,
-the existing WB-0009 script computes the spline Gram form but not the
-primitive-residual cross-Gram form; admissibility and an Arb implementation
-remain open. It may replace the unavailable global compression-error rate
-for *spectral localization*, but does not remove the isolation requirement.
-Full derivation, hypotheses, falsification and the next smallest-run design:
+The residual formula simplifies. For any nonzero spline vector `u_N`, set
+`v_N=S u_N/sqrt(Q_W(u_N))` and
+`lambda_N=<C_N v_N,v_N>`. Expanding the square gives
+`rho_N^2=Q_W(q_N)/Q_W(u_N)-lambda_N^2`, where
+`q_N=int_{-infty}^x u_N`. Thus an exact finite eigenvector is unnecessary;
+a rational trial vector and the norm of its primitive suffice. The primitive
+Gram has piecewise-polynomial correlations of degree at most five, compact
+support `[-2N,2N]`, and a finite prime-power sum. An N=1 Arb implementation
+and read-only Nix/Actions workflow are now in the worktree; its run is not yet
+verified. The script independently cross-checks the new autocorrelation
+evaluator against the existing B3-147 spline Gram.
+
+As before, the spectral theorem gives zero-free reciprocal-zero localization
+and a cluster mass interval, but a separate one-zero count is required to
+read off an individual analytic multiplicity. The exact two-point model
+falsifies single-atom isolation from residual size alone. This is an
+analytic design, not a numerical certificate or novelty claim. Detailed
+assumptions, falsification, and the N=1 experiment:
 `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.

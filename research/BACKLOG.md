@@ -2822,21 +2822,24 @@ about that structure until its interval artifact is read.
   for a multiple target, so any success certifies simplicity. This scheme
   has not been implemented or run.
 - **Status:** Active. The first-moment defect route is obstructed for
-  multiple target zeros. Next assess the finite-centered contour criterion
-  on a free GitHub Actions runner for the smallest matrix sizes, with
-  rigorous interval eigenvalue gaps and cross-Gram weights; if the defect
-  bound is too coarse, derive a distinct-coordinate projection-tail bound
-  that removes the unknown excess term or pivot to a different method. B3-164
-  now supplies an alternative residual route: an arithmetic value
-  `Q_W(F_N-lambda_N u_N)/Q_W(u_N)` bounds the distance of a finite
-  compression eigenvalue to the global spectrum and controls a cluster's
-  weighted sampling mass. It avoids a global compression-tail norm for
-  localization, but individual multiplicity still requires a separate
-  single-ordinate isolation certificate. The explicit-formula admissibility
-  and Arb computation of this primitive-residual form are unverified. Next
-  derive its cross-Gram formula and assess whether it fits the existing
-  smallest-case Nix/Actions workflow; then test an argument-principle count
-  as an independent isolation verifier. Full lemma and two-point
-  counterexample: `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
+  multiple target zeros. B3-164 supplies an alternative residual route: for
+  a normalized finite trial spline and its compression Rayleigh quotient,
+  `rho^2=Q_W(q_N)/Q_W(u_N)-lambda_N^2`, where `q_N` is the compact
+  primitive. The spectral theorem turns this into reciprocal-zero
+  localization and a weighted cluster-mass bound without a global
+  compression-tail norm. Suzuki's logarithmic form-domain criterion covers
+  these piecewise functions; H1 mollification extends the prime-side formula
+  to their autocorrelations, since evenization gives quadratic cancellation
+  at the sole `1/x` singularity and the other terms converge. The primitive
+  Gram has degree-five piecewise-polynomial correlations and finite prime
+  support. The N=1 Arb evaluator and read-only Nix/Actions workflow are now
+  implemented; the run is unverified. A direct autocorrelation computation
+  is cross-checked against the existing B3-147 Gram. Individual multiplicity
+  still requires a separate one-zero count. Next run the smallest case on
+  Nix/GitHub Actions, audit the interval artifact, then assess an
+  argument-principle isolation check. Full lemma and two-point counterexample:
+  `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
+  Do not perform expensive local computation or use zeros as construction
+  data.
   Do not perform expensive local computation or use zeros as construction
   data.

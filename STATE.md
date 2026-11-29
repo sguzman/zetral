@@ -2880,25 +2880,30 @@ claim.
 
 ### PWPB-03.163 follow-up — residual localization (2026-11-29)
 
-B3-164 derives an alternative a posteriori bound: for an exact finite
-compression eigenpair `C_N S u_N=lambda_N S u_N`, the full residual norm is
-`rho_N^2=Q_W(F_N-lambda_N u_N)/Q_W(u_N)`, with
-`F_N=-i int_{-infty}^x u_N`. This is conditional on the source sampling
-identity and on the explicit-formula quadratic form applying to the
-piecewise-polynomial primitive. Under RH, the spectral theorem implies
-`dist(lambda_N,sigma(C))<=rho_N` and at least
-`1-rho_N^2/delta^2` of the normalized sampling mass lies within radius
-`delta>rho_N`. The unnormalized cluster mass is
-`sum_{1/gamma in I}m_gamma|hat u_N(gamma)|^2`; a separate certificate that
-the interval contains exactly one distinct ordinate would turn this into
-an interval bound for its analytic multiplicity. A two-point model falsifies
-any inference of single-atom isolation from residual smallness alone.
+B3-164 derives an alternative a posteriori bound using the finite
+compression Rayleigh quotient. For any nonzero spline vector `u_N`, set
+`v_N=S u_N/sqrt(Q_W(u_N))`, `lambda_N=<C_N v_N,v_N>`, and
+`q_N=int_{-infty}^x u_N`. Expanding the residual square gives
+`rho_N^2=Q_W(q_N)/Q_W(u_N)-lambda_N^2`. No interval eigenvector or cross
+Gram with `u_N` is needed. Suzuki arXiv:2610.32704v1 §2.2 gives the
+logarithmic Fourier-weight form-domain criterion; the spline and primitive
+decay as `O(|t|^-2)`, so their Weil norms exist by closure. The prime-side
+formula extends to their autocorrelations by H1 mollification: the
+evenized correlation is C2 with quadratic contact at zero, which cancels
+the `1/x` archimedean singularity; regular terms and the finite prime sum
+converge.
 
-This is a conditional analytic result, not a numerical certificate. WB-0009
-does not yet compute the primitive-residual form; its admissibility,
-cross-Gram formula, interval eigenvector handling, and an independent
-zero-count certificate remain open. PWPB-03.163 stays active. Next derive
-the smallest-case cross-Gram formula, assess a free Actions implementation,
-and test an argument-principle zero count strictly as an isolation verifier.
-Details and falsification scope:
+Under RH, the spectral theorem implies
+`dist(lambda_N,sigma(C))<=rho_N` and at least
+`1-rho_N^2/delta^2` of normalized mass lies in a radius-`delta` interval
+when `rho_N<delta<|lambda_N|`. The unnormalized cluster mass is
+`sum_{1/gamma in I}m_gamma|hat u_N(gamma)|^2`. A separate one-zero count
+would convert it to an individual multiplicity interval; the two-point
+countermodel rules out deriving isolation from residual size alone. For the
+finite basis, the remaining norm is a primitive Gram form with degree-five
+piecewise-polynomial correlations and only finitely many prime powers. An
+N=1 Arb script and read-only Nix/Actions workflow now implement the design;
+the run remains unverified. The script cross-checks its generic
+autocorrelation evaluator against the existing B3-147 spline Gram.
+PWPB-03.163 remains active. Full derivation and scope:
 `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.

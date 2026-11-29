@@ -14,25 +14,67 @@ multiplicity, or only a cluster quantity?
 
 Assume RH and use the distinct signed ordinates `Gamma` with
 `H=ell^2(Gamma,m)`, `(C x)_gamma=x_gamma/gamma`, and the sampling map
-`(S u)_gamma=hat u(gamma)`. On the admissible mean-zero test-function class,
-assume Suzuki's arithmetic identity `C S u = S F`, where
-`F(x)=-i int_{-infty}^x u(y)dy`, together with
-`||S u||_H^2=Q_W(u)`. The primitive is compactly supported because `u` has
-mean zero. This use of `Q_W` is conditional on the source's explicit-formula
-identity extending to the piecewise-polynomial functions below; that precise
-regularity check has not been completed here.
+`(S u)_gamma=hat u(gamma)`. Suzuki's global sampling isometry identifies
+`||S u||_H^2=Q_W(u)` on the completion. For mean-zero `u`, let
+`F(x)=-i int_{-infty}^x u(y)dy`; integration by parts gives
+`C S u=S F` whenever `F` is in the completion.
+
+For a continuous compactly supported piecewise-linear spline `u_N`, its
+endpoint values vanish and its first derivative has bounded variation, so
+two integrations by parts give `hat u_N(t)=O(|t|^-2)`. Its compactly
+supported piecewise-quadratic primitive `q_N=int_{-infty}^x u_N` has
+`q_N=q_N'=0` at the support endpoints and `q_N''=u_N'` integrable, giving
+the same decay. Thus both lie in Suzuki's local form domain characterized
+by `integral (1+log^+|t|)|hat f(t)|^2 dt < infinity`
+([arXiv:2610.32704v1, §2.2, Proposition 2.1 proof](https://arxiv.org/abs/2610.32704),
+which cites the form-domain description in earlier source [10], §3).
+Their Weil-form norms exist by closure, and the pointwise identity
+`hat F_N(gamma)=hat u_N(gamma)/gamma` gives the sampling relation. The
+prime-side extension can also be justified for these functions. For
+`f in H^1` with compact support, its autocorrelation
+`Phi_f(x)=int f(t) overline(f(t-x))dt` satisfies
+`Phi_f''(x)=-int f'(t)overline(f'(t-x))dt` (weak derivatives), hence
+`Phi_f` is `C^2` and `||Phi_f''||_infinity<=||f'||_2^2`. The explicit
+formula uses the evenized correlation
+`Psi_f(x)=Phi_f(x)+Phi_f(-x)=2 Re(Phi_f(x))`, which is even, so
+`Psi_f'(0)=0` and
+`|Psi_f(x)-Psi_f(0)|<=||f'||_2^2 x^2`. The only singularity in the
+archimedean kernel is a `1/x` factor after the usual `Psi_f(0)` subtraction;
+the combined integrand is therefore locally integrable.
+Approximate `u_N` and `q_N` by compactly supported smooth mollifications in
+`H^1`. Their autocorrelations converge in `C^2` uniformly by the displayed
+translation/Cauchy--Schwarz formulas, which gives dominated convergence at
+zero and uniform convergence in the regular archimedean and pole terms. The
+prime sum contains finitely many terms for supports in a fixed slightly
+larger interval; autocorrelation convergence gives convergence at each prime
+argument, and any term entering at the support endpoint tends to zero.
+Therefore the prime-side explicit formula extends to `u_N` and `q_N` by
+continuity. For complex spline coefficients, split `u_N` and `q_N` into
+real and imaginary parts and add their two real quadratic-form values. This
+supplies the previously missing regularity step for the primitive norm.
 
 Let `V_N=S(U_N)` be one of the finite sampled spline spaces, `P_N` its
-orthogonal projection, and `C_N=P_N C P_N`. Take a nonzero exact eigenpair
-`C_N v_N=lambda_N v_N`, with `v_N=S u_N` and `||v_N||=1`. Since
-`P_N C v_N=lambda_N v_N`, the full residual is
+orthogonal projection, and `C_N=P_N C P_N`. Take any nonzero spline `u_N`
+and set `v_N=S u_N/sqrt(Q_W(u_N))`, so `||v_N||=1`. Use the finite
+arithmetic Rayleigh quotient `lambda_N=<C_N v_N,v_N>`, which is real. An
+exact finite-compression eigenvector is a useful special case. Since
+`P_N C v_N=C_N v_N`, the full residual is
 
     (C-lambda_N)v_N = (I-P_N)C v_N.
 
-Writing `F_N=-i int_{-infty}^x u_N`, its norm is given arithmetically by
+Writing `F_N=-i int_{-infty}^x u_N`, and
+`q_N=int_{-infty}^x u_N` so `F_N=-i q_N`, its normalized norm is
 
     rho_N^2 = ||(C-lambda_N)v_N||^2
-             = Q_W(F_N-lambda_N u_N)/Q_W(u_N).
+             = Q_W(q_N)/Q_W(u_N) - lambda_N^2.
+
+The second equality uses only the primitive norm and the finite Rayleigh
+quotient: expand the square, use
+`Re<Cv_N,v_N>=lambda_N||v_N||^2`, and use
+`||C v_N||^2=Q_W(F_N)=Q_W(q_N)`. It avoids evaluating any cross term
+between `F_N` and `u_N`, and it does not require an interval eigenvector; a
+rational trial vector in the spline basis suffices. When `v_N` is an exact
+eigenvector of `C_N`, the residual is exactly its omitted-space component.
 
 This is a different quantity from `||C-C_N||`: it is a residual for one
 computed vector, not a bound on the whole compression error.
@@ -54,8 +96,10 @@ The first inequality follows by bounding `(x-lambda_N)^2` below by
 `delta^2` on the complement; the second follows because a probability
 measure supported on the compact spectrum cannot have second moment about
 `lambda_N` smaller than the squared distance to that spectrum. Thus the
-arithmetic residual can certify an interval containing at least one
-reciprocal zero, provided `rho_N` itself is rigorously enclosed.
+If additionally `delta<|lambda_N|`, then `I` avoids zero and the positive
+inside-mass bound certifies that `I` contains at least one reciprocal zero,
+provided `rho_N` itself is rigorously enclosed. Without this extra condition,
+the nearest spectral point could be the compact-operator eigenvalue zero.
 
 For any interval `I` not meeting zero, the spectral mass is explicitly
 
@@ -68,8 +112,8 @@ The residual therefore yields the cluster bound
       <= sum_{1/gamma in I} m_gamma |hat u_N(gamma)|^2
       <= Q_W(u_N).
 
-If an independent zero-counting certificate proves that `I` contains exactly
-one distinct positive reciprocal zero `1/gamma`, and
+If an independent zero-counting certificate proves that `I` is positive and
+contains exactly one distinct reciprocal zero `1/gamma`, and
 `0<c_0<=|hat u_N(x)|<=M_0` throughout the corresponding ordinate interval,
 then
 
@@ -98,25 +142,45 @@ compression-tail bound for *localization*. It does not avoid the need to
 isolate a single zero before interpreting a cluster mass as one analytic
 multiplicity. No finite input, interval enclosure, or novel operator is
 claimed. The finite Gram entries in WB-0009 establish `Q_W` for its existing
-test family, but do not yet implement the primitive-residual value.
+test family, but do not yet implement the primitive norm. For the spline
+basis `b_j=t_j-t_0`, let `q_j=int b_j` and form
+`(G_q)_{ij}=Q_W(q_i,q_j)`. Each `q_j` is piecewise quadratic, so its
+correlation is piecewise polynomial of degree at most five and support
+`[-2N,2N]`; only prime powers with `log(q)<=2N` enter. The primitive norm
+for a coefficient vector `x` is `x^*G_q x`, while the current finite matrix
+gives `Q_W(u_N)=x^*Gx` and `lambda_N=<C_N v_N,v_N>` in the B3-147 basis
+convention. Hence
+
+    rho_N^2 = (x^*G_q x)/(x^*G x) - lambda_N^2.
+
+Any nonzero rational vector `x` may be used, so interval eigenvectors are
+unnecessary. The new `residual_localization_arb.py` implements the degree-five
+autocorrelation and explicit-formula calculation for N=1, together with an
+independent autocorrelation-versus-B3-147-Gram overlap check for `Q_W(u)`.
+Its Nix/GitHub Actions workflow is configured but has not yet run; no
+interval result is accepted until the artifact is inspected.
 
 ## Verification and next experiment
 
 - Derived by the spectral theorem under RH and the stated sampling identity.
+- Checked form-domain membership for the spline and its primitive by the
+  cited logarithmic Fourier-weight criterion; extended the prime-side
+  quadratic form to their autocorrelations by an H1-mollification argument.
+- Reduced the residual to a variance using a finite Rayleigh quotient; this
+  works for any nonzero finite trial vector and avoids interval eigenvectors.
 - Independent algebra check: `P_N(C-lambda_N)v_N=0`, so the residual is
   exactly the omitted component `(I-P_N)Cv_N`; no eigenvalue perturbation
   premise is used.
 - Falsified any claim that residual localization alone proves simplicity by
   the explicit two-point model above.
-- Not verified: explicit-formula admissibility for the primitive residual,
-  a rigorous interval implementation of its quadratic arithmetic value, a
-  zero-free single-atom isolation certificate, or any actual multiplicity.
+- Not verified: execution of the new Arb workflow, its primitive-norm
+  enclosure, a zero-free single-atom isolation certificate, or any actual
+  multiplicity.
 
-Next bounded test: derive the exact cross-Gram/Weil-form formula for
-`Q_W(F_N-lambda u_N)` in the existing Arb workbench, including the removable
-archimedean singularity and interval eigenvector error. If this is tractable,
-run only the smallest case on the existing Nix/GitHub Actions workflow. Then
-pair it with a separate argument-principle zero count, clearly labeling that
-count as an isolation verifier and not construction input. If the required
-regularity or arithmetic formula fails, preserve the failure and retain the
-abstract cluster-localization lemma as a conditional result.
+Next bounded test: run the N=1 Arb workbench script on the free runner and
+inspect both the `Q_W(u)` overlap check and the primitive-norm interval. The
+explicit-formula extension is justified analytically above, but the code
+still needs an independent formula-to-code audit. If the residual interval is
+useful, pair it with a separate argument-principle count, labeling that count
+as an isolation verifier and not construction input. Otherwise preserve the
+negative result and retain the conditional cluster-localization lemma.
