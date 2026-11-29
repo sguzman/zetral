@@ -4391,6 +4391,28 @@ difference atoms indexed by separated cluster hulls, and verify that any
 resulting grouped Schatten sum agrees with the source pole expansion. Keep
 the existing gamma-factor construction as the established global baseline.
 
+### B3-195 Schatten synthesis of the grouped cluster series (2026-11-29)
+
+The normalized Hardy kernel vectors at the Cayley images of pole heights have
+exact Gram kernel `(1+i(t-s))^(-1)`. On any `eps`-separated set, splitting
+this into `-i/(t-s)` plus an absolutely summable `O_eps(|t-s|^-2)` remainder
+and applying the Montgomery--Vaughan Hilbert inequality proves a uniform
+Bessel bound. Fixed derivatives of the kernel vectors are also Bessel by
+Schur summation of their differentiated Gram kernels. Applying
+Hermite--Genocchi to B3-194 and factoring rank-one sums through the two
+Bessel synthesis maps proves that the grouped prime-pole series converges
+in every Schatten `S_q`, `q>2`. This is a theorem about the grouped residue
+series. Its equality with the full semilocal Hankel block, including
+contour-limit ordering and the separate origin/archimedean terms, remains
+unaudited. This agrees with, and does not improve, ACG's stated upper order
+`1/2`; no novelty claim. Full derivation:
+`research/operators/B3-195-cluster-schatten-synthesis.md`.
+
+**Next:** Audit contour-limit equality between this cluster sum and the
+finite-product Hankel block; account separately for the higher-order origin
+pole and the nonzero archimedean pole series. If the identity fails, preserve
+the S_q theorem at grouped-series level and record the precise remainder.
+
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 
 An exact compact positive operator on `ell^2` has singular values exactly

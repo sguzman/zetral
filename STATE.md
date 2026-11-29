@@ -3706,3 +3706,23 @@ archimedean factor; no novelty or better global rate is claimed. Artifact:
 atoms at separated cluster hulls, and prove the grouped sum represents the
 source's full pole expansion before drawing any aggregate singular-value
 conclusion.
+
+### 2026-11-29 continuation — B3-195 cluster Schatten synthesis
+
+For the B3-194 grouped finite-prime residue series, the normalized Hardy
+kernel Gram matrix is exactly `(1+i(t-s))^(-1)`. Montgomery--Vaughan's
+separated-points Hilbert inequality plus an `O(|t-s|^-2)` summable remainder
+gives a uniform Bessel bound; all fixed derivative-kernel families are
+Bessel by differentiated Gram-kernel Schur bounds. Hermite--Genocchi,
+rank-one Bessel factorization, and the coefficient tail
+`sum n^(-q/2)log^(q(m-1))n < infinity` for every `q>2` prove that the
+grouped cluster series converges in `S_q` for all `q>2`. This is not yet
+identified with the full semilocal Hankel operator; contour ordering and
+the origin and archimedean residue terms remain to be checked. ACG already
+states the weak order `1/2`, which implies this Schatten membership, so no
+stronger rate or novelty is claimed. Artifact:
+`research/operators/B3-195-cluster-schatten-synthesis.md`.
+
+**Next:** Prove the contour-residue equality for the finite product under
+cluster ordering; separately bound the nonzero archimedean residues and
+identify the finite-rank contribution at zero.

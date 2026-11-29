@@ -1975,3 +1975,10 @@ partition, exact divided-difference regrouping, and a clusterwise
 aggregate Schatten rates remain open. Connes--Consani's existing gamma-factor
 splitting is acknowledged; no novelty or rate improvement is claimed.
 Details: `research/operators/B3-194-finite-prime-pole-clusters.md`.
+
+2026-11-29 operator follow-up: B3-195 proves the grouped finite-prime
+residue series converges in every `S_q`, q>2, using separated-kernel Bessel
+bounds and Hermite--Genocchi. Equality with the complete multi-prime Hankel
+operator and its other pole families remains open. The result is consistent
+with ACG's stated weak order 1/2 and makes no novelty claim.
+Details: `research/operators/B3-195-cluster-schatten-synthesis.md`.

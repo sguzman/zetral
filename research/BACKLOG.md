@@ -4000,3 +4000,38 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   divided-difference atom families on separated hulls, and independently
   identify the grouped infinite sum with the source's operator. No aggregate
   Schatten claim is accepted until both are proved.
+
+### B3-195 — Schatten synthesis of the grouped cluster series
+
+- **Question:** Does the divided-difference cluster series converge globally
+  in a Schatten ideal once cross-cluster kernel interactions are included?
+- **Prerequisites:** B3-194 cluster/hull separation and per-cluster bound;
+  exact Cayley Hardy-kernel Gram matrix; Montgomery--Vaughan Hilbert
+  inequality; ideal factorization through Bessel synthesis maps.
+- **Expected information gain:** Convert local cancellation into a global
+  convergence statement and isolate the contour-identification requirement.
+- **Design:** Prove Bessel bounds for normalized kernels and every fixed
+  derivative family on arbitrary `eps`-separated heights; expand each
+  divided difference by Hermite--Genocchi; factor each integrand into
+  Bessel synthesis maps and a diagonal coefficient operator; sum the
+  `T^(-1/2)log^(m-1)T` coefficients in `ell^q`.
+- **Dependencies:** B3-194; Montgomery--Vaughan (1974),
+  doi:10.1112/jlms/s2-8.1.73; compare Connes--Consani Theorem 4.19 and
+  ACG Lemma 8.6.
+- **Acceptance:** Prove uniform Bessel constants and `S_q` convergence for
+  every `q>2`; label the object as the grouped residue series unless the
+  finite-product Cauchy contour formula and all separate pole families are
+  also identified.
+- **Verification:** Recompute the complex Gram kernel, Hilbert-inequality
+  decomposition, derivative decay, simplex parameter separation, cluster
+  counting, and q-tail convergence. Do not infer a weak-S2 bound from
+  membership in every `S_q`, q>2.
+- **Disposition:** The grouped prime-pole series converges in `S_q` for
+  every `q>2`. The full semilocal operator equality, higher-order pole at
+  zero, and nonzero archimedean residues remain open. ACG's stated weak
+  order `1/2` already implies this membership; no novelty or rate
+  improvement is claimed. Artifact:
+  `research/operators/B3-195-cluster-schatten-synthesis.md`.
+- **Next:** Audit the Cauchy contour limit under the cluster cutoff, prove
+  equality of matrix coefficients, and bound the archimedean residue tail
+  plus the finite-rank origin term.
