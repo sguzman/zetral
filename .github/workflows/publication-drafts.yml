@@ -88,6 +88,7 @@ jobs:
               "ZetralPublication.theta_kernel_obstruction",
               "ZetralPublication.finite_moment_compensation",
               "ZetralPublication.finite_moment_mass_positive",
+              "ZetralPublication.sampling_norm_bound_transfer",
           }
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           assert "sorryAx" not in report and "declaration uses 'sorry'" not in report

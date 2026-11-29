@@ -1,0 +1,344 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\HW}{\mathcal H_W}
+\newcommand{\Ha}{\mathcal H_a}
+\newcommand{\F}{\mathcal F}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{Obstructions to Multiplicity-Sensitive Sampling in the Global Weil Completion}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+We examine multiplicity-sensitive repairs to the conditional
+distinct-ordinate sampling model for the localized Weil quadratic
+form. Given the specified local evaluation-vector asymptotic,
+ordinary derivative evaluation at a fixed sampled ordinate is
+unbounded and nonclosable on the global compact-test domain.
+These obstructions survive globally equivalent Hilbert norms.
+A separate packing argument excludes a standard uniformly
+separated Hermite interpolation theorem on the full distinct
+zeta node set. The nonuniform doubling-phase value-sampling
+criterion does not supply the missing jet and arithmetic
+compression identities. We distinguish the conditional
+kernel input, the elementary functional-analytic deductions
+and the hypotheses of the imported interpolation theorems.
+\end{abstract}
+
+\section{The distinct-ordinate realization}
+Assume the Riemann hypothesis (RH) in the conditional setting
+of Suzuki \cite{Suzuki}. Write $\Gamma$ for the signed distinct
+real ordinates of the nontrivial zeta zeros, and $m_\gamma$
+for their analytic multiplicities. The global completion
+$\HW$ is identified isometrically by the scalar sampling
+map with $\ell^2(\Gamma,m)$; in particular for a compact
+smooth test $f$ its coordinate at $\gamma$ is
+$\F f(\gamma)$, where
+\[
+ \F f(z)=\int_{\mathbb R}f(x)e^{izx}\,dx.
+\]
+The norm is
+$\norm{f}_{\HW}^2=\sum_{\gamma\in\Gamma}
+m_\gamma|\F f(\gamma)|^2$ on this test space.
+We use the positive local spaces $\Ha$ of the localized
+Weil form on $(-a,a)$, and isometric embeddings
+$j_a:\Ha\to\HW$. The compact-test union is dense and
+its norm is independent of the enclosing window.
+
+The global diagonal inverse $C$ acts by
+$(Cx)_\gamma=x_\gamma/\gamma$. The ordinates are nonzero
+and locally finite, with absolute values escaping to
+infinity. Thus $C$ is bounded, self-adjoint, compact and
+injective, with dense range. Its inverse is the
+self-adjoint diagonal operator $D$ with domain
+\[
+ \operatorname{Dom}D
+ =\left\{x:\sum_\gamma m_\gamma|\gamma x_\gamma|^2
+                                  <\infty\right\}.
+\]
+The coordinate basis is complete and the nonreal
+resolvents have diagonal entries $(\gamma-z)^{-1}$,
+which tend to zero and hence are compact. Every
+eigenspace has dimension one. The weight $m_\gamma$
+changes the normalization of a coordinate but not its
+dimension. Since $\sum_\gamma|\gamma|^{-2}<\infty$
+by the usual zero count, $C$ is Hilbert--Schmidt and
+its regularized determinant satisfies
+\[
+ \det\nolimits_2(I-zC)
+ =\prod_{\gamma>0,\ \gamma\in\Gamma}(1-z^2/\gamma^2)
+ =:\Delta_\Gamma(z).
+\]
+Pairing opposite ordinates cancels the linear
+regularization factors. This is precisely the
+distinct-ordinate convention in \cite[Theorems 1.1--1.2]{Suzuki}.
+It does not assert a repeated zero or prove simplicity.
+
+A linear sampling repair that replaces a scalar coordinate
+by a vector in $\mathbb C^{m_\gamma}$, but still depends
+only on that scalar, has image in the span of one fixed
+vector in that fiber. If $m_\gamma>1$, it cannot be onto.
+This is a limitation of that repair, not of arbitrary
+additional sampling data. Moreover the global diagonal
+operator uses the ordinates in its definition. The
+finite local arithmetic forms need not use zero data,
+but this conditional global realization is not a
+zero-independent proof of RH.
+
+\section{The local derivative input}
+We state explicitly the project-specific analytical input,
+rather than attribute it to the imported sampling theorem.
+For the local form operator $A_a$ let
+$u_z=A_a^{-1}e^{-izx}$, a holomorphic evaluation-vector
+family, and set
+\[
+ M_a=\norm{u_0}_{\Ha},\qquad e_a=u_0/M_a.
+\]
+The pinned kernel calculations K02 and L02 of Zetral
+provide the following candidate estimates under RH and
+the imported local-to-global characteristic and compression
+identities:
+\begin{equation}\label{eq:input}
+ M_a\longrightarrow\infty,\qquad
+ \sup_{z\in K}\norm{u_z/M_a-\Delta_\Gamma(z)e_a}_{\Ha}
+       \longrightarrow0
+\end{equation}
+for every compact $K\subset\mathbb C$. They are an explicit
+hypothesis of the deductions in this note; the full
+kernel theorem and its dependencies require their own
+proof-level audit.
+
+For context, the lower growth estimate in L02 comes from
+compact cutoffs of the inverse Fourier theta kernel whose
+entire transform vanishes on $\Gamma$ but not at zero.
+Writing $X=e^{2a}$, the recorded bound is
+$M_a\geq c e^{\pi X}/(X^{7/4}\sqrt{\log X})$ for sufficiently
+large $a$. This is a lower bound, not an asymptotic
+equivalent. K02 uses an evaluation-vector identity
+away from the discrete node set and the vector maximum
+modulus principle on a larger circle avoiding that set.
+The resulting uniform estimate extends across the nodes.
+Cauchy's formula on a fixed disk about a real $\gamma$
+then gives
+\[
+ \norm{u'_\gamma/M_a-\Delta_\Gamma'(\gamma)e_a}_{\Ha}
+        \longrightarrow0 .
+\]
+The canonical product includes each distinct positive
+ordinate once, so $\Delta_\Gamma'(\gamma)\ne0$ at
+every signed node. This follows from convergence of the
+remaining product and absence of any repeated factor
+at the chosen node, regardless of the analytic
+multiplicity of the zeta zero.
+
+\begin{theorem}\label{th:deriv}
+Under \eqref{eq:input} and the stated local evaluation and
+sampling identities, the ordinary derivative functional
+$L_\gamma f=(\F f)'(\gamma)$ on the compact-test union
+is unbounded in the global Weil norm, for every fixed
+$\gamma\in\Gamma$.
+\end{theorem}
+\begin{proof}
+For a real node, the derivative of the local evaluation
+vector (with the conjugate-parameter convention when
+necessary) represents $L_\gamma$ on $\Ha$.
+Consequently its local dual norm satisfies
+\[
+ \frac{\norm{L_\gamma|_{\Ha}}}{M_a}
+      \longrightarrow|\Delta_\Gamma'(\gamma)|>0 .
+\]
+Since the local compact-test core is dense and the
+functional is locally bounded, its norm is the same
+supremum on that core. The same derivative formula on
+each compact test is independent of the enclosing
+window. If a global bound existed, the local norms
+would all be bounded by that global bound through the
+isometries $j_a$. This contradicts their divergence.
+\end{proof}
+
+\section{Equivalent norms and the graph obstruction}
+\begin{proposition}\label{th:norm}
+Let $V$ carry norms $\norm{\cdot}_0,\norm{\cdot}_1$ with
+$a_0\norm{x}_0\leq\norm{x}_1\leq b_0\norm{x}_0$
+for $0<a_0\leq b_0<\infty$. For a linear functional
+$L$ the extended dual suprema satisfy
+\[
+ b_0^{-1}\norm{L}_{0,*}\leq\norm{L}_{1,*}
+                   \leq a_0^{-1}\norm{L}_{0,*}.
+\]
+In particular boundedness in either norm is equivalent.
+\end{proposition}
+\begin{proof}
+For each nonzero $x$, divide $|Lx|$ by the two norm
+inequalities and take suprema. Infinite suprema are
+allowed. The identity on $V$ also extends to an
+isomorphism of the two norm completions.
+\end{proof}
+The upper comparison $\norm{x}_1\leq b_0\norm{x}_0$
+alone suffices to transfer unboundedness from norm zero
+to norm one. Thus Theorem~\ref{th:deriv} excludes
+ordinary derivative coordinates under any uniformly
+equivalent global renorming, including equivalent
+constants uniform on the local test spaces. It does
+not exclude constants that deteriorate with $a$, which
+can change the completion substantively.
+
+\begin{theorem}\label{th:graph}
+Under Theorem~\ref{th:deriv}'s hypotheses the densely
+defined scalar operator $L_\gamma:\HW\supset
+C_c^\infty(\mathbb R)\to\mathbb C$ is not closable.
+The same holds in any equivalent norm completion, and
+for the operator
+$f\mapsto (Sf,L_\gamma f)$ with target
+$\ell^2(\Gamma,m)\oplus\mathbb C$,
+where $S$ is the original scalar sample isometry.
+\end{theorem}
+\begin{proof}
+Unboundedness supplies compact tests $g_n$ with
+$|L_\gamma g_n|>n\norm{g_n}_{\HW}$ and
+$L_\gamma g_n\ne0$. By linearity put
+$f_n=g_n/L_\gamma g_n$. Then
+$\norm{f_n}_{\HW}<1/n$ and $L_\gamma f_n=1$.
+This is a nonzero vertical vector in the closure of
+the graph, excluding closability. Equivalent norms
+give the same convergence to zero. The bounded
+isometry $S$ sends $f_n$ to zero in norm, so the
+combined operator has graph limit $(0,(0,1))$.
+\end{proof}
+This strengthens the scalar-coordinate obstruction
+on the full original test domain. It is not a
+nonclosability theorem for every unbounded
+infinite-dimensional jet map: convergence of other
+jet coordinates along this sequence has not been
+proved. Nor does it exclude a smaller domain, a
+different completion or a changed derivative
+functional.
+
+The arithmetic bridge that any successful changed
+completion would have to reconstruct is the exact
+inverse-compression relation of Suzuki
+\cite[Theorem 3.3]{Suzuki},
+$D_{a,\pi}^{-1}=j_a^*Cj_a$.
+Retaining the original local isometries fixes the
+norm on the compact-test union and cannot make the
+ordinary derivative bounded. A new norm requires a
+new local form, embedding and global inverse, with
+their domains and compatibility proved separately.
+The bounded evaluation theory of a global de Branges
+representative is not automatically evaluation of
+the original compact-test Fourier transform.
+
+\section{A standard Hermite route and its separation condition}
+Gon\c{c}alves \cite{Goncalves} and Gon\c{c}alves--Littmann
+\cite{GL} develop derivative interpolation in de Branges
+spaces, including squared or higher-power
+Hermite--Biehler spaces. In the latter paper, the
+standard Theorem 2 hypotheses include a bounded
+logarithmic derivative $E'/E$ in the upper half-plane
+and a positive lower bound for the phase derivative
+at the interpolation nodes. The pinned source audit
+B3-05 identifies uniform Euclidean separation of the
+nodes in the theorem's proof. We use that imported
+consequence, not an assertion that all de Branges
+interpolation sets are uniformly separated.
+
+\begin{proposition}
+A uniformly separated real set cannot contain all
+distinct critical-line zeta ordinates.
+\end{proposition}
+\begin{proof}
+If consecutive distinct nodes are at least
+$\delta>0$ apart, a real interval of length $T$
+contains at most $1+T/\delta$ nodes.
+Selberg's lower bound for distinct critical-line
+zeros of odd multiplicity, recalled by Heath-Brown
+\cite{HeathBrown}, gives at least $cT\log T$ distinct
+ordinates up to $T$ for some $c>0$. These bounds
+are incompatible as $T\to\infty$.
+\end{proof}
+The packing contradiction is unconditional for
+the critical-line subset. It rules out applying that
+specific separated Hermite theorem to the full
+zeta node set under its standard hypotheses.
+Nonuniform weighted jet sampling and changed spaces
+are not excluded.
+
+\section{Doubling-phase value sampling is not the missing bridge}
+The value-sampling framework of Marzo, Nitzan and
+Olsen \cite{MNO} uses a doubling phase measure and
+uniform densities over translated intervals of a
+prescribed phase mass. Consider the comparison weight
+$\phi'(t)=\tfrac12\log(2+|t|)$.
+It defines a doubling measure: on an interval with
+center far from zero relative to its length, the
+logarithm varies by bounded factors, while for an
+interval whose length is comparable to or exceeds
+the distance to zero, its integral is comparable to
+its length times the logarithm of two plus its length.
+These estimates applied also to the doubled interval
+give a uniform doubling constant.
+They do not construct a Hermite--Biehler function
+with that phase.
+
+The centered phase mass is
+$\int_{-T}^T\phi'(t)\,dt=T\log T+O(T)$.
+The classical Riemann--von Mangoldt asymptotic under
+RH gives $T\log T/\pi+O(T)$ zeros in the same interval,
+counted with multiplicity. This yields a centered
+ratio $1/\pi$, not the uniform translated density
+of distinct nodes. Even if simplicity is added,
+the centered intervals force the lower uniform
+phase density of $\Gamma$ to be at most $1/\pi$.
+The strict sufficient sampling threshold of the
+cited theorem therefore does not certify the
+full set or any subset at that normalization.
+This is a failure of this sufficient route, not a
+proof of failure of sampling at critical density.
+Uniform densities and phase separation remain
+unestablished for the actual distinct ordinates;
+value sampling would not by itself give jets or an
+arithmetic inverse compression.
+
+\section{Verification and publication scope}
+This note consolidates Zetral B3-01 and B3-04--06
+(Campaigns 78, 84 and 85), with K02/L02 as explicit
+conditional input. The scalar graph obstruction is
+an additional elementary deduction, not a new
+general theorem on closability. The independent
+full kernel proof audit remains outstanding.
+Suzuki's primary text was reopened for the
+distinct-ordinate convention and compression setting.
+The older interpolation theorem details are drawn
+from the pinned prior source audits; fresh full
+HTML retrieval was unsuccessful. The two separation
+and density arguments are conditional on the exact
+imported hypotheses as stated. A fuller primary
+source comparison and priority assessment are needed.
+The Lean companion targets only the elementary
+norm-bound transfer, not the kernel estimates or
+the sampling theorems. No claim of originality,
+independent human review, actual multiple zeta zeros,
+RH proof or external submission is made.
+
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, \emph{Spectral convergence associated
+with Weil's quadratic form}, arXiv:2610.32704v1 (2026).
+\bibitem{Goncalves} F. Gon\c{c}alves, \emph{Interpolation formulas
+with derivatives in de Branges spaces}, arXiv:1503.05178.
+\bibitem{GL} F. Gon\c{c}alves and F. Littmann, \emph{Interpolation
+formulas with derivatives in de Branges spaces II},
+arXiv:1510.08383.
+\bibitem{HeathBrown} D. R. Heath-Brown, \emph{Zeros of the Riemann
+zeta-function on the critical line}, Math. Z. 212 (1993),
+193--199.
+\bibitem{MNO} J. Marzo, S. Nitzan and J.-F. Olsen,
+\emph{Sampling and interpolation in de Branges spaces with
+doubling phase}, J. Anal. Math. 117 (2012), 365--395;
+arXiv:1103.0566.
+\end{thebibliography}
+\end{document}
