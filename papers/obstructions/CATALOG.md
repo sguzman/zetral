@@ -62,3 +62,5 @@ P07 publication complete as a working draft: the corrected Clark measure normali
 ## P08 fixed-width packet criterion
 
 The combined audit is at [08-fixed-width-packet-criterion/AUDIT.md](08-fixed-width-packet-criterion/AUDIT.md). Recommend one manuscript centered on B1-24 fixed-width positivity; B1-17–22 are supporting formulations/bounds and B1-23 is the full even-test family in disguise. Danesh 2026 is close prior art but has a different hypothesis (uniform normalized Cauchy–Schwarz for arbitrary separated shrinking-support pairs). No novelty claim, RH proof or machine verification.
+
+P08 manuscript source now exists at [08-fixed-width-packet-criterion/paper.tex](08-fixed-width-packet-criterion/paper.tex), focused on B1-24 fixed-width positivity. It is an RH-equivalent condition, not a proof; the selected profile is nonconstructive. B1-17–23 are contextual formulations and not separate novelty claims. Danesh 2026 is close prior art but uses a distinct uniform Cauchy–Schwarz hypothesis.

@@ -1,0 +1,204 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\Hcal}{\mathcal H}
+\title{Fixed-Width Reflected Packets and a Laplace-Pole Criterion for the Riemann Hypothesis}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every fixed width $L_0>0$, we prove that the Riemann hypothesis is
+equivalent to nonnegativity of the Weil quadratic form on all reflected
+two-copy packets
+$f_{g,H}(x)=(g(x)+g(H-x))/\sqrt2$, with real
+$g\in C_c^\infty((0,L_0))$ and arbitrary separation $H\geq0$.
+The converse selects one profile by Baire category whose bilateral
+Laplace transform is nonzero at every centered zeta zero. Packet
+positivity makes a translated cross term nonnegative. Its Laplace
+transform has a meromorphic continuation with nonzero residues at all
+centered zeros. Landau's singularity theorem forces a singularity at
+the real convergence abscissa, whereas the meromorphic expression is
+regular there, excluding off-critical-line zeros. The proof requires
+no attained rightmost zero. This is an RH-equivalent condition, not
+a proof of RH; the selected profile is nonconstructive and depends
+on the zero set.
+\end{abstract}
+
+\section{The centered Weil form}
+Let $\Z$ be the multiset of nontrivial zeros $\rho=\beta+i\gamma$,
+counted with analytic multiplicity, and put $z_\rho=\rho-\frac12$.
+For $f\in C_c^\infty(\R)$ define
+\[
+\Hcal_f(z)=\int_\R f(x)e^{zx}\,dx,\qquad
+B(f,g)=\sum_{\rho\in\Z}\Hcal_f(z_\rho)
+       \overline{\Hcal_g(-\overline{z_\rho})},\qquad Q(f)=B(f,f).
+\]
+Integration by parts gives rapid vertical decay uniformly for
+$|\Re z|\leq1/2$, and the classical zero count is
+$O(T\log(2+T))$. Thus the series converges absolutely.
+The functional equation and conjugation symmetries make $B$
+Hermitian. For translation $\tau_a f(x)=f(x-a)$,
+\[
+\Hcal_{\tau_a f}(z)=e^{az}\Hcal_f(z),\qquad
+B(\tau_a f,\tau_a g)=B(f,g).
+\]
+For reflection $Rf(x)=f(-x)$, reindexing the zero sum gives
+$Q(Rf)=Q(f)$.
+
+\section{The theorem}
+For $L_0>0$, $g\in C_c^\infty((0,L_0);\R)$ and $H\geq0$, set
+\[
+f_{g,H}(x)=\frac{g(x)+g(H-x)}{\sqrt2}.
+\]
+\begin{theorem}\label{th:criterion}
+For every fixed $L_0>0$, RH is equivalent to
+\[
+Q(f_{g,H})\geq0
+\quad\text{for all real }g\in C_c^\infty((0,L_0))
+\text{ and all }H\geq0.
+\]
+\end{theorem}
+If RH holds, every $z_\rho$ is purely imaginary and the zero-side
+formula is a sum of squared moduli, proving positivity.
+
+\section{A single profile avoiding every zero}
+Assume the packet positivity in Theorem~\ref{th:criterion}. Choose
+$d<L_0/2$ and let $E$ be the real Fréchet space of smooth real
+functions supported in $[-d,d]$. For each $\rho\in\Z$, the functional
+\[
+\ell_\rho(h)=\Hcal_h(-z_\rho)
+=\int_{-d}^d h(x)e^{-z_\rho x}\,dx
+\]
+is continuous and not identically zero. A sufficiently narrow
+nonnegative smooth unit-mass bump has a transform arbitrarily close
+to the nonzero exponential value at its center. Hence each kernel
+$\ker\ell_\rho$ is a proper closed real-linear subspace and is
+nowhere dense. Since the zero set is countable, Baire's theorem
+gives one $h\in E$ such that
+\begin{equation}\label{eq:nonzero}
+\Hcal_h(-z_\rho)\ne0\qquad(\rho\in\Z).
+\end{equation}
+The choice is nonconstructive and uses the full zero set.
+
+Put $c=L_0/2$ and $g(x)=\sqrt2h(x-c)$. For $H=L_0+t=2c+t$,
+direct substitution gives
+\[
+f_{g,L_0+t}(x)=h(x-c)+(Rh)(x-c-t)
+=\tau_c(h+\tau_tRh)(x).
+\]
+Translation invariance, reflection invariance, and Hermitian symmetry
+therefore give
+\[
+Q(f_{g,L_0+t})=2Q(h)+2B(\tau_tRh,h).
+\]
+For real $h$ the cross term is real, by pairing conjugate zeros.
+The assumed positivity implies
+\begin{equation}\label{eq:positive}
+G_h(t):=Q(h)+B(\tau_tRh,h)\geq0,\qquad t\geq0.
+\end{equation}
+
+\section{Laplace poles and the convergence abscissa}
+For real $h$, the zero-side sum becomes
+\[
+F_h(t):=B(\tau_tRh,h)
+=\sum_{\rho\in\Z}\Hcal_h(-z_\rho)^2e^{tz_\rho}.
+\]
+The coefficients are absolutely summable. Let
+$\alpha=\sup_{\rho\in\Z}\Re z_\rho$. Then
+\[
+|F_h(t)|\leq e^{\alpha t}
+ \sum_{\rho\in\Z}|\Hcal_h(-z_\rho)|^2.
+\]
+Thus the nonnegative function $G_h=Q(h)+F_h$ has finite Laplace
+abscissa $\sigma_c\leq\alpha$. For $\Re s>1/2$, absolute
+convergence justifies
+\begin{equation}\label{eq:laplace}
+\int_0^\infty G_h(t)e^{-st}\,dt
+=\frac{Q(h)}s+
+\sum_{\rho\in\Z}\frac{\Hcal_h(-z_\rho)^2}{s-z_\rho}.
+\end{equation}
+The series on the right extends meromorphically to the plane:
+the numerators decay rapidly in $|\Im\rho|$ and the zero count is
+$O(T\log T)$. At each distinct centered zero $z_\rho$ the residue is
+$m_\rho\Hcal_h(-z_\rho)^2\ne0$. If $\sigma_c<\alpha$, some such
+pole lies in the half-plane where the Laplace integral is holomorphic,
+contradicting analytic continuation from $\Re s>1/2$. Hence
+\[
+\sigma_c=\alpha.
+\]
+This argument uses a supremum and does not assume it is attained.
+
+\section{Landau's theorem and the contradiction}
+A nonnegative locally integrable function with finite Laplace abscissa
+$\sigma_c$ has a Laplace transform singular at the real point
+$s=\sigma_c$. For completeness, if the transform were analytic in a
+disk about $\sigma_c$, choose $s_0>\sigma_c$ sufficiently close.
+The Taylor coefficients of $\mathcal L G(s_0-x)$ are
+\[
+\frac1{n!}\int_0^\infty t^nG(t)e^{-s_0t}\,dt\geq0.
+\]
+At a real $x>s_0-\sigma_c$ still within the Taylor radius, monotone
+convergence would imply convergence of the Laplace integral at
+$s_0-x<\sigma_c$, a contradiction. Thus the real abscissa is singular.
+
+If RH fails, the functional equation supplies a zero with
+$\Re\rho>1/2$, so $\alpha=\sigma_c>0$. But the meromorphic series
+in \eqref{eq:laplace} is regular near the positive real point
+$s=\alpha$: nontrivial zeta zeros are not real in $0<\Re\rho<1$,
+and the extra pole $Q(h)/s$ is only at zero. This contradicts
+Landau's theorem and proves Theorem~\ref{th:criterion}.
+
+\section{Relation to other packet criteria}
+The endpoint multiplier criterion B1-17 gives an RH-equivalent
+uniform boundedness condition for a fixed-window first-prime
+discrepancy; B1-18/19 identify its exponential type with the
+supremal real-part displacement of zeros. B1-20/21b give
+RH-conditional logarithmic-profile upper bounds for the complete
+paired-packet form, and B1-22 turns bounded packet values for each
+fixed profile back into the B1-17 pole argument. These are supporting
+formulations, not separate novelty claims.
+
+If the packet width is unrestricted, reflected packets realize every
+real even compactly supported smooth Weil test exactly. That is the
+classical even-test Weil criterion (Yoshida, Proposition 1(2)),
+not a smaller positivity family. The fixed-width condition in
+Theorem~\ref{th:criterion} is distinct from this unrestricted
+reparametrization.
+
+Danesh's recent two-interval criterion assumes an eventual uniform
+normalized Cauchy--Schwarz bound over arbitrary pairs supported in
+separated intervals whose widths shrink subexponentially with their
+separation. The present criterion instead assumes pointwise
+nonnegativity for equal reflected profiles of one fixed component
+width and every separation. Both arguments use short-support
+positivity and a one-sided Laplace pole obstruction, so the prior-art
+relationship is close; we make no priority claim and do not assert
+that one hypothesis implies the other.
+
+\section{Limitations}
+The selected profile is not constructively computable from finite
+zero data. The theorem gives no finite-separation witness, quantitative
+violation rate, coercivity estimate, or operator correspondence.
+It is an equivalent positivity condition, not a proof of RH, and the
+argument has not been formalized in Lean or independently reviewed.
+
+\begin{thebibliography}{6}
+\bibitem{Yoshida} H. Yoshida, \emph{On Hermitian Forms attached to
+Zeta Functions}, Advanced Studies in Pure Mathematics 21 (1992),
+281--326, Proposition 1(2).
+\bibitem{Suzuki} M. Suzuki, \emph{The local Weil explicit formula and
+related structures}, arXiv:2611.33001v1 (2026), equation (1.2).
+\bibitem{BaezDuarte} L. Báez-Duarte, \emph{Möbius-convolutions and
+the Riemann hypothesis}, arXiv:math/0504402v1 (2005), Theorem 3.1.
+\bibitem{Danesh} P. Danesh, \emph{A quantitative two-interval criterion
+for the Riemann hypothesis}, arXiv:2611.10726v1 (2026).
+\bibitem{Landau} E. Landau, the classical singularity theorem for
+Laplace transforms of nonnegative functions.
+\end{thebibliography}
+\end{document}
