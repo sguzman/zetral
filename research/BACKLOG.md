@@ -2440,10 +2440,12 @@ about that structure until its interval artifact is read.
   moment inputs explicitly zero-free.
 - **Experiment:** B3-153 derives an Euler transform whose order-j derivative
   tail is bounded by `2^-Q sum_r binom(j,r)|g^(j-r)(1/2)|(2^(r+1)+1)r!`,
-  `g=1/Gamma`. Implement this bound in Arb. Compute derivatives through order 10,
-  propagate interval balls through the log-series division, then compare
-  `S_1..S_5` against the vendored Arb path. Preserve full artifacts and a
-  compact summary on a free Actions runner; do not run a large summation
+  `g=1/Gamma`. An Arb implementation and separate Actions workflow are now
+  committed at source SHA
+  `4868fc68b42cc10bd03c336d349d4d13323e88099619fa978eb5fee1ef692a67`.
+  Compute derivatives through order 10, propagate interval balls through the
+  log-series division, then compare `S_1..S_5` against the vendored Arb path.
+  Preserve full artifacts and a compact summary; do not run a large summation
   locally.
 - **Falsification/acceptance:** Check eta derivative signs, local nonzero
   branch, `(-1)^(k+1)/(2k-1)!` factor, rigorous remainder and interval

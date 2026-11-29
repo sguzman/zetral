@@ -3356,9 +3356,12 @@ Dirichlet series. B3-153 also derives a rigorously bounded Euler transform:
 the derivative remainder through order `j` is at most
 `2^-Q sum_(r=0)^j binom(j,r)|(1/Gamma)^(j-r)(1/2)|(2^(r+1)+1)r!`.
 Direct partial sums are too slow, but this gives a rigorous exponentially
-small tail for the transformed series. No implementation or numerical
-cross-check has been produced. Next implement the Euler sum in Arb and
-compare `S_1..S_5` to the vendored `zeta()` path on Actions. This is
-integer-series verification, not a prime-only formula or novelty claim. Full notes:
+small tail for the transformed series. The Arb implementation is
+`research/workbench/WB-0009/v1/eta_series_moments_arb.py` with SHA-256
+`4868fc68b42cc10bd03c336d349d4d13323e88099619fa978eb5fee1ef692a67`; its
+separate read-only workflow preserves failure output. It is committed but has
+not run yet. Next inspect the Actions artifact and compare `S_1..S_5` to the
+vendored `zeta()` path. This is integer-series verification, not a prime-only
+formula or novelty claim. Full notes:
 `research/operators/B3-152-excess-lift-unitary-equivalence.md` and
 `research/operators/B3-153-eta-series-for-xi-moments.md`.

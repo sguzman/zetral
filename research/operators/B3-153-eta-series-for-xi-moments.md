@@ -46,8 +46,10 @@ elementary constants, gamma derivatives and alternating sums over integers.
   The Euler product for `log zeta` does not converge at `Re(s)=1/2`, so it
   cannot be substituted termwise without a separate continuation or
   regularization proof.
-- The series is conditionally convergent and may be slow. No Arb tail bound,
-  accelerated summation algorithm, or numerical comparison was performed.
+- The raw series is conditionally convergent and slow. B3-153 derives an
+  Arb-usable Euler tail bound; the implementation is now vendored at
+  `research/workbench/WB-0009/v1/eta_series_moments_arb.py`, but it has not
+  yet run successfully or produced enclosures.
 - The formula does not prove positivity of the excess moments; that uses RH
   and B3-148's compression limit. It does not by itself produce a
   Hilbert–Pólya operator.
@@ -91,13 +93,15 @@ This gives a concrete exponentially convergent rigorous route for all
 required eta derivatives. Finite Euler sums still involve alternating
 binomial cancellation, so working precision must grow with `Q`; the script
 must verify interval widths rather than assume the bound alone ensures a
-useful enclosure. No implementation or numerical result is claimed yet.
+useful enclosure. The first Arb implementation and separate free Actions
+workflow are in place, source hash
+`4868fc68b42cc10bd03c336d349d4d13323e88099619fa978eb5fee1ef692a67`.
+Execution and numerical comparison remain pending.
 
 ## Next verification
 
-Implement the bounded Euler transform above in Arb, choose `Q` and precision
-by an explicit interval-width target, and compare the resulting enclosures of
-`S_k` with the vendored `acb_series` path for `k=1..5` on a free Actions
-runner. Keep this integer-series check distinct from any prime-only trace
-formula. Do not claim independent verification from unbounded floating-point
-summation.
+Run the separate workflow on a free Actions runner, inspect interval widths
+and failures, then fix the implementation or bound as needed. Compare the
+resulting enclosures of `S_k` with the vendored `acb_series` path for `k=1..5`.
+Keep this integer-series check distinct from any prime-only trace formula.
+Do not claim independent verification from unbounded floating-point summation.

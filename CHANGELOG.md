@@ -1831,8 +1831,9 @@ an atomic excess-multiplicity measure, then adds the corresponding signed
 fibers to Suzuki's simple scalar realization. This may be equivalent to
 B3-58's direct integer-weighted measure lift. B3-153 derives a zero-free
 eta-series representation for the Xi Taylor input plus an Euler-transform
-tail bound with exponential factor `2^-Q`; no Arb implementation or numerical
-comparison is complete. The formula is not prime-only, and source/prior-art
+tail bound with exponential factor `2^-Q`; its hash-pinned Arb implementation
+and Actions workflow are committed, but no run or numerical comparison is
+available. The formula is not prime-only, and source/prior-art
 audits remain open. No new Hilbert–Pólya construction or RH proof is claimed. Details:
 `research/operators/B3-150-compression-spectral-shift-measures.md` and
 `research/operators/B3-151-arithmetic-excess-moment-lift.md`.
@@ -1841,8 +1842,9 @@ B3-152 proves the B3-151 correction-fiber direct sum is unitarily equivalent
 to the B3-58 integer-weighted Weyl-measure lift under the shared spectral
 hypotheses; no new operator architecture results. B3-153 derives an exact
 zero-free eta-series expression for the Xi Taylor moments and an Euler
-transform tail bound with exponential factor `2^-Q`. No Arb implementation or
-numerical comparison has been made. This may independently specify the moment
+transform tail bound with exponential factor `2^-Q`. The hash-pinned Arb
+implementation and separate Actions workflow are committed, but no run result
+or numerical comparison is available. This may independently specify the moment
 input, but it is not prime-only and carries no novelty claim. Details:
 `research/operators/B3-152-excess-lift-unitary-equivalence.md` and
 `research/operators/B3-153-eta-series-for-xi-moments.md`.

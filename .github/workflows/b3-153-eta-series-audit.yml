@@ -1,0 +1,76 @@
+name: B3-153 certified eta-series moment audit
+on:
+  push:
+    branches: [c21-analytic]
+    paths:
+      - .github/workflows/b3-153-eta-series-audit.yml
+      - research/workbench/WB-0009/v1/eta_series_moments_arb.py
+      - research/workbench/WB-0009/v1/requirements.txt
+      - flake.nix
+      - flake.lock
+  workflow_dispatch:
+    inputs:
+      q:
+        description: Euler transform truncation index
+        type: number
+        default: 256
+        required: true
+      dps:
+        description: Arb decimal precision
+        type: number
+        default: 120
+        required: true
+      kmax:
+        description: Largest moment index to compare
+        type: number
+        default: 5
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: b3-153-eta-series-audit
+  cancel-in-progress: false
+jobs:
+  eta-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: b3-153-pip-${{ runner.os }}-${{ hashFiles('research/workbench/WB-0009/v1/requirements.txt') }}
+      - name: Prepare artifact directory
+        run: mkdir -p research/workbench/WB-0009/v1/runner-output
+      - name: Install hash-pinned dependencies in locked Nix shell
+        run: |
+          set -euo pipefail
+          nix develop --command python3 --version | tee research/workbench/WB-0009/v1/runner-output/environment.txt
+          nix develop --command python3 -m pip install --disable-pip-version-check \
+            --require-hashes --target "$RUNNER_TEMP/wb0009-python" \
+            -r research/workbench/WB-0009/v1/requirements.txt
+      - name: Evaluate Xi Taylor moments from Euler eta series
+        env:
+          PYTHONPATH: ${{ runner.temp }}/wb0009-python
+          AUDIT_Q: ${{ inputs.q || '256' }}
+          AUDIT_DPS: ${{ inputs.dps || '120' }}
+          AUDIT_KMAX: ${{ inputs.kmax || '5' }}
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' \
+            4868fc68b42cc10bd03c336d349d4d13323e88099619fa978eb5fee1ef692a67 \
+            research/workbench/WB-0009/v1/eta_series_moments_arb.py \
+            | sha256sum --check --status
+          nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+            research/workbench/WB-0009/v1/eta_series_moments_arb.py \
+            "$AUDIT_Q" "$AUDIT_DPS" "$AUDIT_KMAX" \
+            | tee research/workbench/WB-0009/v1/runner-output/eta-series.txt
+      - name: Preserve full output, including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b3-153-eta-series-${{ github.run_id }}
+          path: research/workbench/WB-0009/v1/runner-output/
+          if-no-files-found: warn

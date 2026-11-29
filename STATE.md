@@ -2630,9 +2630,14 @@ eta derivative is a convergent alternating Dirichlet series over integers,
 so the input avoids zero ordinates and a black-box zeta derivative. B3-153
 also derives an Euler transform with explicit tail radius
 `2^-Q sum_(r<=j) binom(j,r)|g^(j-r)(1/2)|(2^(r+1)+1)r!`, `g=1/Gamma`.
-This gives rigorous exponential convergence in principle, but no Arb
-implementation or numerical cross-check yet. The formula is not prime-only
-and carries no novelty claim. Next implement and compare `S_1..S_5` with the
-current Arb path on Actions. Details:
+An Arb implementation and separate hash-checked Actions workflow are now
+committed but have not yet run. The formula is not prime-only and carries no
+novelty claim. Next inspect the runner result and compare `S_1..S_5` with the
+current Arb path. Details:
 `research/operators/B3-152-excess-lift-unitary-equivalence.md` and
 `research/operators/B3-153-eta-series-for-xi-moments.md`.
+
+The eta implementation source hash is
+`4868fc68b42cc10bd03c336d349d4d13323e88099619fa978eb5fee1ef692a67`.
+Its first Actions run has not yet been dispatched. The older WB-0009 moment
+run `46214051106` has one queued job and remains unverified.
