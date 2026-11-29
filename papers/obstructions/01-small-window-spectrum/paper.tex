@@ -60,13 +60,23 @@ in Section~\ref{sec:second}.
 \begin{theorem}\label{th:phase}
 For $0<\theta<2\pi$, let
 $\alpha=\arg(\cos(\theta/2)+ia\sin(\theta/2))\in(0,\pi)$
-and $r_n=(n-1)\pi+\alpha$. For $\theta=0$ let $r_n=n\pi$.
-For fixed $n\geq1$, uniformly in $\theta\in[0,2\pi)$,
+and $r_n=(n-1)\pi+\alpha$. For each fixed $n\geq1$,
+uniformly over the open phase interval $0<\theta<2\pi$,
 \[
  a t_{a,\theta,n}
    = r_n+\frac{\Si(2r_n)-\sin(2r_n)}{2\ell}
        +O_n(\ell^{-2}).
 \]
+At the boundary phase $\theta=0$ (identified with $2\pi$),
+the zero eigenvalue is excluded from the positive ordering and
+the $n$th strictly positive root instead satisfies
+\[
+ a t_{a,0,n}
+   = n\pi+\frac{\Si(2n\pi)}{2\ell}+O_n(\ell^{-2}).
+\]
+The error constant in the first formula is independent of
+$\theta\in(0,2\pi)$, but the two indexing conventions cannot
+be combined into a uniform estimate on the full phase circle.
 For fixed $\theta\ne\pi$ the signed central eigenvalue satisfies, with
 $\tau=\tan(\theta/2)$,
 \[
@@ -290,14 +300,29 @@ Cauchy's derivative estimate. It is therefore positive throughout
 the real axis, giving a global increasing angle lift.
 
 The exact angle targets are $\beta(s)=\alpha$ modulo $\pi$.
-For $\theta=0$, zero is omitted from the positive indexing.
-On $[0,(n+1)\pi]$, the angle starts at zero and eventually exceeds
-$n\pi$ at the right endpoint. Consequently it crosses each first
-$n$ positive target exactly once. Substitution into the uniform
-expansion first gives $s-r_n=O_n(\ell^{-1})$ and then, by bounded
-$D'$ on this interval, the asserted first-order formula. This is
-an absolute error, including phases for which $r_1$ approaches
-zero; no uniform relative displacement assertion follows.
+For $0<\theta<2\pi$, the first $n$ strictly positive targets are
+$\alpha,\alpha+\pi,\ldots,\alpha+(n-1)\pi$. On
+$[0,(n+1)\pi]$, the angle starts at zero and eventually exceeds
+the last target. Strict monotonicity gives exactly one crossing
+for each target, so these are the first $n$ positive roots.
+Substitution into the compact-uniform angle expansion first gives
+$s-r_n=O_n(\ell^{-1})$ and then, by bounded $D'$ on this interval,
+the asserted formula with an error constant independent of
+$\theta\in(0,2\pi)$. This remains an absolute estimate as
+$r_1\downarrow0$; no uniform relative displacement is asserted.
+
+At $\theta=0$, the target $0$ is the zero eigenvalue and is
+excluded from the strictly positive ordering. The first positive
+target is therefore $\pi$, and the $n$th positive target is $n\pi$.
+Applying the same angle expansion at these targets gives the
+separate boundary formula. The indexing jump is real: as
+$\theta\downarrow0$, the first positive eigenvalue approaches
+the zero branch, whereas at $\theta=0$ that branch is omitted.
+Equivalently, the $n$th positive root at $\theta=0$ is the limit
+of the $(n+1)$st positive root as $\theta\downarrow0$.
+Thus the open-interval estimate is uniform, but it cannot be
+extended as a single uniform estimate for the $n$th strictly
+positive eigenvalue on the entire phase circle.
 
 For fixed $\theta\ne\pi$ the characteristic on the original
 $t$ scale is
