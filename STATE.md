@@ -2877,3 +2877,28 @@ seek a distinct-coordinate projection-tail bound that removes `d_1`, or a
 different finite moment/resolvent method. No new numerical experiment,
 finite multiplicity certificate, Lean verification, RH proof, or novelty
 claim.
+
+### PWPB-03.163 follow-up — residual localization (2026-11-29)
+
+B3-164 derives an alternative a posteriori bound: for an exact finite
+compression eigenpair `C_N S u_N=lambda_N S u_N`, the full residual norm is
+`rho_N^2=Q_W(F_N-lambda_N u_N)/Q_W(u_N)`, with
+`F_N=-i int_{-infty}^x u_N`. This is conditional on the source sampling
+identity and on the explicit-formula quadratic form applying to the
+piecewise-polynomial primitive. Under RH, the spectral theorem implies
+`dist(lambda_N,sigma(C))<=rho_N` and at least
+`1-rho_N^2/delta^2` of the normalized sampling mass lies within radius
+`delta>rho_N`. The unnormalized cluster mass is
+`sum_{1/gamma in I}m_gamma|hat u_N(gamma)|^2`; a separate certificate that
+the interval contains exactly one distinct ordinate would turn this into
+an interval bound for its analytic multiplicity. A two-point model falsifies
+any inference of single-atom isolation from residual smallness alone.
+
+This is a conditional analytic result, not a numerical certificate. WB-0009
+does not yet compute the primitive-residual form; its admissibility,
+cross-Gram formula, interval eigenvector handling, and an independent
+zero-count certificate remain open. PWPB-03.163 stays active. Next derive
+the smallest-case cross-Gram formula, assess a free Actions implementation,
+and test an argument-principle zero count strictly as an isolation verifier.
+Details and falsification scope:
+`research/operators/B3-164-arithmetic-residual-spectral-localization.md`.

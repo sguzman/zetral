@@ -2826,5 +2826,17 @@ about that structure until its interval artifact is read.
   on a free GitHub Actions runner for the smallest matrix sizes, with
   rigorous interval eigenvalue gaps and cross-Gram weights; if the defect
   bound is too coarse, derive a distinct-coordinate projection-tail bound
-  that removes the unknown excess term or pivot to a different method. Do
-  not perform expensive local computation or use zeros as construction data.
+  that removes the unknown excess term or pivot to a different method. B3-164
+  now supplies an alternative residual route: an arithmetic value
+  `Q_W(F_N-lambda_N u_N)/Q_W(u_N)` bounds the distance of a finite
+  compression eigenvalue to the global spectrum and controls a cluster's
+  weighted sampling mass. It avoids a global compression-tail norm for
+  localization, but individual multiplicity still requires a separate
+  single-ordinate isolation certificate. The explicit-formula admissibility
+  and Arb computation of this primitive-residual form are unverified. Next
+  derive its cross-Gram formula and assess whether it fits the existing
+  smallest-case Nix/Actions workflow; then test an argument-principle count
+  as an independent isolation verifier. Full lemma and two-point
+  counterexample: `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
+  Do not perform expensive local computation or use zeros as construction
+  data.

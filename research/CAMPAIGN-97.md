@@ -3660,3 +3660,28 @@ for an effective projection-tail bound or prove a sharper obstruction to
 obtaining one from qualitative density alone. PWPB-03.163 remains active;
 no numerical computation, finite multiplicity certificate, or RH result is
 claimed.
+
+### PWPB-03.163 follow-up — arithmetic residual localization (2026-11-29)
+
+B3-164 derives an alternative a posteriori route that does not require a
+global compression-tail norm. For a normalized exact eigenvector `v_N=S u_N`
+of a finite compression `C_N` with eigenvalue `lambda_N`, the omitted-space
+residual has squared norm
+`Q_W(F_N-lambda_N u_N)/Q_W(u_N)`, where
+`F_N=-i int_{-infty}^x u_N`, conditional on the source sampling and
+explicit-formula identities for this piecewise-polynomial class. The
+self-adjoint spectral theorem then places some reciprocal zero within the
+residual norm and bounds the spectral mass outside a radius-`delta` interval
+by `rho_N^2/delta^2`. The interval mass is a sum
+`sum m_gamma |hat u_N(gamma)|^2`; only if a separate zero-counting
+certificate isolates exactly one distinct ordinate can this be converted
+into an individual multiplicity interval. An exact two-point countermodel
+shows why small residual alone does not establish single-atom isolation.
+
+This is an analytic design, not an implemented certificate. In particular,
+the existing WB-0009 script computes the spline Gram form but not the
+primitive-residual cross-Gram form; admissibility and an Arb implementation
+remain open. It may replace the unavailable global compression-error rate
+for *spectral localization*, but does not remove the isolation requirement.
+Full derivation, hypotheses, falsification and the next smallest-run design:
+`research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
