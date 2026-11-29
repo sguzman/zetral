@@ -2655,7 +2655,10 @@ of the order-3 Hankel matrix, the order-2 shifted `x^2` matrix, and the
 order-2 `x(1-x)` localizer. Additional `x` and `1-x` localizers are checked
 as necessary cross-checks. The script verifies hashes of the five retained
 Actions input rows and widens each short printed ball for midpoint and radius
-formatting before recomputing. Initial workflow `46218883969` is still
-queued; an updated workflow adds the shifted `x^2` matrix and is queued behind
-it. A positive result can establish feasibility for this five-value
-truncation only. No RH or Hilbert–Pólya result follows from this finite test.
+formatting before recomputing. Initial workflow `46218883969` remains queued;
+two follow-up revisions are queued/pending behind it, first adding the shifted
+`x^2` matrix and then widening midpoint serialization by a full ulp based on
+python-flint documentation. Current script hash is
+`9eca93894db8f7407f6596e4a98a1d89a1b787ccfb31329f15cf4071c83026e6`. A
+positive result can establish feasibility for this five-value truncation
+only. No RH or Hilbert–Pólya result follows from this finite test.

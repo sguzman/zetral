@@ -17,8 +17,9 @@ Actions run `46214051106` produced Arb balls for the five values. Their
 midpoint-only Hankel determinants through order three were positive, with the
 3x3 unshifted determinant approximately `1.68736e-21`; this is only a
 floating-point lead. The original printed intervals round their centers and
-radii, so the new program widens each parsed ball by half a midpoint ulp plus
-one radius ulp before arithmetic.
+radii. Python-flint documents that displayed midpoint digits are guaranteed
+up to one unit in the final place, so the program widens each parsed ball by
+one midpoint ulp plus one radius ulp before arithmetic.
 
 The general truncated Hausdorff moment problem is classical. Andô's Theorem 3
 in *Truncated moment problems for operators*, Acta Sci. Math. (Szeged) 31
@@ -51,11 +52,12 @@ it is not automatically a counterexample to moment feasibility. Any use of
 Andô's criterion will name it as an imported theorem; the task is only to
 verify its exact scalar specialization and the numerical matrix signs.
 
-The script pins the SHA-256 of each original N=1 row and the free Actions
-workflow pins the script hash. Python-flint dependencies and Python runtime
-come from the repository's locked Nix shell. Full output, including failures,
-is retained as a runner artifact and copied into the repository after
-completion.
+The script pins the SHA-256 of each original N=1 row. Current script
+SHA-256: `9eca93894db8f7407f6596e4a98a1d89a1b787ccfb31329f15cf4071c83026e6`;
+the free Actions workflow pins this hash. Python-flint dependencies and
+Python runtime come from the repository's locked Nix shell. Full output,
+including failures, is retained as a runner artifact and copied into the
+repository after completion.
 
 ## Falsification and scope
 

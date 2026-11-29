@@ -3388,8 +3388,11 @@ scalar even-degree criterion uses the 3x3 Hankel matrix `H0`, the 2x2 shifted
 matrix `L=(m_(i+j+2))`, and `K-L` for `K=(m_(i+j+1))`, all positive
 semidefinite. The audit also checks `x` and `1-x` localizers. It reconstructs
 and widens the five printed `D_(1,k)` Arb balls, and pins input and script
-hashes. The first workflow `46218883969` checked the extra necessary blocks
-but omitted `L`; it remains queued. A corrected workflow, triggered after
-adding `L`, is queued behind it. A positive complete criterion would
-establish a representing measure for this truncation only. See
+hashes. Python-flint's serialization documentation requires widening the
+printed midpoint by a full final-place ulp (plus one radius ulp), not half an
+ulp; this has been corrected in the latest script revision. The first
+workflow `46218883969` checked extra necessary blocks but omitted `L`; it
+remains queued. Two corrected workflow revisions are queued behind it. A
+positive complete criterion would establish a representing measure for this
+truncation only. See
 `research/operators/B3-154-raw-defect-hankel-audit.md`.

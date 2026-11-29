@@ -38,9 +38,10 @@ for k, expected_hash in INPUTS.items():
     midpoint_text, radius_text = (part.decode("ascii") for part in match.groups())
     midpoint = Decimal(midpoint_text)
     printed_radius = Decimal(radius_text)
-    # The old artifact prints a rounded midpoint and a short radius. Widen by
-    # half a midpoint ulp and one radius ulp before rebuilding an Arb ball.
-    radius = printed_radius + decimal_ulp(midpoint) / 2 + decimal_ulp(printed_radius)
+    # The old artifact prints a midpoint accurate to one displayed ulp and a
+    # short radius. Widen by one midpoint ulp and one radius ulp before
+    # rebuilding an Arb ball.
+    radius = printed_radius + decimal_ulp(midpoint) + decimal_ulp(printed_radius)
     moments.append(arb(str(midpoint), str(radius)))
 
 

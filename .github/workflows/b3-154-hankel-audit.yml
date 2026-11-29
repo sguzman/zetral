@@ -42,7 +42,7 @@ jobs:
         run: |
           set -euo pipefail
           printf '%s  %s\n' \
-            5e488f0d8547263b070251587e0c7a79115c653ad9ec4036a7ef0cc4683317f2 \
+            9eca93894db8f7407f6596e4a98a1d89a1b787ccfb31329f15cf4071c83026e6 \
             research/workbench/WB-0009/v1/audit_raw_defect_hankel_arb.py \
             | sha256sum --check --status
           nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
