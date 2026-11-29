@@ -3816,3 +3816,29 @@ correspondence.
   `research/operators/B3-187-regularity-and-form-core-obstructions.md`.
 - **Next:** Derive ACG-specific weighted regularity/core or directly estimate
   the selected low-weight concentration and full mixed Gram.
+
+### PWPB-03.86 / B3-188 — Multi-prime Hankel rate sharpness audit
+
+- **Question:** Does the cited one-prime explicit asymptotic prove the
+  `n^(-1/2)` sharp singular-value rate for the actual product over multiple
+  finite primes, and does the product block admit a matching lower bound?
+- **Prerequisites:** ACG §8.3, equation (60), Lemma 8.6; Connes--Consani,
+  arXiv:2008.10974v1, Theorems 4.15 and 4.19; compact Hankel block algebra.
+- **Expected information gain:** Verify or delimit the claimed non-Schatten
+  conclusion and determine whether the source's stated product rate can
+  support any fixed-mode regularity inference.
+- **Design:** Reconcile one-prime order `1/2` with the general multi-prime
+  upper order `1/(2m)`; inspect the product off-diagonal block for a matching
+  lower bound or cancellation. Keep rates and Schatten conclusions separate.
+- **Acceptance:** Exact source theorem/version and prime-count conventions;
+  no inference from a weaker upper estimate to sharpness; classify the ACG
+  claim as proved, contradicted, or still under-supported.
+- **Disposition:** The old one-prime formula establishes sharpness only in
+  that case. The old multi-prime theorem gives `O(n^(-1/(2m)))`, which for
+  `m>1` does not contradict ACG's stronger `O(n^(-1/2))` assertion but also
+  gives no aggregate lower bound. ACG's general several-prime “no better”
+  step is not independently verified by this cited chain; it is not shown
+  false. The upper estimate alone cannot settle Hilbert--Schmidt membership.
+  Artifact: `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
+- **Next:** Analyze the actual aggregate block's tail lower bound/cancellation;
+  do not infer individual eigenvector regularity from singular-value decay.

@@ -4280,3 +4280,21 @@ neither has been proved. Details:
 **Next:** Seek the missing weighted regularity/core estimate from the ACG
 singular-vector equation, while separately testing concentration on the
 actual selected pair span. Otherwise return to direct mixed-Gram bounds.
+
+### PWPB-03.86 / B3-188 semilocal Hankel rate audit (2026-11-29)
+
+The ACG §8.3 source says `kappa_n=O(n^(-1/2))` and “no better,” citing the
+one-prime explicit block estimate for sharpness. The cited Connes--Consani
+arXiv version also has a multi-prime Theorem 4.19 giving the weaker upper
+order `O(n^(-1/(2m)))` for `m` finite-prime factors. That upper estimate
+neither contradicts nor proves ACG's stronger bound, and it supplies no
+matching lower bound for the aggregate product. Thus the cited one-prime
+sharpness alone does not verify the multi-prime “no better” step; an aggregate
+lower-bound/cancellation audit remains open. This does not establish a false
+ACG claim or settle Hilbert--Schmidt membership. It also does not yield
+regularity for individual singular vectors. Details:
+`research/operators/B3-188-semilocal-hankel-rate-audit.md`.
+
+**Next:** Derive a direct tail lower bound for the actual several-prime
+Hankel block (or identify a cancellation mechanism); separately test whether
+its eigen-equation yields a weighted regularity estimate for fixed `e_n`.

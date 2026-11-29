@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-11-29 — PWPB-03.86 multi-prime Hankel sharpness audit
+
+Compared ACG's several-prime singular-value sharpness statement with the
+cited Connes--Consani paper. The one-prime formula gives order `1/2`, while
+its multi-prime theorem states only the upper order `1/(2m)`. The latter is
+too weak to contradict ACG's claimed stronger rate, but it does not provide
+the aggregate lower bound needed to transfer one-prime sharpness. This is an
+unresolved source-dependency audit, not a disproof or a new asymptotic; the
+multi-prime Hilbert--Schmidt conclusion is not settled by that upper bound.
+Details: `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
+
 ## 2026-11-28 — PWPB-03.142 conditional boundary-Herglotz spectral audit
 
 Retrieved the exact pinned boundary-resolvent manuscript and hand-rederived

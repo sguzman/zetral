@@ -3565,3 +3565,23 @@ estimate from `(1-P_(1/t)) U P_t`'s singular-vector equation. In parallel,
 test low-weight localization directly on the finite selected pair frame.
 If neither transfer emerges, pivot back to the full mixed Gram and keep the
 full-range conditional result separate.
+
+### 2026-11-29 continuation — B3-188 semilocal Hankel rate audit
+
+Compared ACG §8.3/Lemma 8.6's general semilocal claim
+`kappa_n=O(n^(-1/2))` and “no better” with the cited Connes--Consani
+quasi-inner-function paper. Its one-prime theorem establishes order `1/2`,
+while its multi-prime Theorem 4.19 gives an upper bound of order `1/(2m)`
+for `m` finite-prime factors. For `m>1` this weaker upper bound neither
+contradicts nor proves the stronger ACG bound and gives no matching lower
+bound. Thus the cited one-prime sharpness result alone does not verify ACG's
+aggregate “no better” step. This is a citation/dependency gap, not a
+counterexample: ACG's rate may still hold. The multi-prime upper bound also
+does not settle Hilbert--Schmidt membership. No conclusion about regularity
+of a fixed singular vector follows from these singular-value estimates.
+Details: `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
+
+**Next:** Inspect the actual multi-prime Hankel block for a tail lower bound
+or cancellation, while keeping fixed-eigenvector weighted regularity as a
+separate open question. Do not claim RH or Hilbert--Pólya progress from this
+source audit alone.
