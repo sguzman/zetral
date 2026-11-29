@@ -4113,3 +4113,30 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   continue B3-182 with a source-specific low-weight concentration estimate
   for its growing selected prolate subspace, or a counterexample from the
   actual ACG generators. See the active B3-182 entry above.
+
+### PWPB-03.85 / B3-198 — Ambient Hardy weighted-Gram collapse
+
+- **Question:** Does the fixed-index ACG multiplier have a positive lower
+  weighted-Gram bound on the entire Hardy range, and what prevents transfer
+  to the selected finite prolate frame?
+- **Prerequisites:** B3-182, B3-185; Hardy boundary values; Poisson kernels;
+  ACG v1 §§8.3--8.5, 8.8.
+- **Expected information gain:** Rule out ambient-Hardy coercivity without
+  assuming the multiplier is bounded, and isolate the form-core transfer
+  needed for selected spans.
+- **Design:** Test the weighted form on normalized reproducing kernels at
+  Lebesgue points where the squared boundary multiplier is small; check
+  form-domain membership and audit the ACG range decomposition.
+- **Acceptance:** Prove the ambient result with exact hypotheses; do not
+  call it a finite-scale counterexample unless the source-selected spaces
+  approximate the test kernels in weighted form norm.
+- **Disposition:** For nonzero upper-half-plane `E in H^2`, integrability
+  on the infinite line gives `ess inf |E*|^2=0`, and
+  `inf_{||F||_2=1}||EF||_2^2=0` on the natural multiplication-form domain,
+  by the Poisson approximate identity. Finite-dimensional exhaustion
+  transfers this only under a form-core hypothesis. ACG's actual selected
+  frame is not shown to satisfy it. No novelty claim or RH consequence.
+- **Artifact:** `research/operators/B3-198-hardly-weighted-gram-collapse.md`.
+- **Next dependency:** Prove or disprove weighted-form approximation for the
+  actual selected prolate spans along a specified growing-scale path, then
+  resume the mixed and cross-index Gram obligations in B3-182.

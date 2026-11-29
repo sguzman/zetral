@@ -3772,3 +3772,22 @@ growing selected prolate subspace on the low-weight set
 needed concentration bound. This is the prerequisite for the exact
 weighted-observability lower bound in B3-185; later include cross-index,
 mixed `e/f`, and pole terms only after their separate estimates.
+
+### 2026-11-29 continuation — B3-198 ambient Hardy Gram collapse
+
+For any nonzero upper-half-plane Hardy multiplier `E`, its integrable
+boundary weight has essential infimum zero on the infinite line. Normalized
+Hardy kernels test that weight at Lebesgue points and show that the
+quadratic form `||EF||_2^2` has infimum zero on unit vectors in its natural
+domain. Applied to the fixed ACG multiplier, the required essential-infimum
+fact is B3-185's infinite-line estimate. This removes boundedness as a
+requirement for collapse on the *whole* Hardy range. Finite-dimensional
+exhaustion still requires a weighted form core, and ACG's selected,
+scale-varying prolate spans are not shown to provide one. No actual-frame
+counterexample or lambda-rate follows. Details:
+`research/operators/B3-198-hardly-weighted-gram-collapse.md`.
+
+**Next:** Test weighted-form approximation of normalized Hardy kernels by
+the actual selected prolate spans along a specified growing-`lambda` path;
+otherwise derive a source-specific localization/Remez estimate. B3-182 stays
+active.

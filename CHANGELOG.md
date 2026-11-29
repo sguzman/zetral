@@ -2003,3 +2003,12 @@ operator correspondence or literature result was found. The next selected
 investigation is active B3-182's source-specific low-weight concentration
 bound for the growing prolate frame, with an actual-generator counterexample
 as the falsification target.
+
+2026-11-29 B3-198 proves that a Hardy analytic-factor weight with essential
+infimum zero has zero quadratic-form infimum on the full Hardy range, using
+normalized reproducing kernels and the Poisson approximate identity. This
+removes the bounded-multiplier requirement for ambient Hardy collapse but
+does not transfer to ACG's finite scale-varying prolate frame without a
+weighted form-core approximation theorem. No actual-generator
+counterexample, lambda-rate, RH consequence or novelty claim. Full note:
+`research/operators/B3-198-hardly-weighted-gram-collapse.md`.

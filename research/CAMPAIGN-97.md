@@ -4462,6 +4462,25 @@ low-weight set `{|M(e_n)|^2<a}`. Try an explicit inequality or a sequence
 showing the proposed uniform concentration bound fails. Keep separate
 `e`/`f`, cross-index and pole blocks outside the claim until they are proved.
 
+### B3-198 ambient Hardy weighted-Gram collapse (2026-11-29)
+
+For any nonzero upper-half-plane Hardy function `E`, the weight `|E*|^2` is
+integrable on the infinite line and therefore has essential infimum zero.
+Normalized Hardy kernels have squared boundary modulus given by the Poisson
+approximate identity, so their weighted Rayleigh quotients approach the
+weight at any Lebesgue point. The full Hardy-range weighted-form infimum is
+zero, with no boundedness assumption on `E`. Transfer to an increasing finite
+family requires a weighted form core. ACG does not show that its selected,
+scale-varying prolate spans provide one, and the pair expansion retains
+possible mixed-range components. This is not an actual-frame counterexample
+or a lambda-rate. Details:
+`research/operators/B3-198-hardly-weighted-gram-collapse.md`.
+
+**Next:** Test weighted-form approximation of the Hardy kernels by the actual
+selected prolate spans along a specified growing-scale path. If unavailable,
+derive a source-specific localization or finite-dimensional Remez estimate;
+then return to mixed, cross-index and pole Gram blocks.
+
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 
 An exact compact positive operator on `ell^2` has singular values exactly

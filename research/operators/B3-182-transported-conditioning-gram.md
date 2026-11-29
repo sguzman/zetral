@@ -244,3 +244,19 @@ Gram-conditioning discussion in §§5.3 and 8.6. The weighted-Plancherel
 identity and finite-dimensional criterion above are derived here from those
 definitions. No source cross-Gram was numerically evaluated; no novelty,
 RH-proof, or counterexample-to-the-Weil-form claim is made.
+
+## Ambient Hardy-space obstruction (B3-198)
+
+For the fixed-index weight `W_n=|M(e_n)|^2`, the same-index quadratic form
+has infimum zero on the entire Mellin Hardy range. The proof uses normalized
+upper-half-plane Hardy kernels: their squared boundary modulus is a Poisson
+kernel, so their weighted norms tend to `W_n(x)` at any Lebesgue point `x`.
+Since `W_n` is integrable on the infinite line, such points have arbitrarily
+small weight. This needs no boundedness assumption on the multiplier.
+
+This does not determine the least Gram eigenvalue on ACG's finite selected
+prolate spaces. Transfer by exhaustion would require approximation of the
+Hardy kernels in the weighted form norm; the source's selected, scale-varying
+spans and possible mixed range components are not shown to provide it. No
+finite-scale counterexample or decay rate follows. Full derivation:
+`research/operators/B3-198-hardly-weighted-gram-collapse.md`.
