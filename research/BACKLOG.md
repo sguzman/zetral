@@ -2832,14 +2832,16 @@ about that structure until its interval artifact is read.
   to their autocorrelations, since evenization gives quadratic cancellation
   at the sole `1/x` singularity and the other terms converge. The primitive
   Gram has degree-five piecewise-polynomial correlations and finite prime
-  support. The N=1 Arb evaluator and read-only Nix/Actions workflow are now
-  implemented; the run is unverified. A direct autocorrelation computation
-  is cross-checked against the existing B3-147 Gram. Individual multiplicity
-  still requires a separate one-zero count. Next run the smallest case on
-  Nix/GitHub Actions, audit the interval artifact, then assess an
-  argument-principle isolation check. Full lemma and two-point counterexample:
+  support. The N=1/N=2 Arb evaluator ran successfully in Nix/Actions run
+  `46282550411`. At N=2 it gives `lambda≈0.0703402430`, `rho<0.005584`, and
+  more than `0.6881` normalized mass in the radius-`0.01` interval,
+  conditional on RH and spectral correspondence. Direct autocorrelation for
+  `Q_W(u)` overlaps the existing B3-147 Gram enclosure. Individual
+  multiplicity still requires a separate one-zero count; the primitive
+  autocorrelation code also needs independent formula-to-code audit. Next
+  obtain a rigorous count on a slightly larger reciprocal-ordinate interval,
+  using it only as an isolation verifier. Full lemma and two-point
+  counterexample:
   `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
-  Do not perform expensive local computation or use zeros as construction
-  data.
   Do not perform expensive local computation or use zeros as construction
   data.

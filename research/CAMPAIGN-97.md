@@ -3680,15 +3680,21 @@ The residual formula simplifies. For any nonzero spline vector `u_N`, set
 `q_N=int_{-infty}^x u_N`. Thus an exact finite eigenvector is unnecessary;
 a rational trial vector and the norm of its primitive suffice. The primitive
 Gram has piecewise-polynomial correlations of degree at most five, compact
-support `[-2N,2N]`, and a finite prime-power sum. An N=1 Arb implementation
-and read-only Nix/Actions workflow are now in the worktree; its run is not yet
-verified. The script independently cross-checks the new autocorrelation
-evaluator against the existing B3-147 spline Gram.
+support `[-2N,2N]`, and a finite prime-power sum. Nix/Actions run `46282550411`
+successfully evaluated N=1 and N=2 with Arb. At N=2,
+`lambda≈0.0703402430` and `rho<0.005584`; a radius-`0.01` interval avoids zero
+and captures more than `0.6881` of normalized spectral mass, conditional on
+RH and the spectral correspondence. The direct autocorrelation result for
+`Q_W(u)` overlaps the existing B3-147 Gram enclosure. This is a cluster
+localization result, not a distinct-zero count or multiplicity certificate.
+Raw output and source hash are preserved under
+`research/workbench/WB-0009/v1/reproductions/run-46282550411/`.
 
 As before, the spectral theorem gives zero-free reciprocal-zero localization
 and a cluster mass interval, but a separate one-zero count is required to
 read off an individual analytic multiplicity. The exact two-point model
 falsifies single-atom isolation from residual size alone. This is an
-analytic design, not a numerical certificate or novelty claim. Detailed
-assumptions, falsification, and the N=1 experiment:
+cluster certificate under the stated spectral assumptions, not an
+individual-zero or multiplicity certificate. Detailed assumptions,
+falsification, and runner output:
 `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.

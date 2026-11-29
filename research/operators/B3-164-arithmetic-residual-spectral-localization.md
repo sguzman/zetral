@@ -140,10 +140,10 @@ not from `rho_N` alone.
 Compared with PWPB-03.163, this may avoid the need for a global operator-norm
 compression-tail bound for *localization*. It does not avoid the need to
 isolate a single zero before interpreting a cluster mass as one analytic
-multiplicity. No finite input, interval enclosure, or novel operator is
-claimed. The finite Gram entries in WB-0009 establish `Q_W` for its existing
-test family, but do not yet implement the primitive norm. For the spline
-basis `b_j=t_j-t_0`, let `q_j=int b_j` and form
+multiplicity. No novel operator is claimed. The finite Gram entries in
+WB-0009 establish `Q_W` for its existing test family. The new evaluator
+implements the primitive norm for the spline basis `b_j=t_j-t_0`, where
+`q_j=int b_j`, by forming
 `(G_q)_{ij}=Q_W(q_i,q_j)`. Each `q_j` is piecewise quadratic, so its
 correlation is piecewise polynomial of degree at most five and support
 `[-2N,2N]`; only prime powers with `log(q)<=2N` enter. The primitive norm
@@ -155,10 +155,10 @@ convention. Hence
 
 Any nonzero rational vector `x` may be used, so interval eigenvectors are
 unnecessary. The new `residual_localization_arb.py` implements the degree-five
-autocorrelation and explicit-formula calculation for N=1, together with an
-independent autocorrelation-versus-B3-147-Gram overlap check for `Q_W(u)`.
-Its Nix/GitHub Actions workflow is configured but has not yet run; no
-interval result is accepted until the artifact is inspected.
+autocorrelation and explicit-formula calculation for N=1 and N=2, together
+with an autocorrelation-versus-B3-147-Gram overlap check for `Q_W(u)`. The
+midpoint eigensolver chooses a trial vector only; its decimal coefficients
+are fixed and all reported forms and quotients are recomputed with Arb.
 
 ## Verification and next experiment
 
@@ -173,14 +173,32 @@ interval result is accepted until the artifact is inspected.
   premise is used.
 - Falsified any claim that residual localization alone proves simplicity by
   the explicit two-point model above.
-- Not verified: execution of the new Arb workflow, its primitive-norm
-  enclosure, a zero-free single-atom isolation certificate, or any actual
-  multiplicity.
+- Nix/GitHub Actions run `46282550411` succeeded at 100 decimal digits for
+  N=1 and N=2. At N=2 (dimension 14, 24 prime powers through 53),
+  `Q_W(u)=[0.1782699560708181478623488545367923904260 +/- 5.26e-42]`;
+  direct spline autocorrelation produced an overlapping enclosure. The
+  Rayleigh quotient is
+  `[0.07034024303667841461847101799673930547283 +/- 1.73e-42]`, the
+  primitive norm is `[0.0008875934046670943287430483470184072088548 +/-
+  2.30e-44]`, and `rho^2=[3.117893219406600052798933733487976986917e-5
+  +/- 1.06e-45]`, hence `rho<0.005584` and `lambda>0.07034`.
+- Therefore `delta=0.01` satisfies `rho<delta<lambda`. Conditional on RH
+  and the spectral correspondence, `[lambda-delta,lambda+delta]` avoids zero
+  and contains a nonzero spectral point; at least
+  `1-(0.005584/0.01)^2 > 0.6881` of normalized spectral mass lies in it.
+  The interval may contain several distinct zeros; no one-zero count or
+  individual multiplicity follows.
+- Raw output, environment, summary and source hash are preserved in
+  `research/workbench/WB-0009/v1/reproductions/run-46282550411/`. The source
+  SHA-256 is `7f902a3e715afb04b514be458b7c1b00192906c9078b6b0c14f6305139d82e00`.
+  This confirms execution and Arb enclosures, but is not an independent
+  implementation audit of the primitive autocorrelation / explicit-formula
+  calculation.
 
-Next bounded test: run the N=1 Arb workbench script on the free runner and
-inspect both the `Q_W(u)` overlap check and the primitive-norm interval. The
-explicit-formula extension is justified analytically above, but the code
-still needs an independent formula-to-code audit. If the residual interval is
-useful, pair it with a separate argument-principle count, labeling that count
-as an isolation verifier and not construction input. Otherwise preserve the
-negative result and retain the conditional cluster-localization lemma.
+Next bounded investigation: obtain an independent rigorous count of zeta
+zeros in a slightly larger ordinate interval containing the reciprocal of
+the N=2 localization window. Use that count only as an isolation verifier,
+not as input to the arithmetic trial vector. In parallel, audit the primitive
+autocorrelation formula-to-code path independently. If the count cannot be
+reproduced with the pinned toolchain, retain the cluster result and record
+the source-level limitation rather than treating known-zero data as proof.

@@ -2902,8 +2902,26 @@ would convert it to an individual multiplicity interval; the two-point
 countermodel rules out deriving isolation from residual size alone. For the
 finite basis, the remaining norm is a primitive Gram form with degree-five
 piecewise-polynomial correlations and only finitely many prime powers. An
-N=1 Arb script and read-only Nix/Actions workflow now implement the design;
-the run remains unverified. The script cross-checks its generic
-autocorrelation evaluator against the existing B3-147 spline Gram.
+Arb script and read-only Nix/Actions workflow implement the design; the
+generic autocorrelation evaluation of `Q_W(u)` overlaps the existing B3-147
+spline Gram.
 PWPB-03.163 remains active. Full derivation and scope:
 `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
+
+### Verification checkpoint — PWPB-03.163 / B3-164 (2026-11-29)
+
+Fixed a midpoint-string conversion and stale diagnostic in the Arb runner,
+then pushed commit `4defd35`. Actions run `46282550411` passed at the pinned
+Nix/Python environment for N=1 and N=2, with the 100-digit output archived at
+`research/workbench/WB-0009/v1/reproductions/run-46282550411/` (script
+SHA-256 `7f902a3e715afb04b514be458b7c1b00192906c9078b6b0c14f6305139d82e00`).
+At N=2, dimension 14 and 24 prime powers, Arb gives
+`lambda=0.07034024303667841461847101799673930547283 +/- 1.73e-42`,
+`rho^2=3.117893219406600052798933733487976986917e-5 +/- 1.06e-45`, and
+`rho<0.005584`. Thus radius `0.01` avoids zero and captures more than
+`0.6881` of normalized spectral mass, conditional on RH and the established
+spectral correspondence. This localizes a cluster and does not count its
+distinct zeros or certify an individual multiplicity. The primitive
+autocorrelation implementation still needs an independent code-level audit.
+Next investigate a rigorous zero count on a slightly larger ordinate interval
+as an isolation verifier only; no zero data enter the arithmetic trial.
