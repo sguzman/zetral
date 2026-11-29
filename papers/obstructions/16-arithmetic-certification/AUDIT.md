@@ -68,3 +68,34 @@ All five referenced Campaign 76 Actions runs were checked against GitHub's workf
 P16 should not yet be submitted as a paper claiming an independently verified positivity certificate for the original Weil form. There is potential for a careful computational-mathematics methods paper covering corrected interval arithmetic, rational Schur witnesses, residual-directed bounds, and the direct-form entry audit, but novelty and reproducibility claims require separate external review. The 24-term Machin correction must be included in any reproducibility narrative.
 
 The next meaningful mathematical checkpoint is not another larger h value. It is a proof of continuity from the box-function Gram calculation to the admissible form core, followed by a genuinely separate outward-rounded assembly of the full parity matrices from the original form (or a rigorous explanation of why a weaker block-level result is all that is available). Do not reuse stored compressed matrices as if they were direct original-form data.
+
+
+## Box-basis admissibility in Suzuki's closed form domain — 2026-11-29
+
+The earlier concern that the box/exponential basis might lie outside the admissible form domain is resolved at the level of domain membership.
+
+Suzuki v4 §3.1 explicitly identifies
+\[
+\mathfrak D(Q_W^a)=H^{\log}(-a,a)
+=\left\{v\in L^2(-a,a):
+\int_{\mathbb R}(1+\log^+|\xi|)|\widehat v(\xi)|^2\,d\xi<\infty\right\}.
+\]
+Section 3.2 proves that \(C_c^\infty(-a,a)\) is dense in this closed form domain in the form norm, by cutting off the endpoint values of the exponential basis functions and estimating the logarithmically weighted Fourier tail. Primary source: [Suzuki v4 §2.4 and §§3.1–3.2](https://arxiv.org/html/2606.09096v4), especially equations (2.8), (3.1) and the core argument following (3.2). Web retrieval refs: turn164472view0 and turn121640view0.
+
+For the direct basis
+\[
+\chi_m(x)=L^{-1/2}e^{ik_mx}\mathbf 1_{[-a,a]}(x),
+\qquad L=2a,
+\]
+the Fourier transform under the \(+i\xi x\) convention is
+\[
+\widehat\chi_m(\xi)=\frac{2}{\sqrt L}
+\frac{\sin(a(\xi+k_m))}{\xi+k_m},
+\]
+with the removable value at \(\xi=-k_m\). It is bounded on bounded frequency intervals and is \(O_m(|\xi|^{-1})\) as \(|\xi|\to\infty\). Consequently
+\[
+\int_{\mathbb R}(1+\log^+|\xi|)|\widehat\chi_m(\xi)|^2\,d\xi<\infty,
+\]
+since \(\int_1^\infty(1+\log \xi)\xi^{-2}d\xi<\infty\). Finite linear combinations, including the reflected cosine/sine parity basis, have the same property. Thus these box vectors are elements of the closed Weil-form domain and are limits of compact smooth tests in the form norm. This removes the simple domain-membership objection to using them as finite-dimensional trial vectors.
+
+This does **not** close the U76 matrix audit. One must still identify the explicit original-form entry formula with the continuous extension of the smooth-test Weil form for the selected basis vectors, derive all archimedean and subtracted-kernel entries with rigorous tails, and evaluate the complete 52-by-52 even and odd blocks independently. Four entrywise direct enclosures and the 2-by-2 even principal block remain the documented extent of the direct interval comparison; the stored compressed matrices remain the comparator. No claim of a full original-form certificate or RH follows.
