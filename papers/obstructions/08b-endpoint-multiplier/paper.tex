@@ -4,7 +4,7 @@
 \newtheorem{theorem}{Theorem}
 \title{Exponential Type of a Smoothed First-Prime Endpoint Multiplier}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
 \begin{document}
 \maketitle
 Fix $L>0$ and a real smooth compactly supported cutoff $\eta$
@@ -123,6 +123,84 @@ $|R_{h,b}(\xi)|\leq C_{b,\eta}e^{-bh}\log(2+|\xi|)$.
 Thus $c_h$ is uniformly bounded. Conversely uniform
 boundedness forces zero exponential type, hence RH by
 the functional equation and the first assertion.
+\section{Complete paired-packet criterion}
+For real $g\in C_c^\infty(0,L)$ put
+$f_h(x)=(g(x)+g(h-x))/\sqrt2$, $u_h=f_h*\widetilde f_h$,
+where $\widetilde f(x)=f(-x)$, and
+$N(g)=\int\log(2+|\xi|)|\widehat g(\xi)|^2d\xi$.
+Write $W$ for the direct Weil functional in Suzuki's
+equation (1.2), with both signs of each prime-power lag.
+\begin{theorem}
+For every fixed $L>0$, RH is equivalent to boundedness of
+$W(u_h)$ in absolute value for every fixed real profile $g$.
+Under RH the stronger estimate
+$|W(u_h)|\le C_L N(g)$ holds uniformly in $h\ge0$.
+\end{theorem}
+\begin{proof}
+For $h>2L$, the positive-lag cross term is
+$\phi(h-x)/2$, where $\phi=g*g$; the self term is
+$g*\widetilde g$. Thus the first-prime cross contribution
+is $-\sum_p(\log p)p^{-1/2}\phi(h-\log p)$.
+Writing $G_\pm=\int g(x)e^{\pm x/2}dx$, the archimedean
+exponential contribution is
+$2G_+G_-+e^{-h/2}G_+^2+e^{h/2}G_-^2$.
+The last term cancels the first-prime main term since
+$G_-^2=\Phi(1/2)$. The remaining archimedean terms and
+the finitely many first-prime self terms are $O_L(\|g\|_2^2)$.
+
+For all $h$, $|u_h(x)|\le2\|g\|_2^2$. The powers $k\ge3$
+are therefore bounded by
+\[
+4\|g\|_2^2\sum_p\frac{\log p}{p^{3/2}(1-p^{-1/2})},
+\]
+a convergent series. For squares the self terms are finite,
+and the cross terms sample primes in
+$[e^{(h-2L)/2},e^{h/2}]$. Chebyshev's bound and partial
+summation bound the sum of $(\log p)/p$ on this interval
+by a constant depending only on $L$ (including its endpoints).
+For $h\le2L$, all packet lags lie in $[-3L,3L]$, so
+all arithmetic terms and exponential contributions are
+bounded directly by $C_L\|g\|_2^2$.
+
+The continuous term is a constant multiple of
+\[
+ J(f)=\int_0^\infty
+ (u(x)-\|f\|_2^2 e^{-x/2})\frac{e^{-x/2}}{1-e^{-2x}}dx,
+ \quad u=f*\widetilde f .
+\]
+Its Fourier multiplier, with the factor $1/(2\pi)$ outside
+the Fourier integral, is
+\[
+ M(\xi)=\sum_{n\ge0}
+ \left(\frac{a_n}{a_n^2+\xi^2}-\frac1{a_n+1/2}\right),
+ \qquad a_n=2n+1/2 .
+\]
+Splitting at $R=\max(1,|\xi|)$ bounds the initial segment
+by $O(\log(2+R))$ and the tail by
+$\sum_{a_n>R}(\xi^2/a_n^3+1/(2a_n^2))=O(1)$.
+The same bounds hold for partial sums; dominated convergence
+on the Fourier side and the cancellation at zero on the
+physical side justify the identity. Reflection and translation
+preserve $N$, so $N(f_h)\le2N(g)$. The fixed coefficient
+of $u_h(0)$ is also bounded by $C N(g)$.
+
+Consequently for $h>2L$,
+\[
+ W(u_h)=-D(h)+R_g(h),\qquad |R_g(h)|\le C_L N(g).
+\]
+The same boundedness of the remainder on the compact
+range $0\le h\le2L$ follows directly from the preceding
+estimates and the finite prime sum defining $D$.
+Under RH the multiplier bound already proved controls $D$
+by $C_L N(g)$, proving the uniform estimate.
+Conversely, bounded complete values for each fixed profile
+imply bounded $D$ for each such profile. If a zero has
+real part greater than $1/2$, the narrow bump used in the
+lower-bound proof makes the Laplace transform of $D$
+have a genuine pole in $\Re z>0$, contradicting boundedness.
+The functional equation completes the converse.
+\end{proof}
+
 \section{Scope}
 The proof reconstructs pinned Zetral notes B1-09, B1-11,
 B1-12 and B1-17--19. It uses classical prime-zeta continuation,
@@ -133,7 +211,7 @@ including B\'aez-Duarte (arXiv:math/0504402, Theorem 3.1).
 No novelty claim is made. The multiplier concerns only
 the first-prime endpoint component; its bound does not
 give full-form positivity, coercivity or an RH proof.
-The complete packet remainder bounds require separate review.
+The complete packet criterion reconstructs B1-20--22; it is an absolute boundedness statement, not a positivity or coercivity proof.
 
 
 \begin{thebibliography}{9}
@@ -143,5 +221,6 @@ Oxford University Press, 1986, Theorem 9.6(A).
 \bibitem{BaezDuarte} L. Báez-Duarte,
 \emph{Möbius-convolutions and the Riemann hypothesis},
 arXiv:math/0504402v1 (2005), Theorem 3.1.
+\bibitem{Suzuki} M. Suzuki, \emph{The local Weil explicit formula and related structures}, arXiv:2611.33001v1, equation (1.2).
 \end{thebibliography}
 \end{document}
