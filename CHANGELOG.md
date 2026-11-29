@@ -21,6 +21,15 @@ The same multi-prime upper estimate implies Schatten `S_r` membership for
 `r>2m`, but says nothing at `r=2m`; for multiple finite primes it therefore
 does not decide Hilbert--Schmidt membership.
 
+## 2026-11-29 — PWPB-03.88 product cancellation countermodel
+
+An exact unitary dilation of `diag(n^(-1/2))` and its adjoint each have a
+lower-left block with that sharp singular-value rate, but their product is
+the identity and has zero lower-left block. This falsifies generic transfer
+of sharpness through unitary products, while saying nothing about the
+arithmetic-specific ACG factors. Details:
+`research/operators/B3-190-product-cancellation-sharp-rate.md`.
+
 ## 2026-11-29 — PWPB-03.87 singular-value/form regularity obstruction
 
 An exact compact positive model has singular values `n^(-1/2)` and a

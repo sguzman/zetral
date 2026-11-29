@@ -3852,6 +3852,27 @@ refines the dependency audit without deciding ACG's claimed rate.
 It implies membership in Schatten `S_r` for `r>2m`, but gives no endpoint
 conclusion, including Hilbert--Schmidt membership for multiple primes.
 
+### PWPB-03.88 / B3-190 — Product cancellation falsification
+
+- **Question:** Does a sharp off-diagonal singular-value law survive
+  multiplication of unitary block operators without extra structure?
+- **Prerequisites:** Unitary block matrices; singular values; ACG's
+  arithmetic-specific multiplier symbols.
+- **Expected information gain:** Test whether one-prime sharpness alone can
+  justify a lower bound for the several-prime aggregate.
+- **Design:** Build exact unitary factors with sharp `n^(-1/2)` lower-left
+  blocks whose product has zero lower-left block; then distinguish the
+  abstract conclusion from the actual ACG factors.
+- **Acceptance:** Exact unitarity, singular values, product, and explicit
+  limitation to arbitrary factors.
+- **Disposition:** For `C=diag(n^(-1/2))`, its Julia rotation dilation `U`
+  and `U*` are unitary; both lower-left blocks have singular values
+  `n^(-1/2)`, but `UU*=I` has zero lower-left block. Thus generic sharpness
+  does not transfer. No conclusion about the arithmetic ACG product follows.
+  Artifact: `research/operators/B3-190-product-cancellation-sharp-rate.md`.
+- **Next:** Analyze the actual multi-prime block formula for arithmetic
+  structure preventing or producing cancellation.
+
 ### PWPB-03.87 / B3-189 — Singular-value decay versus form regularity
 
 - **Question:** Can even sharp `s_n(K) ~ n^(-1/2)` force eigenvectors of

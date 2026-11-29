@@ -4307,6 +4307,20 @@ conclusion follows for `m>1`.
 Hankel block (or identify a cancellation mechanism); separately test whether
 its eigen-equation yields a weighted regularity estimate for fixed `e_n`.
 
+### PWPB-03.88 / B3-190 product-cancellation falsification (2026-11-29)
+
+An exact pair of unitary block operators each has lower-left block with
+singular values exactly `n^(-1/2)`, but their product has zero lower-left
+block: use the Julia rotation dilation of `C=diag(n^(-1/2))` and multiply
+by its adjoint. Thus sharpness does not transfer through arbitrary unitary
+products without structural cancellation control. This only falsifies the
+generic inference, not the actual arithmetic ACG product. Details:
+`research/operators/B3-190-product-cancellation-sharp-rate.md`.
+
+**Next:** Use the exact local-factor block formulas to decide whether the
+ACG product has analogous cancellation, or establish a lower bound that
+precludes it. Keep the weaker multi-prime Schatten upper bound distinct.
+
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 
 An exact compact positive operator on `ell^2` has singular values exactly

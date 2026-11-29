@@ -3616,3 +3616,17 @@ are appended to `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
 The multi-prime upper order implies membership in Schatten `S_r` for every
 `r>2m`; it gives no endpoint conclusion at `r=2m`, and in particular does not
 settle Hilbert--Schmidt membership when `m>1`.
+
+### 2026-11-29 continuation — B3-190 product-cancellation countermodel
+
+Let `C=diag(n^(-1/2))` on `ell^2` and let `U` be its Julia rotation
+dilation on `ell^2 direct_sum ell^2`. Both `U` and `U*` are unitary and their
+lower-left blocks have exactly the singular values `n^(-1/2)`, while their
+product `UU*=I` has zero lower-left block. This exact example shows that a
+sharp rate for a factor's off-diagonal block does not generically provide a
+lower rate for a product. It is not an ACG local-factor model; the actual
+arithmetic product remains to be analyzed. Details:
+`research/operators/B3-190-product-cancellation-sharp-rate.md`.
+
+**Next:** Inspect the actual multi-prime block formula for cancellations or
+an arithmetic mechanism yielding a matching lower bound.
