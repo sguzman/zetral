@@ -4010,8 +4010,10 @@ there is no explicit cutoff, arithmetic coercivity certificate, or pair
 enclosure, and `T^-2` tends to zero. Source, constants, quantifiers, and
 limitations: `research/operators/B3-177-simple-zero-close-pair-existence.md`.
 
-Next B3-178 is one bounded feasibility attempt for `N=1`: certify its finite
-arithmetic coercivity and compare the resulting threshold with a small
-independently verified simple-zero set. Do not download large zero datasets;
-if the necessary scale or verification is impractical, end this numerical
-branch and pivot to a qualitatively different operator construction.
+B3-178 is active: a pinned N=1 Arb/FLINT workflow is committed at
+`7d08de4`, with run `46298599566` confirmed live and queued on that exact
+source revision at the latest poll. It computes interval bounds for the
+2-by-2 arithmetic generalized eigenvalue and uses FLINT's indexed,
+simple-zero-verified first pair. No output is yet available. The duplicate
+push-triggered copy was cancelled. Continue other analytic/operator work if
+the standard runner queue persists; enqueue alone is not a result.

@@ -3285,9 +3285,12 @@ specific pair is supplied, and the resulting lower bound is not useful as
 RH or novelty claim. Derivation and source:
 `research/operators/B3-177-simple-zero-close-pair-existence.md`.
 
-Next B3-178 makes one bounded feasibility attempt at `N=1`: rigorously bound
-the smallest arithmetic Weil-form generalized eigenvalue and compare its
-threshold with a small certified set of simple ordinates. Avoid large zero
-downloads. If even this smallest space requires impractical scales or
-certification, close the numerical branch and return to a qualitatively
-different operator construction question.
+B3-178 is active. The N=1 Arb/FLINT experiment and pinned free-runner
+workflow are committed at `7d08de4`; Actions run `46298599566` was confirmed
+live and queued against that exact source commit at the latest poll. It will
+certify an interval lower bound for the generalized arithmetic Gram
+eigenvalue, an upper bound from a basis vector, and the first simple-zero gap.
+No computation result is claimed yet. A duplicate push-triggered run was
+cancelled to avoid redundant runner use. The runner wait is external state;
+continue analytic/operator research if it remains queued rather than treating
+the enqueue as a result.
