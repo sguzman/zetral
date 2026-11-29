@@ -1858,3 +1858,14 @@ claim. The N=1 raw-defect Actions run `46214051106` also completed; midpoint
 Hankel minors through 3x3 are positive but not yet interval-certified.
 PWPB-03.154 is opened to certify those signs and test shifted blocks. No RH
 proof or new Hilbert–Pólya operator architecture.
+
+2026-11-29 operator/Gram checkpoint: B3-183 derives `g_K^Herm -> 0` for
+ACG's Hermite-limit arithmetic Gram, from Hardy's critical-line zeros and the
+classical exponential-moment density of polynomials. This is a sourced
+corollary, not a novelty claim, and it does not establish degeneration of the
+actual finite-scale prolate frame. A targeted literature refresh also
+recorded independent reports that the Alpöge RH/Dirichlet-GRH Lean proof and
+its shorter rewrite passed their stated formal checks through 2026-11-27;
+Zetral did not reproduce those runs, and the proof contains no extracted
+Hilbert--Pólya operator. Details: `research/operators/B3-183-hermite-gram-degeneration.md`
+and `literature/operator-refresh-2026-11-29.md`.

@@ -3677,3 +3677,43 @@ about that structure until its interval artifact is read.
   Gram lower bound and transition/pole numerical audit open. The exact
   coefficient-to-Hilbert conversion requires `delta_lambda=o(g_lambda)`;
   no actual generator bound is yet available.
+
+### PWPB-03.85 / B3-183 — Hermite-limit Gram degeneration (completed bounded result)
+
+- **Question:** Can ACG's positive Hermite-limit Gram minimum `g_K^Herm` be
+  bounded below independently of the dimension `K`?
+- **Prerequisites:** ACG Proposition 2.3's Mellin/polynomial bijection;
+  Hardy's theorem; exponential-moment density of polynomials (Alouges--Darses--Hillion,
+  Lemma 2).
+- **Expected information gain:** Determine whether fixed-dimension
+  Hermite-limit positivity can serve as a uniform input to the growing-frame
+  Schur argument.
+- **Design and falsification:** Rewrite the ratio as a weighted average of
+  `|zeta|^2`; verify the input measure has an exponential moment after
+  multiplication by `1+|zeta|^2`; use even-polynomial density to localize
+  near a critical-line zero; check that the ACG bijection admits every
+  approximating polynomial.
+- **Acceptance:** Prove or disprove `inf_K g_K^Herm>0` with the model and
+  assumptions precisely delimited; audit whether the conclusion transfers
+  to finite-scale prolate frames.
+- **Verification:** Exact Mellin normalization, source-level bijection,
+  Hardy zero input, density hypothesis, and explicit finite-scale limitation.
+- **Disposition:** `g_K^Herm>0` for every fixed K but `g_K^Herm -> 0` as K
+  grows. The result is an unconditional consequence of established
+  ingredients, not claimed as novel; no quantitative rate and no finite-λ
+  frame conclusion. Artifact: `research/operators/B3-183-hermite-gram-degeneration.md`.
+- **Next dependency:** Continue B3-182 on the actual finite-scale mixed
+  `(m,n,e/f)` Gram; do not use the vanishing Hermite-limit infimum as a
+  counterexample to ACG's finite-window estimates.
+
+### Literature update — reported formal RH/Dirichlet-GRH proof (2026-11-29)
+
+MIT's independent pages (updated 2026-11-27) report successful formal
+verification of both Alpöge's original RH/Dirichlet-GRH Lean archive and the
+shorter version, including builds, statement/axiom checks, and multiple
+kernels. This is a major external development; Zetral has not reproduced the
+large builds and the classical exposition remains incomplete. The result is
+not a Hilbert--Pólya operator construction. Preserve the external verification
+scope and links in `literature/operator-refresh-2026-11-29.md`; keep
+PWPB-03.4 focused on extracting or obstructing an exact operator/spectral
+correspondence.

@@ -4175,3 +4175,30 @@ no uniform lower rate as scale, mode count, or smoothing index grows; mixed
 e/f and cross-`n` cancellations remain open. This is qualitative
 nondegeneracy only, not the
 `delta_lambda=o(g_lambda)` estimate needed in (73).
+
+### PWPB-03.85 / B3-183 Hermite-limit Gram degeneration (2026-11-29)
+
+The fixed-dimension Hermite-limit minima from ACG Proposition 2.3 satisfy
+`g_K^Herm -> 0` as `K -> infinity`. The exact Mellin quotient is a weighted
+average of `|zeta(1/2+it)|^2` against the input Hermite norm measure. That
+measure, after multiplication by `1+|zeta|^2`, has an exponential moment;
+the classical polynomial-density lemma then allows even polynomials to
+approximate a normalized bump near a Hardy zero. Since ACG's `h -> q_h` map
+is onto all degree-`<K` polynomials, these are admissible vectors. Positivity
+for every fixed K remains true while no K-uniform positive lower bound can
+hold. This is a short application of existing sources, not claimed as novel.
+It concerns only the Hermite-limit model and gives no decay rate or result
+for the actual finite-scale transported Gram. Full derivation and prior-art
+screen: `research/operators/B3-183-hermite-gram-degeneration.md`.
+
+### Literature update — reported formal RH/Dirichlet-GRH proof
+
+Alpöge announced a Lean formalization on 2026-11-20; MIT's independent
+verification pages, last updated 2026-11-27, report original and shorter
+archives accepted by their stated builds, statement/axiom audits, Lean
+kernel, and independent checkers. This is strong reported formal proof
+evidence, not a Zetral reproduction or a completed human-readable audit. The
+reported theta-lift/Stepanov route does not furnish a Hilbert--Pólya operator
+or spectral correspondence, so the operator-extraction objective remains
+active. Exact source screen and status qualifiers are recorded in
+`literature/operator-refresh-2026-11-29.md`.

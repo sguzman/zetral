@@ -81,3 +81,32 @@ the Hermite regime (`k` comparable to `lambda^2`), the uniform R2 estimates,
 and the finite transition/pole audit open. This independently confirms that
 the cited text does not provide the full transported conditioning Gram lower
 bound needed by B3-182. No later arXiv version was listed at this check.
+
+### RH/Dirichlet-GRH Lean proof report (checked 2026-11-29)
+
+Levent Alpöge's [20 November announcement](https://alpo.ge/remark.pdf)
+claims an RH proof and Dirichlet-GRH extension formalized in Lean without
+assumptions. Andrew Sutherland's MIT [verification report for the original
+archive](https://math.mit.edu/~drew/grh/) (updated 2026-11-27) reports a
+successful full build of 175,187 modules, the five intended RH/GRH theorem
+statements, only Lean's three standard axioms, full Lean-kernel replay, and
+acceptance by independent kernels/checkers. The shorter 25 November
+formalization's MIT [report](https://math.mit.edu/~drew/shortgrh/) says both
+readable and compact editions passed full builds and statement/axiom checks;
+the compact edition additionally passed the paranoid comparator on two
+machines. These are substantial independent formal-verification reports;
+they verify Lean proof objects relative to the checked statements and trusted
+kernel implementations, not a peer-reviewed classical exposition.
+
+Rubinstein's [exposition/status page](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)
+describes the original argument as a Stepanov-style arithmetic method using
+chains of theta lifts between definite unitary groups. Its shorter-proof
+outline is explicitly a work in progress, and its original-proof guide still
+reduces the main inequality to thirteen classical hypotheses rather than
+proving that inequality in prose. Thus the formal result, if accepted at the
+Lean statement/trust boundary, proves RH but does not by itself provide a
+Hilbert--Pólya self-adjoint operator or spectral correspondence. Zetral has
+not downloaded or rebuilt the multi-gigabyte artifacts and does not claim an
+independent reproduction. PWPB-03.4 remains an operator-extraction campaign;
+record this development without treating the RH search as unaffected or
+claiming Zetral verified it.

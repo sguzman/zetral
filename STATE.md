@@ -3445,3 +3445,36 @@ infima in `research/operators/B3-182-transported-conditioning-gram.md`. No
 scale-uniform rate is obtained; mixed e/f, cross-index terms, the pole block,
 and `delta_lambda=o(g_lambda)` remain open. Continue B3-182 with a
 quantitative growing-frame bound, not another same-index identity.
+
+### 2026-11-29 continuation — B3-183 and literature refresh
+
+B3-183 proves the Hermite-limit minima in ACG Proposition 2.3 satisfy
+`g_K^Herm -> 0` as `K -> infinity`, despite `g_K^Herm>0` at every fixed K.
+The Mellin norm ratio is a weighted average of `|zeta(1/2+it)|^2` against
+the Hermite input norm measure. After multiplication by `1+|zeta|^2`, this
+measure has an exponential moment. Hardy's critical-line zeros and the
+classical exponential-moment polynomial-density lemma yield even-polynomial
+approximants supported in norm near a zero, and ACG's polynomial bijection
+makes those approximants admissible. Alouges--Darses--Hillion (2022),
+Lemma 2, already supplies the density theorem and §4.3.1 treats related
+`Xi^2` moments; this is recorded as a short consequence, with no novelty
+claim. It supplies no rate and does not transfer to the finite-`lambda`
+prolate frame. Full derivation, falsification checks, and limitations:
+`research/operators/B3-183-hermite-gram-degeneration.md`.
+
+A literature refresh also found that Alpöge's 2026-11-20 RH/Dirichlet-GRH
+Lean formalization and a shorter 2026-11-25 rewrite have independent
+verification reports through 2026-11-27: full builds, theorem-statement and
+axiom checks, kernel replay, and acceptance by independent checkers are
+reported by Andrew Sutherland (MIT). These are strong external formal-proof
+results, not a Zetral reproduction; the classical exposition remains a work
+in progress. The described arithmetic theta-lift/Stepanov route does not
+provide a Hilbert--Pólya operator or zero/spectrum correspondence. Details
+and source links: `literature/operator-refresh-2026-11-29.md`.
+
+**Next:** Continue the active B3-182 investigation on the actual finite-scale
+transported `(m,n,e/f)` Gram, starting with a quantitative comparison that
+could connect or separate its growing smallest eigenvalue from the Hermite
+limit. Do not infer finite-`lambda` degeneration from B3-183. Keep
+PWPB-03.4's independent operator-extraction audit active as a qualitatively
+different priority in light of the reported formal RH proof.
