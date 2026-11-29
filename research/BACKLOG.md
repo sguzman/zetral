@@ -3130,7 +3130,7 @@ about that structure until its interval artifact is read.
   zero-frequency constraint, spline correction and tail split; no Lean
   formalization, numerical experiment, or independent human review yet.
 
-## PWPB-03.169 / B3-170 — Localized inverse-Gram control of the weighted tail (active)
+## PWPB-03.169 / B3-170 — Localized inverse-Gram control of the weighted tail (complete conditionally)
 
 - **Question:** Can inverse localization of the normalized smooth-window
   Gram turn target-dependent high-sample leakage into a decaying aggregate
@@ -3139,8 +3139,8 @@ about that structure until its interval artifact is read.
   `delta_T>=d/N` for distinct ordinates with `|gamma|<=T`, where `d>pi`;
   smooth window `w_N(x)=phi(x/N)` with a plateau long enough for Ingham on
   the scaled frequencies. Multiplicity weights remain in the sample map.
-- **Prerequisites:** B3-148/169; explicit Ingham constants; Jaffard's
-  inverse localization theorem; Riemann--von Mangoldt local-count bounds.
+- **Prerequisites:** B3-148/169; explicit Ingham constants; polynomially
+  weighted conjugation; Riemann--von Mangoldt local-count bounds.
 - **Expected information gain:** Either a conditional rate such as
   `O(log(T)/T + N h T^4 + polylog(T)/T^2)` for
   `T=2^(alpha N)`, `alpha<1/4`, or a concrete obstruction showing inverse
@@ -3155,15 +3155,114 @@ about that structure until its interval artifact is read.
   remainder. Sum target errors by distance from the cutoff, giving special
   scrutiny to near-boundary clusters and tiny phase gaps. Falsify with
   clustered-node models and require all constants to be uniform in N.
-- **Acceptance:** A fully proved aggregate `E_N` bound with explicit
-  dependencies on the gap constant, window, local-count constant and cutoff,
-  or a rigorous failure of uniform inverse localization under these
-  hypotheses. A formal reduction to Jaffard's theorem alone is not enough.
-- **Preliminary result:** Exact normalized factorization and target leakage
-  identity are recorded in
-  `research/operators/B3-170-localized-inverse-gram-tail.md`. Jaffard's
-  1990 theorem supplies relevant inverse-closed prior art for localized
-  matrices on discrete metric spaces; its uniform finite-section constants
-  and the weighted cross-band convolution have not been derived.
-- **Verification:** Manual factorization check only; no Lean proof,
-  numerical calculation, independent human review, or zeta-specific rate.
+- **Acceptance/result:** A direct weighted-conjugation lemma proves uniform
+  finite-section inverse-column decay for any exponent `s>1`, with constants
+  depending on the scaled separation, spectral lower bound and Fourier-decay
+  seminorms of the window. Convolution and local zero counts yield
+  `E_N<=O(log(T)/T + log(NT)/T^2 + sigma log(NT)(NT)^(1-2s) + N h T^4)`.
+  The estimate decays for `T=2^(alpha N)`, `alpha<1/4`, conditionally on
+  `delta_T>=d/N`, `d>pi`, RH and B3-148. The lower-gap hypothesis is not
+  established for zeta, so this does not resolve the actual projection tail.
+- **Prior art/verification:** Jaffard 1990 inverse-closedness is relevant
+  general prior art; the finite-section estimate here is proved directly.
+  Manual derivation and algebra audit only; no Lean proof, numerical
+  experiment or independent human review.
+- **Disposition:** Conditional analytic milestone complete; the
+  zero-independent rate remains open. Full derivation:
+  `research/operators/B3-170-localized-inverse-gram-tail.md`.
+
+## PWPB-03.170 / B3-171 — Clustered Gram conditioning audit (complete)
+
+- **Question:** Can cluster coordinates remove the minimum-gap dependence in
+  B3-170 while controlling individual-coordinate leakage?
+- **Hypotheses:** RH and B3-148 sampling model; no uniform minimum-gap
+  assumption. Any proposed result must state its cluster-size, cluster
+  diameter and between-cluster separation assumptions explicitly.
+- **Expected information gain:** A cluster-stable conditional bound for
+  coordinatewise weighted projection error, or a precise two-node
+  obstruction to uniform coordinate inversion.
+- **Design:** First compute the exact 2x2 smooth-window Gram for two scaled
+  nodes at separation `epsilon`, derive its determinant/minimum eigenvalue
+  and inverse columns as `epsilon->0`, and compare (i) individual-coordinate
+  interpolation, (ii) cluster average/difference coordinates and (iii) the
+  multiplicity-weighted sample norm in B3-148. Then inspect primary clustered
+  Vandermonde/super-resolution results (including Moitra 2015 and Batenkov's
+  clustered-node conditioning work) to identify reusable estimates. Test
+  whether any estimate survives when only the cluster size is known. Do not
+  infer that a synthetic cluster occurs among zeta zeros.
+- **Dependencies:** B3-148, B3-169, B3-170; clustered nonharmonic Fourier
+  frames and divided-difference methods.
+- **Result:** For an even smooth window and a two-node cluster at scaled
+  separation `epsilon`, the Gram eigenvalues are `2A+O(epsilon^2)` and
+  `mu_2 epsilon^2/2+O(epsilon^4)`. An individual target's inverse column is
+  `O(epsilon^-2)`, and a generic separated high-sample leakage is
+  `O(epsilon^-1)`. Thus no uniform inverse-interpolant constant follows from
+  cluster size and intercluster separation alone. This does not obstruct the
+  actual spline projection or imply a zeta close pair.
+- **Prior art/verification:** Batenkov et al., 2019, Theorem 3.2, give a
+  matching minimum Gram eigenvalue scale `(Delta*Omega)^(2(ell-1))` for
+  clustered configurations. Exact two-node derivation and primary-source
+  scope are recorded in `research/operators/B3-171-clustered-gram-obstruction.md`.
+  Manual derivation only; no Lean, numeric run, or independent human review.
+- **Disposition:** Method-specific negative result complete; no novelty claim.
+
+## PWPB-03.171 / B3-172 — Fixed-window gap localization (complete)
+
+- **Question:** Can B3-170's target-dependent leakage estimate be applied on
+  a fixed finite interpolation band `[-T0,T0]`, so that it needs only the
+  positive minimum gap of that finite set, while a reciprocal-square tail
+  controls targets above a lower cutoff `U<T0`?
+- **Hypotheses:** RH and B3-148 sampling model; fixed `0<U<T0`; all distinct
+  ordinates in `[-T0,T0]` form a finite set, with its minimum separation
+  denoted `delta(T0)>0`. No global or growing-band gap assumption.
+- **Expected information gain:** An explicit two-parameter bound whose
+  `N->infinity` limit at fixed `U,T0` is at most `R_2(U)`, clarifying whether
+  B3-170 independently recovers qualitative `E_N->0` and exactly where
+  effective finite-gap data are required.
+- **Design:** Re-run the B3-170 frame/localization estimates with fixed
+  `T0`, targets restricted to `|gamma_l|<=U`, and scaled separation
+  `N delta(T0)`. Use `R_2(U)` for all remaining targets. Track the dependence
+  of Ingham, inverse-column, local-count and spline-transfer constants; do
+  not hide the threshold `N>=const/delta(T0)`. Compare the result line by line
+  with B3-148's density-plus-Hilbert--Schmidt proof.
+- **Dependencies:** B3-148, B3-169, B3-170, B3-168's reciprocal-square tail.
+- **Result:** For fixed `U<T0` and `delta(T0)>0`, once
+  `N>=d*/delta(T0)`, the B3-170 local inverse bound applies uniformly to the
+  finite interpolation band. Targets `|gamma|<=U` contribute
+  `O(log(NT0)(1+N(T0-U))^(1-2s)+N2^-N)` with constants depending on
+  `delta(T0)`; the remainder is at most `R_2(U)`. Thus
+  `limsup_N E_N<=R_2(U)`, and `U->infinity` proves `E_N->0`. This is an
+  alternate derivation of B3-148's qualitative result, not an effective
+  rate; a finite-N claim needs a certified lower bound for `delta(T0)`.
+- **Disposition/verification:** Two-parameter inequality and limit checked
+  manually; no numerical/Lean verification or novelty claim. Full proof:
+  `research/operators/B3-172-fixed-window-gap-modulus.md`.
+
+## PWPB-03.172 / B3-173 — Arithmetic first-moment bound for projection error (active)
+
+- **Question:** Can the exact WB-0009 first-moment compression defect give a
+  useful finite-stage upper bound on the actual weighted projection tail
+  `E_N`, bypassing zero-dependent interpolation?
+- **Hypotheses:** RH and B3-148's multiplicity-weighted sampling model.
+  `E_N<=||C-C_N||_2^2<=D_(N,1)`; the raw defect includes the unknown
+  nonnegative multiplicity excess, so finite smallness is required and
+  asymptotic vanishing must not be inferred.
+- **Expected information gain:** A rigorous arithmetic upper bound for
+  `E_N` at a nontrivial N, or evidence the first-moment defect is dominated
+  by a non-negligible floor at accessible scales.
+- **Design:** Reuse the pinned WB-0009 Arb program and Nix environment on a
+  free standard GitHub Actions runner; compute N=2…6 at `k=1`, with detailed
+  per-row intervals, source hash, compact summary and failure artifacts.
+  Independently verify nested-compression monotonicity of `D_(N,1)` and the
+  factor-one/two relation to `E_N`. Compare the values to `D_(1,1)` and to
+  the explicit high-ordinate tail; do not treat the finite sweep as an
+  asymptotic proof.
+- **Dependencies:** B3-147 through B3-150, B3-163, B3-168; pinned
+  `enclose_trace_defect.py` and GitHub Actions workflow.
+- **Acceptance:** Exact interval outputs pass the arithmetic identity and
+  monotonicity audit, are persisted with reproducible commands/environment,
+  and give a stated conditional finite-stage bound for `E_N`; or a precise
+  computational/analytic stop condition is recorded. No RH proof or
+  simplicity claim.
+- **Verification:** Arb interval replay on GitHub Actions only; no expensive
+  local computation. Independent formula audit required before acceptance.

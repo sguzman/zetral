@@ -3878,18 +3878,77 @@ and `R_4(T)=O(log(T)/T^3)`, its uniform out-of-band term is only bounded by
 `O(T log T)`. Higher derivative estimates retain the same loss. This does
 not show the actual leakage grows; it shows the estimate is too crude.
 
-### B3-170 selected — localized inverse-Gram tail (2026-11-29)
+### B3-170 result — conditional localized inverse-Gram tail (2026-11-29)
 
-The next route normalizes the windowed Gram as
+The route normalizes the windowed Gram as
 `G=N D^(1/2) H D^(1/2)`, where
 `H_(r,s)=hat(phi)(N(lambda_r-lambda_s))`. Under a fixed scaled separation,
 Ingham gives uniform spectral bounds and smoothness gives rapid
-off-diagonal decay. Jaffard's inverse-closed theorem is relevant prior art
-for decay of `H^(-1)`. The exact high-sample identity is
+off-diagonal decay. A polynomially weighted conjugation argument gives the
+finite-section estimate
+`|(H^(-1)e_l)_r|<=C(1+epsilon*N|lambda_r-lambda_l|)^(-s)` for any fixed `s>1`,
+with constants uniform in band size and depending on the scaled gap, spectral
+lower bound and window decay. This is a direct estimate, with Jaffard's
+inverse-closed theorem as relevant prior art. The exact high-sample identity is
 `S_(>T)f_l=m_l^(-1/2)D_(>T)^(1/2)H_(>T,<=T)H_(<=T)^(-1)e_l`.
-The research question is whether target-distance decay plus a local
-multiplicity-count bound yields a small weighted aggregate, especially for
-targets near the cutoff where the outer `gamma^(-2)` weight is small. This is
-not yet proved, and the conditional separation is not known for zeta.
-Details, hypotheses and falsification plan:
+Combining the cross-kernel convolution, Riemann--von Mangoldt local counts,
+and a shell sum over targets gives the conditional bound
+`E_N<=O(log(T)/T + log(NT)/T^2 + sigma log(NT)(NT)^(1-2s) + N h T^4)`.
+It decays for `T=2^(alpha N)`, `alpha<1/4`. This is conditional on
+`delta_T>=d/N`, `d>pi`, RH and the sampling model; no such zeta lower-gap
+theorem is known here. No numerical constants, Lean proof, or novelty claim.
+Full derivation, hypotheses and next falsification question:
 `research/operators/B3-170-localized-inverse-gram-tail.md`.
+
+### B3-171 result — clustered Gram obstruction to uniform coordinate inversion (2026-11-29)
+
+For an even nonnegative smooth window and a two-node cluster with scaled
+spacing `epsilon`, the exact Gram eigenvalues are `2A+O(epsilon^2)` and
+`mu_2 epsilon^2/2+O(epsilon^4)`. The inverse column for an individual
+coordinate is `epsilon^-2`; its product with a generic fixed high-sample row
+is `epsilon^-1`. This rules out constants uniform in the minimum intra-cluster
+gap for the exact coordinate right inverse, even with cluster size two. It
+does not obstruct the full spline projection or establish a zeta close pair.
+Batenkov et al. (2019), Theorem 3.2, already show the matching
+`(Delta*Omega)^2` minimum-Gram-eigenvalue scale for size-two clusters; no
+novelty is claimed. Details and literature scope:
+`research/operators/B3-171-clustered-gram-obstruction.md`.
+
+### B3-172 selected — fixed-window gap localization (2026-11-29)
+
+Can the B3-170 localized right-inverse estimate be used only on a fixed
+finite band containing targets up to `U`, with a larger fixed interpolation
+cutoff `T0>U`, while the targets above `U` are discarded using the
+reciprocal-square zero tail? Every fixed finite set of distinct ordinates has
+a positive minimum gap, so its scaled gap increases with `N`; no uniform gap
+over a growing band is needed for the qualitative limit. The first task is
+to derive a two-parameter bound and identify exactly where the non-effective
+finite-gap modulus enters. This will be compared with B3-148's existing
+density proof and is not presumed to provide a new unconditional rate.
+
+### B3-172 result — two-parameter qualitative bound (2026-11-29)
+
+For fixed `0<U<T0`, let `delta(T0)>0` be the minimum separation of the finite
+distinct signed zero set through `T0`, including zero frequency. Once
+`N>=d*/delta(T0)` with `d*>pi`, the scaled low-band gap satisfies B3-170
+uniformly in N. Interpolating targets up to U through the fixed band T0 gives
+high-sample contribution
+`O(log(NT0)(1+N(T0-U))^(1-2s))`; spline transfer is `O(N2^-N)`. The target
+tail above U is `R2(U)`. Therefore `limsup_N E_N<=R2(U)` for every fixed U,
+and U→∞ proves `E_N→0`. This recovers a qualitative limit already proved
+more simply in B3-148 and gives no effective rate because `delta(T0)` is not
+bounded explicitly. Detailed derivation:
+`research/operators/B3-172-fixed-window-gap-modulus.md`.
+
+### B3-173 selected — arithmetic first-moment certificate for E_N
+
+Under the RH sampling model, B3-148 gives
+`E_N<=||C-C_N||_2^2<=D_(N,1)`, where the WB-0009 first-moment defect is
+computable from the finite arithmetic Gram. The compression subspaces are
+nested, so `D_(N,1)` is nonincreasing in N and any certified finite upper
+bound persists for later N. The N=1 certificate gives only
+`D_(1,1)≈0.0452142`. The next bounded experiment is an exact Arb replay of
+`D_(N,1)` for N=2…6 on a free GitHub Actions runner, to see whether the
+arithmetic certificate yields a useful finite global tail bound or stalls
+at multiplicity excess. No computation may run locally and no asymptotic
+decay is inferred from a finite sweep.

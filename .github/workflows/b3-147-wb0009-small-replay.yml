@@ -9,7 +9,7 @@ on:
       scope:
         description: Certificate rows to replay
         type: choice
-        options: [small, full, moments]
+        options: [small, full, moments, first-moment]
         default: small
         required: true
 permissions:
@@ -58,7 +58,9 @@ jobs:
                 "research/workbench/WB-0009/v1/runner-output/${name}.txt"
             fi
           }
-          if [[ "$AUDIT_SCOPE" == moments ]]; then
+          if [[ "$AUDIT_SCOPE" == first-moment ]]; then
+            for N in 1 2 3 4 5 6; do run_row "$N" 1 14.134 false; done
+          elif [[ "$AUDIT_SCOPE" == moments ]]; then
             for k in 1 2 3 4 5; do run_row 1 "$k" 14.134 false; done
           elif [[ "$AUDIT_SCOPE" == full ]]; then
             run_row 1 9 14.134
@@ -92,7 +94,9 @@ jobs:
               research/workbench/WB-0009/v1/replay_floating_point_mpmath.py "$N" "$k" \
               | tee "research/workbench/WB-0009/v1/runner-output/${name}.txt"
           }
-          if [[ "$AUDIT_SCOPE" == moments ]]; then
+          if [[ "$AUDIT_SCOPE" == first-moment ]]; then
+            for N in 1 2 3 4; do run_row "$N" 1; done
+          elif [[ "$AUDIT_SCOPE" == moments ]]; then
             for k in 1 2 3 4 5; do run_row 1 "$k"; done
           elif [[ "$AUDIT_SCOPE" == full ]]; then
             run_row 1 9

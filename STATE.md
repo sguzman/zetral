@@ -3133,7 +3133,7 @@ established here, so the formula is not a zero-independent rate. Full
 derivation, hypotheses, and prior-art citations:
 `research/operators/B3-169-ingham-window-spline-rate.md`.
 
-### B3-169 scale audit and B3-170 selected (2026-11-29)
+### B3-169 scale audit and B3-170 conditional closure (2026-11-29)
 
 For a scaled smooth window and conditional gap `delta_T=d/N` with fixed
 `d>pi`, explicit Ingham constants scale `A,B~N`; the interpolant second
@@ -3144,11 +3144,68 @@ Higher derivative versions retain this loss. The separate spline transfer
 term prevents this bound from proving a vanishing rate. B3-169 is parked at
 this valid but quantitatively insufficient conditional estimate.
 
-B3-170 now investigates localization of the inverse normalized Gram
-`H_(r,s)=hat(phi)(N(lambda_r-lambda_s))`. The exact factorization
-`G=N D^(1/2) H D^(1/2)` and exact high-sample identity are in
-`research/operators/B3-170-localized-inverse-gram-tail.md`. Jaffard's
-inverse-decay theorem is relevant general prior art. The target is a
-distance-dependent leakage estimate that can be summed with the outer
-`gamma^(-2)` weights; no such estimate or zeta-specific separation result
-has been established yet.
+B3-170 now derives a uniform finite-section inverse-column estimate directly
+by weighted conjugation: for any fixed `s>1`, a sufficiently small polynomial
+weight parameter `epsilon=epsilon(a,s,d,phi)` gives
+`|(H^(-1)e_l)_r| <= (2/a)(1+epsilon N|lambda_r-lambda_l|)^(-s)`, uniformly
+in band cardinality under scaled separation `d/N`. Convolution with the
+smooth cross-band kernel and an `O(log(|center|+3))` local zero-count bound
+then yields the conditional aggregate estimate
+`E_N <= O(log(T)/T + log(NT)/T^2 + sigma log(NT)(NT)^(1-2s) + N h T^4)`.
+For `T=2^(alpha N)`, `0<alpha<1/4`, this decays, conditional on a uniform
+scaled lower gap and RH/sampling assumptions. Constants are uniform in `N`
+and band size, depending on the scaled gap, spectral lower bound, window
+decay seminorms and local count bound; they are not numerically optimized.
+This closes the conditional inverse-localization derivation, not the
+unconditional low-frequency projection problem: no such zeta gap theorem is
+known here. Full proof and limitations:
+`research/operators/B3-170-localized-inverse-gram-tail.md`.
+
+The subsequent B3-171 cluster investigation is recorded next; it tested
+whether cluster coordinates remove the gap dependence of the interpolation
+route.
+
+### B3-171 result — two-node cluster conditioning (2026-11-29)
+
+For an even nonnegative smooth window and two scaled frequencies at
+`+epsilon/2` and `-epsilon/2`, the smooth-window Gram has eigenvalues
+`2A+O(epsilon^2)` and `mu_2 epsilon^2/2+O(epsilon^4)`. Its individual-target
+inverse column grows like `epsilon^-2`; a fixed separated high-sample row
+generically leaks like `epsilon^-1`. This falsifies uniform conditioning of
+the exact individual-coordinate Gram interpolant based only on cluster size
+and between-cluster geometry. It does not lower-bound the actual spline
+projection error or imply a close pair among zeta zeros. Batenkov et al.'s
+clustered Vandermonde estimates already give the same `epsilon^2` Gram-scale
+loss for cluster size two, so no novelty is claimed. Full calculation and
+source comparison: `research/operators/B3-171-clustered-gram-obstruction.md`.
+
+Next B3-172 localizes the separation hypothesis to a fixed spectral window:
+for targets below fixed `U`, interpolate through a larger fixed cutoff `T0`.
+The finite set of distinct ordinates up to `T0` has positive minimum gap,
+and the scaled gap grows linearly with `N`. The remaining targets above `U`
+are controlled by the Riemann--von Mangoldt reciprocal-square tail. This may
+give a constructive two-parameter proof of qualitative `E_N->0` without a
+uniform gap on a growing band; an effective rate will still require an
+explicit finite-window gap modulus.
+
+### B3-172 result — fixed-window gap localization (2026-11-29)
+
+For fixed `0<U<T0`, the finite distinct set through `T0` has a positive
+minimum gap `delta(T0)`. Once `N>=d*/delta(T0)`, B3-170 applies uniformly in
+N to that fixed interpolation band. Targets at `|gamma|<=U` have high-sample
+leakage `O(log(NT0)(1+N(T0-U))^(1-2s))` and spline-transfer cost
+`O(N2^-N)`; all targets above U contribute at most the multiplicity-counted
+tail `R2(U)`. Thus `limsup_N E_N<=R2(U)`, and U→∞ gives `E_N→0` without a
+uniform gap on a growing band. This is an alternate proof of the qualitative
+limit already established by B3-148, not an effective or stronger rate: the
+finite-N threshold depends on the uncomputed `delta(T0)`. Full two-parameter
+argument: `research/operators/B3-172-fixed-window-gap-modulus.md`.
+
+Next B3-173 investigates an arithmetic finite-stage bound: since
+`E_N<=||C-C_N||_2^2<=D_(N,1)` under the RH sampling model, can a certified
+WB-0009 first-moment defect at a moderate N give a zero-free (conditional on
+RH) numerical upper bound for the whole projection tail? Nested compression
+monotonicity would extend any such finite bound to all later N. Existing
+N=1 first-moment evidence is too coarse (`D_(1,1)≈0.0452`); the next check is
+an exact interval replay at N=2…6 on GitHub Actions, with a clear stop if the
+defect plateaus at a non-negligible multiplicity excess.
