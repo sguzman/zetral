@@ -206,6 +206,19 @@ fixed-`K` Hermite injectivity statement and the generic same-`n` oscillation
 criterion do not establish the needed growing-frame inequality. No actual
 source-generator smallest eigenvalue or asymptotic rate has been computed.
 
+## Relation to the prolate-only conditioning in §5.3
+
+ACG §8.5(c) explicitly describes the conditioning of §5.3 by the prolate
+vectors themselves as the limiting case of the transported conditioning
+when `e_n` tends to `delta_1` and `sigma` tends to `1`. The source gives this
+as a structural identification, but no convergence rate for the full
+concatenated Gram as both the smoothing vector and the number of constraints
+vary. In particular, the fixed-mode prolate-to-Hermite estimate in §2.6
+does not supply an operator-norm error for the `(m,n,e/f)` Gram in (67).
+Any transfer from the Hermite-limit minimum must control that error relative
+to the minimum itself; B3-184 gives the exact Weyl bound and a scalar
+countermodel to inferring such control from fixed-dimension convergence.
+
 Next derive quantitative estimates for the weighted observability infimum,
 starting in the archimedean prolate regime. In parallel, determine whether
 the prime-side/archimedean structure makes cross-`n` and e/f blocks vanish,

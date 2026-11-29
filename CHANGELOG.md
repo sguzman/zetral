@@ -1869,3 +1869,11 @@ its shorter rewrite passed their stated formal checks through 2026-11-27;
 Zetral did not reproduce those runs, and the proof contains no extracted
 Hilbert--Pólya operator. Details: `research/operators/B3-183-hermite-gram-degeneration.md`
 and `literature/operator-refresh-2026-11-29.md`.
+
+2026-11-29 follow-up: B3-184 proves the relative Gram error needed to
+transfer a fixed-dimensional Hermite limit to a growing finite-scale space
+must be `o(g_K^Herm)`. A scalar countermodel shows that fixed-K convergence
+alone does not control a growing-dimension path. ACG's cited fixed-mode
+prolate approximation has mode-dependent constants, and §8.8 leaves the
+growing Gram estimate open. This does not show an actual ACG Gram failure.
+Details: `research/operators/B3-184-diagonal-hermite-transfer.md`.

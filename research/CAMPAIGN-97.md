@@ -4202,3 +4202,29 @@ reported theta-lift/Stepanov route does not furnish a Hilbert--Pólya operator
 or spectral correspondence, so the operator-extraction objective remains
 active. Exact source screen and status qualifiers are recorded in
 `literature/operator-refresh-2026-11-29.md`.
+
+### PWPB-03.85 / B3-184 diagonal stability of the Hermite Gram (2026-11-29)
+
+For positive `K x K` Hermite and finite-scale Gram matrices in identified
+coefficient coordinates, Weyl's inequality gives
+`|lambda_min(G_{lambda,K})-g_K^Herm| <= ||G_{lambda,K}-G_K||_op`.
+Therefore relative transfer requires an error `o(g_K^Herm)` along the
+growing dimension path. A scalar countermodel
+`G_K=e^{-K}`, `G_{lambda,K}=e^{-K}+e^{-lambda/K}` has convergence for every
+fixed K but no degeneration on `K=lambda^2`; thus fixed-dimension convergence
+cannot be interchanged with growing dimension. This falsifies only that
+generic inference, not an ACG source claim. Source audit: §2.6's
+prolate-to-Hermite estimate is stated for each fixed mode with `C_n`
+depending on the mode, and §8.8 leaves the `k` comparable to `lambda^2`
+Gram bound open. ACG §8.5(c) identifies §5.3's prolate-only conditioning
+as the limit of the transported §8.4 conditioning as `e_n -> delta_1` and
+`sigma -> 1`, but supplies no convergence rate for the full concatenated
+Gram. Full criterion, countermodel and limits:
+`research/operators/B3-184-diagonal-hermite-transfer.md`.
+
+**Next within B3-182:** identify the actual finite-scale and limiting
+synthesis maps on common coefficient spaces and seek a full Gram operator
+norm estimate relative to `g_K^Herm`; it must include cross-index, e/f and
+pole interactions. If these are not the same Gram family, stop the transfer
+and continue to estimate the actual B3-182 frame directly. No actual
+finite-scale source degeneration has been shown.

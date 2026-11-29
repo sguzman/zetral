@@ -3717,3 +3717,30 @@ not a Hilbert--Pólya operator construction. Preserve the external verification
 scope and links in `literature/operator-refresh-2026-11-29.md`; keep
 PWPB-03.4 focused on extracting or obstructing an exact operator/spectral
 correspondence.
+
+### PWPB-03.85 / B3-184 — Diagonal stability of the Hermite Gram (bounded result)
+
+- **Question:** Does fixed-K convergence of a finite-scale Gram to the
+  Hermite Gram imply degeneration along growing dimensions when
+  `g_K^Herm -> 0`?
+- **Prerequisites:** B3-183; Weyl's eigenvalue perturbation inequality;
+  ACG v1 §2.6 and §8.8.
+- **Design:** Identify both Gram matrices in common coefficient coordinates;
+  compare minimum eigenvalues using the operator-norm error. Falsify any
+  inference based only on fixed-K convergence with a scalar diagonal model.
+- **Acceptance:** State the relative error needed for transfer and determine
+  whether ACG supplies it for its actual generators. Separate a generic
+  countermodel from any claim about the Weil form.
+- **Disposition:** Relative transfer on a path `K(lambda)` requires
+  `||G_{lambda,K}-G_K||_op=o(g_K^Herm)`. The scalar model
+  `e^{-K}+e^{-lambda/K}` converges for each fixed K but stays near 1 on
+  `K=lambda^2`; pointwise-in-K convergence is insufficient. ACG's
+  `C_n lambda^-2` approximation has mode-dependent constants, and §8.8
+  explicitly leaves the growing Gram estimate open. ACG §8.5(c) identifies
+  the prolate-only conditioning as a limit of transported conditioning, but
+  does not bound the full-Gram convergence rate. This is a generic stability
+  result, not an ACG counterexample. Artifact:
+  `research/operators/B3-184-diagonal-hermite-transfer.md`.
+- **Next:** Continue B3-182 by identifying the actual transported synthesis
+  Gram and bounding its full operator-norm difference or directly estimating
+  its least eigenvalue; retain mixed e/f, cross-index and pole terms.

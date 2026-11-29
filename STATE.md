@@ -3478,3 +3478,33 @@ could connect or separate its growing smallest eigenvalue from the Hermite
 limit. Do not infer finite-`lambda` degeneration from B3-183. Keep
 PWPB-03.4's independent operator-extraction audit active as a qualitatively
 different priority in light of the reported formal RH proof.
+
+### 2026-11-29 continuation — B3-184 diagonal transfer criterion
+
+Weyl's perturbation inequality shows that transferring `g_K^Herm` to a
+finite-scale Gram in common coefficient coordinates requires the full
+operator-norm error to be `o(g_K^Herm)` along the growing dimension path.
+Fixed-K convergence by itself is insufficient: the scalar positive model
+`G_K=e^{-K}`, `G_{lambda,K}=e^{-K}+e^{-lambda/K}` converges for each fixed K,
+but stays near 1 on `K=lambda^2` while `g_K^Herm` tends to zero. This
+countermodel only falsifies the generic inference, not an ACG source claim.
+The source audit confirms ACG §2.6 states a fixed-mode approximation with
+mode-dependent `C_n`, while §8.8 explicitly leaves the growing Gram lower
+bound open. No common-space operator-norm estimate for the actual transported
+`(m,n,e/f)` B3-182 synthesis map has been obtained. Details and limits:
+`research/operators/B3-184-diagonal-hermite-transfer.md`.
+
+ACG §8.5(c) identifies the prolate-only conditioning of §5.3 as the limit of
+the transported §8.4 conditioning when `e_n -> delta_1` and `sigma -> 1`.
+This connects the objects conceptually but gives no rate for the full
+concatenated Gram in that limit. B3-182's actual synthesis columns have
+Mellin transforms `M(e_m^lambda) conjugate(M(e_n))` and
+`M(f_m^lambda) conjugate(M(f_n))`; cross-index, mixed e/f and pole blocks
+must be included in any transfer.
+
+**Next:** Define the finite-scale and Hermite synthesis maps on common
+coefficient spaces if possible; target a full Gram error `o(g_K^Herm)` that
+includes cross-index, mixed e/f, and pole blocks. If that identification
+fails, continue with a direct source estimate of the B3-182 Gram instead of
+transferring the Hermite result. PWPB-03.4 operator extraction remains an
+independent high-priority direction.
