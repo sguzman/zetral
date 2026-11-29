@@ -1,0 +1,496 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\F}{\mathcal F}
+\newcommand{\G}{\Gamma}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{A Fixed Discrete Zero-System Countermodel to Geometric Spectral Growth Bounds}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every $0<b<1/2$ and $2b<s\leq1$, we construct an abstract
+discrete symmetric zero system with deviations at most $b$ whose
+paired sampling forms have negative bottom depth comparable to
+$e^{sa}$ on expanding support windows $(-a,a)$. Its leading zero
+count agrees with the Riemann--von Mangoldt main term, its nonreal
+population is only logarithmic, and it has specified local analytic
+projection identities and fractional signed projection bounds.
+An even real entire function of order one realizes the system.
+The construction uses a single fixed multiset, not a family selected
+anew for each window. These properties cannot alone force a growth
+bound with exponent $2b$. No Euler product or arithmetic explicit
+formula is asserted, and this is not a model of the actual zeta zeros.
+\end{abstract}
+
+\section{Statement and conventions}
+Use $\F f(z)=\int_{\mathbb R}f(x)e^{izx}\,dx$ and complex inner
+products linear in the first entry. For a discrete multiset
+$\G$ invariant under reflection and conjugation in a bounded
+horizontal strip, define on $C_c^\infty(-a,a)$ the form
+\[
+ q_a(f,g)=\sum_{z\in\G}\F f(z)
+                          \overline{\F g(\overline z)}.
+\]
+Let $N_\G(a)=\max(0,-\inf\sigma(A_a))$ when the form has a closed
+semibounded realization $A_a$ in ordinary $L^2(-a,a)$.
+Define the reference density
+$\beta(u)=\log(2+|u|/(2\pi))/(2\pi)$.
+The logarithmic form domain means the completion of the compact
+smooth core in the norm
+\[
+ \left(\norm f_2^2+\int_{\mathbb R}
+                    \beta(u)|\F f(u)|^2\,du\right)^{1/2}.
+\]
+In particular no alternative spectral metric is used.
+
+\begin{theorem}\label{th:main}
+For each $0<b<1/2$ and $2b<s\leq1$, there is a single fixed
+locally finite set $\G\subset\{u+iv:v\in\{0,b,-b\}\}$ with
+simple nodes, reflection and conjugation symmetry, and the
+following properties.
+\begin{enumerate}
+\item Counting positive real coordinates with all vertical
+nodes included,
+\[
+ N(T)=\frac{T}{2\pi}\log\frac{T}{2\pi}
+            -\frac{T}{2\pi}+O(\log(2+T)).
+\]
+The number of nonreal nodes with $0<\operatorname{Re}z\leq T$
+is $O(\log(2+T))$ and tends to infinity. Every unit horizontal
+interval contains $O(\log(2+|u|))$ nodes.
+\item Each $q_a$ closes on the logarithmic domain to a
+semibounded form with compact-resolvent operator. There are
+constants $c_*,C_*>0$ such that, for all sufficiently large $a$,
+\[
+ c_*e^{sa}\leq N_\G(a)\leq C_*e^{sa}.
+\]
+\item Every vague limit of the shifted measures
+\[
+ \mu_T=\frac{1}{\log(2+|T|)}
+         \sum_{u+iv\in\G}\delta_{(u-T,v)}
+ \quad (|T|\to\infty)
+\]
+satisfies $\int\F h(u+iv)\,d\mu=h(0)$ for all compact smooth $h$.
+Its positive strip projection, defined below, is the uniform
+density $1/(2\pi)$.
+\item For each fixed $c>b$ put
+$\theta_c=\max(0,(1/2-c)/(1/2-b))$ and define the strip
+projection kernels
+\[
+ Q_{c,0}(x)=\frac{1}{2c}\operatorname{sech}\frac{\pi x}{2c},
+ \qquad Q_{c,v}(x)=\operatorname{Re}Q_{c,0}(x+iv).
+\]
+The finite-height projected density satisfies
+\[
+ \left|\sum_{u+iv\in\G}Q_{c,v}(t-u)
+                    -(Q_{c,0}*\beta)(t)\right|
+       =O_{c,b,s}\bigl([\log(2+|t|)]^{\theta_c}\bigr).
+\]
+\item There is an even real entire function of order exactly one
+whose zeros are precisely the simple nodes of $\G$.
+\end{enumerate}
+\end{theorem}
+
+\section{A fixed continuous strip measure}
+Fix positive $r,\delta$, and choose a nonzero real even nonnegative
+$\psi\in C_c^\infty(-\delta/2,\delta/2)$. Set
+$p(u)=(\F\psi(u))^2$. On the real line $p$ is nonnegative, even
+and Schwartz, and its Fourier transform
+$\F p=2\pi(\psi*\psi)$ is nonnegative and supported in
+$[-\delta,\delta]$. By integration by parts $p$ decays rapidly
+in every fixed horizontal strip. For
+$p_b(u)=[p(u+ib)+p(u-ib)]/2$, contour translation gives
+$\F p_b(v)=\cosh(bv)\F p(v)$.
+The contour shifts follow by integrating over rectangles and
+using uniform rapid decay on the two vertical sides.
+
+Let $\kappa=s-2b>0$. Choose $a_j=a_0+jA$, $j\geq1$, with fixed
+$A$ sufficiently large and $a_0$ sufficiently large that
+\[
+ k_j=2a_j-4r,\qquad L_j=e^{\kappa a_j},\qquad T_j=e^{L_j}
+\]
+satisfy $k_1>4r+2\delta$, successive $k_j$ separated by more
+than $4r+2\delta$, $L_{j+1}\geq2L_j$, and $T_1>10$.
+These parameters are fixed for the whole construction.
+In particular $T_{j+1}\geq T_j^2$.
+
+\begin{lemma}\label{lem:dom}
+For $0\leq\gamma\leq1$ and $m\geq2$,
+\[
+ \sum_{j,\sigma=\pm1}
+    L_j^\gamma(1+|u-\sigma T_j|)^{-m}
+      \leq C_{\gamma,m}[\log(2+|u|)]^\gamma.
+\]
+\end{lemma}
+\begin{proof}
+For large $U=|u|$, split centers at $U/2$ and $2U$.
+The middle group has a bounded number of terms with
+$L_j=O(\log U)$. The smaller centers have distance at least
+$U/2$; their weights sum to $O((\log U)^\gamma)$ when
+$\gamma>0$ by geometric growth, or $O(1+\log\log U)$ when
+$\gamma=0$. The polynomial distance factor absorbs the latter.
+The larger centers have distance at least $T_j/2$, and the
+sum of $L_j^\gamma T_j^{-m}$ converges. The same estimates
+apply to either sign. Bounded $U$ is covered by convergence.
+\end{proof}
+
+Fix $0<\eta<1$ and sufficiently small $\epsilon>0$.
+Use the densities
+\begin{align*}
+ r_b(u)&=\epsilon\sum_{j,\sigma=\pm1}
+ L_j p(u-\sigma T_j)
+              [1+\eta\cos(k_j(u-\sigma T_j))],\\
+ r_0(u)&=\beta(u)-\epsilon\sum_{j,\sigma=\pm1}
+ L_jp_b(u-\sigma T_j).
+\end{align*}
+They are even and locally uniformly convergent. The first
+is nonnegative; by Lemma~\ref{lem:dom}, $\epsilon$ can be
+chosen once so that $r_0\geq\beta/2$ everywhere.
+The strip measure is $r_0(u)\,du$ on $v=0$ and
+$r_b(u)\,du/2$ on each of $v=\pm b$.
+
+Both the off-line density and the absolute correction
+$|r_0-\beta|$ are bounded locally by $C\log(2+|u|)$.
+Their integrals from $0$ to $T$ are $O(\log(2+T))$:
+the centers up to $2T$ have total weight $O(\log(2+T))$
+and fixed integrable envelopes; the others contribute at most
+$CT\sum_{T_j>2T} L_j/T_j^2=O(1)$.
+Also $\int_0^T\beta$ has the main term stated in
+Theorem~\ref{th:main}, with $O(\log(2+T))$ error by direct
+integration. The off-line mass is infinite because disjoint
+fixed neighborhoods of successive positive centers have
+mass at least a fixed positive constant times $L_j$.
+
+\section{Exact cancellation and a bounded long-shift form}
+For $f,g$ on a fixed compact support define
+$h_{f,g}(v)=\int f(y+v)\overline{g(y)}\,dy$.
+Then $\F h_{f,g}(z)=\F f(z)\overline{\F g(\bar z)}$.
+Averaging $z=u\pm ib$ replaces $h_{f,g}(v)$ by
+$h_{f,g}(v)\cosh(bv)$.
+The relation $\F p_b=\cosh(b\,\cdot)\F p$ cancels
+each nonoscillatory translated contribution exactly against
+the corresponding correction to $r_0$.
+For
+\[
+ R_{j,\sigma}(u)=p(u-\sigma T_j)
+                 \cos(k_j(u-\sigma T_j)),
+\]
+we have
+\[
+ \F R_{j,\sigma}(v)
+ =\tfrac12e^{i\sigma T_jv}
+     [\F p(v+k_j)+\F p(v-k_j)].
+\]
+Thus the continuous quadratic form is
+\begin{align}
+ q_a^{\rm cont}(f,f)
+ &=\int\beta(u)|\F f(u)|^2\,du \notag\\
+ &\quad+\epsilon\eta\sum_{j,\sigma}L_j
+     \int h_{f,f}(v)\cosh(bv)\F R_{j,\sigma}(v)\,dv .
+ \label{eq:cont}
+\end{align}
+All fixed-test horizontal integrations are justified by rapid
+strip decay and the logarithmic density bounds; one may first
+work with finite sums. In the last expression only finitely
+many terms are active because $h_{f,f}$ vanishes outside
+$[-2a,2a]$ and each Fourier band has width $2\delta$.
+
+By Cauchy--Schwarz, $|h_{f,f}|\leq\norm f_2^2$.
+Each active term is bounded in absolute value by
+$C L_j e^{bk_j}\norm f_2^2=C'e^{sa_j}\norm f_2^2$.
+Activity requires $a_j<a+2r+\delta/2$. The geometric sum
+therefore gives
+\begin{equation}\label{eq:upper}
+ \left|q_a^{\rm cont}(f,f)-
+                 \int\beta|\F f|^2\right|
+                  \leq C e^{sa}\norm f_2^2.
+\end{equation}
+The form is Hermitian by conjugation symmetry, so the
+quadratic bound also gives a bounded Hermitian perturbation
+by polarization.
+
+\section{Quantile discretization and the ordinary form}
+For each density $r_0$ and $r_b/2$ separately on the positive
+half-line, let $M(t)=\int_0^t r(u)\,du$. The cumulative function
+is continuous and unbounded. Place a node at the first point
+where $M$ reaches $n-\tfrac12$, for each integer $n\geq1$.
+The nodes are positive, distinct and locally finite, with
+count $\lfloor M(t)+\tfrac12\rfloor$ including endpoints.
+Reflect the real nodes, and reflect and conjugate the nodes
+from $r_b/2$ into both horizontal lines $v=\pm b$. This
+gives a single fixed $\G$. The discrepancy of the continuous
+and discrete cumulative counts is bounded by $1/2$ on
+each positive half-line, and by the same bound after reflection.
+Consequently the count assertions follow from the density
+estimates. Nodes on different lines remain distinct even if
+their real coordinates coincide.
+
+For $d=0,b,-b$ set
+$G_d(u)=\F f(u+id)\overline{\F g(u-id)}$.
+Integration by parts on both half-lines against the bounded
+primitive of the signed counting discrepancy bounds the
+quadrature error by $C\int |G_d'(u)|\,du$.
+Boundary terms vanish by rapid strip decay; neither measure
+has an atom at zero.
+Plancherel and the support restriction give
+\[
+ \norm{\F f(\cdot+id)}_2\leq\sqrt{2\pi}e^{a|d|}\norm f_2,
+ \qquad
+ \norm{(\F f)'(\cdot+id)}_2
+             \leq\sqrt{2\pi}a e^{a|d|}\norm f_2.
+\]
+The analogous estimates hold for $g$ and the opposite shift.
+The product rule and Cauchy--Schwarz give
+$\int|G_d'|\leq4\pi a e^{2a|d|}\norm f_2\norm g_2$.
+Summing the errors yields the ordinary-norm estimate
+\begin{equation}\label{eq:quad}
+ |q_a(f,g)-q_a^{\rm cont}(f,g)|
+       \leq C a e^{2ba}\norm f_2\norm g_2.
+\end{equation}
+This bound is independent of the horizontal modulation
+frequency. The sums defining $q_a$ converge on compact
+smooth functions by the local count bound and rapid strip
+decay.
+
+The reference Fourier form is closed on the completion
+specified above. The logarithmic norm dominates the
+ordinary norm, and the Fourier multiplier realization is
+closed, identifying this completion faithfully with a
+subspace of $L^2(-a,a)$. Equations \eqref{eq:upper}
+and \eqref{eq:quad} therefore yield a closed semibounded
+form with the same domain by bounded perturbation.
+Its domain embeds compactly in ordinary $L^2$: the Fourier
+tail outside a large frequency interval is uniformly small
+on the reference unit ball, and each finite-frequency
+restriction followed by inverse transform on $(-a,a)$
+is Hilbert--Schmidt. The representation theorem and compact
+embedding give compact resolvent.
+Since $s>2b$, the same estimates imply $N_\G(a)\leq C_*e^{sa}$
+for $a\geq1$. The forms agree on common compact tests and
+their domains embed under extension by zero, so
+$N_\G(a)$ is nondecreasing by the variational principle.
+
+\section{Matching spectral lower bound}
+Choose real nonnegative $g\in C_c^\infty(-r,r)$ with
+$\norm g_2=1$, and put
+\[
+ f_j^0(x)=\frac{g(x+k_j/2)-g(x-k_j/2)}{\sqrt2},
+ \qquad f_j(x)=e^{-iT_jx}f_j^0(x).
+\]
+Both have norm one and support strictly inside $(-a_j,a_j)$
+for all sufficiently large $j$.
+Writing $h_g(v)=\int g(y+v)g(y)\,dy$,
+\[
+ h_{f_j,f_j}(v)=e^{-iT_jv}
+ \left[h_g(v)-\tfrac12h_g(v+k_j)-\tfrac12h_g(v-k_j)\right].
+\]
+The three bands of this expression are separated from
+every Fourier band of $R_{\ell,\sigma}$ with $\ell\ne j$
+by the choice of the $k_j$. On the selected bands the
+unmodulated correlation is $-h_g(v\mp k_j)/2$.
+For $\sigma=+1$ the carrier phases cancel. The contribution
+in \eqref{eq:cont} from this carrier equals
+\[
+ -\frac{\epsilon\eta L_j}{2}\cosh(bk_j)J,\qquad
+ J=\int\F p(t)h_g(t)\cosh(bt)\,dt>0 .
+\]
+The coefficient follows from two factors of $1/2$ in
+each of the two bands. The odd sinh terms integrate to
+zero by evenness. Positivity of $J$ follows from continuity
+and positivity of both $\F p$ and $h_g$ near zero, with
+nonnegative integrand everywhere.
+For $\sigma=-1$ the residual phase is $e^{-2iT_jv}$.
+After shifting each band to the origin, its envelope and
+first derivative have $L^1$ norm $O(e^{bk_j})$.
+Integration by parts bounds the resulting term by
+$O(L_je^{bk_j}/T_j)=o(e^{sa_j})$.
+
+The reference energy is $L_j+O(1)$. Indeed
+$|\F f_j^0(u)|^2\leq2|\F g(u)|^2$, and
+\[
+ |\log(2+|T_j+u|)-\log(2+|T_j|)|
+                 \leq\log(1+|u|).
+\]
+After modulation, the integral of the constant part of
+the symbol is its value times $\norm{f_j^0}_2^2=1$,
+by Plancherel. The remaining integral is uniformly
+bounded by the displayed envelope and log inequality.
+Since $L_j=e^{(s-2b)a_j}$, both the reference energy
+and the quadrature error are $o(e^{sa_j})$. Therefore
+\[
+ -e^{-sa_j}q_{a_j}(f_j,f_j)
+          \longrightarrow\frac{\epsilon\eta J}{4}e^{-4br}>0.
+\]
+This proves a matching lower bound at the selected
+windows. Since $a_{j+1}-a_j=A$ is fixed and $N_\G$ is
+nondecreasing, every $a\in[a_j,a_j+A)$ satisfies
+$N_\G(a)\geq c e^{sa_j}\geq ce^{-sA}e^{sa}$ for large $j$.
+In particular
+\[
+ \lim_{a\to\infty}\frac{\log(1+N_\G(a))}{a}=s .
+\]
+The fixed spacing is essential for passing from a
+subsequence to the all-window bound.
+
+\section{Strip projection and signed discrepancy}
+The kernels in Theorem~\ref{th:main} are strictly positive:
+for $X=\pi x/(2c)$ and $Y=\pi v/(2c)$,
+\[
+ \operatorname{Re}\operatorname{sech}(X+iY)
+ =\frac{\cosh X\cos Y}{\cosh^2X-\sin^2Y}>0 .
+\]
+The transform of $Q_{c,0}$ is $\operatorname{sech}(c\xi)$,
+by the contour integral for $\operatorname{sech}$:
+a translation by $i\pi$ crosses its pole at $i\pi/2$
+and uses $\cosh(z+i\pi)=-\cosh z$. Scaling and translation
+by $\pm iv$ (crossing no pole since $|v|\leq b<c$)
+give
+\[
+ \F Q_{c,v}(\xi)=\frac{\cosh(v\xi)}{\cosh(c\xi)}.
+\]
+In particular the kernels have mass one and decay
+exponentially together with their derivatives.
+
+Let $P_c(t)=\sum_{\G}Q_{c,v}(t-u)$.
+Applying the same cumulative discrepancy integration by
+parts to $Q_{c,d}(t-u)$ gives an $O_{c,b}(1)$ difference
+between $P_c$ and its continuous analogue
+$Q_{c,0}*r_0+Q_{c,b}*r_b$, uniformly in $t$.
+The nonoscillatory components cancel because
+$Q_{c,0}*p_b=Q_{c,b}*p$. The remaining contributions
+are $\epsilon\eta L_j(Q_{c,b}*R_{j,\sigma})(t)$.
+In centered coordinates their Fourier transform is
+\[
+ \frac{\cosh(b\xi)}{\cosh(c\xi)}
+           \frac{\F p(\xi+k_j)+\F p(\xi-k_j)}{2}.
+\]
+On the two compact bands, every fixed derivative of the
+quotient is $O_{c,b,m}(e^{-(c-b)k_j})$.
+Repeated Fourier integration by parts therefore gives
+\[
+ |(Q_{c,b}*R_{j,\sigma})(t)|
+ \leq C_{c,b,m}e^{-(c-b)k_j}
+                  (1+|t-\sigma T_j|)^{-m}.
+\]
+The estimate also justifies passage from finite sums,
+along with the logarithmic envelope bound.
+Now $L_je^{-(c-b)k_j}=e^{4r(c-b)}e^{(s-2c)a_j}$.
+Set $\gamma_c=\max(0,(s-2c)/(s-2b))$.
+Lemma~\ref{lem:dom} gives
+\[
+ |P_c-Q_{c,0}*\beta|
+          \leq C_{c,b,s}[\log(2+|t|)]^{\gamma_c}.
+\]
+For $b<c<1/2$, the condition $s\leq1$ implies
+$\gamma_c\leq\theta_c$; for $c\geq1/2$ both are zero.
+This is the claimed signed projection estimate, with no
+uniformity as $c\downarrow b$. Replacing $\beta$ by a
+reference density differing from it by a bounded
+function preserves the estimate. In particular the usual
+archimedean logarithmic asymptotic can be matched in this
+sense, without an arithmetic log-derivative identity.
+
+\section{Local analytic identities at all carriers}
+The unit-bin counts imply, for $|T|\geq1$,
+\[
+ \mu_T([m,m+1]\times[-b,b])
+         \leq C(1+\log(2+|m|)).
+\]
+Thus the positive measures are vaguely precompact by
+local boundedness, and every limit is translation bounded
+in the horizontal direction, because the log ratios tend
+to one on each fixed bin (use a larger open bin to pass
+the bound to the limit). The displayed initial estimate
+also gives uniformly summable tails for rapidly decreasing
+strip tests. For compact smooth $f,g$, the paired sampling
+of $f_T=e^{-iTx}f$, $g_T=e^{-iTx}g$ is
+\[
+ \frac{q_a(f_T,g_T)}{\log(2+|T|)}
+    =\int\F f(u+iv)\overline{\F g(u-iv)}\,d\mu_T .
+\]
+On a fixed window, the bounded ordinary perturbation
+vanishes after normalization, and the log shift inequality
+and Plancherel give limit $\langle f,g\rangle_2$.
+Rapid strip decay passes the sampling integral to every
+vague limit. Taking $f=h$, and $g$ a real even smooth
+approximate identity of integral one, gives
+$\int\F h(u+iv)\,d\mu=h(0)$:
+the convolution converges in every smooth norm on a
+common compact support, hence with uniform rapid strip
+decay.
+
+For the limit measure put $p_c(t)=\int Q_{c,v}(t-u)\,d\mu$.
+Translation boundedness and exponential decay imply that
+$p_c$ is bounded and continuous. For compact smooth $h$,
+positivity and rapid decay justify
+\begin{align*}
+ \int\F h(t)p_c(t)\,dt
+ &=\int\F[h(\cdot)/\cosh(c\,\cdot)](u+iv)\,d\mu\\
+ &=h(0).
+\end{align*}
+Here the first identity follows from the kernel multiplier
+and the vertical conjugation symmetry; the bracketed
+test is compact smooth. Since the Fourier transform is
+injective on tempered distributions, $p_c(t)=1/(2\pi)$
+everywhere. The statement applies at every diverging
+carrier, not just the selected sequence $T_j$.
+
+\section{Entire product and limits of the obstruction}
+Take representatives $\gamma$ of reflection pairs with
+$\operatorname{Re}\gamma>0$. The count bounds imply
+$\sum|\gamma|^{-2}<\infty$, and hence
+\[
+ E(z)=\prod_{\operatorname{Re}\gamma>0}
+                         (1-z^2/\gamma^2)
+\]
+converges normally on compact sets. The product has
+exactly the prescribed simple zeros and $E(0)=1$.
+It is even and real-entire by conjugation symmetry.
+If $n(t)$ counts representative moduli up to $t$, then
+$n(t)=O(t\log(2+t))$ for large $t$ and is zero near zero.
+Integration by parts gives, for $R\geq2$,
+\begin{align*}
+ \log\max_{|z|\leq R}|E(z)|
+ &\leq\int_0^\infty\log(1+R^2/t^2)\,dn(t)\\
+ &=\int_0^\infty\frac{2R^2 n(t)}{t(t^2+R^2)}\,dt\\
+ &=O(R\log R).
+\end{align*}
+Split the last integral at $R$ to see the bound.
+Also $n(R)\geq cR\log R$ for large $R$, by the main
+count and bounded deviations. Jensen's formula at radius
+$2R$ bounds $n(R)\log 2$ by the log maximum there,
+so the order cannot be less than one. This completes the
+proof of Theorem~\ref{th:main}.
+The function $E((w-1/2)/i)$ is real-entire and invariant
+under $w\mapsto1-w$, but no gamma-factor/Dirichlet-series
+identity or Euler product has been supplied.
+
+The construction only rules out a specified abstract
+inference: ordinary log-form realizability, zero counts,
+symmetries, entire order and these projection constraints
+do not force negative depth with exponential rate at most
+$2b$. The actual arithmetic prime-power distribution and
+zeta explicit formula impose additional conditions not
+established for this system. For context, Suzuki's
+localized Weil-form framework \cite{Suzuki} and the
+numerical investigation in \cite{Numerical} concern the
+actual arithmetic operator or particular numerical
+models. Neither is identified with our synthetic form.
+The present draft reconstructs Campaign 35 and its local
+projection prerequisites in Campaign 34. A limited
+literature search is not a priority determination.
+No RH implication, independent review, formal verification
+or external submission is claimed.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, \emph{Weil's quadratic form via the
+screw function}, arXiv:2606.09096 (2026).
+\bibitem{Numerical} \emph{A Numerical Realization of Suzuki's
+Weil-Quadratic-Form Operator}, arXiv:2607.24830 (2026).
+\end{thebibliography}
+\end{document}
