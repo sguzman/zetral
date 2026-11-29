@@ -4353,6 +4353,23 @@ the aggregate singular values. Details:
 two-prime pole pair and estimate their combined singular value; then extend
 from a pair to finite resonant clusters.
 
+### PWPB-03.91 / B3-193 paired-pole operator cancellation (2026-11-29)
+
+For the two-finite-prime symbol `rho_infinity rho_p rho_q`, the residues at
+a close p/q pole pair have leading terms equal and opposite. The normalized
+Cayley Hardy rank-one atoms vary Lipschitz-continuously in pole height.
+Combining the coefficients before taking norms gives an operator-norm bound
+`O_(p,q)(T^(-1/2) log T)` for that paired two-atom contribution, even though
+the individual scalar residues can be `Omega(T^(1/2))` along Dirichlet
+approximants. This is an exact local cancellation result, not a bound on the
+sum of all pole atoms: pairwise bounds are not summable and atoms from
+different pairs are not orthogonal. Details:
+`research/operators/B3-193-near-resonant-pair-cancellation.md`.
+
+**Next:** Establish a summation/grouping scheme for all two-prime pole pairs;
+then handle clusters involving three or more prime lattices before inferring
+any aggregate singular-value asymptotic.
+
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 
 An exact compact positive operator on `ell^2` has singular values exactly

@@ -3920,6 +3920,30 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
 - **Next:** Analyze exact grouped two-prime residue matrices along continued
   fraction approximants; then bound the finite-prime cluster tail.
 
+### PWPB-03.91 / B3-193 — Two-pole operator cancellation
+
+- **Question:** What is the norm of the grouped rank-one Hankel contribution
+  from a close p/q pole pair in the actual two-prime symbol?
+- **Prerequisites:** B3-191/192; Connes--Consani Cauchy residue expansion;
+  gamma logarithmic derivative; normalized Hardy kernel estimates.
+- **Expected information gain:** Quantify the cancellation that offsets
+  growing scalar residues at near-resonance.
+- **Design:** Expand both local factors at their nearby simple poles, combine
+  the full-symbol residues first, then combine normalized rank-one atoms
+  using the Cayley kernel's Lipschitz dependence on height.
+- **Acceptance:** Explicit residue identity, derivative bounds, normalized
+  atom regularity, and an operator-norm estimate; clearly limit it to a
+  single pair rather than the full pole sum.
+- **Disposition:** For `rho_infinity rho_p rho_q`, the leading residues are
+  opposite; their sum is `O(T^(-1/2)log T)`. The normalized atoms are
+  Lipschitz in height, and the individual residues are `O(T^(-1/2)/|d|)`,
+  so the paired operator contribution is `O_(p,q)(T^(-1/2)log T)`. This
+  applies even when each scalar residue grows like `sqrt(T)`. It does not
+  bound the unsummed full Hankel operator. Artifact:
+  `research/operators/B3-193-near-resonant-pair-cancellation.md`.
+- **Next:** Prove summability/grouping for all pairs and analyze larger
+  resonant clusters.
+
 ### PWPB-03.87 / B3-189 — Singular-value decay versus form regularity
 
 - **Question:** Can even sharp `s_n(K) ~ n^(-1/2)` force eigenvectors of

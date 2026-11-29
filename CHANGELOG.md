@@ -51,6 +51,15 @@ it requires phase-sensitive resonant-cluster estimates. No aggregate
 singular-value conclusion is claimed. Details:
 `research/operators/B3-192-resonant-prime-pole-kernels.md`.
 
+## 2026-11-29 — PWPB-03.91 paired-pole operator cancellation
+
+For the two-prime symbol, close p/q pole residues have opposite leading
+terms. After combining each pair's residues and normalized Hardy rank-one
+atoms, its operator norm is `O(T^(-1/2) log T)`, even where the separate
+scalar residues grow like `T^(1/2)`. This is a single-pair estimate only;
+the pair bounds are not summable and do not bound the full Hankel operator.
+Details: `research/operators/B3-193-near-resonant-pair-cancellation.md`.
+
 ## 2026-11-29 — PWPB-03.87 singular-value/form regularity obstruction
 
 An exact compact positive model has singular values `n^(-1/2)` and a

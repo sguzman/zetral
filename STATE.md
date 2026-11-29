@@ -3666,3 +3666,23 @@ bound follows yet. Details:
 
 **Next:** Compute the combined two-prime rank-one block at a near-resonant
 pair, including exact phases, before claiming reinforcement or cancellation.
+
+### 2026-11-29 continuation — B3-193 paired-pole operator cancellation
+
+For the two-prime symbol `rho_infinity rho_p rho_q`, write
+`rho_r(z)=a_r/(z-z_r)+h_r(z)` near a close pair of nonzero p/q poles. The
+full residues satisfy the exact identity
+`R_p+R_q=a_pa_q(rho_infinity(z_p)-rho_infinity(z_q))/(z_p-z_q)` plus terms
+with bounded regular parts. Logarithmic differentiation of the gamma ratio
+gives `|rho_infinity'(iT)|=O(T^(-1/2)log T)`, hence
+`|R_p+R_q|=O(T^(-1/2)log T)` while each can be `O(T^(-1/2)/|d|)`. Under
+the Cayley map, normalized Cauchy-kernel rank-one atoms are Lipschitz in pole
+height and the residue phase is smooth. Therefore the paired two-atom
+operator has norm `O_(p,q)(T^(-1/2)log T)`, including Dirichlet pairs where
+individual residues are `Omega(T^(1/2))`. This is a bound for one grouped
+pair only; it is not summable over all pairs and gives no aggregate Hankel
+singular-value result. Details:
+`research/operators/B3-193-near-resonant-pair-cancellation.md`.
+
+**Next:** Prove a convergent grouping/summation theorem for the two-prime
+residue expansion, then extend to multi-prime resonant clusters.
