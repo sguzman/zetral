@@ -1,6 +1,6 @@
 # B3-168 — Effective tail for the dyadic sampling projections
 
-Date: 2026-11-29. Status: active, partial result. The high-ordinate part of
+Date: 2026-11-29. Status: partial result; the Lagrange route is parked. The high-ordinate part of
 the weighted projection error has an explicit asymptotic bound from the
 classical zero-counting law. The low-ordinate projection error, and hence a
 rate for the actual dyadic spaces, remain open.
@@ -232,8 +232,9 @@ the actual distinct ordinates produce a large projection error. Source:
 ## Disposition
 
 The high-frequency tail is reduced to O(log(T)/T), with an explicit leading
-asymptotic from zero counting. The actual projection-rate problem remains
-open and is still the active question. This standard partial-summation
+asymptotic from zero counting. This polynomial interpolation route is parked
+with a conditional bound; the actual projection-rate problem remains open
+and continues in B3-169 via a smooth-window frame. This standard partial-summation
 consequence is not a novelty claim, does not produce a multiplicity
 certificate, and does not improve the conditional operator's spectral
 correspondence. The Lagrange construction is a rigorous conditional

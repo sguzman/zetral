@@ -3058,8 +3058,9 @@ about that structure until its interval artifact is read.
   a concrete inverse-Gram or interpolation bound; dimension surplus alone
   gives no conditioning estimate. Details:
   `research/operators/B3-168-dyadic-projection-tail.md`.
-- **Status:** Active. High-frequency contribution bounded; the actual
-  low-frequency projection error and full trace rate remain open.
+- **Status:** Parked after a conditional interpolation estimate. The
+  high-frequency contribution is bounded, while a zero-independent rate for
+  the low-frequency part remains open; B3-169 pursues a different frame route.
   A low-band Lagrange construction now interpolates every coordinate exactly
   when the number K of band ordinates is at most M-1. Its residual is only
   the high-frequency sample tail, bounded by
@@ -3074,3 +3075,95 @@ about that structure until its interval artifact is read.
   multiplicity, not a lower separation bound for distinct phases, so it does
   not improve this coefficient estimate.
   Full derivation and scope: `research/operators/B3-168-dyadic-projection-tail.md`.
+
+## PWPB-03.168 / B3-169 — Ingham frame transfer to the dyadic spline spaces (parked)
+
+- **Question:** Can a smooth-window nonharmonic Fourier frame bound give an
+  effective low-band projection estimate for the actual mean-zero spline
+  spaces, avoiding the Lagrange coefficient products in B3-168?
+- **Hypotheses:** RH and B3-148 sampling model. Conditional theorem currently
+  assumes the distinct signed ordinates up to `T`, augmented by frequency
+  zero, have minimum gap `delta_T>pi/N`; a smooth window supported in `(-N,N)`
+  is positive on an interval longer than `2pi/delta_T`.
+- **Expected information gain:** Either an explicit cutoff rate under
+  verifiable gap/conditioning input, or a sharp diagnosis that known
+  zero-spacing results cannot meet the Ingham threshold and a pivot to
+  cluster/divided-difference frames is necessary.
+- **Design:** Use Ingham lower/upper bounds on the finite frequency set to
+  invert its smooth weighted Gram matrix and construct compactly supported
+  exact low-band interpolants, including a zero-frequency constraint for
+  mean zero. Transfer these functions to the dyadic hat space with B3-148's
+  H1 sampling continuity and interpolation estimate. Bound the omitted
+  high-frequency samples by two integrations by parts and the reciprocal
+  fourth-power zero tail. Track all constants and compare the needed gap
+  threshold with current distinct-zero information. Attempt clustered-node
+  counterexamples and do not infer a zeta obstruction from them.
+- **Dependencies:** B3-148, B3-168, Ingham's theorem (Ingham 1936),
+  multiplicity-counted zero-tail estimates, and a rigorous lower-gap input
+  for actual distinct ordinates if a numerical rate is claimed.
+- **Acceptance:** Either a fully derived explicit `N,T` bound with constants
+  and a justified gap hypothesis, or a rigorous obstruction to the frame
+  route at the available zeta spacing. A conditional derivation alone is a
+  checkpoint, not closure. No RH proof or novelty claim.
+- **Preliminary result:** Smooth-window matrix inversion gives exact weighted
+  low-band interpolation when `2N>2pi/delta_T`. Jaffard--Micu's explicit
+  Ingham constants give
+  `A_I=2 alpha(4pi+alpha)L/(pi(2pi+alpha)^2)`, `alpha=L delta_T-2pi`, and
+  `B_N=20N/min(pi,2N delta_T)` on the full interval. The aggregate conditional
+  estimate is
+  `E_N<=R_2(T)+4N sigma C_2^2 R_4(T)+4N sigma^2 d_N^2`, with `C_2` controlled
+  by the Ingham Gram bounds and window derivatives and
+  `d_N=(h/pi+sqrt(Nh)/6)C_2`. A full derivation and all dependencies are in
+  `research/operators/B3-169-ingham-window-spline-rate.md`. The minimum-gap
+  condition is not established for zeta, so no zero-independent effective
+  rate follows even though the frame constants are now explicit conditional
+  on a gap bound and chosen window.
+- **Scale audit:** Under `delta_T=d/N` with fixed `d>pi` and a window scaled
+  from a fixed smooth profile, `A~N`, `B~N`, and `C_2=O(T^2/sqrt(N))`.
+  Since `R_4(T)=O(log(T)/T^3)`, the uniform high-sample term is
+  `O(T log T)`, so it does not give a vanishing rate. Higher integration by
+  parts has the same loss. The spline-transfer term alone is
+  `O(N h T^4)` and decays for `T=2^(alpha N)`, `alpha<1/4`, but this does not
+  repair the high-sample estimate. Full negative finding:
+  `research/operators/B3-169-ingham-window-spline-rate.md`.
+- **Verification:** Independent algebra check of the weighted Gram,
+  zero-frequency constraint, spline correction and tail split; no Lean
+  formalization, numerical experiment, or independent human review yet.
+
+## PWPB-03.169 / B3-170 — Localized inverse-Gram control of the weighted tail (active)
+
+- **Question:** Can inverse localization of the normalized smooth-window
+  Gram turn target-dependent high-sample leakage into a decaying aggregate
+  bound for the actual dyadic spline projection error?
+- **Hypotheses:** RH and B3-148 sampling model. Conditional separation
+  `delta_T>=d/N` for distinct ordinates with `|gamma|<=T`, where `d>pi`;
+  smooth window `w_N(x)=phi(x/N)` with a plateau long enough for Ingham on
+  the scaled frequencies. Multiplicity weights remain in the sample map.
+- **Prerequisites:** B3-148/169; explicit Ingham constants; Jaffard's
+  inverse localization theorem; Riemann--von Mangoldt local-count bounds.
+- **Expected information gain:** Either a conditional rate such as
+  `O(log(T)/T + N h T^4 + polylog(T)/T^2)` for
+  `T=2^(alpha N)`, `alpha<1/4`, or a concrete obstruction showing inverse
+  localization is not uniform enough. No zero-independent spacing theorem
+  is presumed.
+- **Design:** Factor `G=N D^(1/2) H D^(1/2)` with
+  `H_(r,s)=hat(phi)(N(lambda_r-lambda_s))`. Establish uniform spectral bounds
+  and off-diagonal decay, then prove finite-section inverse decay with
+  constants independent of band cardinality. Combine the inverse column
+  with the cross-band kernel, weighted by multiplicities. Derive the
+  short-interval zero-count bound from a pinned Riemann--von Mangoldt
+  remainder. Sum target errors by distance from the cutoff, giving special
+  scrutiny to near-boundary clusters and tiny phase gaps. Falsify with
+  clustered-node models and require all constants to be uniform in N.
+- **Acceptance:** A fully proved aggregate `E_N` bound with explicit
+  dependencies on the gap constant, window, local-count constant and cutoff,
+  or a rigorous failure of uniform inverse localization under these
+  hypotheses. A formal reduction to Jaffard's theorem alone is not enough.
+- **Preliminary result:** Exact normalized factorization and target leakage
+  identity are recorded in
+  `research/operators/B3-170-localized-inverse-gram-tail.md`. Jaffard's
+  1990 theorem supplies relevant inverse-closed prior art for localized
+  matrices on discrete metric spaces; its uniform finite-section constants
+  and the weighted cross-band convolution have not been derived.
+- **Verification:** Manual factorization check only; no Lean proof,
+  numerical calculation, independent human review, or zeta-specific rate.

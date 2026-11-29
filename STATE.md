@@ -3115,3 +3115,40 @@ it supplies no lower separation for the distinct interpolation nodes and no
 control of their Lagrange products. The source and scope are logged in the
 B3-168 note. The conditional bound therefore remains unquantified from
 zero-independent arithmetic data.
+
+### B3-169 selected — Ingham frame route (2026-11-29)
+
+The Lagrange approach in B3-168 is parked with its conditional
+zero-separation-dependent bound. B3-169 constructs smooth compactly
+supported exact interpolants for every low-band weighted sample using a
+smooth-window Ingham Gram matrix, including frequency zero to enforce
+mean-zero. Transferring these interpolants to the dyadic spline space with
+B3-148's estimate gives the conditional aggregate inequality
+`E_N <= R_2(T)+4N sigma C_2^2 R_4(T)+4N sigma^2 d_N^2`.
+For `T=2^N` its sufficient Ingham condition is minimum distinct-frequency
+gap `delta_T>pi/N`, about `log(2)/2` of the mean spacing. Jaffard--Micu's
+explicit constants make the conditional frame factors computable from a
+gap lower bound and chosen window; no such uniform zeta gap lower bound is
+established here, so the formula is not a zero-independent rate. Full
+derivation, hypotheses, and prior-art citations:
+`research/operators/B3-169-ingham-window-spline-rate.md`.
+
+### B3-169 scale audit and B3-170 selected (2026-11-29)
+
+For a scaled smooth window and conditional gap `delta_T=d/N` with fixed
+`d>pi`, explicit Ingham constants scale `A,B~N`; the interpolant second
+derivative bound is `C_2=O(T^2/sqrt(N))`. The generic derivative estimate
+for out-of-band samples then costs `N C_2^2 R_4(T)=O(T log T)`, which grows.
+Higher derivative versions retain this loss. The separate spline transfer
+`O(N h T^4)` decays for `T=2^(alpha N)`, `alpha<1/4`, but the high-sample
+term prevents this bound from proving a vanishing rate. B3-169 is parked at
+this valid but quantitatively insufficient conditional estimate.
+
+B3-170 now investigates localization of the inverse normalized Gram
+`H_(r,s)=hat(phi)(N(lambda_r-lambda_s))`. The exact factorization
+`G=N D^(1/2) H D^(1/2)` and exact high-sample identity are in
+`research/operators/B3-170-localized-inverse-gram-tail.md`. Jaffard's
+inverse-decay theorem is relevant general prior art. The target is a
+distance-dependent leakage estimate that can be summed with the outer
+`gamma^(-2)` weights; no such estimate or zeta-specific separation result
+has been established yet.

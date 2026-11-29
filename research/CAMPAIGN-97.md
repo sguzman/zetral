@@ -3840,7 +3840,56 @@ all low ordinates. Hence the estimate is mathematically valid but not
 zero-independent and may be very large. A two-node coalescence example
 shows that dimension and band width alone cannot bound these Lagrange
 coefficients; it is not a claim about actual zeta zero spacing and not a
-lower bound on the actual projection tail. B3-168 remains active pending a
-useful zero-independent leverage/Gram bound or a concrete zeta-specific
-obstruction. Full derivation and limitations are recorded in
+lower bound on the actual projection tail. The Lagrange route is parked;
+the overall low-frequency rate question continues in B3-169. Full derivation
+and limitations are recorded in
 `research/operators/B3-168-dyadic-projection-tail.md`.
+
+### B3-169 activation — smooth-window Ingham transfer (2026-11-29)
+
+B3-168 is parked at a conditional Lagrange estimate: its constants contain
+the complete low-band phase-separation products, and the inspected
+small-gap result supplies no lower separation. The next distinct method
+uses a smooth nonnegative window `w` supported in `(-N,N)` and positive on
+an interval longer than `2pi/delta_T`. Ingham lower/upper frame bounds make
+the finite weighted Gram `G_(r,s)=sqrt(m_r m_s) int w exp(i(lambda_r-lambda_s)x)`
+invertible, including frequency zero. Solving `G c=e_l` constructs a smooth
+compactly supported function whose weighted samples equal the target unit
+coordinate throughout the low band and vanish at frequency zero. B3-148's
+mean-zero spline correction then transfers it to `V_N`; integration by
+parts controls its high samples. The derived conditional bound is
+
+`E_N <= R_2(T) + 4N sigma C_2^2 R_4(T) + 4N sigma^2 d_N^2`,
+
+where `C_2=(sqrt(B)/A)(||w''||_infinity+2T||w'||_infinity+T^2||w||_infinity)`
+and `d_N=(h/pi+sqrt(Nh)/6)C_2`. Here `A` is the smooth-window Ingham lower
+bound, `B` the upper bound, `sigma=sum m_gamma/gamma^2`, and `R_j(T)` the
+multiplicity-counted reciprocal-power tails. The required gap is
+`delta_T>pi/N` for `T=2^N`; the ratio of this threshold to mean spacing is
+`log(2)/2`. Explicit constants are from Jaffard--Micu (2001), Theorems 1–2;
+the note records the formulas. No numerical rate is evaluated because no
+lower-gap theorem is supplied. Lamzouri's recent unconditional
+positive-proportion small-gap theorem has threshold `0.7892` times mean
+spacing, counted with multiplicity; that upper-gap result neither proves nor
+contradicts the distinct-ordinate lower-gap condition. Details:
+`research/operators/B3-169-ingham-window-spline-rate.md`. B3-169 is parked
+after an asymptotic scale audit: with `delta_T=d/N`, `C_2=O(T^2/sqrt(N))`
+and `R_4(T)=O(log(T)/T^3)`, its uniform out-of-band term is only bounded by
+`O(T log T)`. Higher derivative estimates retain the same loss. This does
+not show the actual leakage grows; it shows the estimate is too crude.
+
+### B3-170 selected — localized inverse-Gram tail (2026-11-29)
+
+The next route normalizes the windowed Gram as
+`G=N D^(1/2) H D^(1/2)`, where
+`H_(r,s)=hat(phi)(N(lambda_r-lambda_s))`. Under a fixed scaled separation,
+Ingham gives uniform spectral bounds and smoothness gives rapid
+off-diagonal decay. Jaffard's inverse-closed theorem is relevant prior art
+for decay of `H^(-1)`. The exact high-sample identity is
+`S_(>T)f_l=m_l^(-1/2)D_(>T)^(1/2)H_(>T,<=T)H_(<=T)^(-1)e_l`.
+The research question is whether target-distance decay plus a local
+multiplicity-count bound yields a small weighted aggregate, especially for
+targets near the cutoff where the outer `gamma^(-2)` weight is small. This is
+not yet proved, and the conditional separation is not known for zeta.
+Details, hypotheses and falsification plan:
+`research/operators/B3-170-localized-inverse-gram-tail.md`.
