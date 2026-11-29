@@ -252,8 +252,8 @@ for I, i in enumerate(idx):
 # Its decimal coefficients are then treated as fixed rationals, and every
 # reported quadratic form and Rayleigh quotient is recomputed with Arb.
 mp.mp.dps = 70
-Gm = mp.matrix([[mp.mpf(G[i, j].mid().str(60)) for j in range(d)] for i in range(d)])
-Bm = mp.matrix([[mp.mpf(B[i, j].mid().str(60)) for j in range(d)] for i in range(d)])
+Gm = mp.matrix([[mp.mpf(G[i, j].mid().str(60, radius=False)) for j in range(d)] for i in range(d)])
+Bm = mp.matrix([[mp.mpf(B[i, j].mid().str(60, radius=False)) for j in range(d)] for i in range(d)])
 Hm = mp.matrix([[mp.j * Bm[i, j] for j in range(d)] for i in range(d)])
 Cm = Gm**-1 * Hm
 evals, evecs = mp.eig(Cm)
@@ -287,7 +287,6 @@ print("Q_W(u)", Q_u.str(40, radius=True))
 print("Q_W(u)_direct", Q_u_direct.str(40, radius=True))
 print("rayleigh_lambda", lam.str(40, radius=True))
 print("Q_W(primitive)", Q_q.str(40, radius=True))
-print("primitive_gram_diagonals", Q_q0.str(20, radius=True), Q_q1.str(20, radius=True))
 print("residual_squared", rho2.str(40, radius=True))
 print("residual_upper", rho_upper.str(40, radius=True))
 print("elapsed_seconds", round(time.time() - t0, 2))
