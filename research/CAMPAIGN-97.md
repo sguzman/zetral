@@ -4520,6 +4520,28 @@ local square integrability, and audit cross-index and e/f blocks before
 resuming weighted-density or conditioning claims. Exact corrected formula:
 `research/operators/B3-182-transported-conditioning-gram.md`.
 
+### 2026-11-29 B3-202 windowed ACG Gram
+
+For any two unit L2 multiplicative pair modes, Cauchy--Schwarz gives their
+convolution generator global `L^infinity` norm at most one. Therefore its
+restriction to `[lambda^-1,lambda]` is L2 with squared norm at most
+`2 log(lambda)`. By ACG (67), these restrictions are exactly the Riesz
+representatives of the conditioning functionals. For any finite family
+using `K` smoothing indices, the analysis map into all selected e/f
+coefficients has squared norm at most `4 K log(lambda)`: apply Bessel
+separately to each orthonormal e and f family, then
+`||theta(f)||<=||f||_1<=sqrt(2 log(lambda))||f||_2`. This produces the
+actual windowed Gram and a size-independent-in-mode-count upper bound, but
+no positive lower eigenvalue or growing-scale conditioning. Thus the
+misidentified full-line formulas are replaced with exact source-window
+objects; the previous same-index independence transfer remains withdrawn.
+No ACG counterexample or novelty claim. Full derivation:
+`research/operators/B3-202-windowed-acg-gram.md`.
+
+**Next:** Prove a lower bound for the restricted synthesis Gram on the
+actual selected ACG vectors, or falsify scale-uniform conditioning by a
+source sequence. Then resume weighted-form approximation from B3-201.
+
 ### B3-200 strong exhaustion of selected prolate spaces (2026-11-29)
 
 For fixed base scale `sigma`, index `n0`, and positive threshold

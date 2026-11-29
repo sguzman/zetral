@@ -3857,3 +3857,23 @@ start of `research/operators/B3-182-transported-conditioning-gram.md`.
 derive their window-restricted Gram (including cross-index and `e/f` blocks),
 then resume the form-density and conditioning questions using those actual
 Riesz vectors. B3-201 remains an ambient Hardy-space result only.
+
+### 2026-11-29 continuation — B3-202 windowed ACG Gram
+
+ACG equation (67) generators are convolutions of normalized L2 pair modes.
+Cauchy--Schwarz gives global L-infinity norm at most one, so their
+restrictions to the finite Haar window have squared L2 norm at most
+`2 log(lambda)`. These restrictions are exactly the conditioning
+functionals' Riesz representatives. For any finite family using `K`
+smoothing indices, its analysis map into selected e/f coefficients has
+squared norm at most `4 K log(lambda)`, by Bessel and
+`||theta(f)||<=||f||_1`. Artifact:
+`research/operators/B3-202-windowed-acg-gram.md`.
+
+This gives the true windowed Gram and a uniform-in-selected-mode-count upper
+bound, but no lower bound or conditioning as lambda grows. The older
+full-line Gram formula in B3-182 and its same-index source-frame
+independence conclusion remain withdrawn. No ACG counterexample or novelty
+claim. **Next:** Seek a lower bound for the actual restricted synthesis Gram,
+or construct a sequence showing its conditioning degenerates; then revisit
+B3-201's selected-space form approximation.

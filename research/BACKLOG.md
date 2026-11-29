@@ -4259,12 +4259,18 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
 - **Verification:** Independent derivation of the functional's Riesz vector,
   measure/scale normalization, and each claimed Fourier transform. No claim
   about an ACG counterexample or RH follows from a representation mismatch.
-- **Disposition:** The elementary Riesz calculation confirms the source
-  Gram must be window-restricted; B3-182's prior full-line identities and
-  same-index independence transfer are withdrawn. Local L2 and the actual
-  block estimates remain unproved. This is a negative audit correction,
-  not evidence against ACG.
-- **Artifact:** `research/operators/B3-182-transported-conditioning-gram.md`.
-- **Next dependency:** Verify the exact source window/normalization and derive
-  its full restricted Gram before continuing B3-201's selected-space form
-  approximation question.
+- **Disposition:** ACG's generators are convolutions of normalized L2 modes,
+  so Cauchy--Schwarz gives global `L^infinity` norm at most one and hence
+  local square integrability. Riesz representatives are precisely their
+  window restrictions; the exact finite Gram is the window integral. For
+  `K` smoothing indices the actual finite analysis map has squared norm at
+  most `4 K log(lambda)` by integrated-unitary norm, Bessel, and the window
+  measure. This is an upper bound only. The earlier unwindowed identities
+  and source-frame independence transfer remain withdrawn; no counterexample
+  to ACG or novelty claim.
+- **Artifact:** `research/operators/B3-202-windowed-acg-gram.md`, with the
+  correction retained in `research/operators/B3-182-transported-conditioning-gram.md`.
+- **Next dependency:** Seek a positive lower bound for the window-restricted
+  synthesis Gram on the actual selected vectors, or construct a sequence
+  falsifying scale-uniform conditioning. Only after that resume selected-space
+  weighted form approximation from B3-201.

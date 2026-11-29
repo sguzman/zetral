@@ -2046,3 +2046,12 @@ angle criterion remains abstract; its ACG transfer and same-index frame
 independence claims are withdrawn. This corrects a derivation, not ACG's
 result. Next derive and audit the actual windowed Gram. See
 `research/operators/B3-182-transported-conditioning-gram.md`.
+
+2026-11-29 B3-202 corrects and completes the source-window Gram calculation.
+Convolution of normalized L2 pair modes is globally bounded by one, so the
+ACG generators are L2 on its finite test window and their restrictions are
+the exact Riesz vectors. Bessel plus the integrated-unitary norm gives an
+upper Gram bound `4 K log(lambda)` for `K` smoothing indices, independent of
+the number of selected modes. No lower conditioning estimate follows. This
+is a source-specific elementary bound, not an ACG counterexample or novelty
+claim. Details: `research/operators/B3-202-windowed-acg-gram.md`.
