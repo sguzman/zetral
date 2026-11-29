@@ -3954,14 +3954,50 @@ audit. The finite sequence gives no asymptotic rate because the limit can be
 the nonzero multiplicity-excess term. Full artifact:
 `research/workbench/WB-0009/v1/reproductions/run-46294942376/`.
 
-### B3-174 selected — audit of the canonical-system spectral measure
+### B3-174 result — source audit of the canonical-system Weyl measure
 
-Independently audit Suzuki, arXiv:2611.33001v1, for the exact chain from the
-prime/archimedean local Weil forms to the common half-line canonical system,
-its Weyl function `Q_xi(z)=i xi'(1/2-iz)/xi(1/2-iz)`, and its Nevanlinna
-measure under RH. Re-derive the logarithmic-derivative residues and check
-whether they prove spectral weights `m_gamma`, geometric eigenspace
-multiplicities, or only the former. Verify source theorem hypotheses,
-boundary convention and absence of continuous spectral mass; distinguish
-source theorem claims from Zetral's independent audit. The exact question,
-primary passages and acceptance requirements are in `research/BACKLOG.md`.
+The source audit and independent residue derivation are recorded in
+`research/operators/B3-174-suzuki-weyl-measure-audit.md`. Under RH, Suzuki's
+prime-defined Hamiltonian has full-half-line Weyl function `Q_xi`; paired
+Hadamard differentiation and Herglotz uniqueness give the pure-atomic
+measure `sum_gamma m_gamma delta_gamma`, with residue `-m_gamma` at each
+signed ordinate. The source's Proposition 2.3 proves fixed-index local
+weights tend to `m_gamma` using Hilbert--Schmidt convergence to a
+zero-indexed global operator. These weights are not geometric
+multiplicities: the scalar separated eigenspaces are one-dimensional.
+Proposition 7.2's tail quotient remains distinct from the full-end quotient
+and boundary line in B3-12. Suzuki's analytic proofs and the standard
+canonical-system spectral theorem are still imported. This audit overlaps
+the earlier statement-level B3-159/B3-13 work and claims no novelty.
+
+### B3-175 result — audit of the arithmetic Hamiltonian recovery proof
+
+The independent Stieltjes and density calculation is in
+`research/operators/B3-175-hamiltonian-recovery-proof-audit.md`. With the
+source's Proposition 6.1 Lipschitz input, `d ell=(beta'/alpha) da` and
+`dm=(alpha'/beta) da`; the trace relation forces the two densities to be
+reciprocals. The Hamiltonian is `diag(gamma^-1,gamma)` with `gamma>0` a.e.,
+both entries integrable through zero and locally essentially bounded away
+from zero. The Stieltjes identities and no-atom endpoint exclude a singular
+part. The transfer equation, uniqueness and kernel formula match Theorem
+6.2/1.2. No mismatch found. The RKHS/canonical-system and kernel-Lipschitz
+proofs remain imported; local strict positivity is still a prerequisite.
+
+### B3-176 result — close-pair lower bound for the actual projection tail
+
+For two simple positive ordinates with gap `delta`, direct projection duality
+gives `||P_N w||^2<=delta^2 N^3/(3 lambda_N)` for
+`w=(e_gamma1-e_gamma2)/sqrt(2)`. The coordinate residual inequality then
+proves `E_N >= max(gamma_1,gamma_2)^(-2) *
+[1-delta^2 N^3/(3 lambda_N)]_+`. This tests the true spline sample image,
+not a selected inverse interpolant. The bound is useful only when
+`delta^2 N^3<3 lambda_N`; arithmetic coercivity is finite-dimensional, but
+no effective universal gap or actual close-pair instance is supplied. This
+is conditional and not an RH result or novelty claim. Full derivation,
+normalization checks and limitations:
+`research/operators/B3-176-close-pair-projection-obstruction.md`.
+
+Next B3-177 will estimate whether finite arithmetic coercivity bounds and
+certified finite-window gaps can make this inequality nontrivial at any
+tractable scale. Use Actions for interval arithmetic if needed; if the scale
+is unfavorable, pivot to a different operator construction question.

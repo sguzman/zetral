@@ -3217,9 +3217,63 @@ because `D_(N,1)` may converge to multiplicity excess. Full environment,
 hash and outputs:
 `research/workbench/WB-0009/v1/reproductions/run-46294942376/`.
 
-Next B3-174 independently audits the primary-source link between Suzuki's
-prime-defined canonical system, its Weyl function `i xi'/xi`, and the
-multiplicity-weighted atomic spectral measure. In particular, verify exactly
-what is proved about pole residues, spectral weights, geometric eigenspace
-multiplicity, and imported hypotheses; no operator claim should conflate
-these.
+### B3-174 result — Suzuki Weyl measure and multiplicities (2026-11-29)
+
+The audited Suzuki 2026 source defines the local Weil forms and recovers a
+common canonical Hamiltonian from their reproducing kernels under local
+strict positivity. Under RH, its full-half-line Weyl function is
+`Q_xi(z)=i xi'(1/2-iz)/xi(1/2-iz)`. Independently differentiating the paired
+Hadamard product gives
+`Q_xi(z)=2z sum_(gamma>0) m_gamma/(gamma^2-z^2)`, with residue `-m_gamma`
+at each signed ordinate. The unique Herglotz representation is therefore
+purely atomic, `mu_xi=sum_gamma m_gamma delta_gamma`; no continuous part or
+linear term remains. Suzuki separately proves fixed-index local spectral
+weights converge to `m_gamma` (Proposition 2.3), importing Hilbert--Schmidt
+convergence to a zero-indexed global comparison operator. These weights
+remain distinct from eigenspace dimensions: the scalar half-line separated
+problem has one-dimensional eigenspaces. Proposition 7.2's tail Weyl
+quotient is distinct from the full-end quotient in Proposition 8.1 and the
+boundary line `y_1(0)=0` derived in B3-12. The source spectral theorem,
+Suzuki's analytic proofs, and composition with the external Lean RH theorem
+remain imported. This is a source audit and residue derivation, not a new
+operator construction or novelty claim. Details:
+`research/operators/B3-174-suzuki-weyl-measure-audit.md`.
+
+### B3-175 result — arithmetic Hamiltonian recovery proof audit (2026-11-29)
+
+For a finite range `[0,R]` with `lambda_R>0`, the Stieltjes identities in
+Suzuki's Lemma 5.6 and local Lipschitz kernel estimates in Proposition 6.1
+give `d ell=ell' da`, `dm=m' da`. The no-atom endpoint limits at `a=0`
+exclude a residual singular part there. Substitution into the trace-length
+relation yields `ell' m'=1` a.e.; hence the recovered Hamiltonian is
+`diag(gamma^-1,gamma)`, where `gamma=m'=alpha'/beta>0` a.e., with both
+entries locally integrable up to zero and essentially bounded away from
+zero. The transfer equation, uniqueness, determinant and kernel derivative
+formula follow by change of variables and direct algebra. No mismatch was
+found. The existence of the RKHS/canonical system and the long local
+Lipschitz estimate remain source inputs, and local strict positivity remains
+the construction prerequisite. Full proof-dependency audit:
+`research/operators/B3-175-hamiltonian-recovery-proof-audit.md`.
+
+### B3-176 result — close-pair lower bound for the actual projection tail (2026-11-29)
+
+For any two simple positive ordinates with gap `delta`, B3-148's sample map
+and finite spline coercivity `lambda_N>0` imply
+`E_N >= max(gamma_1,gamma_2)^(-2) * [1-delta^2 N^3/(3 lambda_N)]_+`.
+The proof tests the unit antisymmetric coordinate against the entire sampled
+spline image, then converts its projection residual into the two weighted
+coordinate residuals. The `1/3` constant follows from
+`integral_{-N}^N x^2 dx=2N^3/3` and the vector's `1/sqrt(2)` normalization.
+The inequality is nontrivial only if `delta^2 N^3<3 lambda_N`; a finite
+arithmetic certificate for `lambda_N` and a certified finite-window gap
+could make individual instances effective, but no universal spacing input
+or actual close-pair instance is established. This is a direct conditional
+projection obstruction, not a novelty claim or an RH result. Full audit and
+checks: `research/operators/B3-176-close-pair-projection-obstruction.md`.
+
+Next investigate whether arithmetic lower bounds for `lambda_N` and certified
+finite-window minimum gaps can produce any nontrivial instance at tractable
+scales. Use free standard GitHub Actions for interval computations if needed;
+first estimate the inequality's attainable regime. If coercivity defeats
+the bound, pivot to a qualitatively different operator question rather than
+extend numerical work by default.

@@ -3273,7 +3273,7 @@ about that structure until its interval artifact is read.
   certificate question; the result does not prove decay because the defect
   may converge to multiplicity excess. No RH proof or simplicity claim.
 
-## PWPB-03.173 / B3-174 — Canonical-system Weyl measure and multiplicities (active)
+## PWPB-03.173 / B3-174 — Canonical-system Weyl measure and multiplicities (complete)
 
 - **Question:** Does Suzuki's prime-defined half-line canonical system prove
   that the Weyl spectral measure has atoms of mass equal to analytic zero
@@ -3302,9 +3302,143 @@ about that structure until its interval artifact is read.
 - **Dependencies:** `research/operators/B3-13-prime-defined-canonical-system.md`,
   Suzuki arXiv:2611.33001v1, standard canonical-system spectral theory,
   Hadamard factorization of xi.
-- **Acceptance:** A theorem-by-theorem audit table with exact source section
-  and hypothesis, an independent residue/mass derivation, and an explicit
-  statement of whether the result is source-verified or independently
-  re-proved. Record any gap or correction; no novelty claim.
-- **Verification:** Primary-source audit only; no Lean proof unless a
-  self-contained lemma emerges. No human peer review implied.
+- **Result:** The v1 source chain is mapped through local positivity, the
+  kernel-defined common Hamiltonian, RH-conditional full and tail Weyl
+  limits, the pure-atomic Herglotz measure, and the endpoint boundary line
+  already derived in B3-12. Direct Hadamard differentiation gives
+  `Q_xi=2z sum_(gamma>0) m_gamma/(gamma^2-z^2)` and pole residues
+  `-m_gamma`; paired Herglotz uniqueness gives exactly
+  `mu_xi=sum_gamma m_gamma delta_gamma`, with no continuous or affine part.
+  The scalar separated operator has one-dimensional eigenspaces, so these
+  are spectral weights rather than geometric multiplicities. Suzuki's
+  Proposition 2.3 additionally proves local weights tend to `m_gamma`, but
+  imports Hilbert--Schmidt convergence in a zero-indexed global space.
+- **Verification/disposition:** The theorem-by-theorem table, independent
+  residue calculation, endpoint distinction, and source dependencies are in
+  `research/operators/B3-174-suzuki-weyl-measure-audit.md`. The source
+  analytic proofs and canonical-system spectral theorem remain imported;
+  the external RH theorem has not been formally composed with them here.
+  Prior-art overlap with B3-159 and B3-13 is explicitly acknowledged. No
+  mismatch or novelty claim is reported.
+
+## PWPB-03.174 / B3-175 — Proof audit of arithmetic Hamiltonian recovery (complete)
+
+- **Question:** Does Suzuki's Theorem 1.2 / Theorem 6.2 correctly recover a
+  positive definite diagonal Hamiltonian from the arithmetic local kernels,
+  including the Stieltjes change of variables and behavior at the singular
+  endpoint `a=0`?
+- **Hypotheses:** Suzuki, *The Local Weil Explicit Formula and Related
+  Structures*, arXiv:2611.33001v1, §§5.3–6.2. Work first on a finite interval
+  where `lambda_R>0`; RH is needed only to cover every finite `R` at once.
+- **Expected information gain:** An independent check of the key bridge from
+  arithmetic reproducing kernels to a locally integrable canonical-system
+  Hamiltonian, or a precise regularity/measure-theoretic gap. This tests the
+  candidate operator's construction step rather than repeating the
+  multiplicity or zero-side analysis.
+- **Design:** Re-derive `d alpha=beta dm`, `d beta=alpha d ell`, the
+  Stieltjes relation between `da` and trace length, and absolute continuity
+  of `d ell, dm` using the source's Lipschitz result on `[r,R]`. Audit passage
+  to `a=0`, positivity a.e., the product identity for densities, local
+  integrability and essential boundedness, transfer-matrix differential
+  equation, determinant, uniqueness, and the formula in terms of `J_a`.
+  Try to construct a singular-measure counterexample under any weakened
+  stated hypotheses. Keep direct algebra/calculus separate from imported
+  de Branges, Krein–Langer, kernel-Lipschitz, and canonical-system results.
+- **Dependencies:** B3-174, Suzuki 2611.33001v1 Theorem 1.2, Theorem 6.2,
+  Lemma 5.6, Proposition 6.1; `research/operators/B3-13-prime-defined-canonical-system.md`.
+- **Result:** The Stieltjes-to-Lebesgue reduction is valid once the source's
+  Proposition 6.1 local Lipschitz estimates are in place. The identities
+  `d ell=(beta'/alpha) da` and `dm=(alpha'/beta) da`, together with the
+  trace-length relation, imply `ell' m'=1` a.e. and give
+  `H=diag(gamma^-1,gamma)`, `gamma=alpha'/beta>0`. Both entries are integrable
+  through `a=0`; they are essentially bounded on every `[r,R]`. The zero
+  endpoint has no atom, so no singular continuous component can remain
+  there. The transfer equation, uniqueness, determinant, and the formula
+  `gamma=J_a(i,0) partial_a J_a(i,0)/J_a(i,i)` check algebraically.
+- **Verification/disposition:** Independent derivation and dependency
+  accounting are in
+  `research/operators/B3-175-hamiltonian-recovery-proof-audit.md`. No flaw
+  was found. The common canonical system, RKHS identities, and detailed
+  Proposition 6.1 kernel-regularity estimates remain source proofs; local
+  strict positivity is still required. No Lean proof, human review, or
+  novelty claim.
+
+## PWPB-03.175 / B3-176 — Close-pair obstruction for the actual spline projection (complete)
+
+- **Question:** Can a close pair of simple real ordinates force a nontrivial
+  lower bound for B3-148's actual weighted projection tail `E_N`, rather
+  than merely making an individual-coordinate interpolation formula ill
+  conditioned as in B3-171?
+- **Hypotheses:** RH sampling model; B3-148's space `V_N` consists of
+  mean-zero piecewise-linear splines supported in `[-N,N]`. A pair of
+  distinct simple positive ordinates `gamma_1,gamma_2` has gap
+  `delta=|gamma_1-gamma_2|`. Let
+  `lambda_N=inf_{u in V_N, ||u||_2=1} Q_W(u)>0`, a finite-dimensional
+  arithmetic generalized eigenvalue under strict local positivity.
+- **Expected information gain:** A direct necessary zero-spacing condition
+  for rapid decay of the true projection tail, with explicit dependence on
+  the finite arithmetic coercivity lower bound; or a falsification of this
+  proposed obstruction.
+- **Design:** Use the unit antisymmetric coordinate vector
+  `(e_gamma1-e_gamma2)/sqrt(2)`. For any supported spline,
+  `|hat u(gamma1)-hat u(gamma2)|<=delta ||x u||_1`, and Cauchy–Schwarz on
+  `[-N,N]` bounds this by `delta sqrt(2N^3/3)||u||_2`. Normalize by the
+  sampled Weil norm and `lambda_N`; control its projection onto `S(V_N)`.
+  Convert the remaining antisymmetric component into a lower bound on
+  `E_N=sum_gamma gamma^-2||(I-P_N)e_gamma||^2`. Check all multiplicity,
+  weight, normalization and operator-order conventions, test the constant
+  on an exact two-coordinate model, and attempt counterexamples. No claim
+  that actual zeta zeros realize the close-pair hypothesis.
+- **Dependencies:** B3-148, B3-171, B3-173; arithmetic Gram and L2 Gram
+  matrices for `V_N`; local strict positivity under RH.
+- **Acceptance:** A rigorous inequality for `E_N` in terms of `delta`, `N`,
+  `lambda_N`, and the pair height, or a precise reason the reduction fails.
+  State whether finite arithmetic lower bounds for `lambda_N` plus any
+  known zeta spacing theorem make it effective. No local high-cost
+  computation; use free Actions only if a finite interval certificate is
+  necessary. No RH or novelty claim.
+- **Verification:** Independent derivation from the weighted `ell^2` inner
+  product and projection identities; cite clustered-frame prior art and
+  preserve the distinction between a conditional spacing obstruction and
+  an observed zeta pair.
+- **Result:** For two simple positive ordinates with gap `delta`,
+  `E_N >= max(gamma_1,gamma_2)^(-2) *
+  [1-delta^2 N^3/(3 lambda_N)]_+`. The factor `1/3`, normalized weighted
+  coordinates, projection duality, and conversion from the antisymmetric
+  residual to the two-coordinate weighted tail were checked directly. A
+  two-coordinate symmetric-image model checks the projection inequality.
+- **Disposition:** The estimate is nontrivial only for
+  `delta^2 N^3<3 lambda_N`. A finite arithmetic interval bound for
+  `lambda_N` and a certified finite-window gap could establish instances,
+  but no effective universal gap or zeta close pair is provided. It concerns
+  the actual projection, unlike B3-171's selected inverse, but claims no
+  novelty. Full note:
+  `research/operators/B3-176-close-pair-projection-obstruction.md`.
+
+## PWPB-03.176 / B3-177 — Test the attainable regime of the close-pair bound (active)
+
+- **Question:** Can any tractable dyadic scale and finite ordinate window
+  make B3-176's lower bound positive using certified arithmetic coercivity
+  and certified zero separation?
+- **Hypotheses:** B3-148 sampling model; exact Gram matrix for `V_N`; a finite
+  list of distinct ordinates through chosen height `T`, with rigorous gap
+  enclosures if cited as actual zeros.
+- **Expected information gain:** Either a concrete, reproducible nontrivial
+  instance of the direct projection obstruction, or a scale analysis showing
+  that this route is vacuous at practical sizes and should be abandoned.
+- **Design:** First derive `lambda_N` as the smallest generalized eigenvalue
+  of the arithmetic Weil Gram against the exact spline L2 Gram. Estimate its
+  scale analytically and compare with the certified finite-window gap.
+  Only if plausibly positive should a free standard GitHub Actions runner
+  perform interval eigenvalue and root-gap certification; retain source,
+  precision, outputs and failure artifacts. No expensive local computation
+  or unpinned zero data.
+- **Dependencies:** B3-148, B3-173, B3-176; WB-0009 exact matrices and CI
+  conventions.
+- **Acceptance:** Clear go/no-go scale estimate with all constants, then,
+  if viable, a reproducible interval certificate for a positive bound; if
+  not viable, record the quantitative reason and select a different
+  operator-focused campaign. No RH or novelty claim.
+- **Verification:** Independently check the generalized eigenvalue
+  normalization and gap certificate provenance; distinguish a certified
+  finite example from a universal theorem.
