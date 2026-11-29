@@ -3991,15 +3991,16 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   denominators, holomorphic neighborhoods, derivative orders, and the
   boundary between finite regrouping and the infinite pole expansion.
 - **Disposition:** Clusters have at most `m` poles; each grouped operator
-  contribution is `O_(S,eps)(T^(-1/2) log^(m-1)T)`. Global convergence,
-  Schatten membership, and any singular-value improvement remain unproved.
+  contribution is `O_(S,eps)(T^(-1/2) log^(m-1)T)`. B3-195/196 subsequently
+  prove global grouped-series convergence in `S_q`, q>2, and identify it
+  with the full operator's prime-pole part. No endpoint or singular-value
+  improvement is established.
   No novelty claim: the cited source already recognizes close-pole issues
   and resolves its global construction by splitting `rho_infinity`.
   Artifact: `research/operators/B3-194-finite-prime-pole-clusters.md`.
-- **Next:** Establish (or falsify) uniform Bessel synthesis for the
-  divided-difference atom families on separated hulls, and independently
-  identify the grouped infinite sum with the source's operator. No aggregate
-  Schatten claim is accepted until both are proved.
+- **Follow-up complete:** B3-195 proves uniform Bessel synthesis and B3-196
+  proves contour identification. See those notes for the resulting `S_q`
+  statement and its endpoint limitations.
 
 ### B3-195 — Schatten synthesis of the grouped cluster series
 
@@ -4027,11 +4028,46 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   counting, and q-tail convergence. Do not infer a weak-S2 bound from
   membership in every `S_q`, q>2.
 - **Disposition:** The grouped prime-pole series converges in `S_q` for
-  every `q>2`. The full semilocal operator equality, higher-order pole at
-  zero, and nonzero archimedean residues remain open. ACG's stated weak
-  order `1/2` already implies this membership; no novelty or rate
-  improvement is claimed. Artifact:
+  every `q>2`. B3-196 identifies it with the prime-pole part of the full
+  operator, bounds the archimedean residues in trace class, and treats the
+  higher-order origin pole as finite rank. ACG's stated weak order `1/2`
+  already implies this membership; no novelty or rate improvement is
+  claimed. Artifact:
   `research/operators/B3-195-cluster-schatten-synthesis.md`.
-- **Next:** Audit the Cauchy contour limit under the cluster cutoff, prove
-  equality of matrix coefficients, and bound the archimedean residue tail
-  plus the finite-rank origin term.
+- **Follow-up complete:** B3-196 documents the contour and pole-family
+  audit; next pivot to the Suzuki multiplicity-sensitive spectral
+  correspondence.
+
+### B3-196 — Contour identification and completion of the cluster audit
+
+- **Question:** Does the B3-195 Schatten-convergent grouped residue series
+  equal the actual prime-pole part of the finite-product semilocal Hankel
+  operator, with the other pole families controlled separately?
+- **Prerequisites:** Cayley Cauchy coefficient formula; B3-194/195 cluster
+  identities and S_q convergence; gamma reflection and uniform Stirling;
+  local pole formula; source's rank-one residue normalization.
+- **Expected information gain:** Close the logical gap between a grouped
+  residue series and the actual operator, and determine a valid global
+  Schatten range without claiming the endpoint.
+- **Design:** Deform each fixed Fourier-coefficient contour to a left
+  half-integer line; choose heights in cluster gaps; bound horizontal and
+  left-edge integrals; sum prime-pole residues by whole clusters; treat
+  archimedean poles and the origin separately.
+- **Dependencies:** B3-194/195; Connes--Consani arXiv:2008.10974 §4.2--4.3;
+  ACG arXiv:2611.13129 Lemma 8.6.
+- **Acceptance:** Prove contour remainders vanish uniformly in the
+  successive limits, identify matrix coefficients with the grouped sum,
+  show archimedean residues are trace class and the origin term finite rank.
+- **Verification:** Hand-check orientation/sign, choice of avoiding
+  heights, uniform local-factor bounds, gamma vertical-strip estimate,
+  convergence order, and rank at the higher-order origin pole.
+- **Disposition:** The contour shifts give vanishing horizontal and left
+  edges; the grouped prime residues equal the actual pole contribution.
+  Archimedean residues are trace class and the origin contribution is finite
+  rank. Thus the full finite-prime off-diagonal is in `S_q` for every
+  `q>2`. No weak-`S_2` claim, no RH/operator correspondence, and no
+  novelty claim. Artifact:
+  `research/operators/B3-196-contour-identification.md`.
+- **Next:** Pivot to a fresh operator-construction audit: compare the
+  Suzuki Weyl spectral measure atom weights with geometric eigenspace
+  multiplicity and audit the stored arithmetic multiplicity lift.

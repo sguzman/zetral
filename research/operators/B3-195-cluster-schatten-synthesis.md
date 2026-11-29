@@ -1,8 +1,8 @@
 # B3-195 — Schatten synthesis of finite-prime pole clusters
 
 Date: 2026-11-29. Status: proved S_q convergence of the B3-194 grouped
-finite-prime residue series for every q>2; identification of the complete
-multi-prime Hankel operator is being audited separately.
+finite-prime residue series for every q>2. B3-196 completes its contour
+identification with the full finite-product Hankel block.
 
 ## Question
 
@@ -97,12 +97,10 @@ Connes--Consani explicitly describe the finite-product Cauchy residue
 formula and the close-pole difficulty in §4.3 of
 [arXiv:2008.10974](https://arxiv.org/abs/2008.10974). The result above
 establishes Schatten convergence after grouping the finite-prime residue
-terms, but a full equality audit must still check that the contour-limit
-ordering in that formula is exactly this cluster ordering, including its
-boundary remainder. The multiple pole at zero and nonzero archimedean poles
-are separate terms; they have not been integrated into this equality audit
-here. Therefore this note does **not** yet assert a new Schatten theorem for
-the full semilocal Hankel operator.
+terms. B3-196 supplies the contour-limit equality, checks the boundary
+remainder, and treats the multiple pole at zero and the nonzero
+archimedean poles separately. Together the notes prove `S_q` membership
+for the full finite-product semilocal Hankel operator when q>2.
 
 For comparison, Connes--Consani Theorem 4.19 gives order `1/(2m)` for the
 off-diagonal operator with `m` finite primes. Andrews--Connes--La Gatta,
@@ -125,8 +123,7 @@ can be audited independently.
 - No numerical experiment is needed for this analytic estimate. No RH,
   spectral correspondence, or Hilbert--Pólya operator conclusion follows.
 
-**Next:** Audit contour-limit equality to the actual finite-product Hankel
-block, including the archimedean pole series and the origin's higher-order
-pole. If equality holds, record the resulting S_q conclusion as a direct
-derivation consistent with the cited ACG upper bound; otherwise preserve
-this result as a theorem about the grouped residue series only.
+**Follow-up completed:** B3-196 proves contour identification and controls
+the archimedean and origin terms. Next investigate the Suzuki canonical
+system's multiplicity-sensitive spectral correspondence; this Schatten
+audit alone supplies no Hilbert--Pólya construction.

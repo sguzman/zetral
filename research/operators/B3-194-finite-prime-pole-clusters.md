@@ -119,7 +119,9 @@ height `T`, and distinct cluster atoms are not orthogonal. The
 remaining task is to show that the families of divided-difference kernel
 atoms have a suitable Bessel/synthesis bound, or otherwise control the
 cross-cluster interactions. No aggregate singular-value asymptotic is
-inferred.
+inferred by this note alone. B3-195 proves `S_q` convergence of the grouped
+series for q>2, and B3-196 identifies it with the prime-pole contribution
+to the full finite-product Hankel block. The endpoint remains open.
 
 ## Verification and literature
 
@@ -134,3 +136,7 @@ estimate here are derived directly from the finite local-factor product.
 This is a local estimate and is not claimed to improve the global
 `1/(2m)`-order result in Connes--Consani Theorem 4.19. No numerical evidence
 or novelty claim is used.
+
+**Follow-up:** B3-195/196 complete the synthesis and contour-identification
+questions; see `research/operators/B3-195-cluster-schatten-synthesis.md` and
+`research/operators/B3-196-contour-identification.md`.

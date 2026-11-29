@@ -4413,6 +4413,31 @@ finite-product Hankel block; account separately for the higher-order origin
 pole and the nonzero archimedean pole series. If the identity fails, preserve
 the S_q theorem at grouped-series level and record the precise remainder.
 
+### B3-196 contour identification of the grouped pole series (2026-11-29)
+
+For a fixed negative Fourier coefficient of the Cayley-transformed finite
+product, the Cauchy integral has kernel `chi(z)^(N-1) chi'(z)` with
+`chi'(z)=-8/(2z-3)^2`. Deforming the boundary line to `Re(z)=-R` and taking
+horizontal heights in the gaps between cluster hulls makes the horizontal
+integrals vanish (`O_R,N(Y^-2)`). On the left edge, the local factors are
+`O_S(exp(-R sum_p log p))`; the gamma reflection formula and uniform
+Stirling give an integrable bound `(C/R)^R`, so that edge vanishes as
+`R -> infinity`. The residue theorem therefore identifies the
+cluster-ordered finite-prime series from B3-195 with the prime-pole part of
+the actual Hankel block. The nonzero archimedean residues form a trace-class
+rank-one series by their factorial gamma-residue decay (and the additional
+`O_S(prod_p p^(-2n))` local factors); the pole at zero has order at most
+`m+1` and contributes finite rank. Hence the complete finite-prime
+semilocal off-diagonal operator is in every `S_q`, `q>2`. This agrees with
+ACG's stated order `1/2` and does not prove weak-`S_2`, Hilbert--Schmidt, or
+novelty. Full contour and pole audit:
+`research/operators/B3-196-contour-identification.md`.
+
+**Next:** Pivot from this completed local-factor Schatten audit to an
+independent audit of the Suzuki canonical-system spectral correspondence,
+focusing on how Weyl atom weights `m_gamma` relate to geometric eigenspace
+multiplicity and the arithmetic-defined multiplicity lift.
+
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 
 An exact compact positive operator on `ell^2` has singular values exactly

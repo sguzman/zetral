@@ -1982,3 +1982,11 @@ bounds and Hermite--Genocchi. Equality with the complete multi-prime Hankel
 operator and its other pole families remains open. The result is consistent
 with ACG's stated weak order 1/2 and makes no novelty claim.
 Details: `research/operators/B3-195-cluster-schatten-synthesis.md`.
+
+2026-11-29 operator follow-up: B3-196 completes the contour audit linking
+the B3-195 grouped finite-prime residue series to the actual semilocal
+Hankel block. The archimedean pole terms are trace class and the origin term
+finite rank, yielding membership in `S_q` for q>2. This is consistent with
+ACG's stated weak order 1/2; it does not prove the endpoint or make a
+novelty claim. Details:
+`research/operators/B3-196-contour-identification.md`.

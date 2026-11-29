@@ -3726,3 +3726,26 @@ stronger rate or novelty is claimed. Artifact:
 **Next:** Prove the contour-residue equality for the finite product under
 cluster ordering; separately bound the nonzero archimedean residues and
 identify the finite-rank contribution at zero.
+
+### 2026-11-29 continuation — B3-196 contour identification
+
+For each fixed negative Fourier coefficient, deform the Cayley Cauchy
+integral from `Re(z)=1/2` to a half-integer line `Re(z)=-R`, with horizontal
+cutoffs in the gaps between separated cluster hulls. The horizontal
+integrals are `O_R,N(Y^-2)`. On the left edge, local factors decay as
+`O_S(exp(-R sum log p))`; gamma reflection plus uniform Stirling bounds
+the remaining weighted integral by `(C/R)^R`. The residue theorem therefore
+identifies the B3-195 cluster-ordered prime-pole series with the actual
+finite-prime residue contribution. Nonzero archimedean pole coefficients
+decay factorially and give a trace-class series; the origin pole has order
+at most `m+1` and gives finite rank. Thus the full finite-prime
+semilocal Hankel off-diagonal belongs to `S_q` for every `q>2`. This is
+consistent with ACG's stated weak order `1/2` and is not a weak-`S_2` or
+Hilbert--Schmidt result; no novelty claim. Artifact:
+`research/operators/B3-196-contour-identification.md`.
+
+**Next direction:** Pivot to an independent proof/source audit of the
+Suzuki canonical-system spectral correspondence. Focus on the gap between
+Weyl atom weights `m_gamma` and one-dimensional scalar eigenspaces, and
+whether the stored arithmetic multiplicity lift truly preserves the
+required self-adjoint spectral correspondence.

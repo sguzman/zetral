@@ -76,6 +76,16 @@ rate, compactness/singular-value decay alone does not give a regularity
 mapping estimate for individual eigenvectors `e_n` of `K* K`, so the B3-186
 bounded-multiplier/form-core question remains open.
 
+### Subsequent grouped-residue audit (B3-194--196)
+
+An independent contour-and-cluster argument now places the complete
+finite-prime off-diagonal operator in every `S_q`, `q>2` (see
+`research/operators/B3-194-finite-prime-pole-clusters.md` through
+`B3-196-contour-identification.md`). This is consistent with ACG's asserted
+weak order `1/2`, which itself implies the same Schatten membership. It
+does not establish the endpoint weak-`S_2` estimate or a matching lower
+bound, so the original source-chain audit of “and no better” remains open.
+
 ## Falsification checks and next test
 
 1. The arXiv source's Theorem 4.19 was checked: its exponent is `1/(2m)` for

@@ -79,6 +79,11 @@ which has bounded derivative. Hence the normalized rank-one atom
     A(t) = gamma(t) |xi_t><eta_t|
 
 satisfies `||A(t)-A(s)|| <= C |t-s|`.
+Here the fixed phase of `xi_t` is chosen to absorb the Jacobian factor
+`-i` in `chi'(it)=-i x'(t)` when converting a z-plane residue to a disk
+pole. With standard positive-normalized kernel vectors the coefficient is
+`-i gamma(t)` instead. This constant phase is harmless for the norm estimate,
+but is retained consistently in the exact grouped identities.
 
 The paired pole contribution to the off-diagonal Hankel block is
 
