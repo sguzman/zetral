@@ -3965,3 +3965,38 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   `research/operators/B3-189-singular-rate-eigenvector-form-obstruction.md`.
 - **Next:** Prove operator-specific regularization/core for ACG's actual
   block, or move to the selected-frame low-weight concentration estimate.
+
+### B3-194 — Finite-prime pole cluster cancellation
+
+- **Question:** Can the close-pole difficulty for a finite product of local
+  factors be handled by a finite cluster decomposition with controlled
+  grouped Hankel atoms?
+- **Prerequisites:** The local factor pole/residue formula; finite prime
+  lattice spacing; the Cauchy rank-one residue representation; fixed-order
+  gamma-ratio derivative estimates; operator-valued Hermite--Genocchi.
+- **Expected information gain:** Replace potentially large resonant scalar
+  residues by a clusterwise operator bound and expose the exact missing
+  condition for summing all clusters.
+- **Design:** Make the cross-prime pole graph with edge length `eps` where
+  `eps < ell_min/(2m)`; prove cluster size/hull separation; expand every
+  Laurent product by subsets; identify divided differences; bound each
+  cluster at height `T`.
+- **Dependencies:** B3-191 through B3-193; compare the global gamma-factor
+  splitting in Connes--Consani, arXiv:2008.10974, §4.3 and Theorem 4.19.
+- **Acceptance:** Exact finite cluster identity and norm bound with explicit
+  dependence on fixed prime set and `eps`; cover omitted-prime and repeated
+  same-prime poles; make no global-summation inference absent a synthesis
+  theorem.
+- **Verification:** Hand-audit graph geometry, divided-difference signs and
+  denominators, holomorphic neighborhoods, derivative orders, and the
+  boundary between finite regrouping and the infinite pole expansion.
+- **Disposition:** Clusters have at most `m` poles; each grouped operator
+  contribution is `O_(S,eps)(T^(-1/2) log^(m-1)T)`. Global convergence,
+  Schatten membership, and any singular-value improvement remain unproved.
+  No novelty claim: the cited source already recognizes close-pole issues
+  and resolves its global construction by splitting `rho_infinity`.
+  Artifact: `research/operators/B3-194-finite-prime-pole-clusters.md`.
+- **Next:** Establish (or falsify) uniform Bessel synthesis for the
+  divided-difference atom families on separated hulls, and independently
+  identify the grouped infinite sum with the source's operator. No aggregate
+  Schatten claim is accepted until both are proved.

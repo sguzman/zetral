@@ -1968,3 +1968,10 @@ form core, using exact generic counterexamples. The ACG text does not specify
 smooth extension at infinity; its special singular-vector equation may still
 give the missing estimates. No claim about its eigenvectors follows.
 Details: `research/operators/B3-187-regularity-and-form-core-obstructions.md`.
+
+2026-11-29 operator follow-up: B3-194 derives a finite-prime pole-cluster
+partition, exact divided-difference regrouping, and a clusterwise
+`O(T^(-1/2) log^(m-1) T)` operator bound. Summation over clusters and
+aggregate Schatten rates remain open. Connes--Consani's existing gamma-factor
+splitting is acknowledged; no novelty or rate improvement is claimed.
+Details: `research/operators/B3-194-finite-prime-pole-clusters.md`.

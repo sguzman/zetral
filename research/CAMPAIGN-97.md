@@ -4370,6 +4370,27 @@ different pairs are not orthogonal. Details:
 then handle clusters involving three or more prime lattices before inferring
 any aggregate singular-value asymptotic.
 
+### B3-194 finite-prime pole clusters (2026-11-29)
+
+For any fixed finite set of `m` prime lattices, joining distinct-prime poles
+within a sufficiently small distance `eps` partitions the nonzero poles into
+clusters of at most `m` nodes. Expanding each local factor into its principal
+part and regular part gives an exact finite subset-sum identity: the grouped
+rank-one contribution of a cluster is a sum of operator-valued divided
+differences. Hermite--Genocchi and the fixed-order vertical derivatives of
+`rho_infinity` bound a cluster at height `T>=2` by
+`O_(S,eps)(T^(-1/2) log^(m-1) T)`, despite large individual near-resonant
+residues. This is a local cluster estimate only; it proves no convergence
+or Schatten bound for the sum over clusters. Connes--Consani §4.3 already
+identifies the close-pole issue and uses gamma-factor splitting globally;
+no novelty or improvement over their `1/(2m)` order is claimed. Full note:
+`research/operators/B3-194-finite-prime-pole-clusters.md`.
+
+**Next:** Prove or falsify a Bessel/synthesis estimate for the divided-
+difference atoms indexed by separated cluster hulls, and verify that any
+resulting grouped Schatten sum agrees with the source pole expansion. Keep
+the existing gamma-factor construction as the established global baseline.
+
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 
 An exact compact positive operator on `ell^2` has singular values exactly

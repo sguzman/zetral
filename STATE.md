@@ -3686,3 +3686,23 @@ singular-value result. Details:
 
 **Next:** Prove a convergent grouping/summation theorem for the two-prime
 residue expansion, then extend to multi-prime resonant clusters.
+
+### 2026-11-29 continuation — B3-194 finite-prime pole clusters
+
+For a fixed finite set of `m` prime lattices, sufficiently close
+cross-prime poles form clusters of at most `m` points. A finite Laurent
+expansion regroups each cluster's residue atoms exactly as operator-valued
+divided differences. Hermite--Genocchi plus fixed-order gamma-factor and
+normalized-kernel derivative bounds gives
+`||K_C||=O_(S,eps)(T_C^(-1/2) log^(m-1) T_C)` for clusters at height at least
+2. The proof explicitly handles omitted-prime poles relative to the hull,
+other same-prime poles, and the finite-cluster-only scope. It does not prove
+convergence or any Schatten estimate for the sum over clusters. Connes--
+Consani §4.3 already treats near-coincident prime poles by splitting the
+archimedean factor; no novelty or better global rate is claimed. Artifact:
+`research/operators/B3-194-finite-prime-pole-clusters.md`.
+
+**Next:** Audit the family synthesis/Bessel bound for divided-difference
+atoms at separated cluster hulls, and prove the grouped sum represents the
+source's full pole expansion before drawing any aggregate singular-value
+conclusion.
