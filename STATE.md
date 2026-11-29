@@ -2645,7 +2645,8 @@ The eta implementation source hash is
 Actions run `46217895070` succeeded. Earlier WB-0009 moment run
 `46214051106` also succeeded and supplies certified intervals for D_(1,1)..
 D_(1,5). Midpoint Hankel minors are positive through 3x3; interval signs
-remain open. Active next question: PWPB-03.154, raw-defect Hankel audit.
+remain open. The next question was PWPB-03.154; that audit has since
+completed successfully in the superseding checkpoint below.
 
 ## Latest continuation checkpoint — XCVII / PWPB-03.154 (2026-11-29)
 
@@ -2655,10 +2656,51 @@ of the order-3 Hankel matrix, the order-2 shifted `x^2` matrix, and the
 order-2 `x(1-x)` localizer. Additional `x` and `1-x` localizers are checked
 as necessary cross-checks. The script verifies hashes of the five retained
 Actions input rows and widens each short printed ball for midpoint and radius
-formatting before recomputing. Initial workflow `46218883969` remains queued;
-two follow-up revisions are queued/pending behind it, first adding the shifted
-`x^2` matrix and then widening midpoint serialization by a full ulp based on
-python-flint documentation. Current script hash is
+formatting before recomputing. At this checkpoint the first workflow
+`46218883969` was queued and two follow-up revisions were pending, first
+adding the shifted `x^2` matrix and then widening midpoint serialization by a
+full ulp based on python-flint documentation. The final corrected run has
+since succeeded (see the superseding checkpoint below). Current script hash is
 `9eca93894db8f7407f6596e4a98a1d89a1b787ccfb31329f15cf4071c83026e6`. A
 positive result can establish feasibility for this five-value truncation
 only. No RH or Hilbert–Pólya result follows from this finite test.
+
+## Latest continuation checkpoint — XCVII / PWPB-03.156 (2026-11-29)
+
+PWPB-03.154 is complete. Actions run `46219615058` succeeded on the final
+hash-pinned script (`9eca93894db8f7407f6596e4a98a1d89a1b787ccfb31329f15cf4071c83026e6`)
+in locked Nix/Python 3.12.12 at 100 dps. After full-ulp widening, all 13
+principal minors in Andô's criterion for the five raw N=1 defects and six
+extra localizer minors are strictly positive. Andô's imported theorem gives a
+representing measure on `[0,1]` for `D_(1,1)..D_(1,5)` only. Exact output and
+environment are archived in
+`research/workbench/WB-0009/v1/reproductions/run-46219615058/` with hashes in
+`research/operators/B3-154-raw-defect-hankel-audit.md`. Earlier workflow
+revisions `46218883969` and `46219206986` were superseded/cancelled; all
+corrections have now been verified in the successful final run.
+
+PWPB-03.155 proves an abstract necessary-and-sufficient criterion for raw
+compression defects: if `F_N(t)=n_C(t)-n_(PCP)(t)` and
+`f_N(x)=F_N(sqrt(x))`, then the raw defects are moments of the finite signed
+measure `sigma_N=x(-D f_N)`. A positive representing measure for all orders
+exists exactly when `f_N` is nonincreasing. The exact B3-149 rank-two model
+has a negative atom in `sigma_N`, and under B3-148's RH/source hypotheses the
+limiting `sigma_infinity` is exactly B3-151's atomic excess-multiplicity
+measure. This clarifies the relation between finite normalized positivity,
+the raw finite-sequence question, and the limiting operator blueprint; it
+does not decide positivity for the specific full WB-0009 N=1 sequence.
+Details: `research/operators/B3-155-raw-defect-measure-criterion.md`.
+
+Active investigation PWPB-03.156 first tests the zero-free N=1 defects
+`D_(1,1)..D_(1,9)` against the full degree-eight Hausdorff criterion. A
+hash-pinned, high-precision Nix/Actions workflow recomputes all nine values
+and checks all principal minors of the 5-by-5 Hankel and 4-by-4 `x(1-x)`
+localizer matrices. This can disprove a positive full raw-defect moment
+measure if any certified minor is negative; positive or inconclusive finite
+data cannot establish the full sequence. Workflow and scripts are staged
+under `.github/workflows/b3-156-hankel9-audit.yml` and
+`research/workbench/WB-0009/v1/`. If this test does not falsify the proposal,
+the next branch is a certified noncoincidence test between a compressed
+singular value and source reciprocal zero ordinates. Neither the theorem nor
+this experiment supplies an RH proof, a new Hilbert--Pólya correspondence,
+Lean formalization, novelty claim, or human review.

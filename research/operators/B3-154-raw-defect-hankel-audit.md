@@ -1,7 +1,6 @@
 # B3-154 — Certified Hankel tests for the first raw arithmetic defects
 
-Date: 2026-11-29. Status: interval experiment implemented and queued for
-Actions; no numerical conclusion yet.
+Date: 2026-11-29. Status: completed certified finite-truncation audit.
 
 ## Precise question
 
@@ -59,6 +58,34 @@ Python runtime come from the repository's locked Nix shell. Full output,
 including failures, is retained as a runner artifact and copied into the
 repository after completion.
 
+## Result — Actions run 46219615058
+
+The hash-pinned script completed in the locked Nix shell with Python 3.12.12.
+It widens each displayed input ball by one midpoint ulp and one radius ulp,
+then computes at 100 decimal digits with outward-rounded Arb arithmetic. All
+13 principal minors required by Ando's criterion are strictly positive; all
+six additional `x` and `1-x` localizer minors are also strictly positive.
+For example, the smallest required determinant interval is the `H0` 3-by-3
+minor `[1.6873567720623525e-21 +/- 5.84e-38]`, whose lower endpoint is
+positive. The output's `all_required_principal_minors_strictly_positive`
+flag is `True`.
+
+The exact Actions artifact was downloaded to
+`research/workbench/WB-0009/v1/reproductions/run-46219615058/`:
+
+- `hankel-audit.txt` SHA-256
+  `82425961dd482d9bf0e161eca784c7f534ec02d06d2971acbc470b0caf4c6a35`;
+- `environment.txt` SHA-256
+  `11127b908355ca05c3fd89fb6e7622ae40cd54419cb5d62508fd633c259ee313`.
+
+By Ando's imported finite truncated-Hausdorff theorem, the five values
+`D_(1,1)..D_(1,5)` therefore have a positive representing measure on
+`[0,1]`. This is a finite-truncation existence result only. It neither
+certifies positivity for all raw defects nor gives a canonical or arithmetic
+formula for the representing measure. The three scheduled workflow versions
+are resolved: `46218883969` and `46219206986` are superseded/cancelled; the
+correct full-ulp version `46219615058` succeeded.
+
 ## Falsification and scope
 
 A certified negative quadratic form would falsify a positive `[0,1]` measure
@@ -73,4 +100,12 @@ Hilbert–Pólya spectral correspondence.
 T. Andô, “Truncated moment problems for operators,” *Acta Scientiarum
 Mathematicarum (Szeged)* 31 (1970), 319–334. Stable source copy:
 <https://acta.bibl.u-szeged.hu/14278/1/math_031_fasc_003_004_319-334.pdf>.
+
+## Disposition
+
+PWPB-03.154 is complete at its stated five-value scope. It gives a certified
+positive answer for the truncated moment question, with a reproducible runner
+artifact and no RH or Hilbert--Polya consequence. The next investigation is
+the full-sequence criterion for raw compression defects, where the positive
+`D_(N,k)/k` measure from B3-150 can be differentiated distributionally.
 

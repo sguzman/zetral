@@ -2453,30 +2453,69 @@ about that structure until its interval artifact is read.
   analytic tail derivation is not independently formalized or audited. This
   remains an integer-series method, not a prime-only formula or novelty claim.
 
-## PWPB-03.154 — Raw finite-defect Hankel audit (active)
+## PWPB-03.154 — Raw finite-defect Hankel audit (complete)
 
-- **Question/hypothesis:** Do the WB-0009 arithmetic defects at N=1,
-  `D_(1,k)`, k=1..5, pass first Hankel and `[0,1]` support-localizing PSD
-  tests, beyond the general `D_(N,k)/k` moment theorem?
-- **Evidence:** Completed Actions output contains certified Arb intervals for
-  all five defects. Midpoint-only 2x2 and 3x3 Hankel determinants are
-  positive, including the 3x3 determinant near `1.68736e-21`; this is
-  exploratory floating-point evidence, not a certificate.
-- **Prerequisites / experiment:** The classical finite Hausdorff problem is
-  covered by Ando, *Truncated moment problems for operators*, Acta Sci. Math.
-  (Szeged) 31 (1970), Theorem 3. Its even-degree criterion in scalar form is
-  `H0 >= 0`, `K-L >= 0`, `L >= 0`, where `H0=(m_(i+j))_(i,j<=2)`,
-  `K=(m_(i+j+1))_(i,j<=1)`, and `L=(m_(i+j+2))_(i,j<=1)`. Use retained
-  intervals from run `46214051106`; widen for printed-center/radius rounding,
-  then check all principal minors of these matrices with outward-rounded Arb
-  on a free runner. Also check `x` and `1-x` localizers as cross-checks.
-  Preserve input hashes, script hash, and output.
-- **Expected information gain:** A negative certified minor falsifies raw
-  defect moment positivity at this truncation; positive minors establish only
-  low-order finite evidence and do not prove an infinite moment
-  representation.
-- **Falsification / acceptance:** Rebuild interval inputs from stored output
-  and verify determinant signs. If an interval straddles zero, report
-  inconclusive. Positive signs for the full Ando criterion certify a measure
-  only for this five-value truncation; the cross-checks and higher moments
-  are not a full-sequence claim. Literature: Ando 1970; no novelty claim.
+- **Result:** Actions run `46219615058` succeeded with the hash-pinned script,
+  Python 3.12.12 in the locked Nix shell, and 100-dps outward-rounded Arb.
+  After widening printed midpoint and radius by one ulp, all 13 principal
+  minors in Ando's full criterion and six extra localizer minors are strictly
+  positive. The 3x3 `H0` determinant interval is
+  `[1.6873567720623525e-21 +/- 5.84e-38]`. Raw output and environment are
+  archived under `research/workbench/WB-0009/v1/reproductions/run-46219615058/`.
+- **Conclusion/scope:** By Ando 1970, Theorem 3, the five values
+  `D_(1,1)..D_(1,5)` have a representing measure on `[0,1]`. This certifies
+  only the five-value truncation; it says nothing about all orders, RH, or an
+  operator correspondence. Earlier workflow revisions were superseded or
+  cancelled. Full report: `research/operators/B3-154-raw-defect-hankel-audit.md`.
+
+## PWPB-03.155 — Full-sequence raw-defect measure criterion (complete)
+
+- **Result:** For compact self-adjoint Hilbert--Schmidt `C` and finite-rank
+  projection `P`, all raw defects are moments of the finite signed measure
+  `sigma=x(-D F(sqrt(x)))`; they have a positive representing measure at all
+  orders iff `F(sqrt(x))` is nonincreasing. Proof includes endpoint and
+  variation bounds, compact moment uniqueness, exact recovery of B3-149's
+  negative atom, and recovery of B3-151's limiting excess measure under the
+  explicit RH/source hypotheses.
+- **Scope:** Abstract theorem proved by manual derivation; no Lean or
+  independent human review. No WB-0009-specific sign conclusion or new
+  operator correspondence. Note:
+  `research/operators/B3-155-raw-defect-measure-criterion.md`.
+
+## PWPB-03.156 — Full-sequence test for the N=1 arithmetic defects (active)
+
+- **Precise question/hypothesis:** Do the zero-free arithmetic values
+  `D_(1,1)..D_(1,9)` already violate the degree-eight Hausdorff PSD
+  conditions, disproving positive-moment representation for the complete
+  N=1 raw-defect sequence? If not, can an unmatched compressed singular
+  value be certified against all reciprocal ordinates, forcing a negative
+  atom in PWPB-03.155's signed measure? The latter is conditional on the
+  source spectral/compression identification; known zeros are comparison
+  data only, never inputs to the arithmetic construction.
+- **Prerequisites:** Extract the exact finite N=1 compression spectrum from
+  the pinned Gram/primitive data; obtain outward-rounded enclosures; use
+  certified zero intervals and a zero-count bound to exclude all possible
+  coincidences in that interval. Keep RH and source assumptions explicit.
+- **Expected information gain:** A single proved unmatched compression
+  singular value rules out a positive measure for the complete raw N=1
+  defect sequence, despite B3-154's positive five-value truncation. A
+  rigorous match or inability to certify separation prevents that
+  conclusion and motivates a zero-free arithmetic approach.
+- **Experiment/falsification:** First use hash-pinned Nix/Actions jobs to
+  recompute `D_(1,k)` for k=1..9 with high-precision Arb and test every
+  principal minor of the degree-eight Hankel and `x(1-x)` localizer matrices.
+  A certified negative minor is decisive; an interval crossing zero is
+  inconclusive; strict positivity extends only the finite truncation. If
+  inconclusive or positive, build a small reproducible interval computation
+  for N=1's compressed singular values, bound the corresponding ordinate
+  windows, and inspect every zero there with a validated zero counter. First
+  audit whether the source assumptions identify precisely these singular
+  values. Do not download large datasets or run expensive work locally.
+  Preserve raw output and failures.
+- **Acceptance:** Either a complete noncoincidence certificate plus the
+  conditional negative-atom deduction, or an exact obstruction to the
+  proposed route (including which source identity fails). No claim from
+  approximate plots, incomplete zero lists, or finite Hankel signs.
+- **Verification:** Independent interval replay and source-identity review;
+  cite exact theorem/version for the zero counter. No novelty, RH proof, or
+  HP correspondence claim.

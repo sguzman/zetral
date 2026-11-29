@@ -3396,3 +3396,58 @@ remains queued. Two corrected workflow revisions are queued behind it. A
 positive complete criterion would establish a representing measure for this
 truncation only. See
 `research/operators/B3-154-raw-defect-hankel-audit.md`.
+
+### PWPB-03.154 result and closure — raw-defect interval moment test (2026-11-29)
+
+Final corrected Actions run `46219615058` succeeded; its full-ulp input
+reconstruction script hash is
+`9eca93894db8f7407f6596e4a98a1d89a1b787ccfb31329f15cf4071c83026e6`. Under
+the locked Nix Python 3.12.12 shell, 100-dps outward-rounded Arb certifies all
+13 principal minors in Andô's five-moment criterion and six additional
+localizer minors strictly positive. The smallest required determinant is
+the 3x3 `H0` minor `[1.6873567720623525e-21 +/- 5.84e-38]`. The exact runner
+output and environment are archived in
+`research/workbench/WB-0009/v1/reproductions/run-46219615058/`; their hashes
+are recorded in B3-154. Thus `D_(1,1)..D_(1,5)` have a representing measure
+on `[0,1]` by Andô's imported theorem. This is only a five-value finite
+truncation result. Runs `46218883969` and `46219206986` were superseded or
+cancelled by the corrected final run. PWPB-03.154 is closed at its stated
+scope.
+
+### PWPB-03.155 — full-sequence raw-defect measure criterion (2026-11-29)
+
+B3-155 derives a necessary-and-sufficient criterion for raw even trace
+defects of a compact self-adjoint Hilbert--Schmidt compression. If
+`f_N(x)=n_C(sqrt(x))-n_(PCP)(sqrt(x))`, then
+`D_(N,k)=integral x^(k-1) d sigma_N`, where
+`sigma_N=x(-D f_N)` is a finite signed measure. Compact moment uniqueness
+implies that all raw defects have a positive representing measure exactly
+when `f_N` is nonincreasing. The B3-149 rank-two counterexample is recovered
+as the exact signed measure
+`(1/4)delta_(1/4)-(9/16)delta_(9/16)+delta_1`. Under B3-148's RH and sampling
+hypotheses, the limiting signed derivative is precisely B3-151's positive
+atomic excess-multiplicity measure. This explains the limit and supplies a
+full-sequence test, but does not yet determine the sign for the specific
+WB-0009 N=1 compression. Next test whether any of its finite compressed
+singular values is rigorously unmatched by the full spectrum, using only
+small certified intervals on a free runner; otherwise pursue a zero-free
+high-order arithmetic obstruction. Details:
+`research/operators/B3-155-raw-defect-measure-criterion.md`.
+
+### PWPB-03.156 — zero-free degree-eight falsification attempt (2026-11-29)
+
+The first application tests `D_(1,1)..D_(1,9)` directly, before using any
+known zero data. A pinned Python-flint 0.9.0 implementation reconstructs each
+N=1 trace defect with Arb at 250 dps and prints 180-digit balls. A second
+hash-pinned script widens each printed interval by one midpoint ulp and one
+radius ulp, then tests every principal minor of the 5-by-5 moment matrix and
+the 4-by-4 `x(1-x)` localizer. The free-runner workflow is
+`.github/workflows/b3-156-hankel9-audit.yml`; it retains all input rows,
+environment and success/failure output. A certified negative minor would
+disprove full-sequence positive-moment representation for the arithmetic N=1
+defects. Strict positivity or interval ambiguity through k=9 remains only a
+finite truncation result. If no decisive minor appears, the next attempt is
+certified noncoincidence between a compressed singular value and all source
+zero ordinates in its window, conditional on the imported source
+identification. No run result is yet claimed; the workflow is ready for the
+first pushed checkpoint.

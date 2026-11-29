@@ -1,0 +1,74 @@
+name: B3-156 degree-eight raw-defect Hausdorff audit
+on:
+  push:
+    branches: [c21-analytic]
+    paths:
+      - .github/workflows/b3-156-hankel9-audit.yml
+      - research/workbench/WB-0009/v1/enclose_trace_defect_high_precision.py
+      - research/workbench/WB-0009/v1/audit_raw_defect_hankel9_arb.py
+      - research/workbench/WB-0009/v1/requirements.txt
+      - flake.nix
+      - flake.lock
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: b3-156-hankel9-audit
+  cancel-in-progress: false
+jobs:
+  interval-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: b3-156-pip-${{ runner.os }}-${{ hashFiles('research/workbench/WB-0009/v1/requirements.txt') }}
+      - name: Prepare artifact directories
+        run: mkdir -p "$RUNNER_TEMP/wb0009-moments" research/workbench/WB-0009/v1/runner-output
+      - name: Install hash-pinned dependencies in locked Nix shell
+        run: |
+          set -euo pipefail
+          nix develop --command python3 --version | tee research/workbench/WB-0009/v1/runner-output/environment.txt
+          nix develop --command python3 -m pip install --disable-pip-version-check \
+            --require-hashes --target "$RUNNER_TEMP/wb0009-python" \
+            -r research/workbench/WB-0009/v1/requirements.txt
+      - name: Reconstruct N=1 defects through k=9 with Arb
+        env:
+          PYTHONPATH: ${{ runner.temp }}/wb0009-python
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' \
+            9f08bd9480f73c299f1e396ecba6565e8a0417d8e27385a67236544d0c47187c \
+            research/workbench/WB-0009/v1/enclose_trace_defect_high_precision.py \
+            | sha256sum --check --status
+          for k in $(seq 1 9); do
+            nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+              research/workbench/WB-0009/v1/enclose_trace_defect_high_precision.py \
+              1 "$k" 14.134 250 180 \
+              > "$RUNNER_TEMP/wb0009-moments/N1-k${k}.txt"
+          done
+          cp "$RUNNER_TEMP"/wb0009-moments/N1-k*.txt research/workbench/WB-0009/v1/runner-output/
+      - name: Certify all degree-eight Hausdorff principal minors
+        env:
+          PYTHONPATH: ${{ runner.temp }}/wb0009-python
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' \
+            b0875ca2267069d53cd85bae4e778395f2c14dd42ec81031e323a617620f32ba \
+            research/workbench/WB-0009/v1/audit_raw_defect_hankel9_arb.py \
+            | sha256sum --check --status
+          nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+            research/workbench/WB-0009/v1/audit_raw_defect_hankel9_arb.py \
+            "$RUNNER_TEMP/wb0009-moments" \
+            | tee research/workbench/WB-0009/v1/runner-output/hankel9-audit.txt
+      - name: Preserve full output, including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b3-156-hankel9-${{ github.run_id }}
+          path: research/workbench/WB-0009/v1/runner-output/
+          if-no-files-found: warn

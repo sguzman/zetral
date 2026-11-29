@@ -1,0 +1,27 @@
+method outward-rounded Arb reconstruction from pinned N=1 artifact
+dps 100
+D 1 [0.04521421395566224295 +/- 4.25e-21]
+D 2 [7.384941735853507869e-5 +/- 3.09e-24]
+D 3 [2.881010202092131190e-7 +/- 5.20e-26]
+D 4 [1.325940461000893517e-9 +/- 5.31e-28]
+D 5 [6.427267111273302599e-12 +/- 6.33e-31]
+H0 principal [0] [0.04521421395566224295 +/- 4.25e-21] strictly_positive True
+H0 principal [1] [2.881010202092131190e-7 +/- 5.20e-26] strictly_positive True
+H0 principal [0, 1] [7.57252472438883149e-9 +/- 3.12e-27] strictly_positive True
+H0 principal [2] [6.427267111273302599e-12 +/- 6.33e-31] strictly_positive True
+H0 principal [0, 2] [2.076016324737128825e-13 +/- 2.33e-32] strictly_positive True
+H0 principal [1, 2] [9.3584105795698556e-20 +/- 9.52e-37] strictly_positive True
+H0 principal [0, 1, 2] [1.6873567720623525e-21 +/- 5.84e-38] strictly_positive True
+H_x principal [0] [7.384941735853507869e-5 +/- 3.09e-24] strictly_positive True
+H_x principal [1] [1.325940461000893517e-9 +/- 5.31e-28] strictly_positive True
+H_x principal [0, 1] [1.49177326514339642e-14 +/- 4.06e-32] strictly_positive True
+H_x2 principal [0] [2.881010202092131190e-7 +/- 5.20e-26] strictly_positive True
+H_x2 principal [1] [6.427267111273302599e-12 +/- 6.33e-31] strictly_positive True
+H_x2 principal [0, 1] [9.3584105795698556e-20 +/- 9.52e-37] strictly_positive True
+H_1-x principal [0] [0.04514036453830370787 +/- 2.94e-21] strictly_positive True
+H_1-x principal [1] [2.867750797482122254e-7 +/- 5.55e-26] strictly_positive True
+H_1-x principal [0, 1] [7.53386437890816903e-9 +/- 3.86e-27] strictly_positive True
+H_x(1-x) principal [0] [7.356131633832586557e-5 +/- 4.14e-24] strictly_positive True
+H_x(1-x) principal [1] [1.319513193889620214e-9 +/- 1.33e-28] strictly_positive True
+H_x(1-x) principal [0, 1] [1.48251811037155835e-14 +/- 5.85e-32] strictly_positive True
+all_required_principal_minors_strictly_positive True
