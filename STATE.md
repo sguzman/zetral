@@ -3877,3 +3877,23 @@ independence conclusion remain withdrawn. No ACG counterexample or novelty
 claim. **Next:** Seek a lower bound for the actual restricted synthesis Gram,
 or construct a sequence showing its conditioning degenerates; then revisit
 B3-201's selected-space form approximation.
+
+### 2026-11-29 continuation — B3-203 support-only obstruction
+
+In log coordinates, `Range P_(lambda*sigma)` has support `x<=A`, while the
+reflected base-scale support has `x>=B`, with `A+B=log(lambda)`. Unit smooth
+bumps `a_j` with disjoint supports just below `A` and a unit bump `b` far
+above `B` can be chosen so every convolution `a_j*b` lies strictly to the
+right of the test window `[-log(lambda),log(lambda)]`. Thus all
+window-restricted Gram entries vanish even though the one-sided supports,
+unit norms, and convolution form agree with the cutoff geometry. This
+falsifies support-only proofs of positive Gram lower bounds, but does not
+respect the actual singular-vector equations or selected-index rule and is
+not an ACG counterexample. Details:
+`research/operators/B3-203-support-only-gram-obstruction.md`.
+
+**Next:** In log coordinates, write the exact coupled singular-vector
+equations for `(1-P_(1/t)) U P_t`; identify a source-specific quantitative
+property that prevents the support-only escape, or establish that none of
+the current ACG hypotheses supplies one. Do not infer a lower bound from
+support geometry or the B3-202 upper Bessel estimate.

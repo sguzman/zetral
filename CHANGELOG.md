@@ -2055,3 +2055,11 @@ upper Gram bound `4 K log(lambda)` for `K` smoothing indices, independent of
 the number of selected modes. No lower conditioning estimate follows. This
 is a source-specific elementary bound, not an ACG counterexample or novelty
 claim. Details: `research/operators/B3-202-windowed-acg-gram.md`.
+
+2026-11-29 B3-203 gives an exact support-only countermodel for the windowed
+Gram: unit orthogonal bumps satisfying the same one-sided support inclusions
+can have all their convolutions outside the test window, making the
+restricted Gram zero. This rules out deductions from support and normalization
+alone. The construction omits ACG's singular-vector equations and is not an
+ACG counterexample. Details:
+`research/operators/B3-203-support-only-gram-obstruction.md`.

@@ -4274,3 +4274,33 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   synthesis Gram on the actual selected vectors, or construct a sequence
   falsifying scale-uniform conditioning. Only after that resume selected-space
   weighted form approximation from B3-201.
+
+### PWPB-03.85 / B3-203 — Coupled-mode obstruction to windowed Gram bounds
+
+- **Question:** Do ACG's one-sided support inclusions, unit norms, and
+  convolution formula suffice to lower-bound the restricted generator Gram?
+- **Prerequisites:** B3-202; ACG §8.3 pair support descriptions and equation
+  (60); support theorem for convolution in log coordinates.
+- **Expected information gain:** Falsify support-only proof strategies and
+  isolate which coupled singular-vector facts a genuine lower bound must use.
+- **Design:** Construct orthonormal unit left modes below the scaled support
+  endpoint and a reflected base mode far to the right; place every
+  convolution outside the fixed multiplicative test window.
+- **Dependencies:** ACG support inclusions `P_t` and equation (60); B3-202's
+  exact windowed Riesz Gram.
+- **Acceptance:** Give an exact support/measure construction with zero
+  restricted Gram while explicitly listing which ACG hypotheses it does not
+  satisfy. Do not present it as a source counterexample.
+- **Verification:** Check the log-coordinate endpoint identity, reflection,
+  support-of-convolution inclusion, normalization and disjointness. No
+  numerical or formal claim is needed.
+- **Disposition:** Such bumps exist: if `A=log(lambda*sigma)`,
+  `B=-log(sigma)`, then `A+B=log(lambda)`; choose `a_j` disjointly in
+  `(A-delta,A)` and `b` in `(B+R,B+R+delta)` with `R>delta`. All convolutions
+  are supported in `(log(lambda)+R-delta, log(lambda)+R+delta)`, outside the
+  window. This rules out support-only lower-bound arguments, not the actual
+  ACG bound; no novelty claim.
+- **Artifact:** `research/operators/B3-203-support-only-gram-obstruction.md`.
+- **Next dependency:** Identify a quantitative consequence of the actual
+  `(1-P_(1/t)) U P_t` singular-vector equations that excludes this escape,
+  or document that the source leaves such a property open.

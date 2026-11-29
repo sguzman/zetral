@@ -4542,6 +4542,23 @@ No ACG counterexample or novelty claim. Full derivation:
 actual selected ACG vectors, or falsify scale-uniform conditioning by a
 source sequence. Then resume weighted-form approximation from B3-201.
 
+### 2026-11-29 B3-203 support-only obstruction
+
+In log coordinates the source support endpoints satisfy
+`log(lambda*sigma)-log(sigma)=log(lambda)`. For unit smooth bumps `a_j`
+supported on disjoint intervals just below `log(lambda*sigma)` and a unit
+bump `b` supported sufficiently far to the right of `-log(sigma)`, all
+convolutions `a_j*b` lie strictly outside the finite test window. Their
+windowed Gram is zero. Hence support inclusions, normalization and
+convolution alone cannot imply a positive lower Gram bound. This model does
+not satisfy the coupled ACG singular-vector equations or selected-index
+rule; it is not an ACG counterexample and does not affect the source theorem.
+Artifact: `research/operators/B3-203-support-only-gram-obstruction.md`.
+
+**Next:** Analyze the actual singular-vector equations and ask which
+source-specific structure forces convolution mass into the test window.
+Any lower-bound proof must use more than the support geometry isolated here.
+
 ### B3-200 strong exhaustion of selected prolate spaces (2026-11-29)
 
 For fixed base scale `sigma`, index `n0`, and positive threshold
