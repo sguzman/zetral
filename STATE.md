@@ -3792,19 +3792,34 @@ the actual selected prolate spans along a specified growing-`lambda` path;
 otherwise derive a source-specific localization/Remez estimate. B3-182 stays
 active.
 
-### 2026-11-29 continuation — B3-199 semilocal mixed-kernel audit
+### 2026-11-29 continuation — B3-199 semilocal mixed-kernel injectivity
 
-ACG's mixed cutoff summand is exactly `Ker((1-P_(1/t)) U P_t)`, the kernel
-of its compact Hankel block. The source retains this summand in its pair
-decomposition and does not establish its vanishing. Prior work proves the
-archimedean block injective and each individual prime block has an
-infinite-dimensional kernel; neither fact determines the full product's
-kernel because Hankel off-diagonal blocks do not multiply independently.
-This corrects the assumption that the near-self-dual pair modes automatically
-span the full support cutoff. It is a source-level reduction, not proof the
-mixed space is nonzero. Details: `research/operators/B3-199-semilocal-mixed-kernel-audit.md`.
+Extended Connes--Consani's non-Blaschke-pole argument from the archimedean
+symbol to the full finite gamma-times-prime product: every pole at `z=-2n`
+survives each local prime factor, and its disk preimages form a non-Blaschke
+sequence. Therefore the full finite-product Hankel block is injective, and
+ACG's mixed summand `Range(P_t) intersect Ker(P_hat_t)` vanishes for every
+scale `t`. The deduction uses CC's published Hardy-pole implication and
+ACG's scale identity; it is not a factorwise multiplication of Hankel
+operators and is not claimed as novel. The mixed-space issue is closed, but
+the weighted-form core needed for selected Gram collapse remains open. Full
+argument and scope: `research/operators/B3-199-semilocal-mixed-kernel-audit.md`.
 
-**Next:** Characterize `Ker((1-P) U P)` for the actual gamma-times-prime
-symbol. If its vanishing remains unresolved, return to the selected-frame
-weighted-form approximation with the mixed summand kept explicit; B3-182
-remains active.
+**Next:** Prove or refute weighted-form approximation of Hardy-kernel test
+vectors by the actual selected prolate spans. B3-182 remains active.
+
+### 2026-11-29 continuation — B3-200 strong exhaustion of selected spaces
+
+For fixed base scale `sigma` and index `n0`, ACG's selected space is the
+finite-rank spectral subspace `Q_t=1_(c,1](P_t P_hat_t P_t)` at
+`t=lambda*sigma`, `c=kappa_n0(sigma)^2>0`. Both cutoffs tend strongly to the
+identity as `t->infinity`, so `A_t=P_t P_hat_t P_t->I` strongly. The bound
+`(1-c)|| (I-Q_t)x || <= ||(I-A_t)x||` proves `Q_t->I` strongly. This
+establishes unweighted ambient exhaustion, not convergence in the Mellin
+weighted form norm and not a lower bound for transported Gram matrices.
+Details: `research/operators/B3-200-strong-exhaustion-of-selected-prolate-spaces.md`.
+
+**Next:** Establish a source-specific estimate for `||E(I-Q_t)F||_2` on the
+actual B3-182 form domain and transported vectors, or produce a counterexample
+from those actual generators. Then resume cross-index, e/f and pole Gram
+blocks. B3-199 has removed the mixed-space component.

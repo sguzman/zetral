@@ -4471,31 +4471,54 @@ approximate identity, so their weighted Rayleigh quotients approach the
 weight at any Lebesgue point. The full Hardy-range weighted-form infimum is
 zero, with no boundedness assumption on `E`. Transfer to an increasing finite
 family requires a weighted form core. ACG does not show that its selected,
-scale-varying prolate spans provide one, and the pair expansion retains
-possible mixed-range components. This is not an actual-frame counterexample
-or a lambda-rate. Details:
+scale-varying prolate spans provide one. B3-199 subsequently proves that the
+mixed-range component vanishes, but that unweighted completeness does not
+give convergence in the weighted form norm. This is not an actual-frame
+counterexample or a lambda-rate. Details:
 `research/operators/B3-198-hardly-weighted-gram-collapse.md`.
 
 **Next:** Test weighted-form approximation of the Hardy kernels by the actual
 selected prolate spans along a specified growing-scale path. If unavailable,
 derive a source-specific localization or finite-dimensional Remez estimate;
-then return to mixed, cross-index and pole Gram blocks.
+then return to cross-index, e/f and pole Gram blocks. The mixed-space
+component is zero by B3-199.
 
-### B3-199 semilocal mixed-kernel audit (2026-11-29)
+### B3-199 semilocal mixed-kernel injectivity (2026-11-29)
 
-The mixed term in ACG's pair expansion is exactly the kernel of its compact
-Hankel block `(1-P_(1/t)) U P_t`. ACG explicitly keeps the mixed summands
-and takes the pair eigenvectors only modulo them. Connes--Consani's
-arXiv:2008.10974v1 proves the archimedean block injective, but an individual
-prime block has the infinite-dimensional kernel `B_p H^2`; neither result
-settles the gamma-times-prime product because the Hankel block of a product
-contains additional mixed terms. This is an audited unresolved dependency,
-not evidence the actual semilocal kernel is nonzero. Details:
+Closed the mixed-space question by extending Connes--Consani's non-Blaschke
+pole argument. At each archimedean pole `z=-2n`, every finite local factor
+`rho_p` is finite and nonzero, so the poles persist in the full product.
+Their Cayley preimages `x_n=1-4/(4n+3)` violate the Blaschke condition;
+therefore the full finite-product off-diagonal Hardy block has trivial
+kernel. ACG's scale factor `t^(2z)` has no zeros or poles and preserves the
+argument, giving `Range(P_t) intersect Ker(P_hat_t)={0}`. This is a
+source-backed deduction, not a novelty claim; it removes the mixed-space
+completeness obstacle but does not establish weighted-form approximation or
+a finite Gram decay rate. Details and the precise Hardy-space scope:
 `research/operators/B3-199-semilocal-mixed-kernel-audit.md`.
 
-**Next:** Characterize the kernel of the full product block from its
-analytic/coanalytic factorization; preserve the mixed space in all finite
-frame estimates until its status is proved.
+**Next:** In B3-182, test weighted-form approximation of normalized
+Hardy-kernel minimizers by the actual selected prolate spans along a fixed
+growing-scale path.
+
+### B3-200 strong exhaustion of selected prolate spaces (2026-11-29)
+
+For fixed base scale `sigma`, index `n0`, and positive threshold
+`c=kappa_n0(sigma)^2`, ACG's selected finite spaces are the ranges of
+`Q_t=1_(c,1](A_t)` at `t=lambda*sigma`, where
+`A_t=P_t P_hat_t P_t`. Since `P_t` and `P_hat_t` both converge strongly to
+the identity as `t->infinity`, `A_t->I` strongly. ACG's compactness result
+makes `Q_t` finite rank, and the spectral inequality
+`(1-c)|| (I-Q_t)x || <= ||(I-A_t)x||` proves `Q_t->I` strongly. Thus the
+selected spaces exhaust the ambient Hilbert space in the unweighted norm.
+This narrows the remaining B3-198 transfer gap to weighted-form convergence
+and the transported convolution synthesis map; no lower Gram bound or
+lambda-rate follows. Full proof and caveats:
+`research/operators/B3-200-strong-exhaustion-of-selected-prolate-spaces.md`.
+
+**Next:** Control `||E(I-Q_t)F||_2` for the actual fixed-index Mellin
+multiplier and transported vectors, or construct an ACG-specific sequence
+showing failure of this weighted-form approximation.
 
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 

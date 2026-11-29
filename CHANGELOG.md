@@ -2013,10 +2013,18 @@ weighted form-core approximation theorem. No actual-generator
 counterexample, lambda-rate, RH consequence or novelty claim. Full note:
 `research/operators/B3-198-hardly-weighted-gram-collapse.md`.
 
-2026-11-29 B3-199 identifies ACG's mixed support-cutoff subspace with the
-kernel of its compact semilocal Hankel block. The source retains this space;
-existing factor results (injective archimedean block, nontrivial single-prime
-kernel) do not decide the full gamma-times-prime product. This is a bounded
-source audit, not a proof the full kernel is nonzero or an ACG Gram
-counterexample. Details:
+2026-11-29 B3-199 extends Connes--Consani's non-Blaschke-pole argument to the
+full finite gamma-times-prime symbol: the archimedean poles at `z=-2n` survive
+each local factor, and their disk preimages violate the Blaschke condition.
+Thus ACG's mixed support-cutoff kernel is zero at every scale. This is a
+source-backed deduction, not a novelty claim; weighted-form approximation
+for the selected Gram frame remains open. Details:
 `research/operators/B3-199-semilocal-mixed-kernel-audit.md`.
+
+2026-11-29 B3-200 proves that ACG's finite selected near-self-dual spectral
+spaces strongly exhaust the ambient Hilbert space as the outer cutoff grows,
+for every fixed positive overlap threshold. This follows from strong
+convergence of the cutoff projections and a spectral-projection error bound.
+It narrows the B3-198 transfer gap to weighted-form convergence and the
+transported synthesis map; it gives no Gram lower bound or decay rate. Full
+proof: `research/operators/B3-200-strong-exhaustion-of-selected-prolate-spaces.md`.

@@ -4138,10 +4138,13 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   frame is not shown to satisfy it. No novelty claim or RH consequence.
 - **Artifact:** `research/operators/B3-198-hardly-weighted-gram-collapse.md`.
 - **Next dependency:** Prove or disprove weighted-form approximation for the
-  actual selected prolate spans along a specified growing-scale path, then
-  resume the mixed and cross-index Gram obligations in B3-182.
+  actual selected prolate spans along a specified growing-scale path. B3-200
+  proves the selected spaces strongly exhaust the ambient Hilbert space, but
+  does not control this weighted topology. Then resume cross-index, e/f and
+  pole Gram obligations in B3-182. The mixed-space component is zero by
+  B3-199.
 
-### PWPB-03.85 / B3-199 — Semilocal mixed-cutoff kernel (bounded audit)
+### PWPB-03.85 / B3-199 — Semilocal mixed-cutoff kernel (closed)
 
 - **Question:** Is `Range(P_t) intersect Ker(P_hat_t)` zero for the actual
   semilocal gamma-times-prime multiplier, or does it contain additional
@@ -4152,16 +4155,50 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
   the support-cutoff Hardy range and whether B3-198's ambient result can be
   transferred through a complete pair basis.
 - **Design:** Reduce the mixed space to the kernel of
-  `(1-P_(1/t)) U P_t`; audit injectivity results for each factor and derive
-  the block-product identity, retaining all mixed Hardy-projection terms.
+  `(1-P_(1/t)) U P_t`; check whether the non-Blaschke poles of the
+  archimedean factor survive the full finite local product.
 - **Acceptance:** Prove injectivity for the full product, construct a
   nonzero full-product kernel vector, or delimit the exact unresolved
   factorization condition. Individual-factor results do not suffice.
-- **Disposition:** The exact kernel identity is established. ACG retains the
-  mixed summands; prior work gives an injective archimedean block and a
-  nontrivial infinite-dimensional kernel for an individual prime block, but
-  neither decides the full product. This is a source audit, not a result on
-  the actual kernel dimension or a finite Gram counterexample.
+- **Disposition:** The finite product has simple poles at every `z=-2n`,
+  `n>=1`, because each local `rho_p(-2n)` is finite and nonzero. Their disk
+  images form a non-Blaschke sequence, so the Connes--Consani Remark 2.1
+  Hardy-pole argument forces every kernel vector to vanish. ACG's scale
+  factor `t^(2z)` does not change the poles. Thus the mixed space vanishes
+  for every scale. This is an extension of prior art, not a novelty claim;
+  no finite Gram counterexample or weighted-form core follows.
 - **Artifact:** `research/operators/B3-199-semilocal-mixed-kernel-audit.md`.
-- **Next dependency:** Characterize the full gamma-times-prime Hankel kernel;
-  until then, retain the mixed component in B3-182 weighted-frame estimates.
+- **Next dependency:** Prove or refute weighted-form approximation of Hardy
+  kernel tests by the selected prolate spans in B3-182.
+
+### PWPB-03.85 / B3-200 — Strong exhaustion of selected prolate spaces
+
+- **Question:** Do ACG's finite selected near-self-dual spaces at
+  `t=lambda*sigma`, with fixed `sigma,n0`, exhaust the ambient Hilbert space
+  strongly as `lambda -> infinity`?
+- **Prerequisites:** ACG v1 equation (60), Lemma 8.6 and Theorem 8.14;
+  strong limits of the support projections; compact positive-operator
+  spectral calculus.
+- **Expected information gain:** Decide whether any remaining obstruction
+  to transferring B3-198 comes from missing unweighted directions or from
+  the weighted form topology and transported-frame synthesis.
+- **Design:** Establish strong convergence of `A_t=P_t P_hat_t P_t` to `I`;
+  use its finite-rank spectral projection above the fixed threshold
+  `c=kappa_n0(sigma)^2` and bound its complement by `||I-A_t||/(1-c)`.
+- **Dependencies:** B3-198 and B3-199; B3-187 for the distinction between
+  strong density and a weighted form core.
+- **Acceptance:** Prove finite rank and strong convergence of the exact
+  ACG-selected spectral subspaces; test whether the conclusion controls
+  weighted form norm or transported convolution vectors.
+- **Verification:** Independently check the functional-calculus inequality,
+  threshold/index correspondence, and fixed ambient-space projection limits;
+  record limitations and do not infer a Gram eigenvalue rate.
+- **Disposition:** `A_t -> I` strongly. For any `0<c<1`,
+  `Q_t=1_(c,1](A_t)` has finite rank and
+  `(1-c)|| (I-Q_t)x || <= ||(I-A_t)x||`; hence `Q_t -> I` strongly.
+  At `c=kappa_n0(sigma)^2`, this is exactly ACG's selected set. Weighted-form
+  convergence and transported-vector frame bounds remain open.
+- **Artifact:**
+  `research/operators/B3-200-strong-exhaustion-of-selected-prolate-spaces.md`.
+- **Next dependency:** Prove a source-specific weighted-form approximation
+  bound or construct an actual ACG sequence that falsifies it.
