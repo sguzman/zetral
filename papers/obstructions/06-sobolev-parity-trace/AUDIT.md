@@ -129,3 +129,25 @@ For \(b_j=0\) the jth negative depth is identically zero; for unattained \(B>0\)
 7. **Arithmetic inversion:** the STS02/STS04 inverse is exact-data analytic continuation/Volterra differentiation of the classical explicit-formula distribution. No stability under finite precision or noisy trace observations is proved, and the source itself acknowledges the Mellin smoothing. Do not market this as a practical zero-finding algorithm.
 
 Disposition: retain as two connected candidate manuscripts pending independent proof and theorem-level prior-art review. The trace paper is an operator realization/inverse of classical explicit-formula data; the endpoint paper is a new generalized-metric asymptotic package, but the Fourier multiplier convention in NIR01 requires verification before treating the indexed lower bound as accepted. No ordinary \(L^2\) spectral asymptotic claim, RH proof, actual off-line zero, independent human review or external submission.
+
+
+## NIR01 Fourier multiplier convention resolved — 2026-11-29
+
+The remaining notation ambiguity in the finite-cardinal interpolation construction is resolved by explicitly defining its differential symbol. With
+\[
+\mathcal F f(z)=\int_{\mathbb R}f(x)e^{izx}\,dx
+\]
+and \(f\in C_c^\infty(\mathbb R)\), integration by parts gives
+\[
+\mathcal F(f')(z)=-iz\,\mathcal F f(z),\qquad
+\mathcal F(i f')(z)=z\,\mathcal F f(z).
+\]
+Therefore define \(D_x:=\partial_x\), not the momentum operator \(-i\partial_x\). Then
+\[
+\mathcal F[p_w(iD_x)\chi](z)=p_w(z)\mathcal F[\chi](z),
+\]
+exactly as needed for the cardinal values. If a conventional self-adjoint momentum symbol \(D_x=-i\partial_x\) were used instead, the printed \(p_w(iD_x)\) would not have this multiplier; the polynomial argument or notation would need to change.
+
+The originating NIR01 text should be edited to state \(D_x=\partial_x\) immediately before the differential-polynomial definition, and its cardinal construction should preferably be rewritten as \(p_w(i\partial_x)\chi\) to remove ambiguity entirely. The finite product \(p_w\) is nonzero at w because all nodes are distinct; \(\widehat\chi(w)\ne0\) by the selected small-support bound. For any other node in the finite symmetric band, the polynomial has an exact zero. Outside that band the modulated box filter has modulus at most \(e^{h/2}/(h(R-U))<r\), and its normalized convolution powers decay as \((r/L_w)^n\). This restores the stated exact cardinal property and its tail estimate under the explicit derivative convention.
+
+The finite-band interpolation proof is therefore algebraically consistent under this convention. It still depends on exact zero locations in the finite band and on the local zero-count estimate for the tail; it is not a zero-independent constructive algorithm. No numerical or formal verification was added.
