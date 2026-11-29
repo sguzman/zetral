@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\title{Finite Pick Matrices and the Limits of Global Positivity Certification}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+We record two complementary facts about the Pick-kernel formulation
+of the Riemann hypothesis. First, a hypothetical off-critical-line
+zero gives a strict negative diagonal-kernel witness near its
+mapped pole, with an explicit margin in terms of the residue and
+the regular part. Second, for every fixed finite set of upper
+half-plane sample points, there are meromorphic functions with
+strictly positive Pick matrices at all those points but with an
+unsampled pole. The perturbation threshold is quantitative and
+depends on the least eigenvalue of the unperturbed finite matrix
+and the operator norm of the perturbation matrix. The second result
+is generic, not specific to the logarithmic derivative of $\xi$.
+The classical RH equivalence is due to Lagarias and Hinkkanen;
+no new RH criterion or finite arithmetic certificate is claimed.
+\end{abstract}
+
+\section{The classical Pick formulation}
+Put
+\[
+ L(s)=\frac{\xi'(s)}{\xi(s)},\qquad
+ h(z)=iL\!\left(\frac12-iz\right),\quad \operatorname{Im}z>0,
+\]
+and, whenever $h$ is holomorphic at the relevant points, define
+\[
+ K(z,w)=\frac{h(z)-\overline{h(w)}}
+              {\pi(z-\overline w)}.
+\]
+A holomorphic function on the upper half-plane is Pick (or
+Herglotz) when its imaginary part is nonnegative. Its
+Nevanlinna kernel is positive semidefinite. On the diagonal,
+\[
+ K(z,z)=\frac{\operatorname{Im}h(z)}{\pi\operatorname{Im}z}.
+\]
+The map $s=\tfrac12-iz$ sends the upper half-plane to
+$\operatorname{Re}s>\tfrac12$, and
+$\operatorname{Im}h(z)=\operatorname{Re}L(s)$.
+Lagarias's theorem, with the half-plane criterion attributed
+there to Hinkkanen, gives the classical equivalence between RH
+and positivity of $\operatorname{Re}(\xi'/\xi)$ on that
+half-plane, equivalently holomorphy and Pick positivity of $h$
+\cite{Lagarias}. This is prior art, not a Zetral discovery.
+
+\section{A local negative witness from an off-line zero}
+\begin{theorem}\label{th:witness}
+Suppose $\rho=\beta+i\gamma$ is a nontrivial zero of $\xi$
+with $\beta>\tfrac12$, of multiplicity $m\geq1$. Let
+\[
+ z_0=i(\rho-\tfrac12)=-\gamma+i(\beta-\tfrac12).
+\]
+Choose $R>0$ so that the closed disk
+$\overline{D(z_0,R)}$ lies in the upper half-plane and contains
+no other mapped zero. Write
+\[
+ h(z)=-\frac{m}{z-z_0}+r(z),\qquad
+ M=\sup_{|z-z_0|\leq R}|r(z)|.
+\]
+For any
+\[
+ 0<\varepsilon<\min\{R,\operatorname{Im}z_0\},
+ \qquad \varepsilon M<m,
+\]
+the point $z_\varepsilon=z_0-i\varepsilon$ lies in the
+upper half-plane and
+\[
+ K(z_\varepsilon,z_\varepsilon)<0.
+\]
+The strict inequality persists on an open neighborhood, which
+therefore contains a point with rational real and imaginary
+parts.
+\end{theorem}
+\begin{proof}
+The logarithmic derivative has residue $m$ at $\rho$.
+Since $d(\tfrac12-iz)/dz=-i$, the transformed function has
+residue $-m$ at $z_0$. At $z_\varepsilon$,
+\[
+ -\frac{m}{z_\varepsilon-z_0}
+ =-\frac{m}{-i\varepsilon}
+ =-\frac{im}{\varepsilon}.
+\]
+Thus
+\[
+ \operatorname{Im}h(z_\varepsilon)
+ \leq-\frac{m}{\varepsilon}+|r(z_\varepsilon)|
+ \leq-\frac{m}{\varepsilon}+M<0.
+\]
+The diagonal identity and $\operatorname{Im}z_\varepsilon>0$
+give the negative kernel value. Continuity gives an open
+negative neighborhood, and density of rational points gives
+a rational sample point in it. If an off-line zero is to the
+left of the critical line, the functional equation supplies
+one to the right, so the same argument applies.
+\end{proof}
+This is conditional on an off-line zero and an isolating disk.
+It does not locate a zero, compute $R$ or bound $M$ effectively.
+No numerical zero input is used.
+
+\section{No finite sample alone certifies the Pick property}
+Fix distinct points $z_1,\ldots,z_n$ in the upper half-plane.
+For $h_0(z)=z+i$, its unnormalized Pick matrix is
+\[
+ (P_0)_{ij}
+ =\frac{h_0(z_i)-\overline{h_0(z_j)}}
+              {z_i-\overline{z_j}}
+ =1+\frac{2i}{z_i-\overline{z_j}}.
+\]
+It is positive definite: it is the sum of the constant
+positive kernel and twice the Hardy kernel on the upper
+half-plane. Let $\lambda_0>0$ be its least eigenvalue.
+Choose $p=a+ib$ in the upper half-plane, outside the sample
+set, with $b\ne\operatorname{Im}z_j$ for every $j$, and put
+\[
+ g(z)=\frac1{p-z},\qquad
+ B_{ij}=\frac{g(z_i)-\overline{g(z_j)}}
+                   {z_i-\overline{z_j}},\qquad C=\|B\|_{\rm op}.
+\]
+The matrix $B$ is Hermitian. Its diagonal entries are
+\[
+ B_{ii}=\frac{\operatorname{Im}g(z_i)}
+                    {\operatorname{Im}z_i}\ne0,
+\]
+so $C>0$. For real $\varepsilon$, the meromorphic function
+$h_\varepsilon=h_0+\varepsilon g$ has Pick matrix
+$P_\varepsilon=P_0+\varepsilon B$ on the fixed samples.
+Weyl's eigenvalue inequality yields
+\[
+ \lambda_{\min}(P_\varepsilon)
+ \geq\lambda_0-|\varepsilon|C.
+\]
+In particular, if
+\[
+ 0<|\varepsilon|<\frac{\lambda_0}{2C},
+\]
+then every eigenvalue of $P_\varepsilon$ remains greater than
+$\lambda_0/2$, although $h_\varepsilon$ has a pole at the
+unsampled point $p$ and is not a Pick function.
+
+\begin{theorem}\label{th:finite}
+No single finite Pick matrix, without additional analytic
+information, implies that a meromorphic function is Pick on
+the entire upper half-plane.
+\end{theorem}
+\begin{proof}
+For any proposed finite sample set the preceding construction
+provides a meromorphic function with a strictly positive Pick
+matrix on that set and a pole at an unsampled point in the
+upper half-plane. A Pick function is holomorphic there, so the
+constructed function is not Pick. The perturbation may be
+chosen below the explicit threshold $\lambda_0/(2C)$.
+\end{proof}
+
+The result concerns the class of all meromorphic functions.
+The perturbation $1/(p-z)$ is not constrained to be of the
+form $i\xi'/\xi(\tfrac12-iz)$. Consequently it is not an
+xi-specific impossibility theorem. Finite data supplemented
+by a separate global growth estimate, pole-exclusion theorem,
+or arithmetic identity could still certify the xi kernel.
+
+\section{Relation to the shifted model-space kernel}
+The first-order shifted-xi kernel in Zetral's B3-08/B3-09
+notes agrees, under RH and the stated local-to-global
+identifications, with the same Nevanlinna kernel. This is a
+normalization and sign check on the conditional model-space
+limit. Its Herglotz measure is built from the zero divisor,
+so the representation does not independently establish RH.
+The classical equivalence already contains the global
+holomorphy requirement; pointwise finite positivity does not
+replace it.
+
+\section{Verification boundary and provenance}
+The local witness and finite-matrix perturbation are the
+B4-02 and B4-03 deductions in Zetral Campaign 87. The
+classical criterion is prior art. The matrix perturbation
+uses only finite-dimensional Hermitian perturbation theory.
+The accompanying Lean statements verify the two scalar
+margin implications, not the complex residue calculation,
+matrix eigenvalue inequality, or xi theorem. These are
+AI-assisted research notes under human direction. Independent
+proof review, full primary-source comparison and publication
+originality review remain outstanding. No RH proof, actual
+off-line zero, numerical witness, or external submission is
+claimed.
+
+\begin{thebibliography}{9}
+\bibitem{Lagarias} J. C. Lagarias, \emph{On a Positivity Property
+of the Riemann $\xi$-Function}, Acta Arith. 89 (1999), 217--234.
+\url{https://websites.umich.edu/~lagarias/doc/positivity.pdf}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,11 @@
+# P10 source and proof audit — 2026-11-29
+
+Pinned baseline c304f72329654027a41faa273eb9b8fa0474941d. Read [B4-01](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/operators/B4-01-pick-kernel-rh-equivalence.md), [B4-02](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/operators/B4-02-offline-pole-witness-and-finite-test-obstruction.md), [B4-03](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/operators/B4-03-quantitative-finite-pick-obstruction.md), Campaign 87 and its closure.
+
+Rechecked variable map s=1/2-iz, Im h=Re xi'/xi and transformed residue -m. The point z0-i epsilon produces -i m/epsilon and hence negative imaginary part once epsilon M<m. Continuity supplies an open neighborhood and rational sample point. This is conditional on an off-line zero and isolating disk, not effective without R,M.
+
+For generic finite data, h0=z+i has strictly positive matrix (constant kernel plus twice the Hardy kernel). The perturbation g=1/(p-z) has Hermitian B and nonzero diagonal when Im p differs from all sample heights, so C>0. Weyl gives the stated strict positivity threshold. The constructed h_epsilon has an unsampled pole; it is not xi-logarithmic-derivative form. Thus this is not an xi-specific finite-sample impossibility theorem.
+
+Prior art is decisive: Lagarias 1999 Theorem 1.1 and equations (1.5),(1.19), together with Hinkkanen attribution, already establish the global RH/Pick equivalence. The Nevanlinna kernel is standard. No novelty claim for the criterion. Disposition: short technical note consolidating a conditional local witness and generic finite-data limitation; its value is clarifying how finite Loewner evidence must be supplemented by global analytic/arithmetic coverage. Not a standalone new RH criterion.
+
+Lean companion checks only scalar pole-dominance and finite eigenvalue-margin arithmetic, not residue calculus or matrix spectral theorem. CI allowlist extended; build pending. Previous run 46302436735 passed for five statements and six PDFs. Current branch head includes its PDF commit cdede624205ef64e92ef074123c4fa49e902e13c. New source/PDF build must verify latest. No external review, novelty decision or submission.
