@@ -4321,6 +4321,38 @@ generic inference, not the actual arithmetic ACG product. Details:
 ACG product has analogous cancellation, or establish a lower bound that
 precludes it. Keep the weaker multi-prime Schatten upper bound distinct.
 
+### PWPB-03.89 / B3-191 prime-pole residue lower bound (2026-11-29)
+
+For distinct primes `p,q`, the nonzero poles `2 pi i n/log(p)` of `rho_p`
+are disjoint from those of `rho_q`. At a `p`-pole, each other finite local
+factor has modulus at least `(1-1/q)/2`; the local residue has magnitude
+`(1-1/p)/log(p)`, and the archimedean factor contributes at least
+`sqrt(log(p)/|n|)`. Therefore every fixed-prime family contributes distinct
+full-symbol residues bounded below by `C_(S,p)|n|^(-1/2)`. This is only a
+scalar pole estimate; it does not bound singular values of the aggregate
+Hankel block. Details: `research/operators/B3-191-multi-prime-pole-residue-lower-bound.md`.
+
+**Next:** Control cross-Gram interactions of prime-pole rank-one kernels,
+including quantitative near-resonances between `n/log(p)` and `m/log(q)`.
+
+### PWPB-03.90 / B3-192 near-resonant pole interactions (2026-11-29)
+
+For distinct primes, `alpha=log(q)/log(p)` is irrational and has infinitely
+many Dirichlet approximants `|alpha*n-m|<1/n`. At those p-poles, the q-local
+factor grows at least linearly in n, so the full scalar residue grows at
+least like `sqrt(n)` rather than being uniformly of `n^(-1/2)` size. In the
+Cayley coordinate, normalized Hardy pole kernels have exact overlap
+`(1+(t-s)^2)^(-1/2)`; the two prime frequencies approach each other along
+these approximants, and their kernels become nearly parallel. This rules out
+uniform Riesz separation and identifies resonant pole clusters as the right
+unit for operator-level estimates. It does not settle cancellation phases or
+the aggregate singular values. Details:
+`research/operators/B3-192-resonant-prime-pole-kernels.md`.
+
+**Next:** Derive the complex rank-one coefficients for a near-resonant
+two-prime pole pair and estimate their combined singular value; then extend
+from a pair to finite resonant clusters.
+
 ### PWPB-03.87 / B3-189 singular-rate regularity falsification (2026-11-29)
 
 An exact compact positive operator on `ell^2` has singular values exactly

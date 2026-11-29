@@ -30,6 +30,27 @@ of sharpness through unitary products, while saying nothing about the
 arithmetic-specific ACG factors. Details:
 `research/operators/B3-190-product-cancellation-sharp-rate.md`.
 
+## 2026-11-29 — PWPB-03.89 prime-pole residue lower bound
+
+For each fixed finite prime in the actual local-factor product, its nonzero
+poles are disjoint from the other prime pole sets. At those poles, other
+finite factors are bounded below in modulus and the gamma factor supplies
+the `|n|^(-1/2)` scale. This yields a precise lower bound on each scalar
+residue, but no singular-value lower bound for the aggregate Hankel operator;
+cross-kernel interactions remain open. Details:
+`research/operators/B3-191-multi-prime-pole-residue-lower-bound.md`.
+
+## 2026-11-29 — PWPB-03.90 near-resonant pole clusters
+
+Dirichlet approximants to `log(q)/log(p)` make distinct p/q pole frequencies
+arbitrarily close. At such p-poles, the q-local factor grows at least
+linearly, making the full scalar residue at least order `sqrt(n)`, while
+the corresponding normalized Hardy kernels become nearly parallel. This
+rules out treating the union of prime-pole kernels as uniformly separated;
+it requires phase-sensitive resonant-cluster estimates. No aggregate
+singular-value conclusion is claimed. Details:
+`research/operators/B3-192-resonant-prime-pole-kernels.md`.
+
 ## 2026-11-29 — PWPB-03.87 singular-value/form regularity obstruction
 
 An exact compact positive model has singular values `n^(-1/2)` and a

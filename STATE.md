@@ -3630,3 +3630,39 @@ arithmetic product remains to be analyzed. Details:
 
 **Next:** Inspect the actual multi-prime block formula for cancellations or
 an arithmetic mechanism yielding a matching lower bound.
+
+### 2026-11-29 continuation — B3-191 prime-pole residue lower bound
+
+For `rho_p(z)=(1-p^{-(1-z)})/(1-p^{-z})`, nonzero poles
+`z_(p,n)=2 pi i n/log(p)` are disjoint across distinct primes, since an
+intersection implies equality of nonzero powers of distinct primes. At a
+`p`-pole, `|Res rho_p|=(1-1/p)/log(p)`, each other local factor has modulus
+at least `(1-1/q)/2`, and the archimedean factor has modulus at least
+`sqrt(log(p)/|n|)`. Hence each fixed-prime family contributes distinct full
+symbol residues with a lower bound `C_(S,p)|n|^(-1/2)`. This source-specific
+scalar estimate does not yield a singular-value lower bound for the sum;
+cross-Gram interactions of the associated rank-one kernels remain open.
+Details: `research/operators/B3-191-multi-prime-pole-residue-lower-bound.md`.
+
+**Next:** Bound the cross-Gram interaction across distinct prime-pole
+families, paying particular attention to near-resonances
+`n/log(p) approx m/log(q)`.
+
+### 2026-11-29 continuation — B3-192 resonant pole kernels
+
+For distinct primes `p,q`, `alpha=log(q)/log(p)` is irrational and
+Dirichlet approximation supplies infinitely many `|alpha*n-m|<1/n`. At the
+corresponding p-pole, `|rho_q| >= (1-1/q)n/(2 pi)`, so after the p-residue,
+archimedean factor and remaining local factors the full-symbol residue is
+at least `c_(S,p,q)sqrt(n)`. The residue family is therefore not uniformly
+of `n^(-1/2)` size. The Cayley image of a pole frequency `t` is
+`x(t)=(2it+1)/(2it-3)`; normalized Hardy reproducing kernels satisfy the
+exact overlap magnitude `1/sqrt(1+(t-s)^2)`. The resonant p/q frequencies
+approach each other, so these kernel families are not a uniformly separated
+Riesz sequence. This points to resonant clusters, with phases retained, as
+the correct unit for aggregate operator analysis. No singular-value lower
+bound follows yet. Details:
+`research/operators/B3-192-resonant-prime-pole-kernels.md`.
+
+**Next:** Compute the combined two-prime rank-one block at a near-resonant
+pair, including exact phases, before claiming reinforcement or cancellation.

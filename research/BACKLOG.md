@@ -3873,6 +3873,53 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
 - **Next:** Analyze the actual multi-prime block formula for arithmetic
   structure preventing or producing cancellation.
 
+### PWPB-03.89 / B3-191 — Prime-pole residue lower bound
+
+- **Question:** Do the distinct prime-pole families in the actual semilocal
+  symbol retain non-negligible residues after multiplication by all other
+  local factors?
+- **Prerequisites:** Local-factor formula for `rho_p`; Connes--Consani
+  equation (16) and Theorem 4.15(ii); pole arithmetic for distinct primes.
+- **Expected information gain:** Obtain a source-specific lower-scale input
+  for the aggregate Hankel singular-value problem.
+- **Design:** Show nonzero pole sets are disjoint, compute the exact local
+  residue, and bound all other factors and the archimedean value from below.
+- **Acceptance:** Exact pole locations, constants and lower bound; clearly
+  separate scalar residues from operator singular values.
+- **Disposition:** At `z_(p,n)=2 pi i n/log(p)`, `|Res rho_p|=(1-1/p)/log(p)`;
+  for `q!=p`, `|rho_q(z_(p,n))| >= (1-1/q)/2`; and the archimedean modulus
+  is at least `sqrt(log(p)/|n|)`. Thus the full-symbol residue is at least
+  `C_(S,p)|n|^(-1/2)`. Distinct poles preclude meromorphic cancellation,
+  but the associated nonorthogonal rank-one operators may still interact.
+  Artifact: `research/operators/B3-191-multi-prime-pole-residue-lower-bound.md`.
+- **Next:** Estimate cross-Gram matrices and quantitative prime-pole
+  near-resonances before drawing any aggregate operator conclusion.
+
+### PWPB-03.90 / B3-192 — Near-resonant prime-pole clusters
+
+- **Question:** How do the rank-one residues from distinct finite primes
+  combine when their pole frequencies are nearly coincident?
+- **Prerequisites:** B3-191; Dirichlet approximation for irrational log
+  ratios; Connes--Consani rank-one pole expansion; Hardy kernel inner products.
+- **Expected information gain:** Determine whether large scalar residues
+  reinforce or cancel and obtain a route to the aggregate singular-value
+  lower tail.
+- **Design:** Derive the near-resonant growth of a local factor at another
+  prime's pole, then compute exact cross-Gram overlap under the Cayley map.
+  Keep complex phases and grouped pair coefficients.
+- **Acceptance:** Prove distinctness and infinitely many near coincidences;
+  exact coefficient and kernel estimates; no scalar-to-operator inference
+  without controlling cross terms.
+- **Disposition:** For `alpha=log(q)/log(p)`, Dirichlet gives infinitely
+  many `|alpha*n-m|<1/n`; then the q-factor at the p-pole is at least
+  `(1-1/q)n/(2 pi)`, and the full residue is at least `c sqrt(n)`. The
+  normalized Cayley Hardy kernels have overlap `1/sqrt(1+(t-s)^2)`, tending
+  to one on these pairs. Thus the union is not uniformly Riesz separated;
+  resonant clusters require joint phase analysis. No singular-value result.
+  Artifact: `research/operators/B3-192-resonant-prime-pole-kernels.md`.
+- **Next:** Analyze exact grouped two-prime residue matrices along continued
+  fraction approximants; then bound the finite-prime cluster tail.
+
 ### PWPB-03.87 / B3-189 — Singular-value decay versus form regularity
 
 - **Question:** Can even sharp `s_n(K) ~ n^(-1/2)` force eigenvectors of
