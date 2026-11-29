@@ -4295,6 +4295,12 @@ ACG claim or settle Hilbert--Schmidt membership. It also does not yield
 regularity for individual singular vectors. Details:
 `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
 
+The block identity `(AB)_(21)=A_(21)B_(11)+A_(22)B_(21)` makes clear that a
+one-prime ideal bound controls only the first term; the other lower-left block
+requires its own estimate or a cancellation argument. The multi-prime
+factorization proves an upper rate by controlling each factor, but no
+aggregate lower rate is supplied.
+
 **Next:** Derive a direct tail lower bound for the actual several-prime
 Hankel block (or identify a cancellation mechanism); separately test whether
 its eigen-equation yields a weighted regularity estimate for fixed `e_n`.

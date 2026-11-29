@@ -3602,3 +3602,14 @@ argument. Details:
 **Next:** Prove ACG-specific smoothing/form-core control or return to a direct
 selected-frame low-weight concentration estimate; continue the separate
 multi-prime aggregate singular-value audit.
+
+### B3-188 follow-up — product-block dependency identity
+
+For `2 x 2` block operators, `(AB)_(21)=A_(21)B_(11)+A_(22)B_(21)`. A
+singular-ideal estimate on just `A_(21)` controls the first summand but says
+nothing about the second unless `B_(21)` is also controlled or cancellation
+is proved. The distributed-gamma factorization in the cited multi-prime
+theorem controls all factors at order `1/(2m)` and supplies an upper bound,
+not an aggregate lower rate. This sharpens the audit of ACG's alternate
+product-block justification but does not invalidate its claimed rate. Details
+are appended to `research/operators/B3-188-semilocal-hankel-rate-audit.md`.

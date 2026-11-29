@@ -3843,6 +3843,13 @@ correspondence.
 - **Next:** Analyze the actual aggregate block's tail lower bound/cancellation;
   do not infer individual eigenvector regularity from singular-value decay.
 
+Follow-up: block multiplication gives `(AB)_(21)=A_(21)B_(11)+A_(22)B_(21)`;
+an ideal bound on one off-diagonal block controls only one summand. The actual
+product argument therefore needs estimates on the other off-diagonal terms
+or a structural cancellation proof. The distributed-gamma factorization
+does give the stated weaker upper order `1/(2m)` but not sharpness. This
+refines the dependency audit without deciding ACG's claimed rate.
+
 ### PWPB-03.87 / B3-189 — Singular-value decay versus form regularity
 
 - **Question:** Can even sharp `s_n(K) ~ n^(-1/2)` force eigenvectors of

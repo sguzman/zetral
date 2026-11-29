@@ -45,6 +45,21 @@ general several-prime case. A direct aggregate lower bound, or an explicit
 analysis of possible cancellation among product-block terms, is still needed
 to certify that sharpness claim.
 
+The block multiplication identity makes the dependency concrete. For
+`2 x 2` block operators `A` and `B`,
+
+    (A B)_(21) = A_(21) B_(11) + A_(22) B_(21).
+
+An ideal estimate on `A_(21)` controls the first term because `B_(11)` is
+bounded, but gives no ideal estimate for the second term unless `B_(21)` is
+also controlled or special cancellation/structure is proved. The
+multi-prime factorization in Theorem 4.19 arranges several quasi-inner
+factors, each with the `1/(2m)` order, and hence proves that slower aggregate
+upper rate. This verifies the upper-bound route but does not yield an
+aggregate lower rate. The present audit does not establish that ACG's
+alternative product-block argument is invalid; it isolates the additional
+block identity/cancellation verification needed to accept it.
+
 This audit does **not** show that ACG's rate is false. It does not show the
 block is Hilbert--Schmidt or non-Hilbert--Schmidt: the multi-prime upper bound
 alone gives no lower estimate on `sum kappa_n^2`. For `m=1`, the cited

@@ -11,6 +11,12 @@ unresolved source-dependency audit, not a disproof or a new asymptotic; the
 multi-prime Hilbert--Schmidt conclusion is not settled by that upper bound.
 Details: `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
 
+Follow-up: the exact block identity `(AB)_(21)=A_(21)B_(11)+A_(22)B_(21)`
+shows why one controlled off-diagonal term alone cannot bound the product
+block; the remaining term needs its own ideal estimate or structural
+cancellation. This identifies the additional dependency without deciding the
+actual ACG rate.
+
 ## 2026-11-29 — PWPB-03.87 singular-value/form regularity obstruction
 
 An exact compact positive model has singular values `n^(-1/2)` and a
