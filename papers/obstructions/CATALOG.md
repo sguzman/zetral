@@ -53,3 +53,5 @@ Prior-art update: Suzuki arXiv:2611.33001v1 provides a local spectral formula fo
 ## P07 normalized Clark common-limit audit
 
 See [07-clark-common-limit/AUDIT.md](07-clark-common-limit/AUDIT.md). Campaigns 86–88 yield a compact candidate paper on scalar shift/heat obstructions and RH-conditional common Hardy-space Clark strong-resolvent endpoint. It is not Suzuki's original arithmetic Hamiltonian, not zero-independent, and not an RH proof. B3-12 multiplicity-fiber model remains separate.
+
+P07 manuscript source now exists at [07-clark-common-limit/paper.tex](07-clark-common-limit/paper.tex), draft v0.1. RH-conditional normalized scalar Clark strong-resolvent endpoint shared by shifted and heat families; no arithmetic Hamiltonian convergence, finite-parameter intertwiner, or zero-independent construction.

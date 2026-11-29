@@ -1,0 +1,394 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Hh}{\mathbb H}
+\newcommand{\F}{\mathcal F}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{A Common Clark Endpoint for Shifted and Heat Deformations of the Riemann \texorpdfstring{$\xi$}{xi} Function}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We compare Suzuki's symmetric horizontal shifts of the Riemann xi function
+with the de Bruijn--Newman heat deformation. Their exact Fourier multipliers
+are different: they agree to second order after the scale $t=2\omega^2$,
+but differ at fourth order. A positive probability mixture of real heat
+times is also impossible by a negative-variance calculation. Under RH, a
+positive rescaling of the imaginary part of Suzuki's Hermite--Biehler pair
+has a nontrivial endpoint limit. Its normalized model-space projections
+converge strongly in a common Hardy space, its alpha=-1 Clark measure is
+the xi zero-divisor measure, and the corresponding scalar Clark operators
+converge in strong-resolvent sense. Under RH, the heat family has the same
+normalized Clark endpoint, so the shifted and heat Clark resolvents have
+the same strong limit at each fixed nonreal spectral parameter. This does
+not give a finite-parameter intertwiner, uniform high-energy control,
+convergence of Suzuki's original arithmetic Hamiltonians, or a
+zero-independent Hilbert--Polya operator. All operator-limit results are
+conditional on RH.
+\end{abstract}
+
+\section{Conventions and the two deformations}
+Put
+\[
+F(z)=\xi\!\left(\frac12-iz\right),\qquad
+A^\omega(z)=\frac12\left[
+ \xi\!\left(\frac12+\omega-iz\right)
++\xi\!\left(\frac12-\omega-iz\right)\right].
+\]
+Suzuki's shifted family is established prior work
+\cite{Suzuki2012}. By substitution,
+\[
+A^\omega(z)=\frac{F(z+i\omega)+F(z-i\omega)}2.
+\]
+For the de Bruijn--Newman family use
+\[
+H_t(y)=\int_0^\infty e^{tu^2}\Phi(u)\cos(yu)\,du,
+\qquad H_0(y)=\frac18\xi\!\left(\frac12+\frac{iy}{2}\right),
+\]
+and set $F_t(z)=8H_t(2z)$. Functional-equation symmetry gives
+$F_0=F$. Its Fourier representation is
+\[
+F_t(z)=8\int_0^\infty \Phi(u)e^{tu^2}\cos(2zu)\,du,
+\qquad
+\partial_tF_t=-\frac14\partial_z^2F_t.
+\]
+All Fourier integrals are locally normally convergent because $\Phi$
+decays super-exponentially. We use the standard real-variable Fourier
+conventions in \cite{Polymath}; no numerical zeros are inputs.
+
+\section{Exact multiplier mismatch and a positive-mixture obstruction}
+The symmetric imaginary translation has multiplier $\cosh(2\omega u)$,
+whereas the heat deformation has multiplier $e^{tu^2}$. Their expansions
+are
+\[
+\cosh(2\omega u)
+ =1+2\omega^2u^2+\frac23\omega^4u^4+O(\omega^6u^6),
+\]
+\[
+e^{2\omega^2u^2}
+ =1+2\omega^2u^2+2\omega^4u^4+O(\omega^6u^6).
+\]
+Equivalently, locally uniformly in $z$,
+\begin{align*}
+A^\omega&=F-\frac{\omega^2}{2}F''
+                 +\frac{\omega^4}{24}F''''+O(\omega^6),\\
+F_{2\omega^2}&=F-\frac{\omega^2}{2}F''
+                 +\frac{\omega^4}{8}F''''+O(\omega^6).
+\end{align*}
+Hence
+\begin{equation}\label{eq:mult}
+A^\omega-F_{2\omega^2}
+=-\frac{\omega^4}{12}F''''+O(\omega^6).
+\end{equation}
+The quadratic coefficient forces $t=2\omega^2$, after which the quartic
+coefficients disagree. Since the Fourier kernel is nonzero and the
+transform is injective on this class, the two deformations are not
+identical at any nonzero scalar time.
+
+A positive probability mixture of heat times is ruled out even more
+directly. Such a representation would require, near $u=0$,
+\[
+\cosh(2\omega u)=\int_{\mathbb R}e^{tu^2}\,d\nu(t),
+\]
+where $\nu$ is a probability measure with an exponential moment near zero.
+Writing $x=u^2$ and comparing coefficients gives
+\[
+\mathbb E_\nu T=2\omega^2,\qquad
+\mathbb E_\nu T^2=\frac43\omega^4.
+\]
+Thus
+\[
+\operatorname{Var}_\nu(T)
+=\frac43\omega^4-4\omega^4
+=-\frac83\omega^4<0
+\]
+for $\omega\ne0$, a contradiction. This excludes positive probability
+mixtures of real heat times, including mixtures with negative time values
+when the requisite moments exist. It does not exclude signed mixtures,
+nonlocal transformations, or general operator intertwiners.
+
+\section{Local zero motion: simple and hypothetical multiple zeros}
+If $r$ is a simple zero of $F$, the implicit-function theorem gives a
+nearby zero branch for each deformation. Writing
+$r+c_2\omega^2+c_4\omega^4+O(\omega^6)$ gives the common quadratic
+coefficient
+\[
+c_2=\frac{F''(r)}{2F'(r)}
+\]
+and the quartic difference
+\[
+c_{4,\mathrm{shift}}-c_{4,\mathrm{heat}}
+=\frac{F''''(r)}{12F'(r)}.
+\]
+This is conditional on a simple selected zero; it does not assume or prove
+simplicity of all xi zeros, and the displayed difference may vanish at a
+particular zero.
+
+For comparison only, suppose an analytic function has a zero of order
+four at $r$. On the scale $z=r+\omega x$, the two leading polynomials are
+\[
+P_{\rm shift}(x)=x^4-6x^2+1,\qquad
+P_{\rm heat}(x)=x^4-6x^2+3.
+\]
+Their four simple roots differ, and Rouch\'e's theorem transfers the
+distinct scaled root clusters to the two deformations for sufficiently
+small positive $\omega$. This conditional local model shows why a
+simple-zero expansion cannot be extended across arbitrary multiplicity
+by continuity. No multiple zero of xi is asserted.
+
+\section{A normalized Hermite--Biehler endpoint under RH}
+For $\omega>0$ define
+\[
+B^\omega(z)=\frac{i}{2}\left[
+ \xi\!\left(\frac12+\omega-iz\right)
+-\xi\!\left(\frac12-\omega-iz\right)\right],
+\quad E^\omega=A^\omega-iB^\omega.
+\]
+Then $E^\omega(z)=\xi(\frac12+\omega-iz)$. Under RH the positive-shift
+pair is Hermite--Biehler. Multiplication of the imaginary component by
+the positive scalar $1/\omega$ preserves this property, so define
+\[
+\widetilde E^\omega=A^\omega-iB^\omega/\omega.
+\]
+Central differences give, locally uniformly,
+\[
+A^\omega\longrightarrow F,\qquad
+B^\omega/\omega\longrightarrow-F',\qquad
+\widetilde E^\omega\longrightarrow E_0:=F+iF'.
+\]
+Let
+\[
+q(z)=-\frac{F'(z)}{F(z)}
+=i\frac{\xi'(\frac12-iz)}{\xi(\frac12-iz)}.
+\]
+Lagarias's criterion implies that, under RH, $q$ is a Herglotz
+function in $\C_+$ \cite{Lagarias}. The limiting inner function is
+\[
+\Theta_0=\frac{E_0^\#}{E_0}
+=\frac{1+iq}{1-iq}.
+\]
+It is nonconstant: a constant $q$ would make $F$ exponential, contrary
+to the even, nonconstant xi function. The normalized inner functions
+\[
+\Theta_\omega=\frac{A^\omega+iB^\omega/\omega}
+                    {A^\omega-iB^\omega/\omega}
+\]
+converge locally uniformly on $\C_+$ to $\Theta_0$.
+
+The model-space kernel is
+\[
+k_\Theta(z,w)=
+\frac{i(1-\overline{\Theta(w)}\Theta(z))}
+     {2\pi(z-\overline w)}.
+\]
+Local uniform convergence gives local uniform kernel convergence.
+For each Hardy kernel, the projected vector is the corresponding
+model-space kernel vector; weak convergence against the dense
+Hardy-kernel span and convergence of diagonal norms give strong
+convergence. Contractivity then extends the result to all of
+$H^2(\C_+)$:
+\[
+P_\omega\longrightarrow P_0\quad\text{strongly}.
+\]
+This is a nontrivial common-space subspace limit after normalization.
+It is distinct from the unnormalized model-space collapse at zero shift.
+No operator resolvent convergence has yet been used.
+
+\section{Clark measure and the limiting scalar spectral model}
+Map $\C_+$ to the disk and write the limiting inner function as
+$\vartheta_0$. For Clark parameter $\alpha=-1$, the associated
+positive-real-part function is
+\[
+C_{-1}(z)=\frac{-1+\Theta_0(z)}{-1-\Theta_0(z)}
+=-iq(z).
+\]
+At a real zero $r$ of $F$ of analytic multiplicity $m_r$,
+\[
+q(z)=-\frac{m_r}{z-r}+\text{holomorphic term}.
+\]
+Consequently $\operatorname{Re}C_{-1}(x+iy)$ has Poisson atom
+\[
+m_r\frac{y}{(x-r)^2+y^2}.
+\]
+There is no continuous component, since $q$ continues meromorphically
+through real intervals away from the zero set. Stirling and the
+absolutely convergent logarithmic derivative of zeta on the positive
+real axis give $q(iy)=O(\log y)$, so
+$\lim_{y\to\infty}\operatorname{Im}q(iy)/y=0$ and there is no linear
+Herglotz mass at infinity. Thus the Clark measure is
+\[
+\mu_0=\sum_{F(r)=0}m_r\delta_r.
+\]
+Clark's model theorem identifies the corresponding unitary with
+multiplication by the disk coordinate on $L^2(\mu_0)$; after Cayley
+transformation this is a self-adjoint multiplication operator on the
+real zero divisor. Each distinct zero gives one eigendirection; analytic
+multiplicity is the atom weight, not geometric dimension. This is the
+zero-defined scalar model already present in the prior B3-09/B3-10
+construction, not a new zero-independent operator.
+
+The finite-shift Herglotz measures also converge vaguely to $\mu_0$.
+Around a limiting zero of order $m$, choose a small contour with no
+boundary zeros. Hurwitz gives exactly $m$ simple real zeros of the
+positive-shift function inside; the contour integral of
+$-q_\omega/(2\pi i)$ converges to $m$. This establishes convergence of
+cluster masses, not by itself operator or resolvent convergence.
+
+\section{Endpoint canonical system and its boundary average}
+The normalized Weyl quotients
+\[
+m_\omega=\frac{B^\omega}{\omega A^\omega},
+\qquad m_0=-\frac{F'}{F}
+\]
+converge locally uniformly on $\C_+$. Under the trace-normalized
+de Branges correspondence, this gives convergence of integrated
+Hamiltonians and finite-interval transfer matrices. It does not give
+pointwise convergence of the Hamiltonian densities.
+
+The quotient $m_0(iy)\sim\frac{i}{2}\log(y/(2\pi))$ grows slowly.
+Coordinate swapping sends it to $m_0^*=-1/m_0\sim2i/\log y$.
+The canonical high-energy theorem applied to this swapped Weyl
+function gives the rank-one initial endpoint average
+\[
+\frac1x\int_0^xH_0(t)\,dt\longrightarrow
+\begin{pmatrix}1&0\\0&0\end{pmatrix}.
+\]
+Regular-variation theory sharpens this to
+\[
+\int_0^x c(t)\,dt\sim\frac{4x}{\log^2(1/x)},\quad
+\int_0^x a(t)\,dt\sim x,\quad
+\int_0^x b(t)\,dt=o\!\left(\frac{x}{\log(1/x)}\right),
+\]
+for $H_0=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$.
+These are asymptotics of primitives, not a pointwise Hamiltonian
+formula or a global operator convergence estimate.
+
+\section{Common Hardy-space Clark strong-resolvent limit}
+For an inner function $\vartheta$ in the disk, write
+\[
+k_0=1-\overline{\vartheta(0)}\vartheta,\qquad
+\widetilde k_0=\frac{\vartheta-\vartheta(0)}{u},\qquad
+c_\alpha=\frac{\alpha+\vartheta(0)}{1-|\vartheta(0)|^2}.
+\]
+The classical Clark rank-one formula is
+\[
+U_\alpha=S_\vartheta+c_\alpha(k_0\otimes\widetilde k_0),
+\]
+with the convention for the rank-one tensor fixed by the linear-first
+inner product \cite{Bessonov}. At $\alpha=-1$ this is the Clark unitary
+whose spectral measure is the zero divisor above.
+
+For each $\omega$, extend the Clark unitary by $-I$ on the orthogonal
+complement of its model space in the same $H^2(\mathbb D)$:
+\[
+\widehat U_\omega
+=P_\omega M_uP_\omega
++c_{-1,\omega}(k_{\omega,0}\otimes\widetilde k_{\omega,0})
+-(I-P_\omega).
+\]
+The inner functions converge locally uniformly; their values at zero
+converge; and the two Clark kernel vectors converge weakly with
+convergent norms, hence strongly. The coefficients converge as well,
+since the nonconstant limiting inner function has
+$|\vartheta_0(0)|<1$. Together with strong projection convergence this
+gives
+\[
+\widehat U_\omega\longrightarrow\widehat U_0
+\quad\text{strongly on }H^2(\mathbb D).
+\]
+Each extended operator is unitary, including the limit, so their
+adjoints also converge strongly.
+
+The point $u=1$ on the unit circle corresponds to spectral infinity.
+The Clark measure has no atom there because the linear Herglotz
+coefficient is zero for every fixed shift and at the endpoint:
+for fixed $\omega>0$, $m_\omega(iy)\to i/\omega$, while for the
+limit $m_0(iy)=O(\log y)$. Hence the Cayley transforms
+\[
+\widehat T_\omega=i(I+\widehat U_\omega)(I-\widehat U_\omega)^{-1}
+\]
+are densely defined self-adjoint operators (acting as zero on the
+model-space complements). For nonreal $z$,
+\[
+(\widehat T_\omega-z)^{-1}=f_z(\widehat U_\omega),\qquad
+f_z(u)=\frac{1-u}{(i-z)+(i+z)u}.
+\]
+The function $f_z$ is continuous on the unit circle for nonreal $z$,
+with $f_z(1)=0$. Strong convergence of the unitaries and their adjoints,
+followed by continuous functional calculus, yields strong-resolvent
+convergence:
+\[
+(\widehat T_\omega-z)^{-1}\longrightarrow
+(\widehat T_0-z)^{-1}.
+\]
+
+Under RH, Rodgers--Tao's $\Lambda\geq0$ and the equivalence
+$\mathrm{RH}\Longleftrightarrow\Lambda\leq0$ give $\Lambda=0$.
+Thus the heat family has only real zeros for $t\geq0$. Its even
+order-one Hadamard product makes $q_t=-F_t'/F_t$ Herglotz; reciprocal-square
+summability gives zero linear coefficient. The Fourier representation
+gives local uniform convergence to $q_0$ as $t\downarrow0$.
+Applying the same Clark/Cayley construction gives the same strong-resolvent
+endpoint for the heat Clark operators. Therefore, with $t=2\omega^2$,
+\[
+(\widehat T_{\rm shift,\omega}-z)^{-1}
+-(\widehat T_{\rm heat,2\omega^2}-z)^{-1}
+\longrightarrow0
+\]
+strongly for every fixed nonreal $z$.
+
+\section{Nonuniformity and scope boundary}
+The common endpoint is not uniform in high energy. For
+$y_\omega=e^{\lambda/\omega}$, fixed $\lambda>0$, the finite-shift
+quotient obeys
+\[
+\omega m_\omega(iy_\omega)/i\to\tanh(\lambda/2),
+\]
+whereas the endpoint quotient gives
+\[
+\omega m_0(iy_\omega)/i\to\lambda/2.
+\]
+The two limits differ. Thus fixed-spectral-parameter strong-resolvent
+convergence does not give uniformity in the spectral parameter, nor does
+it supply a finite-parameter intertwiner or zero-set equality.
+
+The entire construction assumes RH to obtain the Herglotz/HB families
+for all positive shifts and nonnegative heat times. The limit is built
+from the xi zero divisor; it is not independent of zero data. It does
+not identify the operators with Suzuki's original arithmetic Hamiltonians,
+prove convergence of those Hamiltonians, or yield a zero-independent
+Hilbert--Pólya operator. The scalar Clark model retains analytic
+multiplicity as measure weight; it does not create geometric multiplicity
+fibers. B3-12's augmented spectral-basis limit is a distinct construction.
+No novelty claim, independent human review, or external submission is made.
+
+\begin{thebibliography}{10}
+\bibitem{Suzuki2012} M. Suzuki, \emph{A canonical system of differential
+equations arising from the Riemann zeta-function}, RIMS K\^oky\^uroku
+Bessatsu B34 (2012), 397--435.
+\bibitem{Polymath} D. H. J. Polymath, \emph{Effective approximation of
+heat flow evolution of the Riemann xi function}, arXiv:1904.12438.
+\bibitem{RodgersTao} B. Rodgers and T. Tao, \emph{The de Bruijn-Newman
+constant is non-negative}, Forum Math. Pi 8 (2020), e6.
+\bibitem{Lagarias} J. C. Lagarias, \emph{On a Positivity Property of the
+Riemann xi-Function}, Acta Arith. 89 (1999), 217--234.
+\bibitem{Clark} D. N. Clark, \emph{One-dimensional perturbations of
+restricted shifts}, J. Analyse Math. 25 (1972), 169--191.
+\bibitem{Bessonov} R. V. Bessonov, \emph{Truncated Toeplitz Operators of
+Finite Rank}, formula (16).
+\bibitem{EKT} J. Eckhardt, A. Kostenko and G. Teschl,
+\emph{Spectral asymptotics for canonical systems}, J. Reine Angew.
+Math. 736 (2018), 285--315.
+\bibitem{LPW} M. Langer, R. Pruckner and H. Woracek, \emph{Canonical
+systems whose Weyl coefficients have regularly varying asymptotics},
+arXiv:2201.01522v2.
+\end{thebibliography}
+\end{document}
