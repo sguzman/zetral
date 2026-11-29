@@ -1,0 +1,237 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{Local-Weight and Domain Obstructions for a Theta Differential Pencil}
+\author{Zetral research project}
+\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+We classify the positive smooth local densities that can make a
+gauge-conjugated differentiation pencil symmetric on compactly supported
+smooth tests. For the theta gauge in the spectral proposal of Hedenmalm,
+the classification excludes every such density. A separate kernel-vector
+argument excludes arbitrary positive metrics on domains containing a
+specified derivative chain. The zero-generated finite span does not contain
+that chain, so the obstruction cannot be promoted to a general
+impossibility theorem. We identify further failures of the natural
+gauge-weighted graph form and of a transported similarity metric.
+No conclusion about the location or simplicity of zeta zeros is required.
+\end{abstract}
+
+\section{Pencil and scope}
+In logarithmic coordinates write $D=-i\,d/dx$ and let
+$\phi\in C^\infty(\mathbb R;\mathbb R)$.
+The differential expressions of interest are
+\[
+ L=e^{-\phi}De^\phi=D-i\phi',\qquad (LD,L).
+\]
+The question is whether there is a positive inner product
+$\langle\cdot,\cdot\rangle_2$ for which
+\begin{equation}\label{eq:sym}
+ \langle LDu,Lv\rangle_2=\langle Lu,LDv\rangle_2 .
+\end{equation}
+This is symmetry of differentiation for the form induced by $L$.
+We use inner products linear in the first variable.
+The motivating theta boundary problem is due to Hedenmalm
+\cite{Hedenmalm}; the particular positive metric is not supplied
+by the boundary-value correspondence alone. The analysis below
+is a test of specified metric and domain classes, not a claim
+that the proposed zero-generated domain has a given core.
+
+\section{Classification of local densities}
+\begin{theorem}\label{th:local}
+For a positive smooth density $\rho$ on $\mathbb R$,
+identity \eqref{eq:sym} holds for all $u,v\in C_c^\infty(\mathbb R)$
+in $L^2(\rho\,dx)$ if and only if $\rho$ is constant and
+$\phi'^2-\phi''$ is constant.
+\end{theorem}
+\begin{proof}
+Put $s=\tfrac12\log\rho$ and conjugate by the unitary
+$Uu=e^su$ from the weighted space to ordinary $L^2(dx)$.
+This maps compact smooth tests onto themselves. The transformed
+expressions are
+\[
+ A=UDU^{-1}=D+is',\quad
+ B=ULU^{-1}=D-iq,\quad q=\phi'-s'.
+\]
+The formal adjoints are $A^*=D-is'$ and $B^*=D+iq$.
+Integration by parts on the common test space shows that
+\eqref{eq:sym} is equivalent to the differential identity
+$A^*B^*B=B^*BA$. Since $[D,q]=-iq'$,
+\[
+ T=B^*B=D^2+q^2-q'=D^2+V,\qquad V=q^2-q'.
+\]
+Thus
+\begin{equation}\label{eq:defect}
+ A^*T-TA=-i\bigl(V'+s'T+Ts'\bigr).
+\end{equation}
+The coefficient of $D^2$ inside the parentheses is $2s'$.
+A smooth differential expression vanishing on every compact
+smooth test has all its coefficients zero: at any point one
+may prescribe a finite jet by multiplying a polynomial by
+a bump equal to one near that point. Hence $s'=0$ identically.
+With $s$ constant, the remaining defect is
+$-i(\phi'^2-\phi'')'$. This vanishes exactly when the stated
+quantity is constant. Conversely, those two conditions give
+zero defect on compact tests and therefore \eqref{eq:sym}.
+\end{proof}
+
+The theta gauge is the logarithmic-coordinate version of the
+function denoted $\phi_{00}$ in the source. The differentiated
+large-$t$ asymptotics used in Campaign 95 are
+\[
+ \phi'(x)\sim 2\pi e^{2x},\qquad
+ \phi''(x)\sim 4\pi e^{2x}\quad(x\to+\infty).
+\]
+In particular $\phi'^2-\phi''\sim4\pi^2 e^{4x}$ is not
+constant. Theorem~\ref{th:local} excludes every positive smooth
+local density on a domain containing all compact smooth tests.
+The conclusion requires only the displayed growth condition,
+not the location of any zeta zero. Verification of the precise
+theta convention and differentiated asymptotics against the
+primary text remains a source-audit task.
+
+\section{The natural graph form}
+One might instead hope that the particular gauge density
+$\rho=e^{2\phi}$ makes the pencil symmetric. It makes $L$
+unitarily equivalent to $D$, but $D$ in the original variable
+is transformed to $D+i\phi'$. Theorem~\ref{th:local} rules out
+the required symmetry for this density when $\phi$ is nonconstant.
+
+There is nevertheless a valid closed graph form in
+$L^2(e^{2\phi}\,dx)$: its domain is $e^{-\phi}H^1(\mathbb R)$
+and its value is $\|Lu\|_2^2$. The unitary $u\mapsto e^\phi u$
+takes it to $\|Dg\|_{L^2}^2$ on $H^1(\mathbb R)$.
+The graph norm is the usual Sobolev norm, hence the form is
+closed. The associated operator is unitarily equivalent to
+the free Laplacian, with domain $H^2(\mathbb R)$ in the gauge
+coordinate. Its kernel in this Hilbert space is trivial:
+a constant in $L^2(\mathbb R)$ is zero. The formal null function
+$k=e^{-\phi}$ is excluded because its squared weighted norm
+is $\int_{\mathbb R}1\,dx=\infty$.
+Closedness of this graph form does not supply the missing
+pencil symmetry or a zeta spectral correspondence.
+
+\section{A metric-independent domain obstruction}
+\begin{theorem}\label{th:kernel}
+Let $k=e^{-\phi}$. Suppose the functions $k,Dk,D^2k$ belong to a
+domain on which the expressions in \eqref{eq:sym} are defined
+for $u=k$, $v=Dk$. Suppose the target inner product is positive
+definite and faithfully represents the resulting functions.
+If $\phi''$ is not identically zero, \eqref{eq:sym} cannot hold
+for this pair of tests. This applies also to nonlocal metrics.
+\end{theorem}
+\begin{proof}
+Direct differentiation gives $Lk=0$, $Dk=i\phi'k$ and
+$LDk=\phi''k$. Equation \eqref{eq:sym} implies
+\[
+ \|LDk\|_2^2=\langle Lk,LD^2k\rangle_2=0.
+\]
+Positive definiteness forces $LDk=0$, contradicting
+$\phi''k\ne0$.
+\end{proof}
+
+Abstractly this is the necessary invariance of the null space
+of the induced seminorm under differentiation whenever the
+tests and compositions are admitted. It is not necessary to
+assume a local expression for the target metric. A Lean file
+accompanies this manuscript and isolates only the abstract
+algebraic implication; it does not establish the differential
+calculation or the domain hypotheses.
+
+\section{Why the finite zero-generated span escapes the test}
+The source's boundary-value construction, as recorded in
+Campaign 95, uses functions of the form
+\[
+ u_\alpha(x)=e^{-i\alpha x}
+             \int_{-\infty}^x e^{i\alpha y}k(y)\,dy
+\]
+at transform zeros $\alpha$, with the full integral zero.
+We assume the indicated integrals converge and use that
+vanishing to rewrite the ratio as
+\[
+ \frac{u_\alpha(x)}{k(x)}
+ =-\int_0^\infty e^{i\alpha r}
+         e^{-(\phi(x+r)-\phi(x))}\,dr.
+\]
+For the theta growth regime, $\phi''$ is eventually positive
+and $\phi'$ tends to positive infinity. Convexity then gives,
+for each fixed $\alpha$ and all sufficiently large $x$,
+\[
+ \left|\frac{u_\alpha(x)}{k(x)}\right|
+ \leq\int_0^\infty
+    e^{-(\phi'(x)-|\operatorname{Im}\alpha|)r}\,dr
+ =\frac{1}{\phi'(x)-|\operatorname{Im}\alpha|}\longrightarrow0.
+\]
+Each finite linear combination has the same vanishing ratio.
+By contrast,
+\[
+ k/k=1,\qquad Dk/k=i\phi',\qquad
+ D^2k/k=\phi''-\phi'^2 .
+\]
+None of these three ratios tends to zero in the stated theta
+regime. Thus none of $k,Dk,D^2k$ is in the literal finite span.
+This is precisely why Theorem~\ref{th:kernel} is not a
+contradiction on that span. Density, graph closure, and
+whether these vectors enter a completion are different
+questions.
+
+The first-order equation underlying the boundary problem is
+$(D+\alpha)u=Ck$. Solving it with the prescribed initial
+endpoint removes the homogeneous integration constant;
+the second endpoint enforces transform vanishing.
+The displayed integral produces at most one eigenfunction
+direction at a fixed zero in this prescription. This does not
+identify algebraic multiplicity of the analytic pencil with
+geometric multiplicity, nor establish simplicity of zeta zeros.
+The exact complex-parameter endpoint conditions belong to
+the imported boundary problem, not to a new spectral theorem
+proved here.
+
+\section{A similarity metric that fails to factor}
+In the gauge coordinate $g=e^\phi u$,
+$A=e^\phi D e^{-\phi}=D+i\phi'$.
+The metric $\int e^{-2\phi}|g|^2\,dx$ transports the ordinary
+differentiation metric and makes $A$ formally symmetric on
+compact tests. But the metric required by \eqref{eq:sym}
+must factor through $Dg$. If the proposed domain contains
+constants and $e^{-2\phi}$ is integrable, the transported
+metric gives $1$ a finite strictly positive squared norm,
+whereas $D1=0$. Hence it cannot have that factorization
+on this domain. Moreover removing constants by a quotient
+does not give an induced operator $A$ on the quotient if
+$A1=i\phi'$ is nonconstant. The quotient would require
+invariance of the constants. This is a failure of this
+specific similarity-based repair, not of every nonlocal metric.
+
+\section{Conclusions and verification status}
+The local classification is an exact differential calculation.
+The domain theorem adds a distinct necessary condition for
+positive metrics; the finite-span computation makes its
+limitation explicit. Neither result rules out a smaller
+domain that avoids the excluded tests, a different operator
+pencil, or every nonlocal metric. In particular we have not
+proved density of the source's finite span in a zero-independent
+topology, or existence of a self-adjoint realization with
+complete multiplicity-sensitive spectral correspondence.
+
+This AI-assisted draft consolidates the pinned Campaign 95
+checkpoints HP-03.1--HP-03.7 and extends the local-weight
+statement to an explicit if-and-only-if classification for
+arbitrary real smooth gauges. The primary source's abstract
+was retrieved but full text was unavailable in this revision;
+the theta specialization is therefore stated with its explicit
+asymptotic input and remains subject to primary-text checking.
+No originality, independent human review, RH proof, or
+external submission is claimed.
+
+\begin{thebibliography}{9}
+\bibitem{Hedenmalm} H. Hedenmalm, \emph{Spectral interpretation
+of Riemann zeta zeros}, arXiv:2606.17494v1 (2026),
+\url{https://arxiv.org/abs/2606.17494}.
+\end{thebibliography}
+\end{document}
