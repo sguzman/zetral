@@ -70,3 +70,5 @@ P08 duplicate manuscript reconciliation: retain 08-fixed-width-positivity/paper.
 P08-B endpoint multiplier audit now persisted at [08b-endpoint-multiplier/AUDIT.md](08b-endpoint-multiplier/AUDIT.md). The proof matches B1-11/12 contour crossings and residue signs; B1-19 exact exponential type uses the fixed-cutoff TV bound at Θ=1. This is a classical Mellin/convolution reformulation, not a novelty claim. Dated, bibliographed source in revision.
 
 P09 relative-pencil transfer audit is recorded at [09-relative-pencil-transfer/AUDIT.md](09-relative-pencil-transfer/AUDIT.md). It is a negative result about what fixed-low convergence fails to imply; the moving high-block/coupling bounds remain open. No standalone paper is recommended.
+
+P08 completed verification at run 46316821364 (PDF+Lean and P06 rational benchmark) and 46316821371 (independent bootstrap/Rust/precision checks). Both P08-A and P08-B three-page PDFs visually inspected, embedded fonts and no clipping. P09 negative transfer audit recorded; no spectral-transfer theorem or standalone publication pending the moving-block estimates.
