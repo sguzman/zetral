@@ -3744,3 +3744,27 @@ correspondence.
 - **Next:** Continue B3-182 by identifying the actual transported synthesis
   Gram and bounding its full operator-norm difference or directly estimating
   its least eigenvalue; retain mixed e/f, cross-index and pole terms.
+
+### PWPB-03.85 / B3-185 — Low-weight sublevel concentration (bounded criterion)
+
+- **Question:** Can the fixed-index transported Gram be bounded below using
+  the Mellin multiplier `W_n=|M(e_n)|^2`?
+- **Prerequisites:** B3-182; Mellin Plancherel; elementary Chebyshev and
+  Rayleigh quotient bounds; ACG v1 §§8.3--8.5.
+- **Expected information gain:** Rule out a global pointwise multiplier
+  floor and isolate a concrete uncertainty/localization quantity for the
+  actual prolate spaces.
+- **Design:** For `A_a={W_n<a}`, estimate the compressed concentration norm
+  `delta_K(a)=||P_K F^{-1}1_{A_a}F P_K||`; derive the Gram bound and test
+  whether it can beat the form error on a growing parameter path.
+- **Acceptance:** Prove the exact criterion and classify whether the source
+  supplies a usable concentration estimate; attempt a counterexample to any
+  inference from sublevel-set measure alone.
+- **Disposition:** `W_n` is integrable, so `ess inf W_n=0`; a global floor is
+  impossible. If all unit vectors in the selected space place at most
+  `delta_K(a)<1` mass on `A_a`, then `lambda_min(G_K)>=a(1-delta_K(a))`.
+  Infinite measure of `A_a` alone implies no source-frame degeneration.
+  No ACG concentration estimate or numerical Gram was obtained. Artifact:
+  `research/operators/B3-185-weight-sublevel-observability.md`.
+- **Next:** Seek a quantitative ACG prolate concentration estimate, then
+  reinstate cross-index, mixed e/f, and pole blocks.

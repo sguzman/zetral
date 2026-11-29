@@ -4228,3 +4228,20 @@ norm estimate relative to `g_K^Herm`; it must include cross-index, e/f and
 pole interactions. If these are not the same Gram family, stop the transfer
 and continue to estimate the actual B3-182 frame directly. No actual
 finite-scale source degeneration has been shown.
+
+### PWPB-03.85 / B3-185 low-weight concentration criterion (2026-11-29)
+
+For fixed `e_n`, the one-index transported Gram is a compression of the
+Mellin multiplication weight `W_n=|M(e_n)|^2`. Since `W_n` is integrable,
+Chebyshev gives finite measure for every `{W_n>=a}`, so `ess inf W_n=0`.
+This rules out a global multiplier-floor proof but does not imply the
+prolate compression has small minimum. The exact alternative is to bound
+`delta_K(a)=sup_{u in selected span, ||u||=1}(1/(2pi))int_{W_n<a}|M(u)|^2`;
+then `lambda_min(G_K)>=a(1-delta_K(a))`. For the RH application this must
+dominate the coefficient-form error from B3-182 relatively. This is only a
+conditional one-index criterion; it gives no bound for actual ACG modes or
+the mixed/pole Gram. Details: `research/operators/B3-185-weight-sublevel-observability.md`.
+
+**Next:** Prove or refute a source-specific bound for the compressed
+low-weight concentration of the selected prolate modes, then include the
+cross-index, e/f and pole blocks. No ACG Gram computation was performed.

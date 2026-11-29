@@ -219,6 +219,18 @@ Any transfer from the Hermite-limit minimum must control that error relative
 to the minimum itself; B3-184 gives the exact Weyl bound and a scalar
 countermodel to inferring such control from fixed-dimension convergence.
 
+## Why a global multiplier floor cannot solve the one-index bound
+
+For the fixed-index e-family, `W_n(t)=|M(e_n)(it)|^2` is integrable on the
+Mellin line. Chebyshev therefore implies that each superlevel set
+`{W_n >= a}` has finite measure, so every positive sublevel set
+`{W_n < a}` has infinite measure and `ess inf W_n=0`. A uniform lower bound
+cannot come from a positive pointwise floor on the whole line. This does
+not show the prolate compression is ill-conditioned: its mode vectors may
+have small mass on the low-weight set. B3-185 gives the exact conditional
+replacement, a compressed concentration estimate on that set, and states
+what it does and does not imply.
+
 Next derive quantitative estimates for the weighted observability infimum,
 starting in the archimedean prolate regime. In parallel, determine whether
 the prime-side/archimedean structure makes cross-`n` and e/f blocks vanish,

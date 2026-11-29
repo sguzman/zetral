@@ -1877,3 +1877,10 @@ alone does not control a growing-dimension path. ACG's cited fixed-mode
 prolate approximation has mode-dependent constants, and §8.8 leaves the
 growing Gram estimate open. This does not show an actual ACG Gram failure.
 Details: `research/operators/B3-184-diagonal-hermite-transfer.md`.
+
+2026-11-29 follow-up: B3-185 rules out a global pointwise lower bound for
+the fixed-index Mellin weight, since its squared modulus is integrable. A
+valid Gram lower bound instead requires controlling how all selected
+prolate modes concentrate on the low-weight set. The resulting exact
+conditional criterion does not establish such concentration for ACG.
+Details: `research/operators/B3-185-weight-sublevel-observability.md`.

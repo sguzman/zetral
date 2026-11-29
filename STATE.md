@@ -3508,3 +3508,21 @@ includes cross-index, mixed e/f, and pole blocks. If that identification
 fails, continue with a direct source estimate of the B3-182 Gram instead of
 transferring the Hermite result. PWPB-03.4 operator extraction remains an
 independent high-priority direction.
+
+### 2026-11-29 continuation — B3-185 low-weight concentration criterion
+
+For a fixed smoothing vector `e_n`, the source weight
+`W_n=|M(e_n)|^2` is integrable on the Mellin line. Chebyshev shows every
+positive superlevel set has finite measure, hence `ess inf W_n=0`; a global
+pointwise multiplier floor cannot supply the needed frame bound. This does
+not imply the prolate compression degenerates. The exact valid replacement
+is a concentration estimate: if every unit vector in the selected mode
+space puts at most `delta_K(a)<1` Mellin mass in `{W_n<a}`, then its Gram
+minimum is at least `a(1-delta_K(a))`. A scale-dependent application still
+must beat the B3-182 form error relatively and does not cover mixed or pole
+blocks. Details: `research/operators/B3-185-weight-sublevel-observability.md`.
+
+**Next:** Seek a source-specific uncertainty/localization estimate for this
+compressed sublevel concentration; do not infer frame degeneration from the
+infinite measure of the sublevel set. Then return to cross-index, mixed e/f,
+and pole terms in the actual concatenated Gram.
