@@ -2938,3 +2938,19 @@ audited, and is a one-window result, not a uniform zero-free method. Neither
 the count nor zero data selected the arithmetic trial. Full artifact:
 `research/workbench/WB-0009/v1/reproductions/run-46283383387/`. The primitive
 autocorrelation implementation remains the next audit target.
+
+### Primitive-correlation cross-check — PWPB-03.163 / B3-164 (2026-11-29)
+
+The Arb evaluator now refuses interval shifts whose full ball crosses a mesh
+cell. Each degree-five interpolant is checked at a seventh point against a
+fresh direct correlation evaluation. A second implementation loops over all
+unshifted/shifted cell pairs, computes their overlap, and integrates the
+product polynomial; it agrees with the adjacent-cell correlation formula at
+every queried shift. Actions run `46284349692` passed N=1 and N=2 with the
+same residual and count bounds. Script hash:
+`2c72493114ebc300184f668727463d96cbeca429279fe643179c0d5bb1df945c`;
+full artifact is under
+`research/workbench/WB-0009/v1/reproductions/run-46284349692/`. This checks
+cell geometry and polynomial-shift assembly but shares the polynomial
+integration primitives; the full Weil-kernel sign/normalization and a fully
+independent primitive-norm evaluation remain open.

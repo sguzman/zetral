@@ -224,9 +224,35 @@ The second run's complete artifact is preserved under
 zero-counter source SHA-256 is
 `5ff79a172437b62cd311e46658d013f3eae6070d5737ea3a2bbba0e68268de32`.
 
+## Primitive-correlation implementation cross-check
+
+The initial implementation selected the spline cell containing the midpoint
+of an interval argument. The revised `cell` routine now certifies that the
+entire Arb ball has the same floor after division by the mesh width; it aborts
+if a prime-log ball crosses a cell boundary. Each degree-five interpolation
+is additionally checked at a seventh point against a fresh direct
+correlation evaluation. For every queried shift, the primitive correlation
+is also independently reassembled by intersecting every unshifted and
+shifted spline-cell pair, then integrating the overlap polynomial. This
+pairwise decomposition agrees with the adjacent-cell decomposition used by
+the main evaluator. The degree-at-most-five fact is proved analytically from
+integrating products of piecewise quadratics; the extra-point check is a
+runtime consistency guard, not its proof.
+
+Actions run `46284349692` passed N=1/N=2, including all cell guards,
+out-of-sample interpolation checks, pairwise correlation comparisons, the
+N=2 residual interval, and the zero-count overlay. The residual and count
+outputs agree with the previous runs. The updated script SHA-256 is
+`2c72493114ebc300184f668727463d96cbeca429279fe643179c0d5bb1df945c`; the
+complete artifact is preserved under
+`research/workbench/WB-0009/v1/reproductions/run-46284349692/`. This provides
+an independent check of the cell-overlap assembly, while sharing polynomial
+integration primitives with the main path; it does not independently audit
+the full Weil explicit-formula kernel or Turing-count routine.
+
 Next bounded investigation: independently audit the primitive
-autocorrelation formula-to-code path, including cell selection for interval
-prime logarithms, polynomial interpolation, and the sign/normalization in the
-explicit-formula kernel. This low-window count imports FLINT's Turing-count
+explicit-formula kernel's sign and normalization against Suzuki's primary
+equations and B3-147, then perform one genuinely independent evaluation of
+the N=2 primitive norm. This low-window count imports FLINT's Turing-count
 implementation and provides no uniform zero-free isolation procedure for
 later windows.

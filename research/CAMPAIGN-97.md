@@ -3696,6 +3696,16 @@ isolation data; that library implementation is not independently audited
 here. Neither zero data nor the count selects the trial vector. Both raw runs
 are archived under `research/workbench/WB-0009/v1/reproductions/`.
 
+The follow-up code audit adds a strict Arb cell-containment guard for every
+interval shift, a seventh-point check on each degree-five interpolant, and a
+second correlation decomposition that intersects all shifted/unshifted cell
+pairs. Actions run `46284349692` passed these checks for N=1 and N=2, with
+the same residual and count enclosures. This cross-check shares polynomial
+integration primitives with the main evaluator, so it does not yet constitute
+a fully independent Weil-kernel implementation. The source hash and complete
+artifact are preserved in
+`research/workbench/WB-0009/v1/reproductions/run-46284349692/`.
+
 The spectral theorem gives reciprocal-zero localization and a cluster mass
 interval; in general a separate one-zero count is required to read off an
 individual analytic multiplicity. The exact two-point model falsifies

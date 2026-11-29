@@ -2842,8 +2842,12 @@ about that structure until its interval artifact is read.
   band. Thus this one cluster contains one simple zero under RH and the
   imported spectral correspondence. This is an a posteriori library count,
   not an independent audit of FLINT's Turing implementation or a uniform
-  isolation theorem. The primitive autocorrelation code still needs
-  independent formula-to-code audit. Full lemma and two-point counterexample:
+  isolation theorem. The primitive correlation now has an interval-cell
+  containment guard, a seventh-point interpolation check, and a second
+  all-cell-pairs overlap decomposition; run `46284349692` passed those checks.
+  Both paths share polynomial integration primitives, and the Weil-kernel
+  sign/normalization still needs a source-level audit plus an independent
+  primitive-norm calculation. Full lemma and two-point counterexample:
   `research/operators/B3-164-arithmetic-residual-spectral-localization.md`.
   Do not perform expensive local computation or use zeros as construction
   data.
