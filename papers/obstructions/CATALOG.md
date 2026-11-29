@@ -30,3 +30,8 @@
 ## Detailed intake complete
 
 See [INDEX.md](INDEX.md) for the screened 95-campaign snapshot and editorial priorities. The preliminary cluster count is not a final paper count. Proof-level constituent review and originality assessment remain pending.
+
+
+## P16 integrity audit
+
+The arithmetic-certificate campaign has a separate evidence/limitations review at [16-arithmetic-certification/AUDIT.md](16-arithmetic-certification/AUDIT.md). It distinguishes the corrected h=1.95 frozen comparison, the h=2.51 compressed 52x52 candidate, and Campaign 76's four direct original-form entry enclosures. No full 52x52 original-form evaluation is claimed; publication drafting is deferred pending the stated core-continuity and independent full-matrix gates.
