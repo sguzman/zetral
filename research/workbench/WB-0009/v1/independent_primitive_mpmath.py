@@ -9,7 +9,6 @@ This is a numerical cross-check, not an interval certificate.
 import re
 import sys
 from fractions import Fraction as F
-from math import floor
 
 import mpmath as mp
 from sympy import primerange
@@ -107,7 +106,8 @@ def interpolate(samples, xs):
 
 def build_correlation(cells, h, N):
     polys = {}
-    for ell in range(-4 * N, 4 * N):
+    mesh_cells = 2 * N * 2**N
+    for ell in range(-mesh_cells, mesh_cells):
         xs = [F(r + 1, 7) * h for r in range(6)]
         vals = [correlation_at(cells, h, ell * h + x) for x in xs]
         polys[ell] = interpolate(vals, xs)
@@ -127,6 +127,7 @@ def eval_poly(c, x):
 
 def weil_norm(polys, hrat, N):
     h = mp.mpf(hrat.numerator) / hrat.denominator
+    mesh_cells = 2 * N * 2**N
     def phi(x):
         if x <= -2 * N or x >= 2 * N:
             return mp.mpf("0")
@@ -135,7 +136,7 @@ def weil_norm(polys, hrat, N):
 
     p0 = eval_poly(polys[0], mp.mpf("0"))
     total = mp.mpf("0")
-    for ell in range(-4 * N, 4 * N):
+    for ell in range(-mesh_cells, mesh_cells):
         a, b = ell * h, (ell + 1) * h
         total += mp.quad(lambda x: phi(x) * (mp.exp(x / 2) + mp.exp(-x / 2)), [a, b])
     total -= (mp.log(mp.pi) + mp.euler) * p0
@@ -152,7 +153,7 @@ def weil_norm(polys, hrat, N):
         return mp.exp(-x / 2) * (-3 * p0 * exprel(-3 * x / 2) - psi1(x)) / (2 * exprel(-2 * x))
 
     total += mp.quad(arch0, [0, h])
-    for ell in range(1, 4 * N):
+    for ell in range(1, mesh_cells):
         a, b = ell * h, (ell + 1) * h
         total += mp.quad(lambda x: -mp.exp(-x / 2) * (phi(x) + phi(-x)) /
                          (1 - mp.exp(-2 * x)), [a, b])
