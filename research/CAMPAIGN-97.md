@@ -4299,7 +4299,9 @@ The block identity `(AB)_(21)=A_(21)B_(11)+A_(22)B_(21)` makes clear that a
 one-prime ideal bound controls only the first term; the other lower-left block
 requires its own estimate or a cancellation argument. The multi-prime
 factorization proves an upper rate by controlling each factor, but no
-aggregate lower rate is supplied.
+aggregate lower rate is supplied. Its `O(n^(-1/(2m)))` estimate implies
+Schatten `S_r` membership for `r>2m` only; no endpoint or Hilbert--Schmidt
+conclusion follows for `m>1`.
 
 **Next:** Derive a direct tail lower bound for the actual several-prime
 Hankel block (or identify a cancellation mechanism); separately test whether

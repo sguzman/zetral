@@ -3849,6 +3849,8 @@ product argument therefore needs estimates on the other off-diagonal terms
 or a structural cancellation proof. The distributed-gamma factorization
 does give the stated weaker upper order `1/(2m)` but not sharpness. This
 refines the dependency audit without deciding ACG's claimed rate.
+It implies membership in Schatten `S_r` for `r>2m`, but gives no endpoint
+conclusion, including Hilbert--Schmidt membership for multiple primes.
 
 ### PWPB-03.87 / B3-189 — Singular-value decay versus form regularity
 

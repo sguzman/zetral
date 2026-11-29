@@ -17,6 +17,10 @@ block; the remaining term needs its own ideal estimate or structural
 cancellation. This identifies the additional dependency without deciding the
 actual ACG rate.
 
+The same multi-prime upper estimate implies Schatten `S_r` membership for
+`r>2m`, but says nothing at `r=2m`; for multiple finite primes it therefore
+does not decide Hilbert--Schmidt membership.
+
 ## 2026-11-29 — PWPB-03.87 singular-value/form regularity obstruction
 
 An exact compact positive model has singular values `n^(-1/2)` and a

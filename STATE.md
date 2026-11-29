@@ -3613,3 +3613,6 @@ theorem controls all factors at order `1/(2m)` and supplies an upper bound,
 not an aggregate lower rate. This sharpens the audit of ACG's alternate
 product-block justification but does not invalidate its claimed rate. Details
 are appended to `research/operators/B3-188-semilocal-hankel-rate-audit.md`.
+The multi-prime upper order implies membership in Schatten `S_r` for every
+`r>2m`; it gives no endpoint conclusion at `r=2m`, and in particular does not
+settle Hilbert--Schmidt membership when `m>1`.

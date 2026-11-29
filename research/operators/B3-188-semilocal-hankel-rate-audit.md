@@ -60,6 +60,13 @@ aggregate lower rate. The present audit does not establish that ACG's
 alternative product-block argument is invalid; it isolates the additional
 block identity/cancellation verification needed to accept it.
 
+One immediate Schatten consequence of the published upper estimate is
+`K in S_r` for every `r>2m`, since
+`sum_n s_n(K)^r <= C^r sum_n n^(-r/(2m)) < infinity`. At `r=2m` this
+comparison is harmonic and gives no conclusion; for the Hilbert--Schmidt
+case `r=2`, it gives no conclusion when `m>1`. No lower bound in the theorem
+decides these endpoints.
+
 This audit does **not** show that ACG's rate is false. It does not show the
 block is Hilbert--Schmidt or non-Hilbert--Schmidt: the multi-prime upper bound
 alone gives no lower estimate on `sum kappa_n^2`. For `m=1`, the cited
