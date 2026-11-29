@@ -9,7 +9,7 @@
 \newcommand{\sinc}{\operatorname{sinc}}
 \title{Small-Window Asymptotics for Weil-Form Differentiation Spectra}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -227,19 +227,40 @@ The scaled forcings are $\cosh(ay)$ and $\sinh(ay)/a$, with
 errors $O(a^2)$ from $1$ and $y$ in $L^2$.
 Since $c=\ell-\log(4\pi)-\gamma_E+O(a^2)$, both forcing and
 resolvent perturbation errors are $o(c^{-2})$.
-Let $f=\sinc s=\sin(s)/s$ and $H=F_1[b_0]$. We obtain
+Let $f=\sinc s=\sin(s)/s$ and $H=F_1[b_0]$. The exact scalar resolvent identity applied first with $g=1$
+and then with $g(y)=y$, paired against $h_s$, gives the
+second-order terms as well:
 \begin{align*}
- E&=f-H/c+O(c^{-2}),\\
- O&=-i\{f'-(H'+f')/c\}+O(c^{-2}).
+ E(s)&=f(s)-\frac{H(s)}c+
+       \frac{\langle B1,Bh_s\rangle}{2c^2}
+       +o_K(c^{-2}),\\
+ O(s)&=-i\left\{f'(s)-\frac{H'(s)+f'(s)}c\right\}
+       +\frac{\langle By,Bh_s\rangle}{2c^2}
+       +o_K(c^{-2}).
 \end{align*}
-The estimates hold locally uniformly in the complex plane.
-In particular the phase-$\pi$ characteristic is, up to a nonzero
-constant, $Y=E+isO$. Put $G=(sH)'+sf'$. The second-order identity is
+Here $K$ is any fixed compact set of $s$ values. To see the
+first second-order term explicitly, use
+\[
+ \langle cR_c1,h_s\rangle
+ =\langle1,h_s\rangle-c^{-1}\langle B1,h_s\rangle
+ +c^{-2}\langle B1,cR_cBh_s\rangle;
+\]
+the last pairing tends locally uniformly to
+$\langle B1,Bh_s\rangle$. The same identity with $g=y$
+gives the second line. The bounded perturbation $E_a$ and
+the forcing errors are $o_K(c^{-2})$, since
+$\|E_a\|=O(a)$, the forcing error is $O(a^2)$, and
+$a c\to0$ as $a\downarrow0$. Thus, for
+$H_2(s)=\tfrac12\langle B1,Bh_s\rangle+
+                  \tfrac{is}{2}\langle By,Bh_s\rangle$,
+the phase-$\pi$ characteristic $Y=E+isO$, up to a nonzero
+constant, satisfies
 \begin{equation}\label{eq:char}
- Y(s)=\cos s-G(s)/c+H_2(s)/c^2+o(c^{-2}),
+ Y(s)=\cos s-\frac{G(s)}c+\frac{H_2(s)}{c^2}
+                 +o_K(c^{-2}),
+ \qquad G=(sH)'+sf'.
 \end{equation}
-where $H_2(s)=\tfrac12\langle B1,Bh_s\rangle+
-                  \tfrac{is}{2}\langle By,Bh_s\rangle$.
+All error terms are locally uniform in the complex plane.
 All these coefficients are entire, by local uniform integrability,
 and the real-axis characteristic has real values by parity.
 

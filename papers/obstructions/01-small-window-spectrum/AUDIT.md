@@ -32,3 +32,8 @@ Important P01 phase-index discontinuity fix is preserved: estimate uniform only 
 
 ## Explicit kernel-formula checks — 2026-11-29
 Direct calculation confirms the endpoint multiplier: the omitted-shift pieces integrate to (1/2)log(2/(1-y))+(1/2)log(2/(1+y))=log 2-(1/2)log(1-y^2), while the two interior differences combine to (1/2)∫(g(y)-g(v))/|y-v|dv. This confirms b0 and the coefficient 1/2 in Bg. For g(y)=exp(isy), the v<y integral (length 1+y) contributes Cin(s(1+y))+iSi(s(1+y)); the v>y integral (length 1-y) contributes Cin(s(1-y))-iSi(s(1-y)). Their sum gives the +i[Si(s(1+y))-Si(s(1-y))]/2 term in Q_s. Thus the published sine-integral sign/order is correct. With the linear-first inner product and h_s=e^{-i\bar{s}y}, the second-order scalar resolvent pairing produces H2=(1/2)<B1,Bh_s>+(is/2)<By,Bh_s>, as in paper.tex. These elementary calculations are now written directly into the manuscript.
+
+## P01 second-order scalar pairing — 2026-11-29
+The manuscript now displays the second-order terms in E and O individually. For g=1 and g=y, the exact identity <cR_c g-h? > is used in the stated form
+<cR_c g,h_s>=<g,h_s>-c^{-1}<Bg,h_s>+c^{-2}<Bg,cR_c Bh_s>.
+Uniform strong convergence of cR_c on the compact set {Bh_s:s∈K} gives the limiting pairings. The bounded operator perturbation contributes O(a/c), forcing deviations contribute O(a^2), both o(c^-2) because a c->0. The F_1 normalization contributes exactly 1/2, and the coefficient multiplying O is is, yielding H2=(1/2)<B1,Bh_s>+(is/2)<By,Bh_s>. This closes the previously compressed step from the first-order E/O estimates to the second-order characteristic. Draft promoted to v0.2.
