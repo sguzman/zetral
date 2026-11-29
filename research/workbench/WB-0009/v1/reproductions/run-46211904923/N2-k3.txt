@@ -1,0 +1,7 @@
+N 2 k 3 dim 14 prime powers 24 largest prime power 53
+S_k [2.88347862801946559390763112190e-7 +/- 3.59e-37]
+trace [2.62956811700962600001348924187e-7 +/- 8.71e-38]
+D_{N,k} [2.5391051100983959389e-8 +/- 4.15e-28]
+2/T^2k [2.5392440397877203271e-8 +/- 3.54e-28]
+strict test D < 2/T^2k certified: True
+time 0.3 s (functionals 0.3 s)

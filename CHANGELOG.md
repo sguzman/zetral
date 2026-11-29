@@ -67,6 +67,16 @@ Nix shell with Python 3.12, and added a read-only Actions workflow for the
 smallest certificate row. Details:
 `research/operators/B3-147-wb0009-arithmetic-matrix-audit.md`.
 
+B3-148 closes the cited analytic prerequisite at a conditional proof-audit
+level: the explicit mean-zero dyadic spline sampling spaces are dense, and
+their even compression traces converge to the distinct-ordinate moments under
+RH and the stated reciprocal-square summability. B3-149 adds an exact 2D
+counterexample showing generic finite compression defects need not be moments
+of a positive measure. Neither result establishes the same obstruction or
+positivity for WB-0009's arithmetic rows. Details:
+`research/operators/B3-148-dyadic-window-density-audit.md` and
+`research/operators/B3-149-finite-compression-defect-moments.md`.
+
 Actions run `46211019126` then reproduced the smallest row with the pinned
 source and dependency hashes. Arb certified `D_(1,9)=[3.9465301437298266590e-21
  +/- 1.84e-41] < 2/(14.134)^18=[3.9469209657407017402e-21 +/- 3.67e-41]`,
@@ -78,11 +88,14 @@ true and all displayed centers matching Table 1. All raw outputs are under
 `research/workbench/WB-0009/v1/reproductions/run-46211227013/`. Independent
 algorithm verification remains open; no global simplicity or Hilbert–Pólya
 conclusion. The pinned, separately written 40-digit mpmath implementation's
-N=1 output independently matches Arb's printed values, with the defect
-agreeing to 12 significant digits; detailed output is preserved under
-`research/workbench/WB-0009/v1/reproductions/run-46211878696/`. Full N=1..4
-comparison run `46211904923` is in progress. This is floating-point evidence,
-not an interval proof.
+N=1..4 outputs match Arb at their printed precision; detailed outputs are
+preserved under `research/workbench/WB-0009/v1/reproductions/run-46211878696/`
+and `research/workbench/WB-0009/v1/reproductions/run-46211904923/`. This is
+floating-point evidence, not an interval proof. B3-148 now audits the
+finite-window density lemma and trace-limit proof under its stated
+assumptions. B3-149 records a generic finite-compression moment obstruction;
+testing the actual N=1 arithmetic moment sequence is the next experiment.
+No independent Zetral implementation has yet been written.
 
 ## 2026-11-28 — PWPB-03.54 scale-explicit isolated tail
 

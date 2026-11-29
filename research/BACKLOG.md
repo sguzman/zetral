@@ -1,6 +1,6 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-11-28. This is a prioritized queue, not a claim that any open
+Updated: 2026-11-29. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
@@ -78,14 +78,17 @@ analytic theorems and from any RH implication.
   conditional on RH and dense Hilbert–Schmidt compressions. This is a useful
   bridge between the simple spectrum of Suzuki's scalar operator and analytic
   multiplicity diagnostics, but not geometric multiplicity or a global
-  simplicity proof. The finite-element density proof and independent
-  validation remain open. B3-147 hand-audits the matrix/sign formulas and
+  simplicity proof. B3-147
   reproduced all six rows with pinned code/dependencies on Actions; the Arb
-  intervals match the paper's displayed values through height 97.632. This is
-  the same submitted algorithm, not independent validation. A separately
-  written mpmath implementation is now in the workflow as a floating-point
-  cross-check for N=1..4. Next compare its output and reconstruct the N=1
-  matrices. Do not use the unrelated arXiv
+  intervals match the paper's displayed values through height 97.632. A
+  separately written mpmath implementation agrees through N=4 at its printed
+  precision, but has no error bounds. Both are checks of the proposal's code,
+  not independent Zetral implementations. B3-148 audits the dyadic-window
+  density and compression trace-limit argument under RH and the stated
+  summability. B3-149 gives an exact generic compression counterexample to
+  treating finite defects as positive moments. Next test the actual N=1
+  arithmetic defects for Hankel positivity; this has not yet been computed.
+  Do not use the unrelated arXiv
   identifier embedded in the PDF as its bibliographic source. Details:
   `research/operators/B3-146-trace-power-multiplicity-defect.md`.
 
@@ -2309,3 +2312,38 @@ construction, exact spectral correspondence, and independent audits. Use
 finite frontier extensions only when evidence shows that they address a stated
 analytic or spectral bottleneck. Check primary literature during material
 campaign transitions; do not imply background monitoring between sessions.
+
+## PWPB-03.148 — Dyadic-window density and trace limit (closed at bounded scope)
+
+- **Question:** Do the mean-zero dyadic spline sampling spaces have dense
+  sampled image, with trace-norm convergence of the compressed even powers?
+- **Assumptions/prerequisites:** RH, nonzero ordinates, and
+  `sum m_gamma/gamma^2<infinity`; Suzuki's sampling model plus standard
+  Fourier-distribution, interpolation and Schatten facts.
+- **Expected information gain:** Validate the analytic limit behind the
+  finite arithmetic multiplicity-defect proposal.
+- **Design/acceptance:** Prove density by annihilators and mean removal,
+  approximate by corrected dyadic splines in H1, then pass from
+  Hilbert–Schmidt convergence to trace-norm convergence. Identify every
+  hypothesis and check the `k=1` endpoint.
+- **Disposition/verification:** No gap found in this bounded rederivation;
+  result remains conditional and is not Lean-checked or a novelty claim.
+  Full derivation: `research/operators/B3-148-dyadic-window-density-audit.md`.
+
+## PWPB-03.149 — Actual finite-defect moment test (active)
+
+- **Question/hypothesis:** Do the WB-0009 arithmetic defects at N=1 across
+  several k satisfy positive Hankel moment conditions, despite generic finite
+  compression defects not doing so?
+- **Prerequisites:** B3-147 matrix formulas and B3-148 limit; inspect whether
+  the vendored Arb code can produce several k without changing the submitted
+  certificate path.
+- **Expected information gain:** Decide whether a finite-stage positive
+  measure interpretation is plausible for the arithmetic data.
+- **Experiment/verification:** Use exact formulas and Arb interval minors on
+  free Actions; preserve inputs, environment and outputs. A strict negative
+  minor is decisive for that finite stage; positive minors remain finite
+  evidence only.
+- **Acceptance:** Auditable interval signs, reproducible workflow artifact,
+  independently checked moment indexing. No implication for all N or
+  geometric multiplicities.

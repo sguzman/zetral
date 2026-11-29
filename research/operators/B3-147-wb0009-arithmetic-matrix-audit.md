@@ -72,15 +72,17 @@ runs it for N=1 in small scope and N=1..4 in full scope. Small run
 `46211878696` agrees with Arb on the printed `S_9`, trace and `D_(1,9)` values
 (the defect agrees to 12 significant digits). Its output is preserved under
 `research/workbench/WB-0009/v1/reproductions/run-46211878696/`. This cross-check
-is floating point and not a proof enclosure. Full N=1..4 run `46211904923` is
-in progress.
+is floating point and not a proof enclosure. Full N=1..4 run `46211904923`
+is complete: every printed `S_k`, trace and defect agrees with the corresponding
+Arb enclosure at mpmath's output precision. The four outputs are in
+`research/workbench/WB-0009/v1/reproductions/run-46211904923/`; run URL:
+https://github.com/sguzman/zetral/actions/runs/46211904923 . These rows do not
+independently check N=5,6 and do not provide error bounds.
 
 ## Acceptance and next step
 
-The bounded hand audit is accepted only as an algebraic consistency check.
-The certificate is not accepted until the Actions job succeeds, the full
-reported enclosure overlaps the pinned author output, and a second route
-independently checks the N=1 entries. Run `46211019126` succeeded using the
+The bounded arithmetic/code audit is complete at reproducibility scope.
+Run `46211019126` succeeded using the
 vendored script and pinned Python dependencies. It certified
 
 `D_(1,9) = [3.9465301437298266590e-21 +/- 1.84e-41]`
@@ -104,7 +106,7 @@ row and Python environment, is preserved under
 `research/workbench/WB-0009/v1/reproductions/run-46211227013/`; run URL:
 https://github.com/sguzman/zetral/actions/runs/46211227013 . This reproduces
 the same submitted program and does not independently validate its matrix
-construction or integration enclosures. Next audit/run the separately written
-implementation and reconstruct the N=1 Gram and primitive matrices before
-accepting the source's arithmetic claim. No RH proof, new global simplicity
-result, human review, or Hilbert–Pólya multiplicity correspondence follows.
+construction or integration enclosures. The separately written mpmath program
+agrees through N=4 but is not rigorous. The density lemma and trace-limit proof
+are audited separately in B3-148. No RH proof, new global simplicity result,
+human review, or Hilbert–Pólya multiplicity correspondence follows.

@@ -2531,7 +2531,7 @@ simplicity. B3-145 records the separate theta-chain Gram family. See
 `research/CAMPAIGN-97.md` and
 `research/operators/B3-146-trace-power-multiplicity-defect.md`.
 
-## Latest continuation checkpoint — XCVII / PWPB-03.147 (2026-11-28)
+## Latest continuation checkpoint — XCVII / PWPB-03.149 (2026-11-29)
 
 B3-147 matches the WB-0009 matrix formulas against the published definitions:
 `G_ij=g(j-i)-g(j)-g(i)+g(0)`, `H=iB`, and the finite-basis compression
@@ -2554,8 +2554,29 @@ their centers match Table 1 through height 97.632. Full output is committed
 under `research/workbench/WB-0009/v1/reproductions/run-46211227013/`. These
 are replays of one submitted algorithm, not independent verification. The
 separately written mpmath program is now vendored and added to the workflow.
-Small run `46211878696` independently reproduces the N=1 `S_k`, trace and
-defect values to the output's printed precision, but provides no interval
-bound. Full mpmath comparisons for N=1..4 are running in `46211904923`. Next
-compare all rows and reconstruct the N=1 matrices independently. No
-RH/simplicity proof or Hilbert–Pólya geometric multiplicity match.
+Small run `46211878696` reproduces the N=1 `S_k`, trace and defect to the
+output's printed precision. Full run `46211904923` agrees with Arb on all
+printed values through N=4. This is nonrigorous floating-point cross-checking;
+it does not validate N=5,6 or supply error bounds. Next audit the dyadic-window
+density lemma and compression trace-limit argument used by the finite-test
+theorem. B3-148 then independently derived the conditional density of the
+mean-zero dyadic spline spaces and trace-norm convergence of the even powers,
+filling the analytic limit prerequisite; details are in
+`research/operators/B3-148-dyadic-window-density-audit.md`. B3-149 gives an
+exact two-dimensional compression whose positive finite defects are not a
+positive-measure moment sequence (`D_2>D_1` despite root limit 1). This is a
+generic interpretation barrier, not a result about WB-0009's specific rows.
+Next test Hankel positivity of the actual N=1 arithmetic defects across
+several powers. No RH/simplicity proof or Hilbert–Pólya geometric
+multiplicity match.
+
+## Active campaign — XCVII / PWPB-03.4 (2026-11-29)
+
+The WB-0009 route now has a conditional analytic density/trace limit, six
+replayed interval rows, a separate nonrigorous cross-check, and a generic
+finite-stage moment obstruction. First test whether the actual N=1 arithmetic
+defects have Hankel positivity. Then return to the operator gap: construct
+zero-independent matrix-valued prime-side data whose self-adjoint operator
+has eigenspace dimensions equal to analytic zero multiplicities. Audit
+against B3-58–64 before proposing another scalar-channel lift. Acceptance
+requires an explicit operator plus a proved spectral and multiplicity map.

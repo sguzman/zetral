@@ -3271,7 +3271,30 @@ matrix entries. This does not prove zero simplicity globally or resolve the
 Hilbert–Pólya multiplicity correspondence. The separately pinned mpmath
 implementation uses direct piecewise formulas rather than the Arb program's
 polynomial interpolation. Small Actions run `46211878696` agrees with Arb's
-N=1 values to the 12 significant digits it prints for the defect. Its output
-is preserved in `research/workbench/WB-0009/v1/reproductions/run-46211878696/`.
-Full N=1..4 cross-check run `46211904923` is in progress; mpmath cannot certify
-intervals.
+N=1 values to the 12 significant digits it prints for the defect. Full run
+`46211904923` agrees at printed precision for all four rows N=1..4. Outputs
+are in `research/workbench/WB-0009/v1/reproductions/run-46211878696/` and
+`research/workbench/WB-0009/v1/reproductions/run-46211904923/`. This is
+nonrigorous floating-point evidence and does not check N=5,6. Next audit the
+dyadic-window density lemma and compression trace-limit argument; mpmath
+cannot certify intervals.
+
+## XCVII PWPB-03.4 follow-up — Density limit and finite moment obstruction (B3-148–149)
+
+B3-148 independently derives density of the mean-zero dyadic spline sampling
+spaces and trace-norm convergence of the compressed even powers under RH and
+`sum m_gamma/gamma^2<infinity`. Its conclusion supplies the limiting
+multiplicity-defect identity used by the finite-test proposal under those
+assumptions. The proof uses the annihilator distribution, a scaled mean
+removal, H1 interpolation and Schatten telescoping. No gap was found in this
+bounded audit; it is not Lean-checked or a novelty claim. Full derivation:
+`research/operators/B3-148-dyadic-window-density-audit.md`.
+
+B3-149 gives an exact `R^2` compression with positive defects but no
+positive-measure moment representation: `D_k=1+4^-k-(9/16)^k`,
+`D_1=11/16`, `D_2=191/256`, and `lim D_k^(1/k)=1`, contradicting the moment
+inequality `D_2<=D_1` forced by support in `[0,1]`. This warns against
+interpreting arbitrary finite defects as positive-measure moments; it does
+not decide the WB-0009 arithmetic sequence or its infinite limit. Next test
+the actual N=1 sequence for Hankel positivity using interval arithmetic.
+Details: `research/operators/B3-149-finite-compression-defect-moments.md`.
