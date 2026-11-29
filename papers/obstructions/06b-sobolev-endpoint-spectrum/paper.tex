@@ -392,12 +392,39 @@ has Fourier multiplier $\operatorname{sinc}(h(\zeta-u))$ and
 target value $L_w=\sinh(hd)/(hd)>1$. After normalization,
 convolution powers preserve the exact finite-band cardinal
 samples while their tails outside the band decay geometrically
-like $(r/L_w)^n$. Antisymmetrizing a conjugate pair gives a
-negative sample direction; for $j$ pairs the Gram margin can
-be made uniformly strict. Young's inequality applies both to
-the function and its derivative, so the Sobolev synthesis norm
-is at most $C L_{\min}^{-n}$, where
+like $(r/L_w)^n$. For each selected pair with upper member $z_j$, combine
+the two cardinal tests as
+\[
+ f_{j,n}=\frac{b_{z_j,n}-b_{\bar z_j,n}}{\sqrt{2m_{z_j}}}.
+\]
+Because $\Gamma_R$ contains both conjugates, the sample vector
+of $f_{j,n}$ on the entire finite band is exactly
+\[
+ y_j=\frac{e_{z_j}-e_{\bar z_j}}{\sqrt{2m_{z_j}}}.
+\]
+These vectors are orthonormal and satisfy $Jy_j=-y_j$.
+The paired tail is bounded by
+\[
+ \left\|\mathbf1_{\Gamma\setminus\Gamma_R}Vf_{j,n}\right\|_K
+ \leq \frac{C_{z_j}+C_{\bar z_j}}{\sqrt{2m_{z_j}}}
+       (r/L_j)^n,
+\]
+and the same formula with $C_w$ replaced by $A_w$ bounds
+$\|f_{j,n}\|_2$. For the fixed finite set of $j$ pairs, collect
+these constants into a finite vector bound $C_S$ and a synthesis
+bound $A_S$. Then the outside-band synthesis error for
+$f=\sum_j c_jf_{j,n}$ is at most
+$C_S(r/L_{\min})^n\|c\|$, where
 $L_{\min}=\sinh(hd_{\min})/(hd_{\min})$.
+Since the band and its complement are invariant under $J$,
+the cross terms vanish exactly, and
+\[
+ q_a(f,f)\leq
+ -\left[1-C_S^2(r/L_{\min})^{2n}\right]\|c\|^2.
+\]
+Young's inequality applies to both the functions and their
+derivatives, so the Sobolev synthesis norm is at most
+$A_S L_{\min}^{-n}\|c\|$.
 Take $n=\lfloor(a-h_0)/h\rfloor$ so the tests fit in $(-a,a)$.
 Minmax gives a lower exponential rate
 \[

@@ -36,3 +36,8 @@ Disposition: strong candidate mathematical manuscript pending full independent p
 
 ## Additional index convention check — 2026-11-29
 The maximal upper-line ordinates are indexed as signed real ordinates u with the symmetry u↦-u. A possible fixed point u=0 would correspond to a real nontrivial zeta zero rho=1/2-B in (0,1), which is excluded because eta(sigma)>0 for real 0<sigma<1 by pairing consecutive terms of its alternating Dirichlet series and zeta(sigma)=eta(sigma)/(1-2^(1-sigma)). This justifies the two-element blocks of J_theta. Multiplicity m_u is a scalar weight on each distinct ordinate, not an independent fiber dimension; therefore each distinct nonreal conjugate pair contributes one positive and one negative direction, not m_u of each. The manuscript now states this before the phase-involution argument. Sobolev norm notation was also corrected to put the subscript on the norm, not the function variable.
+
+
+## NIR01 paired-cardinal construction clarified — 2026-11-29
+The lower-bound paragraph now explicitly uses both conjugate cardinal tests:
+(f_{j,n}=(b_{z_j,n}-b_{ar z_j,n})/sqrt{2m_{z_j}}). Since the finite band is conjugation invariant, the sample vector on it is exactly (y_j=(e_{z_j}-e_{ar z_j})/sqrt{2m_{z_j}}), the orthonormal negative sample direction of J. The off-band tail and H1 synthesis estimates use the sum of the two cardinal constants for each pair, then a finite-dimensional Cauchy–Schwarz bound over the selected j pairs. This is the actual NIR01 construction; a single cardinal sample alone would have zero paired quadratic value and would not suffice. The paper no longer compresses this essential antisymmetrization step into a phrase.
