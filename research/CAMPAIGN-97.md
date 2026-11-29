@@ -4266,9 +4266,10 @@ finite-frame counterexample.
 ### PWPB-03.85 / B3-187 regularity and form-core obstructions (2026-11-29)
 
 Two generic counterexamples delimit B3-186's hypotheses. A sum of separated
-upper-half-plane Hardy kernels gives an unbounded but smooth `H^2` boundary,
-so the source's Hardy plus smoothness statements do not alone imply the
-bounded-multiplier case. The first `N` Dirichlet sine modes are strongly
+upper-half-plane Hardy kernels gives an unbounded but `C^infinity`-smooth on
+the finite line `H^2` boundary. ACG does not specify that its smoothness
+extends to the compactified line, so the global bounded-multiplier case is
+not established from the cited statement. The first `N` Dirichlet sine modes are strongly
 exhaustive in `L^2(0,1)` but keep the Neumann energy-form minimum at `pi^2`
 instead of zero, so strong cutoff convergence does not alone give a form
 core. These are not ACG counterexamples. The singular-vector equation or a

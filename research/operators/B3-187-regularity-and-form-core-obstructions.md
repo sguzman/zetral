@@ -13,7 +13,11 @@ for the unbounded-form case?
 
 ACG identifies a fixed `e_n` Mellin transform with a nonzero Hardy `H^2`
 boundary function (§8.3), and Remark 8.15(c) calls the fixed smoothing
-multiplier smooth. These properties alone do not imply global boundedness.
+multiplier smooth. These properties alone do not imply global boundedness
+when smoothness means `C^infinity` on the finite real line. The cited remark
+does not specify extension to the compactified line; such a stronger global
+regularity statement would change this particular conclusion and must be
+verified separately.
 
 Here is an explicit upper-half-plane `H^2` example. Put
 

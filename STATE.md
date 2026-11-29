@@ -3547,9 +3547,11 @@ the full mixed/cross-index/pole Gram open.
 
 ### 2026-11-29 continuation — B3-187 regularity and form-core countermodels
 
-ACG describes the fixed Hardy `H^2` Mellin boundary as smooth, but these
-labels alone do not imply boundedness: a convergent sum of separated Hardy
-reproducing kernels gives a smooth, unbounded `H^2` boundary function. Also,
+ACG describes the fixed Hardy `H^2` Mellin boundary as smooth, but the cited
+remark does not specify smooth extension to the compactified line. Ordinary
+`C^infinity` smoothness on the finite line and `H^2` alone do not imply
+boundedness: a convergent sum of separated Hardy reproducing kernels gives
+such a smooth, unbounded boundary function. Also,
 strongly exhaustive cutoffs need not be a form core: the Dirichlet sine
 subspaces are dense in `L^2(0,1)` yet retain Rayleigh floor `pi^2` for the
 Neumann energy form, whose true bottom is zero. These generic examples do

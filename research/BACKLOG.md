@@ -3807,11 +3807,12 @@ correspondence.
 - **Acceptance:** Give exact countermodels, inspect source statements, and
   distinguish them from claims about ACG eigenvectors.
 - **Disposition:** A separated-kernel series gives an unbounded smooth `H^2`
-  boundary; Dirichlet sine cutoffs are strongly exhaustive but not a form
-  core for the Neumann form. ACG source statements inspected here do not
-  provide a global `L^infinity` bound or weighted form-core estimate. The
-  special singular-vector equation could still supply either. No actual
-  ACG counterexample or finite-frame result. Artifact:
+  boundary (`C^infinity` on the finite line); the source does not specify
+  compactified-line smoothness. Dirichlet sine cutoffs are strongly
+  exhaustive but not a form core for the Neumann form. ACG source statements
+  inspected here do not provide a global `L^infinity` bound or weighted
+  form-core estimate. The special singular-vector equation could still
+  supply either. No actual ACG counterexample or finite-frame result. Artifact:
   `research/operators/B3-187-regularity-and-form-core-obstructions.md`.
 - **Next:** Derive ACG-specific weighted regularity/core or directly estimate
   the selected low-weight concentration and full mixed Gram.

@@ -1893,8 +1893,9 @@ smaller selected pair space with mixed components retained. No transfer to
 the actual ACG Gram was established. Details:
 `research/operators/B3-186-cutoff-compression-degeneration.md`.
 
-2026-11-29 follow-up: B3-187 shows that smooth Hardy boundary data need not
-be bounded and strong cutoff exhaustion need not be a form core, using exact
-generic counterexamples. ACG's special singular-vector equation may still
-give the missing estimates; no claim about its eigenvectors follows.
+2026-11-29 follow-up: B3-187 shows that Hardy boundary data smooth on the
+finite line need not be bounded and strong cutoff exhaustion need not be a
+form core, using exact generic counterexamples. The ACG text does not specify
+smooth extension at infinity; its special singular-vector equation may still
+give the missing estimates. No claim about its eigenvectors follows.
 Details: `research/operators/B3-187-regularity-and-form-core-obstructions.md`.
