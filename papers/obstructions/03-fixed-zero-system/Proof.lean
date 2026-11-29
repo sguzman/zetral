@@ -21,8 +21,9 @@ theorem all_window_exponential_lower_bound
     Real.exp_le_exp.mpr hexponent
   calc
     c * Real.exp (-s * A) * Real.exp (s * a)
-        = c * Real.exp (-s * A + s * a) := by
-            rw [← Real.exp_add]
+        = c * (Real.exp (-s * A) * Real.exp (s * a)) := by ring
+    _ = c * Real.exp (-s * A + s * a) := by
+          rw [← Real.exp_add]
     _ ≤ c * Real.exp (s * aj) :=
           mul_le_mul_of_nonneg_left hexp hc
     _ ≤ N aj := hnode
