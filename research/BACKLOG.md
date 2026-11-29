@@ -3060,3 +3060,13 @@ about that structure until its interval artifact is read.
   `research/operators/B3-168-dyadic-projection-tail.md`.
 - **Status:** Active. High-frequency contribution bounded; the actual
   low-frequency projection error and full trace rate remain open.
+  A low-band Lagrange construction now interpolates every coordinate exactly
+  when the number K of band ordinates is at most M-1. Its residual is only
+  the high-frequency sample tail, bounded by
+  `16||c||_1^2 h^(-2) sum_(|gamma|>1/h) m_gamma gamma^(-4)`; the explicit
+  coefficient bound contains the phase-separation product
+  `product_(r!=l)|exp(ih gamma_l)-exp(ih gamma_r)|^(-1)`. Thus this is a
+  rigorous conditional estimate, not a zero-independent rate. A two-node
+  coalescence example falsifies dimension-only conditioning for this
+  interpolation construction but is not a counterexample about zeta zeros.
+  Full derivation and scope: `research/operators/B3-168-dyadic-projection-tail.md`.

@@ -3088,3 +3088,20 @@ leverage estimate; the row itself depends on zero ordinates and cannot serve
 as a zero-free construction input.
 Full derivation:
 `research/operators/B3-168-dyadic-projection-tail.md`.
+
+### B3-168 continuation — conditional low-band interpolation (2026-11-29)
+
+For `T=1/h`, `K<=M-1`, and the distinct phases
+`z_l=exp(i h gamma_l)`, the degree-K Lagrange polynomial vanishing at 1
+interpolates any selected low coordinate exactly using the positive hat
+columns. The trial vector therefore has error only above T, bounded by
+`16 ||c||_1^2 h^(-2) sum_(|gamma|>T) m_gamma gamma^(-4)`. The coefficient
+norm has an explicit bound proportional to
+`2^K/(sqrt(m_l)|w_l||z_l-1| product_(r!=l)|z_l-z_r|)`.
+This proves a conditional interpolation estimate and isolates phase
+separation as the missing conditioning input. Arbitrarily coalescing
+two-node phases make this interpolation bound diverge, so dimension alone
+cannot control this construction; this is not evidence of a close pair among
+zeta zeros and gives no lower bound on the actual projection error. The
+estimate remains zero-dependent and does not close B3-168. Details and
+assumptions are in `research/operators/B3-168-dyadic-projection-tail.md`.

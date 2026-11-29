@@ -155,6 +155,67 @@ does not settle that question. No lower eigenvalue bound, effective
 interpolation estimate, zero-separation theorem, or finite-N rate for E_N
 has been established here.
 
+## Low-band Lagrange construction and its conditioning dependence
+
+There is a direct interpolation construction that makes the missing datum
+explicit. Fix `T=1/h`, and let `Lambda_T` be all distinct signed ordinates
+with `0<|gamma|<=T`; write its size as `K`. Assume `K<=M-1`, where
+`M=N 2^N`. For `gamma_l` in this set put
+
+  z_l=exp(i h gamma_l),  w_l=h sinc^2(h gamma_l/2).
+
+The nodes are distinct: for two ordinates in this band,
+`|h(gamma_l-gamma_r)|<=2<2 pi`, and equality of phases would require their
+difference to be a nonzero multiple of `2 pi/h`. Also `z_l!=1` and `w_l!=0`.
+Define the degree-K polynomial
+
+  L_l(z)=((z-1)/(z_l-1)) product_(r!=l) ((z-z_r)/(z_l-z_r)),
+  q_l(z)=L_l(z)/(sqrt(m_l) w_l).
+
+Since `L_l(1)=0`, write `q_l(z)=sum_(j=1)^K c_j(z^j-1)`. These are available
+positive-index hat coordinates because `K<=M-1`. The exact sampling rows
+then give
+
+  (A c)_r = sqrt(m_r) w_r q_l(z_r) = 1 if r=l, 0 otherwise
+
+for every `gamma_r` in `Lambda_T`. Thus the low-band residual of the unit
+coordinate `e_l` is zero for this trial vector; its full residual consists
+only of samples at `|gamma|>T`. If
+`R_4(T)=sum_(|gamma|>T, distinct) m_gamma gamma^(-4)`, then
+`|w_gamma|<=4/(h gamma^2)` on that tail and
+`|sum c_j(exp(i j h gamma)-1)|<=2 sum|c_j|`. Hence
+
+  ||(I-P_N)e_l||^2
+    <= ||e_l-Ac||^2
+    <= 16 ||c||_1^2 h^(-2) R_4(T).
+
+The coefficient norm itself has the explicit, but potentially very poor,
+bound
+
+  ||c||_1 <= 2^K /
+    (sqrt(m_l) |w_l| |z_l-1| product_(r!=l)|z_l-z_r|).
+
+Indeed, the coefficient `l1` norm of a product is at most the product of
+the coefficient `l1` norms of its factors, and each factor `z-z_r` or
+`z-1` has norm 2. Summing the displayed residual bound with weights
+`gamma_l^(-2)` gives a valid conditional bound on the low part of `E_N`.
+It is not a zero-independent certificate: the interpolation nodes and
+multiplicities are the zeros, and the coefficient bound requires their
+phase-separation product. The Riemann--von Mangoldt count supports
+`K<M-1` eventually at `T=2^N` (the asymptotic ratio is
+`K/M <= log(2)/pi < 1`), but gives no positive lower bound for any of the
+products `product_(r!=l)|z_l-z_r|`.
+
+This conditioning issue is real for the interpolation method, not an
+obstruction theorem for the actual zeta zeros. Already for two arbitrary
+unit-circle nodes, the coefficient of the degree-two Lagrange polynomial
+contains `(z_1-z_2)^(-1)` and is unbounded as the nodes coalesce. That
+falsifies any estimate based only on dimension and band width for this
+construction; it does not show that actual zeta ordinates have such a
+cluster or that their projection error is large. No lower bound for `E_N`
+or counterexample to a zero-free bound for the concrete zeta sampling
+spaces follows.
+
 ## Disposition
 
 The high-frequency tail is reduced to O(log(T)/T), with an explicit leading
@@ -162,4 +223,6 @@ asymptotic from zero counting. The actual projection-rate problem remains
 open and is still the active question. This standard partial-summation
 consequence is not a novelty claim, does not produce a multiplicity
 certificate, and does not improve the conditional operator's spectral
-correspondence.
+correspondence. The Lagrange construction is a rigorous conditional
+low-band bound whose separation dependence is explicit; the missing
+zero-independent quantitative control remains the unresolved barrier.

@@ -3825,3 +3825,22 @@ surplus does not imply leverage near one, and the row values require zero
 ordinates even though G is computable arithmetically. No uniform leverage
 estimate has been obtained.
 Derivation and scope: `research/operators/B3-168-dyadic-projection-tail.md`.
+
+### B3-168 continuation — low-band interpolation estimate (2026-11-29)
+
+For the actual sampled hat rows, let `z_l=exp(i h gamma_l)` and
+`w_l=h sinc^2(h gamma_l/2)`. If the low band `0<|gamma|<=1/h` contains
+`K<=M-1` distinct signed ordinates, a degree-K Lagrange polynomial with a
+zero at 1 interpolates each low coordinate using only the positive hat
+columns. Its residual is supported only at high ordinates, where
+`|w_gamma|<=4/(h gamma^2)`. This gives the conditional estimate
+`||(I-P_N)e_l||^2 <= 16||c||_1^2 h^(-2) sum_(|gamma|>1/h) m_gamma gamma^(-4)`.
+The explicit coefficient bound depends on the product of phase gaps among
+all low ordinates. Hence the estimate is mathematically valid but not
+zero-independent and may be very large. A two-node coalescence example
+shows that dimension and band width alone cannot bound these Lagrange
+coefficients; it is not a claim about actual zeta zero spacing and not a
+lower bound on the actual projection tail. B3-168 remains active pending a
+useful zero-independent leverage/Gram bound or a concrete zeta-specific
+obstruction. Full derivation and limitations are recorded in
+`research/operators/B3-168-dyadic-projection-tail.md`.
