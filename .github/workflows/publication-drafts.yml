@@ -22,6 +22,21 @@ jobs:
           fetch-depth: 0
       - name: Install LaTeX
         run: sudo apt-get update && sudo apt-get install -y texlive-latex-extra
+      - name: Reproduce the P06 exact-rational parity-trace benchmark
+        shell: bash
+        run: |
+          set -euo pipefail
+          node papers/obstructions/06-sobolev-parity-trace/benchmark.js > "$RUNNER_TEMP/p06-benchmark.json"
+          node - "$RUNNER_TEMP/p06-benchmark.json" <<'NODE'
+          const fs = require('node:fs');
+          const result = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+          if (result.denominator !== '1000000000000') throw new Error('unexpected benchmark scale');
+          if (JSON.stringify(result.trace) !== JSON.stringify(['-288912938', '-263181818'])) {
+            throw new Error('P06 exact-rational trace enclosure changed: ' + JSON.stringify(result.trace));
+          }
+          if (BigInt(result.trace[1]) >= 0n) throw new Error('P06 benchmark no longer certifies a strict negative trace');
+          console.log(JSON.stringify({ denominator: result.denominator, trace: result.trace, status: 'verified' }));
+          NODE
       - name: Build manuscript PDFs
         shell: bash
         run: |

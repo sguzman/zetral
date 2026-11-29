@@ -42,3 +42,5 @@ The arithmetic-certificate campaign has a separate evidence/limitations review a
 The STS and SES source packages were reviewed in [06-sobolev-parity-trace/AUDIT.md](06-sobolev-parity-trace/AUDIT.md). Keep the trace inverse and endpoint-spectrum results as two connected manuscript candidates. Both concern the generalized H0^1 metric; neither transfers the indexed asymptotics to ordinary L2. The SES03 lower-rate dependency on NIR01's Fourier multiplier convention remains an acceptance gate.
 
 P06 prior-art boundary: contemporary semilocal trace formula (Andrews–Connes–La Gatta, arXiv:2611.13129v1) and Laplace smoothing criteria (Sra, 2026) inspected. P06-A must not claim broad trace-formula or Laplace-smoothing novelty; see the expanded audit.
+
+P06-A manuscript source now exists at [06-sobolev-parity-trace/paper.tex](06-sobolev-parity-trace/paper.tex); its exact-rational benchmark is a required publication CI step. P06-B endpoint-spectrum manuscript remains pending after NIR01/NIR03 proof review.
