@@ -98,13 +98,13 @@ constant and the condition at infinity imposes `C Xi(alpha)=0`; the complex
 variant uses weighted endpoint conditions. In both theorems the solution is
 unique up to scalar at each zero location, independently of the analytic
 order of that zero. The equation detects the
-zero set, but the proof does not encode its multiplicity in eigenspace
-dimension. Hedenmalm himself notes that uniqueness of the eigenfunction lends
-weak support to simplicity (Remark 3.3.2(a)); this is not a proof of
-simplicity. Exact spectral multiplicity would require either a simplicity
-input or an augmented construction. This is a conditional structural
-limitation, not a claim that any zeta zero is multiple and not a proof that
-the analytic pencil has no other notion of algebraic multiplicity.
+zero set, but the geometric eigenspace dimension does not encode its
+analytic order. Hedenmalm notes that uniqueness lends weak support to
+simplicity (Remark 3.3.2(a)); it is not a proof. HP-03.13 shows that
+parameter derivatives form an admissible root chain of length equal to the
+analytic order for the boundary pencil. Whether this pencil-chain
+multiplicity is realized as algebraic multiplicity of a closed/self-adjoint
+operator remains open. This is not a claim that any zeta zero is multiple.
 
 ## HP-03.4 — Closability and kernel of the natural gauge form
 
@@ -320,6 +320,22 @@ need not be positive. This is a representation identity, not an independent
 construction; it overlaps B5-07's Clark/zero-divisor model. Details:
 `research/operators/HP03-12-boundary-log-derivative-measure.md`.
 
+## HP-03.13 — Root chains record analytic zero order
+
+The analytic family
+`u(alpha,x)=exp(-i alpha x) integral_-infinity^x exp(i alpha y)w(y)dy`
+satisfies `P(alpha)u(alpha)=0` for every parameter, where
+`P(alpha)=L(D+alpha)`. If `alpha_0` is an Xi zero of order `m`, its Taylor
+coefficients `u_j=(1/j!) partial_alpha^j u|_(alpha_0)` satisfy
+`P(alpha_0)u_0=0` and
+`P(alpha_0)u_j+L u_(j-1)=0`. The vanishing of `Xi^(r)(alpha_0)` for
+`r<m` makes the first `m` vectors satisfy both endpoint conditions; the
+next canonical derivative has right boundary residual `Xi^(m)(alpha_0)/m!`.
+Thus geometric uniqueness is compatible with analytic multiplicity. This
+does not prove algebraic multiplicity for a self-adjoint realization or
+assert a multiple zeta zero exists. Full derivation:
+`research/operators/HP03-13-root-chains-and-zero-multiplicity.md`.
+
 ## Falsification and next designs
 
 1. Independently re-derive the boundary-value/zero correspondence, including
@@ -334,9 +350,10 @@ construction; it overlaps B5-07's Clark/zero-divisor model. Details:
    `H_2`. Determine whether any zero-independent domain containing the
    source's eigenfunctions can also accommodate the formal null vector and
    yield a positive quotient.
-4. Clarify the boundary problem's multiplicity notion and whether a
-   self-adjoint realization can match analytic zero multiplicity without
-   assuming simplicity.
+4. **HP-03.13:** the analytic pencil has a boundary-admissible canonical
+   root chain through order `m-1` at a zero of order `m`. Determine whether
+   a zero-independent closed operator domain preserves these chains and
+   their multiplicity, or whether completion collapses them.
 5. **HP-03.5–.7:** the literal finite span excludes the kernel test vectors
    pointwise, while the simple transported similarity metric fails to factor
    through `L`. Determine whether that zero-defined domain is dense and can

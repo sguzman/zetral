@@ -872,3 +872,14 @@ listing ordinates, but is the real-zero divisor in analytic form; it omits
 off-line zeros, and finite-epsilon smoothings need not be positive. It does
 not remove divisor dependence or yield an independent operator. Details:
 `research/operators/HP03-12-boundary-log-derivative-measure.md`.
+
+## HP-03.13 — Root chains for analytic zero multiplicity (2026-11-29)
+
+Differentiating Hedenmalm's explicit analytic solution family for the pencil
+`P(alpha)=L(D+alpha)` yields generalized root vectors. If `Xi` has a zero of
+order `m`, the first `m` parameter derivatives satisfy the chain equations
+and endpoint conditions; the next canonical derivative has right residual
+`Xi^(m)(alpha)/m!`. Thus geometric dimension one is compatible with analytic
+multiplicity `m`. This is a boundary-pencil result, not an operator
+algebraic-multiplicity theorem or a claim of multiple zeta zeros. Full
+derivation: `research/operators/HP03-13-root-chains-and-zero-multiplicity.md`.

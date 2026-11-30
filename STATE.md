@@ -16,8 +16,10 @@ HP-03.2 extends the formal obstruction to every positive smooth local density
 requires `phi'^2-phi''` constant, contradicted by the theta asymptotics. This
 does not exclude nonlocal metrics or a smaller zero-defined domain. Next
 HP-03.3 observes that the boundary problem has only a one-dimensional
-solution space at each zero, independent of its analytic multiplicity; the
-source itself notes this as weak evidence toward simplicity, not proof.
+geometric solution space at each zero. HP-03.13 later constructs a
+boundary-admissible canonical root chain of length equal to analytic
+multiplicity; this is a pencil-level result, not operator multiplicity or a
+simplicity proof.
 HP-03.4 shows the natural gauge graph form is closed and has trivial kernel
 inside its weighted L2 space, while the formal null vector `e^(-phi)` is
 excluded as nonintegrable. Its associated operator is the free Laplacian, not
@@ -65,8 +67,14 @@ the correct real-zero multiplicities, but it is the same real-zero divisor
 in analytic form, omits off-line zeros and does not repair faithfulness.
 Finite-epsilon approximants are not necessarily positive. Full note:
 `research/operators/HP03-12-boundary-log-derivative-measure.md`.
-Next: stop refining this divisor model and investigate a distinct
-arithmetic/nonlocal operator construction, with a fresh prior-art audit.
+HP-03.13 corrects the geometric-multiplicity limitation: analytic parameter
+derivatives supply a root chain matching `ord_alpha Xi` under the source
+endpoint conditions. Whether a zero-independent closed operator preserves
+that chain remains open. Full note:
+`research/operators/HP03-13-root-chains-and-zero-multiplicity.md`.
+Next: compare the recent finite-interval screw-function approach against
+existing local operator-limit results, then investigate whether a
+zero-independent operator domain preserves these pencil root chains.
 Full records: `research/CAMPAIGN-94-CLOSURE.md` and
 `research/CAMPAIGN-95.md`.
 
