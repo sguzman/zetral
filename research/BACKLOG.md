@@ -493,13 +493,14 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   interval bounded away from zero. Full audit:
   `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
 - **Expected information gain:** Either derive a concrete self-adjoint
-  realization from the shift generator and prove its exact zero
-  correspondence, or rule out the direct reproducing-kernel interpretation
-  and move on with a precise boundary.
+  realization with a non-translation-covariant mechanism and prove its exact
+  zero correspondence, or rule out the direct reproducing-kernel
+  interpretation and move on with a precise boundary.
 - **Design / falsification:** Start from the feature map
-  `alpha -> (t -> zeta(1/2+i(alpha+t)))`. Test whether its derivative at a
-  simple zero and the natural translation generator define a closed invariant
-  subspace. The large-window asymptotic leaves only finitely many exceptional
+  `alpha -> (t -> zeta(1/2+i(alpha+t)))`. Determine what genuinely
+  non-translation-covariant operator could act on the discrete subset; the
+  direct derivative/full-orbit and shift-covariant route is audited in
+  HP-03.51. The large-window asymptotic leaves only finitely many exceptional
   windows for each fixed pair. Under simplicity they lie in a compact
   interval bounded away from zero. Compare the exceptional sets for two
   distinct zero pairs analytically or with rigorous intervals on hosted CI;
@@ -514,6 +515,16 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   spectrum and multiplicity, or a rigorous no-go for the specified feature
   map/generator model. Manual proof requires an independent audit; the
   kernel's positivity and approximate-identity limit alone are insufficient.
+
+### HP-03.51 — Derivative features and the natural shift generator (completed scoped audit)
+
+- **Question / hypothesis:** Does the parameter derivative of the shifted-zeta feature at a simple zero repair its Hilbert-space membership or provide eigenvectors for the natural translation generator?
+- **Evidence / prerequisites:** Ingham's 1928 mean-value theorem, quoted in Gonek (1984), Eq. (3): `integral_1^X |zeta^(m)(1/2+it)|^2 dt ~ X(log X)^(2m+1)/(2m+1)`. At `m=1` the derivative feature is not in full-line Lebesgue `L2`. Standard self-adjoint momentum on a finite interval has quasi-periodic endpoint domain; analytic continuation and Dirichlet coefficients show the continuous zeta feature orbit cannot obey one such boundary condition. A unitary shift-covariant operator preserves eigenvalues along translation orbits.
+- **Expected information gain:** Close the direct differentiated-feature variant or find a genuinely different norm/domain/operator mechanism that avoids the raw shift obstructions.
+- **Design / falsification:** Test independently the full-line norm, finite-interval self-adjoint domains, and abstract covariance. Check whether differentiation changes each obstruction; state the precise excluded classes and search for a counterexample to each claimed no-go.
+- **Dependencies:** HP-03.50; Ingham, Proc. LMS (2) 27 (1928), 273–300; Gonek, Invent. Math. 75 (1984), Eq. (3).
+- **Acceptance / verification:** Scoped no-go proofs with assumptions, citations and limitations; manually re-derive the mean-square exponent and endpoint identity. No RH, universal-operator or novelty claim.
+- **Result / disposition:** Accepted at manual-theorem level. `research/operators/HP03-51-derivative-feature-shift-generator-audit.md`. It excludes the raw derivative in standard full-line `L2`, the full orbit in finite-interval momentum domains, and shift-covariant operators on shift-invariant domains. It does not cover general translation-invariant distribution norms, zero-only domains or non-covariant operators. No numerical computation or Lean proof was needed; independent human review remains outstanding. Next priority: a disjoint-pair/common-window test for HP-03.50, then a different zero-independent operator framework.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

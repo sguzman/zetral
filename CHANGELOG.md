@@ -1333,6 +1333,15 @@ rules them away from zero as well, leaving a compact interval per pair; a
 common exception across pairs remains open. Full note:
 `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
 
+## 2026-11-30 — HP-03.51 derivative-feature shift-generator audit
+
+Ingham's mean-square theorem shows the derivative feature is not in full-line
+`L2`; self-adjoint finite-window momentum domains cannot contain its full
+continuous translate family; and shift-covariant operators preserve
+eigenvalues along a unitary orbit. These close only the natural derivative
+and shift-covariant variants. Other norms, domains and operators remain open.
+Full scoped audit: `research/operators/HP03-51-derivative-feature-shift-generator-audit.md`.
+
 ## 2026-11-30 — Hilbert–Pólya literature refresh
 
 Checked current primary arXiv records for the Suzuki numerical realization,

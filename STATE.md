@@ -270,9 +270,17 @@ positive window sizes can make its entry zero. A common exceptional window
 for all pairs is not ruled out. Under the necessary simple-real-zero branch,
 Taylor expansion at `T=0` gives a nonzero leading term
 `zeta'(rho_alpha) conjugate(zeta'(rho_beta)) T^2/3`, so exceptions lie in a
-compact interval bounded away from zero and infinity. Next compare exception
-sets for two zero pairs and test derivative-feature/shift-generator
-constructions.
+compact interval bounded away from zero and infinity. HP-03.51 closes the
+direct derivative-feature/natural shift-generator variant: Ingham's
+unconditional mean-square theorem makes the derivative feature non-L2 on the
+full line; finite-window momentum self-adjoint extensions cannot contain the
+full continuous feature orbit; and any operator commuting with the unitary
+shift group preserves eigenvalues along an orbit, so it cannot assign
+distinct zero ordinates to translated zero features. This is scoped, not a
+result for non-translation-covariant operators or smaller zero-dependent
+domains. Next compare the finite-window exception sets and investigate a
+genuinely different zero-independent operator framework. Record:
+`research/operators/HP03-51-derivative-feature-shift-generator-audit.md`.
 Records: research/operators/HP03-47-bounded-form-nonminimality-no-go.md and
 research/operators/HP03-48-gamma-uncompression-form.md and
 research/operators/HP03-49-second-moment-scope-audit.md and

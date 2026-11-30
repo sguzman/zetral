@@ -1194,8 +1194,10 @@ interpretation fails. At finite `T`, the continuous feature map is
 norm-continuous with strictly positive diagonal Gram. Nearby distinct
 features are nonorthogonal, so no symmetric operator can assign distinct
 real eigenvalues to every feature in the continuous family. This does not
-settle the discrete Xi-zero subfamily. A more elaborate shift-generator
-construction remains open. Theorem 1.3 supplies a sharper fixed-pair test:
+settle the discrete Xi-zero subfamily. A non-translation-covariant
+construction or a discrete-only domain remains open; HP-03.51 excludes the
+full-orbit derivative and shift-covariant variants in their stated classes.
+Theorem 1.3 supplies a sharper fixed-pair test:
 for `d=alpha-beta != 0`,
 
     K_zeta(alpha,beta;T) = zeta(1+i d)
@@ -1213,6 +1215,23 @@ Thus each fixed pair's finite exceptional set is contained in a compact
 interval bounded away from both endpoints `0` and `infinity`. Comparing
 those intervals for two pairs is the next falsification target.
 
+## HP-03.51 — Derivative-feature and shift-generator audit
+
+The direct parameter-derivative feature `partial_alpha Phi_alpha(t) =
+i zeta'(1/2+i(alpha+t))` does not repair the natural shift construction.
+Ingham's mean-square theorem gives `integral_1^X |zeta'(1/2+it)|^2 dt ~
+X(log X)^3/3`, so every fixed translate fails to belong to full-line
+Lebesgue `L2`, unconditionally. On a finite interval the feature is a valid
+vector, but the full continuous orbit cannot lie in one self-adjoint
+finite-interval momentum domain: its quasi-periodic boundary condition would
+impose a fixed imaginary period on zeta, contradicted by the Dirichlet-series
+coefficients at `n=2,3`. Finally, any operator commuting with a unitary shift
+group on an invariant domain preserves eigenvalues along the shift orbit;
+it cannot label translated zero features by distinct ordinates. This does
+not cover non-covariant operators, general distribution norms or a domain
+restricted to zero-indexed features. Full derivation and citations:
+`research/operators/HP03-51-derivative-feature-shift-generator-audit.md`.
+
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is
 trivial, while full-space membership fails. HP-03.46 closes the compact-core
@@ -1222,8 +1241,9 @@ second-moment shortcuts do not resolve its Gram sign. HP-03.50 finds a
 positive shifted kernel but its limit is a continuous approximate identity,
 not a zero-spectrum theorem. Its stronger asymptotic and analyticity restrict
 each fixed zero pair to finitely many possible exceptional window lengths.
-Next compare those sets for two pairs and test derivative-feature
-realizations; also retain the fixed-line Gram route as an alternative. Any
+Next compare those sets for two pairs; direct derivative-feature and
+shift-covariant routes are now excluded in their stated classes. Also retain
+the fixed-line Gram route as an alternative. Any
 surviving metric still needs extension through `L` and exact spectral
 correspondence. The
 results are manual and await
