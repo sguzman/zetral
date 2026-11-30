@@ -87,6 +87,28 @@ for a genuinely broader class.
 - **Progress (2026-11-30, HP-03.30):** Positivity, density and closability do not imply extension to a compact-test distribution kernel. A general weighted construction gives a faithful closable form after a bounded injective map of a complete minimal family; it is eigenfamily-dependent and does not force the HP-03.9 PDE. Full proof: `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
 - **Progress (2026-11-30, HP-03.31):** Under RH and simple zeros, the all-real-zero sampling form from HP-03.11 is positive definite on the source-root span; its completion is `ell^2(Gamma)`, and the pair action closes to multiplication by the ordinates with exact spectrum and no extra spectrum. It is still divisor-dependent and assumes both target properties. Full derivation: `research/operators/HP03-31-zero-dependent-self-adjoint-closure.md`.
 - **Progress (2026-11-30, HP-03.32):** Every bounded coercively equivalent positive metric on `H_comp` is excluded conditionally by opposite-zero near-cancellation. Consequently HP-03.33 must investigate metrics unbounded relative to `H_comp` or defined on a weaker non-core completion; derive the required weight growth and test closability before seeking a full construction.
+- **Progress (2026-11-30, HP-03.33):** The proposed universal weight-growth implication fails: for a complete minimal eigenfamily, coefficient forms with any prescribed positive weights are closable, including weights matching the ambient squared norms. Applied to actual theta roots this is conditional because minimality after the gamma multiplier is unresolved. Full calculation: `research/operators/HP03-33-closability-does-not-force-weight-growth.md`.
+
+**HP-03.34 — Burnol dual range test after the gamma multiplier.**
+
+- **Question / hypothesis:** For each Burnol biorthogonal evaluator `h_alpha^*`, does `h_alpha^*` lie in `Ran(T*)`, equivalently `Dom((T*T)^(-1/2))`, where `T` is the critical-line gamma multiplier into `H_comp`?
+- **Prerequisites / evidence:** Burnol Theorem 3.3; HP-03.26 Fourier/Mellin identification; HP-03.30 exact image-minimality criterion and polar decomposition.
+- **Expected information gain:** A positive answer transfers minimality to the image root family and makes arbitrary diagonal weights closable there. A negative answer identifies a concrete obstruction to that route, while leaving weighted dense-adjoint-domain closability possible.
+- **Design / falsification:** Extract Burnol's explicit triangular dual-evaluator formulas and translate the range equation into the Sonine space. Check the compressed multiplier spectral form exactly; test endpoint and high-ordinate growth, and do not infer range membership from boundedness or injectivity of `T`.
+- **Dependencies:** Source formula for the dual family; domain characterization for the positive compressed operator `T*T`.
+- **Acceptance:** Prove membership or nonmembership for all indices, or establish a decisive asymptotic obstruction on an infinite subsequence. State separately what this implies for minimality and for closability.
+- **Verification:** Independent derivation from the primary Burnol text; audit all multiplicity indices and normalization factors; no numerical sampling as proof.
+- **Progress (2026-11-30):** Burnol's Theorem 3.3 identifies the duals as triangular combinations of completed-Mellin evaluators; for simple zeros the evaluator is explicit up to a nonzero scalar. The range test is exactly boundedness of `|M F(rho)|` by the gamma-weighted norm `||TF||`, with derivative-evaluation blocks for multiplicities. This is a precise reduction, not a proof of the inequality. Full derivation: `research/operators/HP03-34-dual-range-as-weighted-evaluation.md`.
+
+**HP-03.35 — Weighted Sonine evaluation embedding.**
+
+- **Question / hypothesis:** Is completed Mellin evaluation at a zeta zero continuous on `H_S` in the weaker norm `||TF||`, and if not, can a valid Sonine test sequence disprove continuity?
+- **Prerequisites / evidence:** HP-03.34's exact inequality; Burnol Proposition 4.1 Hardy-space characterization, including the reflected functional-equation condition; explicit gamma multiplier `c` from HP-03.26.
+- **Expected information gain:** Continuity transfers minimality of the quotient system to `H_comp`; failure on one evaluator disproves image minimality. The derivative block handles multiplicities.
+- **Design / falsification:** Work in Burnol's Hardy-space model and construct admissible functions satisfying both half-plane conditions. Try reproducing-kernel sequences or finite-support Sonine functions; compare completed Mellin evaluation against the gamma-weighted boundary norm. Reject candidates that satisfy only one Hardy condition.
+- **Dependencies:** Exact reproducing kernel/evaluator norm in `H_S`; behavior under multiplication by `c` and reflection `s -> 1-s`.
+- **Acceptance:** Prove the weighted evaluation inequality for all `F in H_S`, or construct a valid normalized violating sequence; state the effect on minimality separately from closability.
+- **Verification:** Derive the test family in the primary source's exact normalization, check the functional equation and both Hardy conditions, and independently verify the resulting norm asymptotics.
 
 See `research/CAMPAIGN-95.md` and
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.

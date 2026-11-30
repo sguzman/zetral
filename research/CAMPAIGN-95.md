@@ -856,7 +856,43 @@ class. It leaves unbounded and weaker non-core metrics open. The note
 `research/operators/HP03-32-equivalent-metric-riesz-obstruction.md` gives the
 tail estimates, exact comparison argument, assumptions and prior-art limits.
 
-HP-03.33 asks whether the necessary growth of any surviving metric along the
-opposite-zero pairs is compatible with closability on a theta/prime-side
-domain. Neither investigation is an RH proof or an RH-independent
-Hilbert--Pólya construction.
+HP-03.33 closes the general weight-growth subquestion by showing that
+closability alone imposes no normalized weight-growth bound; actual image
+minimality remains the open application test. This is not an RH proof or an
+RH-independent Hilbert--Pólya construction.
+
+## HP-03.33 — Closability does not force normalized weight growth
+
+For any complete minimal family, the coefficient operator into `ell^2` is
+closable for every positive diagonal weight sequence: its adjoint domain
+contains the finite sequences by biorthogonality. Choosing weights equal to
+ambient squared norms makes every normalized root vector have unit form norm.
+Conditionally, if the theta-root family is simple-real and minimal in
+`H_comp`, opposite normalized vectors may cancel in `H_comp` while their sum
+has form norm squared `2`; closability alone therefore imposes no normalized
+weight-growth bound.
+
+This conclusion is conditional for the actual roots: Burnol gives minimality
+before the gamma multiplier, but HP-03.26 transfers only completeness to
+`H_comp`. HP-03.30 supplies some closable form without image minimality but
+does not establish the norm-matched weights or a theta/prime-side metric.
+HP-03.34 reduces the Burnol-dual range condition `h_alpha^* in Ran(T*)` to
+boundedness of completed Mellin evaluation in the gamma-weighted image norm.
+The inequality remains open. Full argument:
+`research/operators/HP03-33-closability-does-not-force-weight-growth.md`.
+
+## HP-03.34 — Burnol dual range as weighted evaluation
+
+Burnol's Theorem 3.3 identifies the duals of the complete minimal quotient
+system as triangular combinations of completed-Mellin evaluators; in the
+simple-zero case the pairing is explicit up to a nonzero normalization.
+By the adjoint-range/Riesz criterion, a dual evaluator lies in `Ran(T*)`
+exactly when its evaluation functional is bounded by the `H_comp` image norm
+`||TF||`, whose boundary weight is the square of the completed gamma factor.
+For simple zeros this is the inequality
+`|M F(rho)|^2 <= C_rho (2 pi)^(-1) integral |c F|^2`; multiplicities require
+the corresponding finite derivative-evaluation block. This is an exact
+reduction, not an established estimate. The next step is to use Burnol's
+Hardy-space characterization to prove the embedding or construct an
+admissible violating sequence. Full details and normalization boundaries:
+`research/operators/HP03-34-dual-range-as-weighted-evaluation.md`.

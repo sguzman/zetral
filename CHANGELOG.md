@@ -1,5 +1,22 @@
 # Research history
 
+## 2026-11-30 — HP-03.34 dual range reduced to weighted evaluation
+
+Burnol's dual-system theorem identifies the relevant vectors as completed
+Mellin evaluators. Membership in the adjoint range of the gamma multiplier
+is exactly a weighted evaluation inequality in the image norm. The reduction
+is rigorous; the inequality remains open. Full derivation:
+`research/operators/HP03-34-dual-range-as-weighted-evaluation.md`.
+
+## 2026-11-30 — HP-03.33 closability does not force weight growth
+
+For a complete minimal eigenfamily, every positive diagonal coefficient
+weight gives a closable form. Norm-matched weights keep normalized roots at
+unit form norm even when opposite vectors nearly cancel in the ambient norm.
+Thus closability alone does not impose the hoped-for growth condition. The
+actual gamma-multiplied theta-root family is not known to be minimal. Full
+derivation: `research/operators/HP03-33-closability-does-not-force-weight-growth.md`.
+
 ## 2026-11-30 — HP-03.32 bounded-equivalence obstruction
 
 Under RH and simple zeros, normalized source vectors for opposite large
