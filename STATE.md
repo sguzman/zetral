@@ -3921,3 +3921,22 @@ arithmetic operator or exact multiplicity eigenspace model results.
 question, using B3-164's one-band residual/certificate as the concrete seed.
 Seek either a general effectivity theorem or a precise separation barrier;
 do not use target zeros or their spacings as inputs.
+
+### 2026-11-29 continuation — PWPB-03.163 / B3-205 block residual rank
+
+Generalized B3-164's scalar residual localization to a finite orthonormal
+trial block. If the Ritz spectrum lies inside an interval with buffer `d` to
+the complement and the Hilbert--Schmidt block residual obeys
+`||CV-VA||_HS<d`, the spectral projection onto that interval has rank at
+least the trial dimension. The residual square is computable as
+`tr(V*C^2*V-A^2)`, suggesting a multi-spline prime-side certificate using
+the existing primitive Gram. In the simple-spectrum Suzuki model this
+certifies distinct spectral values; the abstract theorem alone gives
+spectral-subspace rank, not distinct-point count, and it does not recover
+analytic multiplicities. No arithmetic instance was run or formalized.
+Artifact: `research/operators/B3-205-block-residual-rank-certificate.md`.
+
+**Next:** Inspect the WB-0009 evaluator and exact Gram conventions for the
+block second moment. If the cross-Gram data support it, build a bounded
+two-vector Arb certificate; otherwise quantify the conditioning/residual
+barrier and pivot. Keep all target zero ordinates out of construction inputs.

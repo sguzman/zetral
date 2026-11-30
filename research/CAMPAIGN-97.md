@@ -4634,3 +4634,21 @@ necessary. Details:
 **Next:** Seek a mapping property for the actual ACG block and its adjoint
 into the fixed-index Mellin form domain, or prove a direct support-cutoff
 form-core theorem. Continue the multi-prime tail audit independently.
+
+### 2026-11-29 continuation — PWPB-03.163 / B3-205 block residual rank bound
+
+Extended B3-164's one-vector residual localization to a `k`-dimensional
+orthonormal trial block. The Sylvester equation between the interval
+complement and the Ritz matrix gives
+`||1_(R\\I)(C)V||_HS <= ||CV-VA||_HS/d`, where `d` is the certified
+interior-band buffer. Thus the interval spectral projection has rank at least
+`k` whenever the residual is below the buffer. The arithmetic second moment
+is the primitive Gram through
+`(CV-VA)^*(CV-VA)=V^*C^2V-A^2`. This is a conditional standard subspace
+residual estimate, with no numerical instantiation and no multiplicity
+conclusion. Full derivation and boundary counterexamples:
+`research/operators/B3-205-block-residual-rank-certificate.md`.
+
+**Next:** Inspect the available finite Gram evaluator for a viable rational
+two-vector certificate and assess whether its residual margin exceeds the
+Ritz-to-band buffer.

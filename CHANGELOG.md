@@ -2072,3 +2072,14 @@ weight-to-multiplicity calculation consistent for off-line zeros. The
 zero-indexed comparison space, finite-off-line hypothesis, and lack of an
 effective error bound remain. Details:
 `research/operators/B3-204-revised-skelly-weight-audit.md`.
+
+2026-11-29 B3-205 derives a block residual certificate: if a finite Ritz
+subspace lies inside an interval with buffer `d` and its Hilbert-Schmidt
+residual is less than `d`, the true interval spectral projection has rank at
+least the trial dimension. Its arithmetic second moment can be expressed
+using the primitive spline Gram, suggesting a multi-vector extension of
+B3-164. Under the imported simple-spectrum Suzuki correspondence it gives a
+distinct-ordinate lower count; abstractly it only gives spectral-subspace
+rank. It is conditional on RH/spectral correspondence and has not yet been
+instantiated numerically. No multiplicity or novelty claim is made. Details:
+`research/operators/B3-205-block-residual-rank-certificate.md`.

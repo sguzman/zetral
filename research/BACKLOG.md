@@ -4340,3 +4340,44 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
 - **Next dependency:** PWPB-03.163: an effective, target-zero-free local
   multiplicity-weight certificate, or a precise separation/conditioning
   obstruction. Begin from the B3-164 one-band residual method.
+
+### PWPB-03.163 follow-up — B3-205 block residual rank certificate
+
+- **Question:** Can a finite-dimensional arithmetic trial block certify at
+  least `k` distinct spectral values in an interval without target ordinates
+  as construction inputs?
+- **Hypotheses:** `C` compact self-adjoint; the finite trial map is an
+  isometry in the source sampling norm; its Ritz spectrum lies in a strict
+  interior subinterval of a rational target band. Arithmetic application
+  remains conditional on RH and Suzuki's global spectral correspondence.
+- **Prerequisites:** B3-164's primitive form identity and B3-165's
+  independent one-band zero count; finite Ritz and second-moment Gram
+  enclosures.
+- **Expected information gain:** A block extension of scalar residual
+  localization, potentially giving lower bounds on the number of distinct
+  ordinates seen by a finite arithmetic space.
+- **Design:** Whiten a finite spline subspace in `Q_W`, form its Ritz matrix
+  `A` and second-moment matrix `V*C^2*V`, enclose the residual trace
+  `tr(V*C^2*V-A^2)`, and compare it with the square of the interior-band
+  buffer. Attempt a finite exact/Arb instance only after confirming the
+  existing evaluator exposes all required cross terms.
+- **Dependencies:** B3-164, B3-165 and WB-0009; no zeros or zero spacings may
+  enter the trial construction.
+- **Acceptance:** Prove the block Sylvester bound, identify the exact
+  arithmetic matrices, and either produce a reproducible finite certificate
+  with independent count comparison or quantify why the residual/conditioning
+  prevents one.
+- **Verification:** Check whitening and `R*R=V*C^2*V-A^2`, prove the
+  Hilbert–Schmidt Sylvester estimate, test boundary and two-point cases, and
+  audit every interval inclusion/outward rounding in any computation.
+- **Disposition:** The abstract theorem is derived in
+  `research/operators/B3-205-block-residual-rank-certificate.md`. If
+  `||R||_HS<d`, the interval spectral projection has rank at least `k`.
+  In Suzuki's one-coordinate-per-distinct-ordinate model this implies at
+  least `k` distinct ordinates, conditional on the imported correspondence;
+  rank alone need not count distinct points for a general operator. It does
+  not certify analytic multiplicity and is not numerically instantiated. No
+  novelty, RH-independent, or spectral-source claim is made.
+- **Next:** Inspect WB-0009's actual matrix evaluator for efficient block
+  second moments and choose a nondegenerate rational two-vector test; otherwise
+  document the concrete implementation obstruction and pivot.
