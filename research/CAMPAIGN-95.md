@@ -1341,3 +1341,46 @@ and calculations: `research/operators/HP03-56-stieltjes-operator-audit.md`.
 Next useful step: pursue global zeta information that could determine the
 boundary values, or pivot to a zero-independent operator with an actual
 discrete spectrum; local positivity alone is decisively insufficient.
+
+## HP-03.57 — Rank-one extension candidate from critical-line modulus
+
+The HP-03.56 positive measure admits an explicit rank-one extension model.
+Let `dnu=dmu/(1+u^2)`, `H=L2(nu)`, `A=M_u`, and use the generalized
+perturbation vector `phi(u)=sqrt(1+u^2)`. The classical second moment gives
+`phi in H_-1 \ H`; restricting `A` to the kernel of this functional gives a
+closed symmetric operator with deficiency `(1,1)`. Its normalized deficiency
+vector has spectral measure `dnu/N`, so the weighted measure in the
+rank-one eigenvalue criterion is exactly `dmu/N`. This deficiency vector is
+cyclic for scalar multiplication, so the criterion covers the full extension
+on `H`. Selecting the extension
+parameter with cotangent `-C/N`, where
+`N=int dmu/(1+u^2)` and `C=int u dmu/(1+u^2)`, makes its point spectrum
+exactly
+
+    { a^2 : a>0, zeta(1/2+i a)=0, H(a)=0 }.
+
+The inclusion in one direction uses the zero's local order for the
+integrability condition; the reverse direction excludes nonzeros by the
+divergence of `int dmu/(u-lambda)^2`, excludes negative values by positivity
+of `M(lambda)`, and excludes zero by the origin singularity. This is a
+genuine self-adjoint extension, not merely a generalized resolvent. It is
+defined from critical-line zeta values and not a tabulated zero list, but
+that is still potentially an encoding of the target. It gives no evidence
+that `H(a)=0` for any zero, and it cannot represent repeated zero
+multiplicity. Full derivation and source hypotheses:
+`research/operators/HP03-57-rank-one-extension-candidate.md`.
+
+**Next decisive test.** Prove `H(a)=0` analytically for every positive real
+zero, or rigorously falsify it at the first certified zero. A certified
+nonzero enclosure would show this one parameterized extension omits that
+ordinate; it would not refute all HP constructions or RH. Any certificate
+must use a certified root enclosure, exact root-factor treatment at the
+singular point, interval quadrature, an explicit tail estimate, and hosted
+CI replay under a pinned environment.
+
+HP-03.58 is the queued decisive falsification test, recorded in
+`research/BACKLOG.md`: certify a simple positive zero, then bound `H(a)` with
+root-factorized interval quadrature and explicit tails on a hosted runner.
+The current Nix flake only supplies Node, so pinning an interval-capable
+toolchain is a prerequisite. No root isolation or integral computation has
+been run yet.
