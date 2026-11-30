@@ -476,7 +476,10 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   Eq. (6), Theorems 1.3–1.4. The finite-T kernel is positive semidefinite;
   the limit is a distributional point-evaluation identity for a restricted
   test class. Its diagonal remains positive even at zeta zeros, so zeros are
-  not null feature vectors. Full audit:
+  not null feature vectors. At finite T, continuity and positive diagonal
+  also rule out assigning distinct real eigenvalues to the entire continuous
+  feature family in any symmetric operator. This says nothing yet about the
+  discrete zero-indexed subfamily. Full audit:
   `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
 - **Expected information gain:** Either derive a concrete self-adjoint
   realization from the shift generator and prove its exact zero
@@ -485,9 +488,12 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
 - **Design / falsification:** Start from the feature map
   `alpha -> (t -> zeta(1/2+i(alpha+t)))`. Test whether its derivative at a
   simple zero and the natural translation generator define a closed invariant
-  subspace. Prove symmetry, self-adjointness, and both directions of the
-  spectral correspondence. Check that the candidate does not merely reproduce
-  continuous shifts or encode the zero through its domain.
+  subspace. For the zero-indexed subfamily, explicitly test/prove an
+  off-diagonal Gram nonzero; the continuous-label contradiction does not
+  transfer to a discrete set. Then prove symmetry, self-adjointness, and both
+  directions of the spectral correspondence. Check that the candidate does
+  not merely reproduce continuous shifts or encode the zero through its
+  domain.
 - **Dependencies:** HP-03.48/.49; arXiv:2408.04247v1 Theorems 1.3–1.4;
   Hedenmalm arXiv:2606.17494v1 §4.2.
 - **Acceptance:** A zero-independent self-adjoint operator with exact Xi

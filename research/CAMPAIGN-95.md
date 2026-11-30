@@ -1190,8 +1190,13 @@ positive even at a zero of zeta because the translated feature function is
 not identically zero. Their Theorem 1.4 gives a distributional
 point-evaluation limit on a restricted analytic test class. This does not
 identify the discrete zero set as a spectrum; the naive null-feature
-interpretation fails. A more elaborate shift-generator construction remains
-open. Full audit: `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
+interpretation fails. At finite `T`, the continuous feature map is
+norm-continuous with strictly positive diagonal Gram. Nearby distinct
+features are nonorthogonal, so no symmetric operator can assign distinct
+real eigenvalues to every feature in the continuous family. This does not
+settle the discrete Xi-zero subfamily. A more elaborate shift-generator
+construction remains open. Full audit:
+`research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
 
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is

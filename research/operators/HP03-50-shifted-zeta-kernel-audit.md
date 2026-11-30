@@ -52,6 +52,26 @@ group on that window. The standard unitary translation group on
 zeta-zero ordinates. These observations rule out the most direct feature
 space/translation construction, not every weighted or renormalized model.
 
+There is a second exact obstruction to assigning the whole continuous feature
+family distinct eigenvalues. Fix finite `T>0` and let
+`Phi_alpha(t)=zeta(1/2+i(alpha+t))` in `L^2([-T,T])`. The map
+`alpha -> Phi_alpha` is norm-continuous, by continuity of zeta on compact
+sets, and every `Phi_alpha` is nonzero. Therefore, for each real `alpha`,
+`<Phi_alpha,Phi_beta>` remains nonzero for all `beta` sufficiently close to
+`alpha`. If a symmetric operator on the span satisfied
+`A Phi_alpha=lambda(alpha) Phi_alpha` with distinct real `lambda(alpha)` for
+all real shifts, symmetry would force
+
+    (lambda(alpha)-lambda(beta)) <Phi_alpha,Phi_beta> = 0
+
+for every pair. Nearby distinct shifts contradict this. So the natural
+continuous family cannot itself be an orthogonal eigenfamily of a symmetric
+operator. This does not exclude restricting to the discrete Xi-zero
+subfamily: nonorthogonality of a pair of zero-indexed features has not been
+proved here. Differentiating the feature at a simple zero also does not make
+the original feature null; an independent root-chain/operator relation
+would still have to be constructed.
+
 ## Falsification of the naive zero-vector interpretation
 
 The tempting rule “a zero of zeta gives a zero-norm feature vector” fails:

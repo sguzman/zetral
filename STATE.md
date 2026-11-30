@@ -256,8 +256,12 @@ the operator domain remain open. A current-source check of
 Dutta–Ghoshal–Rajkumar's shifted-zeta kernel (arXiv:2408.04247v1) found a
 positive finite-T kernel with a distributional point-evaluation limit, but
 the feature norm is positive even at zeta zeros, so this is not itself a
-discrete zero-spectrum model. HP-03.50 now audits whether its shift generator
-can support an additional self-adjoint realization with exact Xi spectrum.
+discrete zero-spectrum model. A second HP-03.50 lemma shows that the full
+continuous feature family cannot be a distinct-eigenvalue family of any
+symmetric operator: nearby features have nonzero inner product. This does
+not apply automatically to the discrete zero-indexed subfamily. The next
+test is whether derivative features and a shift generator can support a
+self-adjoint realization with exact Xi spectrum.
 Records: research/operators/HP03-47-bounded-form-nonminimality-no-go.md and
 research/operators/HP03-48-gamma-uncompression-form.md and
 research/operators/HP03-49-second-moment-scope-audit.md and
