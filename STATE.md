@@ -184,33 +184,53 @@ in `research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-39` operator
 notes.
 
 HP-03.36 gives an exact inverse-Fourier reformulation of the weighted
-completed-Mellin norm as an \(H^2\)-equivalent graph norm. Normalized shrinking
-bumps falsify unrestricted weighted-space point-evaluation bounds, but do not
-satisfy a verified two-sided Sonine/Hardy characterization and therefore are
-not counterexamples in \(H_S\). HP-03.37 proves exact invariance of the
-weighted norm under Mellin dilation, but the physical and cosine Sonine gaps
-scale reciprocally, so a fixed `K_b` vector only gives a bounded admissible
-dilation interval. Any global off-line evaluation embedding would force its
-weighted evaluator norm on `K_b` to decay at least as
-`b^(-|Re(w)-1/2|)`; this necessary condition has not been tested against
-reproducing-kernel asymptotics. No admissible counterexample or embedding
-proof. Full records: research/operators/HP03-36-log-frequency-reformulation.md
-and research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
-HP-03.37 is complete at the fixed-source dilation-audit scope. Next:
-HP-03.38 is complete at the scoped kernel-test audit: exact scale inclusions
-show its proposed slow-decay lower bound cannot occur. The active next
-question, HP-03.39, has the exact criterion: boundedness on K_1 is
-equivalent to `h_w in Ran(T*) + K_1^perp`, or `P_K h_w in
-Ran((T|K_1)*)`. These are singular-series criteria; evaluator membership
-remains open. The full L_1 inequality requires `h_w in Ran(T*)` itself.
-Burnol identifies the compressed evaluators with `Z^1_{rho,k}` and proves
-an allowed two-vector deletion theorem in the original Sonine norm, which
-does not settle the weighted-image criterion. Endpoint corrections have a
-2x2 Riesz Gram formula; the functional equation makes its diagonal entries
-equal and its off-diagonal real. The residue cross-kernel values and singular
-tail remain uncomputed. Full record:
-research/operators/HP03-39-restricted-adjoint-range.md. Critical-line
-evaluation remains open.
+completed-Mellin norm as an \(H^2\)-equivalent graph norm. Its normalized
+ambient bumps did not satisfy the two Sonine constraints. HP-03.37 ruled out
+unrestricted dilation because the two gaps scale reciprocally; HP-03.38
+showed that the proposed de Branges-kernel lower-bound test is non-discriminating.
+HP-03.40 resolves the fixed-space embedding directly: finite Mellin-dilation
+orbits preserve both gaps and yield an admissible counterexample sequence for
+every evaluator. See the detailed disposition below and
+research/operators/HP03-36-log-frequency-reformulation.md through
+research/operators/HP03-40-critical-line-evaluator-obstruction.md.
+HP-03.37 is complete at the fixed-source dilation-audit scope. HP-03.38
+rules out its proposed slow-decay kernel test. HP-03.39 established the exact
+range criterion: boundedness on K_1 is equivalent to
+`h_w in Ran(T*) + K_1^perp`, or `P_K h_w in Ran((T|K_1)*)`; full L_1
+boundedness requires `h_w in Ran(T*)`. HP-03.40 then constructs valid finite
+linear combinations of Mellin dilates that remain in K_1 and have fixed
+completed-Mellin value but weighted norm tending to zero. Thus for every
+complex w the evaluator is unbounded on K_1; for `w != 0,1`, this rules out
+both corrected and uncorrected adjoint-range membership on L_1. In
+particular every nontrivial zeta-zero evaluator fails the range test, with
+no RH assumption. The proof uses Burnol's entire de-Branges space on K_b and
+gamma-factor exponential decay; it is manual and independent human review
+is outstanding. HP-03.43 extends the argument to both L_1 endpoint residues,
+using Burnol's density of the larger-gap L_b spaces. These residues are
+unbounded in the full image norm but vanish on K_1, so their compressed
+vectors are zero. HP-03.44 proves the stronger result that every nonzero
+finite derivative-jet combination at any point is unbounded on K_1. Thus
+every Burnol dual vector at every zero multiplicity lies outside `Ran(T*)`,
+and each member in the gamma-image quotient system is nonminimal. This
+obstructs this compact gamma-image metric only; other operator constructions
+remain open. Full records:
+research/operators/HP03-40-critical-line-evaluator-obstruction.md,
+research/operators/HP03-43-residue-evaluator-obstruction.md, and
+research/operators/HP03-44-finite-jet-evaluator-obstruction.md. Abstract
+criterion: research/operators/HP03-39-restricted-adjoint-range.md.
+HP-03.41 combines this range obstruction with the exact root-chain action to
+rule out the existing `H_comp` pullback metric unconditionally: nonreal
+eigenvalue, real Jordan chain, or (if all roots are simple real) a complete
+nonminimal family incompatible with symmetry. This excludes only that
+candidate metric. Full proof:
+research/operators/HP03-41-hcomp-pullback-metric-no-go.md. HP-03.42
+independently rederived the Herglotz property of `-Xi'/Xi`, then found its
+exact identity with B4-01's Lagarias/Hinkkanen criterion and B3-09's divisor
+measure. It is a sign/normalization cross-check, not a new criterion.
+HP-03.43/.44 close the endpoint-residue and finite-jet extensions. Next
+compare non-core theta-pencil domains with a genuinely different
+zero-independent metric construction; do not reopen the already-covered
+scalar Herglotz/Clark model.
 
 Secondary literature watch: a Valency Hub v1 preprint by Howe, Huffman,
 Kohlmeyer and Kruer claims unconditional spectral synthesis for the

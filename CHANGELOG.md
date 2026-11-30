@@ -1207,6 +1207,61 @@ does not settle weighted-image range membership. The cosine functional
 equation gives an exact symmetry of the endpoint-residue Gram matrix,
 reducing its two constants to a common diagonal A and real off-diagonal B.
 
+## 2026-11-30 — HP-03.40 all-point weighted evaluator obstruction
+
+Proved a manual functional-analytic obstruction on the fixed cosine-Sonine
+space K_1. Finite combinations of Mellin dilates preserve both support gaps;
+their weighted boundary norm is a character L2 norm with exponential
+moments. A hypothetical bounded evaluator would represent a non-decaying
+exponential as a Fourier transform of an L1 density, contradicting
+Riemann-Lebesgue after analytic continuation. Thus every complex-point
+evaluator is unbounded on K_1. For w other than 0 and 1, the associated
+compressed and full adjoint-range memberships fail, including at every
+nontrivial zeta zero without RH. Later HP-03.43/.44 extend this to endpoint
+residues and all finite derivative jets. Thus every Burnol dual vector lies
+outside the image adjoint range and every gamma-image quotient member is
+nonminimal. Independent human review and other zero-independent HP metrics
+remain open.
+Full proof and scope:
+`research/operators/HP03-40-critical-line-evaluator-obstruction.md`.
+Campaign XCV's next bounded investigation tests theta-defined nonlocal
+metrics beyond the current no-go classes; backlog item HP-03.41.
+
+## 2026-11-30 — HP-03.41 `H_comp` pullback metric no-go
+
+Combined the exact theta root-chain action, Burnol completeness/minimality,
+and HP-03.40's failed evaluator range test to close the remaining symmetry
+case for the `H_comp` pullback candidate. An exhaustive case split covers a
+nonreal zero, a real multiple zero, or all zeros simple and real; each case
+contradicts symmetry. This is unconditional for that candidate metric, not a
+no-go for other realizations. Manual proof, no independent human review:
+`research/operators/HP03-41-hcomp-pullback-metric-no-go.md`. This excludes
+only the `H_comp` pullback metric.
+
+## 2026-11-30 — HP-03.42 Herglotz sign and prior-art crosswalk
+
+Derived the paired-zero Herglotz representation for `-Xi'/Xi` under RH and
+verified the converse via upper-half-plane pole exclusion. A variable/sign
+crosswalk showed this is exactly B4-01's Lagarias/Hinkkanen criterion and
+B3-09's divisor measure. This is a normalization audit, not a new criterion
+or operator. Full note: `research/operators/HP03-42-herglotz-xi-log-derivative.md`.
+
+## 2026-11-30 — HP-03.43 endpoint residues and HP-03.44 finite jets
+
+The two endpoint residues are unbounded in the full L_1 image norm: Burnol's
+dense larger-gap spaces supply admissible Mellin dilation orbits whose
+residues scale as `exp(plus/minus x/2)`, contradicting Fourier decay. Their
+restrictions to K_1 vanish. A stronger orbit argument shows every nonzero
+finite derivative-jet combination at any point is unbounded on K_1; all
+Burnol dual combinations at multiple zeros therefore fail the image range
+test individually. These close the full point/jet/residue range questions
+for this multiplier but do not rule out other metrics. Manual proofs, no
+Lean or independent human review. Notes:
+`research/operators/HP03-43-residue-evaluator-obstruction.md` and
+`research/operators/HP03-44-finite-jet-evaluator-obstruction.md`. Next
+backlog item HP-03.45 tests genuinely variable, theta-defined metrics beyond
+the existing no-go classes.
+
 ## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
 
 Logged a recent author-posted theorem claiming the closed Báez–Duarte

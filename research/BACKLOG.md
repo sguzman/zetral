@@ -253,6 +253,108 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   reduce to the two residue cross-kernel values and A,B. These scalars and
   the compressed singular tail are not yet evaluated; see the HP03-39 note.
 
+- **Disposition (2026-11-30):** HP-03.40 resolves every point evaluator;
+  HP-03.43 resolves both endpoint residues on full L_1; HP-03.44 resolves
+  every nonzero finite jet combination. All nontrivial-zero point and jet
+  vectors lie outside `Ran(T*)`, and the Burnol dual combinations at every
+  multiplicity fail range membership individually. Hence every vector in
+  the gamma-image quotient system is nonminimal. Residues vanish on K_1, so
+  their compressed range test is trivial even though the full-space test
+  fails. Records:
+  `research/operators/HP03-40-critical-line-evaluator-obstruction.md`,
+  `research/operators/HP03-43-residue-evaluator-obstruction.md`, and
+  `research/operators/HP03-44-finite-jet-evaluator-obstruction.md`.
+
+### HP-03.41 — Audit of the `H_comp` pullback metric (COMPLETE)
+
+- **Question:** Does the exact zero-independent `H_comp` pullback metric from
+  HP-03.27 symmetrize the theta-pair action on the canonical root chains?
+- **Evidence:** Exact action and injective pullback from HP-03.27; Burnol's
+  complete minimal quotient family; all-point evaluator obstruction HP-03.40.
+- **Result / acceptance:** An exhaustive case split proves this candidate
+  fails unconditionally. Nonreal zero gives a nonreal eigenvalue; a real
+  multiple zero gives an impossible Jordan chain; if all zeros are simple
+  real, HP-03.44 makes each image member nonminimal, contradicting the
+  orthogonality required by symmetry. Proof:
+  `research/operators/HP03-41-hcomp-pullback-metric-no-go.md`.
+- **Verification / limits:** Direct operator identities and range criterion;
+  manual proof, no Lean or computation, no independent human review. This
+  excludes only this metric and exact action, not other operator models.
+
+### HP-03.42 — Herglotz criterion from the logarithmic derivative of Xi
+
+- **Disposition (2026-11-30):** The paired-product and sign calculation
+  reproduces exactly B4-01's Lagarias/Hinkkanen criterion and B3-09's
+  zero-divisor measure. The local crosswalk is correct but not a new
+  criterion or operator. Full note:
+  `research/operators/HP03-42-herglotz-xi-log-derivative.md`.
+
+### HP-03.43 — Endpoint residue range tests (COMPLETE)
+
+- **Question:** Are the `s=0,1` residue evaluators bounded in the full L_1
+  weighted image norm, and what do their K_1 compressions do?
+- **Evidence:** Burnol Proposition 2.2 continuity, Proposition 4.5's
+  nonzero independent residues and codimension two, Proposition 4.6 density
+  of `union_{b>1} L_b` in L_1; HP-03.34 norm and HP-03.40 dilation method.
+- **Result:** Both full-space residue functionals are unbounded by the
+  same Fourier/Riemann-Lebesgue contradiction, using their exact scales
+  `exp(+x/2)` and `exp(-x/2)`. They vanish on K_1, so their compressed
+  vectors are zero and the restricted bound holds trivially.
+- **Verification / limits:** Exact reciprocal constant intervals preserve
+  L_1 on the dilation interval; manual proof, no computation/Lean/human
+  review. Note: `research/operators/HP03-43-residue-evaluator-obstruction.md`.
+
+### HP-03.44 — Finite derivative-jet range tests (COMPLETE)
+
+- **Question:** Can any nonzero finite combination of completed-Mellin
+  derivatives at one point be bounded in the K_1 weighted image norm?
+- **Evidence / design:** Use HP-03.40's admissible K_b dilation orbit. The
+  highest nonzero derivative coefficient produces a nonzero leading term
+  in a polynomial-exponential orbit value; compare with the Fourier decay
+  forced by a Riesz representation in L_2(mu_f).
+- **Result / acceptance:** Every such jet combination is unbounded. For
+  `w!=0,1`, this puts every jet vector outside `Ran(T*)`; therefore each
+  invertible triangular Burnol dual vector in every zero-multiplicity block
+  is also outside the range, and every gamma-image quotient vector is
+  nonminimal.
+- **Verification / limits:** Manual analytic proof, exact Sonine gaps; no
+  finite numerics, Lean, novelty or human-review claim. Note:
+  `research/operators/HP03-44-finite-jet-evaluator-obstruction.md`.
+
+### HP-03.45 — A new theta-defined nonlocal metric or a broader no-go
+
+- **Question / hypothesis:** Beyond the rejected `H_comp` pullback metric,
+  local densities, translation-invariant multipliers and classified
+  distribution kernels, can a positive, zero-independent nonlocal metric
+  on a dense non-core domain make Hedenmalm's pair symmetric while retaining
+  a complete spectral correspondence? Hypothesis to falsify first: the
+  symmetry identity forces a finite Gram constraint incompatible with
+  theta-defined test data even when the kernel is not translation invariant.
+- **Evidence / prerequisites:** HP-03.8/.9/.25/.29/.32/.41; full root-chain
+  crosswalk HP-03.26/.27; all image jets nonminimal HP-03.44; recent
+  de Branges/Clark endpoint work B3-09 through B5-15 is known but divisor-
+  defined or RH-conditional.
+- **Expected information gain:** A new operator candidate independent of
+  zero data, or a no-go that covers a larger explicitly stated class than
+  existing results.
+- **Design / falsification:** Start from the two-variable Gram kernel
+  equation for `<L D u,L v>=<L u,L D v>` on the finite root-chain span.
+  Restrict the kernel to a finite theta-defined test subspace and derive
+  positivity plus symmetry constraints. Try conjugate-root and chain
+  degeneracies first; test candidate kernels built from theta data that are
+  genuinely variable in both arguments. Do not infer a global no-go from a
+  finite numerical matrix; a finite contradiction must follow analytically
+  from assumptions imposed on the whole kernel class.
+- **Dependencies:** Hedenmalm arXiv:2606.17494v1 equations (2.2.1),
+  (3.3.1), root-chain formulas; HP-03.26/.27; exact definitions of the
+  already excluded metric classes.
+- **Acceptance:** Either construct the positive zero-independent metric,
+  prove domain density and closed/self-adjoint realization, and establish
+  the exact Xi spectrum including multiplicity; or prove a no-go with
+  explicit hypotheses extending an existing class. Verification requires
+  independent derivations, prior-art crosswalk, and an adversarial
+  counterexample attempt. Manual proof only is not called machine-checked.
+
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 
 - **Question / hypothesis:** Does the pinned zero-density theorem for quadratic twists give the uniform bad-prime count needed to choose a twist with no zero in the target rectangle, under exactly the modulus and class assumptions?

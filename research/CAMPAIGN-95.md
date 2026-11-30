@@ -990,3 +990,117 @@ range question. The endpoint correction coefficients are given by a 2x2
 Gram inverse. The functional equation gives equal diagonal Gram entries and
 a real off-diagonal entry, reducing its constants to A and B. The
 cross-evaluations and singular tails remain unknown.
+
+## HP-03.40 — All-point obstruction for the weighted evaluator
+
+**Question.** Is completed-Mellin point evaluation bounded in the HP-03.34
+weighted image norm on the fixed Sonine space `K_1`? If not, does the
+counterexample satisfy both support gaps and decide the adjoint-range tests?
+
+**Result.** For every `w in C`, evaluation on `K_1` is unbounded. Fix `b>1`
+and a nonzero evaluator vector in `K_b`; its Mellin dilates stay in `K_1`
+for `x in (-log b,log b)`. The weighted boundary norm is an L2 norm of
+characters against a finite measure with exponential moments for every
+`eta<pi/2`, while evaluation on the orbit is the exponential character
+`exp((1/2-w)x)`. If it were bounded, Riesz representation would express
+that exponential on an interval as the Fourier transform of an L1 density.
+Analytic continuation and Riemann-Lebesgue contradict this. Therefore there
+are `f_n in K_1` with `M f_n(w)=1` and `N(f_n)->0`.
+
+**Range consequence.** Burnol defines `L_1` point evaluators for `w!=0,1`;
+0 and 1 instead give residue functionals. At every `w!=0,1`, the K_1
+counterexample rules out `P_K h_w in Ran((T|K_1)*)`, rules out
+`h_w in Ran(T*)+K_1^perp`, and hence rules out `h_w in Ran(T*)`. Thus the
+full and compressed point-evaluator tests in HP-03.39 are negatively
+resolved at every nontrivial zeta zero, independently of RH. Burnol's
+complete minimal quotient system maps to a complete but nonminimal system
+under `T`: simple-zero members fail minimality by the point-evaluator range
+test. HP-03.43 resolves the two L_1 residue cases; HP-03.44 proves every
+nonzero finite jet combination is unbounded, so every dual vector in every
+multiple-zero block also fails the range test. Thus every image member is
+nonminimal. This is specific to the compact gamma-image metric and does not
+rule out other HP operators.
+
+**Audit status.** Manual functional-analysis proof; the admissibility check
+uses both reciprocal Sonine gaps exactly. The exponential moment follows
+from Mellin Plancherel and Stirling. The Fourier representation is
+holomorphic on a strip, and Riemann-Lebesgue applies to its L1 density.
+Burnol Theorem 2.1 gives entire transforms on `K_b`, so all complex `w`
+are valid there; Proposition 2.2 distinguishes the L_1 residue points.
+No computation or Lean formalization was required; independent human review
+is outstanding. No novelty claim is made. Primary source:
+https://arxiv.org/abs/math/0203120v7. Full derivation:
+`research/operators/HP03-40-critical-line-evaluator-obstruction.md`.
+
+**Disposition and next question.** HP-03.39 is closed for point evaluators;
+its 2x2 endpoint Gram constants need not be computed for this question.
+Investigate whether any zero-independent, positive nonlocal metric can make
+the theta pencil pair symmetric on a dense, non-core domain while preserving
+the full root chains. Start with the exact transformed pair on `H_comp` and
+derive necessary Gram identities involving theta-defined test vectors; try
+to falsify them on a finite root-chain subspace without assuming RH. Do not
+count divisor-built metrics or the HP-03.30 abstract coefficient forms as
+independent constructions. Acceptance: either an explicit positive
+zero-independent form and closed self-adjoint realization with proved
+spectral correspondence, or a no-go theorem that clearly states a broader
+metric/domain class than HP-03.25, .29, and .32. Verification: independent
+line-by-line derivation, source crosswalk, and an adversarial counterexample
+attempt. The current obstruction does not answer this next question.
+
+## HP-03.41 — Unconditional failure of the `H_comp` pullback candidate
+
+The exact root-chain operator induced by the HP-03.27 pullback metric cannot
+be symmetric, regardless of RH or zero simplicity. If any zero is nonreal,
+its eigenvector has a nonreal eigenvalue. If a multiple zero is real, its
+length-two canonical root chain contradicts symmetry. In the remaining case
+all zeros are simple and real; HP-03.44 makes every image vector nonminimal,
+while symmetry would force the complete family of distinct-real-eigenvalue
+vectors to be orthogonal, hence minimal. This exhaustive case split rules
+out the candidate metric itself, not other metrics or different operator
+representations. Full derivation:
+`research/operators/HP03-41-hcomp-pullback-metric-no-go.md`.
+
+**Next direction.** The scalar Herglotz criterion is already present in
+B4-01/B3-09. HP-03.42 records the exact sign crosswalk and closes that
+duplicate. Continue with a genuinely different zero-independent
+theta-defined metric or domain; do not reopen the scalar Clark/Herglotz
+model without a new arithmetic transfer.
+
+## HP-03.42 — Herglotz criterion crosswalk (prior art)
+
+Re-derived the conditional paired-zero expansion of
+`-Xi'/Xi` and verified its positive Herglotz measure. A source crosswalk
+then found it is exactly B4-01's Lagarias/Hinkkanen function
+`i xi'(1/2-iz)/xi(1/2-iz)` and B3-09's zero-divisor measure. This is a
+sign/normalization audit of existing work, not a new criterion or operator.
+The scalar multiplication model remains divisor-defined and does not prove
+RH. Full derivation and limits:
+`research/operators/HP03-42-herglotz-xi-log-derivative.md`.
+
+## HP-03.43 — Endpoint residue evaluators
+
+For each residue at `s=0,1`, Burnol's continuity and density results give a
+source `f in L_b` with nonzero residue for some `b>1`. Its Mellin dilates
+remain in `L_1` on an open interval. The endpoint residue scales as
+`exp(x/2)` or `exp(-x/2)`, while the weighted norm is again a Fourier-character
+norm. Riesz representation, strip analyticity and Riemann-Lebesgue contradict
+boundedness. Hence both unrestricted L_1 residue functionals are unbounded
+in the image norm; their restrictions to K_1 are identically zero and have
+zero compressed vectors. Proof:
+`research/operators/HP03-43-residue-evaluator-obstruction.md`.
+
+## HP-03.44 — Every finite derivative jet
+
+For any fixed `w` and any nonzero finite combination of completed-Mellin
+derivatives at `w`, its value on a fixed admissible dilation orbit is a
+nonzero polynomial times `exp((1/2-w)x)`. That cannot be the Fourier
+transform of an L1 density, so every such jet combination is unbounded in
+the weighted image norm on K_1. This makes every Burnol dual vector in every
+zero multiplicity block fail `Ran(T*)`; consequently each vector in the
+gamma-image quotient system is nonminimal. Full proof:
+`research/operators/HP03-44-finite-jet-evaluator-obstruction.md`.
+
+**Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
+and both endpoint residues. The restriction to K_1 of endpoint residues is
+trivial, while full-space membership fails. The results are manual and await
+independent human review; they do not rule out another metric or prove RH.

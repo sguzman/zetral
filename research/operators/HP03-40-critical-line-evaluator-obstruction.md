@@ -1,8 +1,8 @@
 # HP-03.40 — Completed-Mellin evaluators are unbounded at every point
 
 Date: 2026-11-30. Status: analytic obstruction proved for every complex
-point; no point-evaluator range membership remains open in this multiplier
-norm.
+point on the cosine-Sonine space K_1; for points other than 0 and 1 it also
+rules out the corresponding evaluator range memberships on L_1.
 
 ## Question
 
@@ -20,8 +20,10 @@ for any fixed `w in C`?
 
 ## Theorem
 
-For every `w in C`, evaluation at `w` is unbounded on `K_1` in the norm
-`N`. In particular there is a sequence `f_n in K_1` such that
+For every `w in C`, the entire-function evaluation at `w` is unbounded on
+`K_1` in the norm `N`. Burnol's Theorem 2.1 states that the completed Mellin
+transform is entire on `K_b`. In particular there is a sequence
+`f_n in K_1` such that
 
     M f_n(w)=1,       N(f_n) -> 0.
 
@@ -89,26 +91,30 @@ exponential on the other side either has constant modulus one (`Re w=1/2`)
 or grows in one of the two real directions (`Re w != 1/2`), a contradiction.
 
 Therefore the evaluation functional is unbounded. For each `n`, choose a
-finite exponential polynomial whose ratio `|p(gamma)|/||p||_(L2(mu_f))`
-exceeds `n`; the corresponding finite sum of dilates, divided by its
-nonzero value at `w`, gives the asserted normalized sequence in `K_1`.
+finite exponential polynomial whose ratio `|L_w(p)|/||p||_(L2(mu_f))`
+exceeds `n`, where `L_w(exp(-itx))=exp((1/2-w)x)` and extend linearly.
+The corresponding finite sum of dilates, divided by its nonzero value at
+`w`, gives the asserted normalized sequence in `K_1`.
 
 ## Consequences
 
 - The HP-03.34 weighted evaluator inequality fails for every complex `w`,
-  already after restriction to `K_1`. Consequently `P_K h_w` is not in
-  `Ran((T|K_1)*)`, and no correction by `K_1^perp` can make `h_w` belong
-  to `Ran(T*)`.
+  For `w != 0,1`, where Burnol defines the `L_1` point evaluator, this gives
+  `P_K h_w notin Ran((T|K_1)*)` and `h_w notin Ran(T*) + K_1^perp`; in
+  particular `h_w notin Ran(T*)`. The exceptional points 0 and 1 are
+  residue evaluators on `L_1`, not point evaluators, and are not decided.
 - The conclusion applies to every nontrivial zeta zero, whether on or off
   the critical line, with no RH assumption. It resolves the point-evaluator
   range question in HP-03.39 negatively for all zero locations.
 - Burnol's complete minimal quotient system in `L_1` maps to a complete
-  system under the injective map `T`. At a simple critical-line zero, its
+  system under the injective map `T`. At a simple nontrivial zero, its
   corresponding image member is not minimal because its dual evaluator is
-  not in `Ran(T*)`. At a multiple zero, the invertible triangular dual
-  change of basis implies that at least one member in that zero's block is
-  not minimal. This obstructs this particular compact image metric; it is
-  not a no-go theorem for other Hilbert-Pólya constructions.
+  not in `Ran(T*)`. HP-03.44 extends this to every nonzero finite jet
+  combination, so every dual vector in a multiple-zero block is also outside
+  `Ran(T*)`; every corresponding image member is nonminimal. HP-03.43 shows
+  the endpoint residue evaluators are likewise outside `Ran(T*)` on `L_1`.
+  This obstructs this particular compact image metric; it is not a no-go
+  theorem for other Hilbert-Pólya constructions.
 
 ## Falsification and limits
 
@@ -130,7 +136,10 @@ claim is made that the conclusion or the auxiliary orbit lemma is new.
 
 - J.-F. Burnol, *Two complete and minimal systems associated with the zeros
   of the Riemann zeta function*, arXiv:math/0203120v7, Theorem 2.1,
-  Proposition 4.3 and Theorem 3.2. The first two supply the de Branges
-  evaluator and nonvanishing on the symmetry axis:
+  Proposition 2.2, Proposition 4.3 and Theorem 3.2. Theorem 2.1 identifies the entire
+  completed Mellin space for `K_b`; de Branges evaluation kernels are
+  nonzero off the symmetry axis, and Proposition 4.3 supplies the
+  zero-free structure function on that axis. Theorem 3.2 supplies the
+  original-norm minimality statement:
   https://arxiv.org/abs/math/0203120.
 - Zetral HP-03.34 and HP-03.37 for the exact norm and Mellin dilation law.
