@@ -1148,11 +1148,30 @@ coercively-equivalent forms to all bounded forms. Unbounded forms and other
 ambient spaces remain open. Proof:
 `research/operators/HP03-47-bounded-form-nonminimality-no-go.md`.
 
+## HP-03.48 — Closed gamma-uncompression form
+
+The inverse of the bounded injective gamma map `T:H_S -> H_comp`, on its
+dense range, is a closed operator. Its squared graph form
+`q(Tf)=||f||_(H_S)^2` is therefore a faithful closed positive form on
+`H_comp`, defined from the fixed Sonine space rather than the zero divisor.
+On the root vectors it restores Burnol's source norm. For distinct simple
+real roots, pair symmetry is an exact Gram test: every off-diagonal integral
+
+    integral_R |zeta(1/2+i xi)|^2 / ((xi-alpha)(xi-beta)) d xi
+
+must vanish. Burnol proves completeness and minimality, not this
+orthogonality; the test remains open. Even if it passes, extending the
+associated pair through `L` as zero-independent closed differential operators
+remains a separate obligation. Full derivation and conditional spectral
+statement: `research/operators/HP03-48-gamma-uncompression-form.md`.
+
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is
 trivial, while full-space membership fails. HP-03.46 closes the compact-core
-completion case within the classified tempered-kernel family. The next open
-question is whether an unbounded form on a dense non-core domain can carry a
-faithful closed pair containing all root chains. The
+completion case within the classified tempered-kernel family. HP-03.48 finds
+one concrete unbounded zero-independent form; the next question is whether
+its Sonine Gram entries vanish or furnish a rigorous obstruction (HP-03.49).
+If symmetry survives, its extension through `L` and exact spectral
+correspondence still need proof. The
 results are manual and await
 independent human review; they do not rule out another metric or prove RH.

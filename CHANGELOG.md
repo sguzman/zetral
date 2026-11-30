@@ -1299,6 +1299,15 @@ out all bounded faithful symmetrizers, not only bounded coercive equivalences;
 unbounded forms remain open. Manual synthesis only. Full proof:
 `research/operators/HP03-47-bounded-form-nonminimality-no-go.md`.
 
+## 2026-11-30 — HP-03.48 closed unbounded gamma-uncompression form
+
+The inverse of the fixed bounded gamma map on its dense range gives a
+faithful closed positive form on `H_comp`, with completion the zero-independent
+Sonine space. Pair symmetry reduces to exact off-diagonal zeta Gram integrals;
+their vanishing and extension through the differential operator remain open.
+No RH or operator-construction claim. Full note:
+`research/operators/HP03-48-gamma-uncompression-form.md`.
+
 ## 2026-11-30 — Hilbert–Pólya literature refresh
 
 Checked current primary arXiv records for the Suzuki numerical realization,

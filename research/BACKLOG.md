@@ -416,6 +416,45 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   impossibility theorem under necessary form-domain hypotheses. Manual proof
   is not machine-checked; audit prior art and attempt counterexamples.
 
+- **HP-03.48 result so far:** The inverse gamma map on `Ran(T)` defines a
+  faithful, densely defined closed positive form on `H_comp`, with completion
+  the fixed Sonine space. This is zero-independent and genuinely unbounded.
+  Pair symmetry on simple real roots is equivalent to vanishing of the exact
+  off-diagonal critical-line Gram integrals `integral |zeta|^2/((xi-alpha)
+  (xi-beta)) dxi`; this has not been established. The differential-pair
+  extension through `L` is also open. Full record:
+  `research/operators/HP03-48-gamma-uncompression-form.md`.
+
+### HP-03.49 — Falsify or prove Sonine Gram orthogonality
+
+- **Question / hypothesis:** For distinct real simple zeros `alpha,beta`,
+  can the Gram integral of `zeta(1/2+i xi)/(i(xi-alpha))` and
+  `zeta(1/2+i xi)/(i(xi-beta))` in Burnol's fixed Sonine norm vanish for all
+  pairs, as required by the gamma-uncompression form?
+- **Evidence / prerequisites:** Burnol Theorem 3.3 gives completeness and
+  minimality, not orthogonality. HP-03.48 gives the exact convergent Gram
+  integral; HP-03.28's opposite-zero asymptotic is for a different, Xi-based
+  metric and cannot be transferred.
+- **Expected information gain:** Either a direct analytic no-go for this
+  natural zero-independent unbounded metric, or a substantive positive
+  symmetry condition that advances the pair construction.
+- **Design / falsification:** Derive a convergent regularized Stieltjes
+  transform for the Gram entries using the zeta second moment and functional
+  equation. HP-03.48 reduces `G(alpha,beta)` to
+  `(H(alpha)-H(beta))/(alpha-beta)`, where
+  `H(a)=2a integral_0^infinity |zeta(1/2+ix)|^2/(x^2-a^2) dx`; opposite-pair
+  orthogonality requires `H(a)=0`. Test this first and use explicit formula /
+  mean-value identities only with hypotheses stated. A floating-point sign
+  is not acceptance; require a rigorous sign, nonvanishing theorem, or
+  certified interval for one explicit pair. Separately test whether all-pair
+  zero Gram plus Burnol completeness yields the claimed diagonal closure.
+- **Dependencies:** HP-03.26/.27/.28/.48; Burnol arXiv:math/0203120v7,
+  Theorem 3.3; Hedenmalm arXiv:2606.17494v1, §4.2.
+- **Acceptance:** Prove some off-diagonal entry is nonzero, or prove the full
+  orthogonality relation and then verify the operator-domain and spectrum
+  requirements. Manual result needs an independent audit; no finite
+  numerical evidence can settle the universal relation.
+
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 
 - **Question / hypothesis:** Does the pinned zero-density theorem for quadratic twists give the uniform bad-prime count needed to choose a twist with no zero in the target rectangle, under exactly the modulus and class assumptions?
