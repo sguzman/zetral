@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Arithmetic constraints on derivative chains and spectral edge quotients}
 \author{Zetral Research Project}
-\date{Candidate draft 0.2}
+\date{Candidate draft 0.3}
 \begin{document}
 \maketitle
 We use the closed localized Weil form of Suzuki \cite{Suzuki}
@@ -245,9 +245,159 @@ The gauge changes off-node evaluations, not nodes
 or weights. No identification with zeta ordinates
 is made.
 
+\section{Positive-metric approximation}
+Fix the window and equip $V$ with $q_s=q_T+s\|\cdot\|_2^2$,
+$s>0$. Let $\mathcal D_s$ be any self-adjoint extension
+of minimal test differentiation in this metric.
+Its two deficiency dimensions are one by the evaluation
+argument, now without a nullspace.
+Identify the varying spaces unitarily with
+$\mathcal K=\mathcal H\oplus E$ via
+\[
+U_sf=((I+sT^+)^{1/2}[f],\sqrt{s}P_Ef).
+\]
+The first factor converges to the identity in norm by
+the gap. For nonreal $z$ put
+$R_s(z)=U_s(\mathcal D_s-z)^{-1}U_s^{-1}$ and
+$R(z)=(\mathcal D-z)^{-1}$.
+On tests, both $U_sf$ and $U_s(if'-zf)$ converge to
+their quotient classes with zero $E$ component.
+The resolvent bound and graph-core density therefore
+give strong convergence $R_s(z)(x,0)\to(R(z)x,0)$,
+uniformly over extension choices for each fixed $x$.
+The same holds for adjoints.
+
+Graph-bounded sequences in the minimal domains are
+approximated by tests in their varying graph norms.
+The Volterra splitting used above gives precompact
+quotient components, while the scaled null components
+are bounded in finite dimension. For full extension
+domains use the graph-orthogonal von Neumann decomposition
+into the minimal domain and defect spaces at $\pm i$.
+A normalized defect representer is proportional to
+$(T+s)^{-1}e_z$ for the appropriate evaluation vector
+$e_z$. Its squared metric norm before normalization is
+$\|P_Ee_z\|^2/s+O(1)$, with nonzero overlap by the
+nonreal-zero removal theorem. Its transported quotient
+component is $O(\sqrt s)$ and its null component bounded.
+Graph orthogonality bounds the defect coefficients
+independently of extension choice. Thus the transported
+resolvents are sequentially collectively compact as
+$s\downarrow0$, including their adjoints.
+
+Testing precompact outputs against fixed quotient
+vectors using strong adjoint convergence, and using
+compactness of $R(z)$ on weakly convergent inputs, gives
+\[
+\|P_{\mathcal H}R_s(z)|_{\mathcal H}-R(z)\|\to0,
+\]
+\[
+\|P_E R_s(z)|_{\mathcal H}\|+
+\|P_{\mathcal H}R_s(z)|_E\|\to0.
+\]
+These limits are uniform over extension choices.
+The remaining finite block at $z=i$ has subsequential
+norm limits $C$ satisfying $C-C^*=2iC^*C$ and normality,
+by the resolvent identity. Its eigenvalues are zero or
+$(t-i)^{-1}$ with real $t$. Norm convergence along
+such subsequences to $R(i)\oplus C$ and contour
+projection continuity imply that every quotient node
+has nearby positive-metric nodes, uniformly in phase.
+A fixed compact interval disjoint from the quotient
+spectrum contains at most $m$ additional eigenvalues
+with multiplicity for sufficiently small $s$.
+There is no full-space unique norm limit asserted.
+
+\section{Weighted large-window limits under RH}
+Only in this section assume RH. Write
+$\nu=\sum_\gamma m_\gamma\delta_\gamma$ for the real
+ordinate measure and $\mu_a=\sum_t\kappa_t^{-1}\delta_t$
+for the quotient measure. The imported real sampling
+identity and the quotient isometry give on compact tests
+\[
+\int|\widehat f|^2d\mu_a=
+\int|\widehat f|^2d\nu-\lambda_1(a)\|f\|_2^2.
+\]
+Here $\lambda_1(a)>0$. The classical local zero count
+with multiplicity is $O(\log(2+|u|))$ on unit intervals.
+Modulating a fixed compact smooth test whose transform
+is bounded below near zero gives the same uniform
+local measure bound for $\mu_a$ for all large $a$:
+sum the Schwartz decay against the local zero count.
+A normalized dilated smooth test modulated to a fixed
+point outside the ordinate set gives
+$\lambda_1(a)=O_N(a^{1-2N})$ for every integer $N>1$,
+by Schwartz decay and the positive distance to that set.
+Thus $\lambda_1(a)\to0$.
+
+The local growth bound gives vague subsequential
+compactness and uniformly small Schwartz tails.
+Polarizing the sampling identity shows that every
+vague limit agrees with $\nu$ on products of transforms
+of compact smooth tests. Taking the second test to be
+a smooth approximate identity with bounded $L^1$ norm
+gives equality on each transform of a compact smooth
+test by dominated convergence. Fourier injectivity
+for tempered distributions identifies the limit with
+$\nu$. Consequently $\mu_a\to\nu$ vaguely.
+
+\section{Exponential concentration under RH}
+Fix $b>0$, a nonnegative smooth bump $\psi$ of integral
+one supported in $(-b,b)$, and
+$\rho_b=(2b)^{-1}1_{[-b,b]}$. Put
+$g_n=\psi*\rho_b^{*n}$, $n=\lfloor a/(2b)\rfloor$.
+For large $a$ these are compact smooth tests in the window.
+Their transforms are $G_n(t)=\widehat\psi(t)\operatorname{sinc}(bt)^n$.
+For fixed $\delta>0$ put
+$r=\sup_{|v|\ge b\delta}|\operatorname{sinc}(v)|<1$.
+For $|t|\ge\delta$,
+\[
+|G_n(t)|^2\le r^{2n-2}\min(1,(b|t|)^{-2}).
+\]
+On $|t|\le c/\sqrt n$ the squared modulus is bounded
+below by a positive constant for sufficiently small
+fixed $c$, by continuity of $\widehat\psi$ and the
+quadratic sinc estimate. Hence
+$Z_n=\int|G_n|^2dt\ge c_1/\sqrt n$.
+Modulate to a bounded center $u$ at distance at least
+$\delta$ from the ordinates. The sampling identity and
+local zero count bound the $\mu_a$ integral of
+$|G_n(t-u)|^2$ by $Cr^{2n-2}$.
+The lower bound near $u$ controls the mass of its
+$c/\sqrt n$ neighborhood by the same order.
+Covering a fixed compact $K$ disjoint from the ordinates
+by $O(\sqrt n)$ such neighborhoods gives
+$\mu_a(K)\le C_K e^{-c_Ka}$.
+Using one such probe as a minmax trial and Plancherel
+also gives $0<\lambda_1(a)\le Ce^{-ca}$.
+
+For a fixed bounded interval $I$ with endpoints off
+the ordinates, set $W_n(t)=\int_I|G_n(t-u)|^2du/Z_n$.
+Integrating the modulated sampling identity yields
+\[
+\int W_n\,d\mu_a=\int W_n\,d\nu-
+\lambda_1(a)|I|/(2\pi).
+\]
+Fixed small neighborhoods of the endpoints have
+exponentially small $\mu_a$ mass and zero $\nu$ mass.
+Away from these neighborhoods the sinc tail bound
+gives $|W_n-1_I|\le C\sqrt n\,r^{2n-2}$, with an
+additional $(1+t^2)^{-1}$ factor on sufficiently
+distant tails. The uniform local measure growth
+therefore makes both integrated errors exponentially
+small. We obtain
+\[
+\left|\mu_a(I)-\sum_{\gamma\in I}m_\gamma\right|
+\le C_Ie^{-c_Ia}.
+\]
+Constants depend on the fixed separations; no uniform
+shrinking-cluster estimate is claimed. A spurious node
+can have exponentially small positive weight, so
+neither individual node convergence nor individual
+weight convergence follows.
+
 \section{Scope}
-Positive-metric edge limits and large-window concentration
-are reserved for the next revision. The quotient proof is
+The quotient proof is
 reconstructed from the compact QER01 recovery note; its
 full original derivation and prior-art comparison remain
 review obligations. No general simplicity, independent proof
