@@ -4343,9 +4343,10 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
 
 ### PWPB-03.163 follow-up — B3-205 block residual rank certificate
 
-- **Question:** Can a finite-dimensional arithmetic trial block certify at
-  least `k` distinct spectral values in an interval without target ordinates
-  as construction inputs?
+- **Question:** Can a finite-dimensional arithmetic trial block certify
+  positive rank of an interval spectral projection without target ordinates
+  as construction inputs, and in the simple Suzuki model turn that into a
+  lower count of distinct ordinates?
 - **Hypotheses:** `C` compact self-adjoint; the finite trial map is an
   isometry in the source sampling norm; its Ritz spectrum lies in a strict
   interior subinterval of a rational target band. Arithmetic application
@@ -4370,14 +4371,20 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
 - **Verification:** Check whitening and `R*R=V*C^2*V-A^2`, prove the
   Hilbert–Schmidt Sylvester estimate, test boundary and two-point cases, and
   audit every interval inclusion/outward rounding in any computation.
-- **Disposition:** The abstract theorem is derived in
-  `research/operators/B3-205-block-residual-rank-certificate.md`. If
-  `||R||_HS<d`, the interval spectral projection has rank at least `k`.
-  In Suzuki's one-coordinate-per-distinct-ordinate model this implies at
-  least `k` distinct ordinates, conditional on the imported correspondence;
-  rank alone need not count distinct points for a general operator. It does
-  not certify analytic multiplicity and is not numerically instantiated. No
-  novelty, RH-independent, or spectral-source claim is made.
-- **Next:** Inspect WB-0009's actual matrix evaluator for efficient block
-  second moments and choose a nondegenerate rational two-vector test; otherwise
-  document the concrete implementation obstruction and pivot.
+- **Disposition:** The theorem and `k=2` Arb instance pass with residual
+  norm below `0.010435435` and buffer above `0.021079832`. An independent
+  contour count certifies six zeros with multiplicity in the matching
+  ordinate band. Conditional on RH and Suzuki's simple-spectrum global
+  correspondence, the arithmetic projection has rank at least two and thus
+  sees at least two distinct ordinates; the abstract theorem only gives
+  rank. It does not recover analytic multiplicities. No novelty claim.
+- **Verification:** Actions run `46328657181` on the pinned Nix/Arb
+  environment. The two-vector block output and 80/100-digit opposite
+  orientation contour counts are archived under
+  `research/workbench/WB-0009/v1/reproductions/run-46328657181/`. The first
+  run `46328467782` failed before the block calculation on a list/matrix
+  indexing bug; fixed in `aaa5627`. It is retained as a software failure,
+  not mathematical evidence.
+- **Next:** Try a third positive Ritz vector in a narrower sub-band; if its
+  residual/buffer ratio fails, quantify that loss and pivot to a finite-window
+  weighted multiplicity certificate.

@@ -2078,8 +2078,11 @@ subspace lies inside an interval with buffer `d` and its Hilbert-Schmidt
 residual is less than `d`, the true interval spectral projection has rank at
 least the trial dimension. Its arithmetic second moment can be expressed
 using the primitive spline Gram, suggesting a multi-vector extension of
-B3-164. Under the imported simple-spectrum Suzuki correspondence it gives a
-distinct-ordinate lower count; abstractly it only gives spectral-subspace
-rank. It is conditional on RH/spectral correspondence and has not yet been
-instantiated numerically. No multiplicity or novelty claim is made. Details:
+B3-164. Actions run `46328657181` certifies a two-vector N=2 block with
+residual norm `<0.010435435` and buffer `>0.021079832`. An independent
+argument-principle count gives six zeros with multiplicity in `[10,40]`,
+verified at 80/100 digits with opposite orientations. Under RH and Suzuki's
+simple-spectrum correspondence this yields at least two distinct ordinates;
+abstractly the result only counts spectral-subspace rank and gives no
+analytic multiplicities. No novelty claim is made. Details and raw artifacts:
 `research/operators/B3-205-block-residual-rank-certificate.md`.

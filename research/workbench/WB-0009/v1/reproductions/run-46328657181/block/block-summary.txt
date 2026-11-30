@@ -1,0 +1,14 @@
+N=2 precision_dps=100 dim=14 prime_powers=24 qmax=53
+candidate_ritz_values 0.07034024303667841461847101799673930547283 0.04607983294271733002961863038152345309659
+ritz_lambda_low [0.04607983294271733002961863038152345309659 +/- 8.01e-43]
+ritz_lambda_high [0.07034024303667841461847101799673930547283 +/- 1.73e-42]
+block_residual_squared [0.0001088982948352371592629234698787913891644 +/- 1.34e-44]
+target_reciprocal_band=[1/40,1/10]
+candidate_buffer [0.02107983294271733002961863038152345309659 +/- 8.01e-43]
+block_dimension=2
+block_residual_upper [0.01043543457816861402141862190066294859001 +/- 4.12e-42]
+target_reciprocal_band=[1/40,1/10]
+certified_buffer [0.02107983294271733002961863038152345309659 +/- 8.01e-43]
+buffer_squared [0.0004443593568928707697417958431981128946026 +/- 3.45e-44]
+rank_lower_bound=2 if RH and Suzuki global spectral correspondence hold
+inputs=finite arithmetic Gram and primitive-form evaluations only; no zero ordinates or zero counter

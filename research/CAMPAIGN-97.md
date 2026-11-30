@@ -4640,15 +4640,22 @@ form-core theorem. Continue the multi-prime tail audit independently.
 Extended B3-164's one-vector residual localization to a `k`-dimensional
 orthonormal trial block. The Sylvester equation between the interval
 complement and the Ritz matrix gives
-`||1_(R\\I)(C)V||_HS <= ||CV-VA||_HS/d`, where `d` is the certified
+`||1_(R\setminus I)(C)V||_HS <= ||CV-VA||_HS/d`, where `d` is the certified
 interior-band buffer. Thus the interval spectral projection has rank at least
 `k` whenever the residual is below the buffer. The arithmetic second moment
 is the primitive Gram through
 `(CV-VA)^*(CV-VA)=V^*C^2V-A^2`. This is a conditional standard subspace
-residual estimate, with no numerical instantiation and no multiplicity
-conclusion. Full derivation and boundary counterexamples:
-`research/operators/B3-205-block-residual-rank-certificate.md`.
+residual estimate. Actions run `46328657181` certifies the N=2 two-vector
+block: residual norm `<0.010435435` against a band buffer `>0.021079832`.
+An independent Acb argument-principle count gives six zeros with
+multiplicity in the associated `[10,40]` ordinate band (winding `+6` and
+`-6` in opposite orientations). Under RH plus Suzuki's simple-spectrum
+correspondence, the block therefore captures at least two distinct
+ordinates; it yields no multiplicity information. The first run's failure
+was a Python list/matrix indexing error before the calculation, not a
+mathematical obstruction. Proof, caveats and raw outputs:
+`research/operators/B3-205-block-residual-rank-certificate.md` and
+`research/workbench/WB-0009/v1/reproductions/run-46328657181/`.
 
-**Next:** Inspect the available finite Gram evaluator for a viable rational
-two-vector certificate and assess whether its residual margin exceeds the
-Ritz-to-band buffer.
+**Next:** Test a third positive Ritz direction in a narrower band, then
+return to the effective finite-window multiplicity-weight problem.

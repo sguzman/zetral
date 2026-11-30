@@ -41,9 +41,10 @@ jobs:
           set -euo pipefail
           sha256sum research/workbench/WB-0009/v1/block_residual_arb.py \
             research/workbench/WB-0009/v1/residual_localization_arb.py \
+            research/workbench/WB-0009/v1/requirements.txt flake.lock \
             | tee research/workbench/WB-0009/v1/runner-output/block-source-sha256.txt
           nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
-            research/workbench/WB-0009/v1/block_residual_arb.py \
+            research/workbench/WB-0009/v1/block_residual_arb.py 2>&1 \
             | tee research/workbench/WB-0009/v1/runner-output/block-residual.txt
       - name: Preserve a compact summary and detailed output
         if: always()
@@ -85,12 +86,13 @@ jobs:
         run: |
           set -euo pipefail
           sha256sum research/workbench/WB-0009/v1/xi_rectangle_argument_count.py \
+            research/workbench/WB-0009/v1/requirements.txt flake.lock \
             | tee research/workbench/WB-0009/v1/runner-output/count-source-sha256.txt
           nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
-            research/workbench/WB-0009/v1/xi_rectangle_argument_count.py 80 14 10 40 \
+            research/workbench/WB-0009/v1/xi_rectangle_argument_count.py 80 14 10 40 2>&1 \
             | tee research/workbench/WB-0009/v1/runner-output/count-forward.txt
           nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
-            research/workbench/WB-0009/v1/xi_rectangle_argument_count.py 100 14 10 40 reverse \
+            research/workbench/WB-0009/v1/xi_rectangle_argument_count.py 100 14 10 40 reverse 2>&1 \
             | tee research/workbench/WB-0009/v1/runner-output/count-reverse.txt
       - name: Preserve a compact summary and detailed output
         if: always()

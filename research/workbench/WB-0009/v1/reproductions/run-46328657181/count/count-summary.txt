@@ -1,0 +1,16 @@
+research/workbench/WB-0009/v1/runner-output/count-forward.txt:precision_dps=80 max_depth=14 orientation=counterclockwise
+research/workbench/WB-0009/v1/runner-output/count-forward.txt:rectangle=0<=Re(s)<=1, 10<=Im(s)<=40
+research/workbench/WB-0009/v1/runner-output/count-forward.txt:certified_segments=3455
+research/workbench/WB-0009/v1/runner-output/count-forward.txt:minimum_disk_margin=[1.8534871981361537395920502127646159946468993431371591303496939071965784612030652e-13 +/- 1.27e-93]
+research/workbench/WB-0009/v1/runner-output/count-forward.txt:total_argument=[37.69911184307751886155172059935403461036603279250126985169933510769379687543 +/- 5.48e-75]
+research/workbench/WB-0009/v1/runner-output/count-forward.txt:winding_number_interval=[6.000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.79e-76]
+research/workbench/WB-0009/v1/runner-output/count-forward.txt:zero_count_with_multiplicity=6
+research/workbench/WB-0009/v1/runner-output/count-forward.txt:method=Acb interval argument principle; no zero ordinates or zeta_nzeros input
+research/workbench/WB-0009/v1/runner-output/count-reverse.txt:precision_dps=100 max_depth=14 orientation=clockwise
+research/workbench/WB-0009/v1/runner-output/count-reverse.txt:rectangle=0<=Re(s)<=1, 10<=Im(s)<=40
+research/workbench/WB-0009/v1/runner-output/count-reverse.txt:certified_segments=4507
+research/workbench/WB-0009/v1/runner-output/count-reverse.txt:minimum_disk_margin=[2.862825200782457824357836051219652344088796207005337949992611054169949630003860750785662391254744808e-13 +/- 1.40e-113]
+research/workbench/WB-0009/v1/runner-output/count-reverse.txt:total_argument=[-37.6991118430775188615517205993540346103660327925012698516993351076937968754345079835364179041054 +/- 1.31e-95]
+research/workbench/WB-0009/v1/runner-output/count-reverse.txt:winding_number_interval=[-6.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.39e-96]
+research/workbench/WB-0009/v1/runner-output/count-reverse.txt:zero_count_with_multiplicity=-6
+research/workbench/WB-0009/v1/runner-output/count-reverse.txt:method=Acb interval argument principle; no zero ordinates or zeta_nzeros input

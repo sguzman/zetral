@@ -3930,13 +3930,21 @@ the complement and the Hilbert--Schmidt block residual obeys
 `||CV-VA||_HS<d`, the spectral projection onto that interval has rank at
 least the trial dimension. The residual square is computable as
 `tr(V*C^2*V-A^2)`, suggesting a multi-spline prime-side certificate using
-the existing primitive Gram. In the simple-spectrum Suzuki model this
-certifies distinct spectral values; the abstract theorem alone gives
-spectral-subspace rank, not distinct-point count, and it does not recover
-analytic multiplicities. No arithmetic instance was run or formalized.
-Artifact: `research/operators/B3-205-block-residual-rank-certificate.md`.
+the existing primitive Gram. The B3-205 N=2 Arb instance certifies a
+two-dimensional block residual norm below `0.010435435`, with a strict
+reciprocal-band buffer above `0.021079832`, for `I=[1/40,1/10]`. Under RH and
+Suzuki's imported simple-spectrum global correspondence, this gives at least
+two distinct positive zero ordinates in `[10,40]`, without zero ordinates in
+the trial construction. An independent 80/100-digit Acb argument-principle
+count gives six zeros with multiplicity in `0<=Re(s)<=1`, `10<=Im(s)<=40`,
+with opposite orientations returning `+6` and `-6`. The abstract theorem
+alone gives spectral-subspace rank, not distinct-point count; the result
+does not recover analytic multiplicities. The first Actions attempt failed
+on a Python matrix-indexing bug before the block computation; this was fixed
+and the second run succeeded. Full proof, caveats and raw artifacts:
+`research/operators/B3-205-block-residual-rank-certificate.md` and
+`research/workbench/WB-0009/v1/reproductions/run-46328657181/`.
 
-**Next:** Inspect the WB-0009 evaluator and exact Gram conventions for the
-block second moment. If the cross-Gram data support it, build a bounded
-two-vector Arb certificate; otherwise quantify the conditioning/residual
-barrier and pivot. Keep all target zero ordinates out of construction inputs.
+**Next:** Try a third positive Ritz vector in a narrower sub-band and see
+whether its residual/buffer ratio remains certifiable. Then pivot from
+distinct-value counting to a finite-window weighted multiplicity certificate.

@@ -1,0 +1,8 @@
+precision_dps=80 max_depth=14 orientation=counterclockwise
+rectangle=0<=Re(s)<=1, 10<=Im(s)<=40
+certified_segments=3455
+minimum_disk_margin=[1.8534871981361537395920502127646159946468993431371591303496939071965784612030652e-13 +/- 1.27e-93]
+total_argument=[37.69911184307751886155172059935403461036603279250126985169933510769379687543 +/- 5.48e-75]
+winding_number_interval=[6.000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.79e-76]
+zero_count_with_multiplicity=6
+method=Acb interval argument principle; no zero ordinates or zeta_nzeros input

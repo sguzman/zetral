@@ -1,0 +1,2 @@
+e02239ef89fac9572f6e92a00146c6ca45995781ac27afce1697be57f68c1c22  research/workbench/WB-0009/v1/block_residual_arb.py
+2c72493114ebc300184f668727463d96cbeca429279fe643179c0d5bb1df945c  research/workbench/WB-0009/v1/residual_localization_arb.py
