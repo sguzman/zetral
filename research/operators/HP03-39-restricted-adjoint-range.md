@@ -102,6 +102,31 @@ under the convention above. Thus the abstract correction directions
 have explicit source-defined coordinates, although their values and the
 singular tails remain to be computed.
 
+These endpoint coordinates have an additional exact symmetry. If `f` and
+`F_+f` have respective constant values `c_0,d_0` on `(0,1)`, splitting the
+right Mellin integral at 1 gives
+
+    Res_{s=1} M(f)(s) = -c_0,
+    Res_{s=0} M(f)(s) = d_0.
+
+The first identity uses `pi^(-1/2) Gamma(1/2)=1`; the second follows from
+Burnol's functional equation `M(F_+f)(s)=M(f)(1-s)` and the sign in the
+change of variable at the reflected pole. Consequently, with `r_j` the
+Hermitian Riesz vectors for these residues and `F_+` the self-adjoint
+involutive cosine transform,
+
+    r_0 = -F_+ r_1.
+
+So the 2x2 Gram matrix has the form
+
+    G = [[A,B],[B,A]],    A=||r_0||^2=||r_1||^2,  B in R,  A>|B|.
+
+The strict inequality follows from Burnol's linear independence of the two
+residue evaluators. Hence the projection coefficients are explicitly
+`(A^2-B^2)^(-1) [[A,-B],[-B,A]] c(w)`. This reduces the finite correction
+to the two endpoint residues of the evaluation kernel and two scalar Gram
+constants. It still gives no control of the singular series for `T|K_1`.
+
 An abstract example confirms why the quotient correction cannot be dropped.
 On `ell^2`, take `T e_n=e_n/n`, choose a unit vector `q` with coordinates
 proportional to `1/n`, and let `K=q^perp`, a closed codimension-one space.

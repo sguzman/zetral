@@ -246,6 +246,12 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   vectors; cross-evaluation coefficients and weighted singular tails remain
   uncomputed. Primary source: arXiv:math/0203120v7, Proposition 2.2,
   Theorem 3.2, Proposition 4.5.
+- **Progress (2026-11-30, endpoint symmetry):** The residues are the two
+  endpoint constants: `Res_1 M(f)=-f(0+)` and
+  `Res_0 M(f)=(F_+f)(0+)`. The functional equation gives `r_0=-F_+r_1`, so
+  their Gram matrix is `[[A,B],[B,A]]`, `A>|B|`. The projection coefficients
+  reduce to the two residue cross-kernel values and A,B. These scalars and
+  the compressed singular tail are not yet evaluated; see the HP03-39 note.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

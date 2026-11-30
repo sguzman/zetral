@@ -987,4 +987,6 @@ Burnol's existing theorem identifies the compressed zero-evaluator vector
 with `Z^1_{rho,k}` and proves completeness after an allowed two-vector
 deletion in the original K_1 norm; it does not decide this weighted-image
 range question. The endpoint correction coefficients are given by a 2x2
-Gram inverse, but the cross-evaluations and singular tails remain unknown.
+Gram inverse. The functional equation gives equal diagonal Gram entries and
+a real off-diagonal entry, reducing its constants to A and B. The
+cross-evaluations and singular tails remain unknown.

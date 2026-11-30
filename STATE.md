@@ -206,7 +206,9 @@ remains open. The full L_1 inequality requires `h_w in Ran(T*)` itself.
 Burnol identifies the compressed evaluators with `Z^1_{rho,k}` and proves
 an allowed two-vector deletion theorem in the original Sonine norm, which
 does not settle the weighted-image criterion. Endpoint corrections have a
-2x2 Riesz Gram formula, but no singular tail is computed. Full record:
+2x2 Riesz Gram formula; the functional equation makes its diagonal entries
+equal and its off-diagonal real. The residue cross-kernel values and singular
+tail remain uncomputed. Full record:
 research/operators/HP03-39-restricted-adjoint-range.md. Critical-line
 evaluation remains open.
 

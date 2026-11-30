@@ -1203,7 +1203,9 @@ criterion also has an equivalent singular-series form for the compressed
 operator `T|K_1`, separating that test from full-space membership.
 The literature crosswalk identifies the compressed evaluator with Burnol's
 `Z^1_{rho,k}`; his two-vector deletion result is in the original norm and
-does not settle weighted-image range membership.
+does not settle weighted-image range membership. The cosine functional
+equation gives an exact symmetry of the endpoint-residue Gram matrix,
+reducing its two constants to a common diagonal A and real off-diagonal B.
 
 ## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
 
