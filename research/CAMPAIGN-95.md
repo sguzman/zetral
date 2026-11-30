@@ -918,3 +918,9 @@ for any named evaluator. Full proof and scope:
 
 HP-03.36 continues with direct singular-coefficient estimates or admissible
 test sequences in the two-sided Sonine/Hardy class.
+
+Each bounded-frequency truncation of `T` is Hilbert--Schmidt, with squared
+norm `(8 pi)^(-1) integral_I (t^2+1/4)^2 ||E_t||^2 dt`. Global
+Hilbert--Schmidt status would follow if the corresponding evaluator-norm
+integral over all ordinates converges. Burnol's pointwise evaluator theorem
+does not establish the needed global growth bound.

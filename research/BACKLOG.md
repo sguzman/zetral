@@ -110,6 +110,7 @@ for a genuinely broader class.
 - **Acceptance:** Prove local compactness plus norm-small tails, or identify a failure in either step.
 - **Verification:** Check the source's evaluator theorem, the `7/4` polynomial exponent in Stirling, injectivity, infinite dimensionality and the compact spectral theorem.
 - **Progress (2026-11-30):** The local restriction is compact by Burnol's evaluator/derivative continuity, uniform boundedness and Arzela--Ascoli; the gamma tail vanishes in operator norm. Therefore `T` is compact, injective and dense-range into `H_comp`, with singular values tending to zero. This does not decide whether the specific evaluators lie in `Ran(T*)`. Full proof: `research/operators/HP03-35-compact-gamma-map.md`.
+- **Further criterion:** Each bounded-frequency truncation is Hilbert--Schmidt, with squared norm `(8 pi)^(-1) integral_I (t^2+1/4)^2 ||E_t||^2 dt`. The full map would be Hilbert--Schmidt if this evaluator-norm integral converges on the real line; Burnol's pointwise evaluator theorem alone does not give that global bound.
 
 **HP-03.36 — Weighted Sonine evaluation embedding.**
 

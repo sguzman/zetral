@@ -177,8 +177,11 @@ bounded frequency intervals, and Stirling makes its tails norm-small. Thus
 the Burnol dual range question is a singular-value summability problem for
 `T*T`; compactness itself does not decide any evaluator's membership. The
 next test is to estimate those singular coefficients or construct an
-admissible violating sequence. Full records are in `research/CAMPAIGN-95.md`
-and the `HP03-18` through `HP03-35` operator notes.
+admissible violating sequence. Each bounded-frequency truncation is also
+Hilbert--Schmidt; global Hilbert--Schmidt status reduces to an unevaluated
+integral of squared evaluator norms against `(t^2+1/4)^2`. Full records are
+in `research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-35` operator
+notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis

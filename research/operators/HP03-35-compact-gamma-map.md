@@ -43,6 +43,21 @@ is compact. Multiplication by the continuous polynomial
 compactness. Since `cF=s(s-1)MF/2`, the truncated operator
 `1_I T:H_S->L^2(I)` is compact.
 
+In fact each truncated map is Hilbert--Schmidt. For
+`E_t(F)=M F(1/2+i t)`, the Hilbert--Schmidt norm of restriction to `I` is
+
+    ||1_I T||_(HS)^2
+      = (1/(8 pi)) integral_I (t^2+1/4)^2
+                            ||E_t||_(H_S*)^2 dt.
+
+Uniform boundedness on `I` makes this integral finite. Thus a global
+Hilbert--Schmidt estimate would follow from the explicit growth condition
+
+    integral_R (t^2+1/4)^2 ||E_t||_(H_S*)^2 dt < infinity.
+
+Burnol's pointwise evaluator continuity alone gives no such global growth
+bound, so global Hilbert--Schmidt status is left unresolved.
+
 ## Vanishing tail in operator norm
 
 On the critical line, Stirling's formula gives
@@ -90,8 +105,11 @@ formalization, novelty claim, or external human review was performed.
 
 This is a mapping-property result, not a Hilbert--Pólya operator or an RH
 implication. The next step is to estimate the singular-value coefficients
-of the specific Burnol dual evaluators, or to obtain a direct admissible
-sequence violating HP-03.34's weighted evaluation inequality.
+of the specific Burnol dual evaluators. The global evaluator-norm integral
+above would provide quantitative singular-value control if it converges; its
+divergence would rule out that shortcut but not compactness. Alternatively,
+construct a direct admissible sequence violating HP-03.34's weighted
+evaluation inequality.
 
 References: Burnol, *Two complete and minimal systems associated with the
 zeros of the Riemann zeta function*, arXiv:math/0203120v7, Proposition 2.2
