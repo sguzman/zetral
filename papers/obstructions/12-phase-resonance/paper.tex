@@ -4,7 +4,7 @@
 \newtheorem{theorem}{Theorem}
 \title{Arbitrary-phase spectral limits in localized Weil spaces}
 \author{Zetral Research Project}
-\date{November 29, 2026 --- candidate draft 0.2}
+\date{November 29, 2026 --- candidate draft 0.3}
 \begin{document}
 \maketitle
 Assume RH and Suzuki's sampling, extension and inverse-compression
@@ -208,8 +208,76 @@ For fixed nonresonant finite $\tau=\tan\phi$, the additional
 root differs from $\tau$ by $O_\theta(d_a^2)$, using the
 nonvanishing of $P_a$ near $\tau$ and the scalar equation.
 
+\section{Regularized determinants}
+The paired spectrum gives $P_a(z)=\det_2(I-zC_a)$.
+For $s=\eta_a\cot\phi$ and invertible phases, the rank-one
+determinant lemma with the trace correction gives
+\[
+\det_2(I-zD_{a,\theta}^{-1})
+=e^{zs}P_a(z)(1-zs m_a(z)).
+\]
+Consequently $F_{a,\theta}=-\sin\phi\,e^{-zs}
+\det_2(I-zD_{a,\theta}^{-1})$.
+At phase zero put $K=(I-Q_a^{\rm loc})C_a(I-Q_a^{\rm loc})$.
+The cofactor identity gives $P_a m_a=\det_2(I-zK)$,
+so $F_{a,0}=\eta_a z\det_2(I-zK)$.
+These identities follow first for finite compressions containing
+$e_a$ and commuting with reflection, whose paired spectra
+have zero trace. Increasing such compressions to the identity
+gives Hilbert--Schmidt convergence, continuity of $\det_2$,
+and resolvent convergence away from poles; analyticity removes
+the remaining singularities.
+
+\section{Microscopic resonance}
+Fix a positive ordinate $\gamma$ of multiplicity $m_\gamma$
+and its corresponding local phase-$\pi$ eigenvalue $t=t_a$.
+The evaluation identity and the nonvanishing limiting derivative
+near $\gamma$ imply $M_a|t-\gamma|\to0$.
+The compact derivative bounds then give
+$j_au_t\to g_\gamma$ in norm.
+With $\beta^2=\|E_t e_a\|^2$ and
+$c=1/(\sqrt{m_\gamma}|\Delta'(\gamma)|)$,
+the removable evaluation formula implies
+\[
+M_a^2\beta^2\longrightarrow c^2/\gamma^2.
+\]
+On a small fixed disk around $\gamma$ decompose
+$m_a(z)=\beta^2/(1-z/t)+r_a(z)$.
+On an enclosing circle the resolvent estimate gives
+$m_a-1=O(d_a^2)$, and $\beta^2/t^2\le d_a^2$.
+Maximum modulus and Cauchy estimates give
+$r_a-1=O(d_a^2)$ and the same bound for its first two
+derivatives on a smaller disk.
+Put $f_a(z)=\eta_a z r_a(z)$ and $\tau_0=f_a(t)$.
+For $\tau=\tan\phi$ the characteristic equation on this disk,
+after removal of the nonzero analytic factor, becomes
+\[
+G_a(z;\tau)=(z-t)(f_a(z)-\tau)-\eta_a zt\beta^2=0.
+\]
+In particular $t$ is not an artificial root.
+For bounded real $\sigma$, set $\tau=\tau_0+\sigma/M_a$.
+Since $f_a'=1+O(d_a^2)$, uniformly on bounded complex $y$,
+\[
+M_a^2G_a(t+y/M_a;\tau)\to y^2-\sigma y-c^2.
+\]
+The limiting roots
+$y_\pm=(\sigma\pm\sqrt{\sigma^2+4c^2})/2$
+are separated by at least $2c$. Rouche's theorem on disjoint
+small circles gives one real root near each, uniformly for
+bounded $\sigma$; the fixed enclosing circle counts exactly
+two roots. Thus $M_a(z_\pm-\gamma)\to y_\pm$.
+At tuning the gap is $2c/M_a+o(M_a^{-1})$.
+The microscopic kernel expansion gives embedded normalized
+eigenvectors with limiting squared overlap with the unit
+coordinate $\sqrt{m_\gamma}g_\gamma$ equal to
+$c^2/(c^2+y_\pm^2)$. Indeed their unnormalized vectors are
+$g_\gamma+y_\pm\Delta'(\gamma)h_a+o(1)$, and the two
+directions become orthogonal by weak escape.
+This is a sample-space statement, not physical $L^2$
+eigenfunction convergence.
+
 \section{Scope}
-This draft reconstructs Campaigns VII--VIII, except the regularized determinant identities. Campaign IX resonance extensions are pending.
+This draft reconstructs Campaigns VII--VIII and the bounded-detuning resonance of Campaign IX. Larger detuning and fixed-phase classification remain pending.
 No fixed-phase splitting rate, RH proof, independent review,
 or originality claim is made. Rank-one extension and min--max
 mechanisms are classical; the local compression is imported.
