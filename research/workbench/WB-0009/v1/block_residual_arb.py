@@ -42,7 +42,13 @@ def fixed_vector(j):
 
 def inner(A, x, y):
     return sum(
-        (x[i].conjugate() * A[i, j] * y[j] for i in range(d) for j in range(d)),
+        (
+            x[i].conjugate()
+            * (A[i][j] if isinstance(A, list) else A[i, j])
+            * y[j]
+            for i in range(d)
+            for j in range(d)
+        ),
         acb(0),
     )
 
