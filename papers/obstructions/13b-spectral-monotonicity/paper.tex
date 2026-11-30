@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Strict indexed spectral monotonicity for localized Weil forms}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 We import the semibounded closed Weil forms $q_a$ on
@@ -128,8 +128,113 @@ Weil criterion imply a unique first critical window if RH
 fails; if RH holds the bottom is positive at every finite
 window. The nondegeneracy characterization itself is
 known (Yoshida, as attributed by Suzuki); no priority
-claim is made. Critical inverse and bottom-space rigidity
-are reserved for the next revision.
+claim is made. 
+\section{Critical inverse}
+Identify windows by the unitary dilation to $(-1,1)$,
+writing the scaled operator $B_a=T+R_a$.
+For a sufficiently large common shift $c$, the resolvent
+identity and compactness of $(B_b+c)^{-1}$ give
+norm-resolvent continuity at $b$: the uniformly bounded
+strongly vanishing difference $R_b-R_a$ times this compact
+resolvent tends to zero in norm by finite-rank approximation.
+Isolated spectral cluster projections therefore converge
+in norm. At a hypothetical first critical window $a_*$,
+let $m=\dim\ker B_{a_*}$ and $g=\lambda_{m+1}(a_*)>0$.
+The projection $P_a$ onto the lowest $m$ levels converges
+to $P_*$. For $a<a_*$ sufficiently close and $s\ge0$,
+\[
+(B_a+s)^{-1}=P_a(B_a+s)^{-1}P_a+R,\qquad
+\|R\|\le2/g.
+\]
+All cluster reciprocals diverge as $a\uparrow a_*$ and
+$s\downarrow0$. At $a_*$,
+$\|s(B_{a_*}+s)^{-1}-P_*\|\le s/g$ for $s>0$.
+Normalization by $\lambda_1(a)+s$ yields positive norm-one
+cluster-supported subsequential limits, not necessarily
+the full projection. No rate in window width is asserted.
+
+\section{Nonreal zero removal and bottom-space rigidity}
+The form domain is the supported $L^2$ class with Fourier
+weight $1+\log^+|t|$, by the common logarithmic form
+description in \cite{Suzuki}. Density of the compact core
+in this weighted class follows by shrinking support and
+then mollifying within the margin. Weighted dilation
+continuity follows by density of compactly supported
+continuous frequency functions and uniform weight
+comparability for dilation factors near one; mollification
+converges by dominated convergence.
+
+Let $F$ be the Fourier transform of a bottom eigenfunction.
+If $F(w)=0$ for nonreal $w$, then
+$G(z)=(z-\bar w)F(z)/(z-w)$ is entire of the same
+exponential type and has identical real-axis modulus.
+Paley--Wiener gives a function in the same supported
+weighted class. Identical shrinking and mollification
+preserve equality of real-axis moduli and hence equality
+of autocorrelations and Weil energies on the compact core.
+Passing to the form limit gives equal energies and norms.
+Thus $G$ also represents a bottom eigenfunction.
+Subtracting proves closure of the bottom Fourier space
+$E$ under division by a nonreal zero.
+
+Removing $k$ such zeros counted with multiplicity yields
+$k+1$ independent elements: clearing the common denominator
+gives polynomials of distinct degrees. Hence if $\dim E=m$,
+every nonzero member has at most $m-1$ nonreal zeros counted
+with multiplicity. Evaluation at $m$ distinct nonreal points
+or a derivative jet of orders $0,\ldots,m-1$ at one such
+point is injective. No nonreal point is a common zero,
+since repeated division removes its finite vanishing order.
+
+Choose $m-1$ distinct nonreal points and a nonzero $F\in E$
+vanishing there, by dimension. Division gives a generator
+$H$ with only real zeros and $m$ independent polynomial
+multiples in $E$. Consequently
+\[
+E=H\,\mathbb C[z]_{\deg\le m-1}.
+\]
+The generator is unique up to scalar, since two generators
+must be polynomial multiples of each other. Reflection
+and conjugate reflection preserve $E$, so $H$ has definite
+parity and can be chosen real on the real axis.
+The parity dimensions differ by at most one.
+The inverse transform of $H$ has derivatives through
+order $m-1$ in the bottom space. Its support span must be
+the full window: otherwise translation into a strictly
+smaller window would contradict strict bottom descent.
+Multiplicity exceeds one precisely when a nonzero
+supported $H^1$ bottom eigenfunction has its derivative
+in the bottom space; the reverse implication uses linear
+independence of a nonzero compactly supported function
+and its derivative. This is not a proof of simplicity.
+
+\section{Detection of critical modes}
+With inner product linear in the first argument let
+$e_{a,z}(x)=\sqrt a\,e^{-ia\bar z x}$ represent evaluation
+on the scaled space. The diagonal inverse kernel satisfies
+\[
+\frac{\|P_ae_{a,z}\|^2}{\lambda_m(a)+s}
+\le K_{a,s}(z,z)\le
+\frac{\|P_ae_{a,z}\|^2}{\lambda_1(a)+s}
++\frac2g\|e_{a,z}\|^2.
+\]
+The absence of a common nonreal zero gives strictly
+positive limiting overlap uniformly on compact subsets
+off the real axis. Hence the diagonal diverges there.
+Real evaluations may miss critical modes; zero limiting
+overlap does not establish boundedness.
+For $V_a$ the columns of $m$ nonreal evaluation probes
+or the derivative jet, injectivity on the critical space
+gives $V_a^*P_aV_a\ge c_0 I$ nearby for some $c_0>0$.
+All eigenvalues of $V_a^*(B_a+s)^{-1}V_a$ diverge, bounded
+below by $c_0/(\lambda_m(a)+s)$ and above by
+$C/(\lambda_1(a)+s)$ for bounded $s$.
+At the critical window the residue after multiplication
+by $s$ is the positive definite matrix $V_*^*P_*V_*$.
+The two-variable kernel residue converges uniformly on
+compact products by the operator-norm estimate.
+No arithmetic constants, independent proof review or
+formal verification are claimed.
 \begin{thebibliography}{9}
 \bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
 \end{thebibliography}
