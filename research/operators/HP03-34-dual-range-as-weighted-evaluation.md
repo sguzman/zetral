@@ -54,6 +54,19 @@ evaluation functionals in this same weighted norm. Since the triangular
 change of basis is invertible within each multiplicity block, testing every
 dual vector is equivalent to testing the block of derivative evaluations.
 
+There is a useful exact simplification. On `s=1/2+i t`,
+`s(s-1)=-(t^2+1/4)` and `c(s)F(s)=s(s-1) M F(s)/2`. Therefore
+
+    ||T F||_(H_comp)^2
+      = (1/(8 pi)) integral_R (t^2+1/4)^2 |M F(1/2+i t)|^2 dt.
+
+The range question is thus continuity of completed-Mellin evaluation on the
+admissible completed-transform class with this polynomially weighted
+boundary norm. The exponential gamma factor has canceled from the displayed
+weight; all remaining difficulty lies in the restricted class of transforms
+`M F`, which must satisfy both Sonine/Hardy conditions. This identity is an
+algebraic rewrite, not a proof that evaluation is continuous.
+
 This criterion is exact: boundedness or injectivity of `T` alone does not
 imply it. In operator terms it is the HP-03.30 condition
 `h in Dom((T*T)^(-1/2))`; here it is written in the form most directly
@@ -79,14 +92,14 @@ Lean formalization, novelty claim, or external human review was performed.
 
 ## Next exact question
 
-For fixed `rho`, is completed Mellin evaluation continuous on `H_S` equipped
-with `||TF||`, and does the answer vary with `rho`? Use Burnol's Hardy-space
-description of `H_S` to construct either a uniform inequality or a sequence
-`F_n in H_S` with `||TF_n|| -> 0` while `M F_n(rho)=1`. For multiplicities,
-repeat the test for the finite derivative-evaluation block. Any proposed test
-sequence must satisfy both Sonine-side Hardy conditions, including the
-functional-equation condition; arbitrary critical-line functions are not
-valid counterexamples.
+For fixed `rho`, is completed Mellin evaluation continuous in the norm
+`(integral (t^2+1/4)^2 |M F(1/2+i t)|^2 dt)^(1/2)` on the restricted class
+`M F`? Use Burnol's Hardy-space description to prove an inequality or
+construct `F_n in H_S` with this norm tending to zero while
+`M F_n(rho)=1`. For multiplicities, repeat for the derivative-evaluation
+block. Any test sequence must satisfy both Sonine-side Hardy conditions,
+including the reflected functional-equation condition; arbitrary entire or
+critical-line functions are not valid counterexamples.
 
 References: Burnol, *Two complete and minimal systems associated with the
 zeros of the Riemann zeta function*, arXiv:math/0203120v7, Theorem 3.3,

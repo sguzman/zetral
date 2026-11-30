@@ -892,7 +892,11 @@ exactly when its evaluation functional is bounded by the `H_comp` image norm
 For simple zeros this is the inequality
 `|M F(rho)|^2 <= C_rho (2 pi)^(-1) integral |c F|^2`; multiplicities require
 the corresponding finite derivative-evaluation block. This is an exact
-reduction, not an established estimate. The next step is to use Burnol's
-Hardy-space characterization to prove the embedding or construct an
-admissible violating sequence. Full details and normalization boundaries:
+reduction, not an established estimate. On the critical line,
+`cF=s(s-1)MF/2` and `|s(s-1)|=t^2+1/4`, so the image norm is exactly
+`(8 pi)^(-1) integral (t^2+1/4)^2 |MF|^2`. This is an exact polynomially
+weighted boundary-norm formulation; it does not by itself prove continuity,
+because `MF` is restricted by both Sonine/Hardy conditions. The next step is
+to prove the embedding or construct an admissible violating sequence. Full
+details and normalization boundaries:
 `research/operators/HP03-34-dual-range-as-weighted-evaluation.md`.

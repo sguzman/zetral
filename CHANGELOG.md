@@ -4,8 +4,10 @@
 
 Burnol's dual-system theorem identifies the relevant vectors as completed
 Mellin evaluators. Membership in the adjoint range of the gamma multiplier
-is exactly a weighted evaluation inequality in the image norm. The reduction
-is rigorous; the inequality remains open. Full derivation:
+is exactly a weighted evaluation inequality in the image norm. On the
+critical line this becomes a polynomially weighted boundary norm of the
+completed transform. The reduction is rigorous; the inequality remains
+open. Full derivation:
 `research/operators/HP03-34-dual-range-as-weighted-evaluation.md`.
 
 ## 2026-11-30 — HP-03.33 closability does not force weight growth

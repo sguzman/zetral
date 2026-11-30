@@ -102,13 +102,14 @@ for a genuinely broader class.
 
 **HP-03.35 — Weighted Sonine evaluation embedding.**
 
-- **Question / hypothesis:** Is completed Mellin evaluation at a zeta zero continuous on `H_S` in the weaker norm `||TF||`, and if not, can a valid Sonine test sequence disprove continuity?
+- **Question / hypothesis:** Is completed Mellin evaluation at a zeta zero continuous on the admissible completed-transform class in the norm squared `(8 pi)^(-1) integral (t^2+1/4)^2 |M F(1/2+i t)|^2 dt`, and if not, can a valid Sonine test sequence disprove continuity?
 - **Prerequisites / evidence:** HP-03.34's exact inequality; Burnol Proposition 4.1 Hardy-space characterization, including the reflected functional-equation condition; explicit gamma multiplier `c` from HP-03.26.
 - **Expected information gain:** Continuity transfers minimality of the quotient system to `H_comp`; failure on one evaluator disproves image minimality. The derivative block handles multiplicities.
-- **Design / falsification:** Work in Burnol's Hardy-space model and construct admissible functions satisfying both half-plane conditions. Try reproducing-kernel sequences or finite-support Sonine functions; compare completed Mellin evaluation against the gamma-weighted boundary norm. Reject candidates that satisfy only one Hardy condition.
+- **Design / falsification:** Work in Burnol's Hardy-space model and construct admissible functions satisfying both half-plane conditions. Try reproducing-kernel sequences or finite-support Sonine functions; compare completed Mellin evaluation against the polynomially weighted boundary norm of `M F`. Reject candidates that satisfy only one Hardy condition.
 - **Dependencies:** Exact reproducing kernel/evaluator norm in `H_S`; behavior under multiplication by `c` and reflection `s -> 1-s`.
 - **Acceptance:** Prove the weighted evaluation inequality for all `F in H_S`, or construct a valid normalized violating sequence; state the effect on minimality separately from closability.
 - **Verification:** Derive the test family in the primary source's exact normalization, check the functional equation and both Hardy conditions, and independently verify the resulting norm asymptotics.
+- **Progress (2026-11-30, HP-03.34):** Since `c(s)F(s)=s(s-1)M F(s)/2` and `|s(s-1)|=t^2+1/4` on the critical line, the image norm is exactly `(8 pi)^(-1) integral (t^2+1/4)^2|M F|^2`. This removes the apparent exponential gamma weight from the inequality; the unresolved issue is evaluation on the coupled Sonine/Hardy class, not on arbitrary entire functions.
 
 See `research/CAMPAIGN-95.md` and
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.

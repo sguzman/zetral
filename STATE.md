@@ -167,10 +167,11 @@ metrics remain open. HP-03.33 shows that closability alone does not force such
 growth: if the image root family is minimal, every positive diagonal
 coefficient weight gives a closable form, including weights that keep
 normalized root vectors at unit form norm. Image minimality after the gamma
-multiplier remains open. HP-03.34 expresses this range question as a weighted
-evaluation inequality in Burnol's Sonine Hardy-space model. The next test is
-to prove that inequality or construct a valid violating sequence satisfying
-both Hardy conditions. Full records are in `research/CAMPAIGN-95.md` and the
+multiplier remains open. HP-03.34 expresses this range question as a
+polynomially weighted evaluation inequality for completed Mellin transforms;
+`|cF|^2` is exactly `(t^2+1/4)^2|MF|^2/4` on the critical line. The next test
+is to prove that inequality or construct a valid violating sequence
+satisfying both Hardy conditions. Full records are in `research/CAMPAIGN-95.md` and the
 `HP03-18` through `HP03-34` operator notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
