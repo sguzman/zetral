@@ -211,13 +211,29 @@ unbounded in the full image norm but vanish on K_1, so their compressed
 vectors are zero. HP-03.44 proves the stronger result that every nonzero
 finite derivative-jet combination at any point is unbounded on K_1. Thus
 every Burnol dual vector at every zero multiplicity lies outside `Ran(T*)`,
-and each member in the gamma-image quotient system is nonminimal. This
-obstructs this compact gamma-image metric only; other operator constructions
-remain open. Full records:
+and each member in the gamma-image quotient system is nonminimal. HP-03.45
+extends the result to every finite multi-point Mellin-jet functional that is
+nonzero on `L_1`; reflection identities that make a coefficient list the
+zero functional are excluded. The proof uses a nonzero exponential-polynomial
+dilation orbit, incompatible with the Fourier decay forced by an image-norm
+bound. These are obstructions for the compact gamma-image metric only; other
+operator constructions remain open. Full records:
 research/operators/HP03-40-critical-line-evaluator-obstruction.md,
 research/operators/HP03-43-residue-evaluator-obstruction.md, and
-research/operators/HP03-44-finite-jet-evaluator-obstruction.md. Abstract
+research/operators/HP03-44-finite-jet-evaluator-obstruction.md,
+research/operators/HP03-45-multipoint-jet-obstruction.md. Abstract
 criterion: research/operators/HP03-39-restricted-adjoint-range.md.
+HP-03.46 proves that for every positive tempered measure in the classified
+kernel family, Schwartz cutoffs put the constant gauge mode in the natural
+completion of compact tests. Any completed form that factors through `D`
+must therefore be zero on that mode, forcing the measure onto the real Xi
+zeros; absolutely continuous measures give only the zero form. The Gaussian
+example closes the gauge expression to a self-adjoint operator with purely
+continuous spectrum, but it fails factor-through and does not realize Xi
+zeros as eigenvalues. This closes only the compact-core completion route;
+arbitrary non-core domains remain open. Full notes:
+research/operators/HP03-46-tempered-kernel-completion.md and
+research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md.
 HP-03.41 combines this range obstruction with the exact root-chain action to
 rule out the existing `H_comp` pullback metric unconditionally: nonreal
 eigenvalue, real Jordan chain, or (if all roots are simple real) a complete

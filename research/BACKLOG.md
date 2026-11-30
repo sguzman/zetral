@@ -321,39 +321,63 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   finite numerics, Lean, novelty or human-review claim. Note:
   `research/operators/HP03-44-finite-jet-evaluator-obstruction.md`.
 
-### HP-03.45 — A new theta-defined nonlocal metric or a broader no-go
+### HP-03.45 — Finite multipoint Mellin-jet range obstruction (COMPLETE)
+
+- **Question:** Does the dilation/Riemann–Lebesgue obstruction extend from
+  one-point derivative combinations to every nonzero finite jet functional
+  supported at multiple Mellin points?
+- **Evidence / prerequisites:** HP-03.34/.39/.40/.43/.44; Burnol
+  Proposition 2.2 evaluator continuity and Proposition 4.6 density of
+  `union_{b>1} L_b` in `L_1`.
+- **Result:** Yes, for every finite jet functional that is nonzero on `L_1`.
+  The dilation orbit is a nonzero exponential polynomial, while a hypothetical
+  image-norm bound would represent it as a Fourier transform of an L1 density,
+  forcing decay at both infinities. Reflection-related coefficient lists
+  representing the zero functional are explicitly excluded.
+- **Verification / limits:** Exact reciprocal Sonine gaps; manual analytic
+  proof, no numerical/Lean/human-review claim or novelty claim. This obstructs
+  only the gamma-image norm. Note:
+  `research/operators/HP03-45-multipoint-jet-obstruction.md`.
+
+### HP-03.46 — A theta-defined nonlocal metric or broader operator obstruction
 
 - **Question / hypothesis:** Beyond the rejected `H_comp` pullback metric,
   local densities, translation-invariant multipliers and classified
   distribution kernels, can a positive, zero-independent nonlocal metric
   on a dense non-core domain make Hedenmalm's pair symmetric while retaining
-  a complete spectral correspondence? Hypothesis to falsify first: the
-  symmetry identity forces a finite Gram constraint incompatible with
-  theta-defined test data even when the kernel is not translation invariant.
+  a complete spectral correspondence?
 - **Evidence / prerequisites:** HP-03.8/.9/.25/.29/.32/.41; full root-chain
-  crosswalk HP-03.26/.27; all image jets nonminimal HP-03.44; recent
+  crosswalk HP-03.26/.27; finite multipoint image-jet obstruction HP-03.45;
   de Branges/Clark endpoint work B3-09 through B5-15 is known but divisor-
   defined or RH-conditional.
-- **Expected information gain:** A new operator candidate independent of
-  zero data, or a no-go that covers a larger explicitly stated class than
-  existing results.
-- **Design / falsification:** Start from the two-variable Gram kernel
-  equation for `<L D u,L v>=<L u,L D v>` on the finite root-chain span.
-  Restrict the kernel to a finite theta-defined test subspace and derive
-  positivity plus symmetry constraints. Try conjugate-root and chain
-  degeneracies first; test candidate kernels built from theta data that are
-  genuinely variable in both arguments. Do not infer a global no-go from a
-  finite numerical matrix; a finite contradiction must follow analytically
-  from assumptions imposed on the whole kernel class.
+- **Result so far:** HP-03.9's domain hypothesis is automatic for the
+  semidefinite completion of `C_c^infinity` under any positive tempered
+  symmetrizer measure: Schwartz cutoffs put the constant gauge mode in that
+  completion. If the completed form factors through `D`, its measure must be
+  supported on the real Xi zeros; an absolutely continuous measure must
+  vanish. A Gaussian example closes the gauge expression to a self-adjoint
+  multiplication operator with full continuous spectrum, but fails
+  factor-through and has no Xi eigenvalues. See
+  `research/operators/HP03-46-tempered-kernel-completion.md` and
+  `research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md`.
+- **Expected information gain:** A zero-independent operator candidate or a
+  no-go theorem with explicit hypotheses broader than the existing classes.
+- **Next design / falsification:** Move beyond completions of the compact
+  test core: characterize a dense non-core root domain on which a positive
+  tempered kernel form remains faithful, excludes the constant vector from
+  its form domain, and still admits a closed pair with all root chains.
+  Try to falsify this possibility using graph approximants and the cutoff
+  theorem. In parallel test a genuinely variable two-argument kernel outside
+  the classified distribution-symmetrizer equation. Any no-go must state
+  domain assumptions and cannot infer global failure from a finite matrix.
 - **Dependencies:** Hedenmalm arXiv:2606.17494v1 equations (2.2.1),
-  (3.3.1), root-chain formulas; HP-03.26/.27; exact definitions of the
+  (3.3.1), root-chain formulas; HP-03.26/.27 and exact definitions of the
   already excluded metric classes.
-- **Acceptance:** Either construct the positive zero-independent metric,
-  prove domain density and closed/self-adjoint realization, and establish
-  the exact Xi spectrum including multiplicity; or prove a no-go with
-  explicit hypotheses extending an existing class. Verification requires
-  independent derivations, prior-art crosswalk, and an adversarial
-  counterexample attempt. Manual proof only is not called machine-checked.
+- **Acceptance:** Either construct a positive zero-independent metric,
+  prove density and a closed/self-adjoint realization, and establish exact Xi
+  spectrum with multiplicity; or prove an explicitly scoped no-go extending
+  a prior result. Require independent derivations, prior-art crosswalk and an
+  adversarial counterexample attempt. Manual work is not machine-checked.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

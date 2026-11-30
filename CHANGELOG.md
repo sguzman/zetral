@@ -1259,8 +1259,33 @@ for this multiplier but do not rule out other metrics. Manual proofs, no
 Lean or independent human review. Notes:
 `research/operators/HP03-43-residue-evaluator-obstruction.md` and
 `research/operators/HP03-44-finite-jet-evaluator-obstruction.md`. Next
-backlog item HP-03.45 tests genuinely variable, theta-defined metrics beyond
+backlog item HP-03.46 tests genuinely variable, theta-defined metrics beyond
 the existing no-go classes.
+
+## 2026-11-30 — HP-03.45 finite multipoint Mellin-jet obstruction
+
+Extended the Sonine dilation/Riemann–Lebesgue argument to every finite
+multi-point completed-Mellin jet functional that is nonzero on `L_1`. A
+hypothetical image-norm bound would force its nonzero exponential-polynomial
+orbit to decay at both ends, which is impossible. Reflection-symmetry lists
+that represent the zero functional are excluded. Manual analysis only; this
+extends the gamma-image obstruction and does not rule out other metrics.
+Full note: `research/operators/HP03-45-multipoint-jet-obstruction.md`.
+Next: HP-03.46, a concrete theta-defined variable nonlocal metric or a
+broader scoped no-go.
+
+## 2026-11-30 — HP-03.46 tempered symmetrizer completion audit
+
+Showed by Schwartz cutoffs that every positive tempered measure in the
+classified theta-kernel family puts the constant gauge mode in the natural
+completion of compact tests. Requiring the completed form to factor through
+`D` therefore forces the measure onto the real Xi zeros; absolutely
+continuous measures yield zero. The Gaussian example has a self-adjoint
+closure with full continuous spectrum, but fails that factorization and does
+not realize Xi zeros as eigenvalues. Non-core domains remain open. Manual
+proof; no Lean or independent human review. Notes:
+`research/operators/HP03-46-tempered-kernel-completion.md` and
+`research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md`.
 
 ## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
 

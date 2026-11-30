@@ -1100,7 +1100,43 @@ zero multiplicity block fail `Ran(T*)`; consequently each vector in the
 gamma-image quotient system is nonminimal. Full proof:
 `research/operators/HP03-44-finite-jet-evaluator-obstruction.md`.
 
+## HP-03.45 — Finite multipoint Mellin-jet obstruction
+
+The same exact dilation orbit extends the weighted evaluator obstruction to
+any finite linear combination of derivatives at finitely many distinct
+points, provided the resulting functional is nonzero on `L_1`. Its orbit is
+a nonzero exponential polynomial. If it were bounded in the HP-03.34 image
+norm, Riesz representation and the exponential moment would make that orbit
+the Fourier transform of an L1 density, hence decaying at both infinities;
+the exponential-polynomial asymptotics rule this out. Reflection-related
+coefficient lists that are identically zero on `L_1` are explicitly excluded.
+The full manual proof is `research/operators/HP03-45-multipoint-jet-obstruction.md`.
+This only broadens the obstruction for the compact gamma-image metric; it
+does not rule out other positive metrics. This was followed by HP-03.46,
+which audits the completed tempered-kernel symmetrizer class below.
+
+## HP-03.46 — Tempered-kernel completion and Gaussian audit
+
+For every positive tempered spectral measure in the classified
+theta-weighted convolution-kernel family, smooth cutoffs of the constant
+gauge mode converge in the form seminorm because `w` and its Fourier
+transform are Schwartz. Thus the constant mode belongs to the natural
+completion of compactly supported tests. If the completed form factors
+through `D`, positivity forces its spectral measure onto the real Xi zeros;
+an absolutely continuous measure then gives the zero form. An explicit
+Gaussian measure yields a self-adjoint multiplication closure with purely
+continuous spectrum, but its positive norm on the constant mode violates
+the source pair's factor-through requirement. In this model the Xi zeros
+mark solvability of a forcing-vector equation, not eigenvalues. These results
+close only the compact-test completion case; the non-core domain question
+remains. Full records:
+`research/operators/HP03-46-tempered-kernel-completion.md` and
+`research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md`.
+
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is
-trivial, while full-space membership fails. The results are manual and await
+trivial, while full-space membership fails. HP-03.46 closes the compact-core
+completion case within the classified tempered-kernel family. The next open
+question is whether a dense non-core domain can exclude the constant mode and
+still carry a faithful closed pair. The results are manual and await
 independent human review; they do not rule out another metric or prove RH.
