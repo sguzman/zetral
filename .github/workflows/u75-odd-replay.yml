@@ -1,6 +1,13 @@
 name: U75 odd exact rank replay
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - backup/local-main-20261129
+    paths:
+      - .github/workflows/u75-odd-replay.yml
+      - experiments/u75-run-odd-rank-replay.js
+      - experiments/u75-t1024-m24576-rank-replay.js
 permissions:
   contents: write
 concurrency:
