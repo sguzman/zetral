@@ -190,6 +190,14 @@ satisfy a verified two-sided Sonine/Hardy characterization and therefore are
 not counterexamples in \(H_S\). The coupled-class embedding is still open.
 Full record: research/operators/HP03-36-log-frequency-reformulation.md.
 
+Secondary literature watch: a Valency Hub v1 preprint by Howe, Huffman,
+Kohlmeyer and Kruer claims unconditional spectral synthesis for the
+Báez–Duarte step space, identifying its arithmetic subspace with the joint
+kernel of all off-line zeta zero jets. This does not assert RH or provide an
+operator. The cellwise fractional-regularity Lemma 2.1 has been independently
+checked; the core synthesis proof remains unaudited. Full scoped record:
+research/discovery/2026-baez-duarte-spectral-synthesis-audit.md.
+
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis
 identification on multiplicity fibers; the endpoint arithmetic compression

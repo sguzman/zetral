@@ -1169,6 +1169,16 @@ Burnol's coupled Hardy conditions have not been verified for those tests.
 The actual Sonine-class embedding and the adjoint-range question remain open.
 Record: research/operators/HP03-36-log-frequency-reformulation.md.
 
+## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
+
+Logged a recent author-posted theorem claiming the closed Báez–Duarte
+arithmetic subspace is exactly the common kernel of all zero jets to the
+right of the critical line, without asserting RH. Independently checked the
+cellwise reduction and uniform summation in its fractional-regularity
+Lemma 2.1. The remaining proof and any codimension interpretation remain
+unaudited. Full scoped record:
+research/discovery/2026-baez-duarte-spectral-synthesis-audit.md.
+
 ## 2026-11-30 — HP-03.25 local-pair graph-core obstruction
 
 For every positive smooth local density, any domain satisfying the source

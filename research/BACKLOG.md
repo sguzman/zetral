@@ -19,6 +19,17 @@ its exact conditional self-adjoint closure under RH and simplicity. The
 remaining goal is a zero-independent pair metric or a rigorous obstruction
 for a genuinely broader class.
 
+### Secondary investigation — RHA-SYN-01 / Báez–Duarte spectral synthesis
+
+- **Question / hypothesis:** Does the recent author-posted theorem identifying the closed Báez–Duarte arithmetic subspace with the common kernel of all zeta off-line zero jets follow under exactly its stated hypotheses, including infinitely many off-line zeros and multiplicities? What does it imply beyond the known Nyman–Beurling RH equivalence?
+- **Evidence / literature:** Howe–Huffman–Kohlmeyer–Kruer, *Spectral synthesis for the Báez–Duarte step space*, Valency Hub v1 (displayed 2026-11-10), Theorem 1.1. The page acknowledges AI assistance and supplies a full proof. No independent peer-review record was established in the initial check. Zetral's Campaign LXXXIII audits a different Mellin/convolution criterion.
+- **Expected information gain:** Independent verification could validate a strong unconditional spectral-synthesis theorem for the arithmetic step space, clarify whether off-line zeros are exactly its obstruction, and distinguish this from codimension counting or an operator/RH proof.
+- **Design / falsification:** Independently verify the uniform fractional-regularity Lemma 2.1, then audit the reflected-zero product comparisons, the uniform vertical-variation bound, the Hardy-valued holomorphic family, shift continuation, and weak-limit passage. Test constants, quantifiers, poles and multiple zeros. Separately derive whether the evaluation map onto the zero-jet data has the rank needed for any codimension count.
+- **Dependencies:** Hardy/Smirnov factorization on a half-plane, the Riemann–von Mangoldt formula with unit-interval error, canonical products for xi, and exact step-space Mellin normalization.
+- **Acceptance:** Full source-linked proof audit with every imported theorem named and every limiting step checked, or a concrete gap/counterexample. State exactly the relation to RH, finite positivity, and Hilbert–Pólya constructions.
+- **Verification:** Manual independent derivation; no numerical grid is proof. Treat platform publication as author-posted unless external review is verified.
+- **Progress (2026-11-30):** Independently checked the cellwise reduction and uniform-in-alpha summation in Lemma 2.1. The remaining synthesis argument is unaudited. Full scoped note: research/discovery/2026-baez-duarte-spectral-synthesis-audit.md.
+
 **HP-03.32 — Bounded-equivalence obstruction.**
 
 - **Question / hypothesis:** Can any positive metric bounded above and below
