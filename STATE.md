@@ -240,6 +240,14 @@ research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md. A
 2026-11-30 primary-source refresh of three recent Weil/HP operator papers
 found no result that removes this domain or correspondence gap; see
 research/discovery/2026-11-30-hilbert-polya-literature-refresh.md.
+HP-03.47 further rules out every positive form bounded in `H_comp` that
+would symmetrize the pair faithfully on the root chains: simple real roots
+are pairwise orthogonal, but every image vector is nonminimal, so boundedness
+forces its norm to zero. Nonreal roots and multiple-root chains already
+contradict faithfulness. Thus any `H_comp` route must use an unbounded form;
+the next investigation is HP-03.48, whether such a form can be zero-independent,
+closed, and spectrally complete. Full proof:
+research/operators/HP03-47-bounded-form-nonminimality-no-go.md.
 HP-03.41 combines this range obstruction with the exact root-chain action to
 rule out the existing `H_comp` pullback metric unconditionally: nonreal
 eigenvalue, real Jordan chain, or (if all roots are simple real) a complete

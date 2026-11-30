@@ -1289,6 +1289,16 @@ Manual proof; no Lean or independent human review. Notes:
 `research/operators/HP03-46-tempered-kernel-completion.md` and
 `research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md`.
 
+## 2026-11-30 — HP-03.47 bounded `H_comp` metrics ruled out
+
+Used the memberwise nonminimality of every gamma-image root vector to show
+that any bounded positive form on `H_comp` satisfying pair symmetry must
+assign zero norm to each vector in the all-simple-real case. Nonreal roots
+and multiple-root chains also contradict faithfulness directly. This rules
+out all bounded faithful symmetrizers, not only bounded coercive equivalences;
+unbounded forms remain open. Manual synthesis only. Full proof:
+`research/operators/HP03-47-bounded-form-nonminimality-no-go.md`.
+
 ## 2026-11-30 — Hilbert–Pólya literature refresh
 
 Checked current primary arXiv records for the Suzuki numerical realization,

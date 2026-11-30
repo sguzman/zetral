@@ -364,6 +364,12 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   hold on all compact tests into a target Hilbert space continuously embedded
   in distributions. The cutoff derivatives converge distributionally to zero
   while their target norms converge to the positive constant-mode norm.
+- **HP-03.47 result:** No positive form bounded in the `H_comp` norm can
+  symmetrize the pair and remain faithful on the root chains. In the simple
+  real case, pair symmetry forces orthogonality, while every image root vector
+  is nonminimal in `H_comp`; boundedness then forces every diagonal norm to
+  vanish. The nonreal and multiple-root cases fail faithfulness directly.
+  Full note: `research/operators/HP03-47-bounded-form-nonminimality-no-go.md`.
 - **Expected information gain:** A zero-independent operator candidate or a
   no-go theorem with explicit hypotheses broader than the existing classes.
 - **Next design / falsification:** Move beyond domains containing all
@@ -382,6 +388,33 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   spectrum with multiplicity; or prove an explicitly scoped no-go extending
   a prior result. Require independent derivations, prior-art crosswalk and an
   adversarial counterexample attempt. Manual work is not machine-checked.
+
+### HP-03.48 — Unbounded closed forms on a dense non-core root domain
+
+- **Question / hypothesis:** Can an unbounded positive form on the
+  zero-independent `H_comp` completion symmetrize the canonical root-chain
+  action, remain faithful, and admit all chains in a closed pair while
+  avoiding compact-test graph regularity?
+- **Evidence / prerequisites:** HP-03.26/.27/.30/.32/.33/.44/.46/.47.
+  Every bounded form is now ruled out, but closable diagonal forms can exist
+  abstractly and nonminimality alone does not rule them out.
+- **Expected information gain:** A concrete unbounded zero-independent
+  metric or a necessary range/domain condition that forces divisor-dependent
+  weights or loss of root-chain multiplicity.
+- **Design / falsification:** Start from the exact adjoint-domain criterion
+  for diagonal coefficient maps on the complete root span. Characterize when
+  its dense adjoint domain can arise from fixed theta/prime-side data without
+  indexing weights by zeros. Test opposite-zero near-cancellation and every
+  finite jet range obstruction, but do not infer failure from bounded-form
+  results. Require explicit form domain, closedness, induced `L` factorization,
+  pair symmetry, and spectrum including multiplicity.
+- **Dependencies:** HP-03.26/.27 root-chain crosswalk; HP-03.30 coefficient
+  map criterion; HP-03.44/.45 evaluator range obstructions; HP-03.46 cutoff
+  graph obstruction; Hedenmalm arXiv:2606.17494v1 §4.2.
+- **Acceptance:** Either construct and verify the zero-independent closed
+  form and self-adjoint pair with exact Xi spectrum, or prove an explicit
+  impossibility theorem under necessary form-domain hypotheses. Manual proof
+  is not machine-checked; audit prior art and attempt counterexamples.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

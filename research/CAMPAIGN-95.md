@@ -1136,11 +1136,23 @@ Full records:
 `research/operators/HP03-46-tempered-kernel-completion.md` and
 `research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md`.
 
+## HP-03.47 — Bounded metrics on `H_comp` are insufficient
+
+Combining HP-03.44's memberwise nonminimality with the pair's orthogonality
+condition rules out every bounded positive form on `H_comp` that is faithful
+on the source root chains: in the all-simple-real case, boundedness carries
+orthogonality through approximations of each nonminimal vector by the other
+root vectors and forces its norm to vanish. The nonreal and multiple-root
+cases also violate faithfulness. This strengthens HP-03.32 from
+coercively-equivalent forms to all bounded forms. Unbounded forms and other
+ambient spaces remain open. Proof:
+`research/operators/HP03-47-bounded-form-nonminimality-no-go.md`.
+
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is
 trivial, while full-space membership fails. HP-03.46 closes the compact-core
 completion case within the classified tempered-kernel family. The next open
-question is whether a dense domain omitting compact tests or a nonregular
-target can carry a faithful closed pair containing all root chains. The
+question is whether an unbounded form on a dense non-core domain can carry a
+faithful closed pair containing all root chains. The
 results are manual and await
 independent human review; they do not rule out another metric or prove RH.
