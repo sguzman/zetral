@@ -203,7 +203,10 @@ question, HP-03.39, has the exact criterion: boundedness on K_1 is
 equivalent to `h_w in Ran(T*) + K_1^perp`, or `P_K h_w in
 Ran((T|K_1)*)`. These are singular-series criteria; evaluator membership
 remains open. The full L_1 inequality requires `h_w in Ran(T*)` itself.
-Full record:
+Burnol identifies the compressed evaluators with `Z^1_{rho,k}` and proves
+an allowed two-vector deletion theorem in the original Sonine norm, which
+does not settle the weighted-image criterion. Endpoint corrections have a
+2x2 Riesz Gram formula, but no singular tail is computed. Full record:
 research/operators/HP03-39-restricted-adjoint-range.md. Critical-line
 evaluation remains open.
 

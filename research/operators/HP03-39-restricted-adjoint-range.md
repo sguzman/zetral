@@ -19,6 +19,8 @@ For any Hilbert spaces `H,G`, bounded injective `T:H -> G`, closed subspace
 
     ell_h(f) = <f,h>_H,   f in K.
 
+Use the convention that the inner product is linear in its first slot.
+
 Then
 
     |ell_h(f)| <= C ||Tf||_G  for every f in K
@@ -78,6 +80,28 @@ to the two-coordinate correction above, not a third independent condition.
 The full L_1 evaluator still requires the separate uncompressed series for
 `T` and `h`.
 
+## Burnol crosswalk and prior art
+
+For a zero jet, `h_w` is Burnol's `L_1` evaluator vector `Y^1_{w,k}` (up to
+the conjugation convention for the Hermitian Riesz map). Its compression
+`P_K h_w` is therefore the corresponding projected evaluator
+`Z^1_{w,k}`. Burnol's Theorem 3.2 states that the `Z^1_{rho,k}` family at
+`a=1` is not minimal, while deleting an allowed pair of members yields a
+complete minimal system in `K_1`. This is established in the original
+Sonine norm. HP-03.39 asks a different question: whether each projected
+evaluator lies in the adjoint range of the compact map `T|K_1`, which is
+equivalent to continuity in the weaker weighted image norm. The completeness
+and deletion result supplies no singular-series estimate for this map.
+
+The quotient correction coefficients can be expressed through a finite
+Gram system. If `r_0,r_1` are Riesz vectors of Burnol's two residue
+functionals and `G_ij=<r_j,r_i>`, then the projection of `h_w` onto
+`K_1^perp=span{r_0,r_1}` has coefficient vector `G^{-1}c(w)`, where
+`c_i(w)=<h_w,r_i>` is the endpoint-residue functional applied to `h_w`
+under the convention above. Thus the abstract correction directions
+have explicit source-defined coordinates, although their values and the
+singular tails remain to be computed.
+
 An abstract example confirms why the quotient correction cannot be dropped.
 On `ell^2`, take `T e_n=e_n/n`, choose a unit vector `q` with coordinates
 proportional to `1/n`, and let `K=q^perp`, a closed codimension-one space.
@@ -115,9 +139,10 @@ off-line estimates do not apply.
 ## Sources
 
 - J.-F. Burnol, *Two complete and minimal systems associated with the zeros
-  of the Riemann zeta function*, arXiv:math/0203120v7, Proposition 4.5
-  (the quotient has dimension two and is described by the residue
-  evaluators at `0` and `1`):
+  of the Riemann zeta function*, arXiv:math/0203120v7, Proposition 2.2
+  (evaluator vectors and projections), Theorem 3.2 (minimality after
+  deletion of an allowed pair at `a=1`), and Proposition 4.5 (the quotient
+  has dimension two and is described by residue evaluators at `0` and `1`):
   https://arxiv.org/abs/math/0203120.
 - Zetral HP-03.26 and HP-03.34 for the multiplier `T`, its target
   completion, and the unrestricted adjoint-range criterion.

@@ -205,7 +205,9 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   K_1? Does the stronger condition h_w in Ran(T*) hold on all L_1?
 - **Evidence / prerequisites:** HP-03.34 range criterion; HP-03.26 bounded
   injective multiplier T; HP-03.37/38 exact scale covariance; Burnol
-  Proposition 4.5 gives dim(L_1/K_1)=2.
+  Proposition 4.5 gives dim(L_1/K_1)=2. Burnol's Theorem 3.2 identifies
+  the projected zero evaluators with Z^1_{rho,k} and records completeness
+  with an allowed two-vector deletion in the original K_1 norm.
 - **Expected information gain:** An unbounded evaluator on K_1 gives an
   admissible counterexample to the weighted embedding. A bound on K_1
   controls every K_b by scaling; deciding the two quotient directions then
@@ -236,6 +238,14 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   in the eigenbasis of S*S. This supplies a direct fixed-space spectral
   diagnostic while keeping full-space membership separate. No evaluator
   singular coefficients have been computed.
+- **Progress (2026-11-30, literature crosswalk):** P_K h_w is Burnol's
+  projected evaluator Z^1_{w,k}, up to the bilinear/Hermitian conjugation
+  convention. His two-vector deletion theorem concerns the original norm
+  only and gives no T|K_1 range information. The quotient correction is
+  coordinatized by the Gram inverse of the two endpoint-residue Riesz
+  vectors; cross-evaluation coefficients and weighted singular tails remain
+  uncomputed. Primary source: arXiv:math/0203120v7, Proposition 2.2,
+  Theorem 3.2, Proposition 4.5.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

@@ -983,3 +983,8 @@ Equivalently, compress T to K_1: the bound is
 `P_K h_w in Ran((T|K_1)*)`, with a singular-series criterion for the
 restricted operator. The unrestricted evaluator still uses the separate
 uncompressed range test.
+Burnol's existing theorem identifies the compressed zero-evaluator vector
+with `Z^1_{rho,k}` and proves completeness after an allowed two-vector
+deletion in the original K_1 norm; it does not decide this weighted-image
+range question. The endpoint correction coefficients are given by a 2x2
+Gram inverse, but the cross-evaluations and singular tails remain unknown.

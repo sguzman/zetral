@@ -1201,6 +1201,9 @@ membership for zeta evaluators. Full proof:
 research/operators/HP03-39-restricted-adjoint-range.md. The restricted
 criterion also has an equivalent singular-series form for the compressed
 operator `T|K_1`, separating that test from full-space membership.
+The literature crosswalk identifies the compressed evaluator with Burnol's
+`Z^1_{rho,k}`; his two-vector deletion result is in the original norm and
+does not settle weighted-image range membership.
 
 ## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
 
