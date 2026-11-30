@@ -1,0 +1,113 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Relative evaluation growth and coercivity threshold obstructions in localized Weil spaces}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+Assume RH and the local sampling and inverse-compression framework
+of Suzuki \cite{Suzuki}. Write $X=e^{2a}$ and let $M(a),N(a)$
+be the norms of evaluation and derivative evaluation at zero
+in the local Weil form space. Put $L=N^2/M$.
+Both evaluation norms are nondecreasing by nesting.
+The companion phase-resonance manuscript supplies
+$M\gg e^{\pi X}/(X^{7/4}\sqrt{\log X})$ and
+$L=M d_a^2\le\|C\|^2 M$, with $d_a\to0$.
+\section{Failure of the original sufficient threshold}
+Let $\Phi$ be the theta kernel with Fourier transform
+$\xi_0(1/2-iz)$. Its first derivative has transform
+$-iz\xi_0(1/2-iz)$, vanishing at all sampled ordinates
+but with nonzero derivative at zero.
+For $y=e^{2|x|}$ the theta series bounds
+$|\Phi^{(j)}(x)|\ll_j y^{9/4+j}e^{-\pi y}$ for $j\le2$.
+Cut off $\Phi'$ smoothly in a layer of width comparable
+to $X^{-1}$ at the window ends. The omitted tail $r$
+satisfies $\|r\|_1\ll X^{9/4}e^{-\pi X}$ and
+$\|r'\|_1\ll X^{13/4}e^{-\pi X}$.
+Splitting the sample sum at $X$ using the weighted zero count
+$O(T\log T)$ and the bound
+$|\widehat r(\gamma)|\le\min(\|r\|_1,\|r'\|_1/|\gamma|)$
+gives squared form norm $O(X^{11/2}\log X\,e^{-2\pi X})$.
+The derivative evaluation tends to a nonzero constant, hence
+\[
+N^2\gg e^{2\pi X}/(X^{11/2}\log X).
+\]
+For the even-sector ordinary $L^2$ bottom $\lambda_a^{\rm ev}$,
+Cauchy--Schwarz gives $M\le\sqrt{\log X/\lambda_a^{\rm ev}}$.
+Thus a sufficient condition for $L\to\infty$ would be
+$\lambda_a^{\rm ev}e^{4\pi X}/(X^{11}(\log X)^3)\to\infty$.
+However the imported upper bound of Andrews--Connes--La Gatta
+\cite{ACG}, in the normalization recorded in Campaign X, is
+$\lambda_a^{\rm ev}\ll X^{9/2}(\log X)^3e^{-4\pi X}$.
+The sufficient-condition expression is therefore
+$O(X^{-13/2})$. This rules out the sufficient threshold,
+not the desired divergence.
+\section{Revised conditional route}
+Assume additionally the full prolate trial hypotheses recorded
+in Campaign X (including Hypothesis 3.4 of \cite{ACG}).
+At $b=a-2/X$, write $Y=e^{2b}=X-O(1)$.
+The normalized trial has integral bounded away from zero and
+energy $O(Y^{9/2}(\log Y)^3e^{-4\pi Y})$.
+The half-difference of its translations by $\pm1/X$
+has derivative evaluation of modulus at least a constant
+times $X^{-1}$ and no greater sample energy, since its
+Fourier multiplier has modulus at most one on real samples.
+Consequently
+\[
+N^2\gg e^{4\pi X}/(X^{13/2}(\log X)^3).
+\]
+The revised sufficient threshold is
+$\lambda_a^{\rm ev}e^{8\pi X}/(X^{13}(\log X)^7)\to\infty$.
+The conjectural lower Fuchs-ladder estimate
+$\lambda_a^{\rm ev}\gg X^{9/2}e^{-4\pi X}$ would suffice.
+Neither the trial hypotheses nor this lower estimate are
+asserted as consequences of RH alone.
+\section{Nested-window exceptional-set theorem}
+For $0<h<a$, the half-difference of translations of a compact
+test in the smaller window has derivative evaluation of modulus
+$h|\widehat f(0)|$ and no greater form norm. Taking suprema gives
+\[
+N(a)\ge hM(a-h),\qquad L(a)\ge h^2M(a-h)^2/M(a).
+\]
+Fix $0\le\kappa<1$, $\delta=(1-\kappa)/4$,
+$r=(3+\kappa)/4$, and $1<s<1/r$.
+Set $B=\log M$ and choose $A>1$ with $B(A)>0$.
+At a bad point $a\ge A$ where $L(a)\le M(a)^\kappa$,
+take $h=e^{-\delta B(a)}<a$. The inequality implies
+$B(a-h)\le rB(a)$.
+Put $B_j=s^jB(A)$ and $T_j=\inf\{t>0:B(t)\ge B_j\}$.
+Choose $j$ with $B_j\le B(a)<sB_j$.
+Then $B(a-h)<B_j$, so monotonicity gives
+$a-h\le T_j\le a$ even if the crossing is not attained.
+Every bad point belongs to an interval
+$[T_j,T_j+e^{-\delta B_j}]$. Summing lengths using
+$s^j\ge1+j(s-1)$ proves
+\[
+|\{a\ge A:L(a)\le M(a)^\kappa\}|
+\le\frac{e^{-\delta B(A)}}{1-e^{-\delta(s-1)B(A)}}.
+\]
+The measure is in $a$, not $X$. This tends to zero.
+Choosing $\kappa_j\uparrow1$ and tails $A_j$ with bad measures
+at most $2^{-j}$ gives a finite-measure union outside which
+$\log L/\log M\to1$, using the inherited upper bound on $L$.
+This is compatible with $L/M\to0$.
+\section{Pointwise limitation}
+If a fixed $h>0$ satisfies
+$B(a-h)\ge(1/2+\varepsilon)B(a)$ eventually for some
+$\varepsilon>0$, then $L\ge h^2e^{2\varepsilon B(a)}\to\infty$.
+In particular $B(a)\sim c e^{2a}$ with $c>0$ would suffice.
+Conversely bounded $L$ along a sequence forces
+$B(a-h)\le B(a)/2+O_h(1)$ for each fixed $h$.
+No such uniform relative regularity is proved here.
+The synthetic ramp obstruction from Campaign X is reserved
+for the next revision. The fixed-phase resonance consequence
+is conditional on the companion manuscript's detuning identity.
+No independent proof review, formal verification, or novelty
+claim is made. Source normalizations are inherited from the
+pinned Campaign X audit, not independently rechecked here.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2610.32704v1 and arXiv:2606.09096v4.
+\bibitem{ACG} Andrews--Connes--La Gatta, arXiv:2611.13129v1.
+\end{thebibliography}
+\end{document}
