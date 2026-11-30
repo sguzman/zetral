@@ -1320,3 +1320,24 @@ tail bound at a certified simple positive zero, or derive an analytic sign
 criterion; a nonzero enclosure would falsify this candidate form's
 opposite-pair symmetry only. Detailed derivation and prior-art scope:
 `research/operators/HP03-55-mellin-hilbert-form-of-opposite-root-gram.md`.
+
+## HP-03.56 — Stieltjes realization and crossing test
+
+Push `F(x)dx`, `F(x)=|zeta(1/2+ix)|^2`, forward by `u=x^2`, obtaining
+`dmu=rho(u)du`, `rho=F(sqrt(u))/(2sqrt(u))`. The convexity tail makes
+`M(z)=integral dmu(u)/(u-z)` convergent and Herglotz. At a positive real zero
+`a` of any order, the density vanishes to order at least two at `lambda=a^2`;
+the boundary value equals the HP-03.48 quantity divided by `2a`, and its
+derivative is the strictly positive integral `integral rho/(u-lambda)^2`.
+Thus a hypothetical opposite-root symmetry zero must be an upward crossing.
+An exact compactly supported positive toy density with a quadratic zero has
+zero boundary real part, so positivity and local order alone cannot prove
+nonvanishing. The multiplication operator on `L2(mu)` is self-adjoint with
+continuous spectrum `[0,infinity)` and no eigenvalues; the vector `1` is not
+in `L2(mu)` because the total measure diverges by the classical second
+moment. Hence `M` is a generalized resolvent pairing, not a scalar resolvent
+diagonal of a Hilbert vector, and supplies no HP correspondence. Full scope
+and calculations: `research/operators/HP03-56-stieltjes-operator-audit.md`.
+Next useful step: pursue global zeta information that could determine the
+boundary values, or pivot to a zero-independent operator with an actual
+discrete spectrum; local positivity alone is decisively insufficient.

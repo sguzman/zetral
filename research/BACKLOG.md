@@ -1155,3 +1155,13 @@ construction, exact spectral correspondence, and independent audits. Use
 finite frontier extensions only when evidence shows that they address a stated
 analytic or spectral bottleneck. Check primary literature during material
 campaign transitions; do not imply background monitoring between sessions.
+
+### HP-03.56 — Stieltjes boundary zeros and operator meaning (analytic audit complete)
+
+- **Question / hypothesis:** Does the opposite-root value from HP-03.48 arise as a boundary value of a positive-measure Stieltjes transform, and does Herglotz positivity force it to be nonzero at a zeta zero?
+- **Evidence / prerequisites:** HP-03.55's `csch` transform; pushforward `u=x^2` of `|zeta(1/2+ix)|^2 dx`; convexity bound; classical second moment; standard spectral theorem and Herglotz/Stieltjes inversion.
+- **Expected information gain:** Clarifies the exact spectral meaning of the candidate and whether positivity itself supplies a symmetry obstruction; yields a derivative condition at any symmetry zero.
+- **Design / falsification:** Derive convergence and Herglotz positivity, local boundary regularity at a zero of arbitrary multiplicity, derivative sign, and multiplication-operator spectrum. Attempt to infer nonvanishing from positivity and falsify that inference with an exact positive toy density.
+- **Dependencies:** HP-03.48/.55; source check against Eckhardt–Gesztesy–Nichols–Teschl Weyl–Titchmarsh spectral representation; Ingham's mean-square divergence.
+- **Acceptance / verification:** Exact measure and boundary formulas, all endpoint estimates, a valid multiplicity-uniform derivative statement, and explicit distinction between vector resolvent matrix elements and generalized pairings. Primary-source check and independent algebra audit.
+- **Result / disposition:** `M(z)=integral dmu/(u-z)` is Herglotz. At a positive zero `a`, `H(a)=2a M(a^2+i0)`; if it vanishes, its derivative in `a` is strictly positive. A compactly supported positive density with quadratic zero and zero boundary real part falsifies the general positivity-to-nonvanishing inference. The multiplication model has continuous spectrum and no point spectrum; its constant vector is not square-integrable, so this is not an HP operator. Full note: `research/operators/HP03-56-stieltjes-operator-audit.md`. No zeta-specific sign, computation, Lean proof, human review or novelty claim. Next: search for global arithmetic input to the boundary value or pivot to an actual discrete zero-independent operator.
