@@ -72,6 +72,81 @@ proved here. Differentiating the feature at a simple zero also does not make
 the original feature null; an independent root-chain/operator relation
 would still have to be constructed.
 
+## Fixed-pair asymptotic from the shifted second moment
+
+The discrete-subfamily question can be sharpened asymptotically. Fix distinct
+real shifts `alpha,beta` and put `d=alpha-beta != 0`. In Theorem 1.3 of
+arXiv:2408.04247v1, set `a=i alpha`, `b=i beta`. The theorem gives
+
+    K_zeta(alpha,beta;T)
+      = zeta(1+i d)
+        + zeta(1-i d)/(2T) integral_{-T}^T psi(i alpha,i beta;t) dt
+        + O_d(T^(-1/2+3 epsilon)),
+
+for any fixed sufficiently small `epsilon>0`. The functional-equation factor
+is
+
+    psi(i alpha,i beta;t)
+      = chi(1/2+i(t+alpha))/chi(1/2+i(t+beta)).
+
+Stirling's formula for `chi(1/2+it)` and the identity
+`chi(1/2-it)=1/chi(1/2+it)` give, at both tails,
+
+    psi(i alpha,i beta;t)
+      = (|t|/(2 pi))^(-i d) (1+O_{alpha,beta}(1/|t|)).
+
+Thus
+
+    (1/(2T)) integral_{-T}^T psi(i alpha,i beta;t) dt
+      = (T/(2 pi))^(-i d)/(1-i d) + O_{alpha,beta}(log(T)/T).
+
+Consequently
+
+    K_zeta(alpha,beta;T)
+      = zeta(1+i d)
+        + zeta(1-i d)/(1-i d) (T/(2 pi))^(-i d) + o_{alpha,beta}(1).
+
+The modulus of the oscillating second term is
+`|zeta(1+i d)|/sqrt(1+d^2)`, while the constant term has modulus
+`|zeta(1+i d)|`. By the classical zero-free theorem on `Re(s)=1`,
+`zeta(1+i d) != 0` for `d != 0`. The reverse triangle inequality therefore
+gives
+
+    liminf_{T -> infinity} |K_zeta(alpha,beta;T)|
+       >= |zeta(1+i d)| (1-1/sqrt(1+d^2)) > 0.
+
+So for every fixed distinct pair of real shifts, their finite-window feature
+vectors are nonorthogonal for all sufficiently large `T`. In particular,
+for any fixed pair of distinct Xi-zero ordinates, the zero-indexed family
+cannot be symmetric with distinct eigenvalues once the truncation window is
+sufficiently large. This is an asymptotic, pair-dependent statement: it does
+not exclude a special smaller finite `T` at which a particular Gram entry
+vanishes, nor does it exclude another feature space or renormalization.
+
+For each fixed pair, the exceptional window lengths are in fact finite in
+number. Let
+
+    g(t)=zeta(1/2+i(t+alpha)) zeta(1/2-i(t+beta)),
+    F(T)=(1/(2T)) integral_{-T}^T g(t) dt.
+
+The only poles of `g` are at distance `1/2` from the real `t` axis, so
+`g` is holomorphic on a strip containing the real axis. Its primitive shows
+`F(T)` extends holomorphically through `T=0` and is real-analytic for every
+real `T`. The large-window lower bound proves `F` is not identically zero.
+Its zeros are therefore isolated; since there are no zeros above some
+pair-dependent `T_0`, compactness of `[0,T_0]` and analyticity at `0` show
+there are only finitely many positive `T` for which this pair is orthogonal.
+For a fixed pair of zero ordinates, any finite-window symmetric model must
+therefore use one of a finite exceptional set. The sets for different pairs
+have not been compared, so a common exceptional `T` is not yet excluded.
+
+The sign and phases were checked from the exact chi ratio on both tails; the
+negative tail contributes the same power `|t|^(-i d)`, not its conjugate.
+The error in Theorem 1.3 is `o(T)` for `epsilon<1/6`, and integrating the
+Stirling remainder contributes `O(log T)`, so both become `o(1)` after
+normalization. This argument uses no numerical zero data. It is a manual
+corollary of the cited theorem, with independent human review outstanding.
+
 ## Falsification of the naive zero-vector interpretation
 
 The tempting rule “a zero of zeta gives a zero-norm feature vector” fails:
@@ -106,8 +181,12 @@ correspondence; otherwise pivot to a different framework.
 
 - P. Dutta, D. Ghoshal, K. Rajkumar, *Shifted second moment of the Riemann
   zeta function and a Fourier type kernel*, arXiv:2408.04247v1,
-  equations (6) and Theorems 1.3–1.4:
+  equations (6) and Theorems 1.3–1.4 (Theorem 1.3 gives the shifted-moment
+  asymptotic used above):
   https://arxiv.org/abs/2408.04247.
+- Hadamard–de la Vallée Poussin, classical nonvanishing theorem on
+  `Re(s)=1`; statement and historical attribution in NIST DLMF §25.10:
+  https://dlmf.nist.gov/25.10.
 - D. Dona and S. Zuniga Alterman, *On the Atkinson formula for the zeta
   function*, arXiv:2104.14253v3, for the critical-line square-mean growth:
   https://arxiv.org/abs/2104.14253.

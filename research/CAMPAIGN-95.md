@@ -1195,7 +1195,17 @@ norm-continuous with strictly positive diagonal Gram. Nearby distinct
 features are nonorthogonal, so no symmetric operator can assign distinct
 real eigenvalues to every feature in the continuous family. This does not
 settle the discrete Xi-zero subfamily. A more elaborate shift-generator
-construction remains open. Full audit:
+construction remains open. Theorem 1.3 supplies a sharper fixed-pair test:
+for `d=alpha-beta != 0`,
+
+    K_zeta(alpha,beta;T) = zeta(1+i d)
+      + zeta(1-i d)/(1-i d) (T/(2 pi))^(-i d) + o(1).
+
+The two main terms have unequal magnitudes by the zero-free theorem on
+`Re(s)=1`; hence each fixed distinct pair is nonorthogonal for all sufficiently
+large `T`. Analyticity in `T` shows each pair has only finitely many positive
+exceptional window lengths. A common exceptional `T` for all zero pairs is
+not excluded. Full audit:
 `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
 
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
@@ -1205,9 +1215,11 @@ completion case within the classified tempered-kernel family. HP-03.48 finds
 one concrete unbounded zero-independent form. HP-03.49 shows standard
 second-moment shortcuts do not resolve its Gram sign. HP-03.50 finds a
 positive shifted kernel but its limit is a continuous approximate identity,
-not a zero-spectrum theorem. Next test the shift generator for an invariant
-self-adjoint model; also retain the fixed-line Gram route as an alternative.
-Any surviving metric still needs extension through `L` and exact spectral
+not a zero-spectrum theorem. Its stronger asymptotic and analyticity restrict
+each fixed zero pair to finitely many possible exceptional window lengths.
+Next compare those sets for two pairs and test derivative-feature
+realizations; also retain the fixed-line Gram route as an alternative. Any
+surviving metric still needs extension through `L` and exact spectral
 correspondence. The
 results are manual and await
 independent human review; they do not rule out another metric or prove RH.

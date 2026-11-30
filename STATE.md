@@ -259,9 +259,16 @@ the feature norm is positive even at zeta zeros, so this is not itself a
 discrete zero-spectrum model. A second HP-03.50 lemma shows that the full
 continuous feature family cannot be a distinct-eigenvalue family of any
 symmetric operator: nearby features have nonzero inner product. This does
-not apply automatically to the discrete zero-indexed subfamily. The next
-test is whether derivative features and a shift generator can support a
-self-adjoint realization with exact Xi spectrum.
+not by itself apply to a discrete subset. However, Theorem 1.3 of the same
+shifted-moment paper gives, for each fixed distinct pair of real shifts,
+`K_T=zeta(1+id)+zeta(1-id)(T/(2pi))^(-id)/(1-id)+o(1)`. Since
+`zeta(1+id) != 0`, the two terms have unequal magnitudes, so each pair's Gram
+entry is nonzero for all sufficiently large `T`. This rules out symmetric
+orthogonalization of the discrete zero family in the large-window regime;
+analyticity in `T` sharpens this: for each fixed pair, only finitely many
+positive window sizes can make its entry zero. A common exceptional window
+for all pairs is not ruled out. Next compare exception sets for two zero pairs
+and test derivative-feature/shift-generator constructions.
 Records: research/operators/HP03-47-bounded-form-nonminimality-no-go.md and
 research/operators/HP03-48-gamma-uncompression-form.md and
 research/operators/HP03-49-second-moment-scope-audit.md and
