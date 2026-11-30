@@ -1165,13 +1165,27 @@ associated pair through `L` as zero-independent closed differential operators
 remains a separate obligation. Full derivation and conditional spectral
 statement: `research/operators/HP03-48-gamma-uncompression-form.md`.
 
+## HP-03.49 — Second-moment formula scope audit
+
+Checked two candidate analytic shortcuts for the opposite-root Gram value.
+Coffey's explicit formula for
+`integral |zeta(sigma+it)|^2/(sigma^2+t^2) dt` ties the kernel parameter to
+the zeta line and gives a positive denominator at `sigma=1/2`; it cannot be
+substituted into the fixed-line, sign-changing `t^2-a^2` integral. The
+Atkinson square-mean formula controls the tail and proves convergence, but
+its cumulative error does not carry the local pointwise zero cancellation
+needed across the moving singularity. Thus neither shortcut determines the
+sign of `H(a)`. This is a scoped negative finding; the Gram question remains
+open. Full audit: `research/operators/HP03-49-second-moment-scope-audit.md`.
+
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is
 trivial, while full-space membership fails. HP-03.46 closes the compact-core
 completion case within the classified tempered-kernel family. HP-03.48 finds
-one concrete unbounded zero-independent form; the next question is whether
-its Sonine Gram entries vanish or furnish a rigorous obstruction (HP-03.49).
-If symmetry survives, its extension through `L` and exact spectral
-correspondence still need proof. The
+one concrete unbounded zero-independent form. HP-03.49 shows the standard
+second-moment and Atkinson shortcuts do not resolve its Gram sign. Next seek a
+fixed-line shifted second-moment formula or local explicit-formula remainder;
+then pivot if these do not give a rigorous test. If symmetry survives, its
+extension through `L` and exact spectral correspondence still need proof. The
 results are manual and await
 independent human review; they do not rule out another metric or prove RH.

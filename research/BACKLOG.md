@@ -454,6 +454,16 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   orthogonality relation and then verify the operator-domain and spectrum
   requirements. Manual result needs an independent audit; no finite
   numerical evidence can settle the universal relation.
+- **HP-03.49 audit result:** Coffey's exact formula has denominator
+  `t^2+sigma^2` tied to the numerator line `Re(s)=sigma`; its critical-line
+  case is the positive denominator `t^2+1/4`. It does not evaluate the
+  fixed-line sign-changing `t^2-a^2` transform. Atkinson mean-square bounds
+  establish tail convergence but do not preserve the local zero cancellation
+  under partial summation. No sign conclusion follows. Full source audit:
+  `research/operators/HP03-49-second-moment-scope-audit.md`.
+- **Next design:** Seek a shifted two-parameter second-moment formula on the
+  fixed critical line or a local explicit-formula remainder; if neither gives
+  a rigorous sign, pivot to a different zero-independent unbounded metric.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

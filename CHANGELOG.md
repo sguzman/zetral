@@ -1308,6 +1308,15 @@ their vanishing and extension through the differential operator remain open.
 No RH or operator-construction claim. Full note:
 `research/operators/HP03-48-gamma-uncompression-form.md`.
 
+## 2026-11-30 — HP-03.49 second-moment scope audit
+
+Checked the exact weighted second-moment identity of Coffey and the Atkinson
+mean-square method against the opposite-root Gram integral. The former ties
+the denominator to the zeta line and has the wrong sign structure; the latter
+controls convergence but does not retain the local zero cancellation in a
+partial-summation argument. No Gram sign was obtained. Full scoped negative
+finding: `research/operators/HP03-49-second-moment-scope-audit.md`.
+
 ## 2026-11-30 — Hilbert–Pólya literature refresh
 
 Checked current primary arXiv records for the Suzuki numerical realization,

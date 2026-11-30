@@ -248,10 +248,15 @@ contradict faithfulness. Thus any `H_comp` route must use an unbounded form;
 HP-03.48 supplies a concrete zero-independent candidate: the inverse gamma
 map on `Ran(T)` gives a faithful closed form whose completion is the fixed
 Sonine space. Symmetry still requires vanishing of all off-diagonal Sonine
-Gram entries, and no extension through `L` has been proved. HP-03.49 now
-tests/falsifies that Gram condition before further operator-domain work.
+Gram entries, and no extension through `L` has been proved. HP-03.49 checked
+Coffey's rational second-moment formula and the Atkinson mean-square route:
+their parameters or global error terms do not determine the fixed-line,
+sign-changing Gram value. Convergence is established; sign/nonvanishing and
+the operator domain remain open. Next test a fixed-line shifted formula or a
+local explicit-formula remainder, then pivot if neither resolves the sign.
 Records: research/operators/HP03-47-bounded-form-nonminimality-no-go.md and
-research/operators/HP03-48-gamma-uncompression-form.md.
+research/operators/HP03-48-gamma-uncompression-form.md and
+research/operators/HP03-49-second-moment-scope-audit.md.
 HP-03.41 combines this range obstruction with the exact root-chain action to
 rule out the existing `H_comp` pullback metric unconditionally: nonreal
 eigenvalue, real Jordan chain, or (if all roots are simple real) a complete
