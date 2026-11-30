@@ -979,3 +979,7 @@ requires the uncorrected vector h itself to lie in Ran(T*); a K_1 bound
 does not verify its values on the quotient. Exact criterion and proof:
 research/operators/HP03-39-restricted-adjoint-range.md. Evaluator membership
 and the coefficients of the two corrections remain unresolved.
+Equivalently, compress T to K_1: the bound is
+`P_K h_w in Ran((T|K_1)*)`, with a singular-series criterion for the
+restricted operator. The unrestricted evaluator still uses the separate
+uncompressed range test.

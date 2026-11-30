@@ -231,6 +231,11 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   Proposition 4.5 makes the correction space two-dimensional for K_1.
   The actual evaluator membership and correction coefficients remain open.
   Proof: research/operators/HP03-39-restricted-adjoint-range.md.
+- **Progress (2026-11-30, independent reformulation):** With S=T|K_1,
+  the equivalent test is P_K h_w in Ran(S*), or singular-series convergence
+  in the eigenbasis of S*S. This supplies a direct fixed-space spectral
+  diagnostic while keeping full-space membership separate. No evaluator
+  singular coefficients have been computed.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

@@ -200,9 +200,10 @@ HP-03.37 is complete at the fixed-source dilation-audit scope. Next:
 HP-03.38 is complete at the scoped kernel-test audit: exact scale inclusions
 show its proposed slow-decay lower bound cannot occur. The active next
 question, HP-03.39, has the exact criterion: boundedness on K_1 is
-equivalent to `h_w in Ran(T*) + K_1^perp`, with a two-dimensional correction;
-the full L_1 inequality requires `h_w in Ran(T*)` itself. Whether either
-condition holds for zeta evaluators remains open. Full record:
+equivalent to `h_w in Ran(T*) + K_1^perp`, or `P_K h_w in
+Ran((T|K_1)*)`. These are singular-series criteria; evaluator membership
+remains open. The full L_1 inequality requires `h_w in Ran(T*)` itself.
+Full record:
 research/operators/HP03-39-restricted-adjoint-range.md. Critical-line
 evaluation remains open.
 

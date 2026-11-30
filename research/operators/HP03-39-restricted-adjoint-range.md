@@ -60,6 +60,24 @@ which this series converges with `h_w+a q_0+b q_1` in place of `h_w`, where
 of the singular tail by at most two fixed coefficient sequences; mere
 density of `Ran(T*)` is insufficient.
 
+There is an equivalent criterion intrinsic to the restricted space. Define
+`S=T|_K:K -> G` and let `P_K` be orthogonal projection. Then
+`S*=P_K T*`, and the restricted functional is represented in `K` by
+`P_K h`. The range lemma gives
+
+    evaluation bounded on K in ||Tf||  iff  P_K h in Ran(S*).
+
+Since `S` is compact and injective, write `S*S v_n=mu_n^2 v_n` with
+`mu_n>0`. Its singular-series form is
+
+    P_K h in Ran(S*)  iff
+    sum_n |<P_K h,v_n>|^2 / mu_n^2 < infinity.
+
+This compressed test directly addresses the fixed K_1 bound. It is equivalent
+to the two-coordinate correction above, not a third independent condition.
+The full L_1 evaluator still requires the separate uncompressed series for
+`T` and `h`.
+
 An abstract example confirms why the quotient correction cannot be dropped.
 On `ell^2`, take `T e_n=e_n/n`, choose a unit vector `q` with coordinates
 proportional to `1/n`, and let `K=q^perp`, a closed codimension-one space.
@@ -87,12 +105,12 @@ not a new spectral correspondence, operator construction, or RH result.
 ## Next investigation
 
 Use the two endpoint residue evaluators from Burnol's proof of Proposition
-4.5 as coordinates on `K^perp`. Express the corrected range condition in
-the singular basis of `T*T`; then determine whether the two correction
-coefficients can cancel the divergent weighted evaluator tail. Separately
-test critical-line point evaluation, where its parameter lies on the
-boundary of the analytic continuation region and off-line estimates do
-not apply.
+4.5 as coordinates on `K^perp`. Compute or estimate the singular coefficients
+of `P_K h_w` for `T|K_1` and compare with the two-coordinate corrected series
+for `T`; determine whether the correction coefficients can cancel the
+divergent tail. Separately test critical-line point evaluation, where its
+parameter lies on the boundary of the analytic continuation region and
+off-line estimates do not apply.
 
 ## Sources
 

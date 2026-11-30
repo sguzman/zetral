@@ -1198,7 +1198,9 @@ represented by `h` is bounded on a closed subspace `K` exactly when
 Sonine restriction a two-parameter correction problem; the full-space bound
 requires uncorrected adjoint-range membership. This does not decide either
 membership for zeta evaluators. Full proof:
-research/operators/HP03-39-restricted-adjoint-range.md.
+research/operators/HP03-39-restricted-adjoint-range.md. The restricted
+criterion also has an equivalent singular-series form for the compressed
+operator `T|K_1`, separating that test from full-space membership.
 
 ## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
 
