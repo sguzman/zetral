@@ -1,0 +1,62 @@
+name: HP-03 FLINT interval-toolchain smoke
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/hp03-58-flint-smoke.yml'
+      - 'flake.nix'
+      - 'flake.lock'
+      - 'experiments/hp03-58-flint-smoke.c'
+permissions:
+  contents: write
+concurrency:
+  group: hp03-58-flint-smoke
+  cancel-in-progress: false
+jobs:
+  certified-root-api:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: cachix/install-nix-action@v31
+        with:
+          extra_nix_config: |
+            substituters = https://cache.nixos.org/
+            trusted-public-keys = cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=
+      - name: Compile and run the pinned FLINT root-isolator smoke
+        run: |
+          set -euo pipefail
+          mkdir -p experiments/results
+          nix develop .#hp03 --command bash -c '
+            set -euo pipefail
+            flint_version=$(pkg-config --modversion flint)
+            cc -std=c11 -O2 -Wall -Wextra -Werror \
+              experiments/hp03-58-flint-smoke.c -o /tmp/hp03-58-flint-smoke \
+              $(pkg-config --cflags --libs flint)
+            /tmp/hp03-58-flint-smoke
+            printf "{\"status\":\"passed\",\"flintVersion\":\"%s\",\"rootIndex\":1,\"precisionBits\":128,\"checks\":[\"finite-ordinate\",\"ordinate-in-(14,15)\",\"hardy-and-complex-zero-overlap\",\"real-part-1/2\"]}\n" "$flint_version" \
+              > experiments/results/hp03-58-flint-smoke.json
+          ' 2>&1 | tee experiments/results/hp03-58-flint-smoke.log
+      - name: Preserve failure details
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hp03-58-flint-smoke-failure
+          path: |
+            experiments/results/hp03-58-flint-smoke.log
+            experiments/results/hp03-58-flint-smoke.json
+          if-no-files-found: ignore
+      - name: Commit successful compact environment readback
+        if: success()
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add experiments/results/hp03-58-flint-smoke.json
+          if git diff --cached --quiet; then
+            echo 'The FLINT environment readback matches the committed artifact.'
+            exit 0
+          fi
+          git commit -m 'HP-03: record FLINT root-isolation smoke'
+          git push origin HEAD:main

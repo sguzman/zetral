@@ -1,5 +1,5 @@
 {
-  description = "Pinned Node environment for Zetral exact arithmetic experiments";
+  description = "Pinned Nix environments for Zetral exact arithmetic research";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
 
@@ -8,8 +8,21 @@
       system = "x86_64-linux";
       pkgs = import nixpkgs { inherit system; };
     in {
-      devShells.${system}.default = pkgs.mkShell {
-        packages = [ pkgs.nodejs_22 ];
+      devShells.${system} = {
+        default = pkgs.mkShell {
+          packages = [ pkgs.nodejs_22 ];
+        };
+
+        hp03 = pkgs.mkShell {
+          packages = [
+            pkgs.gcc
+            pkgs.pkg-config
+            (pkgs.flint3.override {
+              withBlas = false;
+              withNtl = false;
+            })
+          ];
+        };
       };
     };
 }

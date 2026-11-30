@@ -1381,9 +1381,9 @@ CI replay under a pinned environment.
 HP-03.58 is the queued decisive falsification test, recorded in
 `research/BACKLOG.md`: certify a simple positive zero, then bound `H(a)` with
 root-factorized interval quadrature and explicit tails on a hosted runner.
-The current Nix flake only supplies Node, so pinning an interval-capable
-toolchain is a prerequisite. No root isolation or integral computation has
-been run yet.
+No root isolation or integral computation has been run yet. HP-03.58.2 below
+adds a separate pinned FLINT shell; hosted compilation and execution are
+pending.
 
 ### HP-03.58.1 — Endpoint-tail estimates
 
@@ -1397,5 +1397,18 @@ verification. Summation by parts in the alternating eta series gives
 to `x>=0.2` relies on a direct finite computation and is not used. These
 are tail lemmas only; no root or integral computation was run. Full derivation
 and source details: `research/operators/HP03-58-explicit-tail-bounds.md`.
-Next: pin a reproducible interval package available on hosted CI, certify a
-zero interval, and test root-factorized quadrature on `[r,R]`.
+Next: verify the pinned FLINT shell on hosted CI, inspect its root-isolation
+guarantees, then certify a zero interval and test root-factorized quadrature
+on `[r,R]`.
+
+### HP-03.58.2 — Pinned FLINT/Arb toolchain smoke
+
+The locked Nixpkgs source provides `flint3` 3.2.1, with `acb_dirichlet_hardy_z_zero`
+and `acb_dirichlet_zeta_zero`; no `python-flint` package is present. A
+separate `hp03` development shell was added to keep FLINT out of the existing
+Node default shell. The hosted workflow compiles a C program which checks the
+first Hardy-Z ordinate ball is finite and lies in `(14,15)`, and that the
+complex zeta-zero ball overlaps it with real part `1/2`. Nix evaluation of
+the shell derivation passed without building the package. Compilation and
+run await the GitHub Actions result; the smoke is not yet a zero certificate
+accepted by this campaign. Details: `research/operators/HP03-58-flint-toolchain.md`.

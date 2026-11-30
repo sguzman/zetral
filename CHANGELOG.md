@@ -1428,3 +1428,11 @@ lower determinant bounds, including an explicit sufficient `log b >= 127`
 threshold for the advertised asymptotic constant. No gap was found in this
 algebraic step; Theorems A–C and parameter selection remain open. Details:
 `research/discovery/2026-11-30-ext-lrh-main-inequality-cancellation-audit.md`.
+
+## 2026-11-30 — HP-03.58 FLINT toolchain prepared
+
+Confirmed the locked Nixpkgs source has FLINT 3.2.1 with Arb/Acb zeta-zero
+APIs, added an isolated HP-03 shell and a GitHub Actions C smoke job, and
+successfully evaluated the shell derivation without a local package build.
+Hosted compilation and root-enclosure checks are pending. Full record:
+`research/operators/HP03-58-flint-toolchain.md`.

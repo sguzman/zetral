@@ -937,8 +937,9 @@ representation and a large-x estimate using Lehman's published critical-line
 bound only on its stated range `x>=128pi`. The tail bounds are rigorous
 conditional inequalities; no root isolation or integral computation was
 performed. Record: `research/operators/HP03-58-explicit-tail-bounds.md`;
-campaign and backlog updated. Next: establish a pinned interval-capable Nix
-environment and host root isolation plus root-factorized quadrature. The
+campaign and backlog updated. The pinned FLINT shell is now prepared; next is
+its hosted smoke and API-guarantee audit before root isolation and
+root-factorized quadrature. The
 Hilbert–Pólya candidate's decisive identity `H(a)=0` remains unresolved.
 
 ## Literature alert — external formal RH proof, checked 2026-11-30
@@ -956,6 +957,19 @@ or certify the proof. This result changes the external RH status but does not
 provide the separate Hilbert–Pólya operator sought here. Active HP-03.58
 continues; secondary audit EXT-LRH-01 is recorded in `research/BACKLOG.md`.
 Source map and limits: `research/discovery/2026-11-30-alpoge-lean-rh-status-and-research-route.md`.
+
+## HP-03.58.2 checkpoint — pinned interval toolchain prepared
+
+The existing lock pins Nixpkgs commit `ac62194c…`; its package source was
+inspected and provides FLINT 3.2.1 (`flint3`), including Arb/Acb and the
+Hardy-Z/zeta-zero enclosure APIs. The `python-flint` binding is absent, so a
+separate C-facing `hp03` Nix shell and a hosted smoke workflow were added.
+Read-only Nix evaluation of the shell derivation passed after correcting the
+flake's duplicate system attribute. The C smoke checks finite first-zero
+enclosures, the interval `(14,15)`, overlap between Hardy-Z and complex-zeta
+zero balls, and real part `1/2`. GitHub compilation/run has not yet completed;
+no root certificate is accepted until the workflow result and API semantics
+are inspected. Record: `research/operators/HP03-58-flint-toolchain.md`.
 
 ## EXT-LRH-01.1 checkpoint — main-inequality cancellation
 
