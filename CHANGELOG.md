@@ -1179,6 +1179,17 @@ force a quantitative decay of evaluator norms on the shrinking spaces
 `K_b`; that lower-bound comparison and the critical-line problem remain
 open. Full record: research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
 
+## 2026-11-30 — HP-03.38 Sonine kernel reduction
+
+Retrieved Burnol's explicit de Branges structure function and kernel formula
+for the cosine-Sonine spaces. The weighted evaluator embedding would force
+the ordinary kernel diagonal to decay at least at a specified power of the
+gap parameter. Exact inclusions U_b K_b and U_(1/b) K_b inside K_1 show this
+decay is automatic whenever the fixed K_1 weighted evaluator is bounded, so
+the large-gap kernel test cannot falsify the embedding. The fixed-space and
+finite-codimension problem remains open. Record:
+research/operators/HP03-38-sonine-kernel-scale-test.md.
+
 ## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
 
 Logged a recent author-posted theorem claiming the closed Báez–Duarte

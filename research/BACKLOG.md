@@ -184,6 +184,47 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   distinct critical-line method.
 - **Verification:** Derive the kernel estimate independently from the
   primary formula and test all powers of $b$; no numerical evidence alone.
+- **Progress (2026-11-30):** Burnol's Theorem 8 and standard de Branges
+  kernel formula give an exact diagonal expression in terms of $E_b(w)$ and
+  $E_b(1-\bar w)$. Since N(f) <= C ||f||_2, the ordinary evaluator norm on
+  K_b lower-bounds the weighted evaluator norm up to a fixed constant.
+  A lower bound K_b(w,w) >= c b^{-q} with q<2|Re(w)-1/2| would falsify the
+  embedding. The resolvent (1 +/- F_b)^(-1) has small spectral denominators
+  as b grows, and no required asymptotic is yet proved. Full reduction:
+  research/operators/HP03-38-sonine-kernel-scale-test.md.
+- **Disposition:** The proposed slower-decaying kernel lower bound cannot
+  occur. Exact scale inclusions U_b K_b and U_(1/b) K_b inside K_1 imply
+  K_b(w,w) <= b^(-2|Re(w)-1/2|) K_1(w,w); the weighted evaluator on K_b
+  satisfies the analogous bound whenever it is finite on K_1. HP-03.38 is
+  complete at this diagnostic scope and does not decide the embedding.
+
+**HP-03.39 — Fixed Sonine-space evaluator and quotient extension.**
+
+- **Question / hypothesis:** Is completed-Mellin evaluation at a specified
+  zeta zero bounded in the HP-03.34 norm on K_1, and, if so, does the
+  resulting functional extend with the correct values across L_1/K_1?
+- **Evidence / prerequisites:** HP-03.34 range criterion; HP-03.26 bounded
+  injective multiplier T; HP-03.37/38 exact scale covariance; Burnol
+  Proposition 4.5 gives dim(L_1/K_1)=2.
+- **Expected information gain:** An unbounded evaluator on K_1 gives an
+  admissible counterexample to the weighted embedding. A bound on K_1
+  controls every K_b by scaling; deciding the two quotient directions then
+  decides the full L_1 evaluator question and the associated adjoint-range
+  membership.
+- **Design / falsification:** Study T restricted to K_1 and characterize
+  closure of T(K_1) in H_comp through (T|K_1)^* and the two-dimensional
+  annihilator K_1-perp. Identify the quotient basis from Burnol's endpoint
+  evaluators/residues, then test whether the continuous extension of each
+  zero evaluator agrees with its actual L_1 value on that complement.
+  Construct a bounded-N violating sequence if it does not.
+- **Dependencies:** Exact normalization of T and completed-Mellin
+  evaluators; the two quotient functionals; HP-03.38.
+- **Acceptance:** Prove the full weighted inequality for a zero evaluator,
+  or give a valid sequence satisfying both Sonine conditions on which it
+  fails. State separately what follows for image minimality.
+- **Verification:** Check the adjoint/range equivalence independently and
+  verify both quotient coordinates; do not infer the full result from a
+  K_1-only bound.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

@@ -952,6 +952,17 @@ evaluation norm on `K_b` decays at least as
 evaluators are unaffected in magnitude by dilation. Full note:
 `research/operators/HP03-37-scale-covariance-and-sonine-gap.md`.
 
-Next: estimate the de Branges reproducing-kernel diagonal on `K_b` in the
-weighted completion norm, and separately choose a non-scaling approach for
-critical-line evaluation.
+Next: reduce the weighted evaluator question to the fixed Sonine space K_1
+and its finite-codimension extension.
+
+## HP-03.38 — Exact kernel reduction
+
+Burnol's explicit structure function gives the ordinary de Branges kernel
+diagonal. But exact scale inclusions U_b K_b and U_(1/b) K_b subset K_1
+imply K_b(w,w) <= b^(-2|Re(w)-1/2|) K_1(w,w). The analogous weighted
+evaluator decay follows automatically if evaluation is bounded on K_1.
+Therefore a slower-decaying kernel lower bound cannot falsify the embedding;
+this large-gap test is non-discriminating. The unresolved problem is
+boundedness in the weighted norm on fixed K_1 and extension to L_1. Full
+disposition:
+research/operators/HP03-38-sonine-kernel-scale-test.md.
