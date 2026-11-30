@@ -28,3 +28,19 @@ failure. Sources: https://math.mit.edu/~drew/grh/,
 https://math.mit.edu/~drew/shortgrh/,
 https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/ and
 https://github.com/leanprover-community/riemann-hypothesis.
+
+## Update — 2026-11-30 independent objection audit
+
+Read Eryk Schiller, arXiv:2611.37492v1 (submitted 2026-11-27),
+*Does a Trivially True Predicate Invalidate a Kernel-Checked Proof?* Its
+abstract reports a pinned source build, matching Mathlib RH statement, and
+two agreeing dependency traversals for the Alpöge archive. It finds the
+constant-`True` geometry predicate on the dependency path while not finding
+the nontrivial `geoOf` predicate or recursors eliminating the certificate.
+The paper explicitly does not establish that the certificate is removable,
+does not identify the proof mechanism, does not trace the other constructions,
+and is not itself a certification. Its logical point is limited but relevant:
+a trivially inhabited intermediate predicate alone is not a refutation of a
+closed derivation accepted by a sound checker. This does not replace the
+Lean FRO/Mathlib Initiative's existing external certification, nor constitute
+a Zetral replay or human reconstruction. Source: https://arxiv.org/abs/2611.37492.

@@ -1,5 +1,50 @@
 # Research history
 
+## 2026-11-30 — HP-03.28 opposite-zero Gram obstruction
+
+Falsified the zero-independent Sonine pullback metric: the Gram between
+opposite large real zeros is asymptotic to `-M/(2 pi alpha^2)`, with
+`M=integral Xi^2>0`, so the source eigenvectors cannot be orthogonal as pair
+symmetry requires. Nonreal roots and multiple chains separately obstruct
+symmetry in the same metric, making the rejection unconditional over the
+possible zero configurations. A stated Fourier-diagonal form class is also
+excluded; variable-coefficient nonlocal kernels remain open. This does not
+refute RH or all operator constructions. Full proof:
+`research/operators/HP03-28-opposite-zero-gram-obstruction.md`.
+
+## 2026-11-30 — HP-03.27 pullback metric and Gram criterion
+
+Extended the theta tail estimate to all pencil root chains, excluding the
+kernel vector from their finite span and making `L` injective there. Pulling
+back the zero-independent `H_comp` norm gives a positive data metric and
+reduces pair symmetry to a precise Gram condition. Multiple roots obstruct
+symmetry for this faithful metric; in the simple real-zero case, the remaining
+question is orthogonality of the completed quotient family. This is not an
+operator construction. Full derivation:
+`research/operators/HP03-27-pullback-metric-and-gram-test.md`.
+
+## 2026-11-30 — HP-03.26 Sonine completion of theta root chains
+
+Derived the Fourier/Mellin crosswalk from Hedenmalm's theta-pencil root
+chains to the completed quotients `c(s) zeta(s)/(s-rho)^l`. Burnol's 2004
+completeness theorem then gives a zero-independent closed Sonine completion
+in which all root chains, including full analytic multiplicities and
+hypothetical off-line chains, are dense. This imports Burnol's theorem and
+does not establish pair symmetry, operator closure, or a Hilbert–Pólya
+realization. Full derivation:
+`research/operators/HP03-26-sonine-completion-of-theta-root-chains.md`.
+
+## 2026-11-30 — HP-03.27 pullback metric
+
+Used the root-chain tail ratios to show the formal kernel vector is excluded,
+so `L` is injective on the algebraic root-chain span. Pulling back the
+zero-independent `H_comp` norm gives a positive metric on the pair data; the
+induced operator has the source's eigenvectors and Jordan chains. This
+reduces symmetry to an explicit Gram test and shows why multiple chains are
+incompatible with this faithful positive metric. HP-03.28 then falsifies the
+simple-real-zero Gram condition. Full reduction:
+`research/operators/HP03-27-pullback-metric-and-gram-test.md`.
+
 ## 2026-11-30 — HP-03.21 endpoint kernel rate
 
 Extracted a uniform bounded-frequency Fourier witness for normalized lowest

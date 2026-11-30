@@ -596,9 +596,9 @@ Thus any such symmetric local realization must be graph-non-core; ordinary
 `L^2` density alone is not ruled out. Nonlocal metrics are outside the
 result. Full statement and proof:
 `research/operators/HP03-25-local-pair-cannot-be-a-joint-graph-core.md`.
-Next test density and graph closure of the source's finite zero-generated
-span in candidate theta-defined spaces, without using it to define the
-ambient Hilbert space.
+HP-03.26 establishes density of the full root-chain family in one
+zero-independent Sonine completion. The outstanding question is whether the
+theta-pencil pair is closable and symmetric on that dense domain.
 
 ## Falsification and next designs
 
@@ -618,10 +618,10 @@ ambient Hilbert space.
    root chain through order `m-1` at a zero of order `m`. Determine whether
    a zero-independent closed operator domain preserves these chains and
    their multiplicity, or whether completion collapses them.
-5. **HP-03.5–.7:** the literal finite span excludes the kernel test vectors
-   pointwise, while the simple transported similarity metric fails to factor
-   through `L`. Determine whether that zero-defined domain is dense and can
-   be completed with a closable pair in a zero-independent topology.
+5. **HP-03.5–.7, HP-03.26:** the literal finite span excludes the kernel test
+   vectors pointwise, while the simple transported similarity metric fails to
+   factor through `L`. Burnol's completeness theorem now gives density of the
+   full root-chain span in `H_comp`; test pair closability and symmetry there.
 6. Seek a Mellin/Fourier or de Branges representation in which the pair
    identity becomes an explicit positive kernel identity. Check whether its
    construction imports the zero set or RH.
@@ -673,3 +673,81 @@ completeness rather than infer it from the boundary-value equation. Verify
 the integration-by-parts algebra independently; formalize compact algebraic
 identities in Lean only after the analytic domains are settled. Current
 HP-03.1 is a manual formal-operator calculation, not a realization theorem.
+
+## HP-03.26 — Sonine completion of the theta-pencil root chains
+
+The log-coordinate Fourier transform sends Hedenmalm's solution family to
+`i Xi(xi)/(sqrt(2 pi)(xi-alpha))`; its normalized parameter derivatives at a
+zero of order `m` map to the quotients
+`i Xi(xi)/(sqrt(2 pi)(xi-alpha)^(j+1))`, `0 <= j < m`. Writing
+`rho=1/2+i alpha`, `s=1/2+i xi`, and
+`c(s)=s(s-1)pi^(-s/2)Gamma(s/2)/2` identifies these, up to nonzero constants,
+with `c(s) zeta(s)/(s-rho)^(j+1)`.
+
+Burnol's 2004 Theorem 3.3 proves that `zeta(s)/(s-rho)^l`, for all nontrivial
+zeros with `1 <= l <= m_rho`, form a complete minimal system in the
+zero-independent co-Poisson/Sonine space `widehat{L_1}`. Since `c` is bounded
+on the critical line, the transformed family is complete in
+`H_comp=closure(c widehat{L_1})` in critical-line `L^2`. Inverse Fourier
+transform gives a zero-independent closed subspace of `L^2(dx)` in which all
+Hedenmalm root chains are dense, including hypothetical off-line chains and
+the full analytic multiplicities. The result imports Burnol's completeness
+theorem; the transform crosswalk is derived here. No claim of novelty is
+made.
+
+This does not show `H_comp` is the natural gauge space or that either `L` or
+`LD` is closed there. It does not establish the pair identity,
+self-adjointness, or a spectral correspondence. Full derivation and limits:
+`research/operators/HP03-26-sonine-completion-of-theta-root-chains.md`.
+
+HP-03.27 carried out the pullback and reduced symmetry to the quotient Gram
+matrix. HP-03.28 now falsifies this metric analytically using opposite real
+zeros. The broader nonlocal-metric question remains open.
+
+## HP-03.27 — Pullback metric and exact symmetry test
+
+The theta tail estimate extends HP-03.6 to every analytic root-chain vector:
+`u_j/w -> 0` at both ends. Thus the formal kernel vector `w` is not in the
+finite root-chain span and `L` is injective there. Pulling the `H_comp` inner
+product back by `L` gives a positive metric on `L(V)` whose completion is the
+zero-independent space `H_comp`. The induced operator is
+`A u_(alpha,0)=-alpha u_(alpha,0)` and
+`A u_(alpha,j)=-alpha u_(alpha,j)-u_(alpha,j-1)` for higher chain entries.
+The pair identity is exactly symmetry of `A` in this metric.
+
+This yields sharp tests: symmetry excludes off-line roots and any multiple
+root chain in this positive faithful realization. If every zero is simple
+and real, it is equivalent on the dense eigenvector span to orthogonality of
+distinct source vectors in `H_comp`, with Gram entries
+`(2 pi)^(-1) integral Xi(xi)^2/((xi-alpha)(xi-beta)) d xi`. Burnol's theorem
+proves completeness, not orthogonality. This is a candidate metric and
+reduction, not a realized operator. Full proof:
+`research/operators/HP03-27-pullback-metric-and-gram-test.md`.
+
+HP-03.28 proves the opposite-zero cross Gram is asymptotic to
+`-M/(2 pi alpha^2)`, `M=integral Xi^2>0`, so the candidate is not symmetric.
+The same argument excludes source-span Fourier-diagonal forms whose weighted
+density `m Xi^2` is nonzero, nonnegative and Schwartz. This does not cover
+singular spectral measures or variable-coefficient kernels. Next investigate
+whether a variable-coefficient positive kernel can satisfy the root-span
+symmetry equations without importing the zero divisor; state the kernel
+equation and domain first, then test positivity and completeness.
+
+## HP-03.28 — Opposite-zero Gram obstruction
+
+For simple real zeros, symmetry in the HP-03.27 pullback metric requires the
+completed quotient vectors to be pairwise orthogonal. The opposite pair
+`alpha,-alpha` has Gram
+`(2 pi)^(-1) integral Xi(xi)^2/(xi^2-alpha^2) d xi`. Since `Xi^2` is an even
+Schwartz function of positive mass `M`, the integral is
+`-M/(2 pi alpha^2)+o(alpha^-2)` as positive zeros `alpha` tend to infinity;
+the two poles are removable at zeros. Thus sufficiently large opposite
+pairs are not orthogonal. Together with the nonreal-eigenvalue and
+multiple-chain obstructions, this falsifies symmetry of the pullback metric
+for every possible zero configuration. The argument also excludes a stated
+Fourier-diagonal quadratic-form class but not singular or variable-coefficient
+nonlocal metrics. Full proof:
+`research/operators/HP03-28-opposite-zero-gram-obstruction.md`.
+
+This closes only the HP-03.26/27 metric candidate, not Campaign XCV. No
+Hilbert–Pólya operator or general no-go has been established.

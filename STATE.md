@@ -131,10 +131,20 @@ local-domain limitation: any positive smooth local-density domain satisfying
 the pair identity must fail to be a joint graph core for the first- and
 second-order differential expressions, since graph-core symmetry would
 extend to compact tests and contradict the audited theta commutator. Dense
-non-core domains and nonlocal metrics remain open. Next test whether the
-source's zero-generated span can be dense in a theta-defined Hilbert space
-while remaining non-core and preserving root chains. Full records are in
-`research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-25` operator notes.
+non-core domains and nonlocal metrics remain open. HP-03.26 now transfers
+Burnol's complete minimal zeta-quotient system into a zero-independent closed
+subspace `H_comp` by an exact Fourier/Mellin crosswalk; all pencil root chains,
+including off-line chains and multiplicities, are dense there. This imports
+Burnol's theorem. HP-03.27 pulls this norm back through `L` on the root-chain
+span and reduces pair symmetry to a Gram orthogonality test. HP-03.28
+falsifies this metric: for opposite large real zeros the Gram is
+`-M/(2 pi alpha^2)+o(alpha^-2)`, `M=integral Xi^2>0`. Nonreal roots and
+multiple root chains also obstruct symmetry in this metric. The opposite-pair
+argument covers an explicitly stated Fourier-diagonal form class, not general
+nonlocal kernels. No Hilbert–Pólya realization or general no-go yet. Next
+investigate variable-coefficient positive kernels without zero-divisor input.
+Full records are in `research/CAMPAIGN-95.md` and the `HP03-18` through
+`HP03-28` operator notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis
