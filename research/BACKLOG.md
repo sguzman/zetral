@@ -126,6 +126,16 @@ for a genuinely broader class.
 See `research/CAMPAIGN-95.md` and
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.
 
+**Progress (2026-11-30, HP-03.36):** The weighted image norm is exactly one
+quarter of the squared norm of \((-d^2/dx^2+1/4)g\), where \(g\) is the
+inverse Fourier transform of the completed Mellin boundary value. This is
+equivalent to an \(H^2\) graph norm in the dual logarithmic variable. Point
+evaluation is unbounded on the unrestricted weighted boundary space by
+normalized shrinking bumps; they are not valid counterexamples unless both
+Hardy conditions in Burnol Proposition 4.1 hold. The admissible Sonine-class
+embedding remains open. Full note:
+research/operators/HP03-36-log-frequency-reformulation.md.
+
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 
 - **Question / hypothesis:** Does the pinned zero-density theorem for quadratic twists give the uniform bad-prime count needed to choose a twist with no zero in the target rectangle, under exactly the modulus and class assumptions?

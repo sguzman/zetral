@@ -916,8 +916,21 @@ Compactness confirms the inverse is unbounded, but does not decide membership
 for any named evaluator. Full proof and scope:
 `research/operators/HP03-35-compact-gamma-map.md`.
 
-HP-03.36 continues with direct singular-coefficient estimates or admissible
-test sequences in the two-sided Sonine/Hardy class.
+HP-03.36 gives the exact graph-norm reformulation
+\[
+\frac1{8\pi}\int (t^2+1/4)^2|MF(1/2+it)|^2dt
+=\frac14\|(-d^2/dx^2+1/4)g\|_2^2,
+\]
+where \(g\) is the inverse Fourier transform of the completed-Mellin
+boundary value. Thus the image norm is equivalent to an \(H^2\) norm in the
+dual logarithmic variable. Normalized shrinking bumps show point evaluation
+is unbounded on the unrestricted weighted boundary space, but they have not
+been verified against Burnol's two simultaneous Hardy conditions and are
+not counterexamples in \(H_S\). Full note:
+research/operators/HP03-36-log-frequency-reformulation.md.
+
+Next, seek an admissible sequence or prove the embedding using both Hardy
+conditions. The actual dual-range question remains unresolved.
 
 Each bounded-frequency truncation of `T` is Hilbert--Schmidt, with squared
 norm `(8 pi)^(-1) integral_I (t^2+1/4)^2 ||E_t||^2 dt`. Global

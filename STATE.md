@@ -180,8 +180,15 @@ next test is to estimate those singular coefficients or construct an
 admissible violating sequence. Each bounded-frequency truncation is also
 Hilbert--Schmidt; global Hilbert--Schmidt status reduces to an unevaluated
 integral of squared evaluator norms against `(t^2+1/4)^2`. Full records are
-in `research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-35` operator
+in `research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-36` operator
 notes.
+
+HP-03.36 gives an exact inverse-Fourier reformulation of the weighted
+completed-Mellin norm as an \(H^2\)-equivalent graph norm. Normalized shrinking
+bumps falsify unrestricted weighted-space point-evaluation bounds, but do not
+satisfy a verified two-sided Sonine/Hardy characterization and therefore are
+not counterexamples in \(H_S\). The coupled-class embedding is still open.
+Full record: research/operators/HP03-36-log-frequency-reformulation.md.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis

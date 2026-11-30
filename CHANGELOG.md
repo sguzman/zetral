@@ -1160,6 +1160,15 @@ data. Pivoted to the unresolved zero-independent domain and root-chain
 multiplicity question for Hedenmalm's pencil. Audit:
 `research/operators/HP03-24-no-transfer-from-fixed-low-bounds.md`.
 
+## 2026-11-30 — HP-03.36 weighted-evaluation norm reformulation
+
+The polynomially weighted completed-Mellin norm is exactly an \(H^2\) graph
+norm after inverse Fourier transform. Shrinking bumps show that point
+evaluation is unbounded on the unrestricted weighted boundary space, but
+Burnol's coupled Hardy conditions have not been verified for those tests.
+The actual Sonine-class embedding and the adjoint-range question remain open.
+Record: research/operators/HP03-36-log-frequency-reformulation.md.
+
 ## 2026-11-30 — HP-03.25 local-pair graph-core obstruction
 
 For every positive smooth local density, any domain satisfying the source
