@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-11-30 — HP-03.35 compact gamma map
+
+Burnol's evaluator continuity gives local compactness, while Stirling makes
+the gamma multiplier's tails small in operator norm. Thus the map into
+`H_comp` is compact, injective and dense-range. The adjoint-range criterion
+becomes a singular-value summability test; compactness alone does not decide
+membership for the Burnol evaluators. Full proof:
+`research/operators/HP03-35-compact-gamma-map.md`.
+
 ## 2026-11-30 — HP-03.34 dual range reduced to weighted evaluation
 
 Burnol's dual-system theorem identifies the relevant vectors as completed

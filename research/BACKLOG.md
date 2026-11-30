@@ -100,10 +100,21 @@ for a genuinely broader class.
 - **Verification:** Independent derivation from the primary Burnol text; audit all multiplicity indices and normalization factors; no numerical sampling as proof.
 - **Progress (2026-11-30):** Burnol's Theorem 3.3 identifies the duals as triangular combinations of completed-Mellin evaluators; for simple zeros the evaluator is explicit up to a nonzero scalar. The range test is exactly boundedness of `|M F(rho)|` by the gamma-weighted norm `||TF||`, with derivative-evaluation blocks for multiplicities. This is a precise reduction, not a proof of the inequality. Full derivation: `research/operators/HP03-34-dual-range-as-weighted-evaluation.md`.
 
-**HP-03.35 — Weighted Sonine evaluation embedding.**
+**HP-03.35 — Compactness of the gamma map.**
+
+- **Question / hypothesis:** Is `T:H_S -> H_comp`, multiplication by the completed gamma factor and `s(s-1)/2`, compact?
+- **Prerequisites / evidence:** Burnol Proposition 2.2 gives bounded completed-Mellin evaluators and derivatives; Stirling gives uniform tail decay of `c`.
+- **Expected information gain:** Compactness gives a singular-value formulation of the adjoint-range criterion and confirms the range is dense but nonclosed.
+- **Design / falsification:** Use uniform boundedness of point/derivative evaluations on compact line segments and Arzela--Ascoli for local compactness. Bound the tail operator norm by `sup |c|`; challenge endpoint and normalization factors.
+- **Dependencies:** Exact `H_S` norm and evaluator continuity; critical-line Stirling asymptotic.
+- **Acceptance:** Prove local compactness plus norm-small tails, or identify a failure in either step.
+- **Verification:** Check the source's evaluator theorem, the `7/4` polynomial exponent in Stirling, injectivity, infinite dimensionality and the compact spectral theorem.
+- **Progress (2026-11-30):** The local restriction is compact by Burnol's evaluator/derivative continuity, uniform boundedness and Arzela--Ascoli; the gamma tail vanishes in operator norm. Therefore `T` is compact, injective and dense-range into `H_comp`, with singular values tending to zero. This does not decide whether the specific evaluators lie in `Ran(T*)`. Full proof: `research/operators/HP03-35-compact-gamma-map.md`.
+
+**HP-03.36 — Weighted Sonine evaluation embedding.**
 
 - **Question / hypothesis:** Is completed Mellin evaluation at a zeta zero continuous on the admissible completed-transform class in the norm squared `(8 pi)^(-1) integral (t^2+1/4)^2 |M F(1/2+i t)|^2 dt`, and if not, can a valid Sonine test sequence disprove continuity?
-- **Prerequisites / evidence:** HP-03.34's exact inequality; Burnol Proposition 4.1 Hardy-space characterization, including the reflected functional-equation condition; explicit gamma multiplier `c` from HP-03.26.
+- **Prerequisites / evidence:** HP-03.34's exact inequality and HP-03.35 singular-value reduction; Burnol Proposition 4.1 Hardy-space characterization, including the reflected functional-equation condition; explicit gamma multiplier `c` from HP-03.26.
 - **Expected information gain:** Continuity transfers minimality of the quotient system to `H_comp`; failure on one evaluator disproves image minimality. The derivative block handles multiplicities.
 - **Design / falsification:** Work in Burnol's Hardy-space model and construct admissible functions satisfying both half-plane conditions. Try reproducing-kernel sequences or finite-support Sonine functions; compare completed Mellin evaluation against the polynomially weighted boundary norm of `M F`. Reject candidates that satisfy only one Hardy condition.
 - **Dependencies:** Exact reproducing kernel/evaluator norm in `H_S`; behavior under multiplication by `c` and reflection `s -> 1-s`.

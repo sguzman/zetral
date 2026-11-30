@@ -900,3 +900,21 @@ because `MF` is restricted by both Sonine/Hardy conditions. The next step is
 to prove the embedding or construct an admissible violating sequence. Full
 details and normalization boundaries:
 `research/operators/HP03-34-dual-range-as-weighted-evaluation.md`.
+
+## HP-03.35 — Compact gamma map and singular-value criterion
+
+Burnol's continuity theorem for completed-Mellin evaluators and their
+derivatives implies equicontinuity of the unit ball on each compact segment
+of the critical line. Uniform boundedness plus Arzela--Ascoli makes the
+truncated gamma map compact. Stirling gives
+`|c(1/2+i t)|=O((1+|t|)^(7/4)e^(-pi|t|/4))`, so the operator-norm tail
+vanishes; hence the full map `T:H_S -> H_comp` is compact. It is injective
+with dense, nonclosed range, and `T*T` has positive singular values tending
+to zero. The adjoint-range question is therefore the exact summability test
+`sum |<h,e_n>|^2/sigma_n^2 < infinity` for the Burnol dual evaluator `h`.
+Compactness confirms the inverse is unbounded, but does not decide membership
+for any named evaluator. Full proof and scope:
+`research/operators/HP03-35-compact-gamma-map.md`.
+
+HP-03.36 continues with direct singular-coefficient estimates or admissible
+test sequences in the two-sided Sonine/Hardy class.

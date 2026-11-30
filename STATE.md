@@ -171,8 +171,14 @@ multiplier remains open. HP-03.34 expresses this range question as a
 polynomially weighted evaluation inequality for completed Mellin transforms;
 `|cF|^2` is exactly `(t^2+1/4)^2|MF|^2/4` on the critical line. The next test
 is to prove that inequality or construct a valid violating sequence
-satisfying both Hardy conditions. Full records are in `research/CAMPAIGN-95.md` and the
-`HP03-18` through `HP03-34` operator notes.
+satisfying both Hardy conditions. HP-03.35 proves the gamma map
+`T:H_S->H_comp` is compact: evaluator continuity gives compact restriction on
+bounded frequency intervals, and Stirling makes its tails norm-small. Thus
+the Burnol dual range question is a singular-value summability problem for
+`T*T`; compactness itself does not decide any evaluator's membership. The
+next test is to estimate those singular coefficients or construct an
+admissible violating sequence. Full records are in `research/CAMPAIGN-95.md`
+and the `HP03-18` through `HP03-35` operator notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis
