@@ -44,6 +44,11 @@ then failed at C compilation because the smoke included `acb_dirichlet.h`
 without directly including the `acb.h`, `arb.h`, and `fmpz.h` declarations.
 The failure artifact was retrieved and inspected; those direct includes are
 now added. No API output or root certificate was produced by that run.
+Because this custom FLINT derivation was built from source on the hosted
+runner, the workflow now also uses `nix-community/cache-nix-action@v7` to
+restore/save the `/nix` store under a key derived from `flake.nix` and
+`flake.lock`, with a 3 GiB store cap. Cache restoration and reuse are pending
+the next run; no cache hit is claimed yet.
 
 ## Mathematical scope
 

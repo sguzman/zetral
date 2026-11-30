@@ -1436,3 +1436,11 @@ APIs, added an isolated HP-03 shell and a GitHub Actions C smoke job, and
 successfully evaluated the shell derivation without a local package build.
 Hosted compilation and root-enclosure checks are pending. Full record:
 `research/operators/HP03-58-flint-toolchain.md`.
+
+The first hosted attempt built FLINT but caught missing direct C headers; the
+failure artifact was retrieved, and the headers were added. Exact pinned
+source review identified that index 1 follows FLINT's fixed Gram-law path,
+not its general Turing path, so a local sign/derivative certificate is still
+required before accepting the root. A runner-side Nix store cache was added
+for later replays. Current follow-up commit and CI status are recorded in
+`STATE.md` and the operator note.
