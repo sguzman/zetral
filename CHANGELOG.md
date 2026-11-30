@@ -971,3 +971,15 @@ whose preceding forms are positive. The RH direction gives
 approximants force blow-up at one fixed rational frequency. This is an
 equivalent criterion, not a proof or finite certificate. Full audit:
 `research/operators/HP03-19-kernel-diagonal-criterion-for-RH.md`.
+
+## HP-03.20 — No gap-only lower bound for evaluation kernels (2026-11-30)
+
+An abstract counterexample shows that a vanishing lowest eigenvalue does not
+by itself force the supremum of Fourier-evaluation kernel diagonals to
+diverge. Chirp ground states have uniformly small Fourier amplitude by the
+second-derivative van der Corput estimate; assigning them eigenvalue `1/N`
+while the orthogonal spectrum starts at `2` keeps the kernel supremum
+bounded, despite positive compact resolvent. This does not model the
+arithmetic Weil operator; it isolates the eigenfunction information needed
+for a quantitative lower bound. Full note:
+`research/operators/HP03-20-no-gap-only-kernel-lower-bound.md`.

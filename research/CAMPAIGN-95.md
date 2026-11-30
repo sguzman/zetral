@@ -493,6 +493,22 @@ seek quantitative upper and lower bounds for the kernel supremum near a first
 zero eigenvalue, using the fixed-frequency near-null witness and the source's
 upper estimate `sup_t J_a(t,t)<=2a/lambda_a`.
 
+## HP-03.20 — Spectral gap alone does not force kernel blow-up
+
+For a positive compact-resolvent operator on `L^2(-a,a)`, the ground-state
+term gives `sup_t J(t,t) >= ||hat(phi_1)||_infinity^2/lambda_1`; the lower
+bound needs control of the Fourier amplitude, not just `lambda_1`. An
+oscillatory chirp ground state `phi_N=psi exp(iNx^2)` has uniformly small
+Fourier supremum by the second-derivative van der Corput estimate. Assigning
+it eigenvalue `1/N` and the orthogonal complement eigenvalues `2,3,...`
+produces positive compact-resolvent operators with `lambda_1->0` but
+`sup_t J(t,t)<=C_psi^2+2a`. Thus no general gap-only lower rate exists.
+This does not apply to the structured Weil family, whose endpoint blow-up
+uses its critical null mode. Full derivation:
+`research/operators/HP03-20-no-gap-only-kernel-lower-bound.md`. Next: test
+whether local Weil lowest eigenvectors converge, after rescaling, to a
+nonzero first-boundary null vector.
+
 ## Falsification and next designs
 
 1. Independently re-derive the boundary-value/zero correspondence, including

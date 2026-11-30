@@ -92,11 +92,14 @@ projection argument and derives a stability bound; generic Hilbert-Schmidt
 compression permits arbitrarily slow rates. HP-03.19 audits the same paper's
 RH criterion via uniform local kernel bounds and derives a fixed rational
 frequency blow-up witness at a hypothetical first positivity boundary. This
-is an equivalence, not a finite certificate or proof of RH. Next: seek
-quantitative two-sided kernel-diagonal bounds in terms of the lowest local
-eigenvalue near zero. Full records are in `research/CAMPAIGN-95.md` and
-`research/operators/HP03-18-spectral-norming-weights-recover-multiplicity.md`,
-`research/operators/HP03-19-kernel-diagonal-criterion-for-RH.md`.
+is an equivalence, not a finite certificate or proof of RH. HP-03.20 gives
+an abstract chirp-eigenfunction counterexample: the lowest eigenvalue can
+tend to zero while the supremum of Fourier-evaluation kernel diagonals stays
+bounded. Thus a quantitative lower bound for the Weil family must use
+structure of its near-null eigenvectors. Next: prove or falsify convergence
+of the rescaled local Weil ground states to a nonzero null vector at the
+first positivity boundary. Full records are in `research/CAMPAIGN-95.md` and
+the `HP03-18/19/20` operator notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis
