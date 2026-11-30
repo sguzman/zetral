@@ -52,9 +52,16 @@ calculation, not a domain or operator theorem, and it overlaps the existing
 Clark/zero-divisor model. An independent re-derivation of the local-weight
 obstruction is in `research/operators/HP03-8-local-weight-audit.md`; it
 confirms the common-core result but is not an external or human review.
-Next: determine whether a theta/prime-side construction can specify the
-classified measure without zero data, and separately test density and
-closability on the zero-generated domain, which may exclude constants.
+HP-03.11 extends the atomic form to all real zeros with multiplicities. The
+sampling operator on dense derivative data is closable by an adjoint-density
+argument; the closed form contains the source eigenfunction data and satisfies
+the pair identity on their finite span in the quotient. It annihilates every
+off-line source eigenfunction and any eigenfunction at a multiple real zero,
+so it is not faithful or an independent operator. Full note:
+`research/operators/HP03-11-closable-all-real-zero-form.md`.
+Next: determine whether theta/prime-side data can define an injective form
+without inserting zeros; then pivot to a qualitatively different operator
+route if the zero-dependent obstruction is intrinsic.
 Full records: `research/CAMPAIGN-94-CLOSURE.md` and
 `research/CAMPAIGN-95.md`.
 

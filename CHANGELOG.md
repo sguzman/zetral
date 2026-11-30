@@ -850,3 +850,15 @@ operator domain or spectral correspondence. An independent re-derivation of
 the local-weight obstruction is also recorded as an audit, not a new theorem.
 Details: `research/operators/HP03-10-zero-sampling-form-on-eigenfunctions.md`
 and `research/operators/HP03-8-local-weight-audit.md`.
+
+## HP-03.11 — Closable form from all real Xi zeros (2026-11-29)
+
+Using all real Xi zeros with analytic multiplicities, a rapidly convergent
+Fourier-sampling map on dense derivative data is closable: finite target
+sequences belong to its adjoint domain through the zero-dependent primitive
+vectors. The closed positive form contains the source eigenfunction data and
+satisfies the pair identity on their finite span in a quotient. It annihilates
+off-line zeros and multiple real zeros, so is non-faithful and does not yield
+an independent Hilbert–Pólya operator. This is an extension of the existing
+zero-divisor/Clark construction, not a novelty claim. Full derivation:
+`research/operators/HP03-11-closable-all-real-zero-form.md`.

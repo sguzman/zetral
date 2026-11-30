@@ -272,6 +272,35 @@ B3-09 and B5-07; it supplies no density, closability, completeness or
 multiplicity result. Source and prior-art audit:
 `research/operators/HP03-10-zero-sampling-form-on-eigenfunctions.md`.
 
+## HP-03.11 — Closability of the full real-zero sampling form
+
+Let `Gamma_R` be the distinct real zeros of `Xi` and `m_gamma` their
+multiplicities. On the dense derivative-data subspace
+`D(C_c^infinity) subset L²`, define
+
+    R_0(Dg)=(sqrt(m_gamma) <g,w exp(i gamma .)>)_(gamma in Gamma_R).
+
+For compactly supported smooth `g`, the sampled Fourier transform is rapidly
+decreasing, and the Riemann–von Mangoldt count makes this an `ell²` sequence.
+For each finite-support target vector, the adjoint is represented by a finite
+linear combination of the primitives
+`h_gamma=i integral_-infinity^x w(y)exp(i gamma y)dy`, each in `L²`.
+Finite-support vectors are dense in the target, so `R_0` is closable. The
+resulting densely defined positive form on derivative data is closable; its
+closure defines a nonnegative self-adjoint *metric-form operator* (not a
+zeta-zero spectral operator).
+
+Cutoff approximation in `H¹` and Schwartz convergence of `w g_alpha` show
+that the derivative data of every source zero eigenfunction lies in the
+closed form domain. Its sample vector is supported only at `gamma=-alpha`
+for a real zero, with value `i Xi'(alpha)`; it vanishes for every nonreal
+zero and at any multiple real zero. Consequently the closed form satisfies
+the source pair identity on the finite zero-generated span, but only in its
+quotient data space. That space is zero-dependent and may identify nonzero
+data with zero; the construction is not faithful and proves neither RH nor
+an independent HP operator. Full derivation and domain qualifications:
+`research/operators/HP03-11-closable-all-real-zero-form.md`.
+
 ## Falsification and next designs
 
 1. Independently re-derive the boundary-value/zero correspondence, including
@@ -314,6 +343,12 @@ multiplicity result. Source and prior-art audit:
     whether a measure derived from prime-side data, without enumerating
     zeros, can satisfy the kernel equation and yield a closed nondegenerate
     form on a zero-independent domain.
+11. **HP-03.11:** the full real-zero divisor gives a densely defined
+    closable metric form and satisfies the pair identity on the source span
+    after quotienting its nullspace. This is zero-dependent and non-faithful.
+    Next test whether any theta/prime-side definition can avoid inserting the
+    divisor while retaining injectivity, then investigate a qualitatively
+    different operator route if that obstruction is intrinsic.
 
 ## Expected information gain
 
