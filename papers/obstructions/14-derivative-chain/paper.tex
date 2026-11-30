@@ -1,0 +1,158 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Arithmetic constraints on derivative chains and spectral edge quotients}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+We use the closed localized Weil form of Suzuki \cite{Suzuki}
+and the companion bottom-space classification
+$E=H\mathbb C[z]_{\deg\le m-1}$, with $H$ having only real
+zeros. No RH assumption is used in the following sections.
+Write $h$ for the real inverse Fourier generator, whose
+derivatives through order $m-1$ belong to the bottom space.
+Choose its sign so $M(r)=\int e^{ry}h(y)\,dy>0$ for $r>0$,
+possible by the absence of nonreal zeros of $H$.
+\section{Arithmetic boundary moments}
+For a supported $H^1$ eigenfunction $f$, the Weil
+distribution convolved with $f$ is continuous near the
+closed window: the logarithmic Fourier multiplier times
+its transform is integrable by Cauchy--Schwarz at infinity
+and compact support near zero. The finitely many local
+prime shifts and the continuous remainder are continuous.
+The interior eigen-equation and zero boundary trace yield
+\[
+0=\int_{-a}^a[2\cosh((a-y)/2)-k(a-y)]f(y)\,dy
+-\sum_{2\le n\le e^{2a}}\frac{\Lambda(n)}{\sqrt n}
+ f(a-\log n),
+\]
+where $k(t)=e^{-t/2}/(1-e^{-2t})$ for $t>0$.
+The boundary integral is absolutely convergent by
+$|f(y)|\le\|f'\|_2\sqrt{a-y}$. Endpoint shifts contribute zero.
+
+Put $D=d/dy$. For $0\le k\le m-4$ apply the identity to
+$f=(D^2-1/4)D^kh$, which is a supported $H^1$ bottom vector.
+Both pole moments vanish by integration by parts.
+Expanding the archimedean kernel in exponentials with
+$r_j=2j+1/2$ gives the exact truncated moment identity
+\[
+s_k=\sum_{j\ge1}w_jr_j^k,\qquad
+w_j=e^{-ar_j}(r_j^2-1/4)M(r_j)>0,
+\]
+where
+\[
+s_k=-(-1)^k\sum_{2\le n\le e^{2a}}
+\frac{\Lambda(n)}{\sqrt n}
+(h^{(k+2)}-h^{(k)}/4)(a-\log n).
+\]
+The interchange is justified by the absolute boundary
+integral estimate. Consequently $s_k>0$,
+$s_{k+1}>(5/2)s_k$ and $s_{k+1}^2<s_ks_{k+2}$
+whenever the indices exist. The Hankel matrices
+$(s_{i+j})$ and $(s_{i+j+1}-(5/2)s_{i+j})$ are positive
+definite whenever all required moments exist, since
+a nonzero polynomial cannot vanish on all the nodes.
+Equivalently the unmodified prime jet Hankel matrix
+with entries $(-1)^{i+j+1}s_{i+j}$ is negative definite.
+These are finite constraints, not a simplicity proof.
+Counting prime shifts alone does not bound jet matrix rank.
+\section{Multiplicity bounds}
+Write $\alpha(t)=\Re\psi(1/4+it/2)-\log\pi$ and
+$S_a=\sum_{2\le n\le e^{2a}}\Lambda(n)/\sqrt n$.
+The explicit form is the Fourier $\alpha$ energy minus
+twice the real prime correlations plus the pole energy
+$2|\int\cosh(x/2)f|^2-2|\int\sinh(x/2)f|^2$.
+The digamma series gives strict increase of $\alpha$
+on the positive axis and $\alpha(t)\to\infty$.
+For $m\ge3$ choose an even derivative of order
+$j\in\{m-2,m-1\}$ and normalize it in $L^2$.
+Its first $j$ moments vanish, so Taylor remainder gives
+$|\widehat f(t)|\le\sqrt{2a}(a|t|)^j/j!$.
+The Fourier probability of $[-R,R]$ is at most
+$2aR(aR)^{2j}/(\pi(2j+1)(j!)^2)$.
+At $R=j/(2ea)$ this is less than $1/2$.
+The nonnegative even pole term then yields
+\[
+\alpha((m-2)/(2ea))\le2\lambda+4S_a-\alpha(0).
+\]
+Replacing the bottom $\lambda$ by any test upper bound
+gives a finite multiplicity bound at each fixed window.
+
+A sharper prime penalty uses the real part of a truncated
+translation of distance $d$ on a window of length $2a$.
+Decomposition by residues modulo $d$ gives finite shift
+chains of length at most $\lceil2a/d\rceil$ almost everywhere.
+The sine eigenvectors of the real part of an $N$-site
+shift give its largest eigenvalue $\cos(\pi/(N+1))$.
+Thus replace $S_a$ by
+\[
+S_{\rm eff}=\sum_{2\le n\le e^{2a}}\frac{\Lambda(n)}{\sqrt n}
+\cos\left(\frac{\pi}{\lceil2a/\log n\rceil+1}\right).
+\]
+No simultaneous attainment of the individual bounds is
+assumed. Now use the highest derivative $j=m-1\ge1$.
+Interpolation of $e^{itx}$ at the $j$ scaled Chebyshev
+roots, together with vanishing moments, gives
+$|\widehat f(t)|\le\sqrt{2a}\,2^{1-j}(a|t|)^j/j!$:
+the divided-difference integral bounds the remainder by
+the derivative supremum times the monic nodal polynomial
+norm divided by $j!$.
+Hence the Fourier probability of $[-R,R]$ is at most
+\[
+\delta_j(R)=\min\left(1,\frac{2aR}{\pi(2j+1)}
+ [2^{1-j}(aR)^j/j!]^2\right).
+\]
+Interpolation of $e^{x/2}$ similarly bounds the negative
+odd pole contribution in magnitude by
+$P_j=4ae^a[2^{1-j}(a/2)^j/j!]^2$; for an even derivative
+one can take zero. Therefore
+\[
+\lambda+2S_{\rm eff}+P_j\ge
+\alpha(R)-\delta_j(R)(\alpha(R)-\alpha(0)).
+\]
+At $R=j/(ea)$ the probability bound is less than $1/2$,
+so $\alpha(j/(ea))\le2\lambda+4S_{\rm eff}+2P_j-\alpha(0)$.
+For any test upper bound $U\ge\lambda$, once this inequality
+fails with $U$ at an index $j$ with $j+1\ge a/4$, it fails
+at every larger index, since $P_{j+1}/P_j=(a/(4(j+1)))^2$.
+Then $m\le j$. These bounds are finite but not necessarily
+small or uniform in window width.
+\section{Abstract simplicity obstruction}
+On the supported logarithmic form domain define
+\[
+q_c(f)=\int\log(1+t^2)|\widehat f(t)|^2\frac{dt}{2\pi}
++2c\left(\left|\int\cosh(x/2)f\right|^2
+-\left|\int\sinh(x/2)f\right|^2\right),\quad c\ge0.
+\]
+The logarithmic form has compact embedding by Fourier tail
+control and the Hilbert--Schmidt finite-frequency
+restriction. The bounded pole perturbation preserves
+closedness, semiboundedness and compact resolvent.
+Both terms are invariant under simultaneous translations
+within the window and under reflection and conjugation.
+Equal real-axis Fourier modulus gives equal autocorrelation,
+hence equal energy, including the pole term.
+At $c=0$ the even bottom is strictly below the odd bottom:
+a real odd minimizer changes sign, and replacing it by its
+absolute value strictly reduces the heat energies in
+$\log(1+t^2)=\int_0^\infty(1-e^{-st^2})e^{-s}\,ds/s$.
+The strict reduction follows from positivity of the
+Gaussian kernel; Tonelli also gives membership of the
+absolute value in the form domain.
+The even bottom is nondecreasing in $c$ while the odd
+bottom tends to minus infinity by testing a smooth odd
+function with nonzero sinh moment. Both are continuous
+by bounded perturbation and minmax. At some positive $c$
+they coincide, giving ground multiplicity at least two.
+This model retains the abstract symmetries but is not
+the arithmetic Weil form.
+\section{Scope}
+The quotient construction and its sampling and limiting
+results from Campaign XIII are reserved for the next
+revision. No general simplicity, independent proof
+verification, or novelty claim is made.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
+\end{thebibliography}
+\end{document}
