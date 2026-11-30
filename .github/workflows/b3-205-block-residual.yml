@@ -1,0 +1,109 @@
+name: B3-205 two-vector residual certificate
+on:
+  push:
+    branches: [c21-analytic]
+    paths:
+      - .github/workflows/b3-205-block-residual.yml
+      - research/workbench/WB-0009/v1/block_residual_arb.py
+      - research/workbench/WB-0009/v1/residual_localization_arb.py
+      - research/workbench/WB-0009/v1/xi_rectangle_argument_count.py
+      - research/workbench/WB-0009/v1/requirements.txt
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: b3-205-block-residual
+  cancel-in-progress: false
+jobs:
+  block-residual:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: b3-205-pip-${{ runner.os }}-${{ hashFiles('research/workbench/WB-0009/v1/requirements.txt') }}
+      - name: Install pinned Arb dependencies in the Nix environment
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/b3-205-python" research/workbench/WB-0009/v1/runner-output
+          nix develop --command python3 --version | tee research/workbench/WB-0009/v1/runner-output/block-environment.txt
+          nix develop --command python3 -m pip install --disable-pip-version-check \
+            --require-hashes --target "$RUNNER_TEMP/b3-205-python" \
+            -r research/workbench/WB-0009/v1/requirements.txt
+      - name: Run the Arb block residual computation
+        env:
+          PYTHONPATH: ${{ runner.temp }}/b3-205-python
+        run: |
+          set -euo pipefail
+          sha256sum research/workbench/WB-0009/v1/block_residual_arb.py \
+            research/workbench/WB-0009/v1/residual_localization_arb.py \
+            | tee research/workbench/WB-0009/v1/runner-output/block-source-sha256.txt
+          nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+            research/workbench/WB-0009/v1/block_residual_arb.py \
+            | tee research/workbench/WB-0009/v1/runner-output/block-residual.txt
+      - name: Preserve a compact summary and detailed output
+        if: always()
+        run: |
+          set -euo pipefail
+          if [[ -f research/workbench/WB-0009/v1/runner-output/block-residual.txt ]]; then
+            grep -E '^(N=|block_dimension=|candidate_ritz_values|ritz_lambda_|block_residual_|target_reciprocal_band=|candidate_buffer|certified_buffer|buffer_squared|rank_lower_bound=|inputs=)' \
+              research/workbench/WB-0009/v1/runner-output/block-residual.txt \
+              > research/workbench/WB-0009/v1/runner-output/block-summary.txt || true
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b3-205-block-${{ github.run_id }}
+          path: research/workbench/WB-0009/v1/runner-output/
+          if-no-files-found: warn
+  independent-band-count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: b3-205-pip-${{ runner.os }}-${{ hashFiles('research/workbench/WB-0009/v1/requirements.txt') }}
+      - name: Install pinned Arb dependencies in the Nix environment
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/b3-205-python" research/workbench/WB-0009/v1/runner-output
+          nix develop --command python3 --version | tee research/workbench/WB-0009/v1/runner-output/count-environment.txt
+          nix develop --command python3 -m pip install --disable-pip-version-check \
+            --require-hashes --target "$RUNNER_TEMP/b3-205-python" \
+            -r research/workbench/WB-0009/v1/requirements.txt
+      - name: Count zeros in the reciprocal image [10,40] by interval contour
+        env:
+          PYTHONPATH: ${{ runner.temp }}/b3-205-python
+        run: |
+          set -euo pipefail
+          sha256sum research/workbench/WB-0009/v1/xi_rectangle_argument_count.py \
+            | tee research/workbench/WB-0009/v1/runner-output/count-source-sha256.txt
+          nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+            research/workbench/WB-0009/v1/xi_rectangle_argument_count.py 80 14 10 40 \
+            | tee research/workbench/WB-0009/v1/runner-output/count-forward.txt
+          nix develop --command env PYTHONPATH="$PYTHONPATH" python3 \
+            research/workbench/WB-0009/v1/xi_rectangle_argument_count.py 100 14 10 40 reverse \
+            | tee research/workbench/WB-0009/v1/runner-output/count-reverse.txt
+      - name: Preserve a compact summary and detailed output
+        if: always()
+        run: |
+          set -euo pipefail
+          if [[ -f research/workbench/WB-0009/v1/runner-output/count-forward.txt ]]; then
+            grep -E '^(precision_dps=|rectangle=|certified_segments=|minimum_disk_margin=|total_argument=|winding_number_interval=|zero_count_with_multiplicity=|method=)' \
+              research/workbench/WB-0009/v1/runner-output/count-*.txt \
+              > research/workbench/WB-0009/v1/runner-output/count-summary.txt || true
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b3-205-count-${{ github.run_id }}
+          path: research/workbench/WB-0009/v1/runner-output/
+          if-no-files-found: warn

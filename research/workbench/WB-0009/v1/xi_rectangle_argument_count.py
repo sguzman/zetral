@@ -79,10 +79,15 @@ def certified_increments(z0, z1, max_depth):
 def main():
     ctx.dps = int(sys.argv[1]) if len(sys.argv) > 1 else 80
     max_depth = int(sys.argv[2]) if len(sys.argv) > 2 else 12
-    lo, hi = F(62, 5), F(83, 5)
+    if len(sys.argv) > 4 and sys.argv[3] != "reverse":
+        lo, hi = F(sys.argv[3]), F(sys.argv[4])
+    else:
+        lo, hi = F(62, 5), F(83, 5)
     corners = [(F(0), lo), (F(1), lo), (F(1), hi),
                (F(0), hi), (F(0), lo)]
-    reverse = len(sys.argv) > 3 and sys.argv[3] == "reverse"
+    reverse = (len(sys.argv) > 3 and sys.argv[3] == "reverse") or (
+        len(sys.argv) > 5 and sys.argv[5] == "reverse"
+    )
     if reverse:
         corners.reverse()
     all_leaves = []
@@ -95,7 +100,7 @@ def main():
         raise ArithmeticError(f"winding interval does not isolate an integer: {winding}")
     min_margin = min((row[1] for row in all_leaves), key=lambda x: x.lower())
     print(f"precision_dps={ctx.dps} max_depth={max_depth} orientation={'clockwise' if reverse else 'counterclockwise'}")
-    print("rectangle=0<=Re(s)<=1, 62/5<=Im(s)<=83/5")
+    print(f"rectangle=0<=Re(s)<=1, {lo}<=Im(s)<={hi}")
     print(f"certified_segments={len(all_leaves)}")
     print(f"minimum_disk_margin={min_margin}")
     print(f"total_argument={total_angle}")
