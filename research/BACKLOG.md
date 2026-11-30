@@ -24,9 +24,11 @@ supported on the real zero divisor.
   that classification?
 - **Prerequisites / evidence:** HP-03.26–28; the local-weight and
   translation-invariant no-go results HP-03.2, HP-03.8, and the distribution
-- **Expected information gain:** A transfer theorem closes all positive
-  kernel metrics by the existing divisor-support result. A counterexample
-  identifies a precise new non-core operator route.
+- **Expected information gain:** The general inference from closability to a
+  formal kernel is already falsified abstractly. A source-specific adjoint
+  density result would decide whether a positive closable metric exists on
+  the theta-root span; kernel representability would then determine whether
+  HP-03.29 applies.
 - **Design / falsification:** Write the pair constraints for finite Gram
   matrices of the root vectors, then pass to a distribution kernel only under
   proved continuity. Test graph density separately from ordinary density.
@@ -41,7 +43,12 @@ supported on the real zero divisor.
   constants enter the closure, track the actual graph norm, audit relevant
   prior work on extension of positive forms, and formalize only algebraic
   sublemmas after domains are fixed.
-- **Progress (2026-11-30, HP-03.30):** Positivity, density and closability do not in general force extension to a compact-test distribution kernel. For any complete minimal family, the biorthogonal coefficient map into weighted `ell^2` is closable and makes the family orthogonal. A separate `L^2(0,1)` example shows a bounded injective dense-range map can destroy minimality, so Burnol's minimality cannot be presumed after the gamma multiplier. By polar decomposition, the actual transfer test is whether each Burnol dual vector belongs to `Dom((T*T)^(-1/2))` for the compressed `|c|^2` multiplier. Membership is unresolved; the abstract form is zero-dependent. Full argument: `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
+- **Current subquestion:** For `T h_n` in `H_comp`, determine whether some
+  positive diagonal weights make the coefficient map's adjoint domain dense.
+  Individual Burnol dual vectors in `Ran(T*)` suffice but are not necessary.
+  If closable, test whether the form has a distribution-kernel realization;
+  its zero-dependence must be assessed separately.
+- **Progress (2026-11-30, HP-03.30):** Positivity, density and closability do not in general force extension to a compact-test distribution kernel. A complete minimal family admits a closable positive orthogonalizing form. A bounded-injective dense-range example shows minimality may be lost; its inverse nevertheless yields a closable orthogonalizer. Thus minimality of the multiplied family is sufficient but not necessary. The exact zeta-root test is whether some positive diagonal weights give a dense adjoint domain for the coefficient map on `T(V)`. Individual Burnol dual-vector membership in `Dom((T*T)^(-1/2))` is only a sufficient test and remains unresolved. Full argument: `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
 
 See `research/CAMPAIGN-95.md` and
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.

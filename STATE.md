@@ -148,14 +148,14 @@ mode is excluded from the domain. Kernels symmetric only on the non-core root
 span remain open. HP-03.30 gives an abstract counterexample to the inference
 that positivity and closability alone force a compact-test distribution
 kernel: any complete minimal eigenfamily admits a closable positive
-orthogonalizing form. Its application to the theta-root family is conditional
-on minimality surviving the decaying gamma multiplier; that is unproved and
-the form would be zero-dependent. A bounded-injective dense-range
-counterexample shows minimality cannot be transferred abstractly. The exact
-test is whether Burnol's dual vectors lie in the domain of the inverse square
-root of the compressed `|c|^2` multiplier; this has not been checked. No
-Hilbert–Pólya realization or general theta-specific no-go follows. Next test
-the exact adjoint-range criterion for minimality in `H_comp`, then test
+orthogonalizing form. A bounded-injective dense-range example shows
+minimality may be lost after a multiplier; a second calculation shows it is
+not necessary for closable orthogonalization. For the theta-root span, the
+exact closability test is whether some positive diagonal weights yield a
+dense adjoint domain for the coefficient map on `T(V)`. The stronger
+individual dual-vector range test is only sufficient. This dense-domain
+question is unresolved; no theta-specific metric, Hilbert–Pólya realization,
+or general no-go follows. Next test that adjoint-domain criterion, then
 distribution-kernel representability.
 Full records are in `research/CAMPAIGN-95.md` and the `HP03-18` through
 `HP03-30` operator notes.

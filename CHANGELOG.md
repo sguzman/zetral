@@ -9,9 +9,10 @@ compact-test distribution kernel or its formal symmetry PDE. Application to
 the theta root vectors remains conditional on minimality surviving the
 decaying gamma multiplier. A bounded injective dense-range example shows
 minimality is not automatically preserved. The form is zero-dependent and
-is not a Hilbert–Pólya construction. Polar decomposition reduces the
-minimality transfer to an inverse-square-root domain test for the compressed
-`|c|^2` multiplier; the zeta-specific membership question remains open.
+is not a Hilbert–Pólya construction. A further exact criterion shows that
+closable diagonal orthogonalization requires dense adjoint domain, which is
+weaker than preserving minimality through the multiplier. Whether suitable
+weights achieve this for the theta-root span remains open.
 Full derivation:
 `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
 

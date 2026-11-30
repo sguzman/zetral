@@ -768,12 +768,12 @@ construction, and does not cover kernels that are symmetric only on the
 non-core source span. Full proof:
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.
 
-Next test whether minimality survives multiplication by the gamma factor in
-the definition of `H_comp`: determine whether each Burnol biorthogonal vector
-lies in the adjoint multiplier range. If so, construct the resulting
-zero-dependent closable form and test whether it has a distribution-kernel
-realization. If not, determine whether another closable orthogonalizer
-exists. This remains a domain diagnostic, not a zero-independent operator.
+Next test whether any positive diagonal weights make the adjoint domain dense
+for the coefficient map on the actual theta-root span. Burnol dual-vector
+membership in the adjoint multiplier range is a sufficient condition, but
+not necessary. If a closable form exists, test whether it has a
+distribution-kernel realization. This remains a domain diagnostic, not a
+zero-independent operator.
 
 ## HP-03.30 — Closability does not force formal-kernel extension
 
@@ -794,17 +794,25 @@ The resulting form would depend on the zero-indexed biorthogonal family and
 would not be a zero-independent operator. No theta-specific kernel or
 operator has been constructed.
 
-The exact remaining test is whether each Burnol biorthogonal vector belongs
-to the range of the adjoint multiplier `T*`; this is equivalent to
-minimality of the image family. Then test whether the induced form has a
-distribution-kernel realization. Full argument and limits:
+An individual Burnol biorthogonal vector lies in `Ran(T*)` exactly when its
+image has a biorthogonal vector; this is a sufficient route to diagonal
+orthogonalization, not necessary for closability. The direct criterion is
+density of the adjoint domain for the weighted coefficient map. Then test
+whether any resulting form has a distribution-kernel realization. Full
+argument and limits:
 `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
 
 A second abstract diagnostic shows why the range test cannot be skipped:
 multiplication by `x` on `L^2(0,1)` is bounded, injective and has dense range,
 yet it maps an orthonormal basis containing the constant function to a
 complete nonminimal family. This does not decide the gamma multiplier case.
-Polar decomposition sharpens the zeta-specific test to
+For this sufficient minimality route, polar decomposition sharpens the
+zeta-specific test to
 `h_n^* in Dom((T*T)^(-1/2))`, where `T*T` is the Sonine compression of
 multiplication by `|c|^2`. Its truth for Burnol's dual evaluator vectors is
-open.
+open. However, image minimality is not necessary for closable
+orthogonalization: on `T(c_00)` the inverse multiplier is closed and makes
+the image basis orthogonal. For a diagonal coefficient map on the actual
+theta-root span, closability is exactly density of its adjoint domain in
+`ell^2`; the individual dual-vector range condition is sufficient but
+stronger. Whether any positive weights achieve this density remains open.

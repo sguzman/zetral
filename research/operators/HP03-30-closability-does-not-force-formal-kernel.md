@@ -93,10 +93,9 @@ injective and `H_comp=closure(Ran T)`, its polar decomposition is
 
 The inverse is the unbounded inverse on the dense range, defined by the
 spectral calculus; the equivalence is a domain condition, not a bounded
-inverse assertion. Thus the actual unresolved test is an inverse-square-root
-integrability estimate for Burnol's explicit dual evaluator combinations in
-the spectral measure of the compressed `|c|^2` multiplier. We have not
-established that estimate in either direction.
+inverse assertion. This is a sufficient-route test for preservation of
+minimality, not the full closability question. We have not established this
+membership in either direction.
 
 The need for this specific range test is not technical bookkeeping. On
 `H=L^2(0,1)`, let `T` be multiplication by `x` and let `(e_n)` be any
@@ -108,6 +107,34 @@ bounded injective map with dense range can preserve completeness while
 destroying minimality. This abstract example does not decide the
 gamma-multiplier range question; it rules out transferring Burnol's
 minimality without checking `Ran(T*)`.
+
+In this same example, however, the diagonal orthogonalizer is still
+closable: on `T(c_00)`, the coefficient map `S_0(Tf)=f` is the restriction of
+the closed inverse multiplier `T^{-1}`. Its induced form makes the complete
+nonminimal family `(T e_n)` orthogonal. Therefore image minimality is a
+sufficient route to a closable orthogonalizing form, not a necessary one.
+
+In the only case where a positive symmetric diagonal model is possible
+(simple real zeros, as in HP-03.27), the exact closability criterion for the
+zeta-root diagonal form is an adjoint-domain density condition. For positive
+weights `a_n`, define
+
+    S_a(T(sum_n c_n h_n)) = (sqrt(a_n)c_n)_n,  domain S_a=T(span{h_n}).
+
+This is densely defined because the image root vectors are complete in
+`H_comp`. A sequence `y in ell^2` lies in `dom(S_a*)` exactly when there is
+`g in H_comp` such that
+
+    <T h_n,g>_(H_comp) = sqrt(a_n) conjugate(y_n)  for every n.
+
+Equivalently, the coefficient functional with these values is bounded in the
+weaker norm `||T f||`. The diagonal form is closable exactly when this set of
+sequences `y` is dense in `ell^2`. Requiring every original dual vector
+`h_n^*` to belong to `Ran(T*)` puts every coordinate vector in this adjoint
+domain and is sufficient, but closability only asks for a dense domain. The
+zeta-specific next question is whether any positive weights make this
+adjoint domain dense; the individual inverse-square-root tests alone do not
+settle it.
 
 Even if minimality is proved, the resulting form need not be a distribution
 kernel, need not agree with a theta/prime-defined form on compact tests, and
@@ -125,10 +152,10 @@ separate requirements for a spectral correspondence.
 - These examples rule out only an automatic functional-analytic extension
   theorem based on positivity, density and closability without further
   topology or kernel hypotheses.
-- Next test whether the multiplier adjoint range contains Burnol's
-  biorthogonal vectors. If it does, construct the resulting zero-dependent
-  closable form and then test distribution-kernel representability. If it
-  does not, determine whether a different closable orthogonalizer exists.
+- Next determine whether any positive diagonal weights make the adjoint
+  domain in the exact criterion dense for the theta-root family. Individual
+  dual-vector range membership is a sufficient subtest, not the full
+  closability criterion. Then test distribution-kernel representability.
 
 ## Prior art and verification status
 
