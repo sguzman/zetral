@@ -109,13 +109,14 @@ abstract theorem.
 ## Literature and verification status
 
 The argument is the Hermitian Sylvester-equation form of residual
-subspace-angle estimates associated with Davis–Kahan and Stewart–Sun. A
-readily accessible derivation is given in the University of Chicago course
-notes [The Davis–Kahan sin Θ theorem](https://lorecchia.github.io/cmsc35410/notes/davis-kahan.html),
-which writes the residual Sylvester equation and the Frobenius residual
-bound. Zetral's contribution here is the explicit rank-certificate
-formulation and its proposed second-moment realization in the existing
-arithmetic spline pipeline; no priority claim is made.
+subspace-angle estimates studied by Davis and Kahan in [*The Rotation of
+Eigenvectors by a Perturbation. III*](https://doi.org/10.1137/0707001),
+which explicitly treats computable residual bounds for invariant subspaces.
+The Sylvester equation and Frobenius estimate can also be checked in the
+expository [Davis–Kahan sin Θ theorem notes](https://lorecchia.github.io/cmsc35410/notes/davis-kahan.html).
+Zetral's contribution here is the explicit rank-certificate formulation
+and its proposed second-moment realization in the existing arithmetic spline
+pipeline; no priority claim is made.
 
 Checks performed: the Sylvester identity, Hilbert–Schmidt coefficientwise
 bound, Loewner inequality, rank implication, and both finite-dimensional
