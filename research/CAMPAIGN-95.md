@@ -1178,14 +1178,31 @@ needed across the moving singularity. Thus neither shortcut determines the
 sign of `H(a)`. This is a scoped negative finding; the Gram question remains
 open. Full audit: `research/operators/HP03-49-second-moment-scope-audit.md`.
 
+## HP-03.50 — Shifted-zeta positive-kernel audit
+
+Dutta, Ghoshal and Rajkumar define the finite-T kernel
+
+    K_zeta(alpha,beta;T)=(1/(2T)) integral_{-T}^T
+      zeta(1/2+i(alpha+t)) zeta(1/2-i(beta+t)) dt.
+
+For real shifts this is positive semidefinite, and its diagonal is strictly
+positive even at a zero of zeta because the translated feature function is
+not identically zero. Their Theorem 1.4 gives a distributional
+point-evaluation limit on a restricted analytic test class. This does not
+identify the discrete zero set as a spectrum; the naive null-feature
+interpretation fails. A more elaborate shift-generator construction remains
+open. Full audit: `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
+
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is
 trivial, while full-space membership fails. HP-03.46 closes the compact-core
 completion case within the classified tempered-kernel family. HP-03.48 finds
-one concrete unbounded zero-independent form. HP-03.49 shows the standard
-second-moment and Atkinson shortcuts do not resolve its Gram sign. Next seek a
-fixed-line shifted second-moment formula or local explicit-formula remainder;
-then pivot if these do not give a rigorous test. If symmetry survives, its
-extension through `L` and exact spectral correspondence still need proof. The
+one concrete unbounded zero-independent form. HP-03.49 shows standard
+second-moment shortcuts do not resolve its Gram sign. HP-03.50 finds a
+positive shifted kernel but its limit is a continuous approximate identity,
+not a zero-spectrum theorem. Next test the shift generator for an invariant
+self-adjoint model; also retain the fixed-line Gram route as an alternative.
+Any surviving metric still needs extension through `L` and exact spectral
+correspondence. The
 results are manual and await
 independent human review; they do not rule out another metric or prove RH.

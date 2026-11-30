@@ -1317,6 +1317,15 @@ controls convergence but does not retain the local zero cancellation in a
 partial-summation argument. No Gram sign was obtained. Full scoped negative
 finding: `research/operators/HP03-49-second-moment-scope-audit.md`.
 
+## 2026-11-30 — HP-03.50 shifted-zeta kernel audit
+
+Audited the positive shifted second-moment kernel of Dutta, Ghoshal and
+Rajkumar. Its finite-T diagonal stays positive at zeta zeros; the large-T
+theorem is a distributional point-evaluation limit on shift space, not a
+discrete zero-spectrum correspondence. The direct null-feature reading fails;
+more elaborate operator constructions remain open. Full note:
+`research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
+
 ## 2026-11-30 — Hilbert–Pólya literature refresh
 
 Checked current primary arXiv records for the Suzuki numerical realization,

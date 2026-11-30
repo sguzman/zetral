@@ -252,11 +252,16 @@ Gram entries, and no extension through `L` has been proved. HP-03.49 checked
 Coffey's rational second-moment formula and the Atkinson mean-square route:
 their parameters or global error terms do not determine the fixed-line,
 sign-changing Gram value. Convergence is established; sign/nonvanishing and
-the operator domain remain open. Next test a fixed-line shifted formula or a
-local explicit-formula remainder, then pivot if neither resolves the sign.
+the operator domain remain open. A current-source check of
+Dutta–Ghoshal–Rajkumar's shifted-zeta kernel (arXiv:2408.04247v1) found a
+positive finite-T kernel with a distributional point-evaluation limit, but
+the feature norm is positive even at zeta zeros, so this is not itself a
+discrete zero-spectrum model. HP-03.50 now audits whether its shift generator
+can support an additional self-adjoint realization with exact Xi spectrum.
 Records: research/operators/HP03-47-bounded-form-nonminimality-no-go.md and
 research/operators/HP03-48-gamma-uncompression-form.md and
-research/operators/HP03-49-second-moment-scope-audit.md.
+research/operators/HP03-49-second-moment-scope-audit.md and
+research/operators/HP03-50-shifted-zeta-kernel-audit.md.
 HP-03.41 combines this range obstruction with the exact root-chain action to
 rule out the existing `H_comp` pullback metric unconditionally: nonreal
 eigenvalue, real Jordan chain, or (if all roots are simple real) a complete

@@ -462,8 +462,38 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   under partial summation. No sign conclusion follows. Full source audit:
   `research/operators/HP03-49-second-moment-scope-audit.md`.
 - **Next design:** Seek a shifted two-parameter second-moment formula on the
-  fixed critical line or a local explicit-formula remainder; if neither gives
-  a rigorous sign, pivot to a different zero-independent unbounded metric.
+  fixed critical line or a local explicit-formula remainder. The Dutta–
+  Ghoshal–Rajkumar shift kernel averages in the ordinate and reproduces in
+  shift variables, so it does not evaluate this fixed-line rational integral.
+  If no rigorous sign route emerges, pivot to a different unbounded metric.
+
+### HP-03.50 — Audit the shifted-zeta positive kernel as an HP model
+
+- **Question / hypothesis:** Can the positive shifted second-moment kernel
+  `K_zeta(alpha,beta;T)` be equipped with a zero-independent operator whose
+  exact discrete spectrum is the Xi zero set?
+- **Evidence / prerequisites:** Dutta–Ghoshal–Rajkumar, arXiv:2408.04247v1,
+  Eq. (6), Theorems 1.3–1.4. The finite-T kernel is positive semidefinite;
+  the limit is a distributional point-evaluation identity for a restricted
+  test class. Its diagonal remains positive even at zeta zeros, so zeros are
+  not null feature vectors. Full audit:
+  `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
+- **Expected information gain:** Either derive a concrete self-adjoint
+  realization from the shift generator and prove its exact zero
+  correspondence, or rule out the direct reproducing-kernel interpretation
+  and move on with a precise boundary.
+- **Design / falsification:** Start from the feature map
+  `alpha -> (t -> zeta(1/2+i(alpha+t)))`. Test whether its derivative at a
+  simple zero and the natural translation generator define a closed invariant
+  subspace. Prove symmetry, self-adjointness, and both directions of the
+  spectral correspondence. Check that the candidate does not merely reproduce
+  continuous shifts or encode the zero through its domain.
+- **Dependencies:** HP-03.48/.49; arXiv:2408.04247v1 Theorems 1.3–1.4;
+  Hedenmalm arXiv:2606.17494v1 §4.2.
+- **Acceptance:** A zero-independent self-adjoint operator with exact Xi
+  spectrum and multiplicity, or a rigorous no-go for the specified feature
+  map/generator model. Manual proof requires an independent audit; the
+  kernel's positivity and approximate-identity limit alone are insufficient.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

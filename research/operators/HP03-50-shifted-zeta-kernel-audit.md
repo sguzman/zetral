@@ -1,0 +1,97 @@
+# HP-03.50 — The shifted second-moment kernel is not yet a zero spectrum
+
+Date: 2026-11-30. Status: scoped audit of a published positive-kernel
+construction; no no-go for other operators derived from it.
+
+## Question
+
+Does the shifted second-moment kernel of Dutta, Ghoshal and Rajkumar provide
+a zero-independent Hilbert–Pólya operator, or does it only reproduce
+continuous shift-space evaluation in a distributional limit?
+
+## Published construction
+
+In arXiv:2408.04247v1, equation (6), the authors define
+
+    K_zeta(alpha,beta;T) = (1/(2T)) integral_{-T}^T
+       zeta(1/2+i alpha+i t) zeta(1/2-i beta-i t) dt.
+
+For real `alpha,beta`, this is positive semidefinite as a kernel. For every
+finite coefficient list `c_j`,
+
+    sum_{j,k} c_j conjugate(c_k) K_zeta(alpha_j,alpha_k;T)
+      = (1/(2T)) integral_{-T}^T
+          |sum_j c_j zeta(1/2+i(alpha_j+t))|^2 dt >= 0.
+
+Its diagonal is strictly positive for every real `alpha` and `T>0`, since
+the integrand is nonnegative and the zeta function is not identically zero
+on any real interval. Thus even when `zeta(1/2+i alpha)=0`, the feature
+profile `t -> zeta(1/2+i(alpha+t))` is a nonzero vector. A critical-line
+zero is not a null vector of this natural feature map.
+
+Theorem 1.4 of the paper states that, for its specified meromorphic test
+class (holomorphic in the upper half-plane, weighted-integrable on the real
+axis, and satisfying strong upper/lower half-plane decay),
+
+    limit_{T->infinity} integral_R f(alpha) K_zeta(alpha,beta;T) d alpha
+       = 2 pi f(beta).
+
+This is a distributional approximate-identity/reproducing limit in the
+continuous shift parameter. It does not identify a discrete set of
+eigenvalues or supply a self-adjoint operator whose spectrum is the zero
+set. Positivity and a reproducing limit alone do not imply that spectral
+correspondence.
+
+The most direct translation-generator interpretation also has a domain
+problem. The full-line feature `t -> zeta(1/2+i(alpha+t))` is not in
+`L^2(R,dt)`: the second-moment asymptotic gives truncated squared norm of
+order `T log T`. On a finite window it is an `L^2` vector, but shifting
+`alpha` translates the profile through a fixed window and is not a unitary
+group on that window. The standard unitary translation group on
+`L^2(R,d alpha)` has continuous spectrum `R`; it does not distinguish
+zeta-zero ordinates. These observations rule out the most direct feature
+space/translation construction, not every weighted or renormalized model.
+
+## Falsification of the naive zero-vector interpretation
+
+The tempting rule “a zero of zeta gives a zero-norm feature vector” fails:
+the feature norm is `K_zeta(alpha,alpha;T)>0` even at a zero. Nor does the
+large-`T` theorem turn zero locations into kernel nulls; its asserted limit
+is point evaluation for test functions at every real `beta`, with no
+zero-specific restriction. This rejects only that direct RKHS/nullspace
+interpretation. It does not rule out constructing an additional differential
+or integral operator using this kernel together with other structure.
+
+## Relation to HP-03.49
+
+The shifted moment averages in the integration variable `t` and then
+reproduces in the shift variables `alpha,beta`. The HP-03.49 quantity instead
+integrates a fixed critical-line density against a sign-changing rational
+kernel in its ordinate. Theorem 1.4 therefore does not evaluate the
+opposite-root Gram entry `H(a)` or the gamma-uncompression form.
+
+## Disposition and next question
+
+This is a negative result for a naive operator interpretation and a useful
+alternative-framework boundary. The source itself presents the kernel as
+analogous to a Fourier approximate identity and says the resemblance to
+orthogonal functions is suggestive; it does not assert a Hilbert–Pólya
+operator. Next ask whether the derivative feature at a simple zero, together
+with the kernel's shift generator, yields an invariant self-adjoint model
+whose eigenvalues are exactly the Xi zeros. Require an explicit operator,
+domain, self-adjointness proof and both directions of the zero/spectrum
+correspondence; otherwise pivot to a different framework.
+
+## Sources
+
+- P. Dutta, D. Ghoshal, K. Rajkumar, *Shifted second moment of the Riemann
+  zeta function and a Fourier type kernel*, arXiv:2408.04247v1,
+  equations (6) and Theorems 1.3–1.4:
+  https://arxiv.org/abs/2408.04247.
+- D. Dona and S. Zuniga Alterman, *On the Atkinson formula for the zeta
+  function*, arXiv:2104.14253v3, for the critical-line square-mean growth:
+  https://arxiv.org/abs/2104.14253.
+- Zetral HP-03.48 and HP-03.49.
+
+Manual source audit and finite-kernel positivity calculation; no numerical
+experiment, Lean proof, independent human review, or novelty claim.
