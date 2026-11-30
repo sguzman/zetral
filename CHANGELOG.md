@@ -1420,3 +1420,11 @@ recent dependency critique. Zetral did not reproduce any external build.
 The Hilbert–Pólya operator campaign remains distinct. Full source map and
 follow-up criteria:
 `research/discovery/2026-11-30-alpoge-lean-rh-status-and-research-route.md`.
+
+## 2026-11-30 — EXT-LRH-01.1 main-inequality audit
+
+Independently derived the main-term cancellation from the stated upper and
+lower determinant bounds, including an explicit sufficient `log b >= 127`
+threshold for the advertised asymptotic constant. No gap was found in this
+algebraic step; Theorems A–C and parameter selection remain open. Details:
+`research/discovery/2026-11-30-ext-lrh-main-inequality-cancellation-audit.md`.

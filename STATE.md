@@ -956,3 +956,14 @@ or certify the proof. This result changes the external RH status but does not
 provide the separate Hilbert–Pólya operator sought here. Active HP-03.58
 continues; secondary audit EXT-LRH-01 is recorded in `research/BACKLOG.md`.
 Source map and limits: `research/discovery/2026-11-30-alpoge-lean-rh-status-and-research-route.md`.
+
+## EXT-LRH-01.1 checkpoint — main-inequality cancellation
+
+Independently proved the finite-dimensional algebraic implication used in
+Rubinstein's outline to cancel the common main term and checked its constants.
+Under `c<=n(h-q+E)`, `D(h-3E)<=c+2delta`, `0<n<=D`, `h,E,delta>=0` and
+`n>=D/2`, it gives `q<=7E+4delta/D`; with the outline's index estimate, its
+advertised `(log b)^5` bound follows for the explicit sufficient threshold
+`log b>=127`. No gap was found in this deduction. It leaves the deep Lean
+Theorems A–C and the parameter selection untouched. Full record:
+`research/discovery/2026-11-30-ext-lrh-main-inequality-cancellation-audit.md`.
