@@ -1,0 +1,1 @@
+{"status":"passed","flintVersion":"3.2.1","seedIndex":1,"localRootCertified":true,"precisionBits":128,"checks":["finite-ordinate","ordinate-in-(14,15)","local-endpoint-sign-change","local-Z-prime-excludes-zero","hardy-and-complex-zero-overlap","real-part-1/2"]}
