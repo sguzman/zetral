@@ -4304,3 +4304,39 @@ conclusion, including Hilbert--Schmidt membership for multiple primes.
 - **Next dependency:** Identify a quantitative consequence of the actual
   `(1-P_(1/t)) U P_t` singular-vector equations that excludes this escape,
   or document that the source leaves such a property open.
+
+### PWPB-03.85 / B3-204 — Revised Pontryagin weight-source audit
+
+- **Question:** Does the current Skelly alphaXiv revision fix B3-162's
+  conjugate-pair formulas, and does its conditional weight-limit calculation
+  extend consistently to off-line zeros after restoring missing conjugations?
+- **Prerequisites:** B3-162; current alphaXiv PDF §§5.1, 5.3, 5.5; the local
+  Riesz-projection formula; real-even Fourier symmetry.
+- **Expected information gain:** Update whether a promising HP multiplicity
+  mechanism is algebraically trustworthy, while separating its conditional
+  local arithmetic content from the zero-indexed global comparison model.
+- **Design:** Compare current source formulas with the previously flagged
+  linearity and projection defects; derive the local and limiting quadratic
+  contributions using `hat(u)(t)hat(u)(bar(t))`; identify the exact residual
+  typos and whether they alter the cancellation.
+- **Dependencies:** Current alphaXiv preprint record and PDF revision dated
+  2026-11-05; B3-162; B3-163 local-weight perturbation analysis.
+- **Acceptance:** Verify version/date; explicitly check conjugate-pair
+  symmetry, denominator, local expansion, limiting projection, and scope of
+  hypotheses; state what remains conditional and zero-indexed.
+- **Verification:** Independent algebraic derivation of the weight limit
+  from equation (21) and the corrected projection, without assuming
+  `hat(u)(bar(z))=hat(u)(z)` for complex z. No full source proof, RH proof or
+  novelty claim.
+- **Disposition:** Current PDF fixes the linear reflection and Riesz
+  denominator. Its remaining displayed conjugation errors are repaired by
+  `hat(u)(bar(z))=conjugate(hat(u)(z))` for real-even u. Both local and
+  limiting terms then contain the same nonzero modulus-square factor and
+  `w_a -> m_zeta` follows conditionally from the source projection limit.
+  This verifies the algebraic mechanism, not the source analytic theorems;
+  the zero-indexed comparison space and lack of effective rate remain.
+- **Artifact:** `research/operators/B3-204-revised-skelly-weight-audit.md`;
+  B3-162 updated to supersede historical source claims.
+- **Next dependency:** PWPB-03.163: an effective, target-zero-free local
+  multiplicity-weight certificate, or a precise separation/conditioning
+  obstruction. Begin from the B3-164 one-band residual method.

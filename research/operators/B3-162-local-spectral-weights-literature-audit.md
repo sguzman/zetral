@@ -1,9 +1,12 @@
 # B3-162 — Local spectral weights and the multiplicity gap
 
-Date: 2026-11-29. Status: bounded literature audit complete. The conditional
-weight mechanism is relevant, but the complex Pontryagin model as displayed
-has an algebraic inconsistency; no independent verification of the full
-paper or new Hilbert–Pólya construction is claimed.
+Date: 2026-11-29. Status: bounded audit plus later-version correction.
+The current alphaXiv PDF corrects the two principal complex-space defects
+recorded below. A residual missing-conjugation in the weight-limit proof is
+algebraically repairable, and the conditional weight convergence then follows
+from the source's stated projection convergence. See B3-204 for the update.
+No independent verification of the full paper or new Hilbert–Pólya
+construction is claimed.
 
 ## Precise question
 
@@ -68,7 +71,7 @@ is a limit as `a -> infinity`, not an exact integer at finite `a`. No
 quantitative convergence rate is supplied, so the method does not presently
 give a finite-parameter certificate for any multiplicity.
 
-## Independent consistency checks and open audit items
+## Independent consistency checks in the initially screened text
 
 The stated complex Pontryagin model uses the conjugate-pair involution on
 `Z`. In a Hermitian form, the natural pairing is
@@ -124,41 +127,43 @@ do not prove RH. No independent audit of the local extension theory, the
 finite-dimensional interval certificate, or the comparison criteria was
 performed here.
 
-## Disposition
+## Updated disposition after the current alphaXiv PDF check
 
-The bounded audit is complete. It independently checked (i) the real-axis
-rank-one weight limit conditional on the source's embeddings and Riesz
-projection convergence, and (ii) the qualitative Hilbert--Schmidt convergence
-argument from uniformly bounded strong projections and a compact
-Hilbert--Schmidt inverse. The complex-pair global space is not accepted as
-written because the displayed conjugation map is antilinear where a linear
-fundamental symmetry is required, and its coordinate projection formula is
-singular at off-line zeros. The natural corrected pairing restores the
-intended self-adjointness and weight calculation, but the author’s canonical
-corrected text was not available to verify. Treat the claimed extension to
-off-line zeros as an unverified source theorem until this is resolved.
+The current accessible PDF now displays the corrected linear reflection
+`(Jx)(zeta)=x(bar(zeta))` and the nonsingular coordinate projection formula
+with denominator `[delta_zeta,delta_bar(zeta)]=m_zeta`. The two major literal
+defects above are therefore historical for the earlier source snapshot and
+are not objections to the text currently available. Section 5.3 still has a
+conjugation typo in the self-adjointness parenthetical, and Theorem 1.7(ii)
+still prints a false equality for the Fourier transform at complex
+arguments. Replacing those with `conjugate(bar(zeta))=zeta` and
+`hat(u)(bar(z))=conjugate(hat(u)(z))` repairs the algebra. B3-204
+independently rederives the off-line weight limit using the matching products
+`hat(u)(t)hat(u)(bar(t))`; no identification of those products with squares
+at nonreal points is needed.
 
-This mechanism does not close PWPB-03.161's finite-parameter rate question.
-It also does not define an exact zero-free global arithmetic operator:
-the comparison space is indexed by the full zero set and multiplicities.
-Next investigate whether the local spectral weights can be given an
-effective, zero-free finite-parameter certificate; preserve the spline-rate
-problem as parked. Do not use zeros as inputs to a claim of an arithmetic
-global operator.
+The weight limit remains conditional on Hypothesis 1.5 and the source's
+embedding, compactness, and Riesz-projection convergence theorems. The global
+comparison space is still indexed by all zeros and multiplicities, and the
+limit is qualitative rather than effective. This does not furnish a
+zero-free global arithmetic operator or exact multiplicity eigenspaces at
+finite scale. The next useful question is whether local arithmetic data can
+yield an effective, zero-free finite-parameter certificate; keep the actual
+dyadic-spline rate question parked unless new structure appears.
 
 ## Evidence classification
 
 - **Source theorem (not Zetral-reproved):** local Pontryagin extensions and,
-  under finitely many off-line zeros, local-to-global spectral convergence;
-  the complex global comparison construction has a displayed formula defect
-  and is not accepted as written.
+  under finitely many off-line zeros, local-to-global spectral convergence.
+  The current accessible PDF has corrected the two principal complex-space
+  formulas flagged in the initial audit.
 - **Conditional source theorem (algebraic mechanism independently checked
   on the real axis):** local weights tend to analytic zero multiplicities.
 - **Conjecture/criterion:** the paper's convergence hypotheses in its Schur
   comparison imply RH; the needed convergence is not established there.
-- **Unresolved audit issue:** conjugate-pair formulas in §§5.1, 5.3 and the
-  proof of Theorem 1.7(ii) as rendered; likely fixable notation errors, not a
-  proved counterexample to the intended theorem.
+- **Residual display issue:** conjugations remain misstated in one §5.3
+  justification and in Theorem 1.7(ii); corrected identities and the
+  algebraically consistent weight-limit argument are in B3-204.
 - **Not established:** exact multiplicity eigenspaces, an unconditional
   global arithmetic operator, a finite-a error bound, RH, novelty, or human
   review.

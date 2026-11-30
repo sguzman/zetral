@@ -4559,6 +4559,32 @@ Artifact: `research/operators/B3-203-support-only-gram-obstruction.md`.
 source-specific structure forces convolution mass into the test window.
 Any lower-bound proof must use more than the support geometry isolated here.
 
+### 2026-11-29 B3-204 revised Skelly source audit
+
+Rechecked the currently accessible alphaXiv PDF, revised 5 Nov 2026. It now
+uses the complex-linear reflection `(Jx)(zeta)=x(bar(zeta))` and the correct
+off-line coordinate projection denominator
+`[delta_zeta,delta_bar(zeta)]=m_zeta`, resolving the two main literal defects
+in the earlier B3-162 screen. The PDF still omits conjugations in one
+self-adjointness parenthetical and in Theorem 1.7(ii). Restoring these gives
+the standard real-even Fourier relation and makes the weight-limit algebra
+consistent: local and limiting spectral expansions both contain
+`hat(u)(t)hat(u)(bar(t))`, which is `|hat(u)(t)|^2`, so the nonzero test factor
+cancels and `w_a -> m_zeta` under the source's spectral-convergence
+hypotheses. Detailed scoped derivation:
+`research/operators/B3-204-revised-skelly-weight-audit.md`.
+
+This updates B3-162's source-version status, not the imported global theorem.
+The comparison space still depends on all zeros/multiplicities and the
+off-line statement still assumes only finitely many off-line zeros; weights
+remain limiting masses, not finite-scale geometric dimensions. No zero-free
+global HP operator follows. The separate correction note cited by the source
+was not found; the current PDF itself contains the corrected formulas.
+
+**Next direction:** Resume PWPB-03.163, seeking a zero-free finite-parameter
+certificate for a local spectral multiplicity weight, with B3-164's
+one-band residual result as the bounded starting point.
+
 ### B3-200 strong exhaustion of selected prolate spaces (2026-11-29)
 
 For fixed base scale `sigma`, index `n0`, and positive threshold

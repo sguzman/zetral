@@ -110,3 +110,19 @@ not downloaded or rebuilt the multi-gigabyte artifacts and does not claim an
 independent reproduction. PWPB-03.4 remains an operator-extraction campaign;
 record this development without treating the RH search as unaffected or
 claiming Zetral verified it.
+
+### Skelly revised local spectral-weight source check (2026-11-29)
+
+The currently accessible alphaXiv PDF of *Localized Weil Operators Across
+the Spectral Edge* identifies itself as revised 5 November 2026. It now
+displays the complex-linear reflection and the conjugate-coordinate Riesz
+projection denominator `m_zeta` that were absent from the earlier text
+screened for B3-162. Residual missing conjugations remain in two displayed
+identities; after restoring them, the local and limiting spectral-weight
+terms share the factor `hat(u)(zeta)hat(u)(bar(zeta))`, yielding the stated
+weight-to-multiplicity limit conditionally on the source's projection
+convergence. Full source theorems were not independently reproved. The
+comparison model still depends on all zeros/multiplicities, assumes finitely
+many off-line zeros, and supplies no effective finite-parameter certificate.
+The separate correction note mentioned by the record was not located.
+Detailed version and algebra audit: `../research/operators/B3-204-revised-skelly-weight-audit.md`.

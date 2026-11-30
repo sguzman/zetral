@@ -2063,3 +2063,12 @@ restricted Gram zero. This rules out deductions from support and normalization
 alone. The construction omits ACG's singular-vector equations and is not an
 ACG counterexample. Details:
 `research/operators/B3-203-support-only-gram-obstruction.md`.
+
+2026-11-29 B3-204 rechecked the current alphaXiv revision of Skelly's local
+Pontryagin spectral-weight paper. The linear conjugation-pair reflection and
+nonreal coordinate Riesz projection are corrected in the current PDF. Two
+missing-conjugation typos remain; restoring them makes the conditional local
+weight-to-multiplicity calculation consistent for off-line zeros. The
+zero-indexed comparison space, finite-off-line hypothesis, and lack of an
+effective error bound remain. Details:
+`research/operators/B3-204-revised-skelly-weight-audit.md`.

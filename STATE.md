@@ -3897,3 +3897,27 @@ equations for `(1-P_(1/t)) U P_t`; identify a source-specific quantitative
 property that prevents the support-only escape, or establish that none of
 the current ACG hypotheses supplies one. Do not infer a lower bound from
 support geometry or the B3-202 upper Bessel estimate.
+
+### 2026-11-29 continuation — B3-204 revised multiplicity-weight source audit
+
+The current alphaXiv PDF of Skelly's *Localized Weil Operators Across the
+Spectral Edge* (revised 5 Nov 2026) now displays the corrected linear
+reflection on the conjugate-pair sampling space and the nonzero Riesz
+projection denominator `m_zeta`. Those two main formula defects recorded in
+B3-162 apply only to an earlier screened text and are superseded. The current
+PDF still omits conjugations in its §5.3 self-adjointness justification and
+Theorem 1.7(ii). Replacing them by the standard real-even Fourier identity
+gives an algebraically consistent conditional weight limit for off-line as
+well as real zeros, from the source's own equation (21) and Riesz-projection
+convergence. See `research/operators/B3-204-revised-skelly-weight-audit.md`.
+
+This updates source-status evidence and repairs a scoped derivation; it does
+not independently verify Skelly's operator theorems. The global comparison
+space remains zero-indexed and assumes finitely many off-line zeros, and the
+weight limit has no finite-parameter error bound. No zero-free global
+arithmetic operator or exact multiplicity eigenspace model results.
+
+**Next:** Resume PWPB-03.163's zero-free effective local-weight certificate
+question, using B3-164's one-band residual/certificate as the concrete seed.
+Seek either a general effectivity theorem or a precise separation barrier;
+do not use target zeros or their spacings as inputs.
