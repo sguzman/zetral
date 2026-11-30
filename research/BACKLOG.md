@@ -28,7 +28,7 @@ for a genuinely broader class.
 - **Dependencies:** Hardy/Smirnov factorization on a half-plane, the Riemann–von Mangoldt formula with unit-interval error, canonical products for xi, and exact step-space Mellin normalization.
 - **Acceptance:** Full source-linked proof audit with every imported theorem named and every limiting step checked, or a concrete gap/counterexample. State exactly the relation to RH, finite positivity, and Hilbert–Pólya constructions.
 - **Verification:** Manual independent derivation; no numerical grid is proof. Treat platform publication as author-posted unless external review is verified.
-- **Progress (2026-11-30):** Independently checked the cellwise reduction and uniform-in-alpha summation in Lemma 2.1. The remaining synthesis argument is unaudited. Full scoped note: research/discovery/2026-baez-duarte-spectral-synthesis-audit.md.
+- **Progress (2026-11-30):** Manual audit of Lemma 2.1, the zero-reflection comparison and vertical-variation Lemmas 3.1–3.2, Proposition 4.2, Lemma 5.1, and the weak-limit synthesis argument found no internal gap conditional on the named standard Hardy-factorization, Smirnov-boundary, xi product, and Riemann–von Mangoldt inputs. Independently derived finite independence of the restricted zero jets from \(e_m(s)=m^{-s-1}(1+O(m^{-1}))\); conditional on \(V=J\), finite off-line zero sets give codimension equal to total multiplicity and an infinite set gives countably infinite Hilbert codimension. No RH conclusion, formal verification, or novelty claim. Full audit: research/discovery/2026-baez-duarte-spectral-synthesis-audit.md.
 
 **HP-03.32 — Bounded-equivalence obstruction.**
 

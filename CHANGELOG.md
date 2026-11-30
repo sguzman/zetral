@@ -1173,10 +1173,12 @@ Record: research/operators/HP03-36-log-frequency-reformulation.md.
 
 Logged a recent author-posted theorem claiming the closed Báez–Duarte
 arithmetic subspace is exactly the common kernel of all zero jets to the
-right of the critical line, without asserting RH. Independently checked the
-cellwise reduction and uniform summation in its fractional-regularity
-Lemma 2.1. The remaining proof and any codimension interpretation remain
-unaudited. Full scoped record:
+right of the critical line, without asserting RH. Manual audit of Lemma 2.1,
+the zero-reflection and vertical-variation estimates, the Hardy-valued
+family, shift continuation, and weak-limit synthesis found no internal gap
+conditional on the named classical inputs. Also derived finite independence
+of the zero-jet functionals on the step space; the codimension consequence
+is conditional on the theorem. No RH or novelty claim. Full scoped record:
 research/discovery/2026-baez-duarte-spectral-synthesis-audit.md.
 
 ## 2026-11-30 — HP-03.25 local-pair graph-core obstruction

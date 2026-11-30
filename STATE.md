@@ -194,8 +194,11 @@ Secondary literature watch: a Valency Hub v1 preprint by Howe, Huffman,
 Kohlmeyer and Kruer claims unconditional spectral synthesis for the
 Báez–Duarte step space, identifying its arithmetic subspace with the joint
 kernel of all off-line zeta zero jets. This does not assert RH or provide an
-operator. The cellwise fractional-regularity Lemma 2.1 has been independently
-checked; the core synthesis proof remains unaudited. Full scoped record:
+operator. Manual audit of Lemma 2.1, the reflected-zero estimates,
+Hardy-family continuation and weak-limit synthesis found no internal gap
+conditional on the named classical inputs. Finite jet independence is also
+derived; the resulting codimension statement remains conditional on \(V=J\)
+and says nothing about existence of off-line zeros. Full scoped record:
 research/discovery/2026-baez-duarte-spectral-synthesis-audit.md.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
