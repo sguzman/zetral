@@ -1,0 +1,127 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\title{Arbitrary-phase spectral limits in localized Weil spaces}
+\author{Zetral Research Project}
+\date{November 29, 2026 --- candidate draft 0.1}
+\begin{document}
+\maketitle
+Assume RH and Suzuki's sampling, extension and inverse-compression
+theorems \cite{Suzuki}. Let $H=\ell^2(\Gamma,m)$ over distinct signed
+zero ordinates, with multiplicity weights, and $C$ the diagonal
+operator with entries $1/\gamma$. Let $j_a$ embed the local form
+space isometrically, $\Pi_a=j_aj_a^*$, and
+$C_a=D_{a,\pi}^{-1}=j_a^*Cj_a$. We import strong convergence
+$\Pi_a\to I$ and Hilbert--Schmidt convergence
+$B_a=\Pi_a C\Pi_a\to C$. Inner products are linear in the first
+argument. The following deductions are conditional candidate results.
+\section{Rank-one inverse}
+Write $S$ for the minimal differentiation operator,
+$u_\pm=A_a^{-1}e^{\pm x}$, $v=A_a^{-1}1$,
+$N=\|u_+\|_q^2=\|u_-\|_q^2$ and
+$b=q(u_+,v)=q(u_-,v)$, real and nonzero.
+The deficiency vectors have adjoint eigenvalues $\pm i$,
+and the phase domain adds the line spanned by
+$w_\theta=u_++e^{i\theta}u_-$ to $\operatorname{Dom}S$.
+The boundary pairing
+$W(f,g)=q(S^*f,g)-q(f,S^*g)$ gives
+$W(v,w_\pi)=2ib$ and $W(w_0,w_\pi)=4iN$.
+Thus the coefficient of $w_0$ in $v$ is $b/(2N)$.
+Writing $C_af=g+kw_\pi$ gives $q(f,v)=2ibk$.
+All solutions of $S^*x=f$ differ from $C_af$ by a multiple
+$\ell v$. The phase condition
+$-k+\ell b/(2N)=e^{i\theta}(k+\ell b/(2N))$
+therefore yields
+\[
+D_{a,\theta}^{-1}=C_a+\eta_a\cot(\theta/2)Q_a^{\rm loc},
+\quad
+\eta_a=N\|v\|_q^2/b^2,
+\]
+for $\theta\ne0$, where $Q_a^{\rm loc}$ projects onto
+$e_a=v/\|v\|_q$. At phase zero the reduced inverse is
+$(I-Q_a^{\rm loc})C_a(I-Q_a^{\rm loc})$ and the kernel
+is the line spanned by $v$.
+Since $(I-iC_a)u_+$ lies in $\ker S^*$, reflection
+(which fixes $v$ and anticommutes with $C_a$) gives
+\[
+\eta_a=\langle(I+C_a^2)^{-1}e_a,e_a\rangle_q^{-1},
+\qquad 0\le\eta_a-1\le(1+\gamma_1^{-2})\|C_ae_a\|_q^2.
+\]
+Indeed $u_+=\lambda(I-iC_a)^{-1}v$; the odd term in
+$q(u_+,v)$ vanishes, so $b=\lambda m$ and
+$N=|\lambda|^2m$ with $m=q((I+C_a^2)^{-1}v,v)$.
+The estimate follows by spectral calculus.
+\section{Escape of the evaluation direction}
+Put $M_a=\|v\|_q$, $h_a=j_ae_a$, $X=e^{2a}$.
+The classical theta kernel $\Phi$ has Fourier transform
+$\xi_0(1/2-iz)$ and vanishes in samples at every ordinate.
+With $y=e^{2|x|}$ its value and derivative are bounded by
+$O(y^{9/4}e^{-\pi y})$ and $O(y^{13/4}e^{-\pi y})$.
+Cut off smoothly between $a-X^{-1}$ and $a-(2X)^{-1}$
+in absolute position. The omitted tail $r$ satisfies
+$\|r\|_1=O(X^{5/4}e^{-\pi X})$ and
+$\|r'\|_1=O(X^{9/4}e^{-\pi X})$ by integration and
+the cutoff product rule. Splitting the sample sum at $X$,
+using $|\widehat r(\gamma)|\le\min(\|r\|_1,\|r'\|_1/|\gamma|)$
+and the multiplicity-weighted zero count $O(T\log T)$,
+bounds the squared local norm of the truncated kernel by
+$O(X^{7/2}\log X\,e^{-2\pi X})$.
+Its Fourier value at zero tends to $\xi_0(1/2)\ne0$.
+The Riesz identity for $v$ gives
+\[
+M_a\gg e^{\pi X}/(X^{7/4}\sqrt{\log X}).
+\]
+On every fixed compact test the inner product with $h_a$
+is its Fourier value at zero divided by $M_a$.
+Density gives $h_a\rightharpoonup0$; compactness gives
+$\|Ch_a\|\to0$, hence $\eta_a\to1$.
+\section{Signed spectral limit}
+Let $Q_a$ project onto $h_a$, $R_a=I-Q_a$,
+$K_a=R_a B_a R_a$, and $d_a=\|B_ah_a\|\to0$.
+For invertible phases put $p_a=\cot(\theta(a)/2)$ and
+$s_a=\eta_a p_a$. The zero-extended inverse $T_a=B_a+s_aQ_a$
+satisfies
+\[
+\|T_a-(K_a+s_aQ_a)\|\le2d_a,\qquad
+\|K_a-C\|_{\rm HS}\to0.
+\]
+Indeed $B_a-K_a=Q_aB_a+R_aB_aQ_a$, each summand
+having Hilbert--Schmidt norm at most $d_a$.
+The comparison is independent of $s_a$.
+Signed min--max bounds each positive and negative inverse
+eigenvalue magnitude by the corresponding ordered list of
+$C$ with the scalar $s_a$ inserted on its sign side,
+with error at most $2d_a+\|K_a-C\|$.
+Reciprocation at nonzero limiting inverse eigenvalues proves:
+\begin{theorem}
+For fixed $\theta\ne\pi$, the limiting signed differentiation
+spectrum on bounded intervals with endpoints outside the limit
+is the multiset $\Gamma\sqcup\{\tan(\theta/2)\}$.
+For $\theta=\pi$ it is $\Gamma$.
+Each distinct ordinate contributes once, independently of its
+xi multiplicity. A collision has limiting multiplicity two.
+\end{theorem}
+At phase zero the exact zero is added to the reduced inverse
+limit. The same ordered comparison applies to moving phases:
+if $p_a\to0$ the extra mode leaves every bounded interval;
+if $|p_a|\to\infty$ its differentiation eigenvalue satisfies
+$t_*p_a\to1$. Fixed nonzero $p$ outside $\sigma(C)$ yields an
+escaping eigenvector: projection of its eigenvalue equation
+onto $h_a^\perp$ and the separated block resolvent show
+convergence in norm to the line spanned by $h_a$.
+For fixed finite $p$, $T_a\to C$ strongly but its norm and
+Hilbert--Schmidt distances tend to $|p|$.
+\section{Scope}
+This draft reconstructs Campaign VII. Kernel and microscopic
+resonance extensions from Campaigns VIII--IX are pending.
+No fixed-phase splitting rate, RH proof, independent review,
+or originality claim is made. Rank-one extension and min--max
+mechanisms are classical; the local compression is imported.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, Spectral convergence associated with
+Weil's quadratic form, arXiv:2610.32704v1.
+\bibitem{theta} J. C. Lagarias and D. Montague, The integral of
+the Riemann xi-function, arXiv:1106.4348v3.
+\end{thebibliography}
+\end{document}
