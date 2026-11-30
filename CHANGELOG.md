@@ -812,3 +812,41 @@ self-adjoint, but cannot factor through `L` because the constant gauge mode
 has positive norm while `L` annihilates it. Quotienting constants does not
 help: `A1=i phi'` is not constant. This rejects one natural nonlocal
 construction, not all nonlocal metrics.
+
+## HP-03.8 — Translation-invariant nonlocal metric obstruction (2026-11-29)
+
+In the theta gauge, a translation-invariant positive Fourier metric on
+`Lu` gives a convolution symmetrizer `Q=D K D`. Pair symmetry forces
+`phi'Q+Qphi'=0`; its kernel is `(phi'(x)+phi'(y))kappa(x-y)`. Eventual
+positivity of `phi'` on the right tail forces every distributional
+convolution kernel to vanish, contradicting strict positivity of the
+multiplier. This excludes bounded and unbounded smooth positive
+Fourier-multiplier metrics on the common compact-test core. Variable-
+coefficient metrics and the zero-generated domain remain open. No numerical,
+Lean, human-review, RH or novelty claim. Full note:
+`research/operators/HP03-8-translation-invariant-metric-obstruction.md`.
+
+## HP-03.9 — Positive symmetrizer-kernel classification (2026-11-29)
+
+The distributional symmetry equation classifies positive formal kernels on
+the common test core as `w(x)w(y)kappa(x-y)`. Bochner–Schwartz represents
+`kappa` by a positive spectral measure. If the form factors through the
+derivative on a domain containing constants, the measure must be supported
+on real zeros of `Xi`; absolutely continuous measures then give only the
+zero form. Finite atomic examples on real zeros are positive, symmetric and
+factor through the derivative, but are explicitly zero-dependent and have
+no established density, closability, completeness or multiplicity match.
+The condition need not apply to Hedenmalm's smaller span, whose completion
+may exclude constants. No RH or novelty claim. Full note:
+`research/operators/HP03-9-positive-symmetrizer-kernel-classification.md`.
+
+## HP-03.10 — Zero-supported form on source eigenfunctions (2026-11-29)
+
+The finite atomic symmetrizers sample Hedenmalm's gauge eigenfunctions
+diagonally, with squared seminorm `c_(-alpha)|Xi'(alpha)|^2`; they therefore
+annihilate an eigenfunction at any multiple zero. This zero-dependent
+calculation overlaps the existing Clark/zero-divisor model and proves no
+operator domain or spectral correspondence. An independent re-derivation of
+the local-weight obstruction is also recorded as an audit, not a new theorem.
+Details: `research/operators/HP03-10-zero-sampling-form-on-eigenfunctions.md`
+and `research/operators/HP03-8-local-weight-audit.md`.

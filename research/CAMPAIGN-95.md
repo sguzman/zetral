@@ -202,6 +202,76 @@ the required factorization/domain invariance. It is another restricted
 negative result, not a no-go for every nonlocal metric or for the source's
 zero-defined space.
 
+## HP-03.8 — Translation-invariant nonlocal metric obstruction
+
+In the theta gauge `g=e^phi u`, write `A=e^phi D e^(-phi)=D+i phi'` and let
+the proposed `H2` metric on `Lu` data be a strictly positive Fourier
+multiplier `K=m(D)`. The pair identity on `C_c^infinity` is equivalent, as a
+distributional operator identity, to
+
+    A* Q = Q A,       Q=D K D.
+
+Since `Q` commutes with `D`, this requires the anticommutator
+`phi' Q+Q phi'` to vanish. Its convolution kernel is
+`(phi'(x)+phi'(y)) kappa(x-y)`. The theta asymptotic makes `phi'` positive
+on a right half-line. For every compact set of differences `x-y`, both
+arguments can be moved into that half-line, where the multiplier of
+`kappa` is nonzero; distributional division then forces `kappa=0`. This
+contradicts strict positivity of `m` away from frequency zero. Thus the
+common-core identity excludes this full translation-invariant multiplier
+class, including bounded nonlocal Fourier metrics.
+
+This is a scoped analytic no-go, not a universal nonlocal-metric theorem.
+It does not apply to variable-coefficient kernels or to a smaller domain
+that omits `C_c^infinity`; in particular, density and closability of the
+source's zero-generated span remain open. Full derivation and falsification
+checks: `research/operators/HP03-8-translation-invariant-metric-obstruction.md`.
+
+## HP-03.9 — Classification of positive formal symmetrizer kernels
+
+For a positive distribution-kernel form on the common compact-test core,
+formal symmetry of `A=D+i phi'` gives
+
+    (partial_x+partial_y+phi'(x)+phi'(y)) K(x,y)=0.
+
+Conjugating by `exp(phi(x)+phi(y))` shows every solution has the form
+`K(x,y)=w(x)w(y)kappa(x-y)`, where `w=exp(-phi)`. Positivity and the
+Bochner–Schwartz theorem represent `kappa` by a positive tempered measure
+`nu`. If the form factors through `D` on a domain containing constants,
+then `K1=0`, so `Xi(xi) d nu(xi)=0`: any nontrivial positive measure is
+supported on real Xi zeros. Absolutely continuous measures give only the
+zero form. Finite atomic measures on real zeros give positive, symmetric,
+finite-rank examples and admit a positive finite-rank factorization through
+`D`; these examples explicitly depend on the zero set and have no established
+density, closability, completeness or multiplicity correspondence.
+
+The constant-mode hypothesis is material. The source's literal
+zero-generated span excludes the formal constant gauge mode, and no result
+here proves that its completion contains it. Full derivation and the
+finite-rank falsification example:
+`research/operators/HP03-9-positive-symmetrizer-kernel-classification.md`.
+
+## HP-03.10 — Action of zero-supported forms on source eigenfunctions
+
+For real zeros `alpha`, the gauge eigenfunction is
+`g_alpha=exp(phi)u_alpha`. Its source equation is
+`(A+alpha)g_alpha=-i`, while `v_gamma=w exp(i gamma x)` satisfies
+`A* v_gamma=gamma v_gamma`. Therefore the sampling functional
+`F_gamma(g)=<g,v_gamma>` obeys
+`(gamma+alpha)F_gamma(g_alpha)=-i Xi(gamma)=0` at real zero `gamma`; only
+the sample `gamma=-alpha` can survive. The surviving integral is
+`F_(-alpha)(g_alpha)=i Xi'(alpha)`. Consequently an atomic zero-supported
+symmetrizer makes distinct real-zero eigenfunctions orthogonal but has
+squared seminorm `c_(-alpha)|Xi'(alpha)|^2`. It annihilates any source
+eigenfunction at a multiple zero. Thus a positive-definite version on the
+source span would require simplicity as well as positive atom weights.
+
+This is an explicit zero-dependent sampling form, not a zero-independent
+operator. It overlaps the known RH-conditional Clark/zero-divisor model in
+B3-09 and B5-07; it supplies no density, closability, completeness or
+multiplicity result. Source and prior-art audit:
+`research/operators/HP03-10-zero-sampling-form-on-eigenfunctions.md`.
+
 ## Falsification and next designs
 
 1. Independently re-derive the boundary-value/zero correspondence, including
@@ -229,6 +299,21 @@ zero-defined space.
 7. Search prior literature on weighted dilation operators, Sturm–Liouville
    pencils, generalized self-adjoint operator pairs and the exact theta
    kernel before any novelty statement.
+8. **Completed as HP-03.8 for Fourier-multiplier metrics:** symmetry on the
+   compact-test core forces a translation-invariant convolution kernel to
+   vanish. HP-03.9 classifies the remaining distribution-kernel symmetrizers
+   under the stated assumptions; next test factorization and zero-independent
+   density on the source domain.
+9. **HP-03.9:** the distribution-kernel equation classifies positive formal
+   symmetrizers as theta-weighted positive convolution kernels. Determine
+   whether a theta/prime-side definition of their spectral measure can be
+   zero-independent, and analyze closability and completeness on the actual
+   zero-generated domain; do not infer RH from the zero-supported examples.
+10. **HP-03.10:** the atomic class samples `g_alpha` diagonally with value
+    `i Xi'(alpha)` and is degenerate at multiple zeros. Continue by testing
+    whether a measure derived from prime-side data, without enumerating
+    zeros, can satisfy the kernel equation and yield a closed nondegenerate
+    form on a zero-independent domain.
 
 ## Expected information gain
 

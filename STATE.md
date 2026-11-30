@@ -1,6 +1,6 @@
 # Research state
 
-## Current investigation checkpoint — XCV / HP-03 (2026-11-27)
+## Current investigation checkpoint — XCV / HP-03 (updated 2026-11-29)
 
 Campaign XCIV/HP-02 is closed within its audit scope: the fixed-low Schur
 criterion and estimates are recorded, and the available fixed-pair/coarse
@@ -33,7 +33,28 @@ the gauge similarity that makes the transformed differential expression
 self-adjoint: it cannot factor through `L` because it assigns positive norm to
 the constant gauge mode annihilated by `L`; quotienting that mode fails because
 the transformed operator does not preserve constants. Other nonlocal metrics
-remain open.
+remain open. HP-03.8 rules out every strictly positive translation-invariant
+Fourier-multiplier metric on derivative data when pair symmetry is required
+on the common compact-test core: the symmetrizer equation forces its
+convolution kernel to vanish on the theta tail. Variable-coefficient metrics
+and the smaller zero-generated domain remain untested. Independent note:
+`research/operators/HP03-8-translation-invariant-metric-obstruction.md`.
+HP-03.9 classifies positive distribution-kernel symmetrizers as
+`w(x)w(y)kappa(x-y)`. If the form factors through `D` on a domain containing
+the constant gauge mode, its positive Fourier measure must be supported on
+real zeros of `Xi`; finite atomic examples are zero-dependent and do not
+provide completeness. Full note:
+`research/operators/HP03-9-positive-symmetrizer-kernel-classification.md`.
+HP-03.10 evaluates these atomic forms on Hedenmalm's source eigenfunctions:
+real-zero samples are diagonal with value `i Xi'(alpha)`, so the form is
+degenerate at any multiple zero. This is an explicit zero-dependent sampling
+calculation, not a domain or operator theorem, and it overlaps the existing
+Clark/zero-divisor model. An independent re-derivation of the local-weight
+obstruction is in `research/operators/HP03-8-local-weight-audit.md`; it
+confirms the common-core result but is not an external or human review.
+Next: determine whether a theta/prime-side construction can specify the
+classified measure without zero data, and separately test density and
+closability on the zero-generated domain, which may exclude constants.
 Full records: `research/CAMPAIGN-94-CLOSURE.md` and
 `research/CAMPAIGN-95.md`.
 
