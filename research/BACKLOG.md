@@ -19,7 +19,37 @@ its exact conditional self-adjoint closure under RH and simplicity. The
 remaining goal is a zero-independent pair metric or a rigorous obstruction
 for a genuinely broader class.
 
-**HP-03.32 — Zero-independent non-core metric problem.**
+**HP-03.32 — Bounded-equivalence obstruction.**
+
+- **Question / hypothesis:** Can any positive metric bounded above and below
+  by fixed multiples of the `H_comp` norm symmetrize the source-root pair
+  action under RH and simplicity?
+- **Prerequisites / evidence:** HP-03.26--28 Fourier representation and
+  opposite-zero Gram asymptotics; Riemann--von Mangoldt unboundedness of real
+  ordinates under RH.
+- **Expected information gain:** A negative result rules out all bounded
+  coercive changes of metric on the known zero-independent completion, and
+  forces any remaining realization to use an unbounded or weaker topology.
+- **Design / falsification:** Estimate the diagonal Gram norms for
+  `u_{alpha}` and `u_{-alpha}` with Schwartz tail bounds, compare to the
+  opposite-pair Gram, then use two-sided norm equivalence and orthogonality.
+  Check the removable singularities at both roots and challenge the
+  asymptotics by explicit tail splits.
+- **Dependencies:** HP-03.26--28; source pair action on the root span.
+- **Acceptance:** A proof or counterexample for every positive form in the
+  stated two-sided comparison class, with exact assumptions and no use of
+  finite numerical data.
+- **Verification:** Independent derivation of diagonal and off-diagonal
+  asymptotics; verify the metric contradiction; review Burnol and Hedenmalm
+  to distinguish prior results from this consequence.
+- **Progress (2026-11-30):** Under RH and simple zeros, both diagonal norms
+  are `M/(2 pi alpha^2)+o(alpha^-2)` and the opposite-pair Gram is
+  `-M/(2 pi alpha^2)+o(alpha^-2)`. Hence normalized opposite vectors nearly
+  cancel. A positive symmetrizer would make them orthogonal, contradicting
+  any two-sided norm comparison with `H_comp`. Full derivation:
+  `research/operators/HP03-32-equivalent-metric-riesz-obstruction.md`.
+
+**HP-03.33 — Zero-independent non-core metric problem.**
 
 - **Question / hypothesis:** Can theta/prime-side data define a faithful
   positive metric on the dense root-chain span that satisfies the pair
@@ -56,6 +86,7 @@ for a genuinely broader class.
   acceptance.
 - **Progress (2026-11-30, HP-03.30):** Positivity, density and closability do not imply extension to a compact-test distribution kernel. A general weighted construction gives a faithful closable form after a bounded injective map of a complete minimal family; it is eigenfamily-dependent and does not force the HP-03.9 PDE. Full proof: `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
 - **Progress (2026-11-30, HP-03.31):** Under RH and simple zeros, the all-real-zero sampling form from HP-03.11 is positive definite on the source-root span; its completion is `ell^2(Gamma)`, and the pair action closes to multiplication by the ordinates with exact spectrum and no extra spectrum. It is still divisor-dependent and assumes both target properties. Full derivation: `research/operators/HP03-31-zero-dependent-self-adjoint-closure.md`.
+- **Progress (2026-11-30, HP-03.32):** Every bounded coercively equivalent positive metric on `H_comp` is excluded conditionally by opposite-zero near-cancellation. Consequently HP-03.33 must investigate metrics unbounded relative to `H_comp` or defined on a weaker non-core completion; derive the required weight growth and test closability before seeking a full construction.
 
 See `research/CAMPAIGN-95.md` and
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.

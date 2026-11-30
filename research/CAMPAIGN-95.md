@@ -837,7 +837,26 @@ Off-line roots are annihilated and multiple chains are degenerate as shown in
 HP-03.11/14, so RH and simplicity are assumptions, not conclusions. Full
 audit: `research/operators/HP03-31-zero-dependent-self-adjoint-closure.md`.
 
-The next investigation is HP-03.32 in `research/BACKLOG.md`: seek a
-theta/prime-defined positive form on a non-core domain that avoids the
-divisor while preserving faithfulness, closability and exact spectral
-correspondence; otherwise prove an obstruction for a wider class.
+The next investigation is HP-03.32 in `research/BACKLOG.md`: test the full
+bounded-equivalence class of metrics on `H_comp` using opposite-zero
+near-cancellation.
+
+## HP-03.32 — Equivalent-metric obstruction by opposite-zero collapse
+
+Under RH and simple zeros, the Fourier Gram formula gives
+`||u_alpha||^2 = M/(2 pi alpha^2)+o(alpha^-2)` and
+`<u_alpha,u_-alpha> = -M/(2 pi alpha^2)+o(alpha^-2)` along positive zeros.
+The two normalized vectors therefore sum to zero in `H_comp` in the limit.
+Any positive metric making distinct real eigenvectors orthogonal and
+equivalent to the `H_comp` norm would assign their sum a norm bounded below
+and tending to zero simultaneously. Thus no bounded coercive symmetrizer
+exists on this completion under those assumptions. This improves HP-03.28's
+failure of one canonical metric to a no-go for the full equivalent-norm
+class. It leaves unbounded and weaker non-core metrics open. The note
+`research/operators/HP03-32-equivalent-metric-riesz-obstruction.md` gives the
+tail estimates, exact comparison argument, assumptions and prior-art limits.
+
+HP-03.33 asks whether the necessary growth of any surviving metric along the
+opposite-zero pairs is compatible with closability on a theta/prime-side
+domain. Neither investigation is an RH proof or an RH-independent
+Hilbert--Pólya construction.

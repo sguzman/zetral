@@ -157,8 +157,14 @@ and no extra spectrum. Both constructions use the zero divisor (and HP-03.31
 assumes RH and simplicity); neither is an RH proof or zero-independent
 Hilbert–Pólya operator. Next seek a theta/prime-defined faithful metric on a
 non-core domain, or prove a no-go beyond the classified formal-kernel class.
-Full records are in `research/CAMPAIGN-95.md` and the `HP03-18` through
-`HP03-31` operator notes.
+HP-03.32 uses opposite-zero Gram asymptotics to rule out every positive
+symmetrizing form whose norm is bounded above and below by fixed multiples
+of the zero-independent `H_comp` norm: normalized vectors for opposite large
+ordinates nearly cancel, contradicting orthogonality in an equivalent metric.
+This is conditional on RH and simple zeros; unbounded or weaker non-core
+metrics remain open. Next derive necessary weight growth for those remaining
+metrics and test it against closability. Full records are in
+`research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-32` operator notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis

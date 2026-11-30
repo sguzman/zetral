@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-11-30 — HP-03.32 bounded-equivalence obstruction
+
+Under RH and simple zeros, normalized source vectors for opposite large
+ordinates nearly cancel in `H_comp`. Since any positive symmetrizer must
+make them orthogonal, no symmetrizing norm can be bounded above and below by
+fixed multiples of the `H_comp` norm. Unbounded and weaker non-core metrics
+remain open. Full derivation:
+`research/operators/HP03-32-equivalent-metric-riesz-obstruction.md`.
+
 ## 2026-11-30 — HP-03.31 conditional self-adjoint closure
 
 Under RH and simple zeros, HP-03.11's divisor sampling form is positive
