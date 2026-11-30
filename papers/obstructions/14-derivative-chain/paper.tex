@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Arithmetic constraints on derivative chains and spectral edge quotients}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 We use the closed localized Weil form of Suzuki \cite{Suzuki}
@@ -147,10 +147,110 @@ by bounded perturbation and minmax. At some positive $c$
 they coincide, giving ground multiplicity at least two.
 This model retains the abstract symmetries but is not
 the arithmetic Weil form.
+\section{Spectral edge quotient}
+Put $T=A_a-\lambda_1(a)I$, $E=\ker T$, and let $V$
+be the closed form domain. The quotient $\mathcal H=V/E$
+is complete in the shifted form norm by the positive
+spectral gap on $E^\perp$. Compact smooth tests inject
+into this quotient by strict bottom monotonicity and
+are dense. Translation invariance makes $S[f]=[if']$
+on these tests symmetric.
+The functional associated with an adjoint eigenvector
+at $z$ annihilates $(iD-\bar z)C_c^\infty$ (here $D$
+denotes physical differentiation). This range is precisely
+the kernel of Fourier evaluation at $\bar z$ on tests,
+by solving the first-order equation with zero left
+boundary value and using the evaluation condition for
+the right boundary. Thus the functional is a multiple
+of evaluation. Evaluation descends exactly when it
+annihilates $E$, by core density and the gap.
+Since the generator $H$ has only real zeros, the
+deficiency spaces vanish. The closure $\mathcal D$ is
+self-adjoint and its eigenspaces are one-dimensional
+at the real zeros of $H$.
+
+For compactness, on tests split $(iD-i)f=g+e$ with
+$g\perp E$ and $e\in E$. The graph norm controls
+$\|g\|_2$ by the gap. The left-zero Volterra inverse
+maps $L^2$ boundedly into interval $H^1$, whose zero
+extensions embed compactly in the logarithmically
+weighted Fourier space: integration by parts bounds
+the Fourier tail pointwise by $O(1/|t|)$ uniformly on
+bounded $H^1$ sets, and interval compactness controls
+bounded frequencies. The inverse applied to $e$ lies
+in a fixed finite-dimensional image in the quotient.
+Since the total class and the $g$ contribution are
+bounded, the latter finite-dimensional contribution
+is bounded as well. Graph-core approximation extends
+compactness to the closed graph domain. Hence the
+resolvent is compact.
+A repeated real zero $t$ would allow both value and
+derivative evaluations to descend. Their representers
+$v_0,v_1$ satisfy $\mathcal Dv_0=tv_0$ and
+$(\mathcal D-t)v_1=v_0$, by the differentiated test
+identity and self-adjointness. This contradicts
+orthogonality to the kernel of $\mathcal D-t$.
+Thus the zeros of $H$ are simple and exhaust the
+quotient spectrum. This is not a simplicity result
+for the bottom of $A_a$ or for zeta zeros.
+
+\section{Weighted sampling and cardinal interpolation}
+Choose $m$ distinct nonreal nodes $w_j$ and write
+$Q(z)=\prod_j(z-w_j)$. For $f\in V$ interpolate
+$\widehat f(w_j)/H(w_j)$ by a polynomial $P_f$ of
+degree less than $m$. The gauge
+$G_{[f]}=\widehat f-HP_f$ is independent of the
+representative. It is bounded as a map to the
+form domain in physical space: take the orthogonal
+representative using the gap, then subtract the
+bounded finite-dimensional interpolation correction.
+Evaluations are therefore bounded locally uniformly
+in $z$ and their representers are norm-continuous.
+At a spectral node $t$, put $e_t(x)=e^{-itx}$ and
+$v_t=[T^+e_t]$, where $T^+$ is the inverse on
+$E^\perp$ and zero on $E$. Since $e_t\perp E$,
+$v_t$ represents evaluation and
+$\kappa_t=\|v_t\|_T^2=\langle T^+e_t,e_t\rangle>0$.
+The normalized eigenvectors give the exact identity
+\[
+q_T([f],[g])=\sum_t
+\frac{\widehat f(t)\overline{\widehat g(t)}}{\kappa_t}.
+\]
+Every sequence of finite weighted square norm occurs.
+
+For tests, polynomial interpolation gives
+$G_{S[f]}(z)=zG_{[f]}(z)+c_f H(z)Q(z)$,
+where $c_f$ is the coefficient of degree $m-1$ in
+$P_f$. Graph approximation extends this identity:
+evaluate at one fixed point where $HQ$ is nonzero
+to see convergence of the scalar coefficients.
+Applying it to $v_t$ and using its value $\kappa_t$
+at $t$ gives
+\[
+L_t(z)=\frac{H(z)Q(z)}{(z-t)H'(t)Q(t)},\qquad
+G_{v_t}(z)=\kappa_t L_t(z).
+\]
+The removable value is one for $L_t(t)$.
+Eigenbasis expansion yields
+$G_{[f]}(z)=\sum_t\widehat f(t)L_t(z)$ and
+\[
+K(w,z)=\sum_t\kappa_t\overline{L_t(w)}L_t(z).
+\]
+Both converge locally uniformly and absolutely by
+Cauchy--Schwarz and bounded evaluation norms.
+For the kernel tails, finite eigenbasis projections
+converge uniformly on the compact family of evaluation
+representers by a finite-net argument.
+The gauge changes off-node evaluations, not nodes
+or weights. No identification with zeta ordinates
+is made.
+
 \section{Scope}
-The quotient construction and its sampling and limiting
-results from Campaign XIII are reserved for the next
-revision. No general simplicity, independent proof
+Positive-metric edge limits and large-window concentration
+are reserved for the next revision. The quotient proof is
+reconstructed from the compact QER01 recovery note; its
+full original derivation and prior-art comparison remain
+review obligations. No general simplicity, independent proof
 verification, or novelty claim is made.
 \begin{thebibliography}{9}
 \bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
