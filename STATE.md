@@ -971,10 +971,13 @@ built FLINT 3.2.1, then failed compilation because the C smoke omitted direct
 confirmed this declaration issue. Those headers are now included. Exact
 v3.2.1 source inspection shows index 1 uses its fixed Gram-law branch, so
 its output alone is not being treated as an independently audited root
-certificate. Next: rerun hosted compilation, add local endpoint-sign and
-derivative checks that certify a simple root without global zero indexing,
-and document the finite-index method dependency. No root certificate or
-integral evaluation has yet been accepted. Record:
+certificate. The C smoke now checks opposite certified Hardy-Z endpoint signs
+around a widened root ball and a derivative interval excluding zero; success
+would certify one unique simple positive critical-line zero locally, without
+global indexing. Hosted compilation of this strengthened check is pending,
+so no root certificate or integral evaluation is yet accepted. A GitHub
+Actions Nix-store cache and successful-readback artifact were added; their
+first run is pending. Record:
 `research/operators/HP03-58-flint-toolchain.md`.
 
 ## EXT-LRH-01.1 checkpoint — main-inequality cancellation

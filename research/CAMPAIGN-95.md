@@ -1412,7 +1412,12 @@ Nix evaluation passed. First hosted run 46516588103 built FLINT but failed C
 compilation because direct Arb/Acb/Fmpz headers were missing; its failure
 artifact was retrieved and inspected, and those includes are now present.
 Exact v3.2.1 source inspection shows index 1 follows the fixed Gram-law
-branch; that routine output alone is not yet accepted as an independently
-audited root certificate. Next rerun compilation and add local endpoint-sign
-and derivative checks to certify a simple root without relying on global
-indexing. Details: `research/operators/HP03-58-flint-toolchain.md`.
+branch; that routine output alone is not accepted as an independently audited
+root certificate. The C smoke now expands the ordinate ball by `2^-24`,
+evaluates `Z` at outward-rounded endpoints, requires opposite definite signs,
+and evaluates the derivative Taylor coefficient over the full interval,
+requiring it to exclude zero. If hosted execution passes, these local checks
+certify a unique simple positive critical-line zero without relying on global
+indexing; the exact numeric readback is retained as a success artifact. The
+strengthened compile/run is pending. The workflow also now caches the pinned
+Nix store. Details: `research/operators/HP03-58-flint-toolchain.md`.

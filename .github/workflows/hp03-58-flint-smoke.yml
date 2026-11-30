@@ -41,9 +41,18 @@ jobs:
               experiments/hp03-58-flint-smoke.c -o /tmp/hp03-58-flint-smoke \
               $(pkg-config --cflags --libs flint)
             /tmp/hp03-58-flint-smoke
-            printf "{\"status\":\"passed\",\"flintVersion\":\"%s\",\"rootIndex\":1,\"precisionBits\":128,\"checks\":[\"finite-ordinate\",\"ordinate-in-(14,15)\",\"hardy-and-complex-zero-overlap\",\"real-part-1/2\"]}\n" "$flint_version" \
+            printf "{\"status\":\"passed\",\"flintVersion\":\"%s\",\"seedIndex\":1,\"localRootCertified\":true,\"precisionBits\":128,\"checks\":[\"finite-ordinate\",\"ordinate-in-(14,15)\",\"local-endpoint-sign-change\",\"local-Z-prime-excludes-zero\",\"hardy-and-complex-zero-overlap\",\"real-part-1/2\"]}\n" "$flint_version" \
               > experiments/results/hp03-58-flint-smoke.json
           ' 2>&1 | tee experiments/results/hp03-58-flint-smoke.log
+      - name: Preserve successful root-enclosure readback
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hp03-58-flint-smoke-readback
+          path: |
+            experiments/results/hp03-58-flint-smoke.log
+            experiments/results/hp03-58-flint-smoke.json
+          if-no-files-found: error
       - name: Preserve failure details
         if: failure()
         uses: actions/upload-artifact@v4

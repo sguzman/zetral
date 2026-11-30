@@ -1440,7 +1440,10 @@ Hosted compilation and root-enclosure checks are pending. Full record:
 The first hosted attempt built FLINT but caught missing direct C headers; the
 failure artifact was retrieved, and the headers were added. Exact pinned
 source review identified that index 1 follows FLINT's fixed Gram-law path,
-not its general Turing path, so a local sign/derivative certificate is still
-required before accepting the root. A runner-side Nix store cache was added
-for later replays. Current follow-up commit and CI status are recorded in
-`STATE.md` and the operator note.
+not its general Turing path, so the API output alone is not accepted as a
+root certificate. The C smoke now adds local sign-change and derivative
+exclusion checks to certify a unique simple critical-line root without global
+indexing. A successful run would produce a root certificate, but hosted
+compilation remains pending. The workflow now caches the pinned Nix store and
+retains successful numeric readback. Current CI status is in `STATE.md` and
+the operator note.

@@ -1,8 +1,8 @@
 # HP-03.58.2 — Pinned interval toolchain and hosted smoke
 
 Date: 2026-11-30. Status: package/API availability and flake evaluation
-verified; first hosted compile failed on missing direct includes; fixed source
-is queued for rerun.
+verified; first hosted compile failed on missing direct includes; fixed and
+strengthened source is queued for hosted verification.
 
 ## Toolchain selection
 
@@ -36,7 +36,8 @@ balls at 128-bit precision, then checks:
 4. the real component of the complex zero overlaps the exact value `1/2`.
 
 The workflow records the FLINT version and pass summary as compact JSON in
-the repository, while preserving compiler/runtime logs as a failure artifact.
+the repository, preserves compiler/runtime logs as a failure artifact, and
+retains the numeric successful readback as a run artifact.
 Nix uses the public `cache.nixos.org` substituter when available. It does not
 push newly built outputs to a private cache. The first hosted run
 (46516588103, commit `25fce20`) successfully installed Nix and built FLINT,
@@ -63,12 +64,18 @@ the fixed Gram-law path, using Gram points `g_{-1}` and `g_0`; it does not
 execute the general Turing path. The general path searches for sufficiently
 long good Gram blocks and counts certified sign changes to locate the
 indexed root. Treat the index output as a seed until global indexing
-assumptions are independently justified. For the integral test, global
-indexing is unnecessary: a local interval with opposite certified endpoint
-signs and a derivative enclosure excluding zero proves existence, uniqueness,
-and simplicity of a positive critical-line zero. The interval quadrature,
-removable-root factorization, tail aggregation and independent replay remain
-outstanding.
+assumptions are independently justified. The C smoke now expands the returned
+ordinate ball by `2^-24`, extracts outward-rounded interval endpoints, and
+evaluates `Z` at both exact endpoints. It requires definite opposite signs.
+It also calls the Hardy-Z Taylor-jet API on the full real interval and
+requires the first derivative coefficient to be finite and exclude zero.
+Together with continuity this certifies exactly one simple Hardy-Z zero in
+that interval; because `Z(t)=e^{i theta(t)} zeta(1/2+it)` on real `t`, it is a
+simple critical-line zeta zero. This local proof does not require the global
+index. The source, shell, and check code are committed, but this strengthened
+test is not accepted until hosted compilation and execution pass. The
+interval quadrature, removable-root factorization, tail aggregation and
+independent replay remain outstanding.
 
 ## Sources and verification record
 
@@ -87,7 +94,7 @@ outstanding.
 
 Verified: locked package version/source and exact API declarations; Nix shell
 derivation evaluation; hosted FLINT 3.2.1 package build; first-run failure
-artifact retrieval and diagnosis; `git diff --check` passed before the
-follow-up commit. The exact index-1 method dependency is documented above.
-Not yet verified: C compilation after the header fix, actual ball output,
-local endpoint-sign and derivative certificate, or any integral evaluation.
+artifact retrieval and diagnosis; exact index-1 method dependency; and
+`git diff --check` on the strengthened source. Not yet verified: hosted C
+compilation and execution after the header fix, cache restoration, actual
+endpoint/derivative ball output, or any integral evaluation.
