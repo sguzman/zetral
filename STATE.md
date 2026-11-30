@@ -150,9 +150,12 @@ that positivity and closability alone force a compact-test distribution
 kernel: any complete minimal eigenfamily admits a closable positive
 orthogonalizing form. Its application to the theta-root family is conditional
 on minimality surviving the decaying gamma multiplier; that is unproved and
-the form would be zero-dependent. No Hilbert–Pólya realization or general
-theta-specific no-go follows. Next test the exact adjoint-range criterion
-for minimality in `H_comp` and then distribution-kernel representability.
+the form would be zero-dependent. A bounded-injective dense-range
+counterexample shows minimality cannot be transferred abstractly, so the
+adjoint-range condition must be checked for the actual multiplier. No
+Hilbert–Pólya realization or general theta-specific no-go follows. Next test
+the exact adjoint-range criterion for minimality in `H_comp`, then test
+distribution-kernel representability.
 Full records are in `research/CAMPAIGN-95.md` and the `HP03-18` through
 `HP03-30` operator notes.
 

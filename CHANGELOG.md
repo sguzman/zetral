@@ -7,9 +7,10 @@ weighted `ell^2` is closable and induces a positive form making that family
 orthogonal. Thus positivity, density and closability alone do not force a
 compact-test distribution kernel or its formal symmetry PDE. Application to
 the theta root vectors remains conditional on minimality surviving the
-decaying gamma multiplier; the form is zero-dependent and is not a
-Hilbert–Pólya construction. Next test the adjoint-range criterion for that
-minimality transfer. Full derivation:
+decaying gamma multiplier. A bounded injective dense-range example shows
+minimality is not automatically preserved. The form is zero-dependent and
+is not a Hilbert–Pólya construction. Next test the adjoint-range criterion
+for minimality transfer. Full derivation:
 `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
 
 ## 2026-11-30 — HP-03.28 opposite-zero Gram obstruction

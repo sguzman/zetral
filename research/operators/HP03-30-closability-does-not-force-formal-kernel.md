@@ -82,6 +82,17 @@ by `conj(c)`; the decay of `c` makes this a genuine range question. The
 criterion is exact but has not been verified for Burnol's particular dual
 system.
 
+The need for this specific range test is not technical bookkeeping. On
+`H=L^2(0,1)`, let `T` be multiplication by `x` and let `(e_n)` be any
+orthonormal basis with `e_0(x)=1`. Then `T` is bounded and injective and has
+dense range, so `(T e_n)` is complete. It is not minimal: a biorthogonal
+vector to `T e_0` would require `T* g=e_0`, that is `x g(x)=1` almost
+everywhere, whose only solution `g=1/x` is not in `L^2(0,1)`. Thus even a
+bounded injective map with dense range can preserve completeness while
+destroying minimality. This abstract example does not decide the
+gamma-multiplier range question; it rules out transferring Burnol's
+minimality without checking `Ran(T*)`.
+
 Even if minimality is proved, the resulting form need not be a distribution
 kernel, need not agree with a theta/prime-defined form on compact tests, and
 does not identify the source pair's maximal operator domains. Those are
@@ -92,9 +103,10 @@ separate requirements for a spectral correspondence.
 - The key closability check is explicit: `dom(T_0*)` contains all finite
   sequences because each finite linear combination of biorthogonal vectors
   lies in `H`.
-- The example is not a counterexample to HP-03.29: its form is assembled
-  from zero-indexed vectors and has no claimed translation-invariant kernel.
-- The example rules out only an automatic functional-analytic extension
+- Neither abstract example is a counterexample to HP-03.29: the
+  orthogonalizing form is assembled from vectors indexed by eigenvalues and
+  neither example supplies a theta-kernel representation.
+- These examples rule out only an automatic functional-analytic extension
   theorem based on positivity, density and closability without further
   topology or kernel hypotheses.
 - Next test whether the multiplier adjoint range contains Burnol's

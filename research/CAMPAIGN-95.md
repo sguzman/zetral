@@ -799,3 +799,8 @@ to the range of the adjoint multiplier `T*`; this is equivalent to
 minimality of the image family. Then test whether the induced form has a
 distribution-kernel realization. Full argument and limits:
 `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
+
+A second abstract diagnostic shows why the range test cannot be skipped:
+multiplication by `x` on `L^2(0,1)` is bounded, injective and has dense range,
+yet it maps an orthonormal basis containing the constant function to a
+complete nonminimal family. This does not decide the gamma multiplier case.
