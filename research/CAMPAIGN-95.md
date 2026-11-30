@@ -804,3 +804,7 @@ A second abstract diagnostic shows why the range test cannot be skipped:
 multiplication by `x` on `L^2(0,1)` is bounded, injective and has dense range,
 yet it maps an orthonormal basis containing the constant function to a
 complete nonminimal family. This does not decide the gamma multiplier case.
+Polar decomposition sharpens the zeta-specific test to
+`h_n^* in Dom((T*T)^(-1/2))`, where `T*T` is the Sonine compression of
+multiplication by `|c|^2`. Its truth for Burnol's dual evaluator vectors is
+open.

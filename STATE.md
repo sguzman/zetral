@@ -151,8 +151,9 @@ kernel: any complete minimal eigenfamily admits a closable positive
 orthogonalizing form. Its application to the theta-root family is conditional
 on minimality surviving the decaying gamma multiplier; that is unproved and
 the form would be zero-dependent. A bounded-injective dense-range
-counterexample shows minimality cannot be transferred abstractly, so the
-adjoint-range condition must be checked for the actual multiplier. No
+counterexample shows minimality cannot be transferred abstractly. The exact
+test is whether Burnol's dual vectors lie in the domain of the inverse square
+root of the compressed `|c|^2` multiplier; this has not been checked. No
 Hilbert–Pólya realization or general theta-specific no-go follows. Next test
 the exact adjoint-range criterion for minimality in `H_comp`, then test
 distribution-kernel representability.

@@ -82,6 +82,22 @@ by `conj(c)`; the decay of `c` makes this a genuine range question. The
 criterion is exact but has not been verified for Burnol's particular dual
 system.
 
+The range criterion has an equivalent positive-operator form. Since `T` is
+injective and `H_comp=closure(Ran T)`, its polar decomposition is
+`T=U S`, where `U:H_S -> H_comp` is unitary and
+`S=(T*T)^(1/2)` is positive and injective. Hence
+`Ran(T*)=Ran(S)`, and
+
+    T*T = P_(H_S) M_(|c|^2) |_(H_S),
+    h_n^* in Ran(T*)  iff  h_n^* in Dom((T*T)^(-1/2)).
+
+The inverse is the unbounded inverse on the dense range, defined by the
+spectral calculus; the equivalence is a domain condition, not a bounded
+inverse assertion. Thus the actual unresolved test is an inverse-square-root
+integrability estimate for Burnol's explicit dual evaluator combinations in
+the spectral measure of the compressed `|c|^2` multiplier. We have not
+established that estimate in either direction.
+
 The need for this specific range test is not technical bookkeeping. On
 `H=L^2(0,1)`, let `T` be multiplication by `x` and let `(e_n)` be any
 orthonormal basis with `e_0(x)=1`. Then `T` is bounded and injective and has

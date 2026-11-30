@@ -41,7 +41,7 @@ supported on the real zero divisor.
   constants enter the closure, track the actual graph norm, audit relevant
   prior work on extension of positive forms, and formalize only algebraic
   sublemmas after domains are fixed.
-- **Progress (2026-11-30, HP-03.30):** Positivity, density and closability do not in general force extension to a compact-test distribution kernel. For any complete minimal family, the biorthogonal coefficient map into weighted `ell^2` is closable and makes the family orthogonal. A separate `L^2(0,1)` example shows a bounded injective dense-range map can destroy minimality, so Burnol's minimality cannot be presumed after the gamma multiplier. The theta application remains unresolved and the abstract form is zero-dependent. Next test the exact adjoint-range criterion. Full argument: `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
+- **Progress (2026-11-30, HP-03.30):** Positivity, density and closability do not in general force extension to a compact-test distribution kernel. For any complete minimal family, the biorthogonal coefficient map into weighted `ell^2` is closable and makes the family orthogonal. A separate `L^2(0,1)` example shows a bounded injective dense-range map can destroy minimality, so Burnol's minimality cannot be presumed after the gamma multiplier. By polar decomposition, the actual transfer test is whether each Burnol dual vector belongs to `Dom((T*T)^(-1/2))` for the compressed `|c|^2` multiplier. Membership is unresolved; the abstract form is zero-dependent. Full argument: `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
 
 See `research/CAMPAIGN-95.md` and
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.
