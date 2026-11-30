@@ -147,6 +147,44 @@ Hardy conditions in Burnol Proposition 4.1 hold. The admissible Sonine-class
 embedding remains open. Full note:
 research/operators/HP03-36-log-frequency-reformulation.md.
 
+**Progress (2026-11-30, HP-03.37):** Mellin dilation preserves the weighted
+boundary norm exactly and scales an off-line evaluation by
+`lambda^(1/2-Re(rho))`. But the two cosine-Sonine gaps scale as `lambda*b`
+and `b/lambda`; for a fixed `K_b` source the admissible range is only
+`1/b <= lambda <= b`. A global off-line embedding would force weighted
+evaluation norms on `K_b` to decay at least as
+`b^(-|Re(rho)-1/2|)`. The lower-bound test is open, and critical-line
+evaluators receive no information from this scaling. Full derivation:
+research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
+
+**HP-03.38 — Evaluator decay across Sonine gaps.**
+
+- **Question / hypothesis:** Does the ordinary de Branges evaluator norm on
+  $K_b$ decay at least as fast as $b^{-|\Re(w)-1/2|}$ for fixed off-line
+  $w$, as a necessary condition for the HP-03.36 weighted embedding? Can a
+  kernel lower bound violate this rate?
+- **Evidence / prerequisites:** HP-03.37 gives the scale-decay necessity.
+  HP-03.26 gives the bounded multiplier estimate $N(f)\le C\|f\|_2$, so
+  the ordinary evaluator norm divided by $C$ lower-bounds its norm in $N$.
+  Burnol Theorem 2.1 identifies the completed-Mellin space of $K_b$ as a
+  de Branges space with continuous evaluations.
+- **Expected information gain:** A slower-decaying lower bound would
+  disprove the off-line embedding and settle the adjoint-range question
+  conditionally for any off-line zero. A matching upper bound would support
+  compatibility but would not establish the global embedding.
+- **Design / falsification:** Derive the reproducing-kernel diagonal
+  $K_b(w,w)$ from the Sonine structure function or a primary-source formula;
+  independently check constants and scaling. Compare its lower bound with
+  the forced rate from HP-03.37. Reject any argument that uses only the
+  single Hardy condition or confuses the $K_b$ norm with the weighted norm.
+- **Dependencies:** Exact $K_b$ normalization, completed-Mellin evaluator
+  formula, HP-03.26 multiplier bound, and HP-03.37 scaling lemma.
+- **Acceptance:** Prove a lower or upper bound strong enough to decide the
+  forced decay comparison, or document a precise barrier and pivot to a
+  distinct critical-line method.
+- **Verification:** Derive the kernel estimate independently from the
+  primary formula and test all powers of $b$; no numerical evidence alone.
+
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 
 - **Question / hypothesis:** Does the pinned zero-density theorem for quadratic twists give the uniform bad-prime count needed to choose a twist with no zero in the target rectangle, under exactly the modulus and class assumptions?

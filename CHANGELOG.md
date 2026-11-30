@@ -1169,6 +1169,16 @@ Burnol's coupled Hardy conditions have not been verified for those tests.
 The actual Sonine-class embedding and the adjoint-range question remain open.
 Record: research/operators/HP03-36-log-frequency-reformulation.md.
 
+## 2026-11-30 — HP-03.37 dilation covariance test
+
+Derived exact weighted-norm invariance under Mellin dilation and the
+corresponding off-line evaluator scaling. The physical and cosine support
+gaps scale reciprocally, preventing a fixed Sonine vector from giving an
+unbounded admissible dilation orbit. Any global off-line embedding would
+force a quantitative decay of evaluator norms on the shrinking spaces
+`K_b`; that lower-bound comparison and the critical-line problem remain
+open. Full record: research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
+
 ## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
 
 Logged a recent author-posted theorem claiming the closed Báez–Duarte

@@ -937,3 +937,21 @@ norm `(8 pi)^(-1) integral_I (t^2+1/4)^2 ||E_t||^2 dt`. Global
 Hilbert--Schmidt status would follow if the corresponding evaluator-norm
 integral over all ordinates converges. Burnol's pointwise evaluator theorem
 does not establish the needed global growth bound.
+
+## HP-03.37 — Mellin dilation and reciprocal gap constraint
+
+The weighted completed-Mellin norm is invariant under the unitary dilation
+`U_lambda f(t)=lambda^(-1/2)f(t/lambda)`, while evaluation at `w` scales by
+`lambda^(1/2-w)`. This initially suggests an admissible off-line blow-up.
+However, on the cosine-Sonine space `K_b`, the two support gaps become
+`lambda*b` and `b/lambda`; a fixed source vector remains in `K_1` only for
+`1/b <= lambda <= b`. Thus the naive unbounded-dilation counterexample is
+invalid. A global embedding at an off-line `w` would imply that the weighted
+evaluation norm on `K_b` decays at least as
+`b^(-|Re(w)-1/2|)`. No matching lower bound is yet known. Critical-line
+evaluators are unaffected in magnitude by dilation. Full note:
+`research/operators/HP03-37-scale-covariance-and-sonine-gap.md`.
+
+Next: estimate the de Branges reproducing-kernel diagonal on `K_b` in the
+weighted completion norm, and separately choose a non-scaling approach for
+critical-line evaluation.

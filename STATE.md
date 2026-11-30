@@ -180,15 +180,25 @@ next test is to estimate those singular coefficients or construct an
 admissible violating sequence. Each bounded-frequency truncation is also
 Hilbert--Schmidt; global Hilbert--Schmidt status reduces to an unevaluated
 integral of squared evaluator norms against `(t^2+1/4)^2`. Full records are
-in `research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-36` operator
+in `research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-37` operator
 notes.
 
 HP-03.36 gives an exact inverse-Fourier reformulation of the weighted
 completed-Mellin norm as an \(H^2\)-equivalent graph norm. Normalized shrinking
 bumps falsify unrestricted weighted-space point-evaluation bounds, but do not
 satisfy a verified two-sided Sonine/Hardy characterization and therefore are
-not counterexamples in \(H_S\). The coupled-class embedding is still open.
-Full record: research/operators/HP03-36-log-frequency-reformulation.md.
+not counterexamples in \(H_S\). HP-03.37 proves exact invariance of the
+weighted norm under Mellin dilation, but the physical and cosine Sonine gaps
+scale reciprocally, so a fixed `K_b` vector only gives a bounded admissible
+dilation interval. Any global off-line evaluation embedding would force its
+weighted evaluator norm on `K_b` to decay at least as
+`b^(-|Re(w)-1/2|)`; this necessary condition has not been tested against
+reproducing-kernel asymptotics. No admissible counterexample or embedding
+proof. Full records: research/operators/HP03-36-log-frequency-reformulation.md
+and research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
+HP-03.37 is complete at the fixed-source dilation-audit scope. Next:
+HP-03.38 compares the de Branges evaluator diagonal on `K_b` against the
+forced decay rate; critical-line evaluation needs a separate method.
 
 Secondary literature watch: a Valency Hub v1 preprint by Howe, Huffman,
 Kohlmeyer and Kruer claims unconditional spectral synthesis for the
