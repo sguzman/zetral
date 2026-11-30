@@ -862,3 +862,13 @@ off-line zeros and multiple real zeros, so is non-faithful and does not yield
 an independent Hilbert–Pólya operator. This is an extension of the existing
 zero-divisor/Clark construction, not a novelty claim. Full derivation:
 `research/operators/HP03-11-closable-all-real-zero-form.md`.
+
+## HP-03.12 — Theta boundary formula for the real-zero divisor (2026-11-29)
+
+Local factorization gives the exact distributional identity
+`-(1/pi) Im Xi'/Xi(x+i0) = sum_{gamma real zero} m_gamma delta_gamma`.
+This specifies the HP-03.11 measure from the theta Mellin transform without
+listing ordinates, but is the real-zero divisor in analytic form; it omits
+off-line zeros, and finite-epsilon smoothings need not be positive. It does
+not remove divisor dependence or yield an independent operator. Details:
+`research/operators/HP03-12-boundary-log-derivative-measure.md`.

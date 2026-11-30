@@ -59,9 +59,14 @@ the pair identity on their finite span in the quotient. It annihilates every
 off-line source eigenfunction and any eigenfunction at a multiple real zero,
 so it is not faithful or an independent operator. Full note:
 `research/operators/HP03-11-closable-all-real-zero-form.md`.
-Next: determine whether theta/prime-side data can define an injective form
-without inserting zeros; then pivot to a qualitatively different operator
-route if the zero-dependent obstruction is intrinsic.
+HP-03.12 writes that measure as the theta-side boundary value
+`-(1/pi) Im Xi'/Xi(x+i0)`. Local factorization proves it is positive with
+the correct real-zero multiplicities, but it is the same real-zero divisor
+in analytic form, omits off-line zeros and does not repair faithfulness.
+Finite-epsilon approximants are not necessarily positive. Full note:
+`research/operators/HP03-12-boundary-log-derivative-measure.md`.
+Next: stop refining this divisor model and investigate a distinct
+arithmetic/nonlocal operator construction, with a fresh prior-art audit.
 Full records: `research/CAMPAIGN-94-CLOSURE.md` and
 `research/CAMPAIGN-95.md`.
 

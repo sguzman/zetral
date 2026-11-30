@@ -301,6 +301,25 @@ data with zero; the construction is not faithful and proves neither RH nor
 an independent HP operator. Full derivation and domain qualifications:
 `research/operators/HP03-11-closable-all-real-zero-form.md`.
 
+## HP-03.12 — Theta boundary formula for the real-zero measure
+
+The required multiplicity-weighted positive measure can be specified
+without enumerating ordinates as the distributional boundary value
+
+    nu_R = -(1/pi) Im (Xi'/Xi)(x+i0)
+        = sum_{gamma real, Xi(gamma)=0} m_gamma delta_gamma.
+
+Local factorization at a real zero gives the positive Poisson-kernel limit
+`m_gamma delta_gamma`; away from real zeros the logarithmic derivative has
+real boundary values. The Riemann–von Mangoldt count makes this measure
+tempered. Thus the HP-03.11 form has a theta-transform definition with no
+explicit zero list, but the formula is exactly the real-zero divisor in
+analytic form. It omits nonreal zeros and leaves the quotient non-faithful
+when RH fails or a real zero is multiple. Finite-epsilon regularizations
+need not be positive. This is a representation identity, not an independent
+construction; it overlaps B5-07's Clark/zero-divisor model. Details:
+`research/operators/HP03-12-boundary-log-derivative-measure.md`.
+
 ## Falsification and next designs
 
 1. Independently re-derive the boundary-value/zero correspondence, including
@@ -349,6 +368,11 @@ an independent HP operator. Full derivation and domain qualifications:
     Next test whether any theta/prime-side definition can avoid inserting the
     divisor while retaining injectivity, then investigate a qualitatively
     different operator route if that obstruction is intrinsic.
+12. **HP-03.12:** `-(1/pi) Im Xi'/Xi(x+i0)` defines the same positive
+    real-zero divisor directly from theta Mellin data. This avoids listing
+    zeros but not divisor dependence, and finite smoothing is not positive.
+    Stop refining this representation; next investigate a distinct
+    arithmetic/nonlocal operator construction and its prior art.
 
 ## Expected information gain
 
