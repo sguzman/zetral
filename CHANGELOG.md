@@ -1,19 +1,26 @@
 # Research history
 
+## 2026-11-30 — HP-03.31 conditional self-adjoint closure
+
+Under RH and simple zeros, HP-03.11's divisor sampling form is positive
+definite on the finite source-root span. Its metric completion is
+`ell^2(Gamma)`, where the pair operator closes to multiplication by the real
+zero ordinates, with exact spectrum and no extra spectrum. This is a rigorous
+conditional, zero-dependent realization, not a proof of RH or an independent
+Hilbert–Pólya model. Full audit:
+`research/operators/HP03-31-zero-dependent-self-adjoint-closure.md`.
+
 ## 2026-11-30 — HP-03.30 closability does not force a formal kernel
 
 For any complete minimal eigenfamily, the biorthogonal coefficient map into
 weighted `ell^2` is closable and induces a positive form making that family
 orthogonal. Thus positivity, density and closability alone do not force a
 compact-test distribution kernel or its formal symmetry PDE. Application to
-the theta root vectors remains conditional on minimality surviving the
-decaying gamma multiplier. A bounded injective dense-range example shows
-minimality is not automatically preserved. The form is zero-dependent and
-is not a Hilbert–Pólya construction. A further exact criterion shows that
-closable diagonal orthogonalization requires dense adjoint domain, which is
-weaker than preserving minimality through the multiplier. Whether suitable
-weights achieve this for the theta-root span remains open.
-Full derivation:
+the theta root vectors remains conditional on real simple zeros. A bounded
+injective dense-range example shows minimality may be lost after a multiplier,
+but a general weighted construction still gives a closable diagonal form
+without image minimality. The form is zero-dependent and does not imply a
+compact-test kernel. Full derivation:
 `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
 
 ## 2026-11-30 — HP-03.28 opposite-zero Gram obstruction

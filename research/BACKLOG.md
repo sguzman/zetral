@@ -9,46 +9,53 @@ analytic theorems and from any RH implication.
 ### Current execution priority — XCV / HP-03
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
-root chains in the zero-independent completion `H_comp`; HP-03.27 pulls the
-norm back through `L`, and HP-03.28 falsifies its symmetry by the opposite-
-zero Gram asymptotic. HP-03.29 shows every positive formal theta-weighted
-convolution symmetrizer satisfying the root-span pair identity must be
-supported on the real zero divisor.
+root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
+metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that
+positive formal theta-weighted convolution symmetrizers satisfying the
+root-span pair identity are supported on the real zero divisor. HP-03.30
+proves a weighted closability theorem for the gamma-multiplied complete
+minimal system; HP-03.31 audits the zero-dependent sampling form and derives
+its exact conditional self-adjoint closure under RH and simplicity. The
+remaining goal is a zero-independent pair metric or a rigorous obstruction
+for a genuinely broader class.
 
-**HP-03.30 — Non-core kernel extension problem.**
+**HP-03.32 — Zero-independent non-core metric problem.**
 
-- **Question / hypothesis:** Does positivity and closability of a kernel metric
-  on the dense root-chain span force its distribution kernel to extend to the
-  compact-test symmetrizer PDE of HP-03.9? If so, HP-03.29 forces divisor
-  support. Otherwise, can a faithful zero-independent non-core kernel evade
-  that classification?
-- **Prerequisites / evidence:** HP-03.26–28; the local-weight and
-  translation-invariant no-go results HP-03.2, HP-03.8, and the distribution
-- **Expected information gain:** The general inference from closability to a
-  formal kernel is already falsified abstractly. A source-specific adjoint
-  density result would decide whether a positive closable metric exists on
-  the theta-root span; kernel representability would then determine whether
-  HP-03.29 applies.
-- **Design / falsification:** Write the pair constraints for finite Gram
-  matrices of the root vectors, then pass to a distribution kernel only under
-  proved continuity. Test graph density separately from ordinary density.
-  Attempt an abstract Hilbert-space countermodel to falsify any claimed
-  automatic extension; do not treat it as a zeta counterexample.
-- **Dependencies:** HP-03.9 and HP-03.29, root-chain endpoint estimates,
-  completeness in `H_comp`, and exact continuity/closability hypotheses.
-- **Acceptance:** A theorem extending every metric in a stated positive
-  closable class to the formal PDE, or a concrete positive non-core kernel
-  satisfying the source identity and remaining faithful without zeros.
-- **Verification:** Independent functional-analytic proof; check whether
-  constants enter the closure, track the actual graph norm, audit relevant
-  prior work on extension of positive forms, and formalize only algebraic
-  sublemmas after domains are fixed.
-- **Current subquestion:** For `T h_n` in `H_comp`, determine whether some
-  positive diagonal weights make the coefficient map's adjoint domain dense.
-  Individual Burnol dual vectors in `Ran(T*)` suffice but are not necessary.
-  If closable, test whether the form has a distribution-kernel realization;
-  its zero-dependence must be assessed separately.
-- **Progress (2026-11-30, HP-03.30):** Positivity, density and closability do not in general force extension to a compact-test distribution kernel. A complete minimal family admits a closable positive orthogonalizing form. A bounded-injective dense-range example shows minimality may be lost; its inverse nevertheless yields a closable orthogonalizer. Thus minimality of the multiplied family is sufficient but not necessary. The exact zeta-root test is whether some positive diagonal weights give a dense adjoint domain for the coefficient map on `T(V)`. Individual Burnol dual-vector membership in `Dom((T*T)^(-1/2))` is only a sufficient test and remains unresolved. Full argument: `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
+- **Question / hypothesis:** Can theta/prime-side data define a faithful
+  positive metric on the dense root-chain span that satisfies the pair
+  identity on a non-core domain, without using the zero divisor? Can its
+  induced operator have a self-adjoint closure with exactly the Xi-zero
+  spectrum and full multiplicities?
+- **Prerequisites / evidence:** HP-03.2, HP-03.8–9, HP-03.11–14,
+  HP-03.26–31; Hedenmalm's pair equations; Burnol's Sonine completeness;
+  existing de Branges and Clark models. The local, translation-invariant,
+  `H_comp` pullback, and formal convolution routes have stated obstructions.
+- **Expected information gain:** A construction would give a genuinely
+  zero-independent operator route. A no-go under explicit regularity/domain
+  hypotheses would distinguish what remains possible beyond formal kernels.
+- **Design / falsification:** In the simple-real case, derive the necessary
+  orthogonality Gram constraints and seek a form from theta/prime data without
+  fitting to zero samples. Test positivity on every finite vector, density,
+  faithfulness, closability, invariance of the domain, and exact spectral
+  multiplicity. In the off-line or multiple-root cases, use the positive
+  symmetry/Jordan obstructions to state necessary conditions. Challenge any
+  kernel representation against HP-03.9/29; test whether a non-core form can
+  avoid a distributional extension. Treat abstract models only as logical
+  counterexamples, not as zeta evidence.
+- **Dependencies:** A precise source-independent construction, explicit
+  domain topology, the HP-03.13 root-chain equations, and prior-art review of
+  de Branges, Clark and co-Poisson realizations.
+- **Acceptance:** A theta/prime-defined faithful positive metric on a dense
+  domain, a proved pair identity, a self-adjoint closure, and exact zero
+  correspondence with multiplicities/no extra spectrum; or a rigorous
+  impossibility theorem for a clearly stated non-core class.
+- **Verification:** Independent derivation of all form and operator domains;
+  test finite Gram identities algebraically; audit positivity and closability;
+  prove spectral completeness/multiplicity and no spectral pollution; check
+  prior art before any novelty claim. Numerical evidence alone cannot satisfy
+  acceptance.
+- **Progress (2026-11-30, HP-03.30):** Positivity, density and closability do not imply extension to a compact-test distribution kernel. A general weighted construction gives a faithful closable form after a bounded injective map of a complete minimal family; it is eigenfamily-dependent and does not force the HP-03.9 PDE. Full proof: `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
+- **Progress (2026-11-30, HP-03.31):** Under RH and simple zeros, the all-real-zero sampling form from HP-03.11 is positive definite on the source-root span; its completion is `ell^2(Gamma)`, and the pair action closes to multiplication by the ordinates with exact spectrum and no extra spectrum. It is still divisor-dependent and assumes both target properties. Full derivation: `research/operators/HP03-31-zero-dependent-self-adjoint-closure.md`.
 
 See `research/CAMPAIGN-95.md` and
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.

@@ -768,12 +768,12 @@ construction, and does not cover kernels that are symmetric only on the
 non-core source span. Full proof:
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.
 
-Next test whether any positive diagonal weights make the adjoint domain dense
-for the coefficient map on the actual theta-root span. Burnol dual-vector
-membership in the adjoint multiplier range is a sufficient condition, but
-not necessary. If a closable form exists, test whether it has a
-distribution-kernel realization. This remains a domain diagnostic, not a
-zero-independent operator.
+HP-03.30 resolves the coefficient-map question: explicit positive weights
+make its adjoint domain dense for any bounded injective image of a complete
+minimal family. On the theta-root span, under simple real zeros, this gives a
+zero-dependent faithful closable pair metric and a self-adjoint diagonal
+closure. It does not define the metric from theta/prime data or give it a
+distribution kernel.
 
 ## HP-03.30 — Closability does not force formal-kernel extension
 
@@ -786,13 +786,12 @@ rigorous abstract counterexample to the proposed inference that positivity,
 density and closability alone force continuity on compact tests or the
 HP-03.9 distributional kernel PDE.
 
-Applied to HP-03.27's root family, this construction is conditional on all
-zeros being simple and real and on the multiplier image in `H_comp` remaining
-minimal. Burnol proves minimality before the gamma multiplier, but HP-03.26
-transfers only completeness because the multiplier is not bounded below.
-The resulting form would depend on the zero-indexed biorthogonal family and
-would not be a zero-independent operator. No theta-specific kernel or
-operator has been constructed.
+Applied to HP-03.27's root family, this construction requires simple real
+zeros for pair symmetry. HP-03.26 transfers completeness through the gamma
+multiplier; it need not transfer minimality. The weighted construction in
+HP-03.30 therefore supplies a zero-dependent closable diagonal metric
+without assuming image minimality. It does not produce a distribution kernel
+or a zero-independent operator.
 
 An individual Burnol biorthogonal vector lies in `Ran(T*)` exactly when its
 image has a biorthogonal vector; this is a sufficient route to diagonal
@@ -815,4 +814,30 @@ orthogonalization: on `T(c_00)` the inverse multiplier is closed and makes
 the image basis orthogonal. For a diagonal coefficient map on the actual
 theta-root span, closability is exactly density of its adjoint domain in
 `ell^2`; the individual dual-vector range condition is sufficient but
-stronger. Whether any positive weights achieve this density remains open.
+stronger. The explicit weights in HP-03.30 make this adjoint domain dense.
+
+## HP-03.31 — Conditional self-adjoint closure of divisor sampling
+
+Under RH and simplicity, the HP-03.11 all-real-zero sampling map sends each
+source root vector `Dg_alpha` to the single coordinate
+`i Xi'(alpha)e_(-alpha)`. Since `Xi'(alpha)` is nonzero and the real zero
+set is symmetric, the finite source-root span maps bijectively onto
+`c_00(Gamma)`. The divisor sampling form is therefore positive definite on
+that span, though it is only semidefinite on all derivative data.
+
+Transported to pair data `Lu_alpha`, the metric has squared weights
+`|Xi'(alpha)|^2`, and the pair operator acts diagonally by `-alpha`. Under
+the coordinate isometry to `ell^2(Gamma)`, it is multiplication by the real
+ordinate `gamma`. Its closure is self-adjoint on
+`{f: sum_gamma gamma^2|f(gamma)|^2<infinity}`, has exactly `Gamma` as
+spectrum, and has no extra spectral points; the finite root span is a core.
+This proves a conditional operator correspondence for this
+zero-dependent completion, not an independent Hilbert–Pólya construction.
+Off-line roots are annihilated and multiple chains are degenerate as shown in
+HP-03.11/14, so RH and simplicity are assumptions, not conclusions. Full
+audit: `research/operators/HP03-31-zero-dependent-self-adjoint-closure.md`.
+
+The next investigation is HP-03.32 in `research/BACKLOG.md`: seek a
+theta/prime-defined positive form on a non-core domain that avoids the
+divisor while preserving faithfulness, closability and exact spectral
+correspondence; otherwise prove an obstruction for a wider class.

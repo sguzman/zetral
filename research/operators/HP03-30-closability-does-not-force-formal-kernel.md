@@ -131,15 +131,56 @@ Equivalently, the coefficient functional with these values is bounded in the
 weaker norm `||T f||`. The diagonal form is closable exactly when this set of
 sequences `y` is dense in `ell^2`. Requiring every original dual vector
 `h_n^*` to belong to `Ran(T*)` puts every coordinate vector in this adjoint
-domain and is sufficient, but closability only asks for a dense domain. The
-zeta-specific next question is whether any positive weights make this
-adjoint domain dense; the individual inverse-square-root tests alone do not
-settle it.
+domain and is sufficient, but closability only asks for a dense domain. A
+general weighted construction settles existence without assuming that the
+image family remains minimal.
 
-Even if minimality is proved, the resulting form need not be a distribution
+Let `(h_n)` be a complete minimal system in a Hilbert space `H_0`, let
+`T:H_0 -> H_1` be bounded and injective with
+`H_1=closure(Ran T)`, and put `f_n=T h_n`. Choose positive numbers
+`lambda_n` satisfying
+
+    sum_n lambda_n^2 (||h_n||^2+||f_n||^2) < infinity;
+
+for example `lambda_n=2^(-n)/(1+||h_n||+||f_n||)`. Define on
+`V=span{f_n}`
+
+    S_0(sum_n c_n f_n)=(c_n/lambda_n)_n in ell^2.
+
+The image family is complete in `H_1` and linearly independent, so `S_0` is
+well-defined on a dense domain. Define bounded maps
+
+    R y=sum_n lambda_n y_n h_n : ell^2 -> H_0,
+    J g=(lambda_n <g,f_n>)_n : H_1 -> ell^2.
+
+The summability condition makes both maps bounded. Minimality of `(h_n)`
+implies `R` is injective: pairing `Ry` with the biorthogonal vector to
+`h_m` returns `lambda_m y_m`. Also `J*=T R`, so `J*` is injective because
+`T` is injective. Hence `Ran(J)` is dense in `ell^2`. A coordinate check
+shows `dom(S_0*)=Ran(J)`: for `g in H_1`, the adjoint equation on `f_n`
+requires `y_n=lambda_n <g,f_n>`. Thus `S_0` is closable and
+
+    q_0(sum c_n f_n,sum d_n f_n)=sum_n c_n conjugate(d_n)/lambda_n^2
+
+is a positive definite closable form. If `A f_n=mu_n f_n` with real
+`mu_n`, then `A` is symmetric on `V`; in the `q_0` completion its closure is
+the self-adjoint diagonal operator with eigenvalues `mu_n`.
+
+Apply this with `H_0=widehat{L_1}`, `H_1=H_comp`, and Burnol's complete
+minimal zeta-quotient family from Theorem 3.3. The bounded injective `T` is
+the gamma multiplier from HP-03.26. Under the conditional hypotheses that
+all zeros are simple and real, the theta-root vectors form a dense real
+eigenfamily. The construction gives a zero-dependent faithful closable pair
+metric and a self-adjoint diagonal closure. It uses the zero-indexed family
+and selected weights, has no distribution-kernel representation established,
+and proves neither RH nor simplicity. Since Xi zeros form a discrete set with
+no finite accumulation, the diagonal closure has exactly those ordinates as
+its spectrum. Minimality of `T h_n` is not required.
+
+Even with this closability result, the form need not be a distribution
 kernel, need not agree with a theta/prime-defined form on compact tests, and
-does not identify the source pair's maximal operator domains. Those are
-separate requirements for a spectral correspondence.
+does not identify the source pair's maximal differential domains. Those are
+separate requirements for a zero-independent spectral correspondence.
 
 ## Falsification and next exact question
 
@@ -152,10 +193,12 @@ separate requirements for a spectral correspondence.
 - These examples rule out only an automatic functional-analytic extension
   theorem based on positivity, density and closability without further
   topology or kernel hypotheses.
-- Next determine whether any positive diagonal weights make the adjoint
-  domain in the exact criterion dense for the theta-root family. Individual
-  dual-vector range membership is a sufficient subtest, not the full
-  closability criterion. Then test distribution-kernel representability.
+- The weighted construction resolves existence of a zero-dependent
+  closable diagonal metric under simple-real-zero assumptions; it does not
+  establish representation by theta/prime-side data.
+- Next test whether a faithful non-core form can be specified independently
+  of the zero divisor, or prove that distribution-kernel regularity reduces
+  it to HP-03.29's divisor-supported class.
 
 ## Prior art and verification status
 

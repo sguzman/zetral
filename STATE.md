@@ -145,20 +145,20 @@ nonlocal kernels. HP-03.29 closes the theta-weighted convolution formal
 symmetrizers: pair symmetry on the root span forces their positive tempered
 Fourier measure onto the real Xi-zero divisor, even if the constant gauge
 mode is excluded from the domain. Kernels symmetric only on the non-core root
-span remain open. HP-03.30 gives an abstract counterexample to the inference
-that positivity and closability alone force a compact-test distribution
-kernel: any complete minimal eigenfamily admits a closable positive
-orthogonalizing form. A bounded-injective dense-range example shows
-minimality may be lost after a multiplier; a second calculation shows it is
-not necessary for closable orthogonalization. For the theta-root span, the
-exact closability test is whether some positive diagonal weights yield a
-dense adjoint domain for the coefficient map on `T(V)`. The stronger
-individual dual-vector range test is only sufficient. This dense-domain
-question is unresolved; no theta-specific metric, Hilbert–Pólya realization,
-or general no-go follows. Next test that adjoint-domain criterion, then
-distribution-kernel representability.
+span remain open. HP-03.30 proves a general weighted closability theorem:
+under the Sonine completeness/minimality input and an injective bounded gamma
+map, suitable positive weights give a faithful closable diagonal form even
+without minimality after the map. Under RH and simple zeros this yields a
+zero-dependent self-adjoint diagonal closure on the metric completion.
+Independently, HP-03.31 audits HP-03.11's real-zero sampling form: under RH
+and simplicity its source-root span maps onto `c_00(Gamma)`, so the pair
+operator closes to multiplication by the real ordinates with exact spectrum
+and no extra spectrum. Both constructions use the zero divisor (and HP-03.31
+assumes RH and simplicity); neither is an RH proof or zero-independent
+Hilbert–Pólya operator. Next seek a theta/prime-defined faithful metric on a
+non-core domain, or prove a no-go beyond the classified formal-kernel class.
 Full records are in `research/CAMPAIGN-95.md` and the `HP03-18` through
-`HP03-30` operator notes.
+`HP03-31` operator notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis
