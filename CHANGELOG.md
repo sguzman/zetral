@@ -1190,6 +1190,16 @@ the large-gap kernel test cannot falsify the embedding. The fixed-space and
 finite-codimension problem remains open. Record:
 research/operators/HP03-38-sonine-kernel-scale-test.md.
 
+## 2026-11-30 — HP-03.39 restricted adjoint-range criterion
+
+Proved an abstract characterization for a weaker image norm: evaluation
+represented by `h` is bounded on a closed subspace `K` exactly when
+`h in Ran(T*) + K^perp`. Burnol's dimension-two result makes the fixed
+Sonine restriction a two-parameter correction problem; the full-space bound
+requires uncorrected adjoint-range membership. This does not decide either
+membership for zeta evaluators. Full proof:
+research/operators/HP03-39-restricted-adjoint-range.md.
+
 ## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
 
 Logged a recent author-posted theorem claiming the closed Báez–Duarte

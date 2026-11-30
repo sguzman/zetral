@@ -1,0 +1,108 @@
+# HP-03.39 — Restricted evaluator range with the Sonine quotient
+
+Date: 2026-11-30. Status: exact Hilbert-space criterion proved; membership
+for the zeta evaluator remains unresolved.
+
+## Question
+
+Let `H=\widehat{L_1}` be Burnol's Sonine space, let `K=\widehat{K_1}` be
+its closed cosine-Sonine subspace, and let `T:H -> G` be the bounded
+injective multiplier from HP-03.26, with `G=H_comp`. For the Riesz vector
+`h_w` of completed-Mellin evaluation at a fixed `w`, when is evaluation
+bounded on `K` in the weaker norm `||TF||_G`? Does this restricted bound
+already establish the full `L_1` evaluator bound?
+
+## Exact criterion
+
+For any Hilbert spaces `H,G`, bounded injective `T:H -> G`, closed subspace
+`K <= H`, and `h in H`, define
+
+    ell_h(f) = <f,h>_H,   f in K.
+
+Then
+
+    |ell_h(f)| <= C ||Tf||_G  for every f in K
+
+for some finite `C` if and only if
+
+    h in Ran(T*) + K^perp.
+
+Here the sum is algebraic; no closedness of `Ran(T*)` is asserted. To prove
+the forward direction, injectivity makes `Tf -> ell_h(f)` a well-defined
+bounded functional on `T(K)`. Extend it continuously to
+`M=closure(T(K))` and represent it by `g in M` using Riesz. Then for every
+`f in K`, `<f,h>_H=<Tf,g>_G=<f,T*g>_H`, so `h-T*g` is in `K^perp`.
+Conversely, if `h=T*g+q` with `q in K^perp`, then for `f in K`,
+`|<f,h>|=|<Tf,g>|<=||Tf|| ||g||`.
+
+For `T` as in HP-03.26 and `K=\widehat{K_1}`, Burnol's Proposition 4.5
+gives `dim(H/K)=2`, hence `dim(K^perp)=2`. Thus the restriction question is
+whether one can add a linear combination of two quotient directions to
+`h_w` to place it in `Ran(T*)`. This is a precise finite-dimensional
+correction to the unrestricted HP-03.34 range test.
+
+The full-space inequality on `H` is stronger and holds exactly when
+`h_w in Ran(T*)`, by the same proof with `K=H`. A bound on `K` alone only
+gives a representative modulo `K^perp`; it does not determine the actual
+evaluation values on the two-dimensional complement. Therefore the
+quotient coordinates must still be checked before claiming the full
+weighted evaluator inequality or image minimality.
+
+Because HP-03.35 establishes that this `T` is compact and injective, let
+`T*T e_n = sigma_n^2 e_n` be its positive spectral decomposition, with
+`sigma_n>0`. Then the unrestricted criterion is the exact series test
+
+    h_w in Ran(T*)  iff  sum_n |<h_w,e_n>|^2 / sigma_n^2 < infinity.
+
+The restricted criterion asks whether there are coefficients `a,b` for
+which this series converges with `h_w+a q_0+b q_1` in place of `h_w`, where
+`q_0,q_1` span `K^perp`. This identifies the remaining task as cancellation
+of the singular tail by at most two fixed coefficient sequences; mere
+density of `Ran(T*)` is insufficient.
+
+An abstract example confirms why the quotient correction cannot be dropped.
+On `ell^2`, take `T e_n=e_n/n`, choose a unit vector `q` with coordinates
+proportional to `1/n`, and let `K=q^perp`, a closed codimension-one space.
+Then `q` is not in `Ran(T*)`, since its range test is
+`sum_n n^2|q_n|^2=+infinity`, but the functional `<f,q>` vanishes on `K` and
+is therefore bounded there in `||Tf||`. This toy example does not model
+the zeta evaluator; it falsifies the inference from a restricted bound to
+the full-space bound.
+
+## Independent checks and limits
+
+The converse estimate follows directly by annihilation of `K^perp`.
+For the forward direction, the functional on `T(K)` is well-defined
+because `T` is injective; its extension is made only to the closed image
+`M`, so no assumption that `T(K)` is closed or that `Ran(T*)` is closed is
+used. The dimensions agree because `K` is closed and the quotient is a
+Hilbert quotient. This verifies the criterion independently of any
+Sonine-specific evaluator formula.
+
+The result does not determine whether `h_w` or any of its two-dimensional
+corrections lies in `Ran(T*)`. It provides neither an evaluator bound nor a
+counterexample sequence. It is an abstract functional-analytic reduction,
+not a new spectral correspondence, operator construction, or RH result.
+
+## Next investigation
+
+Use the two endpoint residue evaluators from Burnol's proof of Proposition
+4.5 as coordinates on `K^perp`. Express the corrected range condition in
+the singular basis of `T*T`; then determine whether the two correction
+coefficients can cancel the divergent weighted evaluator tail. Separately
+test critical-line point evaluation, where its parameter lies on the
+boundary of the analytic continuation region and off-line estimates do
+not apply.
+
+## Sources
+
+- J.-F. Burnol, *Two complete and minimal systems associated with the zeros
+  of the Riemann zeta function*, arXiv:math/0203120v7, Proposition 4.5
+  (the quotient has dimension two and is described by the residue
+  evaluators at `0` and `1`):
+  https://arxiv.org/abs/math/0203120.
+- Zetral HP-03.26 and HP-03.34 for the multiplier `T`, its target
+  completion, and the unrestricted adjoint-range criterion.
+
+No numerical work, Lean formalization, external human review, novelty
+claim, or RH conclusion was made.

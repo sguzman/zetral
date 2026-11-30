@@ -966,3 +966,16 @@ this large-gap test is non-discriminating. The unresolved problem is
 boundedness in the weighted norm on fixed K_1 and extension to L_1. Full
 disposition:
 research/operators/HP03-38-sonine-kernel-scale-test.md.
+
+## HP-03.39 — Restricted adjoint range and quotient correction
+
+For bounded injective T between Hilbert spaces, a functional represented by
+h on a closed subspace K is bounded in the weaker norm ||Tf|| exactly when
+h belongs to Ran(T*) + K-perp. The forward implication represents the
+functional on closure(TK) by Riesz; the converse is immediate. Burnol
+Proposition 4.5 gives dim(L_1/K_1)=2, so boundedness on K_1 permits two
+quotient corrections to the evaluator vector. The full L_1 inequality
+requires the uncorrected vector h itself to lie in Ran(T*); a K_1 bound
+does not verify its values on the quotient. Exact criterion and proof:
+research/operators/HP03-39-restricted-adjoint-range.md. Evaluator membership
+and the coefficients of the two corrections remain unresolved.

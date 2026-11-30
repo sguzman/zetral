@@ -198,11 +198,11 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   satisfies the analogous bound whenever it is finite on K_1. HP-03.38 is
   complete at this diagnostic scope and does not decide the embedding.
 
-**HP-03.39 — Fixed Sonine-space evaluator and quotient extension.**
+**HP-03.39 — Fixed Sonine-space evaluator and quotient correction.**
 
-- **Question / hypothesis:** Is completed-Mellin evaluation at a specified
-  zeta zero bounded in the HP-03.34 norm on K_1, and, if so, does the
-  resulting functional extend with the correct values across L_1/K_1?
+- **Question / hypothesis:** For the completed-Mellin evaluator vector h_w,
+  does h_w lie in Ran(T*) + K_1-perp, which is equivalent to boundedness on
+  K_1? Does the stronger condition h_w in Ran(T*) hold on all L_1?
 - **Evidence / prerequisites:** HP-03.34 range criterion; HP-03.26 bounded
   injective multiplier T; HP-03.37/38 exact scale covariance; Burnol
   Proposition 4.5 gives dim(L_1/K_1)=2.
@@ -211,20 +211,26 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   controls every K_b by scaling; deciding the two quotient directions then
   decides the full L_1 evaluator question and the associated adjoint-range
   membership.
-- **Design / falsification:** Study T restricted to K_1 and characterize
-  closure of T(K_1) in H_comp through (T|K_1)^* and the two-dimensional
-  annihilator K_1-perp. Identify the quotient basis from Burnol's endpoint
-  evaluators/residues, then test whether the continuous extension of each
-  zero evaluator agrees with its actual L_1 value on that complement.
-  Construct a bounded-N violating sequence if it does not.
+- **Design / falsification:** Use the exact criterion
+  h_w in Ran(T*) + K_1-perp. Coordinate K_1-perp by Burnol's two endpoint
+  residue evaluators, then test whether any coefficient pair puts h_w in
+  Ran(T*) by singular-value summability. The full-space condition is the
+  stricter uncorrected membership h_w in Ran(T*). Construct a bounded-N
+  violating sequence if the corrected membership fails.
 - **Dependencies:** Exact normalization of T and completed-Mellin
   evaluators; the two quotient functionals; HP-03.38.
-- **Acceptance:** Prove the full weighted inequality for a zero evaluator,
-  or give a valid sequence satisfying both Sonine conditions on which it
-  fails. State separately what follows for image minimality.
+- **Acceptance:** Decide corrected adjoint-range membership for K_1 and
+  uncorrected membership on L_1, or give a valid sequence satisfying both
+  Sonine conditions that disproves the corresponding bound. State separately
+  what follows for image minimality.
 - **Verification:** Check the adjoint/range equivalence independently and
   verify both quotient coordinates; do not infer the full result from a
   K_1-only bound.
+- **Progress (2026-11-30):** Proved the general criterion: restriction to a
+  closed K is bounded in ||Tf|| iff h is in Ran(T*)+K-perp. Burnol's
+  Proposition 4.5 makes the correction space two-dimensional for K_1.
+  The actual evaluator membership and correction coefficients remain open.
+  Proof: research/operators/HP03-39-restricted-adjoint-range.md.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 

@@ -180,7 +180,7 @@ next test is to estimate those singular coefficients or construct an
 admissible violating sequence. Each bounded-frequency truncation is also
 Hilbert--Schmidt; global Hilbert--Schmidt status reduces to an unevaluated
 integral of squared evaluator norms against `(t^2+1/4)^2`. Full records are
-in `research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-38` operator
+in `research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-39` operator
 notes.
 
 HP-03.36 gives an exact inverse-Fourier reformulation of the weighted
@@ -199,10 +199,12 @@ and research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
 HP-03.37 is complete at the fixed-source dilation-audit scope. Next:
 HP-03.38 is complete at the scoped kernel-test audit: exact scale inclusions
 show its proposed slow-decay lower bound cannot occur. The active next
-question, HP-03.39, is whether evaluation is bounded on fixed K_1 in the
-weighted norm and whether it extends correctly over L_1/K_1. Critical-line
-evaluation remains open. Full record:
-research/operators/HP03-38-sonine-kernel-scale-test.md.
+question, HP-03.39, has the exact criterion: boundedness on K_1 is
+equivalent to `h_w in Ran(T*) + K_1^perp`, with a two-dimensional correction;
+the full L_1 inequality requires `h_w in Ran(T*)` itself. Whether either
+condition holds for zeta evaluators remains open. Full record:
+research/operators/HP03-39-restricted-adjoint-range.md. Critical-line
+evaluation remains open.
 
 Secondary literature watch: a Valency Hub v1 preprint by Howe, Huffman,
 Kohlmeyer and Kruer claims unconditional spectral synthesis for the
