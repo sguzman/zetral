@@ -509,6 +509,97 @@ uses its critical null mode. Full derivation:
 whether local Weil lowest eigenvectors converge, after rescaling, to a
 nonzero first-boundary null vector.
 
+## HP-03.21 — Two-sided local-kernel growth at the first boundary
+
+Suzuki's scaled lower-semicontinuity proof in arXiv:2606.09096v4 §4.4
+actually gives relative compactness of every sequence of normalized scaled
+lowest eigenvectors as `a` approaches a finite positive endpoint with
+`lambda_a -> 0`. Any limit is a normalized endpoint null mode. Without
+assuming simplicity, a compactness contradiction plus Fourier uniqueness
+gives a bounded frequency window and an amplitude lower bound uniform over
+all nearby lowest eigenvectors. In the local Weil kernel, the ground-state
+spectral term then yields `sup_t J_a(t,t)>=c/lambda_a` for some existential
+`c>0`; HP-03.19 supplies the matching `2a/lambda_a` upper bound. This
+sharpens qualitative blow-up to a two-sided order estimate near a first
+crossing. It is an audited deduction from the cited compactness proof, with
+no effective constant, simplicity claim, RH proof, or novelty claim. Full
+argument and assumptions:
+`research/operators/HP03-21-endpoint-kernel-two-sided-rate.md`. Next test
+Mosco or collectively compact resolvent convergence of the scaled forms,
+including moving prime translations and cutoff changes.
+
+## HP-03.22 — Norm-resolvent convergence at a finite positivity boundary
+
+On the fixed interval `(-1,1)`, Suzuki's scaled closed forms decompose as a
+fixed closed logarithmic form plus a bounded perturbation. On compact
+neighborhoods of a finite positive boundary, only finitely many prime shifts
+occur. Each shift is strongly continuous; at a cutoff the new overlap
+operator tends strongly to zero as its translated overlap interval shrinks
+to a point, although its operator norm need not tend to zero. The integral
+term is norm-continuous. Thus the common-domain forms Mosco-converge. Their
+compact form embedding makes the shifted resolvents collectively compact;
+strong resolvent convergence then upgrades to norm-resolvent convergence.
+Contour projections for the isolated endpoint eigenvalue zero converge in
+operator norm, with preserved finite rank. No endpoint simplicity or
+arithmetic zero correspondence follows. Full assumptions and proof:
+`research/operators/HP03-22-endpoint-norm-resolvent-convergence.md`.
+Next search for an arithmetic interpretation of endpoint nullity/parity,
+while returning to the unresolved zero-independent-domain and completeness
+problem for Hedenmalm's theta pencil.
+
+## HP-03.23 — November 2026 uncertainty-operator route audit
+
+Audited Andrews–Connes–La Gatta, arXiv:2611.13129v1. The prolate
+uncertainty operator gives explicit approximate radical directions and an
+analytical upper bound on the local Weil eigenvalues. The matching lower
+Fuchs-ladder estimate is a stated hypothesis; its first-eigenvalue lower
+bound already implies Weil positivity for every window and hence RH.
+Finite Galerkin ground-state Mellin transforms have real zeros under
+simplicity/evenness, but the passage to zeta zeros needs convergence to the
+theta target, whose estimate is conditional on Weil positivity. The paper's
+positive complement theorem leaves a finite transition-and-pole Schur block;
+an asymptotic lower bound there would imply RH. Zetral's fixed-low/moving
+block records do not currently establish those uniform-in-index hypotheses,
+and do not refute them for zeta. The computations in the source remain
+source-reported and were not independently reproduced. Full audit:
+`research/operators/HP03-23-recent-uncertainty-operator-route-audit.md`.
+Next derive the exact transition-and-pole estimates in Zetral notation and
+test whether any part follows from existing analytic bounds.
+
+## HP-03.24 — Fixed-low estimates do not prove the transition bound
+
+Compared the uniform-index requirements for `(R2)` and the transition-and-
+pole Schur block in arXiv:2611.13129v1 with Zetral's HP-02 bounds. The
+decompositions are different: the preprint uses prolate/near-self-dual
+directions, while HP-02 uses an ordinate-dependent diagonalization of the
+prime-side contrast pencil. HP-02's source bounds are fixed-pair/fixed-index;
+HP-02.7 shows coarse counts and sine separation do not control its moving
+inverse-metric sum. No change-of-basis estimate links these to the preprint's
+uniform-in-index Gram and Schur bounds. The HP-02.1 2x2 countermodel
+falsifies the generic inference from fixed-corner convergence to growing-
+block control, but says nothing negative about actual zeta data. Thus the
+existing records establish no part of `(R2)` beyond concepts already present
+in the source. Full dependency audit:
+`research/operators/HP03-24-no-transfer-from-fixed-low-bounds.md`.
+The selected next route is the distinct zero-independent-domain and
+root-chain multiplicity problem for Hedenmalm's theta pencil.
+
+## HP-03.25 — Local pair symmetry excludes joint graph cores
+
+After conjugating a positive smooth local density to ordinary `L^2`, write
+the source pair as `<BAf,Bg>=<Bf,BAg>` with the first- and second-order
+expressions `B` and `BA`. If a candidate domain were dense in the joint graph
+norm `||f||+||Bf||+||BAf||` on a common domain containing `C_c^infinity`,
+continuity would extend symmetry to all compact tests. HP-03.8's formal
+commutator calculation shows this is impossible for the theta coefficients.
+Thus any such symmetric local realization must be graph-non-core; ordinary
+`L^2` density alone is not ruled out. Nonlocal metrics are outside the
+result. Full statement and proof:
+`research/operators/HP03-25-local-pair-cannot-be-a-joint-graph-core.md`.
+Next test density and graph closure of the source's finite zero-generated
+span in candidate theta-defined spaces, without using it to define the
+ambient Hilbert space.
+
 ## Falsification and next designs
 
 1. Independently re-derive the boundary-value/zero correspondence, including

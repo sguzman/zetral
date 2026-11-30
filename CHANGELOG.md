@@ -1,5 +1,23 @@
 # Research history
 
+## 2026-11-30 — HP-03.21 endpoint kernel rate
+
+Extracted a uniform bounded-frequency Fourier witness for normalized lowest
+eigenvectors near a finite positive first zero crossing from Suzuki's scaled
+form compactness proof. This gives the local Weil kernel the matching
+existential lower order `sup_t J_a(t,t)>=c/lambda_a`, alongside the known
+upper bound. The constant is ineffective; no RH or novelty claim is made.
+Full derivation: `research/operators/HP03-21-endpoint-kernel-two-sided-rate.md`.
+
+## 2026-11-30 — HP-03.22 endpoint norm-resolvent convergence
+
+The scaled local forms converge in the Mosco sense at a finite positive
+first boundary. Prime translations are strongly continuous across their
+moving cutoff, and compact form embedding upgrades strong to norm-resolvent
+convergence. The finite-multiplicity endpoint nullspace projections
+therefore converge in norm. No simplicity or arithmetic zero correspondence
+is claimed. Full proof: `research/operators/HP03-22-endpoint-norm-resolvent-convergence.md`.
+
 ## 2026-11-27 — HP-02.3–.4 fixed-low pencil bounds
 
 For `L_N=N^2+U` with one fixed uniform offset, period counting and
@@ -983,3 +1001,52 @@ bounded, despite positive compact resolvent. This does not model the
 arithmetic Weil operator; it isolates the eigenfunction information needed
 for a quantitative lower bound. Full note:
 `research/operators/HP03-20-no-gap-only-kernel-lower-bound.md`.
+
+## 2026-11-30 — HP-03.21 endpoint kernel rate
+
+Extracted a uniform bounded-frequency Fourier witness for normalized lowest
+eigenvectors near a finite positive first crossing from Suzuki's scaled form
+compactness proof. This gives the local kernel the matching existential
+lower order `sup_t J_a(t,t)>=c/lambda_a`, alongside the known upper bound.
+The constant is ineffective; no RH or novelty claim is made. Full derivation:
+`research/operators/HP03-21-endpoint-kernel-two-sided-rate.md`.
+
+## 2026-11-30 — HP-03.22 endpoint norm-resolvent convergence
+
+The scaled local forms converge in the Mosco sense at a finite positive
+first boundary. Prime translations are strongly continuous across their
+moving cutoff, and compact form embedding upgrades strong to norm-resolvent
+convergence. The finite-multiplicity endpoint nullspace projections
+therefore converge in norm. No simplicity or arithmetic zero correspondence
+is claimed. Full proof:
+`research/operators/HP03-22-endpoint-norm-resolvent-convergence.md`.
+
+## 2026-11-30 — HP-03.23 uncertainty-operator route audit
+
+Reviewed Andrews–Connes–La Gatta, arXiv:2611.13129v1. The prolate
+uncertainty operator gives analytical upper bounds and a positive complement;
+the lower Fuchs-ladder bound and convergence to the xi target remain
+conditional, with the stated lower bound already implying RH. Their finite
+transition-and-pole Schur block is a clearly isolated open obstruction.
+Zetral's previous fixed-low results do not prove its uniform bounds. Source
+computations were not independently reproduced. Audit:
+`research/operators/HP03-23-recent-uncertainty-operator-route-audit.md`.
+
+## 2026-11-30 — HP-03.24 fixed-low transfer limitation
+
+Existing fixed-low arithmetic pencil estimates do not imply the uniform
+prolate transition-and-pole Schur bounds in the November preprint: the bases
+differ and there is no change-of-basis control. The earlier abstract
+2x2/close-pair models falsify only the generic inference, not actual zeta
+data. Pivoted to the unresolved zero-independent domain and root-chain
+multiplicity question for Hedenmalm's pencil. Audit:
+`research/operators/HP03-24-no-transfer-from-fixed-low-bounds.md`.
+
+## 2026-11-30 — HP-03.25 local-pair graph-core obstruction
+
+For every positive smooth local density, any domain satisfying the source
+pair identity must fail to be a joint graph core for the conjugated first-
+and second-order expressions: otherwise the identity extends to compact
+tests, contradicting the existing theta commutator audit. Dense non-core
+domains and nonlocal metrics remain open. Proof:
+`research/operators/HP03-25-local-pair-cannot-be-a-joint-graph-core.md`.

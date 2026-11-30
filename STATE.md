@@ -1,6 +1,6 @@
 # Research state
 
-## Current investigation checkpoint — XCV / HP-03 (updated 2026-11-29)
+## Current investigation checkpoint — XCV / HP-03 (updated 2026-11-30)
 
 Campaign XCIV/HP-02 is closed within its audit scope: the fixed-low Schur
 criterion and estimates are recorded, and the available fixed-pair/coarse
@@ -98,8 +98,43 @@ tend to zero while the supremum of Fourier-evaluation kernel diagonals stays
 bounded. Thus a quantitative lower bound for the Weil family must use
 structure of its near-null eigenvectors. Next: prove or falsify convergence
 of the rescaled local Weil ground states to a nonzero null vector at the
-first positivity boundary. Full records are in `research/CAMPAIGN-95.md` and
-the `HP03-18/19/20` operator notes.
+first positivity boundary. HP-03.21 extracts precisely that compactness from
+Suzuki's scaled Rayleigh-quotient proof: every sequence of normalized lowest
+eigenvectors approaching a finite positive first crossing has an L2-convergent
+subsequence to a normalized endpoint null mode. A compactness contradiction
+then gives a uniform bounded-frequency Fourier witness for all such ground
+states sufficiently near the endpoint, yielding `sup_t J_a(t,t) >= c/lambda_a`
+with existential `c>0`. This matches the known upper order but supplies no
+effective constant and does not prove RH. HP-03.22 proves Mosco convergence
+of the scaled local forms at this endpoint: they are a common closed
+logarithmic form plus uniformly bounded, strongly continuous translations
+and integral perturbations. The prime cutoff is strongly but not
+norm-continuous. Compact embedding gives collectively compact resolvents,
+which converge in norm; hence the full isolated endpoint nullspace projection
+converges with multiplicity. This does not show the nullspace is simple or
+corresponds to any zeta zero. Next investigate endpoint crossing
+multiplicity/parity and whether any source result relates its nullspace to
+arithmetic zero data. A primary-source check of Andrews–Connes–La Gatta,
+arXiv:2611.13129v1, identifies a related but distinct large-window route:
+the prolate/uncertainty operator controls a positive complement, while the
+remaining transition-and-pole Schur block is explicitly the RH-bearing
+obstruction. Their lower Fuchs-ladder estimate and ground-state-to-xi limit
+remain conditional; the first lower estimate already implies Weil positivity.
+Zetral's fixed-low results do not prove the required uniform moving-index
+bounds. HP-03.24 finds no valid transfer: HP-02 works in a different
+ordinate-dependent basis and only proves fixed-index bounds; its existing
+generic 2x2 coupling model already shows why fixed-corner convergence cannot
+control a growing block. This is a limitation of current estimates, not of
+the actual Weil form. Pivot next to the unresolved zero-independent domain
+and multiplicity problem for Hedenmalm's theta pencil. HP-03.25 proves a
+local-domain limitation: any positive smooth local-density domain satisfying
+the pair identity must fail to be a joint graph core for the first- and
+second-order differential expressions, since graph-core symmetry would
+extend to compact tests and contradict the audited theta commutator. Dense
+non-core domains and nonlocal metrics remain open. Next test whether the
+source's zero-generated span can be dense in a theta-defined Hilbert space
+while remaining non-core and preserving root chains. Full records are in
+`research/CAMPAIGN-95.md` and the `HP03-18` through `HP03-25` operator notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis
