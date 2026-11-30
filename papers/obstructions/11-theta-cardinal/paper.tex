@@ -9,7 +9,7 @@
 \newcommand{\norm}[1]{\lVert#1\rVert}
 \title{A theta-cardinal bound for spectral convergence\newline in Suzuki's localized Weil spaces}
 \author{Zetral Research Project}
-\date{25 November 2026 --- consolidated candidate proof, version 0.3}
+\date{25 November 2026 --- consolidated candidate proof, version 0.4}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -106,6 +106,80 @@ In particular the general rate improves by a factor $\log X/X$.
 The explicit constants in the next section apply to the original,
 weaker bound, not this refinement.
 
+\section{Lower bounds and strict finite-window separation}
+Put $\lambda_j=1/\gamma_j$, $\delta_j=\|(I-P_a)e_{\gamma_j}\|$,
+$D_n=\sum_{j\le n}\delta_j^2$, and $T_n=\sum_{j\le n}(t_{a,j}-\gamma_j)$.
+Whenever the first $n$ positive compression eigenvalues exist,
+\[
+t_{a,n}-\gamma_n\ge
+\gamma_n^2(\lambda_n-\lambda_{n+1})\delta_n^2.
+\]
+Indeed, choose a unit vector in the leading $n$ compression
+eigenvectors perpendicular to the first $n-1$ ambient coordinates.
+Its Rayleigh quotient is at least $\mu_{a,n}$ and at most
+$\lambda_{n+1}+(\lambda_n-\lambda_{n+1})\|P_a e_{\gamma_n}\|^2$.
+Reciprocation proves the claim.
+
+For sufficiently large $a$ one also has
+\[
+\gamma_1^2(\lambda_n-\lambda_{n+1})D_n
+\le T_n\le (4\gamma_n^2/\gamma_1)D_n.
+\]
+To see this, let $Q$ project onto the first $n$ ambient coordinates
+and $R$ be any rank-$n$ orthogonal projection. Its leakage
+$d=\operatorname{tr}(Q(I-R)Q)$ equals
+$\operatorname{tr}((I-Q)R(I-Q))$ by equality of ranks.
+The reducing decomposition of $C$ gives
+\[
+(\lambda_n-\lambda_{n+1})d
+\le \operatorname{tr}(CQ)-\operatorname{tr}(CR)
+\le(\lambda_1-L)d,
+\]
+where $L=-1/\gamma_1$. The leading compression projector has
+leakage at least $D_n$. For large $a$, projection of the ambient
+leading space is injective, and the projector onto its image has
+leakage exactly $D_n$: on the ambient leading space it agrees
+with $P_a$. Ky Fan's principle bounds the sum of inverse-eigenvalue
+errors between the two displayed constants times $D_n$.
+Since eventually $\mu_{a,j}\ge\lambda_j/2$, reciprocation and
+summation give the claimed inequalities.
+
+For strictness, import the local coercivity and entire Fourier
+representative results of Suzuki. If $\kappa_a>0$ is a lower
+bound on the ordinary local form, every sample vector $v\in M_a$
+has representative $F$ satisfying
+$|F(z)|\le\sqrt{2a/\kappa_a}e^{a|\Im z|}\|v\|$.
+Fix a target $\gamma$ of multiplicity $m$, and choose $k$
+distinct other ordinates $\rho_j$ within distance $R$ of it.
+Put $\omega(z)=\prod_j(z-\rho_j)$ and
+$\ell_j=\omega(\gamma)/((\gamma-\rho_j)\omega'(\rho_j))$.
+The interpolation remainder on $|z-\gamma|=3R$ gives
+\[
+|F(\gamma)-\sum_j\ell_j F(\rho_j)|
+\le E\|v\|,\qquad E=\sqrt{2a/\kappa_a}e^{3aR}2^{-k}.
+\]
+Indeed each denominator factor has modulus at least $2R$
+and each numerator factor at most $R$.
+The representing finite sample vector $h$ has squared norm
+$W^2=1/m+\sum_j|\ell_j|^2/m_{\rho_j}$ and target coordinate $1/m$.
+Thus $\|P_a h\|\le E$. Its orthogonal remainder
+$w=(I-P_a)h$ has norm at most $W$ and
+$|\langle e_\gamma,w\rangle|\ge1/\sqrt m-E$.
+For $E<1/\sqrt m$ this gives
+\[
+\|(I-P_a)e_\gamma\|^2\ge (1/\sqrt m-E)^2/W^2.
+\]
+The classical conditional positive proportion of simple zeros
+together with Riemann--von Mangoldt supplies $k\gg R\log R$
+for fixed $\gamma$ and large $R$ under RH
+\cite{distinct}. Hence $E\to0$ for fixed $a$.
+The individual lower bound proves $t_{a,n}>\gamma_n$
+whenever the eigenvalue exists. The witness uses the full
+orthogonal projection; the finite vector $h$ is not itself
+an exact annihilator. Neither the coercivity constant nor the
+interpolation coefficients are controlled here as $a$ grows,
+so no matching asymptotic lower rate is asserted.
+
 \section{Explicit constants}
 The theta series gives $|\Phi(x)|\le128y^{9/4}e^{-\pi y}$. Indeed $k\le2^{k-1}$ and $k^2-1\ge3(k-1)$ for integers $k\ge1$, so $k^4e^{-\pi(k^2-1)}\le4^{-(k-1)}$. Summing and using $4\pi^2+6\pi<88$ proves the stated bound. For $\alpha\le9/4$ and $Y\ge1$,
 \[
@@ -147,5 +221,8 @@ Five scalar inequalities supporting the variational and reciprocal steps were ke
 \bibitem{mori} R. Mori, \emph{Unconditional doubly exponential upper bounds for windowed Weil quadratic forms}, repository summary (accessed 25 November 2026), \url{https://github.com/moriryota/weil-window-upper-bounds}.
 \bibitem{ccm} A. Connes, C. Consani, H. Moscovici, \emph{Zeta spectral triples}, arXiv:2511.22755v1 (2025).
 \bibitem{kim} T. Kim et al., \emph{A numerical realization of Suzuki's Weil-quadratic-form operator}, arXiv:2607.24830v3 (2026).
+\bibitem{distinct} J. B. Conrey, A. Ghosh and S. M. Gonek,
+\emph{Simple zeros of the Riemann zeta-function},
+Proc. London Math. Soc., doi:10.1112/S0024611598000306.
 \end{thebibliography}
 \end{document}
