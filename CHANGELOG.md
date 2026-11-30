@@ -1289,6 +1289,17 @@ Manual proof; no Lean or independent human review. Notes:
 `research/operators/HP03-46-tempered-kernel-completion.md` and
 `research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md`.
 
+## 2026-11-30 — Hilbert–Pólya literature refresh
+
+Checked current primary arXiv records for the Suzuki numerical realization,
+Shi's finite Prime–Weil matrices, and the Andrews–Connes–La Gatta uncertainty
+operator. None removes the present spectral-correspondence gap: the first
+distinguishes two operators and reports numerical characteristic zeros, the
+second uses zero ordinates as inputs and leaves prime-to-zero transfer open,
+and the third's RH-bearing transition-and-pole block is already recorded in
+Zetral's audit. This is a scoped literature update, not a new mathematical
+result. Record: `research/discovery/2026-11-30-hilbert-polya-literature-refresh.md`.
+
 ## 2026-11-30 — RHA-SYN-01 Báez–Duarte spectral-synthesis literature audit
 
 Logged a recent author-posted theorem claiming the closed Báez–Duarte

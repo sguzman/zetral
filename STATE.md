@@ -236,7 +236,10 @@ rules out factorization through `D` on all compact tests into any target
 Hilbert space continuously embedded in distributions. A domain omitting all
 compact tests or a nonregular target remains open. Full notes:
 research/operators/HP03-46-tempered-kernel-completion.md and
-research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md.
+research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md. A
+2026-11-30 primary-source refresh of three recent Weil/HP operator papers
+found no result that removes this domain or correspondence gap; see
+research/discovery/2026-11-30-hilbert-polya-literature-refresh.md.
 HP-03.41 combines this range obstruction with the exact root-chain action to
 rule out the existing `H_comp` pullback metric unconditionally: nonreal
 eigenvalue, real Jordan chain, or (if all roots are simple real) a complete
