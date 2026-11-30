@@ -883,3 +883,62 @@ and endpoint conditions; the next canonical derivative has right residual
 multiplicity `m`. This is a boundary-pencil result, not an operator
 algebraic-multiplicity theorem or a claim of multiple zeta zeros. Full
 derivation: `research/operators/HP03-13-root-chains-and-zero-multiplicity.md`.
+
+## HP-03.14 — Real-zero form collapses lower root-chain directions (2026-11-29)
+
+For a hypothetical zero of order `m`, the multiplicity-weighted real-zero
+sampling form has rank one on the boundary-pencil root chain: the first
+`m-1` vectors are null and the top derivative has one nonzero matching
+sample. At a nonreal zero, all real samples vanish on the chain. This is a
+conditional obstruction to faithfulness of the HP-03.11 divisor form, not a
+claim that such zeros exist and not a no-go for other metrics. The HP-03.10
+displayed gauge formula was corrected to include `exp(-i alpha x)`; its
+sampling conclusions are unchanged. The recurrence and sample integral were
+independently rederived. Full note:
+`research/operators/HP03-14-root-chain-form-degeneracy.md`.
+
+## HP-03.15 — Finite-interval screw construction audit (2026-11-30)
+
+Under RH, Suzuki's interval Weil-form completions are isometric nested
+subspaces of the global Weil completion, and the minimal differentiation
+operators agree on the shared test core. This identifies a common Hilbert
+space setting, but does not identify self-adjoint extensions or prove
+strong-resolvent convergence. Zetral B5-14/15 treat different normalized
+Clark models and cannot establish Suzuki's locally uniform characteristic-
+function conjecture. The unclosed issue is continuity and convergence of raw
+off-real Fourier evaluations and deficiency vectors; Suzuki's §7.9 specifies
+no topology and notes possible reproducing-kernel blowup. Full audit and
+falsification designs:
+`research/operators/HP03-15-finite-interval-screw-limit-audit.md`.
+
+## HP-03.16 — Necessary blowup of unnormalized finite-interval kernels (2026-11-30)
+
+Under RH, bounded raw Fourier evaluation at any fixed nonreal point would,
+by the global Weil sampling isometry and Riesz representation, equal a
+tempered distribution supported on real zero frequencies. But its physical-
+space representative would be `exp(i z0 x)`, which grows exponentially
+on one tail and is not tempered. Thus raw evaluation is unbounded in the
+Weil norm. Rescaling gives tests with fixed nonzero off-real transform and
+Weil norm tending to zero, forcing Suzuki's unnormalized kernel diagonal to
+diverge along expanding intervals. This proves the §7.9 blowup possibility
+is necessary for raw evaluation, while leaving the permitted analytic
+normalization and Corollary 1.6 limit open. Full proof:
+`research/operators/HP03-16-nonreal-evaluation-unboundedness.md`.
+
+## HP-03.15 source correction and HP-03.17 strong-resolvent consequence (2026-11-30)
+
+A current-source check found Suzuki arXiv:2610.32704v1 (23 Oct 2026), newer
+than the version used in the initial HP-03.15 audit. Under RH it proves the
+finite-interval eigenvalue limit (Theorem 1.1), normalized distinct-zero
+product limit (Theorem 1.2), and normalized Xi-ratio limit including
+multiple zeros (Corollary 5.1). The proposed normalization-limit experiment
+is therefore closed; see the updated HP-03.15 audit.
+
+HP-03.17 derives strong-resolvent convergence for the local phase-pi
+self-adjoint operators extended by zero on the orthogonal complements in
+the common global Weil space. Suzuki's transported resolvents converge in
+norm and the nested-space projections converge strongly to identity; the
+zero-extension complement term thus vanishes strongly. This is an
+RH-conditional consequence, not norm-resolvent convergence, and the limit
+still has one eigendirection per distinct ordinate. Full derivation:
+`research/operators/HP03-17-zero-extension-strong-resolvent-limit.md`.

@@ -336,6 +336,129 @@ does not prove algebraic multiplicity for a self-adjoint realization or
 assert a multiple zeta zero exists. Full derivation:
 `research/operators/HP03-13-root-chains-and-zero-multiplicity.md`.
 
+## HP-03.14 — The real-zero form collapses lower root-chain vectors
+
+At a zero `alpha_0` of order `m`, the normalized parameter derivatives
+`u_j=(1/j!) partial_alpha^j u|_(alpha_0)` give pencil root vectors for
+`0<=j<m`. In gauge variables `g_j=u_j/w`, the differential recurrence and
+the adjoint sampling identity imply
+
+    (gamma+alpha_0) F_gamma(g_0)=-i Xi(gamma)=0,
+    (gamma+alpha_0) F_gamma(g_j)=-F_gamma(g_(j-1)).
+
+Thus every real-zero sample vanishes unless `gamma=-alpha_0`. At the matching
+real zero, integration by parts in the finite parameter-derivative expansion
+gives `F_(-alpha_0)(g_j)=i Xi^(j+1)(alpha_0)/(j+1)!`. The derivative vanishes
+for `j<m-1` and is nonzero for `j=m-1`. Since `Xi` is even, the matching
+real zero has the same multiplicity. Therefore the multiplicity-weighted
+HP-03.11 form has rank one on the `m`-vector chain. If `alpha_0` is nonreal,
+there is no matching real sample and the whole chain is null.
+
+This is conditional on a zero of the indicated type and does not assert that
+any multiple or off-line zero exists. It falsifies faithfulness only for the
+specific real-zero-divisor form on these pencil vectors; other metrics and a
+zero-independent operator realization remain open. Domain membership uses
+the HP-03.11 cutoff/Fourier-Schwartz argument extended to finitely many
+parameter derivatives. Full note: `research/operators/HP03-14-root-chain-form-degeneracy.md`.
+The sample identity was independently rederived. No numerical computation,
+Lean proof, or independent human review was performed.
+
+## HP-03.15 — Suzuki finite-interval limit audit
+
+Precise question: do Suzuki's finite-interval screw-function spaces and
+operators fall under Zetral's existing B5-14/15 strong-resolvent limit, or
+can their local characteristic-function conjecture be connected rigorously
+to the global Weil completion?
+
+Under RH, Weil's criterion gives a nonnegative form, and Suzuki's positivity
+of each `A_a` permits `lambda=0`. Because the interval test spaces are nested
+and carry the exact same Weil form, their completions embed isometrically
+into one another and densely into the global Weil completion. The minimal
+differentiation operators agree on their common test core. This follows
+directly from definitions; it is not a self-adjoint extension or convergence
+theorem. B5-14/15 concern different normalized shifted/heat Clark models
+embedded in Hardy space, so their strong-resolvent results do not transfer.
+Suzuki's global de Branges identification uses zero-sampling data and does
+not by itself make raw off-real Fourier evaluation continuous. His §7.9
+explicitly leaves the kernel convergence topology open and notes possible
+blowup. Full audit: `research/operators/HP03-15-finite-interval-screw-limit-audit.md`.
+
+The next experiment is analytic: under RH, seek either (a) compact-uniform
+bounds for `J_a(z,z)=sup |vhat(z)|^2/Q_W(v)` plus convergence of the
+normalized deficiency vectors, or (b) a sequence `v_a` with `Q_W(v_a)->0`
+and a fixed nonzero off-real Fourier value. The former could support the
+conjectured limit; the latter falsifies local boundedness. Prerequisites are
+Suzuki's finite/global form identifications and the exact local-to-global
+maps. Expected information gain is high because it tests the missing bridge
+between a recent operator construction and the claimed Xi-related limit.
+Acceptance requires a stated topology and proof of the normalized limit
+matching Corollary 1.6, or a rigorous countersequence/obstruction. Verify
+constants, embeddings and use of RH; numerical scans are not probative.
+
+## HP-03.16 — Forced blowup of raw nonreal evaluation
+
+Under RH, the global Weil sampling isometry gives
+`Q_W(v)=sum_gamma m_gamma |vhat(gamma)|^2` for compactly supported smooth
+`v`. If evaluation at a fixed nonreal `z_0` were bounded in this norm, the
+Riesz theorem would represent it by a weighted square-summable sequence on
+real zero ordinates. The resulting Fourier series defines a tempered
+distribution, by the multiplicity-count bound `O(T log T)`. Fourier duality
+would identify that tempered distribution with `exp(i z_0 x)`, which grows
+exponentially on one tail and is not tempered. Therefore evaluation is
+unbounded. Rescaling gives `v_n` with `vhat_n(z_0)=1` and `Q_W(v_n)->0`;
+their support radii must tend to infinity. Hence Suzuki's raw local kernel
+satisfies `J_(a_n)(z_0,z_0)->infinity` on a sequence `a_n->infinity`.
+
+This proves the raw-kernel blowup anticipated as a possibility in Suzuki
+§7.9 is necessary under RH. It does not rule out the analytic normalization
+allowed in Corollary 1.6, establish a normalized kernel limit, or imply
+strong-resolvent convergence. The key dependencies are the global sampling
+isometry and the weighted Riemann-von Mangoldt bound; the temperedness
+estimate and rescaling were independently checked. No numerical or Lean
+work was used and no novelty claim is made. Full proof:
+`research/operators/HP03-16-nonreal-evaluation-unboundedness.md`.
+
+### Current-source correction — Suzuki arXiv:2610.32704v1
+
+The earlier HP-03.15 audit read Suzuki's 2606.09096v4 heuristic discussion,
+but the author had already published a newer preprint on 23 Oct 2026. The
+newer paper proves, under RH, monotone local eigenvalue convergence to each
+distinct ordinate (Theorem 1.1), locally uniform convergence of the
+normalized spectral function to the distinct-zero canonical product
+(Theorem 1.2), and the normalized `Xi/(Xi+Xi')` limit including multiple
+zeros (Corollary 5.1). Thus the open-conjecture claims in HP-03.15 and the
+normalization task in HP-03.16 are superseded; the raw-evaluation blowup
+remains a compatible explanation for why normalization is necessary. Full
+comparison: `research/operators/HP03-15-finite-interval-screw-limit-audit.md`.
+
+The earlier falsification designs below that ask to establish the
+characteristic-function limit are historical and closed by this source
+check. The active question is multiplicity: can a zero-independent domain or
+fiber construction preserve the analytic root chains of HP-03.13 while
+retaining self-adjointness, completeness and no extra spectrum? Begin with
+the exact domains in Suzuki's v1 and the pencil-chain vectors; determine
+whether the global sampling quotient collapses their lower jets, and test
+any proposed construction against the primary-source operator domains.
+
+## HP-03.17 — Strong-resolvent convergence after zero extension
+
+Let `M_a` be the image of the local Weil space in the global completion,
+`P_a` its orthogonal projection, and `A_a` the phase-pi local
+self-adjoint differentiation extension. Extend `A_a` to the global space by
+the direct sum of `j_a A_a j_a^*` on `M_a` and zero on `M_a^perp`. For
+nonreal `z`, its resolvent is
+
+    j_a(A_a-z)^(-1)j_a^* - z^(-1)(I-P_a).
+
+Suzuki's Remark 4.1 gives norm convergence of the first term to the global
+resolvent, and the nested dense spaces give `P_a -> I` strongly, so the
+second term vanishes strongly. This proves strong-resolvent convergence on
+one global Hilbert space. The source notes that transported resolvents omit
+the complement term; this zero-extension argument is an additional direct
+consequence, not attributed as an explicit theorem of the paper. It is
+RH-conditional, not norm-resolvent convergence, and not an RH proof. Full
+derivation: `research/operators/HP03-17-zero-extension-strong-resolvent-limit.md`.
+
 ## Falsification and next designs
 
 1. Independently re-derive the boundary-value/zero correspondence, including

@@ -72,11 +72,23 @@ derivatives supply a root chain matching `ord_alpha Xi` under the source
 endpoint conditions. Whether a zero-independent closed operator preserves
 that chain remains open. Full note:
 `research/operators/HP03-13-root-chains-and-zero-multiplicity.md`.
-Next: compare the recent finite-interval screw-function approach against
-existing local operator-limit results, then investigate whether a
-zero-independent operator domain preserves these pencil root chains.
-Full records: `research/CAMPAIGN-94-CLOSURE.md` and
-`research/CAMPAIGN-95.md`.
+HP-03.14 audits the HP-03.11 real-zero form on hypothetical chains: at a
+real zero of order `m`, the form has rank one on the `m` chain; a nonreal
+chain is null. This conditionally refutes faithfulness of that divisor-built
+form, not other constructions. HP-03.15 audited Suzuki's finite-interval
+construction against older Zetral models, then a current-source check found
+the newer Suzuki arXiv:2610.32704v1 (23 Oct 2026), which already proves the
+finite-interval eigenvalue convergence and normalized Xi-ratio limit under
+RH. HP-03.16 independently derives that raw nonreal Fourier evaluation is
+unbounded in the global Weil norm; this is compatible with, and motivates,
+the source's analytic normalization. HP-03.17 derives strong-resolvent
+convergence of the local phase-pi operators extended by zero on orthogonal
+complements, from Suzuki's transported norm-resolvent limit and `P_a -> I`
+strongly. This is RH-conditional and still gives one eigendirection per
+distinct ordinate. Next: investigate whether a zero-independent realization
+can preserve the analytic root-chain multiplicity from HP-03.13. Full
+records: `research/CAMPAIGN-95.md` and the three `HP03-15/16/17` operator
+notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis
