@@ -72,3 +72,11 @@ P08-B endpoint multiplier audit now persisted at [08b-endpoint-multiplier/AUDIT.
 P09 relative-pencil transfer audit is recorded at [09-relative-pencil-transfer/AUDIT.md](09-relative-pencil-transfer/AUDIT.md). It is a negative result about what fixed-low convergence fails to imply; the moving high-block/coupling bounds remain open. No standalone paper is recommended.
 
 P08 completed verification at run 46316821364 (PDF+Lean and P06 rational benchmark) and 46316821371 (independent bootstrap/Rust/precision checks). Both P08-A and P08-B three-page PDFs visually inspected, embedded fonts and no clipping. P09 negative transfer audit recorded; no spectral-transfer theorem or standalone publication pending the moving-block estimates.
+
+## P11 and P12 disposition
+
+P11: retain [theta-cardinal manuscript](11-theta-cardinal/paper.tex) and [PDF](11-theta-cardinal/paper.pdf), with [certification audit](11-theta-cardinal/AUDIT.md). Campaign IV methods are supporting material, not a separate numerical certificate.
+
+P12: retain one consolidated [phase-resonance manuscript](12-phase-resonance/paper.tex) and [PDF](12-phase-resonance/paper.pdf), integrating VII–IX. PDF persisted at 87f0ecc0e76690110f03b5840c1aafa4e0f870dc. Distinct ordinates versus xi multiplicities are separated; the fixed-phase scale remains unresolved. Synthetic paired models are not Weil counterexamples. Source imports and novelty require independent review; no new Lean proof or visual QA claimed.
+
+14/22 editorial clusters dispositioned, 14 tracked canonical manuscript PDFs. Remaining P13–15, P17–18, P20–22. These counts describe editorial disposition, not publication readiness.
