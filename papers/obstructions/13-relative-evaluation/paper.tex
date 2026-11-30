@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Relative evaluation growth and coercivity threshold obstructions in localized Weil spaces}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 Assume RH and the local sampling and inverse-compression framework
@@ -100,9 +100,48 @@ In particular $B(a)\sim c e^{2a}$ with $c>0$ would suffice.
 Conversely bounded $L$ along a sequence forces
 $B(a-h)\le B(a)/2+O_h(1)$ for each fixed $h$.
 No such uniform relative regularity is proved here.
-The synthetic ramp obstruction from Campaign X is reserved
-for the next revision. The fixed-phase resonance consequence
-is conditional on the companion manuscript's detuning identity.
+\section{Continuous scalar countermodel}
+Fix $K>\pi$ and put $B(a)=Ke^{2a}+S(a)$, where $S$ starts
+at zero and increases linearly by $2B_n$ on each interval
+$[n,n+w_n]$, $n\ge2$, with $B_n=B(n)$ and $w_n=e^{-4B_n}$.
+Between ramps $S$ is constant. Its post-ramp values satisfy
+$S_n=3S_{n-1}+2Ke^{2n}$; since $3<e^2$, this gives
+$Ke^{2a}\le B(a)\le C e^{2a}$ for $a\ge2$.
+Define $M=e^B$ and $N(a)=\sup_{0<h<a}hM(a-h)$.
+Both are nondecreasing and the nested-window inequality holds.
+For $h\le\epsilon$, the normalized product $hM(a-h)/M(a)$
+is at most $\epsilon$. For $h\ge\epsilon$ it is bounded by
+$a\exp[-Ke^{2a}(1-e^{-2\epsilon})]$. Hence $N/M\to0$.
+At the ramp endpoint $a_n=n+w_n$ one has
+$3B_n\le B(a_n)\le4B_n$ eventually. Splitting the supremum
+at $h=w_n$ yields
+\[
+L(a_n)\le\max(e^{-4B_n},a_n^2e^{-B_n})\to0.
+\]
+Indeed for short shifts use $h^2e^{B(a_n)}$, and for longer
+shifts use $h^2e^{2B_n-B(a_n)}$.
+This continuous scalar example obeys the comparison and
+growth bounds but fails pointwise divergence. It is not a
+realization of the Weil form.
+
+\section{Conditional spectral consequence}
+The companion phase-resonance identity gives
+$M(\tau_0-\gamma)=\gamma(1+\gamma^2)L+o(1+L)$
+for each fixed positive distinct ordinate $\gamma$.
+Outside the finite-measure exceptional set for any fixed
+$0<\kappa<1$, $L\to\infty$. Thus at fixed $\tau=\gamma$,
+the detuning is negative and asymptotic to
+$-\gamma(1+\gamma^2)d_a^2$, with $M|\tau-\tau_0|\to\infty$.
+The lower mode escapes and the upper is retained, and the
+gap is asymptotic to $\gamma(1+\gamma^2)d_a^2$.
+This uses the inherited resonance identities, with no
+uniformity in $\gamma$ and no all-window assertion.
+The exceptional-set estimate is
+$O_\kappa(X_A^{7\delta/4}(\log X_A)^{\delta/2}
+e^{-\pi\delta X_A})$, where $X_A=e^{2A}$.
+More generally a shift $h(a)$ with $\log(1/h(a))=o(B(a))$
+and $\liminf B(a-h(a))/B(a)>1/2$ would suffice for
+pointwise divergence; such control remains open.
 No independent proof review, formal verification, or novelty
 claim is made. Source normalizations are inherited from the
 pinned Campaign X audit, not independently rechecked here.
