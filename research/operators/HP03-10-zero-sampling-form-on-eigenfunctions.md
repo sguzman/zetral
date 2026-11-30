@@ -16,7 +16,7 @@ Put `w(x)=Theta_00(i exp(2x))=exp(-phi(x))` and
 
     u_alpha(x)=exp(-i alpha x) H_alpha(x),
     H_alpha(x)=integral_(-infinity)^x exp(i alpha y) w(y) dy,
-    g_alpha(x)=H_alpha(x)/w(x).
+    g_alpha(x)=exp(-i alpha x)H_alpha(x)/w(x)=u_alpha(x)/w(x).
 
 The gauge operator is `A=D+i phi'`, `D=-i d/dx`, and its eigenfunction
 equation is
