@@ -459,6 +459,40 @@ consequence, not attributed as an explicit theorem of the paper. It is
 RH-conditional, not norm-resolvent convergence, and not an RH proof. Full
 derivation: `research/operators/HP03-17-zero-extension-strong-resolvent-limit.md`.
 
+## HP-03.18 — Local spectral norming weights recover multiplicity
+
+A fresh primary-source search found Suzuki, *The Local Weil Explicit Formula
+and Related Structures*, arXiv:2611.33001v1, submitted 2026-11-24. Under RH,
+Theorem 1.1 represents the Weil distribution using local self-adjoint
+eigenvalues with weights `1/J_a(t,t)`. Proposition 2.3 proves, for each fixed
+positive distinct ordinate `gamma_n`,
+
+    gamma_(a,n) -> gamma_n,
+    J_a(gamma_(a,n),gamma_(a,n)) -> 1/m_(gamma_n).
+
+Thus the reciprocal local kernel diagonal recovers analytic multiplicity in
+the spectral measure even though each operator eigenspace stays one
+dimensional. An independent audit of the projection proof and a quantitative
+stability inequality are recorded in
+`research/operators/HP03-18-spectral-norming-weights-recover-multiplicity.md`.
+The bound is in terms of the local/global rank-one projection error and
+eigenvalue gap; no arithmetic rate for either is obtained. An abstract
+Hilbert-Schmidt diagonal model shows that strong projection convergence and
+Hilbert-Schmidt compactness alone permit arbitrarily slow rates, so the
+available qualitative compression theorem cannot give an effective rate by
+itself. An arithmetic-specific estimate remains open. Next: independently
+audit arXiv:2611.33001v1 Theorem 1.3, its RH-equivalent uniform
+reproducing-kernel diagonal bound, as a distinct analytical criterion. HP-03.19
+reconstructs both implications, exposes the imports (Weil/Yoshida positivity,
+continuity of `lambda_a`, compact resolvent and form-core approximation), and
+derives a stronger fixed-rational-frequency blow-up witness when RH fails.
+The criterion is equivalent to strict coercivity at each positive-range
+endpoint; it is not a finite arithmetic certificate. Full audit:
+`research/operators/HP03-19-kernel-diagonal-criterion-for-RH.md`. Next:
+seek quantitative upper and lower bounds for the kernel supremum near a first
+zero eigenvalue, using the fixed-frequency near-null witness and the source's
+upper estimate `sup_t J_a(t,t)<=2a/lambda_a`.
+
 ## Falsification and next designs
 
 1. Independently re-derive the boundary-value/zero correspondence, including

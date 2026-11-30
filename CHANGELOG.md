@@ -942,3 +942,32 @@ zero-extension complement term thus vanishes strongly. This is an
 RH-conditional consequence, not norm-resolvent convergence, and the limit
 still has one eigendirection per distinct ordinate. Full derivation:
 `research/operators/HP03-17-zero-extension-strong-resolvent-limit.md`.
+
+## HP-03.18 — Local spectral weights recover zero multiplicity (2026-11-30)
+
+The literature check found Suzuki's new arXiv:2611.33001v1 (24 Nov 2026).
+Under RH, Theorem 1.1 gives an exact local Weil explicit formula with
+spectral mass `1/J_a(t,t)` at each simple local eigenvalue. Proposition 2.3
+proves `J_a(gamma_(a,n),gamma_(a,n)) -> 1/m_gamma_n`, so the spectral mass
+tends to the analytic multiplicity even though the global operator's
+eigenspaces are one-dimensional. The projection proof was independently
+audited, and an error inequality in terms of projection and eigenvalue
+errors was derived. No effective arithmetic rate or operator eigenspace
+multiplicity result is claimed. Full note:
+`research/operators/HP03-18-spectral-norming-weights-recover-multiplicity.md`.
+An abstract Hilbert-Schmidt diagonal model further shows that qualitative
+strong convergence of projections supplies no universal rate. The next
+audit is the same paper's separate RH criterion via uniform boundedness of
+local reproducing-kernel diagonals.
+
+## HP-03.19 — Local kernel boundedness criterion for RH (2026-11-30)
+
+Independently reconstructed Suzuki arXiv:2611.33001v1, Theorem 1.3 and
+Corollary 3.1: under the cited Weil/Yoshida positivity, continuity of the
+lowest local eigenvalue, compact resolvent, and form-core assumptions, RH is
+equivalent to uniform boundedness of `J_a(t,t)` over each interval range
+whose preceding forms are positive. The RH direction gives
+`J_a(t,t)<=2R/lambda_R`. If RH fails, a first zero mode and form-core
+approximants force blow-up at one fixed rational frequency. This is an
+equivalent criterion, not a proof or finite certificate. Full audit:
+`research/operators/HP03-19-kernel-diagonal-criterion-for-RH.md`.

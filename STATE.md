@@ -84,11 +84,19 @@ unbounded in the global Weil norm; this is compatible with, and motivates,
 the source's analytic normalization. HP-03.17 derives strong-resolvent
 convergence of the local phase-pi operators extended by zero on orthogonal
 complements, from Suzuki's transported norm-resolvent limit and `P_a -> I`
-strongly. This is RH-conditional and still gives one eigendirection per
-distinct ordinate. Next: investigate whether a zero-independent realization
-can preserve the analytic root-chain multiplicity from HP-03.13. Full
-records: `research/CAMPAIGN-95.md` and the three `HP03-15/16/17` operator
-notes.
+strongly. A fresh source check found Suzuki arXiv:2611.33001v1 (24 Nov
+2026): under RH, Proposition 2.3 proves the local reproducing-kernel diagonal
+at the nth local eigenvalue tends to `1/m_gamma`, so the local explicit-
+formula atom weight tends to the analytic multiplicity. HP-03.18 audits this
+projection argument and derives a stability bound; generic Hilbert-Schmidt
+compression permits arbitrarily slow rates. HP-03.19 audits the same paper's
+RH criterion via uniform local kernel bounds and derives a fixed rational
+frequency blow-up witness at a hypothetical first positivity boundary. This
+is an equivalence, not a finite certificate or proof of RH. Next: seek
+quantitative two-sided kernel-diagonal bounds in terms of the lowest local
+eigenvalue near zero. Full records are in `research/CAMPAIGN-95.md` and
+`research/operators/HP03-18-spectral-norming-weights-recover-multiplicity.md`,
+`research/operators/HP03-19-kernel-diagonal-criterion-for-RH.md`.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis
