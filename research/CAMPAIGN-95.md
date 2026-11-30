@@ -1299,3 +1299,24 @@ surviving metric still needs extension through `L` and exact spectral
 correspondence. The
 results are manual and await
 independent human review; they do not rule out another metric or prove RH.
+
+## HP-03.55 — Mellin-Hilbert form of the opposite-root Gram value
+
+The unresolved opposite-root entry from HP-03.48 has the exact logarithmic
+scale representation
+
+    H(a)=integral_R |zeta(1/2+i a exp(v))|^2 / sinh(v) dv,
+
+for a positive real zero `a`, with no principal value needed because the zero
+removes the apparent singularity. Equivalently it is the antisymmetric
+log-frequency difference integral. On Schwartz functions the corresponding
+principal-value convolution has Fourier multiplier
+`i pi tanh(pi xi/2)`, so it is bounded and skew-adjoint on `L2(dy)`. The
+zeta-derived function is not in that L2 space; the multiplier theorem is not
+applied to it. This is an exact reformulation, not a sign theorem: positivity
+of the zeta modulus square gives no sign under the odd kernel. No numerical
+work was run. Next: construct a reproducible interval quadrature and explicit
+tail bound at a certified simple positive zero, or derive an analytic sign
+criterion; a nonzero enclosure would falsify this candidate form's
+opposite-pair symmetry only. Detailed derivation and prior-art scope:
+`research/operators/HP03-55-mellin-hilbert-form-of-opposite-root-gram.md`.

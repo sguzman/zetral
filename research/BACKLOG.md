@@ -556,6 +556,16 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
 - **Acceptance / verification:** Exact counterexample to the displayed sum majorant's uniformity, plus an independent fixed-shift derivation with all assumptions and scope stated. Do not infer that the source theorem is false.
 - **Result / disposition:** Accepted as a scoped proof audit. Eq. (46)'s displayed absolute majorant is nonuniform near integer `T/(2 pi)` unless an unstated separation or alternate estimate is added. This does not refute Theorem 1.3. The fixed-shift Ingham formula independently recovers HP-03.50's two-term asymptotic with `O_{alpha,beta}(T^(-1/2) log^2 T)` after normalization. The constant remains implicit. Full note: `research/operators/HP03-54-shifted-moment-endpoint-audit.md`. No replacement endpoint estimate, numerical work, Lean proof, independent human review or novelty claim.
 
+### HP-03.55 — Log-scale singular-integral reformulation (completed analytic reduction; sign open)
+
+- **Question / hypothesis:** Can the opposite-root Gram value from HP-03.48 be put in a standard Mellin/Fourier operator form that clarifies its symmetry test and supports rigorous falsification?
+- **Evidence / prerequisites:** HP-03.48 defines `H(a)=2a integral_0^infinity |zeta(1/2+ix)|^2/(x^2-a^2) dx` at a positive real zero `a`; HP-03.49 rules out a direct positive-second-moment sign argument. Log substitution `x=a exp(v)` gives the odd `csch(v)` kernel.
+- **Expected information gain:** Either an analytic sign/nonvanishing criterion or a rigorous single-pair counterexample to this candidate Gram symmetry; also isolates precisely why positivity of the integrand is insufficient.
+- **Design / falsification:** Derive the scale change, endpoint convergence and Fourier multiplier independently. Then attempt an analytic sign argument; alternatively, use a certified zero interval, root-factor treatment near `v=0`, complex-ball quadrature on compact intervals and an explicit convexity tail on a hosted runner. A nonzero enclosure falsifies only this form's opposite-pair condition.
+- **Dependencies:** HP-03.48/.49; certified isolating interval for a simple positive zeta zero; reproducible Nix/CI interval arithmetic and explicit tail constants for computation.
+- **Acceptance / verification:** Exact transform derivation with domain caveat and prior-art check; for computation, a rigorous enclosure excluding zero, independent replay, raw failure artifacts and compact CI summary. Do not apply the `L2` multiplier theorem to the zeta-derived non-`L2` function.
+- **Result / disposition:** Exact log-scale formula and multiplier `i pi tanh(pi xi/2)` derived; skew-adjoint bounded operator on `L2` test space, but no sign result on the zeta-derived function. No numerical run, Lean proof, independent human review or novelty claim. Full note: `research/operators/HP03-55-mellin-hilbert-form-of-opposite-root-gram.md`. Next test: analytic sign criteria versus certified hosted quadrature.
+
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 
 - **Question / hypothesis:** Does the pinned zero-density theorem for quadratic twists give the uniform bad-prime count needed to choose a twist with no zero in the target rectangle, under exactly the modulus and class assumptions?
