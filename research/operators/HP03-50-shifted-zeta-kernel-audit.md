@@ -140,6 +140,25 @@ For a fixed pair of zero ordinates, any finite-window symmetric model must
 therefore use one of a finite exceptional set. The sets for different pairs
 have not been compared, so a common exceptional `T` is not yet excluded.
 
+In the only multiplicity case compatible with a faithful symmetric model,
+the zero ordinates are simple. For distinct simple real zeros `alpha,beta`,
+Taylor expansion at `t=0` gives
+
+    g(t) = c_2 t^2 + c_3 t^3 + c_4 t^4 + O(t^5),
+    c_2 = zeta'(1/2+i alpha) conjugate(zeta'(1/2+i beta)) != 0,
+
+where the nonzero leading coefficient follows from simplicity. Since the
+integral is over a symmetric interval, its odd Taylor terms cancel, and hence
+
+    K_zeta(alpha,beta;T)
+      = c_2 T^2/3 + O(T^4).
+
+Therefore this fixed-pair Gram entry is also nonzero for all sufficiently
+small positive `T`. Under RH and simplicity, any exceptional window for a
+chosen zero pair must lie in a compact interval bounded away from both zero
+and infinity. This does not show the exceptional set is empty, but makes a
+rigorous interval search for that finite interval a better-defined option.
+
 The sign and phases were checked from the exact chi ratio on both tails; the
 negative tail contributes the same power `|t|^(-i d)`, not its conjugate.
 The error in Theorem 1.3 is `o(T)` for `epsilon<1/6`, and integrating the

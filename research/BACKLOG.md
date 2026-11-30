@@ -486,7 +486,11 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   large `T`. Analyticity in `T` then shows each fixed pair can be orthogonal
   at only finitely many positive window lengths. Thus a single-window model
   must lie in the finite exceptional set for each pair; whether distinct
-  pair-exception sets have a common member is open. Full audit:
+  pair-exception sets have a common member is open. Under the necessary simple
+  real-zero branch, Taylor expansion also makes each pair's Gram entry
+  `zeta'(rho_alpha) conjugate(zeta'(rho_beta)) T^2/3+O(T^4)` near `T=0`, so
+  no small-window accumulation is possible and exceptions lie in a compact
+  interval bounded away from zero. Full audit:
   `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
 - **Expected information gain:** Either derive a concrete self-adjoint
   realization from the shift generator and prove its exact zero
@@ -496,9 +500,10 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   `alpha -> (t -> zeta(1/2+i(alpha+t)))`. Test whether its derivative at a
   simple zero and the natural translation generator define a closed invariant
   subspace. The large-window asymptotic leaves only finitely many exceptional
-  windows for each fixed pair. Compare the exceptional sets for two distinct
-  zero pairs analytically or with rigorous intervals on hosted CI; disjoint
-  sets would rule out every finite-T metric in this feature family. Then
+  windows for each fixed pair. Under simplicity they lie in a compact
+  interval bounded away from zero. Compare the exceptional sets for two
+  distinct zero pairs analytically or with rigorous intervals on hosted CI;
+  disjoint sets would rule out every finite-T metric in this feature family. Then
   prove symmetry, self-adjointness, and both directions of the spectral
   correspondence for any surviving construction. Check that the candidate
   does not merely reproduce continuous shifts or encode the zero through its

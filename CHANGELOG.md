@@ -1328,8 +1328,9 @@ continuous feature family in a symmetric operator. The discrete zero-indexed
 family is also nonorthogonal for sufficiently large windows: Theorem 1.3
 gives a two-term oscillatory asymptotic with unequal term magnitudes for each
 fixed distinct pair. Analyticity implies each pair has only finitely many
-exceptional positive window lengths; a common exception across pairs remains
-open. Full note:
+exceptional positive window lengths. Under simple zeros, a Taylor expansion
+rules them away from zero as well, leaving a compact interval per pair; a
+common exception across pairs remains open. Full note:
 `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
 
 ## 2026-11-30 — Hilbert–Pólya literature refresh

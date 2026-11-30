@@ -1207,6 +1207,11 @@ large `T`. Analyticity in `T` shows each pair has only finitely many positive
 exceptional window lengths. A common exceptional `T` for all zero pairs is
 not excluded. Full audit:
 `research/operators/HP03-50-shifted-zeta-kernel-audit.md`.
+Under the simple-real-zero condition required by a faithful symmetric model,
+the Taylor expansion at `T=0` gives a nonzero `T^2` leading Gram coefficient.
+Thus each fixed pair's finite exceptional set is contained in a compact
+interval bounded away from both endpoints `0` and `infinity`. Comparing
+those intervals for two pairs is the next falsification target.
 
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is

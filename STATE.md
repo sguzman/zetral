@@ -267,8 +267,12 @@ entry is nonzero for all sufficiently large `T`. This rules out symmetric
 orthogonalization of the discrete zero family in the large-window regime;
 analyticity in `T` sharpens this: for each fixed pair, only finitely many
 positive window sizes can make its entry zero. A common exceptional window
-for all pairs is not ruled out. Next compare exception sets for two zero pairs
-and test derivative-feature/shift-generator constructions.
+for all pairs is not ruled out. Under the necessary simple-real-zero branch,
+Taylor expansion at `T=0` gives a nonzero leading term
+`zeta'(rho_alpha) conjugate(zeta'(rho_beta)) T^2/3`, so exceptions lie in a
+compact interval bounded away from zero and infinity. Next compare exception
+sets for two zero pairs and test derivative-feature/shift-generator
+constructions.
 Records: research/operators/HP03-47-bounded-form-nonminimality-no-go.md and
 research/operators/HP03-48-gamma-uncompression-form.md and
 research/operators/HP03-49-second-moment-scope-audit.md and
