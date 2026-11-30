@@ -282,11 +282,25 @@ domains. HP-03.52 sharpens the small-T argument: for a pair of simple
 critical-line zeros and any `r<1/2`,
 `|K(T)-c2*T^2/3|<=M_r*T^4/120`, giving the explicit lower cutoff
 `min(r,sqrt(40*|c2|/M_r))`; no numerical interval certificate was run, and
-the large-T cutoff remains ineffective. Next compare the finite-window
-exception sets and investigate a genuinely different zero-independent
-operator framework. Records:
+the large-T cutoff remains ineffective. HP-03.53 derives the exact
+large-window cutoff that
+would follow from explicit constants in a `T^(-1/4)+log(T)/T` remainder and
+audits the cited proof: its theorem and proof use unquantified O/ll constants,
+including Riemann–Siegel and divisor/convexity bounds. No explicit cutoff is
+available from the citation as stated, but extracting constants remains
+possible. HP-03.54 found that Dutta–Ghoshal–Rajkumar Eq. (46)'s divisor-sum
+majorant is not uniform as `T/(2pi)` approaches an integer unless an
+unwritten endpoint treatment is supplied. This does not refute their theorem:
+the paper quotes Ingham's fixed-shift formula, which independently yields
+the HP-03.50 asymptotic with normalized error `O(T^(-1/2) log^2 T)` for each
+fixed pair. The error constant remains implicit. Next try explicitifying the
+fixed-shift bound or repairing the moving-endpoint estimate; alternatively
+compare two pair-exception sets analytically and pivot to a different
+zero-independent operator framework. Records:
 `research/operators/HP03-51-derivative-feature-shift-generator-audit.md`,
-`research/operators/HP03-52-explicit-small-window-cutoff.md`.
+`research/operators/HP03-52-explicit-small-window-cutoff.md`,
+`research/operators/HP03-53-effective-large-window-cutoff-audit.md`,
+`research/operators/HP03-54-shifted-moment-endpoint-audit.md`.
 Records: research/operators/HP03-47-bounded-form-nonminimality-no-go.md and
 research/operators/HP03-48-gamma-uncompression-form.md and
 research/operators/HP03-49-second-moment-scope-audit.md and

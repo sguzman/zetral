@@ -536,6 +536,26 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
 - **Acceptance / verification:** Prove `|K(T)-c2*T^2/3|<=M_r*T^4/120` for `0<T<=r<1/2` and state the resulting nonzero interval exactly. Machine certificate and common-window exclusion are separate acceptance steps.
 - **Result / disposition:** Accepted as an analytic inequality conditional on the named simple critical-line zeros; no RH assumption is used beyond having those zeros on the line. The cutoff is `min(r,sqrt(40|c2|/M_r))` when `M_r>0`, with the stated `M_r=0` case. Remainder integrals and factor 40 were independently recomputed by hand. No numerical certificate, Lean proof, novelty claim, or common-exception result. Full note: `research/operators/HP03-52-explicit-small-window-cutoff.md`. Next: obtain effective zero/derivative and fourth-derivative bounds, then pursue a disjoint-pair result; current large-window theorem supplies no explicit cutoff.
 
+### HP-03.53 — Effective large-window cutoff audit (quantitative reduction complete; explicitification open)
+
+- **Question / hypothesis:** Can the fixed-pair asymptotic be given an effective pair-specific threshold, sufficient to bound the upper end of a finite interval search for Gram zeros?
+- **Evidence / prerequisites:** For `d!=0`, the main-term modulus gap is `delta_d=|zeta(1+id)|(1-1/sqrt(1+d^2))>0`. With an explicit remainder `C1(d)T^(-1/4)+C2(d)log(T)/T`, reverse triangle yields nonvanishing for `T>=max(1,(2(C1+C2)/delta_d)^4)`.
+- **Expected information gain:** Either produce a reproducible upper cutoff for rigorous interval searches or establish which explicit analytic estimates are the remaining bottleneck.
+- **Design / falsification:** Inspect Dutta–Ghoshal–Rajkumar Theorem 1.3 and proof, track normalization by `2T`, set epsilon to `1/12`, bound both chi-ratio integration and shifted-moment errors explicitly, and attempt to falsify the modulus gap or cutoff algebra. Separate explicit constants from mere O/`ll` notation.
+- **Dependencies:** HP-03.50/.52; arXiv:2408.04247v1 Theorem 1.3, Proposition 2.3, Eqs. (13), (33)–(47); an effective lower bound for `|zeta(1+id)|` at any numerical input.
+- **Acceptance / verification:** Explicit valid constants for the full normalized error and a verified tail threshold, or a documented proof-chain barrier with a concrete next estimate. No claim that implicit O notation is fundamentally ineffective.
+- **Result / disposition:** Quantitative threshold reduction and source audit completed. The threshold formula is exact conditional on `C1,C2`; the cited theorem/proof as written uses unquantified O/`ll`, Riemann–Siegel remainder, convexity and divisor estimates, so no numerical cutoff was obtained. Full note: `research/operators/HP03-53-effective-large-window-cutoff-audit.md`. Next: replace those estimates by explicit versions or pivot to an analytic pair-comparison argument. No computation, Lean proof, human review or novelty claim.
+
+### HP-03.54 — Audit moving-endpoint uniformity in the shifted-moment proof (completed scoped audit)
+
+- **Question / hypothesis:** Is the divisor-sum estimate in Dutta–Ghoshal–Rajkumar Eq. (46) uniform for real `T`, and does HP-03.50's fixed-shift asymptotic depend on it?
+- **Evidence / prerequisites:** The sum includes `d(N)/(x-N)` when `x=T/(2 pi)=N+delta`, `0<delta<1/2`; this diverges as `delta->0+`, while the asserted `O(x^epsilon log x)` remains bounded for fixed N. The same article quotes Ingham's classical fixed-shift second-moment formula in its Eq. (3).
+- **Expected information gain:** Falsify hidden endpoint assumptions without overclaiming a theorem failure, and independently verify the fixed-pair asymptotic needed by the kernel audit.
+- **Design / falsification:** Test Eq. (46) on a sequence approaching an integer; separately specialize Ingham to `a=i alpha,b=i beta`, integrate the two main terms, conjugate the negative half and compare signs and normalization. Search for an alternate near-stationary bound before diagnosing a theorem gap.
+- **Dependencies:** HP-03.50/.53; Dutta–Ghoshal–Rajkumar arXiv:2408.04247v1 Eqs. (3),(46); Ingham (1928).
+- **Acceptance / verification:** Exact counterexample to the displayed sum majorant's uniformity, plus an independent fixed-shift derivation with all assumptions and scope stated. Do not infer that the source theorem is false.
+- **Result / disposition:** Accepted as a scoped proof audit. Eq. (46)'s displayed absolute majorant is nonuniform near integer `T/(2 pi)` unless an unstated separation or alternate estimate is added. This does not refute Theorem 1.3. The fixed-shift Ingham formula independently recovers HP-03.50's two-term asymptotic with `O_{alpha,beta}(T^(-1/2) log^2 T)` after normalization. The constant remains implicit. Full note: `research/operators/HP03-54-shifted-moment-endpoint-audit.md`. No replacement endpoint estimate, numerical work, Lean proof, independent human review or novelty claim.
+
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 
 - **Question / hypothesis:** Does the pinned zero-density theorem for quadratic twists give the uniform bad-prime count needed to choose a twist with no zero in the target rectangle, under exactly the modulus and class assumptions?

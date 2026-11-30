@@ -1351,6 +1351,25 @@ endpoint certifiable by interval arithmetic; no numerical certificate was
 run, and the large-window cutoff remains ineffective. Full derivation:
 `research/operators/HP03-52-explicit-small-window-cutoff.md`.
 
+## 2026-11-30 — HP-03.53 effective large-window cutoff audit
+
+Derived the exact tail threshold conditional on an explicit
+`T^(-1/4)+log(T)/T` remainder and found that the cited shifted-moment proof
+states its Riemann–Siegel, convexity and divisor estimates with implicit
+constants. The proof chain may be made effective, but no numeric cutoff is
+yet available. Full note:
+`research/operators/HP03-53-effective-large-window-cutoff-audit.md`.
+
+## 2026-11-30 — HP-03.54 shifted-moment endpoint audit
+
+The displayed divisor-sum bound in Dutta–Ghoshal–Rajkumar Eq. (46) is not
+uniform as `T/(2 pi)` approaches an integer unless an endpoint treatment is
+added. This does not refute the theorem. Ingham's fixed-shift formula,
+quoted by the same paper, independently gives the kernel's two-term
+asymptotic for each fixed pair with normalized error
+`O(T^(-1/2) log^2 T)`. Full scoped audit:
+`research/operators/HP03-54-shifted-moment-endpoint-audit.md`.
+
 ## 2026-11-30 — Hilbert–Pólya literature refresh
 
 Checked current primary arXiv records for the Suzuki numerical realization,

@@ -1250,6 +1250,36 @@ interval certificate, but no such computation was run. The large-window
 endpoint remains ineffective in the source asymptotic. Full note:
 `research/operators/HP03-52-explicit-small-window-cutoff.md`.
 
+## HP-03.53 — Effective large-window cutoff audit
+
+For a fixed shift difference `d!=0`, define
+`delta_d=|zeta(1+i d)|(1-1/sqrt(1+d^2))>0`. If one had an explicit
+normalized error bound `C1(d)T^(-1/4)+C2(d)log(T)/T`, then
+`|K_zeta|>=delta_d-(C1+C2)T^(-1/4)`, so
+`T>=max(1,(2(C1+C2)/delta_d)^4)` would give the concrete upper cutoff.
+The exponent follows from Theorem 1.3 with epsilon `1/12`; normalization is
+by `2T`. The cited arXiv theorem and proof do not provide numerical values
+for these constants: they contain implicit O/`ll` estimates, including the
+Riemann–Siegel remainder and convexity/divisor bounds. This does not prove
+that constants cannot be extracted. Full audit and exact threshold:
+`research/operators/HP03-53-effective-large-window-cutoff-audit.md`.
+
+## HP-03.54 — Moving-endpoint uniformity audit
+
+In Dutta–Ghoshal–Rajkumar's proof of Theorem 1.3, Eq. (46) bounds
+`sum_{x/2<k<x} d(k)/(x-k)` by `O(x^epsilon log x)`, with `x=T/(2 pi)`.
+For `x=N+delta`, `0<delta<1/2`, the term `k=N` is present and is at least
+`1/delta`; hence this divisor-sum bound is not uniform over real `T` as
+printed unless a near-endpoint treatment or restriction is supplied. This
+does not refute Theorem 1.3: the underlying oscillatory integral may admit
+another uniform estimate. More importantly, the fixed-shift asymptotic used
+here follows independently from the Ingham formula quoted in that paper,
+with normalized error `O_{alpha,beta}(T^(-1/2) log^2 T)`; direct conjugation
+shows both halves of the symmetric window contribute the same two main
+terms. Thus HP-03.50's qualitative result remains independently supported,
+while its quantitative constant is still implicit. Derivation and scope:
+`research/operators/HP03-54-shifted-moment-endpoint-audit.md`.
+
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is
 trivial, while full-space membership fails. HP-03.46 closes the compact-core
@@ -1259,9 +1289,12 @@ second-moment shortcuts do not resolve its Gram sign. HP-03.50 finds a
 positive shifted kernel but its limit is a continuous approximate identity,
 not a zero-spectrum theorem. Its stronger asymptotic and analyticity restrict
 each fixed zero pair to finitely many possible exceptional window lengths.
-Next compare those sets for two pairs; direct derivative-feature and
-shift-covariant routes are now excluded in their stated classes. Also retain
-the fixed-line Gram route as an alternative. Any
+Next make the fixed-shift Ingham constants effective or compare the two-pair
+exception sets analytically; separately, a near-endpoint treatment is needed
+to justify the uniform divisor-sum estimate in Dutta–Ghoshal–Rajkumar Eq.
+(46). Direct derivative-feature and shift-covariant routes are excluded in
+their stated classes. Also retain the fixed-line Gram route as an
+alternative. Any
 surviving metric still needs extension through `L` and exact spectral
 correspondence. The
 results are manual and await

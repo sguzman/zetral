@@ -154,8 +154,8 @@ integral is over a symmetric interval, its odd Taylor terms cancel, and hence
       = c_2 T^2/3 + O(T^4).
 
 Therefore this fixed-pair Gram entry is also nonzero for all sufficiently
-small positive `T`. Under RH and simplicity, any exceptional window for a
-chosen zero pair must lie in a compact interval bounded away from both zero
+small positive `T`. For a chosen pair of simple critical-line zeros, any
+exceptional window must lie in a compact interval bounded away from both zero
 and infinity. This does not show the exceptional set is empty, but makes a
 rigorous interval search for that finite interval a better-defined option.
 HP-03.52 makes the lower cutoff explicit: for any `0<r<1/2`, let
@@ -167,6 +167,13 @@ when `0<T<min(r,sqrt(40|c2|/M_r))` (with the evident interpretation if
 interval bounds for `|c2|` and `M_r`; the large-window cutoff remains
 ineffective in the current source theorem. Full derivation:
 `research/operators/HP03-52-explicit-small-window-cutoff.md`.
+Independently, Ingham's classical fixed-shift second-moment formula gives
+the same two-term asymptotic with normalized error
+`O_{alpha,beta}(T^(-1/2) log^2 T)`; the positive and negative halves of the
+symmetric window have matching main terms after conjugating and replacing
+`(alpha,beta)` by `(-alpha,-beta)`. HP-03.54 records that derivation and a
+nonuniform moving-endpoint estimate in the generalized proof; the latter
+does not refute the theorem or affect the independent fixed-shift route.
 
 The sign and phases were checked from the exact chi ratio on both tails; the
 negative tail contributes the same power `|t|^(-i d)`, not its conjugate.
@@ -199,11 +206,18 @@ This is a negative result for a naive operator interpretation and a useful
 alternative-framework boundary. The source itself presents the kernel as
 analogous to a Fourier approximate identity and says the resemblance to
 orthogonal functions is suggestive; it does not assert a Hilbert–Pólya
-operator. Next ask whether the derivative feature at a simple zero, together
-with the kernel's shift generator, yields an invariant self-adjoint model
-whose eigenvalues are exactly the Xi zeros. Require an explicit operator,
-domain, self-adjointness proof and both directions of the zero/spectrum
-correspondence; otherwise pivot to a different framework.
+operator. HP-03.51 excludes the direct derivative-feature/full-orbit and
+shift-covariant variants in their stated classes. HP-03.52 gives an explicit
+small-window cutoff conditional on derivative and fourth-derivative bounds.
+HP-03.53 derives the large-window threshold conditional on effective
+remainder constants. HP-03.54 identifies a nonuniform intermediate estimate
+in the generalized proof and independently recovers the fixed-shift
+asymptotic from Ingham's classical formula; neither supplies an explicit
+tail constant. Next attempt to make the fixed-shift error constants
+effective, repair the moving-endpoint estimate, or compare two pair
+exception sets analytically. Require any surviving model to give an
+explicit operator and domain, self-adjointness, and both directions of the
+zero/spectrum correspondence; otherwise pivot to a different framework.
 
 ## Sources
 
@@ -212,6 +226,10 @@ correspondence; otherwise pivot to a different framework.
   equations (6) and Theorems 1.3–1.4 (Theorem 1.3 gives the shifted-moment
   asymptotic used above):
   https://arxiv.org/abs/2408.04247.
+- A. E. Ingham, *Mean-value theorems in the theory of the Riemann
+  zeta-function*, Proc. London Math. Soc. (2) 27 (1928), 273–300,
+  https://doi.org/10.1112/plms/s2-27.1.273; fixed-shift formula quoted as
+  Eq. (3) in the Dutta–Ghoshal–Rajkumar paper.
 - Hadamard–de la Vallée Poussin, classical nonvanishing theorem on
   `Re(s)=1`; statement and historical attribution in NIST DLMF §25.10:
   https://dlmf.nist.gov/25.10.
