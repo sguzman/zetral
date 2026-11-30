@@ -940,3 +940,19 @@ performed. Record: `research/operators/HP03-58-explicit-tail-bounds.md`;
 campaign and backlog updated. Next: establish a pinned interval-capable Nix
 environment and host root isolation plus root-factorized quadrature. The
 Hilbert–Pólya candidate's decisive identity `H(a)=0` remains unresolved.
+
+## Literature alert — external formal RH proof, checked 2026-11-30
+
+The Lean FRO and Mathlib Initiative's 2026-11-21 joint statement reports
+formal verification of Alpöge's RH theorem statement and proof, with an
+inert proof export accepted by Lean's kernel and other checkers. Michael
+Rubinstein's page reports further checks of the original and a shorter Lean
+version. Zetral did not reproduce these builds. His 2026-11-29 outline
+identifies an inert-prime sum reduction and three deep Lean theorems A–C
+feeding a main inequality `(M)`; the human-readable outline does not prove
+those theorems. Schiller's dependency audit confirms a trivial geometry
+predicate on the dependency path but explicitly does not establish invalidity
+or certify the proof. This result changes the external RH status but does not
+provide the separate Hilbert–Pólya operator sought here. Active HP-03.58
+continues; secondary audit EXT-LRH-01 is recorded in `research/BACKLOG.md`.
+Source map and limits: `research/discovery/2026-11-30-alpoge-lean-rh-status-and-research-route.md`.

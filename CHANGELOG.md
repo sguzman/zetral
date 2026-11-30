@@ -1410,3 +1410,13 @@ series; the large bound uses Lehman's original `x>=128pi` theorem range,
 without relying on a finite numerical extension of the estimate. Root
 isolation and interval quadrature remain undone. Full record:
 `research/operators/HP03-58-explicit-tail-bounds.md`.
+
+## 2026-11-30 — External formal RH proof status and audit route
+
+Recorded the Lean FRO / Mathlib Initiative's formal verification statement,
+independent reported checks, Rubinstein's human-readable outline of the
+inert-prime/theta-lift/Gram-determinant mechanism, and the limited scope of a
+recent dependency critique. Zetral did not reproduce any external build.
+The Hilbert–Pólya operator campaign remains distinct. Full source map and
+follow-up criteria:
+`research/discovery/2026-11-30-alpoge-lean-rh-status-and-research-route.md`.
