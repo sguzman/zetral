@@ -1,0 +1,136 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Strict indexed spectral monotonicity for localized Weil forms}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+We import the semibounded closed Weil forms $q_a$ on
+$L^2(-a,a)$, their compact smooth cores, and the discrete
+spectra of their self-adjoint operators $A_a$ from Suzuki
+\cite{Suzuki}. Eigenvalues $\lambda_k(a)$ are ordered with
+multiplicity. No RH assumption is made.
+\section{Translation and strict minmax comparison}
+For $a>b>0$ and $|t|<a-b$, let $J_t$ denote translation
+of the zero extension from the smaller interval.
+Simultaneous translation preserves the autocorrelation
+of compact smooth tests, hence their Weil form pairings.
+Adding a common sufficiently large scalar to both forms
+gives equal positive form norms under $J_t$; completion
+extends the identity to the full form domains.
+Minmax therefore gives $\lambda_k(a)\le\lambda_k(b)$.
+
+For a nonzero compactly supported function $f$ let
+$\ell(f)$ be the essential left endpoint of its support.
+Functions with distinct left endpoints are linearly
+independent: order the endpoints and restrict a vanishing
+linear combination to the region before the second
+endpoint, then repeat. Thus for a finite-dimensional
+space $S$, the set $\mathcal L(S)$ of possible left
+endpoints has cardinality at most $\dim S$.
+For two such spaces $S,E$, a nontrivial intersection
+$J_tS\cap E$ requires $t\in\mathcal L(E)-\mathcal L(S)$,
+a finite set.
+
+Suppose $\lambda_k(a)=\lambda_k(b)=\mu$.
+Let $S$ be the span of the first $k$ eigenvectors at $b$,
+and $E_{<}$ and $E_{=}$ the spectral spaces at $a$ below
+and equal to $\mu$. Since $\dim E_{<}<k$, for every
+allowed $t$ there is a unit vector in $J_tS$ perpendicular
+to $E_{<}$. Its form value is at most $\mu$ by translation
+and at least $\mu$ by the spectral theorem, forcing it
+into $E_{=}$. This contradicts the finite exceptional
+shift set. Consequently
+\[
+\lambda_k(a)<\lambda_k(b)\qquad(a>b>0,\ k\ge1).
+\]
+No parity or simplicity assumption enters this argument.
+\section{Quantitative comparison}
+Put $\mu=\lambda_k(a)$, let $P_{\le}$ project onto
+the spectral space at values at most $\mu$, and let $g$
+be the gap from $\mu$ to the next distinct eigenvalue.
+Choose $t$ avoiding the finite endpoint difference set
+for $S$ and $\operatorname{ran}P_{\le}$. Compactness of
+the unit sphere of $S$ gives
+$d_t=\min_{\|f\|=1,f\in S}\|(I-P_{\le})J_tf\|>0$.
+The same minmax vector perpendicular to $E_{<}$ gives
+$\lambda_k(b)-\lambda_k(a)\ge g d_t^2$.
+
+For the bottom, write $m$ for its multiplicity at $a$,
+$g_a$ for its distinct spectral gap, and $f$ for a
+normalized bottom eigenvector at $b$.
+Take $m+1$ equally spaced translates $v_j$ with spacing
+$d=(a-b)/m$ centered at zero. Let $V$ have columns $v_j$
+and $G=V^*V$. For the bottom projection $P$, there is
+a unit coefficient vector in $\ker(PV)$, so
+$\operatorname{tr}(V^*(I-P)V)\ge\lambda_{\min}(G)$.
+Summing the spectral gap inequality over the columns gives
+\[
+\lambda_1(b)-\lambda_1(a)\ge
+g_a\lambda_{\min}(G)/(m+1).
+\]
+For an explicit Gram bound let $T$ translate by $d$ and
+$N=\lceil2b/d\rceil+m+1$. If $u$ has support in an interval
+of length at most $2b+md$, then for $|\alpha|\le1$ and
+$U=T$ or $T^{-1}$,
+\[
+\sum_{j=0}^{N-1}\alpha^j U^j(I-\alpha U)u
+=u-\alpha^N U^Nu.
+\]
+The supports on the right are disjoint up to null sets,
+giving $\|(I-\alpha U)u\|\ge\|u\|/N$.
+Factoring a polynomial $p(z)=\sum_{j=0}^m c_jz^j$
+of degree $l$ and applying this inequality to each root
+$r_i$ yields
+$\|p(T)f\|\ge |c_l|\prod_i\max(1,|r_i|)N^{-l}$.
+All intermediate supports have the required length.
+The coefficient $\ell^1$ norm is at most
+$2^l|c_l|\prod_i\max(1,|r_i|)$.
+For unit coefficient $\ell^2$ norm this proves
+$\|p(T)f\|\ge(2N)^{-m}$, including constant polynomials.
+Hence
+\[
+\lambda_1(b)-\lambda_1(a)\ge
+\frac{g_a}{(m+1)(2N)^{2m}}.
+\]
+The unknown gap and multiplicity remain; this bounds
+descent, not preservation of positivity.
+\section{Continuity and index crossings}
+The scaled form on $(-1,1)$ has a common closed
+logarithmic form domain and a bounded perturbation $R_a$
+by the decomposition in \cite{Suzuki}, equations (4.4)--(4.6).
+On compact positive window ranges the perturbations are
+uniformly bounded and strongly continuous: the finite
+prime terms are compressed translations, threshold shifts
+vanish strongly, and the remainder kernel converges in
+square-integrable norm. The common form has compact
+embedding into $L^2$.
+For $a_n\to a$, minmax on the fixed first $k$ eigenvectors
+gives the upper semicontinuity bound by finite-dimensional
+uniform convergence. For the lower bound choose a
+subsequence realizing the lower limit. The first $k$
+orthonormal eigenvectors have uniformly bounded common
+form norms and admit simultaneous strongly convergent
+subsequences. Their limits remain orthonormal.
+Lower semicontinuity of the common form and strong
+convergence of the bounded perturbation on these vectors
+give form values at most the lower limit on every unit
+combination of the limiting vectors. Minmax gives the
+reverse bound, hence continuity of every indexed eigenvalue.
+
+If $n_-$ and $n_0$ count negative and zero eigenvalues,
+strict descent implies $n_-(a)\ge n_-(b)+n_0(b)$ for $a>b$.
+Every index has at most one zero, and only finitely many
+crossings occur on a compact positive window range.
+Imported small-window positivity, continuity and the
+Weil criterion imply a unique first critical window if RH
+fails; if RH holds the bottom is positive at every finite
+window. The nondegeneracy characterization itself is
+known (Yoshida, as attributed by Suzuki); no priority
+claim is made. Critical inverse and bottom-space rigidity
+are reserved for the next revision.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
+\end{thebibliography}
+\end{document}
