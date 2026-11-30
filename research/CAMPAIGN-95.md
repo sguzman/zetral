@@ -1232,6 +1232,24 @@ not cover non-covariant operators, general distribution norms or a domain
 restricted to zero-indexed features. Full derivation and citations:
 `research/operators/HP03-51-derivative-feature-shift-generator-audit.md`.
 
+## HP-03.52 — Explicit small-window cutoff for a fixed pair
+
+For distinct simple critical-line zeros `rho_alpha,rho_beta`, write
+`g(t)=zeta(1/2+i(alpha+t))zeta(1/2-i(beta+t))`,
+`c2=zeta'(rho_alpha)conjugate(zeta'(rho_beta))`, and
+`M_r=sup_{|t|<=r}|g^(4)(t)|` for any `0<r<1/2`. Taylor's integral
+remainder and cancellation of the odd cubic term give
+
+    |K_zeta(alpha,beta;T)-c2*T^2/3| <= M_r*T^4/120,  0<T<=r.
+
+Thus, when `M_r>0`, the Gram entry cannot vanish for
+`0<T<min(r,sqrt(40*|c2|/M_r))`; if `M_r=0`, it is nonzero through `T=r`.
+The exact normalization was checked from the second and fourth moments of
+the interval. This makes the small-window endpoint amenable to a rigorous
+interval certificate, but no such computation was run. The large-window
+endpoint remains ineffective in the source asymptotic. Full note:
+`research/operators/HP03-52-explicit-small-window-cutoff.md`.
+
 **Disposition.** HP-03.39 is now closed for all point evaluators, finite jets,
 and both endpoint residues. The restriction to K_1 of endpoint residues is
 trivial, while full-space membership fails. HP-03.46 closes the compact-core

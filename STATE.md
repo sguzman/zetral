@@ -278,9 +278,15 @@ full continuous feature orbit; and any operator commuting with the unitary
 shift group preserves eigenvalues along an orbit, so it cannot assign
 distinct zero ordinates to translated zero features. This is scoped, not a
 result for non-translation-covariant operators or smaller zero-dependent
-domains. Next compare the finite-window exception sets and investigate a
-genuinely different zero-independent operator framework. Record:
-`research/operators/HP03-51-derivative-feature-shift-generator-audit.md`.
+domains. HP-03.52 sharpens the small-T argument: for a pair of simple
+critical-line zeros and any `r<1/2`,
+`|K(T)-c2*T^2/3|<=M_r*T^4/120`, giving the explicit lower cutoff
+`min(r,sqrt(40*|c2|/M_r))`; no numerical interval certificate was run, and
+the large-T cutoff remains ineffective. Next compare the finite-window
+exception sets and investigate a genuinely different zero-independent
+operator framework. Records:
+`research/operators/HP03-51-derivative-feature-shift-generator-audit.md`,
+`research/operators/HP03-52-explicit-small-window-cutoff.md`.
 Records: research/operators/HP03-47-bounded-form-nonminimality-no-go.md and
 research/operators/HP03-48-gamma-uncompression-form.md and
 research/operators/HP03-49-second-moment-scope-audit.md and

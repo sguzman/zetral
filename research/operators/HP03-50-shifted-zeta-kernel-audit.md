@@ -158,6 +158,15 @@ small positive `T`. Under RH and simplicity, any exceptional window for a
 chosen zero pair must lie in a compact interval bounded away from both zero
 and infinity. This does not show the exceptional set is empty, but makes a
 rigorous interval search for that finite interval a better-defined option.
+HP-03.52 makes the lower cutoff explicit: for any `0<r<1/2`, let
+`M_r=sup_{|t|<=r}|g^(4)(t)|` and
+`c2=zeta'(rho_alpha) conjugate(zeta'(rho_beta))`. Taylor's integral
+remainder gives `|K(T)-c2*T^2/3|<=M_r*T^4/120`, so `K(T)` cannot vanish
+when `0<T<min(r,sqrt(40|c2|/M_r))` (with the evident interpretation if
+`M_r=0`). Turning this into a numerical certificate still requires rigorous
+interval bounds for `|c2|` and `M_r`; the large-window cutoff remains
+ineffective in the current source theorem. Full derivation:
+`research/operators/HP03-52-explicit-small-window-cutoff.md`.
 
 The sign and phases were checked from the exact chi ratio on both tails; the
 negative tail contributes the same power `|t|^(-i d)`, not its conjugate.

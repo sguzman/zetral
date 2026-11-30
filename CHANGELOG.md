@@ -1342,6 +1342,15 @@ eigenvalues along a unitary orbit. These close only the natural derivative
 and shift-covariant variants. Other norms, domains and operators remain open.
 Full scoped audit: `research/operators/HP03-51-derivative-feature-shift-generator-audit.md`.
 
+## 2026-11-30 — HP-03.52 explicit small-window cutoff
+
+Taylor's integral remainder gives a pair-specific, explicit interval
+`0<T<min(r,sqrt(40|c2|/M_r))` on which the shifted-zeta Gram entry cannot
+vanish, assuming distinct simple critical-line zeros. This makes the small
+endpoint certifiable by interval arithmetic; no numerical certificate was
+run, and the large-window cutoff remains ineffective. Full derivation:
+`research/operators/HP03-52-explicit-small-window-cutoff.md`.
+
 ## 2026-11-30 — Hilbert–Pólya literature refresh
 
 Checked current primary arXiv records for the Suzuki numerical realization,

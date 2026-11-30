@@ -526,6 +526,16 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
 - **Acceptance / verification:** Scoped no-go proofs with assumptions, citations and limitations; manually re-derive the mean-square exponent and endpoint identity. No RH, universal-operator or novelty claim.
 - **Result / disposition:** Accepted at manual-theorem level. `research/operators/HP03-51-derivative-feature-shift-generator-audit.md`. It excludes the raw derivative in standard full-line `L2`, the full orbit in finite-interval momentum domains, and shift-covariant operators on shift-invariant domains. It does not cover general translation-invariant distribution norms, zero-only domains or non-covariant operators. No numerical computation or Lean proof was needed; independent human review remains outstanding. Next priority: a disjoint-pair/common-window test for HP-03.50, then a different zero-independent operator framework.
 
+### HP-03.52 — Explicit small-window cutoff for a fixed shifted-zeta pair (completed analytic lemma)
+
+- **Question / hypothesis:** Can the qualitative `O(T^4)` remainder for a pair of simple critical-line zeros yield an explicit positive cutoff below which its shifted-zeta Gram entry cannot vanish?
+- **Evidence / prerequisites:** For `g(t)=zeta(1/2+i(alpha+t))zeta(1/2-i(beta+t))`, the first nonzero Taylor coefficient is `c2=zeta'(rho_alpha)conjugate(zeta'(rho_beta))`. The even-window average cancels the cubic term.
+- **Expected information gain:** Make the small end of the finite-exception interval computable with rigorous interval bounds; distinguish that from the still ineffective large-T cutoff.
+- **Design / falsification:** Taylor expand through degree three, bound the integral remainder by `M_r |t|^4/24` for `M_r=sup_{|t|<=r}|g^(4)(t)|`, integrate exactly, and attempt counterexamples to the normalization/factor. For a numerical certificate, bound `|c2|` below and `M_r` above using certified zero intervals and complex interval arithmetic.
+- **Dependencies:** HP-03.50/.51; simple critical-line zeros; Taylor's theorem.
+- **Acceptance / verification:** Prove `|K(T)-c2*T^2/3|<=M_r*T^4/120` for `0<T<=r<1/2` and state the resulting nonzero interval exactly. Machine certificate and common-window exclusion are separate acceptance steps.
+- **Result / disposition:** Accepted as an analytic inequality conditional on the named simple critical-line zeros; no RH assumption is used beyond having those zeros on the line. The cutoff is `min(r,sqrt(40|c2|/M_r))` when `M_r>0`, with the stated `M_r=0` case. Remainder integrals and factor 40 were independently recomputed by hand. No numerical certificate, Lean proof, novelty claim, or common-exception result. Full note: `research/operators/HP03-52-explicit-small-window-cutoff.md`. Next: obtain effective zero/derivative and fourth-derivative bounds, then pursue a disjoint-pair result; current large-window theorem supplies no explicit cutoff.
+
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 
 - **Question / hypothesis:** Does the pinned zero-density theorem for quadratic twists give the uniform bad-prime count needed to choose a twist with no zero in the target rectangle, under exactly the modulus and class assumptions?
