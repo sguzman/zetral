@@ -11,45 +11,39 @@ analytic theorems and from any RH implication.
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`; HP-03.27 pulls the
 norm back through `L`, and HP-03.28 falsifies its symmetry by the opposite-
-zero Gram asymptotic.
+zero Gram asymptotic. HP-03.29 shows every positive formal theta-weighted
+convolution symmetrizer satisfying the root-span pair identity must be
+supported on the real zero divisor.
 
-**HP-03.29 — Variable-coefficient nonlocal symmetrizer.**
+**HP-03.30 — Non-core kernel extension problem.**
 
-- **Question / hypothesis:** Can a positive Hermitian kernel `K(x,y)`, defined
-  from theta/prime data without the zero divisor, give a faithful closable
-  metric on the pair data `L u` for which
-  `<L D u_alpha,L u_beta>_K=<L u_alpha,L D u_beta>_K` on the dense
-  root-chain span? The likely necessary condition for simple real zeros is
-  orthogonality of distinct `L u_alpha` vectors; HP-03.28 rules this out for
-  the tested Fourier-diagonal class, while a genuinely variable kernel may
-  evade that calculation.
+- **Question / hypothesis:** Does positivity and closability of a kernel metric
+  on the dense root-chain span force its distribution kernel to extend to the
+  compact-test symmetrizer PDE of HP-03.9? If so, HP-03.29 forces divisor
+  support. Otherwise, can a faithful zero-independent non-core kernel evade
+  that classification?
 - **Prerequisites / evidence:** HP-03.26–28; the local-weight and
   translation-invariant no-go results HP-03.2, HP-03.8, and the distribution
-  kernel classification HP-03.9. Preserve HP-03.11's warning that a
-  divisor-supported form is closable but nonfaithful.
-- **Expected information gain:** A positive, zero-independent nonlocal metric
-  would reopen a concrete Hilbert–Pólya route. A no-go for an explicit kernel
-  class would sharply narrow the remaining operator search.
-- **Design / falsification:** Derive the exact sesquilinear kernel equation
-  on root-chain data; first test theta-derived Green kernels and variable
-  coefficient ansätze symbolically. Check positivity on all finite vectors,
-  faithfulness, multiple-root chains and the hypothetical off-line case.
-  Known zeros may diagnose a conjectured identity but cannot serve as hidden
-  input or finite proof. Do not fit a kernel to a finite zero list and call it
-  zero-independent.
-- **Dependencies:** A precise kernel/domain class; the HP-03.13 chain
-  boundary conditions; Hedenmalm's source pair equations; cited operator
-  domain and positivity theorems.
-- **Acceptance:** Either an explicit zero-independent positive kernel with a
-  closable pair, self-adjoint closure, full spectrum/multiplicity and no
-  extra spectrum, or a rigorous obstruction for a clearly quantified class.
-- **Verification:** Independently derive the integration-by-parts/kernel
-  equation; falsify against HP-03.28's opposite-pair constraint; prior-art
-  audit before novelty claims; formalize finite algebra in Lean only after
-  the analytic domains are fixed.
+- **Expected information gain:** A transfer theorem closes all positive
+  kernel metrics by the existing divisor-support result. A counterexample
+  identifies a precise new non-core operator route.
+- **Design / falsification:** Write the pair constraints for finite Gram
+  matrices of the root vectors, then pass to a distribution kernel only under
+  proved continuity. Test graph density separately from ordinary density.
+  Attempt an abstract Hilbert-space countermodel to falsify any claimed
+  automatic extension; do not treat it as a zeta counterexample.
+- **Dependencies:** HP-03.9 and HP-03.29, root-chain endpoint estimates,
+  completeness in `H_comp`, and exact continuity/closability hypotheses.
+- **Acceptance:** A theorem extending every metric in a stated positive
+  closable class to the formal PDE, or a concrete positive non-core kernel
+  satisfying the source identity and remaining faithful without zeros.
+- **Verification:** Independent functional-analytic proof; check whether
+  constants enter the closure, track the actual graph norm, audit relevant
+  prior work on extension of positive forms, and formalize only algebraic
+  sublemmas after domains are fixed.
 
 See `research/CAMPAIGN-95.md` and
-`research/operators/HP03-28-opposite-zero-gram-obstruction.md`.
+`research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.
 
 ### LXXVII / RHA-04 — Audit analytic inputs to zero-free reduction (high priority)
 
@@ -442,7 +436,7 @@ Campaign file: `research/CAMPAIGN-95.md`.
 - **Progress (2026-11-30, HP-03.26):** Log Fourier transform identifies Hedenmalm's root-chain vectors with completed quotients `c(s) zeta(s)/(s-rho)^l`. Burnol's Theorem 3.3 gives completeness of the bare quotients in the zero-independent `widehat{L_1}` Sonine space; boundedness of `c` transfers density to the closed image `H_comp=closure(c widehat{L_1})`. This handles off-line roots and full analytic multiplicities, but is an imported completeness theorem and gives no pair symmetry or closed operators. Full derivation: `research/operators/HP03-26-sonine-completion-of-theta-root-chains.md`.
 - **Progress (2026-11-30, HP-03.27):** Extending the endpoint tail estimate to all pencil root chains shows the kernel vector `w` is outside their finite span, so `L` is injective there. Pullback of `H_comp` gives a positive metric on `L(V)`; the pair becomes a diagonal/Jordan operator. A multiple root contradicts symmetry in this faithful metric; with simple real zeros, symmetry is exactly pairwise orthogonality of the completed quotients, with explicit integral Gram entries. HP-03.28 resolves that test negatively by the opposite-zero asymptotic. Full derivation: `research/operators/HP03-27-pullback-metric-and-gram-test.md`.
 - **Progress (2026-11-30, HP-03.28):** For opposite simple real zeros `±alpha`, the pullback Gram is `(2 pi)^(-1) integral Xi(xi)^2/(xi^2-alpha^2) d xi = -M/(2 pi alpha^2)+o(alpha^-2)`, where `M=integral Xi^2>0`. Thus it is nonzero for all sufficiently large ordinates. Together with the off-line and Jordan-chain cases, this falsifies symmetry of the HP-03.27 metric for every zero configuration. It extends to Fourier-diagonal source-span forms with nonzero nonnegative Schwartz weighted density; it does not cover singular or variable-coefficient kernels. Full proof: `research/operators/HP03-28-opposite-zero-gram-obstruction.md`.
-- **Next investigation:** State the variable-coefficient positive-kernel equation on the dense root-chain span and test whether theta-derived kernels solve it while defining a faithful norm without using the zero divisor. Acceptance is a positivity/closability construction satisfying the identity, or a precise no-go for a quantified kernel/domain class. Compare with HP-03.8/9 and existing de Branges priors; do not assume the source's common core.
+- **Progress (2026-11-30, HP-03.29):** For any positive tempered measure `nu` in HP-03.9's kernel class, root-span orthogonality makes the Cauchy transform `C(alpha)=integral Xi(xi)^2/(xi-alpha) d nu` constant on real Xi zeros. Along unbounded positive zeros, `C(alpha)=-M/alpha+O(alpha^-2)` with `M=integral Xi^2 d nu`. Thus the constant must be zero and `M=0`, forcing `nu` onto the real zero divisor. This removes HP-03.9's constant-mode domain hypothesis for that class, but does not cover arbitrary non-core kernels. Full proof: `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.
 - **Next investigation:** Return to Hedenmalm's theta pencil. Determine whether a dense, zero-independent domain can carry a positive closable metric that preserves its analytic root chains with algebraic multiplicity and no extra spectrum. Start from theta/prime-side data, compare the full-pencil boundary form on that domain, and test density/faithfulness before attempting a spectral theorem. Existing divisor-supported forms are zero-dependent and annihilate off-line chains; the similarity-transported metric and natural local weights already fail. Expected information gain: a viable domain construction or a rigorous obstruction for a broader class than the tested local and translation-invariant metrics. Acceptance: explicit domain, inner product, symmetry, self-adjoint extension/completeness and exact correspondence, or a proved no-go under stated hypotheses. Prior-art check is required before novelty claims.
 - **Next investigation:** Translate the source's transition-and-pole Schur complement into Zetral notation and test whether any part follows from the existing fixed-pair, phase-resonance, or nested-window estimates. Derive the exact uniform-in-index norms and Gram lower bounds required; prove a genuine sub-block estimate or document the precise missing hypothesis using an abstract countermodel only where needed. Expected information gain: identify a provable component of the strongest current alternative route, or show exactly why existing results cannot supply it. Acceptance: an audited inequality with complete constants/domains or a rigorous limitation statement; never infer zeta failure from a generic model. Primary source: arXiv:2611.13129v1 §§8.5–8.8; compare Campaign XCIV and HP-02.7.
 - **Progress (2026-11-30, HP-03.22):** The scaled forms are a fixed closed logarithmic form plus locally bounded perturbations represented by strongly continuous prime translations and a continuous-kernel integral operator. Common form domain, Mosco liminf/recovery, and compact embedding yield norm-resolvent convergence by collective compactness. Thus the isolated endpoint nullspace projections converge in norm, preserving dimension; individual eigenvectors need not converge when endpoint multiplicity exceeds one. The prime cutoff is not norm-continuous, which the proof handles via strong continuity. Full conditional theorem: `research/operators/HP03-22-endpoint-norm-resolvent-convergence.md`.

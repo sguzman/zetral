@@ -724,14 +724,13 @@ proves completeness, not orthogonality. This is a candidate metric and
 reduction, not a realized operator. Full proof:
 `research/operators/HP03-27-pullback-metric-and-gram-test.md`.
 
-HP-03.28 proves the opposite-zero cross Gram is asymptotic to
-`-M/(2 pi alpha^2)`, `M=integral Xi^2>0`, so the candidate is not symmetric.
-The same argument excludes source-span Fourier-diagonal forms whose weighted
-density `m Xi^2` is nonzero, nonnegative and Schwartz. This does not cover
-singular spectral measures or variable-coefficient kernels. Next investigate
-whether a variable-coefficient positive kernel can satisfy the root-span
-symmetry equations without importing the zero divisor; state the kernel
-equation and domain first, then test positivity and completeness.
+HP-03.28 falsifies the `H_comp` metric. HP-03.29 then uses the HP-03.9
+positive formal-kernel classification and the root-span orthogonality
+equations to prove that any such symmetrizer must be supported on the real
+Xi-zero divisor, even when the domain excludes the constant gauge mode.
+This closes the formal theta-weighted convolution-kernel class as an
+independent construction. Kernels satisfying symmetry only on the
+non-core root span remain open.
 
 ## HP-03.28 — Opposite-zero Gram obstruction
 
@@ -751,3 +750,26 @@ nonlocal metrics. Full proof:
 
 This closes only the HP-03.26/27 metric candidate, not Campaign XCV. No
 Hilbert–Pólya operator or general no-go has been established.
+
+## HP-03.29 — Root-span orthogonality forces divisor support
+
+For the positive formal symmetrizers `K(x,y)=w(x)w(y)kappa(x-y)` classified
+in HP-03.9, Bochner–Schwartz gives a positive tempered spectral measure `nu`.
+On the root span, the pair identity requires distinct real source vectors to
+be orthogonal. Their Gram entries are divided differences of
+`C(z)=integral Xi(xi)^2/(xi-z) d nu(xi)`. If all zeros are real, the
+Riemann–von Mangoldt theorem gives an unbounded positive sequence; a weighted
+tail expansion gives `C(alpha)=-M/alpha+O(alpha^-2)`, where
+`M=integral Xi^2 d nu`. Orthogonality makes `C` constant on zeros, hence zero;
+the asymptotic forces `M=0`, so `nu` is supported on the real Xi-zero set.
+Thus the constant-mode domain hypothesis in HP-03.9 is unnecessary for this
+formal kernel class. This is zero-divisor dependence, not a Hilbert–Pólya
+construction, and does not cover kernels that are symmetric only on the
+non-core source span. Full proof:
+`research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.
+
+Next investigate positive kernels defined only on the dense source span, with
+no assumed compact-core symmetrizer PDE. Derive the bilinear constraints on
+their Gram matrix and test whether positivity/closability plus Burnol
+completeness forces an extension to HP-03.9's formal class. If not, construct
+a countermodel showing how a non-core kernel can evade that extension.

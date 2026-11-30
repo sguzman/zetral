@@ -141,10 +141,15 @@ falsifies this metric: for opposite large real zeros the Gram is
 `-M/(2 pi alpha^2)+o(alpha^-2)`, `M=integral Xi^2>0`. Nonreal roots and
 multiple root chains also obstruct symmetry in this metric. The opposite-pair
 argument covers an explicitly stated Fourier-diagonal form class, not general
-nonlocal kernels. No Hilbert–Pólya realization or general no-go yet. Next
-investigate variable-coefficient positive kernels without zero-divisor input.
+nonlocal kernels. HP-03.29 closes the theta-weighted convolution formal
+symmetrizers: pair symmetry on the root span forces their positive tempered
+Fourier measure onto the real Xi-zero divisor, even if the constant gauge
+mode is excluded from the domain. Kernels symmetric only on the non-core root
+span remain open. No Hilbert–Pólya realization or general no-go yet. Next
+test whether positivity/closability forces those kernels to extend to the
+formal class, or whether a non-core countermodel evades it.
 Full records are in `research/CAMPAIGN-95.md` and the `HP03-18` through
-`HP03-28` operator notes.
+`HP03-29` operator notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis

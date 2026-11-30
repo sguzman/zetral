@@ -12,6 +12,17 @@ excluded; variable-coefficient nonlocal kernels remain open. This does not
 refute RH or all operator constructions. Full proof:
 `research/operators/HP03-28-opposite-zero-gram-obstruction.md`.
 
+## 2026-11-30 — HP-03.29 orthogonality forces divisor support
+
+Extended the positive formal-kernel classification to the source's
+constant-free root domain. Pair symmetry makes the Cauchy transform of
+`Xi^2 d nu` constant on the real zeros; its large-ordinate asymptotic forces
+that constant and the measure off the divisor to vanish. Thus the
+theta-weighted convolution symmetrizer class still requires zero-divisor
+support without assuming the constant gauge mode lies in the domain. This
+does not cover kernels symmetric only on a non-core source span. Full proof:
+`research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.
+
 ## 2026-11-30 — HP-03.27 pullback metric and Gram criterion
 
 Extended the theta tail estimate to all pencil root chains, excluding the
