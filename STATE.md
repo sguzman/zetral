@@ -965,11 +965,17 @@ inspected and provides FLINT 3.2.1 (`flint3`), including Arb/Acb and the
 Hardy-Z/zeta-zero enclosure APIs. The `python-flint` binding is absent, so a
 separate C-facing `hp03` Nix shell and a hosted smoke workflow were added.
 Read-only Nix evaluation of the shell derivation passed after correcting the
-flake's duplicate system attribute. The C smoke checks finite first-zero
-enclosures, the interval `(14,15)`, overlap between Hardy-Z and complex-zeta
-zero balls, and real part `1/2`. GitHub compilation/run has not yet completed;
-no root certificate is accepted until the workflow result and API semantics
-are inspected. Record: `research/operators/HP03-58-flint-toolchain.md`.
+flake's duplicate system attribute. Hosted run 46516588103 installed Nix and
+built FLINT 3.2.1, then failed compilation because the C smoke omitted direct
+`acb.h`, `arb.h`, and `fmpz.h` includes; the captured failure artifact
+confirmed this declaration issue. Those headers are now included. Exact
+v3.2.1 source inspection shows index 1 uses its fixed Gram-law branch, so
+its output alone is not being treated as an independently audited root
+certificate. Next: rerun hosted compilation, add local endpoint-sign and
+derivative checks that certify a simple root without global zero indexing,
+and document the finite-index method dependency. No root certificate or
+integral evaluation has yet been accepted. Record:
+`research/operators/HP03-58-flint-toolchain.md`.
 
 ## EXT-LRH-01.1 checkpoint — main-inequality cancellation
 

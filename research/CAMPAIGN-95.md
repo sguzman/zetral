@@ -1403,12 +1403,16 @@ on `[r,R]`.
 
 ### HP-03.58.2 — Pinned FLINT/Arb toolchain smoke
 
-The locked Nixpkgs source provides `flint3` 3.2.1, with `acb_dirichlet_hardy_z_zero`
-and `acb_dirichlet_zeta_zero`; no `python-flint` package is present. A
-separate `hp03` development shell was added to keep FLINT out of the existing
-Node default shell. The hosted workflow compiles a C program which checks the
-first Hardy-Z ordinate ball is finite and lies in `(14,15)`, and that the
-complex zeta-zero ball overlaps it with real part `1/2`. Nix evaluation of
-the shell derivation passed without building the package. Compilation and
-run await the GitHub Actions result; the smoke is not yet a zero certificate
-accepted by this campaign. Details: `research/operators/HP03-58-flint-toolchain.md`.
+The locked Nixpkgs source provides `flint3` 3.2.1, with
+`acb_dirichlet_hardy_z_zero` and `acb_dirichlet_zeta_zero`; no `python-flint`
+package is present. A separate `hp03` development shell was added to keep
+FLINT out of the existing Node default shell. The hosted workflow checks
+finite Hardy-Z and complex-zeta zero balls and overlap at real part `1/2`.
+Nix evaluation passed. First hosted run 46516588103 built FLINT but failed C
+compilation because direct Arb/Acb/Fmpz headers were missing; its failure
+artifact was retrieved and inspected, and those includes are now present.
+Exact v3.2.1 source inspection shows index 1 follows the fixed Gram-law
+branch; that routine output alone is not yet accepted as an independently
+audited root certificate. Next rerun compilation and add local endpoint-sign
+and derivative checks to certify a simple root without relying on global
+indexing. Details: `research/operators/HP03-58-flint-toolchain.md`.

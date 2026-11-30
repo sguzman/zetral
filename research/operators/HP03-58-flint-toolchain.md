@@ -1,7 +1,8 @@
 # HP-03.58.2 — Pinned interval toolchain and hosted smoke
 
 Date: 2026-11-30. Status: package/API availability and flake evaluation
-verified; hosted compilation and execution pending.
+verified; first hosted compile failed on missing direct includes; fixed source
+is queued for rerun.
 
 ## Toolchain selection
 
@@ -22,7 +23,7 @@ existing default Node shell remains separate. A read-only
 correcting a duplicate `devShells.${system}` definition. No package was
 built or compiled locally.
 
-## Hosted smoke design
+## Hosted smoke design and first run
 
 `.github/workflows/hp03-58-flint-smoke.yml` compiles
 `experiments/hp03-58-flint-smoke.c` on `ubuntu-latest` in the pinned shell.
@@ -37,9 +38,12 @@ balls at 128-bit precision, then checks:
 The workflow records the FLINT version and pass summary as compact JSON in
 the repository, while preserving compiler/runtime logs as a failure artifact.
 Nix uses the public `cache.nixos.org` substituter when available. It does not
-push newly built outputs to a private cache. The workflow has been added but
-has not yet run, so source/API compilation and actual ball output are not yet
-verified.
+push newly built outputs to a private cache. The first hosted run
+(46516588103, commit `25fce20`) successfully installed Nix and built FLINT,
+then failed at C compilation because the smoke included `acb_dirichlet.h`
+without directly including the `acb.h`, `arb.h`, and `fmpz.h` declarations.
+The failure artifact was retrieved and inspected; those direct includes are
+now added. No API output or root certificate was produced by that run.
 
 ## Mathematical scope
 
@@ -48,8 +52,18 @@ enclosures; it does not independently audit FLINT's root-isolation algorithm
 or prove simplicity. It also does not certify the integral `H(a)`. Before
 using the ball as the root certificate for HP-03.58, inspect the pinned
 3.2.1 routine's isolation/counting guarantees and record the exact method and
-assumptions. The interval quadrature, removable-root factorization, tail
-aggregation and independent replay remain outstanding.
+assumptions. Source `src/acb_dirichlet/isolate_hardy_z_zero.c` sets
+`GRAMS_LAW_MAX=126` and `ROSSERS_RULE_MAX=13999526`. The index-1 call follows
+the fixed Gram-law path, using Gram points `g_{-1}` and `g_0`; it does not
+execute the general Turing path. The general path searches for sufficiently
+long good Gram blocks and counts certified sign changes to locate the
+indexed root. Treat the index output as a seed until global indexing
+assumptions are independently justified. For the integral test, global
+indexing is unnecessary: a local interval with opposite certified endpoint
+signs and a derivative enclosure excluding zero proves existence, uniqueness,
+and simplicity of a positive critical-line zero. The interval quadrature,
+removable-root factorization, tail aggregation and independent replay remain
+outstanding.
 
 ## Sources and verification record
 
@@ -60,11 +74,15 @@ aggregation and independent replay remain outstanding.
   zero APIs): <https://flintlib.org/download/flint-3.2.1.pdf>.
 - FLINT 3.2.1 source header, tag `v3.2.1`:
   <https://github.com/flintlib/flint/blob/v3.2.1/src/acb_dirichlet.h>.
+- FLINT 3.2.1 isolator implementation, tag `v3.2.1`:
+  <https://github.com/flintlib/flint/blob/v3.2.1/src/acb_dirichlet/isolate_hardy_z_zero.c>.
 - FLINT's current zeta-zero algorithm overview (used only as orientation,
   not as a substitute for the pinned-version audit):
   <https://flintlib.org/doc/algorithms/special-functions/zeta-zeros.html>.
 
-Verified locally: locked package version/source and exact API declarations;
-Nix shell derivation evaluation; `git diff --check` passed before commit.
-Not verified: package build, C compilation, hosted execution, zero
-certificate semantics, or any integral evaluation.
+Verified: locked package version/source and exact API declarations; Nix shell
+derivation evaluation; hosted FLINT 3.2.1 package build; first-run failure
+artifact retrieval and diagnosis; `git diff --check` passed before the
+follow-up commit. The exact index-1 method dependency is documented above.
+Not yet verified: C compilation after the header fix, actual ball output,
+local endpoint-sign and derivative certificate, or any integral evaluation.

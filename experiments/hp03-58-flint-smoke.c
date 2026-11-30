@@ -1,6 +1,9 @@
 #include <stdio.h>
 
+#include <flint/acb.h>
 #include <flint/acb_dirichlet.h>
+#include <flint/arb.h>
+#include <flint/fmpz.h>
 
 int main(void)
 {
