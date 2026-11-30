@@ -4,7 +4,7 @@
 \newtheorem{theorem}{Theorem}
 \title{Arbitrary-phase spectral limits in localized Weil spaces}
 \author{Zetral Research Project}
-\date{November 29, 2026 --- candidate draft 0.1}
+\date{November 29, 2026 --- candidate draft 0.2}
 \begin{document}
 \maketitle
 Assume RH and Suzuki's sampling, extension and inverse-compression
@@ -112,9 +112,104 @@ onto $h_a^\perp$ and the separated block resolvent show
 convergence in norm to the line spanned by $h_a$.
 For fixed finite $p$, $T_a\to C$ strongly but its norm and
 Hilbert--Schmidt distances tend to $|p|$.
+\section{Evaluation vectors and normalized kernels}
+Write $u_z=A_a^{-1}e^{-izx}$ and
+$J_a(w,z)=q(u_{\bar w},u_{\bar z})$. Let $P_a$ be the
+phase-$\pi$ characteristic normalized at zero. Import Suzuki's
+locally uniform convergence $P_a\to\Delta$, where
+$\Delta(z)=\prod_{\gamma>0}(1-z^2/\gamma^2)$ over distinct ordinates.
+The adjoint evaluation identity $S^*u_z=zu_z$ gives
+$(I-zC_a)u_z\in\ker S^*$. The boundary pairing with $w_\pi$
+identifies its scalar coefficient as the normalized characteristic:
+\[
+(I-zC_a)u_z=P_a(z)v.
+\]
+Here the normalization follows from the boundary formula for
+the characteristic in \cite{Suzuki}, whose value at zero is
+$-2ib$. At a simple local pole $t$, removal of the singularity
+gives $u_t=-tP_a'(t)M_a E_t e_a$, where $E_t$ is the
+inverse spectral projection at $1/t$.
+
+Put $R(z)=(I-zC_a)^{-1}$. On compact sets avoiding $\Gamma$,
+compression norm convergence bounds $R(z)$ uniformly.
+Thus $R(z)e_a-e_a=zR(z)C_ae_a=O(d_a)$, and
+$u_z/M_a-P_a(z)e_a=O(d_a)$. The latter difference is entire;
+maximum modulus on enclosing circles avoiding $\Gamma$,
+after pairing with unit vectors, extends the estimate to all
+compacts. Cauchy estimates extend it to fixed derivatives.
+Reflection gives $q(C_ae_a,e_a)=0$. The identity
+\[
+R(\alpha)R(\beta)-I-(\alpha+\beta)C_a
+=C_a^2[\alpha^2R(\alpha)+\beta^2R(\beta)
++\alpha\beta R(\alpha)R(\beta)]
+\]
+bounds the corresponding scalar remainder by $O(d_a^2)$.
+Applying maximum modulus in both independent complex variables
+extends the kernel estimate across poles:
+\[
+J_a(w,z)/M_a^2
+=\overline{P_a(w)}P_a(z)+O(d_a^2).
+\]
+The error is uniform on compact products, hence the limit is
+$\overline{\Delta(w)}\Delta(z)$. This is an absolute,
+not relative, estimate near zeros.
+
+\section{Sampled and microscopic kernels}
+For $\gamma\in\Gamma$, let $g_\gamma$ have coordinate
+$1/m_\gamma$ at $\gamma$ and zero elsewhere. The sampling
+isometry gives $j_au_\gamma=\Pi_a g_\gamma$, so
+$J_a(\gamma,\rho)\to\mathbf1_{\gamma=\rho}/m_\gamma$.
+The diagonal deficit is exactly
+$\|(I-\Pi_a)g_\gamma\|^2$; the off-diagonal error is bounded
+by the product of the two projection defects.
+The evaluation identity at $\gamma$ gives
+\[
+M_aP_a(\gamma)h_a=\gamma\Pi_a C(I-\Pi_a)g_\gamma\to0.
+\]
+Taylor expansion and the derivative estimates yield, uniformly
+for bounded complex $\eta$,
+\[
+j_au_{\gamma+\bar\eta/M_a}
+=\Pi_a g_\gamma+\bar\eta\Delta'(\gamma)h_a+o(1).
+\]
+Strong convergence of the first term and weak escape of the
+second give the microscopic limit
+\[
+J_a(\gamma+\eta/M_a,\rho+\zeta/M_a)
+\longrightarrow
+\frac{\mathbf1_{\gamma=\rho}}{m_\gamma}
++\bar\eta\zeta\Delta'(\gamma)\Delta'(\rho).
+\]
+In particular the diagonal limit is
+$1/m_\gamma+|\eta|^2|\Delta'(\gamma)|^2$.
+This does not establish an unnormalized mixed kernel limit at
+fixed nonzero separation.
+
+\section{Common phase characteristic}
+Put $\phi=\theta/2$ and
+$m_a(z)=q(R(z)e_a,e_a)$. Normalize the characteristic by
+$F_{a,\theta}(z)=W(a,\theta;z)/(2e^{i\phi}b)$.
+The imported boundary formula is
+$W=(z-i)J_a(-i,z)+e^{i\theta}(z+i)J_a(i,z)$.
+Using $R(\pm i)=(I\pm iC_a)(I+C_a^2)^{-1}$,
+$b=M_a^2P_a(i)/\eta_a$ and reflection to remove the odd
+scalar moment gives
+\[
+F_{a,\theta}(z)=P_a(z)
+[\eta_a z\cos\phi\,m_a(z)-\sin\phi].
+\]
+The poles are removable. Since
+$m_a(z)-1=z^2q(R(z)C_ae_a,C_ae_a)$,
+the error relative to $P_a(z)(z\cos\phi-\sin\phi)$
+is $O(d_a^2)$ on compacts, by maximum modulus.
+The limiting characteristic is therefore
+$(z\cos\phi-\sin\phi)\Delta(z)$ uniformly in phase.
+For fixed nonresonant finite $\tau=\tan\phi$, the additional
+root differs from $\tau$ by $O_\theta(d_a^2)$, using the
+nonvanishing of $P_a$ near $\tau$ and the scalar equation.
+
 \section{Scope}
-This draft reconstructs Campaign VII. Kernel and microscopic
-resonance extensions from Campaigns VIII--IX are pending.
+This draft reconstructs Campaigns VII--VIII, except the regularized determinant identities. Campaign IX resonance extensions are pending.
 No fixed-phase splitting rate, RH proof, independent review,
 or originality claim is made. Rank-one extension and min--max
 mechanisms are classical; the local compression is imported.
