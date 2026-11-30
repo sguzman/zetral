@@ -4,7 +4,7 @@
 \newtheorem{theorem}{Theorem}
 \title{Arbitrary-phase spectral limits in localized Weil spaces}
 \author{Zetral Research Project}
-\date{November 29, 2026 --- candidate draft 0.3}
+\date{November 29, 2026 --- candidate draft 0.4}
 \begin{document}
 \maketitle
 Assume RH and Suzuki's sampling, extension and inverse-compression
@@ -276,8 +276,74 @@ directions become orthogonal by weak escape.
 This is a sample-space statement, not physical $L^2$
 eigenfunction convergence.
 
+\section{Larger detuning and fixed-phase obstruction}
+Suppose $\tau\to\gamma$, $D=\tau-\tau_0$ and $M_a|D|\to\infty$.
+The regular equation $f_a(s)=\tau$ has a unique nearby real
+solution with $s-t=D(1+O(d_a^2))$. Put
+$\epsilon=(M_a^2D)^{-1}$. Since $\epsilon/D\to0$, substitution
+in the exact equation gives, uniformly for bounded real $x$,
+\[
+M_a^2G_a(t+x\epsilon;\tau)\to-x-c^2,\qquad
+M_a^2G_a(s+x\epsilon;\tau)\to x-c^2.
+\]
+Sign changes and the fixed-disk count give precisely the roots
+$z_{\rm ret}=t-c^2\epsilon(1+o(1))$ and
+$z_{\rm esc}=s+c^2\epsilon(1+o(1))$.
+Their gap is asymptotic to $|D|$. The microscopic expansion
+gives strong convergence of the retained normalized vector
+to the unit coordinate. Dividing the escaping evaluation
+vector by $M_a(z_{\rm esc}-\gamma)$ gives
+$\Delta'(\gamma)h_a+o(1)$, so its normalized direction
+escapes weakly.
+
+For fixed $\tau=\gamma$, the tuning displacement depends
+on an additional unresolved scale. Write $t_j$ for the
+positive distinguished eigenvalues and $\beta_j^2$ for the
+spectral weight of $e_a$ at $1/t_j$. Reflection gives equal
+weights at the negative poles and
+$2\sum_j\beta_j^2=1$, $d_a^2=2\sum_j\beta_j^2/t_j^2$.
+For $t=t_n$ direct subtraction of the paired resolvent series
+gives
+\begin{align*}
+r_a(t)-m_a(i)
+={}&\beta_n^2[1/2-2/(1+1/t^2)]\\
+&+2\sum_{j\ne n}\frac{\beta_j^2(1+t^2)}
+{t_j^2(1-t^2/t_j^2)(1+1/t_j^2)}.
+\end{align*}
+Every fixed weight is $O_j(M_a^{-2})$ by the residue limit.
+A fixed finite prefix thus contributes $O(M_a^{-2})$.
+On the tail the two denominator factors other than $t_j^2$
+approach one uniformly as the prefix grows, since
+$t_j\ge\gamma_j$. For every positive tolerance the difference
+from $(1+t^2)d_a^2$ is bounded by that tolerance times
+$O_\gamma(d_a^2)$ plus a prefix-dependent $O(M_a^{-2})$.
+Using $m_a(i)=1/\eta_a$ and $M_a(t-\gamma)\to0$ yields
+\[
+M_a(\tau_0-\gamma)=
+\gamma(1+\gamma^2)M_a d_a^2+o(1+M_a d_a^2).
+\]
+Thus along subsequences where $L_a=M_a d_a^2$ tends to zero,
+a finite positive $L$, or infinity, the fixed resonant phase
+has respectively symmetric microscopic splitting, microscopic
+detuning $\sigma=-\gamma(1+\gamma^2)L$, or larger negative
+detuning. The actual limit of $L_a$ is not established.
+Differentiating the evaluation identity at zero gives
+$L_a=\|u'_0\|_q^2/M_a$.
+
+A synthetic paired diagonal inverse with entries
+$\pm1/\gamma,\ \pm M^{-\alpha}$, fixed-pole weights
+$k/M^2$ each and remaining weight equally divided between
+the moving poles, has
+\[
+d^2=2k/(\gamma^2 M^2)+(1-2k/M^2)M^{-2\alpha}.
+\]
+For fixed $k>0$, varying $\alpha>0$ realizes all three
+limits of $Md^2$. This only demonstrates insufficiency of
+the paired symmetry and fixed-pole weight estimates alone;
+it is not a counterexample in the Weil system.
+
 \section{Scope}
-This draft reconstructs Campaigns VII--VIII and the bounded-detuning resonance of Campaign IX. Larger detuning and fixed-phase classification remain pending.
+This draft consolidates Campaigns VII--IX. The actual fixed-phase scale remains unresolved; the classification is conditional on its subsequential behavior.
 No fixed-phase splitting rate, RH proof, independent review,
 or originality claim is made. Rank-one extension and min--max
 mechanisms are classical; the local compression is imported.
