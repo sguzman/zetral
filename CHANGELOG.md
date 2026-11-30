@@ -1401,3 +1401,12 @@ and second-order expressions: otherwise the identity extends to compact
 tests, contradicting the existing theta commutator audit. Dense non-core
 domains and nonlocal metrics remain open. Proof:
 `research/operators/HP03-25-local-pair-cannot-be-a-joint-graph-core.md`.
+
+## 2026-11-30 — HP-03.58 endpoint-tail bounds
+
+Derived explicit small- and large-ordinate tail bounds for the rank-one
+candidate's boundary integral. The small bound uses the alternating eta
+series; the large bound uses Lehman's original `x>=128pi` theorem range,
+without relying on a finite numerical extension of the estimate. Root
+isolation and interval quadrature remain undone. Full record:
+`research/operators/HP03-58-explicit-tail-bounds.md`.

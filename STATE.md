@@ -929,3 +929,14 @@ Starting from verified pushed commit `3e74aec`, HP-03.56 recasts the HP-03.48 op
 ## Superseding HP-03 checkpoint — 2026-11-30, HP-03.57
 
 From verified baseline `9f87739`, HP-03.57 constructs a specific deficiency-one rank-one self-adjoint extension from the critical-line modulus measure. The extension's point spectrum is proved exactly to be `{a^2 : a>0, zeta(1/2+ia)=0, H(a)=0}`, with no other point eigenvalues; this follows from the normalized deficiency measure and the embedded-eigenvalue criterion. This is a concrete conditional candidate, but it has not been shown to include even one ordinate, it collapses repeated-zero multiplicity, and its zeta-defined measure may encode the target. It proves no RH result. Full derivation: `research/operators/HP03-57-rank-one-extension-candidate.md`; campaign and backlog updated. HP-03.58 is queued: certify a simple positive zero and run root-factorized interval quadrature with explicit tails on hosted CI. No numerical computation has been run. The Nix flake currently pins Node only; an interval-capable pinned toolchain is prerequisite. Manual theorem application; independent human review remains outstanding.
+
+## HP-03.58.1 checkpoint — explicit endpoint tails
+
+Added a hand-derived small-x estimate via the eta-series summation-by-parts
+representation and a large-x estimate using Lehman's published critical-line
+bound only on its stated range `x>=128pi`. The tail bounds are rigorous
+conditional inequalities; no root isolation or integral computation was
+performed. Record: `research/operators/HP03-58-explicit-tail-bounds.md`;
+campaign and backlog updated. Next: establish a pinned interval-capable Nix
+environment and host root isolation plus root-factorized quadrature. The
+Hilbert–Pólya candidate's decisive identity `H(a)=0` remains unresolved.

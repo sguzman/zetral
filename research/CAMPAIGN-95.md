@@ -1384,3 +1384,18 @@ root-factorized interval quadrature and explicit tails on a hosted runner.
 The current Nix flake only supplies Node, so pinning an interval-capable
 toolchain is a prerequisite. No root isolation or integral computation has
 been run yet.
+
+### HP-03.58.1 — Endpoint-tail estimates
+
+Derived explicit tail enclosures for this test without finite numerical
+verification. Summation by parts in the alternating eta series gives
+`|zeta(1/2+ix)|^2 <= 15+10sqrt(2)` on `0<=x<=1`, hence for
+`r<=min(1,a/2)` the small tail is at most
+`8(15+10sqrt(2))r/(3a)`. Lehman's published critical-line bound for
+`x>=128pi`, together with `R>=2a`, gives the large tail at most
+`256a/(3sqrt(2pi R))`. The often-repeated extension of Lehman's inequality
+to `x>=0.2` relies on a direct finite computation and is not used. These
+are tail lemmas only; no root or integral computation was run. Full derivation
+and source details: `research/operators/HP03-58-explicit-tail-bounds.md`.
+Next: pin a reproducible interval package available on hosted CI, certify a
+zero interval, and test root-factorized quadrature on `[r,R]`.
