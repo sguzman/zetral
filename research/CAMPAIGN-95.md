@@ -1128,8 +1128,11 @@ Gaussian measure yields a self-adjoint multiplication closure with purely
 continuous spectrum, but its positive norm on the constant mode violates
 the source pair's factor-through requirement. In this model the Xi zeros
 mark solvability of a forcing-vector equation, not eigenvalues. These results
-close only the compact-test completion case; the non-core domain question
-remains. Full records:
+show that excluding the constant only from the operator domain is
+insufficient when compact tests remain: the cutoff derivatives tend to zero
+as distributions but have nonzero limiting target norm. An escape must omit
+that test space or use a target without continuous distributional embedding.
+Full records:
 `research/operators/HP03-46-tempered-kernel-completion.md` and
 `research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md`.
 
@@ -1137,6 +1140,7 @@ remains. Full records:
 and both endpoint residues. The restriction to K_1 of endpoint residues is
 trivial, while full-space membership fails. HP-03.46 closes the compact-core
 completion case within the classified tempered-kernel family. The next open
-question is whether a dense non-core domain can exclude the constant mode and
-still carry a faithful closed pair. The results are manual and await
+question is whether a dense domain omitting compact tests or a nonregular
+target can carry a faithful closed pair containing all root chains. The
+results are manual and await
 independent human review; they do not rule out another metric or prove RH.

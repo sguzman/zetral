@@ -360,16 +360,20 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   factor-through and has no Xi eigenvalues. See
   `research/operators/HP03-46-tempered-kernel-completion.md` and
   `research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md`.
+- **Further obstruction:** If `q_nu(1)>0`, no factorization through `D` can
+  hold on all compact tests into a target Hilbert space continuously embedded
+  in distributions. The cutoff derivatives converge distributionally to zero
+  while their target norms converge to the positive constant-mode norm.
 - **Expected information gain:** A zero-independent operator candidate or a
   no-go theorem with explicit hypotheses broader than the existing classes.
-- **Next design / falsification:** Move beyond completions of the compact
-  test core: characterize a dense non-core root domain on which a positive
-  tempered kernel form remains faithful, excludes the constant vector from
-  its form domain, and still admits a closed pair with all root chains.
-  Try to falsify this possibility using graph approximants and the cutoff
-  theorem. In parallel test a genuinely variable two-argument kernel outside
-  the classified distribution-symmetrizer equation. Any no-go must state
-  domain assumptions and cannot infer global failure from a finite matrix.
+- **Next design / falsification:** Move beyond domains containing all
+  compact tests: characterize a dense root domain that omits that test space,
+  or a target norm without a continuous distribution embedding, while
+  remaining faithful and supporting all root chains. Try to falsify these
+  escapes using graph approximants and the cutoff theorem. In parallel test
+  a genuinely variable two-argument kernel outside the classified
+  distribution-symmetrizer equation. Any no-go must state domain assumptions
+  and cannot infer global failure from a finite matrix.
 - **Dependencies:** Hedenmalm arXiv:2606.17494v1 equations (2.2.1),
   (3.3.1), root-chain formulas; HP-03.26/.27 and exact definitions of the
   already excluded metric classes.

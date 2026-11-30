@@ -231,7 +231,10 @@ zeros; absolutely continuous measures give only the zero form. The Gaussian
 example closes the gauge expression to a self-adjoint operator with purely
 continuous spectrum, but it fails factor-through and does not realize Xi
 zeros as eigenvalues. This closes only the compact-core completion route;
-arbitrary non-core domains remain open. Full notes:
+moreover, when the constant-mode seminorm is positive, a cutoff argument
+rules out factorization through `D` on all compact tests into any target
+Hilbert space continuously embedded in distributions. A domain omitting all
+compact tests or a nonregular target remains open. Full notes:
 research/operators/HP03-46-tempered-kernel-completion.md and
 research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md.
 HP-03.41 combines this range obstruction with the exact root-chain action to

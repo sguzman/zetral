@@ -73,6 +73,27 @@ continuous, the measure is supported on its real zero set. A nonzero entire
 function has a discrete real zero set, so an absolutely continuous measure
 with this support is zero.
 
+There is also a graph-closure obstruction that does not assume the constant
+is in the operator domain. Suppose a target Hilbert space `H_2` is continuously
+and injectively embedded in distributions, and a linear map `B:C_c^infinity -> H_2`
+agrees distributionally with `D` and satisfies
+
+    ||B g||_(H_2)^2 = q_nu(g),    g in C_c^infinity.
+
+If `q_nu(1)>0`, no such map exists. Indeed, the cutoffs `chi_R` are Cauchy in
+the `q_nu` seminorm and `q_nu(chi_R)->q_nu(1)>0`. The norm identity makes
+`B chi_R` Cauchy in `H_2`, with a nonzero limit. But `D chi_R` is eventually
+zero on every compact set, so it converges to zero in distributions. The
+continuous embedding forces the `H_2` limit to be zero, contradicting its
+positive norm. Thus merely excluding the constant vector from the operator
+domain does not evade the obstruction if the domain still contains all
+compact tests and the target norm controls distributions.
+
+This graph argument is conditional on precisely those regularity hypotheses.
+It leaves open domains that do not contain `C_c^infinity`, target Hilbert
+spaces with no continuous distribution embedding, and zero-supported
+measures for which `q_nu(1)=0`.
+
 ## Gaussian instance and the spectral warning
 
 For `d nu(xi)=exp(-xi^2)d xi`, the induced positive form is faithful on
@@ -106,9 +127,11 @@ correspondence.
 - This extends HP-03.9's constant-mode domain hypothesis to the natural
   completion of `C_c^infinity` for every positive tempered measure in the
   classified kernel family.
+- If `q_nu(1)>0`, no factorization through `D` into a target Hilbert space
+  continuously embedded in distributions can hold even on all compact
+  tests. The cutoff sequence gives the contradiction directly.
 - It does not rule out arbitrary non-core domains, non-tempered kernels, or
-  completions whose form is not required to factor through `D` at the added
-  constant vector.
+  target spaces without distribution-continuous embeddings.
 - It does not show that a zero-supported measure has a valid domain,
   closable pair, correct multiplicities, or zero-independent construction.
 - The derivation uses Schwartz cutoffs, the tempered-measure bound, and the

@@ -1282,8 +1282,10 @@ completion of compact tests. Requiring the completed form to factor through
 `D` therefore forces the measure onto the real Xi zeros; absolutely
 continuous measures yield zero. The Gaussian example has a self-adjoint
 closure with full continuous spectrum, but fails that factorization and does
-not realize Xi zeros as eigenvalues. Non-core domains remain open. Manual
-proof; no Lean or independent human review. Notes:
+not realize Xi zeros as eigenvalues. A cutoff graph argument also rules out
+factorization through `D` on all compact tests when the target Hilbert space
+continuously embeds in distributions and the constant-mode norm is positive.
+Manual proof; no Lean or independent human review. Notes:
 `research/operators/HP03-46-tempered-kernel-completion.md` and
 `research/operators/HP03-46-gaussian-symmetrizer-continuous-spectrum.md`.
 
