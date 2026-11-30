@@ -41,6 +41,7 @@ supported on the real zero divisor.
   constants enter the closure, track the actual graph norm, audit relevant
   prior work on extension of positive forms, and formalize only algebraic
   sublemmas after domains are fixed.
+- **Progress (2026-11-30, HP-03.30):** Positivity, density and closability do not in general force extension to a compact-test distribution kernel. For any complete minimal family, the biorthogonal coefficient map into weighted `ell^2` is closable and makes the family orthogonal. The theta application remains conditional: minimality after the non-below gamma multiplier is unproved, and the form is zero-dependent. Next test the exact adjoint-range criterion for that minimality transfer. Full argument: `research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.
 
 See `research/CAMPAIGN-95.md` and
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.

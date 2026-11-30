@@ -768,8 +768,34 @@ construction, and does not cover kernels that are symmetric only on the
 non-core source span. Full proof:
 `research/operators/HP03-29-orthogonality-forces-zero-supported-measure.md`.
 
-Next investigate positive kernels defined only on the dense source span, with
-no assumed compact-core symmetrizer PDE. Derive the bilinear constraints on
-their Gram matrix and test whether positivity/closability plus Burnol
-completeness forces an extension to HP-03.9's formal class. If not, construct
-a countermodel showing how a non-core kernel can evade that extension.
+Next test whether minimality survives multiplication by the gamma factor in
+the definition of `H_comp`: determine whether each Burnol biorthogonal vector
+lies in the adjoint multiplier range. If so, construct the resulting
+zero-dependent closable form and test whether it has a distribution-kernel
+realization. If not, determine whether another closable orthogonalizer
+exists. This remains a domain diagnostic, not a zero-independent operator.
+
+## HP-03.30 — Closability does not force formal-kernel extension
+
+For any complete minimal family in a Hilbert space, the biorthogonal
+coefficient map from its algebraic span to weighted `ell^2` is closable:
+the adjoint domain contains every finitely supported sequence. Its positive
+form makes the family orthogonal. Consequently any real diagonal operator
+on that family is symmetric in the induced form completion. This is a
+rigorous abstract counterexample to the proposed inference that positivity,
+density and closability alone force continuity on compact tests or the
+HP-03.9 distributional kernel PDE.
+
+Applied to HP-03.27's root family, this construction is conditional on all
+zeros being simple and real and on the multiplier image in `H_comp` remaining
+minimal. Burnol proves minimality before the gamma multiplier, but HP-03.26
+transfers only completeness because the multiplier is not bounded below.
+The resulting form would depend on the zero-indexed biorthogonal family and
+would not be a zero-independent operator. No theta-specific kernel or
+operator has been constructed.
+
+The exact remaining test is whether each Burnol biorthogonal vector belongs
+to the range of the adjoint multiplier `T*`; this is equivalent to
+minimality of the image family. Then test whether the induced form has a
+distribution-kernel realization. Full argument and limits:
+`research/operators/HP03-30-closability-does-not-force-formal-kernel.md`.

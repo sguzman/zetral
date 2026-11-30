@@ -145,11 +145,16 @@ nonlocal kernels. HP-03.29 closes the theta-weighted convolution formal
 symmetrizers: pair symmetry on the root span forces their positive tempered
 Fourier measure onto the real Xi-zero divisor, even if the constant gauge
 mode is excluded from the domain. Kernels symmetric only on the non-core root
-span remain open. No Hilbert–Pólya realization or general no-go yet. Next
-test whether positivity/closability forces those kernels to extend to the
-formal class, or whether a non-core countermodel evades it.
+span remain open. HP-03.30 gives an abstract counterexample to the inference
+that positivity and closability alone force a compact-test distribution
+kernel: any complete minimal eigenfamily admits a closable positive
+orthogonalizing form. Its application to the theta-root family is conditional
+on minimality surviving the decaying gamma multiplier; that is unproved and
+the form would be zero-dependent. No Hilbert–Pólya realization or general
+theta-specific no-go follows. Next test the exact adjoint-range criterion
+for minimality in `H_comp` and then distribution-kernel representability.
 Full records are in `research/CAMPAIGN-95.md` and the `HP03-18` through
-`HP03-29` operator notes.
+`HP03-30` operator notes.
 
 LXXXVI closed within the conditional shifted-xi endpoint scope. Positive-shift
 operators have a noncanonical strong-resolvent limit after ordered-eigenbasis
