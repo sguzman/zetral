@@ -1679,3 +1679,13 @@ map is bounded below and has closed range equal to `M_a`; its image is
 nondegenerate. This remains conditional on finitely many off-line zeros and
 the corrected pairing. Next audit Proposition 5.5 and then Proposition 5.7.
 Full audit: `research/operators/HP03-62-proposition-5-4-closed-range-audit.md`.
+
+HP-03.62.80 audits Proposition 5.5: density approximates a basis of the
+finite-dimensional global negative subspace, and openness of negative
+definiteness yields eventual index stabilization. If exceptional parameters
+escaped to infinity, normalized local radical vectors would be weakly null
+while having fixed negative-projection norm squared `1/2`, contradicting
+finite-rank convergence. Both claims check under the corrected pairing,
+finite negative index, density, and sampling hypotheses. Next audit
+Proposition 5.7. Full note:
+`research/operators/HP03-62-proposition-5-5-exceptional-set-audit.md`.

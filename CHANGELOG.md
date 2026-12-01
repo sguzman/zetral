@@ -33,6 +33,14 @@ claimed local/global norm equivalence and closed sampling range for
 `a` outside the exceptional set. The full deduction and limits are recorded
 in `research/operators/HP03-62-proposition-5-4-closed-range-audit.md`.
 
+## 2026-12-01 — HP-03.62.80 Proposition 5.5 audit
+
+Under the corrected global pairing and sampling hypotheses, the negative
+index stabilizes by finite-dimensional approximation and the exceptional
+set is bounded by a finite-rank weak-convergence contradiction. Full
+conditional audit:
+`research/operators/HP03-62-proposition-5-5-exceptional-set-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as

@@ -230,6 +230,15 @@ Proposition 5.5's stabilization/exceptional-set argument, then Proposition
 5.7's projection convergence. Full derivation:
 `research/operators/HP03-62-proposition-5-4-closed-range-audit.md`.
 
+HP-03.62.80 checks Proposition 5.5's index stabilization and boundedness
+of `E`, conditional on the corrected Pontryagin space, global sampling-span
+density, and finite off-line set. Next audit Proposition 5.7's uniformly
+bounded projections, strong convergence, and Hilbert–Schmidt convergence;
+then independently review whether its hypotheses and infinite-dimensional
+projection estimates suffice for the claimed compressed spectral limit.
+Full note:
+`research/operators/HP03-62-proposition-5-5-exceptional-set-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

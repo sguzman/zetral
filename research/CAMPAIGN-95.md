@@ -2552,3 +2552,17 @@ conditionally; it neither repairs the printed global pairing nor proves
 RH. Next: audit Proposition 5.5's negative-index stabilization and
 exceptional-set boundedness, then Proposition 5.7. Full derivation:
 `research/operators/HP03-62-proposition-5-4-closed-range-audit.md`.
+
+## HP-03.62.80 — Proposition 5.5 index and exceptional-set audit
+
+Checked the two deductions under the corrected global pairing and sampling
+hypotheses. Density approximates a basis of the finite global negative
+subspace; openness of negative definiteness puts a full-index negative
+subspace in every sufficiently large local image. If exceptional `a_n`
+escaped to infinity, normalized local radical vectors would be weakly null
+against every fixed local image, while their finite-dimensional negative
+projection has norm squared exactly `1/2`, a contradiction. Thus the
+negative index stabilizes and `E` is bounded under the stated assumptions.
+No RH consequence is unconditional. Next: audit Proposition 5.7's uniform
+projections and Hilbert–Schmidt limit. Full audit:
+`research/operators/HP03-62-proposition-5-5-exceptional-set-audit.md`.
