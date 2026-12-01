@@ -67,6 +67,16 @@ limit and spectral synthesis remain unproved, so this is a framework
 candidate, not a classification or operator result. Full note:
 `research/operators/HP03-62-double-exponential-test-space.md`.
 
+## 2026-12-01 — HP-03.62.35 weighted-limit strictness audit
+
+An explicit shrinking translated-bump sequence shows that the Frechet-stage
+topologies in the theta-adapted inductive system do not agree with the
+topologies induced by the weaker stages. The system is non-strict, so the
+standard completeness theorem for strict LF-spaces does not apply. This does
+not show the candidate limit is incomplete; its completeness and the strong
+dual's completeness remain open. Full audit:
+`research/operators/HP03-62-weighted-limit-strictness-audit.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its
