@@ -80,3 +80,11 @@ P11: retain [theta-cardinal manuscript](11-theta-cardinal/paper.tex) and [PDF](1
 P12: retain one consolidated [phase-resonance manuscript](12-phase-resonance/paper.tex) and [PDF](12-phase-resonance/paper.pdf), integrating VII–IX. PDF persisted at 87f0ecc0e76690110f03b5840c1aafa4e0f870dc. Distinct ordinates versus xi multiplicities are separated; the fixed-phase scale remains unresolved. Synthetic paired models are not Weil counterexamples. Source imports and novelty require independent review; no new Lean proof or visual QA claimed.
 
 14/22 editorial clusters dispositioned, 14 tracked canonical manuscript PDFs. Remaining P13–15, P17–18, P20–22. These counts describe editorial disposition, not publication readiness.
+
+## P13 and P14 disposition
+
+P13: retain [relative evaluation](13-relative-evaluation/paper.tex) and [spectral monotonicity](13b-spectral-monotonicity/paper.tex) as companion manuscripts; see [audit](13-relative-evaluation/AUDIT.md). The first depends on RH and imported sampling, the second on unconditional closed-form theory. No pointwise relative growth or simplicity theorem claimed.
+
+P14: retain [derivative-chain and edge quotient manuscript](14-derivative-chain/paper.tex) with [PDF](14-derivative-chain/paper.pdf) and [audit](14-derivative-chain/AUDIT.md). Seven milestones integrated. Fixed-window quotient construction unconditional; large-window weighted concentration RH-conditional. Full QER01 proof and literature comparison outstanding.
+
+Current editorial checkpoint: 16/22 clusters dispositioned. Remaining P15, P17, P18, P20, P21, P22; P16 separately gated. Automated PDF commit 33737d9b57e1ec65bd09947180917cb80df91616 confirms P13-B and P14 generation. Full CI and visual review not confirmed here. Counts are editorial, not publication readiness.
