@@ -181,6 +181,15 @@ L_phi alone does not bound the quotient in the image topology. Next seek
 uniform inverse-Fourier estimates for the quotient or construct a zero-jet
 counterexample. Full calculation:
 `research/operators/HP03-62-transform-topology-and-zero-free-contour.md`.
+HP-03.62.63 proves a conditional synthesis criterion for zero-jet functions:
+their entire quotient Q has vertical indicators at most π/4, and if both are
+strictly below π/4, Phragmen-Lindelof plus Fourier-Borel theory represents Q
+by an analytic functional carried compactly inside the theta holomorphy
+strip. Complex-shift averaging then puts φ in the real-translate closure.
+The only possible unsynthesized branch left by this criterion saturates the
+critical indicator in at least one vertical direction; no such example is
+known. Full proof and limits:
+`research/operators/HP03-62-subcritical-quotient-synthesis.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

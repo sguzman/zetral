@@ -1978,3 +1978,11 @@ seminorms and obtained two-sided theta-transform asymptotics on unconditional
 zero-free vertical lines outside the critical strip. Division carries an
 explicit exponential loss; general synthesis remains open. Full derivation:
 `research/operators/HP03-62-transform-topology-and-zero-free-contour.md`.
+
+## 2026-12-01 — HP-03.62.63 subcritical quotient synthesis
+
+Proved that zero-jet quotients have vertical indicator at most `pi/4`, and
+that strict subcriticality on both sides implies translate synthesis via
+Fourier-Borel analytic functionals carried inside the theta strip. The
+saturated boundary case remains open. Full proof:
+`research/operators/HP03-62-subcritical-quotient-synthesis.md`.

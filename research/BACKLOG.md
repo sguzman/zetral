@@ -95,11 +95,14 @@ real direction and rapid decay on the imaginary axis. Immediate priority:
 HP-03.62.62 gives an exact inverse-Fourier description of the step image and
 two-sided Xi-transform bounds on zero-free lines Re λ=±c, c>3/2. Division
 incurs an explicit `exp(π|τ|/4)` loss there, which Schwartz decay alone does
-not cancel. Immediate priority: bound the inverse Fourier transform of the
-quotient in the weighted seminorms or construct a zero-jet counterexample.
-Keep the fixed-step and LF conclusions distinct. The quotient classes proved
-in .39–.46 are sufficient cases only; no general synthesis theorem is in
-hand.
+not cancel. HP-03.62.63 proves that all zero-jet quotients have vertical
+indicators at most π/4, and strict inequality in both directions implies
+synthesis through a compact analytic-functional carrier inside the strip.
+The remaining obstruction is saturation of π/4 on at least one side.
+Immediate priority: determine whether the T_theta inverse-Fourier seminorms
+exclude saturation or construct an actual saturated zero-jet example and
+test whether its boundary carrier is synthesizable. Keep the fixed-step and
+LF conclusions distinct. No general synthesis theorem is in hand.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

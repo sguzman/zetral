@@ -2316,3 +2316,18 @@ insufficient by itself to control the quotient. The next gate is weighted
 inverse-Fourier control of `L_phi/L_w` or a zero-jet counterexample. Full
 derivation:
 `research/operators/HP03-62-transform-topology-and-zero-free-contour.md`.
+
+## HP-03.62.63 — Strictly subcritical quotient indicators synthesize
+
+For a zero-jet `phi in T_a`, the quotient `Q=L_phi/L_w` is entire of order
+at most one. Real-axis growth from .43 and zero-free-line bounds from .62,
+combined with sector/strip Phragmen-Lindelof, show both vertical indicators
+are at most `pi/4`. If both are strictly smaller, a second quadrant
+Phragmen-Lindelof argument puts `Q` in an exponential-type class whose
+Fourier-Borel analytic-functional carrier lies in a compact rectangle
+strictly inside `|Im z|<pi/4`. Representing that functional by a finite
+complex measure on a compact neighborhood and applying .46 gives
+`phi` in the real-translate closure. Thus only critical-indicator
+saturation can evade this route. No saturated counterexample or general
+synthesis theorem is established. Full proof:
+`research/operators/HP03-62-subcritical-quotient-synthesis.md`.
