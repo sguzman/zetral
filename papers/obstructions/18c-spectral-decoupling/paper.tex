@@ -1,0 +1,290 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Parity transfer and finite-mode decoupling of ordinary localized Weil spectra}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+Use the localized closed Weil form and compact smooth
+core of Suzuki \cite{Suzuki}, in the ordinary $L^2$
+metric, with Fourier convention $F_f(z)=\int f(x)e^{izx}dx$
+and zero extension from $(-a,a)$. Let $V_a$ denote
+the log-energy form domain, with weight
+$w(t)=1+\log(2+|t|)$. Write $N_{p,j}(a)$ for the
+$j$th negative depth in parity $p$, zero padded, and
+$N_j(a)$ for the full ordinary depths. The form
+commutes with physical reflection $Rf(x)=f(-x)$.
+The preceding phase-characterization manuscript
+addresses pairing at scale $e^a$; here we retain
+support enlargement in finer-scale comparisons.
+No RH assumption is made.
+
+\section{Reflected-carrier estimates}
+On the supported form domain the exact cut-off scalar
+symbol from the companion growth manuscript satisfies
+$|S_A(t)|\le Ce^A+Cw(t)$ and is real even. For a unit
+form vector $v$ supported in $(-A,A)$, suppose its
+fourth carrier moment satisfies
+\[
+\int(1+h|t-\omega|)^4|F_v(t)|^2\frac{dt}{2\pi}\le M.
+\]
+Then $q_A(v,Rv)=\int S_A(t)F_v(t)\overline{F_v(-t)}
+dt/(2\pi)$. This is a supported form identity, not
+an unrestricted multiplication representation of
+the ordinary operator. Assume $\omega\ge0$ by
+reflecting otherwise. On $t\ge0$ the reflected
+Fourier factor has carrier distance $t+\omega$.
+Cauchy--Schwarz gives the absolute unweighted
+overlap integral there at most
+$\sqrt M(1+h\omega)^{-2}$. Since
+$w(t)^2\le C_h(1+h(t+\omega))^2$, the weighted
+overlap is at most $C_h\sqrt M(1+h\omega)^{-1}$.
+Reflect the other half-line to obtain
+\[
+|\langle v,Rv\rangle|\le b_0=2\sqrt M(1+h|\omega|)^{-2},
+\]
+\[
+|q_A(v,Rv)|\le e_0=C_h\sqrt M
+[e^A(1+h|\omega|)^{-2}+(1+h|\omega|)^{-1}].
+\]
+If $q_A(v,v)\le-D$, $D>e_0$ and $b_0<1$, the
+nonzero opposite-parity vectors $v\pm Rv$ both
+have negative quotient of depth at least
+$(D-e_0)/(1+b_0)$. Their ordinary and form cross
+terms vanish by reflection invariance, giving a
+genuine two-dimensional negative trial space.
+
+Let $B=\sup_z|\Im z|$ over nontrivial zero ordinates
+and $S=\limsup a^{-1}\log(1+N_1(a))$.
+If $S>2B$, the companion selected-packet construction
+with fourth moment gives windows $A=a+h$ with
+unit packets of depth at least $N_1(a)/2$, uniformly
+bounded carrier moment, and
+$|\omega|\ge\exp(\exp(\delta a))-2$ for fixed
+$0<\delta<S-2B$ eventually along the selected
+sequence. The two cross errors decay faster than
+any fixed exponential in $a$. Minmax and fixed
+window enlargement imply that the even and odd
+bottom depths and the full second depth have
+the same exponential limsup rate $S$.
+The reverse inequalities follow from ordering.
+This packet result alone does not transfer indexed
+dimensions or preserve finite fast-zero constraints.
+
+\section{Compact odd sign filter}
+Choose real even $\eta\in C_c^\infty(-1/2,1/2)$
+with $\|\eta\|_2=1$, put $A=\eta*\eta$ and
+$k(z)=(F_\eta(z))^2/(2\pi)=F_A(z)/(2\pi)$.
+The real-axis $k$ is nonnegative and has integral
+one by Plancherel. Define the real-entire odd
+function $m(z)=2\int_0^z k(w)\,dw$.
+It tends to $\pm1$ at the corresponding real
+infinities, satisfies $|m(t)|\le1$, and is nonzero
+for real $t\ne0$ by positivity and analyticity
+of the density.
+For $0<h\le1$ the compact distribution
+\[
+K_h(x)=\frac1{\pi i}\operatorname{pv}\frac{A(x/h)}x
+\]
+has Fourier--Laplace transform $m_h(z)=m(hz)$:
+differentiate the transform to obtain
+$hF_A(hz)/\pi=m_h'(z)$, and both functions vanish
+at zero by oddness. Thus $T_hf=K_h*f$ expands
+support by at most $h$ on each side and flips
+parity. It is injective and contractive on ordinary
+$L^2$ and the log-energy metric, by the real-axis
+multiplier. Distribution convolution maps compact
+smooth tests to compact smooth tests; log-norm
+approximation extends the map $V_a\to V_{a+h}$.
+
+Integration by parts gives arbitrarily rapid decay
+of $k$ on $|\Im z|\le1/2$. Integrating the real
+tail to estimate $1-m(u)$ for $u>0$, using oddness
+for negative $u$, and estimating the vertical
+segment from $u$ to $u+iv$ gives for fixed $p>1$
+\[
+|1-m_h(u+iv)^2|\le C_p(1+h|u|)^{-p},
+\quad |v|\le1/2.
+\]
+The constants are independent of $0<h\le1$.
+This is the complex square, not the squared modulus
+at nonreal points. By unit-bin summation of the
+classical local logarithmic zero count,
+\[
+\sum_z m_z|1-m_h(z)^2|\le Ch^{-1}\log(2/h),
+\]
+where $m_z$ denotes zero multiplicity. Indeed
+substitution $y=h x$ in the corresponding integral
+of $(1+hx)^{-p}\log(2+x)$ gives the estimate.
+
+Put $I_a(d)=\int_{-a}^a e^{-2dx}dx$,
+equal to $\sinh(2ad)/d$ for $d\ne0$ and $2a$ at
+zero. It is nondecreasing in $|d|$.
+Cauchy--Schwarz bounds the evaluation functional
+by $\sqrt{I_a(\Im z)}\|f\|_2$.
+Real-entire symmetry gives the exact paired-form
+difference on smooth tests
+\[
+q_{a+h}(T_hf,T_hg)-q_a(f,g)=
+\sum_z m_z(m_h(z)^2-1)F_f(z)\overline{F_g(\bar z)}.
+\]
+Thus its absolute value is at most
+$E(a,h)\|f\|_2\|g\|_2$ with
+$E(a,h)=CI_a(B)h^{-1}\log(2/h)$.
+Absolute summability of the difference and log
+contraction permit extension by the common smooth
+core; the undifferenced paired sum is not asserted
+convergent on arbitrary ordinary support vectors.
+
+Applying the injective contraction to the first $j$
+negative eigenvectors in one parity gives
+\[
+N_{p',j}(a+h)\ge(N_{p,j}(a)-E(a,h))_+
+\]
+for the opposite parity $p'$, independently of $j$.
+The image has the same dimension; negative quotient
+depth does not decrease on replacing the original
+norm by the contracted norm. The full ordered union
+of parity spectra and monotonicity also give
+\[
+\min_p N_{p,j}(a+h),\quad N_{2j}(a+h)
+\ \ge (N_{2j-1}(a)-E(a,h))_+.
+\]
+At a common window,
+$N_{2j}\ge\min_p N_{p,j}$ and
+$N_{2j-1}\le\max_p N_{p,j}$ by counting.
+
+For $B>0$, $I_a(B)\le e^{2Ba}/(2B)$, so fixed
+$h$ gives an error at exponent $2B$.
+If any of these four indexed depths has exponential
+limsup rate above $2B$, all four have that rate by
+transfer and ordering. The analogous statement for
+liminf rates follows from the same fixed shift and
+a uniform lower exponential margin. If $B=0$ the
+paired form is nonnegative. With shrinking
+$h=e^{-\kappa a}$ the error is
+$O_B((1+a)e^{(2B+\kappa)a})$, allowing relative
+transfer on sequences with a larger exponential
+depth margin. No modulus of continuity at this
+shrinking enlargement is supplied.
+
+\section{Exact interpolation at finitely many fast nodes}
+Ordinary fast-pair difference constraints are not
+preserved by general real-entire multipliers:
+the two samples multiply by conjugate values.
+To avoid a dimension loss we instead enforce
+$m_f(z)^2=1$ at all selected fast nodes.
+
+Start from $k_0(z)=c(\sin(z/4)/(z/4))^4$, with
+$c>0$ normalizing its real integral to one, and
+$m_0(z)=2\int_0^z k_0(w)\,dw$.
+It is real odd and has real-axis margin
+\[
+c_-(1+|t|)^{-3}\le1-|m_0(t)|
+\le c_+(1+|t|)^{-3}.
+\]
+The upper bound follows by integrating the fourth
+power tail; the lower bound follows by integrating
+on $[t,2t]$ using the positive periodic mean of
+$\sin^4(t/4)$ and then compactness for bounded $t$.
+The same vertical-segment estimate yields
+$|1-m_0(z)^2|\le C(1+|\Re z|)^{-3}$ on the strip.
+The sinc fourth power is the transform of the
+fourfold convolution $A_0$ of a normalized box
+on $[-1/4,1/4]$. Its primitive corresponds to
+the compact distribution $(2c/i)\operatorname{pv}(A_0(x)/x)$,
+as differentiation of the transform and oddness
+verify. Its support radius is at most one.
+
+Let $Z_f$ be a fixed finite set of distinct nonreal
+nodes closed under conjugation and negation, with
+no $\Re z_j=0$ (the nontrivial zeta real-axis
+exclusion). Prescribe
+$d_j=\operatorname{sign}(\Re z_j)-m_0(z_j)$.
+Choose a normalized real even smooth compact bump
+with transform $H$ nonzero at every node, by
+shrinking the support toward zero. With $L_j$ the
+cardinal Lagrange polynomials, set
+\[
+C_L(z)=\sum_j d_j L_j(z)\frac{H(z)}{H(z_j)}
+\exp[-i\operatorname{sign}(\Im z_j)L(z-z_j)] .
+\]
+This interpolates $d_j$ exactly. On the real axis
+the exponential has modulus $e^{-L|\Im z_j|}$,
+so
+$\sup_t(1+|t|)^3|C_L(t)|\le C_Ze^{-L d_{\min}}$,
+$d_{\min}=\min_j|\Im z_j|>0$.
+The polynomial factors correspond to derivatives
+of the bump, and the exponentials to translations,
+giving finite support radius at most $L$ plus
+the bump radius.
+Symmetrize first for reality and then oddness:
+$C_{\rm real}(z)=(C_L(z)+\overline{C_L(\bar z)})/2$,
+$C_{\rm odd}(z)=(C_{\rm real}(z)-C_{\rm real}(-z))/2$.
+The exact target data and weighted real-axis bound
+are preserved. Fix $L$ large enough that the bound
+is at most $c_-/2$. Then $m_f=m_0+C_{\rm odd}$
+is a real-odd entire contraction on the real axis,
+tends to $\pm1$ at its ends, and takes the desired
+sign at each fast node.
+Its real zeros form a null set by analyticity.
+The correction for fixed $L$ has rapid strip decay,
+so $|1-m_f(z)^2|\le C_f(1+|\Re z|)^{-3}$ there.
+For an empty fast set use the uncorrected base.
+The convolution support radius $H_f$ is fixed
+for the chosen nodes, not uniformly small.
+
+Suppose only finitely many distinct pairs have
+deviation greater than $b\in[0,1/2]$, and take all
+their nodes in $Z_f$. The corresponding filter
+$T_f$ is an injective parity-flipping contraction
+$V_a\to V_{a+H_f}$. In the paired-form difference
+the selected terms vanish exactly. On real nodes
+the difference is nonpositive, and all other
+nonreal terms have deviation at most $b$.
+The summable strip bound and evaluation estimate
+therefore give
+\[
+q_{a+H_f}(T_ff,T_ff)\le
+q_a(f,f)+C_f I_a(b)\|f\|^2,
+\]
+with exactly zero upper error if $b=0$.
+The difference extends by core approximation
+as above. No extra sample constraints are imposed.
+Consequently
+\[
+N_{p',j}(a+H_f)\ge
+(N_{p,j}(a)-C_fI_a(b))_+,
+\]
+again with zero error if $b=0$ and the same full
+ordering inequalities. For positive $b$ the error
+has exponent $2b$, without an additional polynomial
+factor in $a$.
+Define the tail deviation $B_{\rm tail}$ as the
+decreasing limit of the supremum of deviations
+over ordinates of absolute real coordinate at
+least $T$ as $T\to\infty$ (empty nonreal tail
+has supremum zero). Every $b>B_{\rm tail}$ has a
+finite fast set. Thus all four corresponding
+fixed-index limsup rates agree if any exceeds
+$2B_{\rm tail}$; the same holds for liminf rates
+above that threshold. For finitely many nonreal
+pairs the error-free comparison holds after a
+fixed enlargement. This is compatible with
+distinct oscillatory same-window parity prefactors.
+
+\section{Scope}
+Campaign XXX is integrated. Finite-mode excision
+and additive ordinary spectral rates (Campaign XXXI)
+and same-window decoupling (Campaign XXXII) remain
+to be incorporated. The interpolated filter depends
+on hypothetical exact fast-node locations; it is
+not an arithmetic-only procedure for unknown zeros.
+No same-window relative pairing at smaller scales,
+actual anomalous state, independent verification,
+novelty claim or RH proof is asserted.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
+\end{thebibliography}
+\end{document}
