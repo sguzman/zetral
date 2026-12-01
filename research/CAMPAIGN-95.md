@@ -2145,3 +2145,14 @@ their measures have all exponential moments. Oscillatory signed or complex
 cancellation, the general zero-jet quotient, and any operator construction
 remain open. Full proof:
 `research/operators/HP03-62-unbounded-positive-translate-obstruction.md`.
+
+## HP-03.62.49 — Oscillatory signed average test
+
+Tested the finite signed density
+`dmu(t)=1_(t>=0) exp(-exp(2t)) cos(exp(2t))dt`, which has unbounded support,
+all exponential moments and an entire Laplace transform. Modified-Bessel
+steepest descent gives its theta convolution size
+`exp(7x/4-c exp(x))` along a sequence, so it remains outside every `T_a`.
+This falsifies one natural oscillatory cancellation profile, not all signed
+or complex averages. Exact derivation and caveats:
+`research/operators/HP03-62-oscillatory-shift-test.md`.

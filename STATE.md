@@ -82,14 +82,16 @@ Full notes:
 `research/operators/HP03-62-tempered-flat-moment-classification.md`,
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`,
 and `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
-Next test whether oscillatory signed or complex unbounded real-shift averages
-can evade HP-03.62.48 through cancellation while still producing an element
-of `T_theta` with an entire quotient. Eventually one-signed tails are now
-covered. If oscillatory cancellation fails, seek a direct weighted-test
-counterexample or sharper division estimate for quotients outside the
-locally analytic-translate class. Then test any surviving features against
-root-image norms and orthogonality. No Lean proof, external review or
-operator construction is claimed.
+HP-03.62.49 tests an explicit oscillatory signed density
+`e^{-e^(2t)} cos(e^(2t)) 1_(t>=0) dt`. Its Laplace transform is entire and
+bounded on the imaginary axis, but steepest descent gives theta convolution
+of size `e^(7x/4-c e^x)` along a sequence. Thus it still lies in no `T_a`;
+this falsifies one natural cancellation attempt, not all signed averages.
+Next seek either a support-compactness theorem for signed averages under
+explicit regularity assumptions or a genuine predual counterexample outside
+the local multiplier classes. Pivot away from measure averages if these
+bounded approaches stop yielding discriminating results. No synthesis or
+operator conclusion is claimed.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
@@ -188,6 +190,15 @@ eventually one-signed on an unbounded tail: a positive-mass interval there
 decays more slowly than the bounded-side remainder. Arbitrarily oscillatory
 signed and complex cancellation remains open. Full argument:
 `research/operators/HP03-62-unbounded-positive-translate-obstruction.md`.
+
+HP-03.62.49 tests an oscillatory finite signed measure with unbounded support
+and an entire quotient. The exact transform is
+`(1/2) integral_1^infinity y^(lambda/2-1)e^(-y)cos(y)dy`. Modified-Bessel
+steepest descent gives a theta-convolution tail `e^(7x/4-c e^x)` along a
+sequence, still too slow for every double-exponential step. This is one
+failed cancellation profile; stronger oscillation and general signed
+quotients remain open. Full derivation:
+`research/operators/HP03-62-oscillatory-shift-test.md`.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),

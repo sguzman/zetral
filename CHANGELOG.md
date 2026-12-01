@@ -1854,3 +1854,12 @@ on an unbounded tail because the opposite-signed bounded-side remainder
 decays faster. This blocks these unbounded-shift averages as predual
 extensions; oscillatory signed and complex cancellation remain open. Full
 proof: `research/operators/HP03-62-unbounded-positive-translate-obstruction.md`.
+
+## 2026-12-01 — HP-03.62.49 oscillatory signed average
+
+Tested an explicit unbounded, oscillatory signed measure with an entire
+Laplace transform. Its theta convolution has a modified-Bessel saddle tail
+of order `exp(-c exp(x))` along a phase sequence, still too slow for every
+double-exponential step. This is a failed candidate, not a general
+cancellation theorem. Full derivation:
+`research/operators/HP03-62-oscillatory-shift-test.md`.
