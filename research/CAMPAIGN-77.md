@@ -531,3 +531,24 @@ that is an explanatory gap, not evidence against the formal artifact. Sources:
 https://math.mit.edu/~drew/grh/,
 https://math.mit.edu/~drew/shortgrh/ and
 https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/.
+
+## EXT-LRH-01 — Liu's written proof and the Section 46.2 audit
+
+Liu, arXiv:2611.38136v1 (submitted 2026-11-27), supplies a 603-page written
+proof following Sernau's shortened arrangement. It is a new source for the
+same claimed RH result, not independent verification by Zetral. Section 46.2
+selects a quadratic twist avoiding a fixed zero box. Zetral checked the
+final exceptional-prime exponent and reciprocal-sum step, and derived the
+stated theta mean-square estimate by dyadic decomposition: square odd parts
+contribute `O(X log(2/y))`; nonsquare odd parts use Pólya–Vinogradov and
+contribute `O(y^(-2) log(2/y))`, absorbed into `O_eta(y^(-2-2eta))`. Cauchy
+and integration recover the stated `O(T^(2+eta))` average. Pólya–Vinogradov
+is an imported input. Full derivation:
+`research/discovery/2026-12-01-liu-written-rh-proof-exponent-audit.md`.
+
+Still open: audit the zero-implies-large-truncated-theta-integral step in
+Section 46.2, including reciprocal-theta truncation, the three-lines
+exponent, and uniformity over conductors `Q<=T^2`. Section 46.1's Mellin
+criterion and Proposition 47.1's automorphic remainder estimate also remain
+unaudited in full. Zetral did not download or build the Lean archive and
+makes no RH proof claim.

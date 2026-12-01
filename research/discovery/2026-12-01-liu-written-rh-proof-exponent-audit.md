@@ -1,8 +1,8 @@
 # Liu's written RH proof: twist-selection exponent audit
 
 Date checked: 2026-12-01. Status: one final counting step independently
-checked; the analytic mean-square estimate and the full proof remain
-unaudited by Zetral.
+checked and the dyadic mean-square estimate derived from Pólya–Vinogradov;
+the zero-implies-large-integral step and full proof remain unaudited.
 
 ## Literature update
 
@@ -40,8 +40,9 @@ the averaging estimate
     sum_(xi mod q0) sum_(d<=X, d in P) J_(d,xi)(T)
       <<_(q0,beta,H0) T^(2+eta)
 
-and takes `eta=kappa/2`. The audit here is whether the resulting bad-prime
-count and reciprocal-sum conclusion follow with those exponents.
+and takes `eta=kappa/2`. The exponent audit checks the resulting bad-prime
+count; a separate derivation checks the mean-square estimate used in this
+average.
 
 ## Independent exponent check
 
@@ -66,13 +67,80 @@ diverges. Removing the finite-reciprocal-sum bad set therefore leaves at
 least one prime in the class whose twists avoid the box. The exponent and
 counting implication are consistent.
 
+## Independent dyadic mean-square derivation
+
+The source's estimate is
+`sum_(h<=X)|Theta_b(h,y)|^2 << X log(2/y)+_eta y^(-2-2eta)` for
+`0<y<=1`. The following derives that estimate from the cited
+Pólya–Vinogradov bound and the square-pair count.
+
+For `b(n)=xi*(n)` or `mu(n)xi*(n)`, the coefficients have magnitude at most
+one. Expand the square of
+
+    Theta_b(h,y)=y^(1/2) sum_(n>=1) b(n)(-h/n_odd)(ny)^j exp(-pi(ny)^2),
+    j in {0,1}.
+
+In a pair of dyadic blocks `n<2A`, `m<2B`, the quadratic-symbol product is,
+up to a unit sign, the real character `(-h/(nm)_odd)`. Put
+`u=(nm)_odd`.
+
+If `u` is a square, write
+`n=2^r k v^2`, `m=2^s k w^2` with `k` odd squarefree. Summing the bounds
+`v<=sqrt(A/(2^r k))`, `w<=sqrt(B/(2^s k))` over `r,s,k` gives
+
+    #{n<2A,m<2B : (nm)_odd is a square}
+      << sqrt(AB) log(2 min(A,B)).
+
+For each such pair the sum of the character in `h<=X` is at most `X`.
+If `u` is not a square, the character is nonprincipal (possibly
+imprimitive), and Pólya–Vinogradov bounds its partial sum by
+`O(sqrt(u) log(2u)) <= O(sqrt(AB) log(2AB))`. There are `O(AB)` pairs in
+the block.
+
+Now take dyadic blocks with `A=2^r`, `B=2^s`, and set
+`U=2^r y`, `V=2^s y`. The Gaussian weights and the factor `(ny)^j` give
+rapidly summable weights `U^j V^j exp(-c(U^2+V^2))`. The square-pair bound
+contributes at most
+
+    C X sum_(r,s) (UV)^(j+1/2) exp(-c(U^2+V^2))(1+min(r,s))
+      << X log(2/y).
+
+The nonsquare bound contributes at most
+
+    C y^(-2) sum_(r,s) (UV)^(j+3/2) exp(-c(U^2+V^2))(1+r+s)
+      << y^(-2) log(2/y).
+
+These dyadic sums follow by splitting at `U,V=1`: below one the positive
+powers form geometric sums, while above one the Gaussian gives uniform
+decay; the number of dyadic scales below one is `O(log(2/y))`. Since
+`log(2/y) <<_eta y^(-2eta)` for `0<y<=1`, this proves
+
+    sum_(1<=h<=X) |Theta_b(h,y)|^2
+      << X log(2/y) +_eta y^(-2-2eta),    0<y<=1.
+
+The argument uses Pólya–Vinogradov for nonprincipal real characters and
+the explicit squarefree decomposition above; no zero data are inputs.
+
+To recover the average of `J_(d,xi)`, extend the prime sum to integers
+`h<=X` and apply Cauchy–Schwarz pointwise in `y`:
+
+    sum_(d<=X,d in P) |Theta_b(d,y)|
+      <= sqrt(X) (sum_(h<=X)|Theta_b(h,y)|^2)^(1/2).
+
+Integrating over `1/T<=y<=1` with measure `dy/y` gives
+`O(X(log T)^(3/2) + sqrt(X)T^(1+eta))`, which is
+`O_eta(T^(2+eta))` for `T=(q0X)^(1/2)`. For `y>=1`, direct Gaussian decay
+gives an `O(X)` contribution, absorbed by the same bound. The finite sum
+over `xi mod q0` only changes the implied constant. Thus the stated average
+follows from this dyadic estimate.
+
 ## Scope and remaining verification
 
-- This checks only the threshold-counting and reciprocal-sum step in the
-  conclusion of Proposition 46.2.
+- This checks the threshold-counting and reciprocal-sum step and derives the
+  theta mean-square estimate from Pólya–Vinogradov.
 - It does not verify the zero-implies-large-theta-integral estimate, the
-  mean-square bound for the theta sums, the Mellin criterion, or the
-  automorphic estimates used for the prime-remainder bound.
+  Mellin criterion, or the automorphic estimates used for the
+  prime-remainder bound.
 - It does not reproduce the Lean build or proof checkers and is not a Zetral
   proof of RH.
 - The local Weil operator literature remains logically separate. Suzuki's
@@ -83,13 +151,11 @@ counting implication are consistent.
 
 ## Next bounded question
 
-Independently derive or falsify the dyadic Pólya–Vinogradov mean-square
-estimate in Section 46.2 that bounds
-`sum_(h<=X)|Theta_b(h,y)|^2` uniformly over `1/T<=y<=1`. This is the
-analytic input that makes the bad-prime count work. Trace the square and
-nonsquare correlation cases, parity factors, dyadic summation, and endpoint
-integrals. Do not treat the exponent check above as verification of that
-estimate.
+Independently audit the zero-implies-large-theta-integral step in Section
+46.2, especially the reciprocal-theta truncation, three-lines exponents,
+and uniformity over conductors `Q<=T^2`. This is the remaining analytic
+input to twist selection; do not treat the mean-square derivation as
+verification of that separate step.
 
 ## Primary sources
 

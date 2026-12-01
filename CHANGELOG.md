@@ -3,11 +3,11 @@
 ## 2026-12-01 — Liu written RH proof literature update
 
 Recorded Liu's 603-page written proof preprint following Sernau's shorter
-arrangement, and independently checked only the final bad-prime counting
-exponent in its twist-selection proposition. The calculation gives a
-reciprocal-summable exceptional set from the stated theta-integral mean
-bound; that mean-square input and the overall proof remain unaudited by
-Zetral. Full source map and scope:
+arrangement, checked its bad-prime counting exponent, and derived the
+dyadic theta mean-square bound from Pólya–Vinogradov. These steps yield the
+stated reciprocal-summable exceptional set conditional on the source's
+zero-implies-large-integral estimate, which remains unaudited, as does the
+full proof. Full source map and scope:
 `research/discovery/2026-12-01-liu-written-rh-proof-exponent-audit.md`.
 
 ## 2026-12-01 — HP-03.62.45 analytic multiplier class
