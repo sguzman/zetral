@@ -2008,6 +2008,12 @@ converges strongly, so this applies to continuous exponential-growth
 features. The faster sub-double-exponential part of the strong dual remains
 open. Full argument and topology checks:
 `research/operators/HP03-62-exponential-growth-strong-synthesis.md`.
+Next analytical gate: in the predual criterion, quantify when an entire
+quotient `L_phi/L_w` with the Xi zero divisor belongs to a transform class
+that yields approximation by translates in `T_theta`; seek either a weighted
+division estimate or a counterexample with the required transform growth.
+Do not infer the strong-dual result for faster-growth features from
+compact-open synthesis.
 
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.

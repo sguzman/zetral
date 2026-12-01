@@ -82,9 +82,11 @@ Full notes:
 `research/operators/HP03-62-tempered-flat-moment-classification.md`,
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`,
 and `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
-Next establish or rule out spectral synthesis in the complete strong dual,
-then test surviving features against root-image norms and orthogonality. No
-Lean proof, external review or operator construction is claimed.
+Next extend or falsify synthesis for the faster sub-double-exponential part
+of the strong dual, beginning with the precise predual division criterion
+and weighted growth bounds for `L_phi/Xi`. Then test any surviving features
+against root-image norms and orthogonality. No Lean proof, external review or
+operator construction is claimed.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
