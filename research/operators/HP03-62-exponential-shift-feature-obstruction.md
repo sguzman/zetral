@@ -52,8 +52,8 @@ Use the unitary Fourier convention from HP-03.29, for which
 Writing `c=a/2`, the convolution theorem and exponential modulation give
 
     F v_alpha(xi)
-      = i Xi(xi+i c)^2 /
-          (sqrt(2 pi)(xi+i c-alpha)).
+      = i Xi(xi-i c)^2 /
+          (sqrt(2 pi)(xi-i c-alpha)).
 
 Since Xi is real-entire,
 `W_c(xi)=Xi(xi+i c)^2 Xi(xi-i c)^2=|Xi(xi+i c)|^4` is nonnegative,
@@ -61,7 +61,7 @@ integrable, and not identically zero. Plancherel yields
 
     q_a(u_alpha,u_beta)
       = (1/(2 pi)) integral_R W_c(xi) /
-          ((xi+i c-alpha)(xi-i c-beta)) d xi.
+          ((xi-i c-alpha)(xi+i c-beta)) d xi.
 
 For `c != 0`, define the ordinary Cauchy transform
 
@@ -70,19 +70,19 @@ For `c != 0`, define the ordinary Cauchy transform
 Partial fractions give
 
     q_a(u_alpha,u_beta)
-      = (C_c(alpha-i c)-C_c(beta+i c)) /
-          (2 pi (alpha-beta-2 i c)).
+      = (C_c(alpha+i c)-C_c(beta-i c)) /
+          (2 pi (alpha-beta+2 i c)).
 
 Consequently, pair orthogonality for distinct real roots would require
 
-    C_c(alpha-i c) = overline(C_c(beta-i c))
+    C_c(alpha+i c) = overline(C_c(beta+i c))
 
 for every distinct pair.
 
 ## Three-root contradiction
 
 Assume there are three distinct real Xi zeros `alpha_1,alpha_2,alpha_3`
-and that all three pairings vanish. Write `F_j=C_c(alpha_j-i c)`. The three
+and that all three pairings vanish. Write `F_j=C_c(alpha_j+i c)`. The three
 pair equations say
 
     F_1=overline(F_2),  F_1=overline(F_3),
@@ -91,8 +91,8 @@ pair equations say
 The first two imply `F_2=F_3`; the third then forces `F_2` real, and all
 three values equal. But for every real `x`,
 
-    Im C_c(x-i c)
-      = -c integral_R W_c(xi)/((xi-x)^2+c^2) d xi != 0.
+    Im C_c(x+i c)
+      = c integral_R W_c(xi)/((xi-x)^2+c^2) d xi != 0.
 
 The integral is strictly positive because `W_c` is nonnegative and not
 identically zero. This contradicts reality. Therefore this feature kernel
@@ -119,9 +119,10 @@ correspondence, RH proof, or novelty claim is asserted.
 ## Verification and references
 
 - The convolution/modulation identities and partial fractions were checked
-  directly with the HP-03.29 transform convention. Reversing the Fourier
-  sign changes `c` to `-c` and leaves the nonzero-imaginary-part obstruction
-  unchanged.
+  directly with the HP-03.29 convention `Ff(xi)=integral f(x)exp(i xi x)dx /
+  sqrt(2 pi)`. Reversing the Fourier sign changes `c` to `-c` and leaves the
+  nonzero-imaginary-part obstruction unchanged. An initial scratch draft
+  used the opposite modulation shift; the displayed formulas are corrected.
 - Positivity follows from the explicit feature map; smoothness and all
   integrals follow from the theta super-exponential tails.
 - The endpoint `a=0` invokes HP-03.29, which imports Hedenmalm's theta

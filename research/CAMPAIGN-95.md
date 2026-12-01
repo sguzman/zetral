@@ -1794,17 +1794,28 @@ HP-03.29's translation-kernel support theorem. Thus this full one-parameter
 smooth positive family cannot symmetrize the real root system. Derivation:
 `research/operators/HP03-62-exponential-shift-feature-obstruction.md`.
 
-**Next precise question.** Generalize HP-03.62.19 from exponential weights
-`m(r)=exp(a r)` to positive mixtures `m(r)=integral exp(a r)d sigma(a)`
-for finite positive measures with a convergence strip. Determine whether
-pairwise root orthogonality is impossible for every nontrivial such mixture,
-or find an explicit exception and test faithfulness and closability. The
-single-exponential Cauchy-transform argument does not automatically survive
-mixtures, because the individual off-diagonal terms may cancel. Keep the
-sign-split mixed-completeness route open as a parallel investigation; its
-joint constraints and multiplier-domain gap are recorded in HP-03.62.17–.18.
-Then determine whether any kernel result transfers to a full
-self-adjoint realization. In parallel, establish or disprove the Riesz-basis
+**Negative result (HP-03.62.20).** The same theta autocorrelation with any
+strictly positive measurable shift weight `m(r)<=C exp(A|r|)` also fails
+pair symmetry under RH. The scaled root convolutions satisfy
+`alpha h_alpha -> -i k` in `L2(m dr)`, where `k` is the fixed inverse Fourier
+transform of `Xi^2/sqrt(2 pi)`. Hence for consecutive distinct positive
+zeros `alpha_n,alpha_(n+1)`,
+`alpha_n alpha_(n+1) q_m(u_alpha_n,u_alpha_(n+1)) -> ||k||_(L2(m))^2>0`.
+This rules out all finite positive mixtures of exponential tilts and, more
+generally, every exponentially bounded shift weight; no cancellation among
+mixtures can repair the off-diagonal Gram entries. The proof uses Fourier
+modulation and a three-region tail estimate:
+`research/operators/HP03-62-exponential-growth-shift-kernel-no-go.md`.
+
+**Next precise question.** Extend the shift-kernel no-go beyond exponential
+growth: identify the weakest tail condition on positive `m` for which
+`alpha h_alpha -> -i k` still holds in `L2(m dr)`. If that asymptotic fails,
+determine whether a super-exponentially growing weight can make the root
+images orthogonal without losing finite pairings, density, or closability.
+Keep the sign-split mixed-completeness route open in parallel; its joint
+constraints and multiplier-domain gap are recorded in HP-03.62.17–.18. Then
+determine whether any kernel result transfers to a full self-adjoint
+realization. In parallel, establish or disprove the Riesz-basis
 property of the normalized
 Burnol quotient family. The projected-frame route
 now reduces to proving or disproving that one allowed pair-deleted evaluator

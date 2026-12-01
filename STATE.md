@@ -169,9 +169,17 @@ HP-03.62.19 rules out the theta-only feature kernel
 nonzero tilt, pairings reduce to a Cauchy transform of a positive density
 whose imaginary part has strict sign; three distinct real roots cannot be
 pairwise orthogonal. The zero-tilt autocorrelation is ruled out by HP-03.29.
-Next test positive mixtures of exponential tilts, where cancellations are
-not excluded by this argument. Full derivation:
+The proposed positive-mixture follow-up is resolved more broadly by HP-03.62.20.
+Full derivation:
 `research/operators/HP03-62-exponential-shift-feature-obstruction.md`.
+HP-03.62.20 extends that obstruction to every strictly positive measurable
+shift weight `m(r)<=C exp(A|r|)`: in the weighted feature space,
+`alpha h_alpha -> -i k` along real Xi zeros. Pairings between consecutive
+large positive zeros therefore have a positive nonzero leading term. This
+includes all compactly supported positive exponential mixtures and does not
+allow cancellations to restore orthogonality. The next boundary is
+super-exponential weights. Full proof:
+`research/operators/HP03-62-exponential-growth-shift-kernel-no-go.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,
