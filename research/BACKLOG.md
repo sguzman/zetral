@@ -264,6 +264,14 @@ normalization and local uniformity. Keep off-line finiteness and the
 zero-dependent sequence space explicit. Full note:
 `research/operators/HP03-62-theorem-1-6-ii-spectrum-audit.md`.
 
+HP-03.62.84 checks the normalized characteristic-product limit but not
+zero multiplicity recovery. Next audit Theorem 1.7(ii)'s Riesz-projection
+weight limit for both real and nonreal zeros, independently derive the
+cross-pairing denominator under the corrected Hermitian structure, and
+check that the chosen test function never divides by a zero. Preserve the
+finite-off-line and zero-dependent-space assumptions. Full audit:
+`research/operators/HP03-62-theorem-1-6-iii-product-limit-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

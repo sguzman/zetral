@@ -2605,3 +2605,16 @@ With both facts, all real eigenvalues are simple and of positive type. This
 is conditional and zero-dependent. Next audit Theorem 1.6(iii)'s tail and
 canonical product. Full note:
 `research/operators/HP03-62-theorem-1-6-ii-spectrum-audit.md`.
+
+## HP-03.62.84 — Theorem 1.6(iii) product-limit audit
+
+The Hilbert–Schmidt eigenvalue inequality bounds the reciprocal-square sum
+of local roots. Subtracting the finite inside spectrum, already matched by
+Theorem 1.6(i), gives a uniform tail bounded by the convergent zero-side
+tail. Evenness and Hadamard factorization yield genus-zero products with
+one factor per distinct `±` pair; finite product convergence plus the
+uniform tail estimate gives local uniform convergence. No defect found
+under the preceding conditional hypotheses. The limit does not recover
+multiplicities. Next audit the spectral-weight convergence independently.
+Full note:
+`research/operators/HP03-62-theorem-1-6-iii-product-limit-audit.md`.

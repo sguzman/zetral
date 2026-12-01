@@ -1721,3 +1721,13 @@ deficiency kernel; the chain lemma alone does not imply one-dimensionality.
 The result remains conditional and zero-dependent. Next audit the
 reciprocal-square tail and entire-product limit. Full note:
 `research/operators/HP03-62-theorem-1-6-ii-spectrum-audit.md`.
+
+HP-03.62.84 audits Theorem 1.6(iii): Weyl's Hilbert–Schmidt eigenvalue
+inequality, minus the finite convergent inside spectrum, bounds the
+reciprocal-square tail by the zero-side tail. Hadamard factorization and
+evenness remove the exponential factor; the finite products converge and
+the tail estimate gives locally uniform convergence. The limit sees
+distinct zeros, not multiplicities. This remains conditional and
+zero-dependent. Next audit the separate spectral-weight convergence.
+Full note:
+`research/operators/HP03-62-theorem-1-6-iii-product-limit-audit.md`.

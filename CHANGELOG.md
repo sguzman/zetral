@@ -64,6 +64,13 @@ one-dimensional deficiency-space result, beyond the cited Jordan-chain
 lemma. Full conditional audit:
 `research/operators/HP03-62-theorem-1-6-ii-spectrum-audit.md`.
 
+## 2026-12-01 — HP-03.62.84 characteristic-product limit audit
+
+The Hilbert–Schmidt tail estimate and even canonical products give the
+claimed locally uniform limit, under the previous conditional spectral
+correspondence. The normalized product records distinct zeros only. Full
+audit: `research/operators/HP03-62-theorem-1-6-iii-product-limit-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as
