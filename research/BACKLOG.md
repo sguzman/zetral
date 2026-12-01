@@ -18,13 +18,15 @@ embedding makes `i*partial_Q` self-adjoint on the full smooth quotient core,
 unitary evolution forces translation invariance, so .96 applies. HP-03.62.117
 shows the generalized Bochner–Schwartz theorems do not automatically cover
 the proper-domain topology. HP-03.62.118 proves Xi-zero support for
-positive-definite Fourier-hyperfunction null features, but deriving that
-topology and positivity from a zero-independent operator domain is open. Next
-test whether a dense translation domain can embed into `F'` with a positive
-form and the exact theta-convolution identity; check whether its compact-test
-restriction is continuous (which returns to tempered Bochner–Schwartz). Then
-prove density, self-adjoint closure and absence of residual spectrum. A domain
-spanned by listed Xi roots is not an acceptable construction.
+positive-definite Fourier-hyperfunction null features. HP-03.62.119 gives the
+operator-level version: a dense subspace annihilated by the bounded theta
+average forces `Xi(A)=0` and pure-point spectrum on real Xi zeros. The next
+task is to construct a zero-independent dense proper domain for which the
+source quotient relation transfers to this Hilbert-space Bochner integral.
+Then prove that every required zero occurs, with correct multiplicity and
+faithfulness, and construct the self-adjoint closure. The integrated identity
+must be shown directly if the embedding is unbounded or discontinuous. A
+domain spanned by listed Xi roots is not an acceptable construction.
 
 ### Current execution priority — XCV / HP-03.62
 

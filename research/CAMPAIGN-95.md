@@ -3049,3 +3049,22 @@ self-adjoint realization. See
 Fourier convention, multiplier hypotheses, support proof, prior art and
 limitations. The cited theorem was checked in its publisher-hosted PDF; the
 application is a manual derivation, with no Lean proof or independent review.
+
+## HP-03.62.119 — Dense theta-annihilated unitary domains force Xi support
+
+An operator-level criterion avoids assuming completeness of named root
+vectors. Let `U_t=exp(-itA)` be a strongly continuous unitary group and
+`Wv=int w(t)U_t v dt`. Since `w in L^1`, `W` is bounded. If `W` vanishes on
+a dense Hilbert subspace, then it vanishes everywhere. The spectral theorem
+identifies `W=Xi(A)`; hence every scalar spectral measure is supported on
+the discrete real zero set of `Xi`, and `A` is pure point there. This does
+not force every real Xi zero to occur or determine eigenspace multiplicity.
+
+For a proper domain in `Q=T_theta/S`, the missing hypothesis is an actual
+Hilbert-space Bochner-integral identity on a dense image. The source quotient
+relation does not transfer through an unbounded or discontinuous embedding.
+This makes the domain gate precise: prove integrated
+intertwining/annihilation and density, then separately address faithfulness,
+zero independence and multiplicity. A direct-sum example shows why density
+cannot be dropped. Full statement and proof:
+`research/operators/HP03-62-dense-domain-spectral-support.md`.

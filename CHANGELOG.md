@@ -2482,3 +2482,14 @@ obstruction to realizing that positivity and topology from a zero-independent
 dense operator domain. It does not provide a self-adjoint operator or prove
 RH. Full scope and proof:
 `research/operators/HP03-62-positive-hyperfunction-zero-support.md`.
+
+## 2026-12-02 — HP-03.62.119 Dense-domain operator support criterion
+
+Proved that the bounded theta average of a strongly continuous unitary group
+is `Xi(A)`. If it vanishes on a dense Hilbert subspace, the generator's
+spectral measure is supported on real Xi zeros, so the operator is pure point
+there without assuming a supplied root family is complete. The remaining
+gate is proving the Hilbert-space integral identity for a zero-independent
+dense domain; the source quotient identity alone does not cross an
+unbounded or discontinuous embedding. Full lemma and falsification:
+`research/operators/HP03-62-dense-domain-spectral-support.md`.

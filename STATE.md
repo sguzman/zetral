@@ -2083,3 +2083,15 @@ RH. Next determine whether positivity and `F'` continuity can follow from a
 zero-independent dense operator domain; test compact-core continuity and the
 exact convolution hypotheses first. Full conditional classification:
 `research/operators/HP03-62-positive-hyperfunction-zero-support.md`.
+
+HP-03.62.119 moves the support question to the operator level. For a
+strongly continuous unitary group `U_t=exp(-itA)`, the bounded average
+`W=int w(t)U_t dt` equals `Xi(A)`. If it annihilates a dense Hilbert
+subspace, boundedness forces `Xi(A)=0` on all of `H`; the spectral theorem
+then gives pure-point spectrum contained in the real Xi zeros, without
+presupposing completeness of chosen root vectors. The source quotient alone
+does not ensure this identity through an unbounded embedding. Open gates are
+to construct a zero-independent dense domain satisfying the Hilbert-space
+integral identity, then prove every required zero occurs with correct
+multiplicity and faithfulness. Full conditional lemma and density
+counterexample: `research/operators/HP03-62-dense-domain-spectral-support.md`.
