@@ -1783,14 +1783,29 @@ counterexample. The actual problem requires the upper quotient
 orthogonalities and lower-zero vanishing jointly. Note:
 `research/operators/HP03-62-sign-split-domain-test.md`.
 
-**Next precise question.** For the admissible upper/lower sign split in
-Burnol's full system, use both halves of the mixed constraints to prove
-completeness or construct a nonzero defect outside `Dom(M_s)`. One-sided
-zero vanishing is insufficient (HP-03.62.18); retain the conjugate-partner
-constraint from HP-03.62.17. Then determine whether any resulting argument
-transfers to the pair-deleted Sonine evaluator family under RH and
-simplicity. The finite/cofinite cases are settled by HP-03.62.16. In
-parallel, establish or disprove the Riesz-basis property of the normalized
+**Negative result (HP-03.62.19).** A natural theta-only variable kernel
+family also fails: `K_a(x,y)=integral exp(a r)w(r-x)w(r-y)dr`. For every
+nonzero real `a`, its root Gram entries reduce to differences of a Cauchy
+transform of the positive density `|Xi(x+i a/2)|^4`. If all pairings among
+three distinct real roots vanished, three equations would force that
+Cauchy-transform value to be real at a point off the real axis, contradicting
+its strict imaginary-part sign. The untilted endpoint `a=0` is excluded by
+HP-03.29's translation-kernel support theorem. Thus this full one-parameter
+smooth positive family cannot symmetrize the real root system. Derivation:
+`research/operators/HP03-62-exponential-shift-feature-obstruction.md`.
+
+**Next precise question.** Generalize HP-03.62.19 from exponential weights
+`m(r)=exp(a r)` to positive mixtures `m(r)=integral exp(a r)d sigma(a)`
+for finite positive measures with a convergence strip. Determine whether
+pairwise root orthogonality is impossible for every nontrivial such mixture,
+or find an explicit exception and test faithfulness and closability. The
+single-exponential Cauchy-transform argument does not automatically survive
+mixtures, because the individual off-diagonal terms may cancel. Keep the
+sign-split mixed-completeness route open as a parallel investigation; its
+joint constraints and multiplier-domain gap are recorded in HP-03.62.17–.18.
+Then determine whether any kernel result transfers to a full
+self-adjoint realization. In parallel, establish or disprove the Riesz-basis
+property of the normalized
 Burnol quotient family. The projected-frame route
 now reduces to proving or disproving that one allowed pair-deleted evaluator
 system is a Riesz basis in `widehat{K_1}`; seek uniform Riesz bounds or a

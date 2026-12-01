@@ -164,6 +164,14 @@ zero vanishing alone does not imply `Dom(M_s)`, as each fixed upper quotient
 the critical-line second moment. It fails the upper-side orthogonality, so
 it is not a defect vector. The unresolved issue is the joint constraint.
 Full note: `research/operators/HP03-62-sign-split-domain-test.md`.
+HP-03.62.19 rules out the theta-only feature kernel
+`K_a(x,y)=integral exp(a r)w(r-x)w(r-y)dr` for every real tilt `a`. For
+nonzero tilt, pairings reduce to a Cauchy transform of a positive density
+whose imaginary part has strict sign; three distinct real roots cannot be
+pairwise orthogonal. The zero-tilt autocorrelation is ruled out by HP-03.29.
+Next test positive mixtures of exponential tilts, where cancellations are
+not excluded by this argument. Full derivation:
+`research/operators/HP03-62-exponential-shift-feature-obstruction.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

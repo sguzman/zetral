@@ -72,6 +72,16 @@ upper quotient-orthogonality condition, so this is not a defect example.
 The joint constraints remain unresolved. Note:
 `research/operators/HP03-62-sign-split-domain-test.md`.
 
+## 2026-11-30 — HP-03.62.19 theta autocorrelation feature obstruction
+
+Ruled out the smooth positive kernel
+`K_a(x,y)=integral exp(a r)w(r-x)w(r-y)dr` for every nonzero exponential
+tilt: its root Gram entries reduce to a Cauchy transform whose imaginary
+part has strict sign, contradicting pairwise orthogonality on any three
+distinct real Xi zeros. The untilted case is ruled out by HP-03.29. The
+argument does not classify general variable kernels. Full note:
+`research/operators/HP03-62-exponential-shift-feature-obstruction.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes
