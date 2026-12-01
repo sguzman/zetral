@@ -7,7 +7,7 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \title{Pole Restoration and Moment-Based Spectral Tests for Localized Weil Operators}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -258,6 +258,229 @@ Weil propagation research notes \cite{Related}; no
 novelty is claimed for those mechanisms. The
 quantitative gap and singular cases remain
 candidate deductions pending independent review.
+
+\section{Finite prime-power chains and their boundary inverse}
+For a prime $p$ write $s_p=\log p$, $r=p^{-1/2}$,
+and use the compressed shifts $T_s f(x)=f(x+s)$
+with zero extension. The individual tower is
+\[
+K_p=I+\sum_{k\ge1}r^k(T_{ks_p}+T_{-ks_p}),
+\qquad P_a=\sum_{p<e^{2a}}(\log p)(K_p-I).
+\]
+Only shifts shorter than $L=2a$ contribute.
+Decompose $x=-a+t+js_p$, with
+$0\le t<\min(s_p,L)$ and $0\le j<m(t)$,
+$m(t)=\lceil(L-t)/s_p\rceil$.
+Fubini identifies the interval space with the direct
+integral of finite chain spaces $\mathbb C^{m(t)}$.
+There $K_p$ is the classical geometric covariance
+matrix with entries $r^{|i-j|}$. For $m\ge2$ its
+inverse times $1-r^2$ is tridiagonal, with endpoint
+diagonals one, interior diagonals $1+r^2$ and
+adjacent entries $-r$. For $m=1$ the diagonal is
+$1-r^2$. Direct multiplication verifies the inverse;
+its energy is
+\[
+(1-r^2)|v_0|^2+\sum_{j=1}^{m-1}|v_j-rv_{j-1}|^2.
+\]
+Let $E_L,E_R$ be multiplication by the indicators
+where the left and right shifts leave the interval.
+The physical inverse formula is
+\[
+K_p=(1-r^2)B_p^{-1},\quad
+B_p=(1+r^2)I-r(T_{s_p}+T_{-s_p})-r^2(E_L+E_R).
+\]
+Both endpoint indicators are needed on singleton
+fibers. Compression of the full-line inverse
+without this correction is incorrect.
+Compression of the full-line positive multiplier
+$(1-r^2)/(1-2r\cos(s_pt)+r^2)$ also gives
+$(1-r)/(1+r)\,I\le K_p\le(1+r)/(1-r)\,I$.
+
+For $w_\pm(x)=e^{\pm x/2}$ the chain recurrence gives
+$B_pw_+=(1-r^2)E_Rw_+$ and
+$B_pw_-=(1-r^2)E_Lw_-$, including singletons.
+Consequently $K_p^{-1}w_+=E_Rw_+$ and
+$K_p^{-1}w_-=E_Lw_-$.
+For $\ell_p=\min(s_p,L)$ the two diagonal inverse
+capacities are $e^a(1-e^{-\ell_p})$ and the mixed
+entry is $\ell_p$, by direct integration.
+These are exact single-tower identities, not a
+joint inverse of the pole-free form.
+
+For the nonempty active prime set let
+$W=\sum\log p$, $S=\sum(\log p)K_p=P_a+WI$.
+The variational identity
+\[
+\langle S^{-1}v,v\rangle
+=\min_{\sum v_p=v}\sum_p
+\frac{\langle K_p^{-1}v_p,v_p\rangle}{\log p}
+\]
+follows by expanding about
+$v_p=(\log p)K_pS^{-1}v$ and cancelling cross
+terms. Testing $v_p=(\log p)v/W$ yields
+$S^{-1}\le W^{-2}\sum_p(\log p)K_p^{-1}$,
+and for $v=A w_++B w_-$ the upper bound is
+\[
+W^{-2}\sum_p(\log p)
+\left[e^a(1-p^{-1})(|A|^2+|B|^2)
++2(\log p)\Re(A\bar B)\right].
+\]
+However $W\sim e^{2a}$ by the prime number theorem
+whereas $\|P_a\|\sim e^a$ by the P18 boundary analysis.
+Thus $\|WS^{-1}-I\|=O(e^{-a})$: the bound measures
+primarily an artificial identity shift, not the
+near-zero capacity of $T_a$.
+
+\section{Weighted prime graph and quantitative bottom}
+Retain $c(x)=\cosh(x/2)$ and set
+$h=c/\|c\|$, $V_a=(P_ac)/c$.
+Expanding each unoriented shift pair once gives
+the exact bounded nonnegative form
+\[
+\begin{split}
+D_a(f)&=\langle(V_a-P_a)f,f\rangle\\
+&=\sum_{s_n<L}c_n\int_{x,x+s_n\in I}
+c(x)c(x+s_n)
+\left|\frac{f(x)}{c(x)}-
+\frac{f(x+s_n)}{c(x+s_n)}\right|^2dx .
+\end{split}
+\]
+In particular $D_a(h)=0$.
+Write $\Psi(X)=\sum_{n\le X}\Lambda(n)$,
+$M_0(X)=\sum_{n\le X}\Lambda(n)/n$ and
+$X_\pm=e^{a\pm x}$. The exact shift sum satisfies
+\[
+2P_ac=w_+[\Psi(X_-)+M_0(X_+)]
++w_-[\Psi(X_+)+M_0(X_-)].
+\]
+Replacing $\Psi(X)$ by $X$ gives exactly
+$e^a c$ for $P_ac$. Partial summation and
+Chebyshev's bound give $M_0(X)=O(1+\log X)$.
+Put $\eta(a)=\sup_{X\ge e^{a/2}}|\Psi(X)/X-1|$.
+The large-$X$ terms contribute at most
+$e^a\eta(a)$ to the supremum norm of $V_a-e^a$.
+If $X_-<e^{a/2}$, then $x>a/2$ and the
+corresponding relative-error coefficient is
+$e^a w_-/(w_++w_-)\le e^{a/2}$; reflect for
+the other small-$X$ case. Hence
+\[
+\|V_a-e^a\|_\infty
+\le e^a\eta(a)+O(e^{a/2}+a+1).
+\]
+The classical de la Vall\'ee Poussin prime number
+theorem error gives $O(e^a e^{-c_0\sqrt a})$ for
+some $c_0>0$, without an explicit constant here.
+The zero-extended $h$ has uniformly bounded
+$L^1$ norm and variation, including jumps, for
+$a\ge1$. Its transform is bounded by
+$C\min(1,|t|^{-1})$, so its log energy is bounded.
+The form inequality $P_a\le V_a$ and the trial
+$h$ give
+\[
+\mu(a)=-e^a+O(e^a e^{-c_0\sqrt a}).
+\]
+For the unit pole-free ground state $\phi$,
+both $D_a(\phi)$ and the archimedean energy
+above $\alpha_0$ are nonnegative and their sum
+equals $\mu(a)-\alpha_0+\langle V_a\phi,\phi\rangle
+=O(e^ae^{-c_0\sqrt a})$.
+This is quantitative but does not imply a
+subexponential log-energy bound or alignment.
+The restored form is the archimedean form
+plus $D_a-V_a$ plus the pole term.
+
+\section{Cross-prime noncommutation and absence of a graph gap}
+For two distinct primes with $0<s<t<L$ their
+compressed opposite shifts satisfy
+\[
+[T_s,T_{-t}]f(x)=1_I(x+s-t)
+[1_I(x+s)-1_I(x-t)]f(x+s-t).
+\]
+The coefficient is one just to the right of
+$-a+t-s$. In the tower commutator at displacement
+$s-t$, unique factorization ensures that only
+the first powers of the two primes contribute.
+A unit test supported in a sufficiently short
+interval just to the right of $-a$ isolates
+that output displacement from all others in
+the finite sum. Thus the commutator norm is
+at least $p^{-1/2}q^{-1/2}>0$.
+This does not require $s+t<L$.
+On the full line the towers commute; their
+interval inverses cannot be simultaneously
+diagonalized by that convolution argument.
+
+If $L\ge\log 2+\log 3$, the graph kernel is
+exactly the line spanned by $h$. Indeed zero
+energy implies that $f/c$ is invariant under
+both prime shifts wherever they fit. The
+first shift gives a periodic representative
+of period $\log 2$, and the second identity
+holds on a complete period because
+$L-\log 3\ge\log 2$. Its Fourier coefficients
+at nonzero integer $m$ must vanish since
+$\exp(2\pi i m\log 3/\log 2)\ne1$ by unique
+factorization. Thus the representative is
+constant. The sum-of-lengths restriction is
+essential to this argument.
+
+Despite this kernel description, the bounded
+atomic graph has no positive complementary
+gap. For each fixed window compact-torus
+recurrence supplies arbitrarily large $\omega$
+with $e^{i\omega s_n}\to1$ for all finitely
+many shifts. The unit vectors $h e^{i\omega x}$
+are weakly null by Riemann--Lebesgue and their
+graph energies tend to zero by the exact
+difference formula. Since $D_a$ is bounded
+positive, their $D_a$-images tend to zero in
+norm. Zero is therefore in its essential
+spectrum. Taking real cosine and sine
+combinations preserves the energy limit,
+and their norms tend to $1/\sqrt2$.
+Removing the vanishing $h$ component from
+the even combination proves zero infimum
+also on the even complement and on the odd
+sector. This is not a contradiction of the
+compact-resolvent gap for the full pole-free
+jump operator; these fixed-window sequences
+pay unbounded archimedean energy.
+
+The P18 moderate-band estimate gives a
+limited frequency-cost inequality. Write
+$\mathcal L(f)=(2\pi)^{-1}\int
+(1+\log(2+|t|))|\widehat f(t)|^2dt$,
+and let $\eta_a'$ denote the normalized
+prime/pole discrepancy parameter of PBC03,
+including its $e^{-a/2}$ term.
+For unit $f\perp h$, the pole expectation
+is nonpositive. The PBC03 symbol bound
+$C\min(1,\eta_a'(1+|\omega|))$ for the normalized
+prime-minus-pole form yields
+\[
+e^{-a}D_a(f)+
+C\frac{\mathcal L(f)}{\log(2+R)}
+\ge1-o(1)-C\eta_a'(1+R),\qquad R\ge1.
+\]
+Here the high-band mass is bounded by the
+log-energy Markov inequality and the
+low-band term by the symbol estimate.
+Taking $R=(\eta_a')^{-1/2}$ makes the right
+side tend to one, but the guaranteed
+logarithmic cost does not approach the
+required $e^a$ scale on the available PNT
+error estimate. No exclusion of anomalous
+ordinary residual modes follows.
+
+These sections reconstruct M37.1--3 from
+PTI01--04. The geometric covariance inverse
+and classical PNT error are established
+ingredients; the finite interval boundary
+correction and associated limitations are
+recorded here as candidate applications.
+No joint pole capacity, numerical run or
+independent proof verification is claimed.
 
 \section{Exterior moment bounds}
 Let $\mu$ be a finite positive measure on $[\ell,\infty)$ with
