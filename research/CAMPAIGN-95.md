@@ -2977,3 +2977,20 @@ Fourier saddle pair; the Xi-amplitude transfer is a manual argument, not a
 machine-checked theorem, and its uniform contour estimates need independent
 review. This is not a synthesis counterexample. Full note:
 `research/operators/HP03-62-even-polynomial-boundary-smoothing-no-go.md`.
+
+## HP-03.62.115 — Cosh boundary smoothing
+
+The entire quotient `exp(-i*pi*lambda/4-2*cos(lambda))` restricts to
+`Xi(tau)*exp(pi*tau/4-2*cosh(tau))`, which is Schwartz and preserves the Xi
+divisor. Shifting to `tau=u-i*pi/2` factors out `exp(-pi*x/2)` and leaves
+phase `2*sinh(u)-x*u`, with two real saddles `±arcosh(x/2)`. At the positive
+saddle the completed zeta argument has fixed real part `1/2+pi/2>1`; the
+Euler product gives uniform upper and lower bounds, so the leading coefficient
+cannot vanish. The boundary exponential suppresses the negative saddle, and
+stationary phase gives
+`log|phi(x)|=-pi*x/2-(1/2)log(x)+(7/4+pi/4)log(log(x))+O(1)`.
+Thus this double-exponential Fourier damping still lies outside every `T_b`.
+The bare transform is `2*K_(i*x)(2)` (DLMF §10.32.9); the amplitude-weighted
+contour limit and remainder are manual and need independent review. No
+synthesis counterexample or RH implication follows. Full note:
+`research/operators/HP03-62-cosh-boundary-smoothing-no-go.md`.

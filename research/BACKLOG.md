@@ -6,16 +6,19 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-The noncompact boundary-smoothing subtrack now excludes the Gaussian
-(.112), quartic (.113), and all even polynomial dampers of degree at least
-four (.114), at the test-space membership gate. The even-power saddle geometry
-is prior art (Boyd 2014); only the Xi-amplitude asymmetry is the project
-calculation, still awaiting independent contour review. The next bounded
-question is whether the genuinely non-polynomial Fourier-line damping
-`exp(-exp(tau^2))`, from quotient `exp(-exp(-lambda^2))`, produces any stronger
-inverse tail. Acceptance requires a justified contributing-saddle analysis
-and comparison with `exp(-b*exp(2x))`; no synthesis conclusion follows unless
-the inverse actually lies in a `T_b` step.
+The noncompact boundary-smoothing subtrack excludes the Gaussian (.112),
+quartic (.113), all even polynomial dampers of degree at least four (.114),
+and the cosh damper (.115) at the test-space membership gate. The even-power
+saddle geometry is prior art (Boyd 2014); the Xi-amplitude asymmetry remains
+manual and awaits independent contour review. The separate candidate
+`exp(-exp(tau^2))`, from quotient `exp(-exp(-lambda^2))`, remains untested; its
+saddle approaches the critical line and may require zeta lower-bound input.
+The next priority is an operator-side audit: independently rederive the
+translation-quotient Jordan-chain obstruction and translation-invariant
+positive-form classification, then test whether a non-translation-invariant
+closed form escapes their hypotheses. Require exact domain, density,
+closability and spectral-correspondence gates; formal orthogonality alone is
+not an operator construction.
 
 ### Current execution priority — XCV / HP-03.62
 

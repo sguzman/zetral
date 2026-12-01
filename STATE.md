@@ -2031,5 +2031,17 @@ double-exponential test step. Boyd's 2014 paper already supplies the bare
 even-power Fourier saddle geometry; no novelty is claimed for that. Transfer
 to the Xi amplitude is manual and needs independent contour-error review.
 This closes the finite even-polynomial damping family only. Next test the
-non-polynomial multiplier `exp(-exp(-lambda^2))`. Full note:
+non-polynomial multiplier `exp(-2*cos(lambda))`; retain
+`exp(-exp(-lambda^2))` as a separate untested alternative. Full note:
 `research/operators/HP03-62-even-polynomial-boundary-smoothing-no-go.md`.
+
+HP-03.62.115 tests `exp(-i*pi*lambda/4-2*cos(lambda))`. Shifting the inverse
+contour to `Im(tau)=-pi/2` yields real stationary phase at
+`±arcosh(x/2)`. At the positive point, `Re(s)=1/2+pi/2>1`, so the Euler
+product bounds zeta uniformly away from zero; the boundary exponential makes
+that saddle dominate the negative one. The tail is
+`log|phi(x)|=-pi*x/2-(1/2)log(x)+(7/4+pi/4)log(log(x))+O(1)`, still too slow
+for every `T_b`. This rejects another concrete regularizer, not the full
+non-polynomial class. The limiting contour and stationary-phase remainder
+need independent audit. Full note:
+`research/operators/HP03-62-cosh-boundary-smoothing-no-go.md`.

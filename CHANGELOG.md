@@ -2439,3 +2439,14 @@ transfer remains a manual argument requiring independent contour audit. The
 family lies outside every `T_b`, so it does not supply a synthesis
 counterexample. Next: a non-polynomial double-exponential Fourier damper.
 Full note: `research/operators/HP03-62-even-polynomial-boundary-smoothing-no-go.md`.
+
+## 2026-12-02 — HP-03.62.115 Cosh boundary smoothing rejected
+
+Tested `exp(-i*pi*lambda/4-2*cos(lambda))`. Its Fourier-line restriction has
+double-exponential decay, but shifting to `Im(tau)=-pi/2` gives two real
+stationary points and an inverse tail of `exp(-pi*x/2)` up to powers. The
+positive saddle has zeta argument in `Re(s)>1`, so an Euler-product lower
+bound excludes leading-coefficient vanishing. The bare integral is classical
+`2*K_(i*x)(2)`; the Xi-amplitude contour and stationary-phase estimates remain
+manual and need review. This is not a synthesis counterexample. Full note:
+`research/operators/HP03-62-cosh-boundary-smoothing-no-go.md`.
