@@ -78,6 +78,13 @@ correcting the source's complex-conjugation identity and using the
 conjugate-paired denominator. Full derivation:
 `research/operators/HP03-62-theorem-1-7-ii-weight-limit-audit.md`.
 
+## 2026-12-01 — HP-03.62.86 Lemma 5.9 tightness audit
+
+The weighted spectral tails are controlled by two real-axis test functions
+after restoring a conjugate omitted in the printed formula; without it the
+odd test has the wrong sign. Full conditional audit:
+`research/operators/HP03-62-lemma-5-9-tightness-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as

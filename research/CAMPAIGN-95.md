@@ -2629,3 +2629,15 @@ both local and global pairings are respectively `w_t H(t)^2` and
 weight theorem remains conditional on the corrected pairing, prior
 spectral convergence, and finite off-line set. Full audit:
 `research/operators/HP03-62-theorem-1-7-ii-weight-limit-audit.md`.
+
+## HP-03.62.86 — Lemma 5.9 tightness audit
+
+The two test transforms have no common real zero and satisfy
+`|H_1(t)|^2+|H_2(t)|^2 >= c/(1+t^2)`. Positivity of large-`a` real weights
+and bounded convergence of the finite nonreal contribution give uniform
+weighted summability. Subtracting the finitely many matched inside zeros
+gives tight tails. Found a conjugate omission in the printed limiting
+formula: for odd `u_2`, the un-conjugated real-axis product is negative;
+restoring `overline(H_j(bar zeta))` makes it `|H_j|^2` and repairs the
+proof. Full audit:
+`research/operators/HP03-62-lemma-5-9-tightness-audit.md`.

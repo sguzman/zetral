@@ -280,6 +280,14 @@ axis, the finite nonreal contribution stays controlled, and the tail
 conclusion is uniform in the two limits. Full note:
 `research/operators/HP03-62-theorem-1-7-ii-weight-limit-audit.md`.
 
+HP-03.62.86 verifies the tightness lemma after its conjugation correction.
+Next audit the locally uniform generalized Nevanlinna/Cauchy-transform
+limit using the tight tails, including paired indexing, pole normalization,
+and the passage from compact sets avoiding `R union Z` to the claimed
+comparison sampling sets. Preserve that this is conditional on finitely
+many off-line zeros and a zero-dependent operator space. Full note:
+`research/operators/HP03-62-lemma-5-9-tightness-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

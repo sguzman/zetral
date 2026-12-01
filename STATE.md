@@ -1740,3 +1740,12 @@ needs `bar t`; correcting to `overline(H(bar t))=H(t)` repairs the pointwise
 weight limit. A nonvanishing test exists for each fixed zero. This remains
 conditional and zero-dependent. Full audit:
 `research/operators/HP03-62-theorem-1-7-ii-weight-limit-audit.md`.
+
+HP-03.62.86 audits Lemma 5.9. Two bounded-variation tests form a real-axis
+frame with lower bound `c/(1+t^2)`. The corrected explicit formula and
+finite nonreal sum give uniform weighted summability; subtracting the
+inside spectrum yields tight tails. The printed tail formula omits a
+conjugate, giving the wrong sign for the odd test whose transform is
+imaginary on the real axis. Restoring `overline(H(bar zeta))` repairs the
+proof. Full audit:
+`research/operators/HP03-62-lemma-5-9-tightness-audit.md`.
