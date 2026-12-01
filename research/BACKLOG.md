@@ -189,6 +189,16 @@ off-line-zero hypothesis, then pivot to the zero-independent operator
 portfolio. Audit:
 `research/operators/HP03-62-pontryagin-weight-notation-audit.md`.
 
+HP-03.62.75 found a foundational formula mismatch in the same preprint's
+global sequence space: its printed conjugate-coordinate `J` is anti-linear,
+contradicting the claimed complex-linear fundamental symmetry, and equation
+(19) uses a zero self-pairing for non-real coordinate projections. The
+linear coordinate swap and conjugate-pair projection repair the algebra and
+agree with later formulas. Next reconstruct the sampling/compression theorem
+from those corrected definitions; do not accept the preprint's global
+off-line correspondence as verified until then. Audit:
+`research/operators/HP03-62-pontryagin-space-foundation-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

@@ -277,6 +277,19 @@ prove RH. Next audit the compression and Riesz-projection hypotheses and
 compare them with Suzuki's original theorem before relying on the global
 correspondence. Full source audit:
 `research/operators/HP03-62-pontryagin-weight-notation-audit.md`.
+
+HP-03.62.75 tested the recent preprint's §5.1 global space on a conjugate
+pair. Its printed `Jx(zeta)=overline(x(bar-zeta))` is conjugate-linear and
+cannot equal the asserted complex-linear `P_+-P_-`; the resulting pairing is
+not Hermitian. Equation (19) also normalizes a non-real coordinate
+projection by a zero self-pairing. The coherent repair is the linear
+coordinate swap `Jx(zeta)=x(bar-zeta)` and conjugate-paired projection
+denominators, consistent with the later proof. This blocks reliance on the
+printed global off-line correspondence, but does not refute the repaired
+construction or Suzuki's separate RH-conditional Hilbert result. Next
+reconstruct the sampling/compression argument from the corrected form and
+audit its analytic hypotheses. Full note:
+`research/operators/HP03-62-pontryagin-space-foundation-audit.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

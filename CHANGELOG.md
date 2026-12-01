@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
+
+The recent preprint's global sequence-space `J` is conjugate-linear as
+printed, contradicting the asserted complex-linear fundamental symmetry;
+the associated form is not Hermitian. Its equation (19) also normalizes a
+non-real coordinate projection by a zero self-pairing. The natural repair
+is a linear coordinate swap and conjugate-paired projection denominator,
+consistent with later formulas. This does not refute the corrected
+construction; the global off-line convergence claim needs a corrected
+source or independent reconstruction. Full audit:
+`research/operators/HP03-62-pontryagin-space-foundation-audit.md`.
+
 ## 2026-12-01 — HP-03.62.74 Pontryagin weight-definition audit
 
 Audited the November 2026 Skelly preprint on localized Weil operators. Its

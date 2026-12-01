@@ -2487,3 +2487,17 @@ counting results remain distinct from its conditional global convergence
 theorem, which assumes finitely many off-line zeros and does not prove RH.
 Full audit:
 `research/operators/HP03-62-pontryagin-weight-notation-audit.md`.
+
+## HP-03.62.75 — Global Pontryagin-space foundation audit
+
+The §5.1 sequence-space definition was checked on a conjugate pair. As
+printed, `Jx(zeta)=overline(x(bar-zeta))` is conjugate-linear, while the
+claimed `P_+-P_-` is complex-linear; the displayed pairing is not a
+Hermitian Pontryagin form. Equation (19)'s non-real Riesz projection also
+uses the neutral self-pairing as denominator. Removing the overline from
+the coordinate swap and pairing against the conjugate coordinate repairs
+both algebraic mismatches and matches the later proof, so this is a source
+definition/formula error, not a no-go for the intended construction. The
+global theorems are not established from the printed definitions until
+corrected or independently reconstructed. Full audit:
+`research/operators/HP03-62-pontryagin-space-foundation-audit.md`.
