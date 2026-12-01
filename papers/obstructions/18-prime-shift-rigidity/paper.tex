@@ -1,0 +1,246 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Prime-shift boundary cancellation and rigidity at the largest ordinary spectral scale}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+We use the localized ordinary Weil form of Suzuki
+\cite{Suzuki}, with its compact smooth core, Fourier
+convention $F_f(t)=\int f(x)e^{itx}\,dx$, and zero
+extension from $I_a=(-a,a)$. No RH assumption is
+made. The arithmetic operators considered here act
+in ordinary $L^2$, not the logarithmic-energy metric.
+Write $T_sf(x)=f(x+s)$ compressed to $I_a$,
+\[
+P_a=\sum_{2\le n\le e^{2a}}\frac{\Lambda(n)}{\sqrt n}
+(T_{\log n}+T_{-\log n}),\qquad
+H_a(x,y)=2\cosh((x-y)/2).
+\]
+The latter notation denotes the integral kernel of
+the pole operator. Put $R_a=P_a-H_a$, so the full
+form operator is $A_a=A_{\alpha,a}-R_a$, with
+$\alpha(t)=\Re\psi(1/4+it/2)-\log\pi$.
+Positive prime weights do not imply that $P_a$ is
+positive semidefinite.
+
+\section{Endpoint prime operator}
+Let $U_a$ be the ordinary isometry into two half-lines
+given by $(U_af)_L(t)=f(-a+t)$ and
+$(U_af)_R(t)=f(a-t)$ for $0<t<a$, extended by zero.
+The normalized prime operator has diagonal blocks
+of norm $O(e^{-a/2})$: a same-half shift has length
+less than $a$, and Chebyshev and partial summation
+bound its total weight.
+Its two identical cross blocks are
+\[
+(K_ag)(t)=1_{(0,a)}(t)\sum_n e^{-a}
+\frac{\Lambda(n)}{\sqrt n}
+1_{(0,a)}(r_n-t)g(r_n-t),\quad r_n=2a-\log n.
+\]
+Each term is a compressed reflection, hence self-adjoint.
+There is one shift per cross block, not a factor two.
+For $h(t)=e^{-t/2}$, $\|h\|_2=1$, its weighted row
+sum is
+\[
+\frac{K_ah(t)}{h(t)}
+=e^{-2a+t}\sum_{0<r_n-t<a}\Lambda(n)
+\le M_a,\quad M_a=\sup_{X\ge e^a}\frac{\psi(X)}X.
+\]
+Here $\psi(X)=\sum_{n\le X}\Lambda(n)$ denotes
+the Chebyshev function (distinct from the digamma).
+By the prime number theorem $M_a=1+o(1)$.
+Weighted Cauchy--Schwarz gives
+$|K_ag|^2\le(K_ah)K_a(|g|^2/h)$.
+Integration, using the symmetry of every compressed
+reflection, yields $\|K_a\|\le M_a$.
+
+On compact $r$ intervals the discrete positive
+measures $\sum_n e^{-a}\Lambda(n)n^{-1/2}\delta_{r_n}$
+converge weakly to $e^{-r/2}\,dr$ by partial
+summation of the PNT, with endpoint atoms tending
+to zero. For compact smooth $g$ on the half-line,
+the cross operator therefore converges pointwise to
+$(h\otimes h)g$, dominated by $C_gh(t)$ using the
+weighted row bound. Dominated convergence followed
+by density gives strong convergence on $L^2$.
+Testing on $h$ gives the matching norm lower bound:
+\[
+K_a\longrightarrow K=h\otimes h\ \text{strongly},
+\quad \|K_a\|\to1.
+\]
+Thus $e^{-a}U_aP_aU_a^*$ converges strongly to
+$C=\left(\begin{smallmatrix}0&K\\K&0\end{smallmatrix}\right)$
+and its norm tends to one. This is not convergence
+of the prime measures in total variation.
+
+\section{Strong cancellation with a nonvanishing norm defect}
+The cross pole kernel in endpoint coordinates is
+$e^{-(t+s)/2}+e^{-2a+(t+s)/2}$ after normalization.
+The first term converges in norm to $K$ and the
+second has rank-one norm $O(e^{-a})$.
+The same-half normalized pole blocks are
+$O(ae^{-a/2})$ in Hilbert--Schmidt norm.
+Hence $e^{-a}U_aH_aU_a^*\to C$ in norm, and
+\[
+e^{-a}U_aR_aU_a^*\to0\quad\text{strongly}.
+\]
+On $\operatorname{span}\{h\}\oplus h^\perp$ the
+diagonal scalar and off-diagonal parts of $K_a-K$
+tend to zero since $K_ah\to h$.
+The remaining compression is bounded by $1+o(1)$,
+giving $\limsup e^{-a}\|R_a\|\le1$.
+
+For fixed $a$, simultaneous recurrence of the
+finitely many shift phases supplies arbitrarily large
+$\omega$ with $e^{i\omega\log n}\to1$ for every
+active shift. Indeed take far-apart differences of
+indices in a convergent subsequence of integer-time
+phase vectors in the finite torus.
+For modulation $M_\omega f=e^{i\omega x}f$,
+$M_\omega^*T_sM_\omega=e^{i\omega s}T_s$.
+Consequently $M_\omega^*P_aM_\omega\to P_a$ in
+norm along this recurrence. Each fixed modulated
+vector is weakly null by Riemann--Lebesgue, so any
+compact operator $J_a$ sends it to zero in norm.
+Testing on arbitrary unit vectors proves
+$\|P_a-J_a\|\ge\|P_a\|$ and therefore equality of
+essential and full prime norms at fixed $a$.
+In particular the pole subtraction cannot eliminate
+this norm. Combining the two estimates yields
+\[
+\lim_{a\to\infty}e^{-a}\|P_a-H_a\|=1.
+\]
+The bounded residual retains both signs at scale
+$e^a$: the cross block has extremal values
+$\pm\|K_a\|$, and the same modulation recurrence
+preserves extremal Rayleigh quotients while the
+compact pole vanishes.
+The full unbounded operator, however, charges the
+archimedean logarithmic energy of those modulations.
+The lower bound $\alpha\ge\alpha(0)$ gives only
+\[
+\limsup_{a\to\infty}e^{-a}
+\max(0,-\lambda_1(A_a))\le1.
+\]
+No recurrence frequency bound relative to that
+energy cost, attained negative coefficient or smaller
+ordinary growth exponent follows.
+
+\section{Physical endpoint tightness of deep subspaces}
+Let $\Pi_a(c)$ be the ordinary spectral projection
+onto eigenvalues at most $-ce^a$, $c>0$.
+It may be identically zero. Choose a smooth interior
+cutoff $\chi$ vanishing at boundary distance at most
+$R$ and equal to one at distance at least $R+1$,
+with uniformly bounded Lipschitz constant.
+Then $\|\chi R_a\|\le Ce^{a-R/2}$: only shifts
+of length at most $2a-R$ contribute, and the pole
+kernel satisfies the analogous Young bound.
+The commutator with the compressed archimedean
+multiplier has integrable absolute kernel majorant
+$C\min(s,1)k(s)$,
+$k(s)=e^{-s/2}/(1-e^{-2s})$, by the digamma
+difference identity. Its norm is uniformly bounded.
+The cutoff preserves the log form domain by the
+bounded Lipschitz multiplier estimate, and the
+commutator identity extends by the core to imply
+operator-domain preservation.
+
+For $X=\chi|_{\operatorname{ran}\Pi_a(c)}$ and
+$A_-=A_a|_{\operatorname{ran}\Pi_a(c)}$ the Sylvester
+equation is
+$A_{\alpha,a}X-XA_-=\chi R_a+[A_{\alpha,a},\chi]$
+restricted to that subspace. The spectral gap
+$\alpha(0)+ce^a>0$ for large $a$ gives the solution
+by integrating $e^{-tA_{\alpha,a}}Ye^{tA_-}$
+for the right-hand side $Y$. Thus
+\[
+\|1_{a-|x|\ge R+1}\Pi_a(c)\|
+\le\frac{Ce^{a-R/2}+C}{\alpha(0)+ce^a}.
+\]
+The bound is on the entire subspace, without a
+dimension-dependent factor.
+
+\section{Moderate-frequency exclusion}
+The normalized residual is the compression of
+convolution by the even signed finite measure
+\[
+\nu_a=e^{-a}\left[
+\sum_{n\le e^{2a}}\frac{\Lambda(n)}{\sqrt n}
+(\delta_{\log n}+\delta_{-\log n})
+-2\cosh(s/2)1_{|s|\le2a}\,ds\right].
+\]
+Its total variation is uniformly bounded. Put
+$\delta_a=\sup_{X\ge e^a}|\psi(X)/X-1|$ and
+$\eta_a=\delta_a+e^{-a/2}$.
+Split positive shifts at $Y=e^a$ and $X=e^{2a}$.
+On $(Y,X]$ Stieltjes partial summation of $\psi(x)-x$
+against $x^{-1/2+it}$ bounds the normalized endpoint
+and integral errors by $C\delta_a(1+|t|)$.
+The small-prime mass and corresponding continuous
+integral are $O(e^{-a/2})$, and the secondary pole
+term is $O(e^{-a})$. Reflection and total variation give
+\[
+|\widehat\nu_a(t)|\le C\min(1,\eta_a(1+|t|)).
+\]
+Write $E_a$ for zero extension and $F_R$ for the
+full-line Fourier projection to $|t|\le R$, $R\ge1$.
+For a bandlimited vector $v=F_Rg$, restriction to
+$I_a$ has distributional derivative consisting of
+$1_{I_a}v'$ and two endpoint delta terms with
+coefficients $v(\pm a)$. The bounds
+$\|v'\|\le R\|g\|$ and $|v(\pm a)|\le C\sqrt R\|g\|$
+give for $S\ge R$
+\[
+\|(I-F_S)E_aE_a^*F_R\|\le
+C(R/S+\sqrt{R/S}).
+\]
+The same derivative decomposition, using
+$w(t)=1+\log(2+|t|)$, the decrease of $w(t)/t$
+on $t\ge1$ and
+$\int_R^\infty w(t)^2/t^2\,dt\le Cw(R)^2/R$,
+gives $\|A_{\alpha,a}E_a^*F_R\|\le Cw(R)$.
+Membership in the compressed operator domain follows
+from the full multiplier bound and form-core
+approximation of the fixed-window restricted smooth
+function by trimming and mollification.
+
+Combining the convolution estimate and leakage gives
+$e^{-a}\|R_a E_a^*F_R\|\le
+C[\eta_a(1+S)+\sqrt{R/S}]$.
+For $\eta_aR\le1$ choose
+$S=(R/\eta_a^2)^{1/3}$. The spectral projection
+commutes with $A_a$ and has spectral modulus at least
+$ce^a$. Applying the operator bound to restricted
+bandlimited inputs and taking adjoints yields
+\[
+\|F_R E_a\Pi_a(c)\|\le
+\frac Cc[e^{-a}w(R)+(\eta_aR)^{1/3}].
+\]
+Every growing band with $\eta_aR(a)\to0$ loses
+all mass uniformly on the deep unit subspace.
+For fixed compact smooth endpoint profiles the
+normalized residual tends strongly to zero and
+the archimedean multiplier remains bounded on their
+translated/reflected realizations. The same spectral
+projection argument, followed by density, shows
+$\|\Pi_a(c)U_a^*g\|\to0$ for every fixed profile $g$.
+Deep states are therefore endpoint-tight but weakly
+null in those coordinates. This necessary geometry
+does not exclude frequency escape.
+
+\section{Scope}
+Campaign XXV is integrated. Weighted saturation rigidity
+from Campaign XXVI and the zero-side constraints from
+Campaign XXVIII remain to be incorporated here.
+The phase variational characterization and spectral
+excision/decoupling will be separate companion drafts
+in cluster P18. No actual deep state, RH proof,
+independent verification or novelty claim.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
+\bibitem{PNT} NIST DLMF, Section 25.16, prime number theorem.
+\end{thebibliography}
+\end{document}
