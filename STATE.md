@@ -145,6 +145,15 @@ quotient class is sufficient but not necessary, without characterizing all
 zero-jet quotients or proving general synthesis. Full derivation:
 `research/operators/HP03-62-analytic-translate-quotient.md`.
 
+HP-03.62.45 generalizes the construction: if an entire multiplier
+`G(lambda)=sum b_m lambda^m` satisfies
+`sum |b_m|m!delta^(-m)<infinity` for a disk of `T_a`-holomorphy of the
+translate curve, then `sum (-1)^m b_m w^(m)` lies in the translate closure
+and has quotient `G`. Every entire function of order below one satisfies
+this coefficient condition. Necessity and comparison with all Xi-divisor
+quotients remain open. Full argument:
+`research/operators/HP03-62-analytic-multiplier-class.md`.
+
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
 `experiments/hp03-58-h-integral.c` certified a unique simple positive

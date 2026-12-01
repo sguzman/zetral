@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.45 analytic multiplier class
+
+Generalized the analytic translate example to an explicit coefficient
+criterion: `sum |b_m|m!delta^(-m)<infinity` ensures that the multiplier
+`G(lambda)=sum b_m lambda^m` is realized by a convergent derivative series
+in the closed translate span. Every entire function of order below one
+satisfies the criterion. Necessity and the full Xi-divisor quotient class
+remain open. Proof and limits:
+`research/operators/HP03-62-analytic-multiplier-class.md`.
+
 ## 2026-12-01 — HP-03.62.44 analytic translate quotient
 
 Constructed a convergent derivative series in one weighted Frechet step

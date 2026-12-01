@@ -2057,6 +2057,15 @@ translation and compare it to all entire quotients allowed by the Xi divisor.
 Full proof and limitations:
 `research/operators/HP03-62-analytic-translate-quotient.md`.
 
+**Coefficient class from analytic translation (HP-03.62.45).** For an
+entire `G(lambda)=sum b_m lambda^m`, the weighted coefficient condition
+`sum |b_m|m!delta^(-m)<infinity` implies convergence in a common `T_a` of
+`sum (-1)^m b_m w^(m)`, membership in the closed translate span, and
+transform quotient `G`. Every entire function of order less than one meets
+this condition. The criterion is sufficient only; its necessity and
+coverage of arbitrary Xi-divisor quotients are open. Full proof and scope:
+`research/operators/HP03-62-analytic-multiplier-class.md`.
+
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint
