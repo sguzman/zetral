@@ -26,6 +26,15 @@ The sharper zero-spacing criterion and standard kernel-correlation identity
 are recorded with the preprint's scope and caveats in
 `research/operators/HP03-62-small-gap-riesz-obstruction-audit.md`.
 
+## 2026-11-30 — HP-03.62.14 ambient spectral-synthesis class
+
+Applied the Baranov–Belov–Borichev classification to the Sonine space's
+phase-lattice spectrum. The associated Clark mass diverges and the spectrum
+is non-lacunary, excluding the universal strong-M-basis property for the
+space. This guarantees some bad M-basis exists in `K_1`, but does not decide
+whether Burnol's specific zeta-evaluator system is hereditarily complete.
+Derivation and scope: `research/operators/HP03-62-ambient-spectral-synthesis-classification.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes

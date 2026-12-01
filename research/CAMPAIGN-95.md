@@ -1732,6 +1732,17 @@ bound and no such lower-gap sequence. The needed gap criterion and exact
 kernel-correlation comparison are recorded at
 `research/operators/HP03-62-small-gap-riesz-obstruction-audit.md`.
 
+**Result (HP-03.62.14).** The Sonine space `K_1` is outside both classes
+in the Baranov–Belov–Borichev classification of de Branges spaces where
+every `M`-basis of kernels is strong. Its orthogonal-basis Clark weights
+are `mu_n=pi/phi_1'(t_n)~2pi/log|t_n|`, with divergent total mass, while
+phase-lattice inversion gives `t_n~2pi n/log n`, so the orthogonal spectrum
+is not lacunary. Thus the ambient space admits some nonhereditarily
+complete `M`-basis. This does not identify that basis with Burnol's
+pair-deleted zeta evaluators; their system-specific hereditary completeness
+and Riesz property remain open. Full theorem transfer:
+`research/operators/HP03-62-ambient-spectral-synthesis-classification.md`.
+
 **Next precise question.** First establish or disprove the Riesz-basis
 property of the normalized Burnol quotient family. The projected-frame route
 now reduces to proving or disproving that one allowed pair-deleted evaluator

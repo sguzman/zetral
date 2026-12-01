@@ -133,6 +133,12 @@ fixed upper bound on many Sonine phase gaps; it does not force gaps tending
 to zero or violate a Riesz inequality. Thus this route has not falsified the
 candidate. Full implication audit:
 `research/operators/HP03-62-small-gap-riesz-obstruction-audit.md`.
+HP-03.62.14 applies the published strong-`M`-basis classification: `K_1`
+has divergent orthogonal-basis Clark mass and a non-lacunary phase spectrum,
+so the space does not make every `M`-basis hereditarily complete. This is
+space-wide only; it does not decide Burnol's selected zeta-kernel family.
+Full transfer:
+`research/operators/HP03-62-ambient-spectral-synthesis-classification.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,
