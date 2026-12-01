@@ -1,0 +1,224 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Global semiboundedness and negative spectral growth of localized Weil forms}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+We use the closed localized Weil operator $A_a$ on $(-a,a)$
+and its compact smooth form core, importing the paired-zero
+formula of Suzuki \cite{Suzuki}. Write
+$F_f(z)=\int f(x)e^{izx}\,dx$, and let $\Gamma$ denote the
+distinct ordinates $z=(\rho-1/2)/i$, with multiplicities $m_z$.
+The unconditional identity is
+\[
+q(f,g)=\sum_{z\in\Gamma}m_zF_f(z)\overline{F_g(\bar z)}.
+\]
+Integration by parts on the closed strip $|\Im z|\le1/2$
+and the classical zero count give absolute convergence on
+compact smooth tests. Put $B=\sup_{z\in\Gamma}|\Im z|$,
+$N(a)=\max(0,-\lambda_1(A_a))$.
+No RH assumption is made unless stated.
+
+\section{Global lower bound criterion}
+For $T_tf(x)=f(x-t)$ simultaneous translation preserves
+$q$. Choose one compact smooth $L^2$-unit test $f$
+supported strictly in $(-b,b)$ whose transform is nonzero
+at every ordinate. Such a test exists: dilate an integral-one
+bump, avoiding the countable union of discrete zero sets
+of the analytic functions of the dilation parameter.
+Then
+\[
+C(t)=q(T_tf,f)=\sum_z c_z e^{itz},\qquad
+c_z=m_zF_f(z)\overline{F_f(\bar z)}\ne0,\quad
+\sum_z|c_z|<\infty.
+\]
+The one-sided Laplace transform for $\Re s>1/2$ is
+$\sum_z c_z/(s-iz)$ by Fubini. This series continues
+meromorphically to the plane by normal convergence
+away from the locally finite pole set. At each pole
+the residue is $c_z$, with multiplicity already combined.
+
+If $q\ge-M\|\cdot\|_2^2$ globally for finite $M\ge0$,
+the positive semidefinite form $q+M\langle\cdot,\cdot\rangle$
+satisfies Cauchy--Schwarz. Translation invariance bounds
+its translated correlation, hence bounds $C(t)$ uniformly.
+The Laplace transform is then holomorphic on $\Re s>0$,
+contradicting a nonzero residue at $iz$ for $\Im z<0$.
+Conjugation symmetry excludes all nonreal ordinates.
+Conversely RH makes the paired sum nonnegative.
+Since every compact test fits some window and the tests
+are a form core, we obtain
+\[
+\mathrm{RH}\quad\Longleftrightarrow\quad
+\inf_{a>0}\lambda_1(A_a)>-\infty.
+\]
+This is a criterion, not a proof of its lower-bound hypothesis.
+Under failure of RH, domain monotonicity gives descent
+to minus infinity.
+
+For $2b\le t\le 2(a-b)$ the translates by $\pm t/2$
+are orthonormal and lie in the window. Their form matrix
+has equal diagonals $q(f,f)$ and off-diagonal modulus
+$|C(t)|$, so $N(a)\ge |C(t)|-q(f,f)$.
+
+\section{All-window lower growth}
+Suppose $B>0$. Fix $z_0=u_0-id$ with $d>0$, $0<\epsilon<1$,
+and $h>0$. Choose $0<r<1$ so
+$(\epsilon/h)\log(1/r)>B-d$.
+The modulated box $g(x)=e^{-iu_0x}1_{[-h,h]}(x)/(2h)$
+has $L^1$ norm one and transform
+$\operatorname{sinc}(h(z-u_0))$, of modulus at least
+one at $z_0$ and at most $r$ outside a sufficiently
+large fixed real-coordinate band in the strip.
+Choose a smooth compact kernel $k_0$ with transform
+one at $z_0$ and zero at every other ordinate in that
+finite band: multiply a bump transform nonzero at $z_0$
+by the normalized polynomial vanishing at those other
+nodes, implemented by $i\,d/dx$. Let its support lie
+in $[-h_0,h_0]$ and $\|k_0\|_1=A$.
+
+With $n=\lfloor\epsilon T/h\rfloor$ put
+$k_T=k_0*g^{*n}$. Its support radius is at most $h_0+nh$
+and its $L^1$ norm at most $A$. Termwise integration
+of $C(T+x)$ against this kernel leaves a $z_0$ term of
+modulus at least $|c_{z_0}|e^{dT}$; all other band terms
+vanish. The remaining terms are bounded in sum by
+$M_0\|c\|_1e^{BT}r^n=o(e^{dT})$, where $M_0$ bounds
+the fixed kernel transform on the strip.
+Consequently every sufficiently large $T$ has
+\[
+\max_{|x|\le h_0+nh}|C(T+x)|
+\ge |c_{z_0}|e^{dT}/(2A).
+\]
+Take $T=(2(a-b)-h_0)/(1+\epsilon)$ so this interval
+lies in $[2b,2(a-b)]$ eventually. The two-translate
+test proves $N(a)\ge c e^{2da/(1+\epsilon)}$ eventually.
+Let $d$ approach $B$ and $\epsilon$ decrease to zero:
+\[
+\liminf_{a\to\infty}a^{-1}\log(1+N(a))\ge2B.
+\]
+No attainment of the supremum $B$ is required.
+The fixed correlation also has the upper bound
+$|C(t)|\le\|c\|_1e^{Bt}$, yielding exact exponent $2B$
+for its maximum over the above translate interval.
+This is not an upper bound for the full operator.
+The filter depends on hypothetical zero data and is not
+a practical zero-finding algorithm.
+
+\section{Unrestricted and logarithmic upper estimates}
+The imported explicit form is the Fourier multiplier
+$\alpha(t)=\Re\psi(1/4+it/2)-\log\pi$, minus twice
+the real truncated prime correlations, plus
+$2|\langle f,\cosh(x/2)\rangle|^2-
+2|\langle f,\sinh(x/2)\rangle|^2$.
+Since $\alpha(t)\ge\alpha(0)$, translations are contractions,
+and $\|\sinh(x/2)\|_2^2=\sinh a-a$, Chebyshev's estimate
+and partial summation give $q(f)\ge-Ce^a\|f\|_2^2$
+for $a\ge1$, extending by the core. Thus
+\[
+2B\le\liminf a^{-1}\log(1+N(a))
+\le\limsup a^{-1}\log(1+N(a))\le1.
+\]
+Under RH, $N=0$; if $B=1/2$ the bracket closes.
+
+For the stronger weighted estimate define
+$w(u)=1+\log(2+|u|)$ and
+$L(f)=(2\pi)^{-1}\int w(u)|F_f(u)|^2\,du$.
+Each upper-half ordinate $z=u+id$ and its conjugate
+contribute at least $-2m_zd^2\sup_{|v|\le B}|F_f'(u+iv)|^2$
+by the difference-of-squares identity.
+The local weighted counts
+$W_k=\sum_{u\in[k,k+1),\,d>0}m_zd^2$
+satisfy $W_k\le Cw(k)$ by the classical local zero count.
+The holomorphic disk mean-value inequality of radius $1/a$,
+finite overlap of enlarged unit rectangles and weight
+comparability give
+\[
+-q(f)\le Ca^2\int_{|v|\le B+1/a}\int_{\mathbb R}
+w(u)|F_f'(u+iv)|^2\,du\,dv.
+\]
+To estimate the inner integral use the multiplier
+$ix e^{-vx}\eta_a(x)$, where $\eta_a$ equals one on
+the window, is supported in $[-a-1,a+1]$, and has uniformly
+bounded first two derivatives. Its $L^1$ norm and that
+of its second derivative are at most
+$C(a+1)^2e^{|v|(a+1)}$. Two integrations by parts
+give the same bound for the weighted Fourier $L^1$
+norm with weight $\sqrt w$. The inequality
+$w(s+t)\le Cw(s)w(t)$ and weighted Young convolution
+therefore bound the inner integral by
+$C(a+1)^4e^{2|v|(a+1)}L(f)$.
+Integrating yields
+\[
+-q(f)\le C(a+1)^6e^{2Ba}L(f).
+\]
+For $L^2$-unit combinations of the fixed two translates,
+$L(f_{\rm trial})\le2L(f)$, by the real-axis Fourier
+formula and Cauchy--Schwarz. Hence the negative depth
+restricted to $L\le M$ for fixed $M\ge2L(f)$ has exact
+exponent $2B$, as does the negative quotient normalized
+by $L$. The unrestricted matching upper exponent does
+not follow because $L$ is not controlled by the $L^2$ norm.
+
+If additionally $\sup_k W_k<\infty$, use the same disk
+estimate without weights and Plancherel:
+$\|xe^{-vx}f\|_2^2\le a^2e^{2a|v|}\|f\|_2^2$.
+Integration over $v$ gives
+$-q(f)\le C(a+1)^3e^{2Ba}\|f\|_2^2$.
+Thus the unrestricted exponent is exactly $2B$ under
+this extra hypothesis, which is not established generally.
+
+\section{Global negative inertia}
+Let $\mathcal K=\ell^2(\Gamma,m_z)$ with inner product
+linear first, $Vf=(F_f(z))_z$, and
+$(Jy)_z=y_{\bar z}$. The paired form is
+$q(f,g)=\langle Vf,JVg\rangle$.
+The global test range is dense in the positive sampling
+norm: if $y$ is orthogonal to it, orthogonality to all
+translates of the fixed nonvanishing test yields
+$\sum_z m_zF_f(z)\overline{y_z}e^{itz}=0$.
+The coefficients are absolutely summable by Cauchy--Schwarz.
+The Laplace pole argument above forces each coefficient
+to vanish, so $y=0$.
+
+The negative subspace of $J$ has dimension $r$, the
+number of distinct nonreal conjugate pairs, possibly
+infinite. Projection of a strictly negative test space
+into this subspace is injective. The same upper bound
+on negative index extends by simultaneous form-core
+approximation of finite collections of eigenvectors.
+Conversely approximate any $k\le r$ orthonormal negative
+vectors by samples of tests with column errors below
+$\delta$, $\sqrt{k}\delta=e<1/4$.
+The resulting synthesis map differs from the isometry
+by norm at most $e$, so its paired Gram form is bounded
+above by $(-1+2e+e^2)\|c\|^2<0$ for nonzero $c$.
+All tests fit in some finite common window. Consequently
+\[
+\lim_{a\to\infty}n_-(A_a)=r.
+\]
+For finite $r$ the count stabilizes; multiplicity weights
+do not create additional coordinate directions.
+Reflection commutes with $J$ and the dense range can
+be symmetrized, giving the corresponding parity counts:
+a four-element orbit contributes one negative direction
+to each parity. A purely imaginary pair contributes one
+odd direction only. This is a global local-operator
+limit, not a transfer from finite truncation matrices.
+Comparison with Bombieri's negative-square results
+\cite{Bombieri} remains a review obligation.
+
+\section{Scope}
+Campaign XIV is integrated. Quantitative finite-pair
+resolution, indexed growth and frequency escape from
+Campaigns XV--XVI remain to be incorporated.
+No unconditional matching ordinary upper exponent,
+RH proof, independent verification or novelty claim.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
+\bibitem{Bombieri} E. Bombieri, Remarks on Weil's quadratic
+functional in the theory of prime numbers, I (2000).
+\end{thebibliography}
+\end{document}
