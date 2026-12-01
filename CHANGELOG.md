@@ -2374,3 +2374,12 @@ and a strict higher-mode gap. This mixing law also misses every `T_a`; no
 general continuous-measure result follows. Bessel identity and asymptotic
 checked against NIST DLMF; full note:
 `research/operators/HP03-62-bessel-phase-mixture.md`.
+
+## 2026-12-01 — HP-03.62.109 compact flat phase law
+
+Compactified the Bessel phase law with an upper Gevrey-3/2 taper. The removed
+tail has Fourier decay `exp(-d*u^(2/3))`, faster than the lower-end Bessel
+term `exp(-sqrt(2u))`; therefore the compact measure retains the same
+nonzero endpoint profile and its inverse still misses every `T_a`. This is
+one law only. Full note:
+`research/operators/HP03-62-compact-flat-phase-mixture.md`.

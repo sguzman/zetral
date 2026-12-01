@@ -2903,3 +2903,14 @@ noncompact mixing law also misses every `T_a`. Full manual calculation:
 `research/operators/HP03-62-bessel-phase-mixture.md`. Bessel identities are
 checked against NIST DLMF; contour and mode estimates remain manual. General
 phase measures remain open.
+
+HP-03.62.109 makes the Bessel phase law compactly supported: multiply
+`exp(-c-1/c)` by a Gevrey-3/2 cutoff equal to one near c=0. The removed
+upper tail has Fourier transform `O(exp(-d*u^(2/3)))`, faster than the
+lower-end Bessel saddle `u^(-3/4)exp(-sqrt(2u))`. The compact transform
+therefore retains the same `s^(3/2)exp(-beta/s)` carrier, and the theta
+inverse still misses every `T_a`. This is one specified phase law, not a
+general result for compact densities. Full note:
+`research/operators/HP03-62-compact-flat-phase-mixture.md`. The Gevrey
+Fourier estimate and inverse transfer remain manual; next pivot to an
+independent operator/positivity construction.

@@ -1970,3 +1970,12 @@ a nonzero `sqrt(R)` saddle and a strict higher-mode gap, so this mixing law
 also misses every `T_a`. Full note:
 `research/operators/HP03-62-bessel-phase-mixture.md`. DLMF identity/asymptotic
 checked; inverse contour remains manual.
+
+HP-03.62.109 replaces that noncompact phase law with
+`exp(-c-1/c)chi_G(c)`, where `chi_G` is compact Gevrey 3/2 and equals one
+near zero. The transform of the removed upper tail is `O(exp(-d*u^(2/3)))`,
+so the lower endpoint Bessel asymptotic `u^(-3/4)exp(-sqrt(2u))` survives.
+The compact phase mixture therefore has the same nonzero `sqrt(R)` theta
+tail and misses every `T_a`. This is one explicit compact law only. Full
+note: `research/operators/HP03-62-compact-flat-phase-mixture.md`. Next pivot
+to a distinct zero-independent operator/positivity construction.

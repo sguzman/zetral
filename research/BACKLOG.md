@@ -315,6 +315,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Status:** This explicit noncompact mixing law is excluded from every `T_a`; general phase measures remain open.
   - **Next investigation:** Analyze compact phase densities flat at an endpoint, or pivot to a different zero-independent operator construction if the coupled saddle does not admit robust bounds.
 
+- **HP-03.62.109 — Compact flat phase law with Gevrey upper taper:**
+  - **Question / hypothesis:** Can a compact positive phase measure flat at c=0 retain a continuous-mixture endpoint saddle, or does its upper cutoff dominate?
+  - **Evidence / prior art:** .108's noncompact density `e^(-c-1/c)` has an exact Bessel transform with decay `e^(-sqrt(2u))`; a Gevrey-3/2 transition has Fourier decay `e^(-d*u^(2/3))`, faster than that saddle.
+  - **Expected information gain:** Decide whether the noncompact Bessel example can be realized with compact phase support and exact cutoff control.
+  - **Design / falsification:** Multiply `e^(-c-1/c)` by a compact Gevrey-3/2 cutoff equal one near zero; compare its phase transform with the noncompact Bessel transform using optimized integration by parts on the upper-tail difference.
+  - **Dependencies:** .108; NIST DLMF §§10.32, 10.40; Gevrey derivative bounds; q=1 complex beta saddle.
+  - **Acceptance:** Prove the Fourier-transform difference is `O(exp(-d*u^(2/3)))`, transfer the nonzero Bessel endpoint asymptotic to the compact measure, and verify the resulting inverse still misses every `T_a`.
+  - **Verification:** Construct an explicit Gevrey cutoff, establish L1 derivative bounds, compare exponents `2/3>1/2`, and retain exact theta higher-mode gap estimates.
+  - **Progress (2026-12-01):** The upper-tail difference is Gevrey 3/2 and has transform `O(exp(-d*u^(2/3)))`, while the lower endpoint Bessel term is `u^(-3/4)exp(-sqrt(2u))`. At `u=s^-2` the error flatness is `s^-4/3`; its inverse decays like `exp(-C R^(4/7))`, faster than the main `sqrt(R)` tail. Thus the compact phase law retains the same `s^(3/2)exp(-beta/s)` profile and its inverse misses every `T_a`. Full note: `research/operators/HP03-62-compact-flat-phase-mixture.md`.
+  - **Status:** Accepted at manual Fourier/saddle level for this specified compact law; general densities and independent review remain open.
+  - **Next investigation:** Seek a genuinely different operator or positivity route instead of more phase-law variants; audit a zero-independent positive-kernel construction against the known root-moment and translation-invariant obstructions.
+
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem
 defines them using a neutral self-pairing, while its Riesz-projection proof
