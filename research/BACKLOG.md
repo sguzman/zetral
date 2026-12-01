@@ -291,6 +291,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Status:** This continuous mixing law is excluded by reduction to .100; compact and signed distributions remain open.
   - **Next investigation:** Analyze a compactly supported phase law with a flat lower endpoint, where the c-integral has a separate endpoint saddle and can interfere with the theta saddle.
 
+- **HP-03.62.107 — Uniform compact phase mixture:**
+  - **Question / hypothesis:** Does a uniform phase distribution on `[c0,c1]` cancel the endpoint theta saddle?
+  - **Evidence / prior art:** .104 gives distinct leading rates for different c at fixed q; .100 gives the positive p=1 saddle when the phase interval includes zero.
+  - **Expected information gain:** Test a compactly supported continuous mixing law exactly and identify whether its endpoint or zero-phase component controls the inverse tail.
+  - **Design / falsification:** Integrate `exp(i*c/s^q)` over `[c0,c1]` explicitly, obtain the two endpoint carriers with amplitude `s^q`, and compare their exponential rates for c0>0 and c0=0.
+  - **Dependencies:** HP-03.62.100, .104, .106; endpoint-saddle asymptotics with algebraic amplitudes.
+  - **Acceptance:** Prove the exact decomposition and show the slowest nonzero component dominates in modulus in each endpoint case; do not claim generality for arbitrary compact phase densities.
+  - **Verification:** Recompute the c-integral, check the algebraic prefactor is nonzero at the saddle, and compare the q>=2 and p=1 exponents.
+  - **Progress (2026-12-01):** The uniform average is `s^q*(e^(ic1/s^q)-e^(ic0/s^q))/(i(c1-c0))`. For c0>0 the smaller c endpoint dominates; for c0=0 the nonoscillatory p=1 term dominates. Both cases miss every `T_a`. Full note: `research/operators/HP03-62-uniform-phase-mixture.md`.
+  - **Status:** This compact uniform law is excluded; general signed/flat phase densities remain open.
+  - **Next investigation:** Choose a compact density flat at its lower endpoint, derive the coupled c/t saddle, and test if any sublinear exponent can be eliminated.
+
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem
 defines them using a neutral self-pairing, while its Riesz-projection proof

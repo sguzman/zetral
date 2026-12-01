@@ -2356,3 +2356,11 @@ positive flatness profile of order `2q`, so its inverse remains outside each
 `T_a` by the established finite-flatness saddle result. This rejects one
 mixing law only. Full note:
 `research/operators/HP03-62-gaussian-phase-mixture.md`.
+
+## 2026-12-01 — HP-03.62.107 compact uniform phase mixture
+
+Integrated the phase over `[c0,c1]` exactly. If `c0>0`, the smaller-c
+endpoint dominates; if `c0=0`, the nonoscillatory p=1 component dominates.
+This compact continuous mixing law also misses every `T_a`; general signed
+phase densities remain open. Full note:
+`research/operators/HP03-62-uniform-phase-mixture.md`.

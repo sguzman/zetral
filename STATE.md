@@ -1954,3 +1954,11 @@ every `T_a` by .100. This rejects one mixing law, not continuous mixtures
 generally. Full note:
 `research/operators/HP03-62-gaussian-phase-mixture.md`. Next test a compact
 phase law with a flat endpoint.
+
+HP-03.62.107 tests a uniform compact phase law. Its exact average is
+`s^q*(exp(i*c1/s^q)-exp(i*c0/s^q))/(i*(c1-c0))`. For `c0>0`, the smaller
+c endpoint dominates; for `c0=0`, the nonoscillatory p=1 component dominates
+with a `sqrt(R)` rate. Both cases miss every `T_a`. This is one mixing law,
+not a result for general signed or flat densities. Full note:
+`research/operators/HP03-62-uniform-phase-mixture.md`. Next analyze a phase
+density flat at its lower endpoint.

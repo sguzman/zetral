@@ -2881,3 +2881,15 @@ sublinear `R^(2q/(2q+1))` tail and misses every `T_a`. This rejects the
 Gaussian mixing law only; compact/signed phase measures remain open. Full
 note: `research/operators/HP03-62-gaussian-phase-mixture.md`. Next analyze a
 compact phase law with a flat lower endpoint.
+
+HP-03.62.107 averages the phase uniformly on `[c0,c1]`:
+
+    integral exp(i*c/s^q)dc/(c1-c0)
+      =s^q*(exp(i*c1/s^q)-exp(i*c0/s^q))/(i*(c1-c0)).
+
+For `c0>0`, the smaller c endpoint has the slower q-saddle and dominates.
+For `c0=0`, a nonoscillatory `s^q exp(-1/s)` term appears and its p=1
+`sqrt(R)` rate dominates the q>=2 endpoint. Either way this particular
+compact continuous mixture remains outside every `T_a`. General signed or
+flat phase densities remain open. Full note:
+`research/operators/HP03-62-uniform-phase-mixture.md`.
