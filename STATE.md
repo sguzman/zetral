@@ -1799,3 +1799,13 @@ kernels. Full derivation and limits:
 `research/operators/HP03-62-rank-one-laplace-repair-obstruction.md`.
 Next test finite-rank augmentations and pivot to a genuinely nonseparable
 feature transform; no operator or RH conclusion follows.
+
+HP-03.62.92 falsifies any extension of that obstruction based on
+finite-set positivity alone: for any `n` vectors with Gram matrix `G`,
+prescribe an augmentation's off-diagonal entries as `-G_ij`, choose an
+`(n-1)`-block `A` positive definite, and complete the final diagonal by
+`c* A^(-1)c`. The Schur complement gives a PSD Gram matrix of rank `n-1`,
+so the selected finite family becomes orthogonal. This construction depends
+on the selected roots and says nothing about coherent zero-independent
+features or operator domains. Full lemma:
+`research/operators/HP03-62-finite-root-gram-cancellation.md`.

@@ -2229,3 +2229,10 @@ Laplace kernel's positive cross-Gram entries on three positive real roots.
 The obstruction is limited to rank one and that base kernel; higher-rank and
 nonseparable variable kernels remain open. No operator or RH conclusion.
 Full proof: `research/operators/HP03-62-rank-one-laplace-repair-obstruction.md`.
+## 2026-12-01 — HP-03.62.92 finite-root Gram cancellation
+
+Established that any fixed finite Gram matrix can be made diagonal by a
+positive augmentation of rank at most one less than the number of vectors.
+The completion depends on the chosen vectors, so it is not a
+zero-independent feature map and gives no operator correspondence. Full
+lemma: `research/operators/HP03-62-finite-root-gram-cancellation.md`.

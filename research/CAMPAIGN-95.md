@@ -2699,3 +2699,15 @@ no-go for higher rank or general kernels. Full proof and scope:
 `research/operators/HP03-62-rank-one-laplace-repair-obstruction.md`.
 Next investigate the finite-rank extension, then pivot to a nonseparable
 variable feature candidate.
+
+## HP-03.62.92 — Finite-root Gram cancellation
+
+For any fixed finite family of `n` vectors, a PSD Gram augmentation of rank
+`n-1` can cancel all off-diagonal entries: choose a positive-definite block
+with prescribed off-diagonal values and complete by its Schur complement.
+For a chosen root set this is explicitly zero-dependent and does not define
+a coherent operator. It shows the rank-one obstruction cannot be inferred
+from finite positivity alone. Full proof:
+`research/operators/HP03-62-finite-root-gram-cancellation.md`.
+Next require a single zero-independent feature construction on the full
+root family; finite interpolatory completions are not acceptable evidence.
