@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb,booktabs}
 \title{Certified compressed arithmetic moments and boundary singularity corrections}
 \author{Zetral Research Project}
-\date{Candidate draft 0.2}
+\date{Candidate draft 0.3}
 \begin{document}
 \maketitle
 We study numerical moments of the ordinary localized
@@ -520,10 +520,221 @@ enclosure widths, not runtime or eigenvalue accuracy.
 The pole-free intervals overlap the earlier
 physical enclosure; no strict containment is claimed.
 
+\section{Exact step and affine singularity lifts}
+For a supported piecewise affine function on the
+zero-extended line let $J_j$ and $K_j$ be its value
+and slope jumps at knots $y_j$, including endpoints.
+Away from knots,
+$v(x)=\sum_j[J_j1_{x>y_j}+K_j(x-y_j)_+]$:
+the expression has the specified jumps and slopes
+and vanishes to the left, hence agrees cell by cell.
+Compact support forces the rightmost affine piece
+to vanish. Such functions are BV and belong to
+$H^s$ for $s<1/2$.
+Evaluate the singular model difference integral
+on these elementary components before compression.
+For $z=x-y_j$ and $0<|z|<d_0$ its step and hinge
+actions respectively are
+\[
+S(z)=\tfrac12\operatorname{sign}(z)\log(d_0/|z|),
+\qquad
+D(z)=\tfrac12[|z|\log(d_0/|z|)-d_0+|z|].
+\]
+Both vanish for $|z|\ge d_0$, and $D(0)=-d_0/2$
+by continuity. Indeed for displacements $s<|z|$
+the difference numerator vanishes; above $|z|$
+it equals $\operatorname{sign}(z)$ for the step
+and $|z|-s$ for the hinge. Thus
+$QM(D)v(x)=\sum_j[J_jS(x-y_j)+K_jD(x-y_j)]$.
+This evaluates finite-range differences of the
+line decomposition, not spectral actions on the
+individual non-$L^2$ steps. Truncating the small
+displacement integral gives convergence in $L^2$
+by the logarithmic multiplier bound on supported
+positive-Sobolev vectors. There is no periodic
+wraparound of nonzero values for $L>d_0$.
+The prime terms are shifted piecewise affine
+functions clipped to the physical interval, and
+the pole integrals on affine cells are elementary.
+
+For a finite synthesis $V:\mathbb C^m\to L^2(I)$,
+let $U,W$ be the value and slope jump matrices
+on the union of $q$ distinct knots. Distributional
+second differentiation gives for $t_n\ne0$
+\[
+c_n(Vh)=\frac{\sum_j[(Wh)_j-it_n(Uh)_j]e^{it_ny_j}}
+{(-it_n)^2\sqrt{2L}}.
+\]
+Using the residual decay $|r(t)|\le J_r/|t|$,
+Minkowski on the two-sided Fourier tail and
+$\ell^1$ bounded by $\sqrt q\,\ell^2$ yield
+\begin{align*}
+\|BV-B_N^{\rm lift}V\|\le J_r\bigg[
+&\frac{L^{3/2}\sqrt q\|U\|}{\sqrt3\pi^2N^{3/2}}\\
+&+\frac{L^{5/2}\sqrt q\|W\|}{\sqrt5\pi^3N^{5/2}}\bigg].
+\end{align*}
+Thus continuous piecewise affine seeds, including
+continuity at physical endpoints, have the improved
+$N^{-5/2}$ lifted action tail. For a sharper fixed-knot
+bound use the cosine tail Gram
+\[
+G_p(i,j)=\sum_{n>N}
+\frac{\cos(\pi n(y_i-y_j)/L)}{n^p},
+\qquad p=4,6 .
+\]
+Its diagonal is at most $1/[(p-1)N^{p-1}]$;
+its off-diagonal magnitude is at most
+$1/[|\sin(\pi(y_i-y_j)/(2L))|(N+1)^p]$
+by Abel summation. If $C_p$ denotes the resulting
+maximum absolute row-sum bound, the action error
+is also bounded by
+\[
+J_r\left[\frac{L^{3/2}}{\pi^2}\sqrt{C_4}\|U\|
++\frac{L^{5/2}}{\pi^3}\sqrt{C_6}\|W\|\right].
+\]
+The smaller of the two bounds may be used.
+No uniformity in mesh refinement or near-coincident
+knots is claimed.
+
+\section{Block moments, residuals and coercive complements}
+Write $W_B=BV$, $Z=B_N^{\rm lift}V$ and let
+$\|W_B-Z\|\le\varepsilon$ include certified action
+errors. The exact physical moments are
+$M_0=V^*V$, $M_1=V^*W_B$, $M_2=W_B^*W_B$.
+For $A_1=(V^*Z+Z^*V)/2$, $A_2=Z^*Z$,
+expansion and symmetrization give
+\[
+\|M_1-A_1\|\le\|V\|\varepsilon,\qquad
+\|M_2-A_2\|\le2\|Z\|\varepsilon+\varepsilon^2.
+\]
+Add any certified numerical Gram errors separately.
+For real $\lambda$ and coefficient vector $c$,
+the squared residual is
+$c^*(M_2-2\lambda M_1+\lambda^2M_0)c$.
+Alternatively its norm differs from
+$\|(Z-\lambda V)c\|$ by at most
+$\varepsilon\|c\|$.
+For an isometric synthesis the exact Ritz matrix
+$H=M_1$ has residual Gram $M_2-H^2$.
+For an approximate Ritz matrix $H_0$, the action
+residual $BV-VH_0$ differs from $Z-VH_0$ by at
+most $\varepsilon$. A unit trial residual bound
+$\rho$ implies spectral distance at most $\rho$,
+not identification of an eigenvalue index.
+If an orthonormal $k$-column synthesis $U_0$
+satisfies $\|BU_0-U_0H_0\|\le\rho$ and the
+Hermitian $H_0$ has spectrum in
+$[\lambda-r,\lambda+r]$, then the spectral
+projection $E$ onto $[\lambda-\delta,\lambda+\delta]$
+satisfies $\|(I-E)U_0\|\le(r+\rho)/\delta$.
+For $\delta>r+\rho$ this makes $EU_0$ injective
+and certifies at least $k$ eigenvalues in that
+interval, counting multiplicity.
+
+An independent coercive complement is still needed
+for a full threshold count. In the exact splitting
+$B-z=P-K$ with $P\ge\mu I$, $\mu>0$ and $K=YY^*$,
+approximate $P^{-1}Y$ by $U_1=VC$.
+The actual inverse residual is
+$E_1=Y-(B-z)VC-KVC$; its lifted version replaces
+$BV$ by $Z$ with error at most $\varepsilon\|C\|$.
+The finite-rank $K$ action cannot be omitted.
+Completion of squares gives
+\[
+G-G_{\rm lo}=E_1^*P^{-1}E_1,\quad
+G=Y^*P^{-1}Y,\quad
+G_{\rm lo}=Y^*U_1+U_1^*Y-U_1^*PU_1 .
+\]
+Hence $0\le G-G_{\rm lo}\le
+\mu^{-1}\|E_1\|^2 I$.
+The first-moment error in the last Gram is at
+most $\|C\|^2\|V\|\varepsilon$, plus arithmetic
+errors. Enclosed eigenvalues separated from one
+would certify the shifted negative count by the
+finite-rank Birman--Schwinger criterion.
+Such separation and a practical complement
+certificate were not demonstrated by this benchmark.
+
+\section{Historical two-cell parity benchmark}
+On the length-one window take orthonormal seeds
+$u_e=1$ and $u_o=1$ on the left half, $-1$ on the
+right half, zero outside. Reflection invariance
+makes their moment matrices exactly diagonal.
+The even action is the previous constant action.
+On the left half in coordinate $0<d<1/2$, the
+odd jumps $+1,-2,+1$ give
+\[
+QM(D)u_o=\tfrac12\log(1/d)+\log(1/(1/2-d))
++\tfrac12\log(1-d).
+\]
+The prime contribution is $+b$ for
+$d<1-\log2$ and zero otherwise, $b=\log2/\sqrt2$.
+The odd restored pole is
+$8(\cosh(1/4)-1)\sinh(x/2)$, nonpositive on
+that half. Its Fourier coefficient for $n>0$
+is $-i(1-\cos(\pi n/4))/t_n$.
+The residual action is therefore
+$-\sum_{n=1}^N r(t_n)(1-\cos(\pi n/4))
+\sin(t_nx)/t_n$. Its variation bound uses four
+instead of two for the even seed.
+The historical program
+\texttt{bsl03-two-cell-parity-moments.js}
+used the degree-30 residual series, $2048$ midpoint
+cells for its symbol, and $N=32$.
+A separate $2048$-cell half-window integration
+splits at $d=1/4$: integrate the boundary logarithm
+and its square exactly on the first part, and
+the central logarithm and its square on the
+second part in reversed coordinates, enclosing
+the other logarithm by monotonicity.
+The uncertain prime threshold and both singular
+endpoint cells are included. The residual
+polynomial variation uses its coefficient derivative
+bound. Reflection doubles the half-window moments.
+First-moment tail error is at most the action
+error for these unit seeds; the second moment
+uses the norm triangle inequality before squaring.
+The fixed-point midpoint of the first-moment
+interval is the trial $\lambda$; its residual
+is bounded by the moment expression above.
+
+The historical restored results below are rounded
+outward to nine decimal places, with residual
+upper bounds rounded upward:
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Parity & first moment & second moment\\
+\midrule
+even & $[0.086309398,0.089655713]$ &
+$[0.142693286,0.147673234]$\\
+odd & $[0.230008798,0.236613050]$ &
+$[0.454853889,0.474715789]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The residual upper bounds are $0.374468584$
+and $0.649478749$ respectively; the trial
+centers are exactly $0.087982555310811770$
+and $0.233310924069437658$.
+Both spectral-inclusion intervals cross zero.
+Although the two-dimensional restored Ritz
+form is strictly positive, neither residual
+inclusion proves a sign-definite spectral
+location or full positivity. The pole-free
+even residual inclusion is strictly negative,
+consistent with pole removal, not an off-line
+zero. The even second-moment interval agrees
+exactly with the earlier lifted benchmark;
+this is consistency, not independent validation
+of the odd calculation.
+
 \section{Scope and reproducibility}
-Campaigns XLI--XLII are integrated. Step/affine lifts
-and block moment benchmarks (XLIII) remain to be
-incorporated. BFA02--03 historical sources and exact
+Campaigns XLI--XLIII are integrated, with the shared
+finite residual propagation method from MVI03.
+The historical BSL03 source and exact integer outputs
+are retained at the pinned baseline. A complementary
+coercivity certificate remains an independent requirement. BFA02--03 historical sources and exact
 integer outputs are retained at the pinned baseline;
 no fresh execution or independent validation is claimed. The exact historical
 integer outputs and arithmetic recipes are in
