@@ -48,6 +48,14 @@ multiplicities. HP-03.62.33 rules out using compact-open `C(R)` for faster
 growth: divisor modes are dense there, while the theta nullspace is proper
 and therefore not closed. The remaining function-space target is a stronger
 weighted topology; all Hilbert/operator properties remain open.
+HP-03.62.34 proposes weighted test steps with tail `exp(-a exp(2|x|))`.
+The theta kernel belongs for `a<pi`, translations map between decay levels,
+and their inductive-limit dual contains every `log|Psi|=o(exp(2|x|))`
+feature with analytic theta convolution. This is only a candidate framework:
+the strong-dual convolution map is continuous with closed invariant kernel,
+but completeness of the inductive limit/strong dual and spectral synthesis
+remain unproved. Full note:
+`research/operators/HP03-62-double-exponential-test-space.md`.
 Full notes:
 `research/operators/HP03-62-higher-feature-moment-obstruction.md`,
 `research/operators/HP03-62-tempered-flat-moment-classification.md`,

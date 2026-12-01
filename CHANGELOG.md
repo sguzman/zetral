@@ -56,6 +56,17 @@ but excludes the constant, so it is dense and not closed in compact-open
 topology. Schwartz's closed-subspace theorem cannot classify it there. Full
 proof: `research/operators/HP03-62-compact-open-nullspace-not-closed.md`.
 
+## 2026-12-01 — HP-03.62.34 theta-adapted weighted test space
+
+Proposed complete Frechet steps with weight `exp(a exp(2|x|))` and their
+inductive-limit union. The theta kernel belongs below the sharp tail
+coefficient `a=pi`; translations pass continuously from stronger to weaker
+steps, and all sub-double-exponential features pair with the test space.
+Theta convolution is analytic on its dual. Completeness of the inductive
+limit and spectral synthesis remain unproved, so this is a framework
+candidate, not a classification or operator result. Full note:
+`research/operators/HP03-62-double-exponential-test-space.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its

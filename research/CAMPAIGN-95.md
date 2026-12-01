@@ -1948,6 +1948,16 @@ norm and pair orthogonality. Keep faithfulness, density, closability and
 exact spectral correspondence as required operator criteria; continue the
 independent Burnol mixed-completeness and Sonine Riesz-basis routes.
 
+**Framework progress (HP-03.62.34).** The weighted test steps
+`T_a={phi: sup exp(a exp(2|x|))|phi^(k)|<infinity for every k}` contain
+`w` for `a<pi`. Translations map between levels, every feature with
+`log|Psi|=o(exp(2|x|))` acts continuously on the inductive-limit test space,
+and pairing with translated `w` is analytic in the source strip. This is a
+candidate dual framework where theta convolution is continuous into the
+holomorphic functions and has a closed invariant nullspace. Completeness of
+the dual ambient space and a spectral-synthesis theorem remain unproved. Full estimates:
+`research/operators/HP03-62-double-exponential-test-space.md`.
+
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint
