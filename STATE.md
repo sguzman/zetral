@@ -1,5 +1,15 @@
 # Research state
 
+## Secondary audit checkpoint — EXT-LRH-01.2 (2026-11-30)
+
+Independently checked the parameter exponents and integer-to-real
+interpolation in Rubinstein's Theorem 10.3 outline: with
+`epsilon=min(eta/7,1/200)`, the stated fixed-modulus PNT bounds and parameters
+imply the claimed `R(y)<=y^(-1/2+eta)` eventually. This remains conditional
+on (M), parameter existence and the PNT inputs; no uniformity in the varying
+prime is shown, and Theorems A–C remain unaudited. Full note:
+`research/discovery/2026-11-30-ext-lrh-parameter-interpolation-audit.md`.
+
 ## Current execution checkpoint — XCV / HP-03.62 (updated 2026-11-30)
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
