@@ -1857,15 +1857,27 @@ Lean or external human review, and does not extend to arbitrary positive
 weights or kernels. Full derivation and internal audit:
 `research/operators/HP03-62-critical-band-pairing.md`.
 
-**Next precise question.** For arbitrary strictly positive measurable shift
-weights `m`, beyond those dominated by the exact two-parameter models,
-determine necessary and sufficient tail conditions for finite root images
-and for eventual nonorthogonality. Use HP-03.62.23's fixed-root asymptotic to
-classify `integral m(r) exp(6|r|-4 pi exp(|r|))dr`, and test whether the
-uniform transition profile in HP-03.62.24 extends under regular variation or
-local comparability hypotheses. Attempt sparse-shell counterexamples to
-falsify any claim based only on a global growth envelope. Also retain the
-Burnol mixed-completeness
+**Negative result (HP-03.62.25).** The joint tail phase and compact high-root
+limit combine to exclude every strictly positive measurable common-shift
+weight `m` for which all root images are in `L2(m dr)`, with no growth or
+regularity assumption. For close relative positive roots, the real part of
+the cross product is positive on every positive radius; reflection makes
+the weighted real pairing positive for asymmetric `m` as well. This subsumes
+all model weights and sparse-shell weights in the common-translate feature
+class. Full proof: `research/operators/HP03-62-arbitrary-shift-weight-no-go.md`.
+
+**Next precise question.** Can a positive, zero-independent two-variable
+kernel or variable feature map outside the common-translate class make the
+root images orthogonal while remaining faithful, dense and closable? Focus
+on a concrete theta/prime-defined feature operator not representable as
+`Phi(x)(r)=sqrt(m(r))w(r-x)`. Derive its exact root Gram constraints; test
+them against the pair identity, HP-03.9's formal-kernel PDE, and the
+unbounded-form blowup condition HP-03.62.3. Preserve the Burnol mixed-
+completeness and Sonine Riesz-basis routes as distinct alternatives. No
+finite-zero-fitted metric counts as zero-independent, and no kernel pairing
+alone counts as an operator realization.
+
+Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint
 constraints and multiplier-domain gap are recorded in HP-03.62.17–.18. Then

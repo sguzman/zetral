@@ -128,6 +128,13 @@ out pair symmetry under RH for the remaining exact model interval
 `lambda=4 pi, 6<beta<=8`. It does not cover arbitrary shift weights or general
 kernels; Lean and external human review remain outstanding.
 
+HP-03.62.25 combines the compact high-root limit, uniform transition-tail
+phase and reflection identity to exclude every strictly positive measurable
+common-theta-shift weight with finite root images, including asymmetric and
+sparse-shell weights. The result is conditional on RH and says nothing about
+general two-variable kernels or operator closure. Full proof:
+`research/operators/HP03-62-arbitrary-shift-weight-no-go.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes

@@ -220,6 +220,19 @@ the local multiplicity bound ensure infinitely many such pairs. This is a
 manual analytic proof, with no Lean or external human review; it excludes
 only the exact model shift weights and does not construct an operator.
 Full audit: `research/operators/HP03-62-critical-band-pairing.md`.
+HP-03.62.25 removes the model-envelope restriction: the compact-uniform
+limit `alpha h_alpha->-ik` and the uniform large-r transition phase from .24
+make `Re(h_a(r) overline(h_b(r)))>0` on the entire positive half-line for
+all sufficiently large close-relative positive-root pairs. Reflection gives
+the same positive contribution on the negative half-line even for asymmetric
+weights. Therefore no strictly positive measurable shift weight with all
+root images in `L2(m dr)` can symmetrize the root family under RH. This is a
+manual proof and remains limited to common-theta-translate feature kernels;
+external human/Lean review is pending. Full note:
+`research/operators/HP03-62-arbitrary-shift-weight-no-go.md`.
+Next: instantiate HP-03.62.26 with a concrete non-translation-invariant,
+zero-independent positive feature map; do not continue weight-envelope
+extensions unless a new counterexample or weakening appears.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,
