@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Boundary spectral profiles and conditional inverse recovery for localized Weil operators}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 We import the localized closed Weil form and compact smooth
@@ -296,10 +296,234 @@ The result uses exact infinite-window observations,
 not a practical finite-data inversion or actual zero
 discovery.
 
+\section{Finite-window observation bounds}
+For a selected group of deviation $d$, write its scaled
+parity difference as
+$f(a)=\sum_j c_je^{i\omega_ja}+R(a)$, $\omega_j=2u_j$.
+The exact scaled Gram converges at rate $O(e^{-d_{\min}a})$.
+If $\gamma$ is the minimum gap from the current deviation
+to the other selected deviations, the fast inverse and
+slow divided diagonal have size $O(e^{-2\gamma a})$.
+The bounded cross blocks and uniformly invertible slow
+metric give the same perturbation bound after the two
+Schur eliminations. Congruence and the threshold squeeze
+transfer it to each parity depth. The actual operator
+comparison therefore gives
+\[
+|R(a)|\le C_k[e^{-d_{\min}a}+e^{-2\gamma a}
+ +(a+1)^3e^{-2(d-b)a}].
+\]
+Omit the gap term for one group; in the finite case
+replace the last term by $e^{-2da}$. All constants
+and the sufficiently large threshold depend on the
+fixed selected set and remain unevaluated.
+
+Let $D(a)=e^{2da}f(a)$ and suppose its observations have
+absolute error bounded by $E_{\rm obs}(a)$.
+For a window centered at $A$ of length $T$ and
+$|\hat d-d|\le\eta$, put
+$y(t)=e^{-2\hat d(A+t)}\widetilde D(A+t)$.
+Writing $M=\sum_j|c_j|$, $E_R=\sup|R|$ and
+$E_N=\sup e^{-2da}E_{\rm obs}(a)$ over the window,
+the centered signal $F_A(t)=\sum_j c_je^{i\omega_j(A+t)}$
+satisfies
+\[
+\|y-F_A\|_\infty\le
+e^{2\eta(A+T/2)}(E_R+E_N)
++M(e^{2\eta(A+T/2)}-1).
+\]
+Errors of individual depths must be summed, rather
+than assuming relative accuracy of a signed difference.
+For shape recovery alone factor out the common gain
+$g=e^{-2(\hat d-d)A}$; the corresponding error is at
+most $g[e^{\eta T}(E_R+E_N)+M(e^{\eta T}-1)]$.
+Absolute amplitude still requires gain control.
+
+The triangular probability window
+$w_T(t)=(2/T)(1-2|t|/T)_+$ has transform
+$K_T(x)=\operatorname{sinc}^2(xT/4)$.
+If the observation budget above is $\epsilon$, the
+weighted Fourier coefficient $Z_T(\omega)$ satisfies
+\[
+|Z_T(\omega)-\sum_j c_je^{i\omega_jA}
+ K_T(\omega_j-\omega)|\le\epsilon.
+\]
+Here $0\le K_T(x)\le\min(1,16/(T^2x^2))$.
+Suppose certified bounds $M_+\ge M$, $m_->0$ below
+all coefficient magnitudes, and $\Delta_->0$ below
+the frequency separation are available. On a grid of
+spacing $h$ in a known containing interval, choose
+$h/2<r_0<\Delta_-/4$, $hT/8\le1$.
+At the nearest grid point to each frequency the
+magnitude is at least
+\[
+L_{\rm in}=m_-[1-(hT/8)^2/3]
+-M_+\min(1,16/[T^2(\Delta_--h/2)^2])-\epsilon.
+\]
+At distance at least $r_0$ from all frequencies it is
+at most $U_{\rm out}=M_+\min(1,16/(T^2r_0^2))+\epsilon$.
+If $L_{\rm in}>U_{\rm out}$, threshold between them
+and split the marked nodes at gaps greater than $2r_0$.
+Every frequency has a mark and different clusters
+are disjoint, giving the count and localization.
+For a single frequency omit cross leakage.
+A localized frequency $\hat\omega_j$ gives a dephased
+coefficient error bounded by
+\[
+\epsilon+M_+\min(1,16/[T^2(\Delta_--r_0)^2])
++|c_j|(|1-K_T(\hat\omega_j-\omega_j)|+\min(2,Ar_0)).
+\]
+The large-window phase loss is distinct from leakage.
+Numerical quadrature errors must be added to the budget.
+
+For a positive individual depth with certified normalized
+envelopes $l,L$ and relative observation error $\nu<1$,
+the two-window logarithmic slope estimates $d$ within
+$\log[L(1+\nu)/(l(1-\nu))]/[2(a_2-a_1)]$.
+Oscillatory prefactors are included in these bounds.
+This does not automatically give the absolute gain
+precision needed far out at large windows.
+
+\section{Sampled recovery and deterministic stability}
+These are classical finite exponential-sum methods applied
+conditionally to the parity trace, not new general signal
+recovery theory. At $a_n=a_0+nh$, $0\le n<2P$, normalize
+by a trial $d_0$. The model is
+\[
+y_n=\sum_{j=1}^r b_j z_j^n+e_n,\quad |e_n|\le\epsilon,
+\quad r\le P,
+\]
+where $z_j=e^{2(d-d_0)h+i\omega_jh}$ and
+$b_j=c_je^{2(d-d_0)a_0+i\omega_ja_0}$.
+Assume certified bounds $\rho_{\min}\le|z_j|\le R$,
+$R\ge1$, separation $\delta>0$ with $\delta\le1+R$,
+and $|b_j|\ge m>0$.
+A signed frequency band $[-\Omega,\Omega]$ with
+$\Omega h<\pi$ is essential to unambiguous uniform
+sampling. If $\Omega h\le\pi/2$, a frequency gap
+$\Delta$ gives chord gap at least
+$2\rho_{\min}h\Delta/\pi$; otherwise use the minimum
+allowed chord distance.
+
+For the Vandermonde matrix $V_q=(z_j^n)_{0\le n<q}$,
+$q\ge r$, inverse Lagrange coefficient bounds on the
+leading square rows give
+$\sigma_{\min}(V_q)\ge v=(\delta/(1+R))^{P-1}/\sqrt P$.
+The exact Hankel matrices satisfy the transpose
+factorizations $H_0=V_P\operatorname{diag}(b)V_P^T$
+and $H_1=V_P\operatorname{diag}(bz)V_P^T$.
+The smallest nonzero singular value of $H_0$ is at
+least $g=mv^2$ by restricting the right factor to
+its kernel complement. Observed Hankel matrices
+differ by at most $P\epsilon$ in norm.
+If $g>2P\epsilon$, a singular-value threshold between
+$P\epsilon$ and $g-P\epsilon$ certifies the rank,
+including the pure-noise case $r=0$.
+
+For $r>0$ use leading $r$-square blocks and define
+$v_r=(\delta/(1+R))^{r-1}/\sqrt r$,
+$U_r=(r\sum_{n=0}^{r-1}R^{2n})^{1/2}$,
+$\kappa=U_r/v_r$ and $g_r=mv_r^2$.
+The exact pencil is $C=H_{1r}H_{0r}^{-1}
+=V_r\operatorname{diag}(z)V_r^{-1}$.
+If $r\epsilon<g_r$, the observed inverse is bounded
+by $(g_r-r\epsilon)^{-1}$ and
+$\widehat C-C=[(Y_{1r}-H_{1r})-C(Y_{0r}-H_{0r})]Y_{0r}^{-1}$.
+Diagonal similarity and the Neumann bound enclose
+the observed nodes within radius
+\[
+q=\frac{\kappa r\epsilon(1+R\kappa)}{g_r-r\epsilon}.
+\]
+If $2q<\delta$, homotopy from $C$ to $\widehat C$
+counts exactly one root in each enlarged disjoint
+disk; taking the enlargement to zero gives matching
+with $|\hat z_j-z_j|\le q$.
+For $q<\rho_{\min}$ the angular error is at most
+$\arcsin(q/\rho_{\min})$, by the tangent lines to
+the disk. If below the angular guard, frequency
+error is at most this quantity divided by $h$.
+The radius gives deviation error at most
+$q/[2h(\rho_{\min}-q)]$; intersect the resulting
+deviation intervals since the true radius is common.
+
+For coefficient recovery solve the leading Vandermonde
+system using the matched nodes. With
+$L_v=(r\sum_{n=1}^{r-1}n^2(R+q)^{2(n-1)})^{1/2}$,
+the matrix perturbation is bounded by $qL_v$ using
+the difference-of-powers factorization. If $qL_v<v_r$,
+\[
+\|\hat b-b\|_2\le
+\frac{\sqrt r\,\epsilon+qL_v\|b\|_2}{v_r-qL_v}.
+\]
+Numerical SVD, root and linear solve errors require
+validated bounds as well. The known-deviation modulus
+$|c_j|=|b_j|$ avoids dephasing.
+Uniform-grid aliases, arbitrarily tiny extra amplitudes,
+and nearly colliding opposite-amplitude modes obstruct
+uniform recovery in the unrestricted signal model.
+They are not counterexamples involving actual zeta
+zeros. None of the sufficient margins is claimed optimal.
+
+\section{Phase-free integer multiplicity enclosures}
+Put $B_j=|\beta_j|^2$ and $G=e^{4(d-d_0)a_0}$.
+The exact squared multiplicity identity is
+\[
+m_j^2=\frac{4(d^2+u_j^2)|b_j|^2}{GB_j^2},
+\qquad
+B_j=\prod_{h:\,d_h>d}
+\frac{(d-d_h)^2+(u_j-u_h)^2}
+{(d+d_h)^2+(u_j-u_h)^2}.
+\]
+No absolute phase is needed, but gain uncertainty
+remains exponentially sensitive to $a_0$.
+Faster multiplicities do not enter the attenuation;
+all faster signed locations must be enclosed.
+Outward interval addition, subtraction and squaring
+give positive denominator bounds for each ratio;
+a certified deviation gap supplies a positive
+numerator lower bound. Multiply the nonnegative
+factor intervals. Relative factor errors $\eta_h<1$
+give a logarithmic product error at most
+$\sum_h-\log(1-\eta_h)$, doubled for the reciprocal
+square in the multiplicity formula.
+
+If $[A_-,A_+]$, $[C_-,C_+]$, $[G_-,G_+]$ and
+$[B_-,B_+]$ enclose the squared geometry, squared
+amplitude, gain and attenuation, with $G_-,B_->0$,
+then
+\[
+\frac{4A_-C_-}{G_+B_+^2}\le m_j^2\le
+\frac{4A_+C_+}{G_-B_-^2}.
+\]
+Intersect this interval with positive integer squares:
+a singleton certifies the integer conditionally,
+multiple squares leave it unresolved, and an empty
+intersection contradicts the supplied hypotheses.
+Ratios of $4(d^2+u_j^2)|b_j|^2/B_j^2$ cancel common
+gain and yield squared multiplicity ratios, but cannot
+distinguish a primitive integer vector from a common
+multiple without additional gain or integer information.
+
+The pinned QIR03 note records an exact rational
+synthetic interval test with $d=1/4$, $u=1$, faster
+locations $(3/8,\pm2)$, true multiplicity two and
+gain one. Its exact attenuation is $37505/53489$.
+Coordinate intervals of radius $1/1000$, squared
+amplitude error one percent and gain in $[.99,1.01]$
+give a squared multiplicity enclosure approximately
+$[3.8185160,4.1900434]$, containing only square four.
+With amplitude error forty percent and gain in
+$[.5,2]$ the recorded enclosure is approximately
+$[1.1686973,11.4998023]$, allowing squares four and
+nine. These are historical synthetic arithmetic
+checks with assumed input intervals, not a rerun
+of the Hankel solver or certified arithmetic spectral
+observations. All actual observation and asymptotic
+constant enclosures remain prerequisites.
+
 \section{Scope}
-Campaign XIX is integrated. Finite-window recovery
-and log-metric boundary asymptotics from Campaigns
-XX--XXI remain to be incorporated. No independent
+Campaigns XIX--XX are integrated. Log-metric boundary
+asymptotics from Campaign XXI remain to be incorporated. No independent
 mathematical review, novelty, numerical verification
 or RH proof is claimed.
 \begin{thebibliography}{9}
