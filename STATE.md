@@ -1809,3 +1809,14 @@ so the selected finite family becomes orthogonal. This construction depends
 on the selected roots and says nothing about coherent zero-independent
 features or operator domains. Full lemma:
 `research/operators/HP03-62-finite-root-gram-cancellation.md`.
+
+HP-03.62.93 strengthens the rank-one obstruction to every fixed finite
+rank. For the even-measure Laplace candidate, cancellation requires added
+feature vectors with pairwise negative real inner products. Realification
+places a rank-`r` feature family in `R^(2r)`, where an affine-dependence
+argument bounds its size by `2r+1`; the rank-one cyclic argument improves
+that case to at most two. Since there are infinitely many positive
+critical-line zeros, no fixed finite-rank positive separable augmentation
+orthogonalizes the full family. Infinite-rank coherent constructions and
+operator correspondence remain open. Full proof:
+`research/operators/HP03-62-finite-rank-augmentation-bound.md`.

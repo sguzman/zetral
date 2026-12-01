@@ -2711,3 +2711,14 @@ from finite positivity alone. Full proof:
 `research/operators/HP03-62-finite-root-gram-cancellation.md`.
 Next require a single zero-independent feature construction on the full
 root family; finite interpolatory completions are not acceptable evidence.
+
+## HP-03.62.93 — Finite-rank augmentation bound
+
+For the even-measure Laplace candidate, any rank-`r` positive separable
+augmentation yields pairwise strictly negative real feature inner products
+if it cancels the positive base cross terms. Realification and the
+strictly-obtuse-set bound imply at most `2r+1` roots; rank one is further
+limited to two by the cyclic-product obstruction. Thus no fixed finite-rank
+addition handles the infinite positive-root family. Infinite-rank,
+zero-independent kernels and operator properties remain open. Full note:
+`research/operators/HP03-62-finite-rank-augmentation-bound.md`.

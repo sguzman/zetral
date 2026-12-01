@@ -2236,3 +2236,11 @@ positive augmentation of rank at most one less than the number of vectors.
 The completion depends on the chosen vectors, so it is not a
 zero-independent feature map and gives no operator correspondence. Full
 lemma: `research/operators/HP03-62-finite-root-gram-cancellation.md`.
+## 2026-12-01 — HP-03.62.93 finite-rank Laplace augmentation bound
+
+Proved a necessary bound `n <= 2r+1` for a rank-`r` positive augmentation
+to orthogonalize `n` positive roots in the even-measure Laplace candidate;
+rank one is limited to two roots by the earlier cyclic argument. No fixed
+finite rank handles the infinite family. Infinite-rank constructions and
+operator correspondence remain open. Full proof:
+`research/operators/HP03-62-finite-rank-augmentation-bound.md`.
