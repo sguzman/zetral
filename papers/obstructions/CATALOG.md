@@ -100,3 +100,7 @@ Retain [boundary spectral profiles and conditional inverse recovery](17-boundary
 ## P18 disposition
 
 Retain three companion candidates: [P18-A prime-shift rigidity](18-prime-shift-rigidity/paper.tex), [P18-B phase characterization](18b-phase-characterization/paper.tex), and [P18-C spectral decoupling](18c-spectral-decoupling/paper.tex). [Joint audit](18-prime-shift-rigidity/AUDIT.md) covers 25 principal entries across Campaigns XXV–XXXII. The lattice countermodel is distinct from P03's fixed synthetic construction and is not a separate paper. Shared M33.1–3 density-envelope entries remain for explicit coverage reconciliation; not counted among integrated principal entries. Attainable arithmetic phase limits and residual ordinary growth remain unresolved. Current PDFs and independent proof verification unconfirmed. Editorial checkpoint: 19/22 clusters dispositioned; remaining P20, P21, P22; P16 separately gated.
+
+## P20 disposition
+
+Retain [P20 certified compressed arithmetic moments and boundary singularity corrections](20-certified-arithmetic-moments/paper.tex) as one methods paper. [Editorial audit](20-certified-arithmetic-moments/AUDIT.md) covers all nine principal entries M41.1–M43.3. Historical fixed-trial interval results are not full spectral positivity certificates; replay of the five numerical programs and independent rounding validation remain pending. M40.3 shared heat-matrix-specific estimates require coverage reconciliation. Editorial checkpoint: 20/22 clusters dispositioned; P21 and P22 remain; P16 separately gated.
