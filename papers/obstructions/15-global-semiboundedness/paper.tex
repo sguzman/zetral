@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Global semiboundedness and negative spectral growth of localized Weil forms}
 \author{Zetral Research Project}
-\date{Candidate draft 0.2}
+\date{Candidate draft 0.3}
 \begin{document}
 \maketitle
 We use the closed localized Weil operator $A_a$ on $(-a,a)$
@@ -334,10 +334,168 @@ and a tail constant; no such data have been evaluated
 here. Conditioning is conservative, and the allowable
 location error need not increase with window width.
 
+\section{Indexed rates and parity}
+For each distinct nonreal conjugate pair count its
+positive deviation $d$ once, regardless of multiplicity.
+Define $b_k$ as the supremum over selections of $k$
+pairs of the smallest deviation in the selection,
+with empty supremum zero. This does not require a
+decreasing enumeration or attainment of the supremum.
+The preceding cardinal construction gives
+$\liminf a^{-1}\log(1+N_k(a))\ge2b_k$, where
+$N_k(a)=\max(0,-\lambda_k(A_a))$.
+If $b_k=0$, there are fewer than $k$ pairs and
+$N_k=0$ by the inertia bound.
+
+For $b_k<b\le1/2$, at most $k-1$ pairs have $d>b$.
+Impose one linear constraint per such pair:
+$F_f(z)-F_f(\bar z)=0$. This cancels its negative
+sample direction, rather than unnecessarily imposing
+two evaluation constraints. On the constrained tests,
+the logarithmic disk and multiplier estimates above
+apply with $B$ replaced by $b$, giving
+$-q(f)\le C_b(a+1)^6e^{2ba}L(f)$.
+Every $k$-dimensional test subspace intersects these
+constraints nontrivially.
+Define the log-normalized variational depth
+\[
+M_k(a)=\max\left(0,\sup_{\dim X=k}
+\inf_{0\ne f\in X}\frac{-q(f,f)}{L(f)}\right),
+\]
+where $X$ ranges over test subspaces in the window.
+The preceding constraint argument gives its upper
+exponent at most $2b_k$ (use the global bound at
+$b_k=1/2$). For the lower estimate, on the real axis
+$|F_{g_w}|\le1$, so
+$L(b_{w,n})^{1/2}\le L(k_w)^{1/2}L_w^{-n}$.
+The same synthesis estimate as for $L^2$ holds with
+a finite constant $A_{\log}$ replacing $A$.
+The negative Gram margin then gives
+$M_k(a)\ge(1-\epsilon)L^{2n}/A_{\log}^2$.
+Taking the window limit first, then $h\to\infty$,
+then the supremum over selections, yields
+\[
+\lim_{a\to\infty}a^{-1}\log(1+M_k(a))=2b_k.
+\]
+No eigenvector existence for this variational problem
+is needed.
+
+If the local weighted counts of all nonreal pairs
+are uniformly bounded, the unweighted disk estimate
+on the constrained subspace gives instead
+$-q(f)\le C_b(a+1)^3e^{2ba}\|f\|_2^2$.
+Were $\lambda_k$ below the negative of this bound,
+simultaneous core approximation of the first $k$
+eigenvectors would preserve the strict bound on their
+span, contradicting the existence of a constrained
+vector. Thus under this extra hypothesis the ordinary
+indexed exponent is also $2b_k$. Without it the upper
+exponent remains $1$, except at the settled endpoints.
+
+For parity, reflection acts on samples by $z\mapsto-z$
+and commutes with $J$. Each four-element orbit gives
+one negative direction in each sector; purely imaginary
+pairs would give only an odd direction. For zeta the
+latter cannot occur: for real $0<\sigma<1$ the alternating
+eta series is positive by pairing terms, whereas
+$1-2^{1-\sigma}<0$, hence $\zeta(\sigma)<0$.
+The two parity deviation multisets therefore coincide.
+In particular their order statistics satisfy
+$b_{2k-1}=b_{2k}=b_{{\rm even},k}=b_{{\rm odd},k}$.
+The upper constraint argument in each sector uses
+the rank of the fast negative directions in that sector.
+For the lower bound take complete symmetric finite
+orbits and cardinal interpolants at every target node.
+Synthesis for a sample vector $y$ uses
+$\sum_w y_w b_{w,n}$; weighted Cauchy--Schwarz gives
+tail and positive-norm bounds with constants formed
+from sums of squared individual bounds divided by $m_w$.
+Parity projection preserves exact band samples of a
+vector of that parity and contracts both positive norms
+and the tail. The same Gram argument gives the exact
+parity log-normalized rates and ordinary lower rates,
+and matching ordinary rates under the density hypothesis.
+This does not assert equality of the finite-window
+even and odd eigenvalues.
+
+\section{Full-line logarithmic graph control}
+Write $H_\alpha$ for the full-line multiplier by
+$\alpha$, and $B_a$ for the bounded arithmetic remainder
+of $A_a$. The explicit form gives $\|B_a\|\le Ce^a$.
+For $f\in\operatorname{Dom}A_a$ extended by zero,
+$H_\alpha f=A_af-B_af$ distributionally in the window.
+On the exterior its kernel is $-k(|x-y|)$, where
+$k(s)=e^{-s/2}/(1-e^{-2s})$, by the digamma integral
+$\alpha(t)-\alpha(0)=2\int_0^\infty k(s)(1-\cos(ts))\,ds$.
+Here $k(s)\le C/s$. On the right exterior put
+$u=x-a$, $v=a-y$; the kernel is dominated by $C/(u+v)$.
+Weighted Schur with weight $u^{-1/2}$ bounds its
+$L^2$ norm uniformly in $a$, since
+$\int_0^\infty v^{-1/2}/(u+v)\,dv=\pi u^{-1/2}$.
+The left exterior is identical by reflection.
+Approximation in $L^2$ justifies the exterior formula
+since $H_\alpha:L^2\to H^{-\sigma}$ is bounded for
+every $\sigma>0$. The interior and exterior expressions
+define an $L^2$ function. Their difference from the
+multiplier distribution is supported at the endpoints
+and belongs to $H^{-\sigma}$ for $0<\sigma<1/2$.
+No nonzero point-supported distribution belongs to
+this space, by the Fourier characterization of delta
+derivatives and localization. Hence the difference
+vanishes and
+\[
+\|H_\alpha f\|_2\le\|A_af\|_2+(\|B_a\|+C_0)\|f\|_2.
+\]
+The entire negative spectral space is in the operator
+domain by compact resolvent and finite negative index.
+For its unit vectors, $\|A_af\|_2\le Ce^a$ and
+$w(t)\le C(1+|\alpha(t)|)$ imply
+\[
+\int w(t)^2\,dP_f(t)\le C_1e^{2a},\qquad
+dP_f(t)=|F_f(t)|^2dt/(2\pi).
+\]
+
+\section{Necessary frequency escape}
+Suppose $0<b_k<1/2$ and the ordinary upper exponent
+exceeds $2b_k$. Choose $b_k<b<1/2$ and $s>2b$
+strictly below that upper exponent.
+Along a sequence $a_j\to\infty$ we have
+$N_k(a_j)\ge e^{sa_j}$. In the first $k$ negative
+eigenvectors' span choose a unit vector $f_j$ satisfying
+the fast-pair constraints. Their finite evaluation
+map is continuous in $L^2$ for each window. The
+constrained log estimate extends by ordinary core
+approximation: on all tests one adds the finite
+fast-pair negative sum
+$\sum_{\rm fast}(m_z/2)|F_f(z)-F_f(\bar z)|^2$
+to its right side, and then passes to the form limit.
+Thus for these constrained vectors
+\[
+L(f_j)\ge H_j:=
+\frac{e^{(s-2b)a_j}}{C_b(a_j+1)^6}.
+\]
+Put $R_j=\exp(H_j/4)$. Eventually $w(t)\le H_j/2$
+on $|t|\le R_j$. At least $H_j/2$ of the first
+log moment therefore lies in the complementary tail.
+Cauchy--Schwarz and the second-moment bound yield
+\[
+P_{f_j}(|t|>R_j)\ge\frac{H_j^2}{4C_1e^{2a_j}}.
+\]
+The cutoff is doubly exponential, but the required
+tail mass may itself be exponentially small.
+For $k>1$ this concerns a linear combination of
+eigenvectors, not necessarily an individual one.
+Subexponential log energy of unit vectors in the
+first $k$ negative eigenspaces would suffice for
+the exact ordinary exponent; it is enough to find
+such a vector in each fast-constraint intersection.
+The graph estimate does not establish this condition.
+Frequency escape is necessary for anomalous growth,
+not excluded by the argument.
+
 \section{Scope}
-Campaign XIV and the constructive interpolation and
-location-error results of Campaign XV are integrated.
-Indexed upper growth, parity and frequency escape remain
+Campaigns XIV and XV are integrated. Campaign XVI's
+frequency localization and concentration results remain
 to be incorporated.
 No unconditional matching ordinary upper exponent,
 RH proof, independent verification or novelty claim.
