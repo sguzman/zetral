@@ -4,9 +4,9 @@
 \usepackage[hidelinks]{hyperref}
 \newtheorem{theorem}{Theorem}
 \newtheorem{corollary}[theorem]{Corollary}
-\title{A Positive-Mixture Obstruction for Symmetric Shifts of the Riemann Xi Function}
+\title{Shift and Heat Deformations of the Riemann Xi Function: Restricted Inequivalence Results}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -131,8 +131,157 @@ A finite convex combination corresponds to a finite-support
 probability measure, so the theorem applies.
 \end{proof}
 
+\section{Local zero motion}
+Suppose $r$ is a simple zero of $F$, not necessarily
+real. The analytic implicit function theorem gives
+unique nearby roots for the two analytic families.
+With heat time $2\omega^2$, each root has expansion
+$r+c_2\omega^2+c_4\omega^4+O(\omega^6)$.
+Substituting the preceding Taylor expansions gives
+$c_2=F''(r)/(2F'(r))$ in both cases. At fourth
+order the shared nonlinear terms cancel on subtraction,
+so
+\[
+c_{4,\rm shift}-c_{4,\rm heat}
+=\frac{F^{(4)}(r)}{12F'(r)}.
+\]
+The simple heat root velocity is
+$dr/dt=F_t''(r)/(4F_t'(r))$.
+The fourth-order comparison distinguishes the paths
+only when the displayed coefficient is nonzero.
+No such nonvanishing is asserted for a specific xi zero.
+For the toy polynomial $F(z)=z+cz^4$, $c\ne0$,
+the shift and heat roots near zero are
+$-c\omega^4+O(\omega^{10})$ and
+$-3c\omega^4+O(\omega^{10})$, respectively.
+
+If $F(r+\delta)=a\delta^4+O(\delta^5)$ with $a\ne0$,
+the symmetric shift and the heat deformation at
+$t=2\omega^2$, divided by $a\omega^4$ at
+$z=r+\omega x$, have respective compact-uniform
+limits
+\[
+x^4-6x^2+1,\qquad x^4-6x^2+3.
+\]
+For the heat expansion the remainder follows from
+the locally uniform time Taylor expansion through
+degree two, with remainder $O(\omega^6)$.
+The scaled roots are respectively
+$\pm(\sqrt2+1),\ \pm(\sqrt2-1)$ and
+$\pm\sqrt{3+\sqrt6},\ \pm\sqrt{3-\sqrt6}$.
+All four roots in each list are simple; Rouché's
+theorem on their small disjoint circles gives four
+local roots with the indicated scaled limits.
+A fixed disk about $r$ counts exactly four roots
+eventually. Real limiting scaled roots do not
+by themselves prove that the actual roots are real
+when the original zero is nonreal.
+For a hypothetical zero of order $m$, the leading
+polynomials are
+\[
+\sum_{k=0}^{\lfloor m/2\rfloor}
+(-1)^k\binom m{2k}x^{m-2k},
+\qquad
+\sum_{k=0}^{\lfloor m/2\rfloor}
+\frac{(-1/2)^k m!}{k!(m-2k)!}x^{m-2k}.
+\]
+The heat time Taylor expansion through
+$\lfloor m/2\rfloor$ has remainder
+$O(\omega^{2\lfloor m/2\rfloor+2})$ on fixed compacts,
+which suffices after division by $\omega^m$.
+The first distinct coefficient occurs for $m\ge4$.
+These are local conditional statements, not an
+assertion that xi has an order-four zero.
+
+\section{Fixed-normalization Weyl quotient}
+Use the shifted companion
+$B_\omega(z)=i(F(z+i\omega)-F(z-i\omega))/2$,
+and define $m_{\rm shift}=B_\omega/(\omega A_\omega)$
+and $m_{\rm heat}=-F_t'/F_t$.
+Under RH these are the corresponding normalized
+Herglotz quotients for positive parameters: the shift
+uses the imported canonical-system framework;
+the heat family uses real-rootedness for $t\ge0$
+under RH (see \cite{RodgersTao}) and the even entire product of order at most
+one. For the following meromorphic expansions the
+Herglotz property is not needed.
+Off the zeros of $F$, quotient expansion gives
+\begin{align*}
+m_{\rm shift}
+&=-F'/F+\omega^2
+\left[\frac{F'''}{6F}-\frac{F'F''}{2F^2}\right]
++O(\omega^4),\\
+m_{\rm heat}
+&=-F'/F+\frac t4
+\left[\frac{F'''}F-\frac{F'F''}{F^2}\right]+O(t^2).
+\end{align*}
+The remainder is locally uniform away from zeros.
+For $t=a\omega^2+o(\omega^2)$, agreement through
+second order requires
+\[
+(1/6-a/4)F'''/F+(-1/2+a/4)F'F''/F^2=0.
+\]
+Under RH the paired Hadamard product and the
+classical existence of simple critical-line zeros \cite{Conrey}
+give a simple real zero $r$.
+Factor $F(z)=(z-r)G(z)$ with $G(r)\ne0$.
+The logarithmic second derivative at $r$ is
+$-\sum_{\rho\ne r}m_\rho/(r-\rho)^2<0$,
+where the sum is over the other distinct real
+zero coordinates and converges absolutely.
+If $F''(r)=0$, then $G'(r)=0$ and
+$F'''(r)=3G''(r)\ne0$.
+If $F''(r)\ne0$, the double-pole coefficient
+forces $a=2$, leaving the impossible identity
+$F'''=0$ for the nonpolynomial $F$.
+If $F''(r)=0$, the combined simple-pole coefficient
+is $-F'''(r)/(3F'(r))$ for every $a$, again
+impossible. Thus the fixed-normalization quotients
+cannot agree through this order by such a scalar
+time change. This proof is conditional on RH and
+the cited simple-zero input.
+
+\section{Smooth constant projective changes}
+Put $q=-F'/F$. The coefficient difference at time
+$t=a\omega^2+o(\omega^2)$ is
+\[
+D_a=(a/4-1/6)q''+q^3/3-(a/2)qq'.
+\]
+Indeed $F'''/F=-q''+3qq'-q^3$ and
+$F'F''/F^2=qq'-q^3$.
+A real constant Möbius map whose projective matrix
+is differentiable in $\epsilon=\omega^2$ at the
+identity has expansion
+\[
+M_\omega(w)=w+\epsilon[\beta+(\alpha-\delta)w
+-\gamma w^2]+o(\epsilon).
+\]
+Thus matching the quotients would require $D_a$
+to be a fixed polynomial of degree at most two
+in $q$. On the positive imaginary ray,
+Stirling's expansion and the absolutely convergent
+zeta logarithmic derivative on the positive real
+ray give
+\[
+q(iy)=\tfrac i2\log(y/(2\pi))+O(1/y),\qquad
+q'(iy)=O(1/y),\quad q''(iy)=O(1/y^2).
+\]
+Therefore $D_a(iy)=-(i/24)\log^3 y+O(\log^2 y)$,
+whereas any quadratic polynomial in $q(iy)$ is
+$O(\log^2 y)$. This contradiction also proves the
+restricted scalar-time obstruction without the
+simple-zero input. To infer a meromorphic identity
+from agreement on compact subsets of the upper
+half-plane, use analytic uniqueness; the large-$y$
+test is applied to that identity, not to a uniform
+parameter expansion on an unbounded set.
+The argument excludes only smooth near-identity,
+$z$-independent projective changes at this time
+scale. It does not exclude singular parameter
+changes, $z$-dependent maps or general intertwiners.
+
 \section{Scope and verification boundary}
-The argument does not require RH. It neither asserts that the
+The multiplier obstruction does not require RH. The Weyl interpretation and real-zero pole argument are conditional on RH. It neither asserts that the
 zero sets differ at every parameter, nor excludes signed mixtures,
 general operator intertwiners or other representations.
 A positive mixture, even if it existed, would not by itself prove
@@ -144,8 +293,12 @@ in the alternative moment proof only. Neither the stronger
 Cauchy--Schwarz argument nor the measure and Fourier steps are
 formalized.
 
-This working draft reconstructs Zetral Campaign 88 (B5-01 and B5-02)
-and strengthens the positive-mixture argument using Cauchy--Schwarz.
+This working draft reconstructs Campaign 88 (B5-01--04, B5-09--10),
+including the strengthened positive-mixture argument.
+The common endpoint and canonical-system limits are assigned to P07.
+The local heat Taylor estimates, simple-zero input, and Weyl
+normalizations require independent review. The new sections have
+not been formally verified.
 It is AI-assisted research under human direction. Independent
 mathematical review, literature comparison, and authorship decisions
 remain outstanding.
@@ -159,5 +312,11 @@ flow evolution of the Riemann xi function, and a new upper bound for the
 de Bruijn--Newman constant}, Research in the Mathematical Sciences
 \textbf{6}, 31 (2019).
 \href{https://arxiv.org/abs/1904.12438}{arXiv:1904.12438}.
+\bibitem{Conrey} J. B. Conrey, More than two fifths of the zeros
+of the Riemann zeta function are on the critical line,
+J. Reine Angew. Math. 399 (1989), 1--26.
+\bibitem{RodgersTao} B. Rodgers and T. Tao,
+The de Bruijn--Newman constant is non-negative,
+arXiv:1801.05914.
 \end{thebibliography}
 \end{document}
