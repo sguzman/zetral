@@ -2260,7 +2260,19 @@ translate estimate in .34, so the identity theorem gives annihilation of
 every real theta translate. This upgrades the fixed-step local nullspace
 description to the translation-stable LF dual. It does not prove
 Xi-divisor support for non-tempered functionals or solve the predual
-division problem. Next: independently audit the full-strip LF holomorphy
-claim, then seek an explicit non-divisor annihilator or a weighted division
-theorem. Full manual proof:
+division problem. Next: seek an explicit non-divisor annihilator or a
+weighted division theorem. Full manual proof:
 `research/operators/HP03-62-inductive-dual-moment-dichotomy.md`.
+
+## HP-03.62.59 — Full-strip LF holomorphy audit
+
+The local-in-one-stage translate claim used by .58 was audited from the
+theta series and inversion. On a compact subset of the open strip, the two
+tail coefficients are uniformly positive; choosing `a_n<b<c_K` absorbs
+all derivative prefactors in the weighted Frechet seminorms. Pointwise
+holomorphy plus locally uniform seminorm bounds gives Frechet-valued
+holomorphy. Thus composition with a continuous LF-dual functional is
+holomorphic on the full connected strip. There is no common stage asserted
+for the entire unbounded strip, and no divisor synthesis conclusion. Full
+estimate audit:
+`research/operators/HP03-62-LF-strip-holomorphy-audit.md`.

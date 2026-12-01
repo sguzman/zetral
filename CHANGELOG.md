@@ -1945,3 +1945,11 @@ In the flat branch, the theta convolution is holomorphic and identically
 zero throughout the strip, yielding annihilation of all real translates.
 Xi-divisor support and strong spectral synthesis remain open. Full proof:
 `research/operators/HP03-62-inductive-dual-moment-dichotomy.md`.
+
+## 2026-12-01 — HP-03.62.59 LF strip-holomorphy audit
+
+Audited compact-local theta series and inversion estimates, verifying
+holomorphy into one weighted Frechet step on each compact subset of the
+strip. The step may depend on the compact set; no uniform stage over the
+unbounded strip is claimed. Full audit:
+`research/operators/HP03-62-LF-strip-holomorphy-audit.md`.

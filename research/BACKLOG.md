@@ -85,11 +85,12 @@ cases with the root recurrence in a specified topology.
 HP-03.62.57 covers each fixed weighted step; HP-03.62.58 extends the
 moment dichotomy to the full LF dual and proves that a flat functional
 annihilates all real theta translates. It still does not establish Xi-divisor
-support. Immediate priority: independently audit the asserted full-strip
-holomorphic dependence on the LF limit, then attack the predual closure
-criterion by seeking either a non-divisor continuous functional in the
-translate annihilator or a weighted division theorem that rules one out.
-Keep the fixed-step and LF conclusions distinct. The quotient classes already
+support. HP-03.62.59 audits the full-strip holomorphy locally in one Frechet
+stage per compact parameter set; it does not assert one stage controls the
+unbounded strip. Immediate priority: attack the predual closure criterion by
+seeking either a non-divisor continuous functional in the translate
+annihilator or a weighted division theorem that rules one out. Keep the
+fixed-step and LF conclusions distinct. The quotient classes already
 proved in .39–.46 are sufficient cases only; no general synthesis theorem is
 in hand.
 
