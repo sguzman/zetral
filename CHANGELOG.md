@@ -1998,3 +1998,12 @@ It is the Schwartz limit of inward complex-shift averages already in the
 translate closure, without established convergence in the defining weighted
 seminorms.
 Full record: `research/operators/HP03-62-boundary-carrier-test.md`.
+
+## 2026-12-01 — HP-03.62.65 Gevrey boundary obstruction
+
+For one asymmetric Gevrey carrier, derived a boundary theta-average tail
+`exp(3x-sqrt(2*pi)exp(x))`; its zeroth weighted seminorm diverges for every
+`T_a`. This rejects that candidate from the test space, not synthesis. The
+limit remains only Schwartz convergence, and the manual saddle/boundary
+interchange needs independent review. Full note:
+`research/operators/HP03-62-gevrey-boundary-average-obstruction.md`.

@@ -116,6 +116,16 @@ synthesis theorem and Semenov's weighted-`L2` hereditary-completeness result
 do not directly cover this topology. Details and source audit:
 `research/operators/HP03-62-boundary-carrier-test.md`.
 
+HP-03.62.65 resolves that test for one explicit asymmetric Gevrey bump.
+Steepest descent gives a one-sided boundary tail of size
+`exp(3x-sqrt(2*pi)exp(x))`; its `T_a` zeroth seminorm diverges for every
+`a>0`. Thus this candidate is outside `T_theta`, despite being an `S`-limit
+of synthesized inward shifts. Next seek either a proof for all nonzero
+compact smooth real carriers or an actual saturated quotient in one step.
+Attempt both Paley-Wiener lower-bound arguments and falsification with
+unequally flat endpoint profiles. Full manual derivation:
+`research/operators/HP03-62-gevrey-boundary-average-obstruction.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

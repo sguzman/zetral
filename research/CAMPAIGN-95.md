@@ -2351,3 +2351,19 @@ Next obtain a two-tail representation/asymptotic for the inverse transform
 and decide step membership. Do not call it a counterexample without proving
 membership and nonsynthesis. Full note:
 `research/operators/HP03-62-boundary-carrier-test.md`.
+
+## HP-03.62.65 — Explicit Gevrey boundary obstruction
+
+For `f(v)=exp(-1/(v-v_-)-1/(v_+-v)^2)` on `(v_-,v_+)`, define the associated
+compact smooth real density in `u` by `rho(u)=2 exp(5u/2)f(exp(-2u))`.
+Changing variables in Hedenmalm's theta series gives an absolutely convergent
+boundary formula for the averaged translate. The left-end saddle of its
+Fourier integral is unique and nonzero; the right endpoint is flatter, the
+`n=1` theta mode dominates, and the `3i/A` correction is lower by `A^-1`.
+Thus `|phi_+(x)|~C exp(3x-sqrt(2*pi)exp(x))`, which makes its zeroth `T_a`
+seminorm infinite for every `a>0`. The selected boundary model is outside
+`T_theta`; no synthesis counterexample results. The asymptotic and the
+boundary interchange are manual and need independent audit. Next test all
+compact smooth real carriers or construct a different saturated quotient
+that passes the exact weighted seminorms. Full derivation:
+`research/operators/HP03-62-gevrey-boundary-average-obstruction.md`.

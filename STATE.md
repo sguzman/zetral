@@ -200,8 +200,15 @@ not yet controlled, so it is only a falsification target, not a `T_theta`
 example. Literature
 scope checks found no direct transfer from real compact-support exponential-
 type synthesis or unrelated weighted-`L2` hereditary-completeness results.
-Next derive the exact inverse-transform tails and test step membership. Full
-record: `research/operators/HP03-62-boundary-carrier-test.md`.
+HP-03.62.65 then chose an asymmetric Gevrey density and derived a boundary
+tail `|phi_+(x)|~C exp(3x-sqrt(2*pi)exp(x))`. Its zeroth `T_a` seminorm
+diverges for every `a>0`, so this candidate is outside `T_theta` and is not
+a synthesis counterexample. The endpoint asymptotic is manually derived;
+independent review remains open. Next test whether this exclusion holds for
+all compact smooth real carriers or find a different saturated transform
+that actually belongs to `T_theta`. Full records:
+`research/operators/HP03-62-boundary-carrier-test.md` and
+`research/operators/HP03-62-gevrey-boundary-average-obstruction.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
