@@ -2836,3 +2836,14 @@ counterexample. Full manual derivation:
 `research/operators/HP03-62-higher-phase-saddle-audit.md`. Uniform mode
 constants and independent contour review remain open. Next classify the
 saddles for q>=3 and test signed multi-carrier cancellation.
+
+HP-03.62.103 tests `rho(s)=exp(-1/s+i/s^3)chi(s)`. In `t=1/s`, the
+analytic tail rotates to `arg(t)=pi/8`, where the leading phase
+`i*t^3-2*pi*R/t` has a unique nondegenerate saddle on the path. The exact
+theta correction is lower order and the ray modulus yields a uniform mode
+rate `C_eta*n^(3/2)R^(3/4)` with a strict higher-mode gap. The full inverse
+has log tail `-C_3R^(3/4)+O(R^(1/2))` and misses every `T_a`; no
+synthesis-counterexample or operator claim follows. Full manual calculation:
+`research/operators/HP03-62-cubic-reciprocal-phase.md`. Uniform mode constants
+and independent human review remain outstanding. Next derive the accessible
+angle for q>=4 and test signed two-carrier cancellation.

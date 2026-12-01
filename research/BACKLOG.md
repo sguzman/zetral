@@ -243,6 +243,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Status:** Explicit q=2 carrier excluded from every `T_a` at manual asymptotic level. Uniform summation constants and independent contour review remain open. It is not a synthesis counterexample.
   - **Next investigation:** Generalize the ray method to `exp(-1/s^p+i*c/s^q)`, beginning with the saddle-sector/Stokes classification for integer q>=3; retain a distinct campaign for signed multi-carrier cancellation.
 
+- **HP-03.62.103 — Cubic reciprocal phase and accessible ray:**
+  - **Question / hypothesis:** Does `rho(s)=exp(-1/s+i/s^3)chi(s)` produce a zero-jet inverse with sublinear `R` decay, and which complex saddle is selected by the original positive-real carrier contour?
+  - **Evidence / prior art:** HP-03.62.101–.102 establish q=1,2 endpoint saddles after exact theta damping is included. Under `t=1/s`, the leading q=3 exponent is `i*t^3-2*pi*R/t`; the candidate accessible ray has argument `pi/8`.
+  - **Expected information gain:** Determine whether this phase family continues to miss the theta test space and derive the general `q` scaling/saddle-sector rule.
+  - **Design / falsification:** Rotate the analytic tail to `arg(t)=pi/8`, scale `t=(2*pi*R/3)^(1/4) exp(i*pi/8)*v`, prove the positive ray crosses a unique nondegenerate saddle, and control the exact theta correction. Bound modes uniformly in `n` and compare them with the first-mode rate.
+  - **Dependencies:** HP-03.62.97–.103; Hedenmalm theta expansion Eq. (1.2.3); DLMF §2.4(iv); exact theta-mode damping and sector contour estimates.
+  - **Acceptance:** A nonzero first-mode asymptotic with exponent `-C_3 R^(3/4)+o(R^(3/4))`, a strict summable higher-mode gap, and Schwartz Fourier-line data; explicitly no synthesis-counterexample claim unless test-space membership is also proved.
+  - **Verification:** Recompute the saddle in both `t` and `s`, verify the rotation arcs and Stokes sector, prove a uniform ray bound for all `n>=2`, check the exact weighted `T_a` tail, and obtain independent human review before publication claims.
+  - **Progress (2026-12-01):** Derived a rotated-ray saddle at `arg(t)=pi/8`, leading action `4*exp(i*7*pi/8)*(2*pi*R/3)^(3/4)`, and a mode rate `C_eta*n^(3/2)R^(3/4)` with a strict `n>=2` gap for eta small. The inverse has log tail `-C_3 R^(3/4)+O(R^(1/2))`, so it misses every `T_a`. Full manual note: `research/operators/HP03-62-cubic-reciprocal-phase.md`. Uniform mode constants remain for audit.
+  - **Status:** Manual asymptotic result for the explicit q=3 profile; no RH/operator consequence and no synthesis counterexample.
+  - **Next investigation:** Derive the general integer-q accessible angle and test whether Stokes-sector changes cause multiple competing saddles for q>=4; separately attempt exact cancellation by two carriers.
+
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem
 defines them using a neutral self-pairing, while its Riesz-projection proof

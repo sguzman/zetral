@@ -1915,3 +1915,14 @@ synthesis counterexample. Full manual derivation:
 `research/operators/HP03-62-higher-phase-saddle-audit.md`. Uniform mode
 constants and independent contour review remain open. Next classify q>=3
 saddles and investigate signed multi-carrier cancellation.
+
+HP-03.62.103 treats `exp(-1/s+i/s^3)chi(s)`. In `t=1/s`, rotating to
+`arg(t)=pi/8` puts the unique leading saddle on the contour. The first mode
+has log tail `-C_3R^(3/4)+O(R^(1/2))`, with
+`C_3=4*cos(pi/8)*(2*pi/3)^(3/4)>0`; exact damping suppresses the cutoff
+transition and a ray estimate gives a strict summable higher-mode gap.
+Therefore this explicit inverse misses every `T_a` and is not a synthesis
+counterexample. Manual derivation:
+`research/operators/HP03-62-cubic-reciprocal-phase.md`. Uniform mode constants
+and independent review remain open. Next classify q>=4 sectors and test
+signed-carrier cancellation.

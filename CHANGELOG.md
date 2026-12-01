@@ -2320,3 +2320,12 @@ with subleading `R^(1/3)` action. A ray modulus bound separates all higher
 modes. The q=2 inverse is outside every `T_a`, not a synthesis
 counterexample. Full audit:
 `research/operators/HP03-62-higher-phase-saddle-audit.md`.
+
+## 2026-12-01 — HP-03.62.103 cubic reciprocal phase
+
+For `exp(-1/s+i/s^3)`, rotated the endpoint tail to `arg(t)=pi/8` after
+`t=1/s`. The accessible saddle is nondegenerate, with leading decay
+`-C_3R^(3/4)` and a lower-order `O(R^(1/2))` correction; exact ray bounds
+separate all higher theta modes. The inverse misses every `T_a`, but this is
+not a synthesis counterexample. Full manual derivation:
+`research/operators/HP03-62-cubic-reciprocal-phase.md`.
