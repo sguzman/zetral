@@ -205,3 +205,15 @@ Recounted all seven intake tables directly: 235 rows, 235 distinct IDs, 95 disti
 Known outstanding coverage: M33.1–3 (deviation-density envelope), M40.3 (heat-matrix estimates), P12 standalone audit, P16 integrity gate. Other entries must still be checked against actual manuscript sections or justified exclusions; routing is not evidence of integration.
 
 Repository directory inspection confirmed 24 canonical paper.tex/paper.pdf pairs, three audit-only clusters P09/P16/P22, and the archived P08 duplicate without a PDF. P12 has no standalone audit; P13-B and P18-B/C share their companion audits. Six canonical manuscript directories contain Proof.lean (P02, P03, P04, P05, P10, P19). PDF freshness, visual rendering, strict Lean results and independent review remain unverified at this checkpoint.
+
+## Reconciliation follow-up — 2026-12-01
+
+The previously identified missing entries now have canonical manuscript locations:
+
+| Entry | Canonical location | Source commit |
+|---|---|---|
+| M33.1–3 | [P15 fractional density and carrier-local necessity](15-global-semiboundedness/paper.tex) | f9bb10473b49f068f0811fe65ddd9301c773e9a0 |
+| M40.3 | [P20 finite-time heat matrix and Laguerre approximation](20-certified-arithmetic-moments/paper.tex) | a3ee223e5ad745e08ca24e37bed659720bcc3cd9 |
+| M07.1–M09.2 | [P12 revised manuscript](12-phase-resonance/paper.tex), [audit](12-phase-resonance/AUDIT.md) | 06ca238ba50efb1d1d3a674dcf0832b1ede944c3 / 1896cbbfd7e74349e1ef80e5569051fb101989e2 |
+
+M33.1–3 are shared with P03/P18 but counted once in P15. M40.3 is shared with P19 but counted once in P20. M09.3 remains routed to P13. These repairs resolve the specifically identified omissions, not an exhaustive entry-by-entry proof audit. P16 remains gated. PDF presence does not establish matching source revision, and current formal checks and independent review remain pending.
