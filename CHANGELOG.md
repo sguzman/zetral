@@ -56,6 +56,14 @@ eigenvalues in a fixed bounded region. This remains conditional and
 zero-dependent. Full audit:
 `research/operators/HP03-62-compact-spectral-limit-audit.md`.
 
+## 2026-12-01 — HP-03.62.83 spectral-exhaustion audit
+
+The negative-index identity exhausts all nonreal local spectrum against the
+finite off-line zero set. Real-root simplicity also needs the prior
+one-dimensional deficiency-space result, beyond the cited Jordan-chain
+lemma. Full conditional audit:
+`research/operators/HP03-62-theorem-1-6-ii-spectrum-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as

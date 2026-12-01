@@ -256,6 +256,14 @@ the zero-dependent construction and finite-off-line assumption explicit;
 do not turn this into an unconditional operator construction. Full audit:
 `research/operators/HP03-62-compact-spectral-limit-audit.md`.
 
+HP-03.62.83 checks Theorem 1.6(ii), including the hidden dependence of
+real-eigenvalue simplicity on the one-dimensional deficiency kernel. Next
+audit Theorem 1.6(iii): prove the uniform reciprocal-square tail bound from
+the spectral weights, then check canonical-product convergence, genus,
+normalization and local uniformity. Keep off-line finiteness and the
+zero-dependent sequence space explicit. Full note:
+`research/operators/HP03-62-theorem-1-6-ii-spectrum-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

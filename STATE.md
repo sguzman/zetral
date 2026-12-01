@@ -1711,3 +1711,13 @@ under the corrected pairing and finite-off-line hypothesis. This remains a
 zero-dependent conditional correspondence, not RH proof. Next audit the
 weight convergence and entire-function limit. Full note:
 `research/operators/HP03-62-compact-spectral-limit-audit.md`.
+
+HP-03.62.83 verifies Theorem 1.6(ii)'s spectral exhaustion: the `kappa`
+upper zeros yield `kappa` simple local upper eigenvalues, saturating the
+negative-index identity and leaving no negative-type real roots. All real
+root spaces are positive. To infer simplicity, the source's cited Jordan
+chain lemma must be combined with Theorem 1.2(ii)'s one-dimensional
+deficiency kernel; the chain lemma alone does not imply one-dimensionality.
+The result remains conditional and zero-dependent. Next audit the
+reciprocal-square tail and entire-product limit. Full note:
+`research/operators/HP03-62-theorem-1-6-ii-spectrum-audit.md`.

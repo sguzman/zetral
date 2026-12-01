@@ -2592,3 +2592,16 @@ the `t`-infinity tail. This is conditional and zero-dependent, not an
 independent RH proof. Next audit the spectral-weight and entire-function
 limits in the rest of Theorem 1.6. Full note:
 `research/operators/HP03-62-compact-spectral-limit-audit.md`.
+
+## HP-03.62.83 — Theorem 1.6(ii) spectral-exhaustion audit
+
+The `kappa` upper off-line zeros produce `kappa` algebraically simple local
+upper eigenvalues, exhausting the stabilized negative index in Theorem 1.3
+and leaving zero negative index on the real roots. Real root spaces are
+therefore positive. To conclude they are one-dimensional, the proof needs
+Theorem 1.2(ii)'s one-dimensional deficiency kernel as well as Lemma
+2.1(iii)'s exclusion of Jordan chains; the latter alone is insufficient.
+With both facts, all real eigenvalues are simple and of positive type. This
+is conditional and zero-dependent. Next audit Theorem 1.6(iii)'s tail and
+canonical product. Full note:
+`research/operators/HP03-62-theorem-1-6-ii-spectrum-audit.md`.
