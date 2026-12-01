@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb,booktabs}
 \title{Certified compressed arithmetic moments and boundary singularity corrections}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 We study numerical moments of the ordinary localized
@@ -284,10 +284,248 @@ moment remains below the physical interval.
 The analytic fixed-degree tail bound above is too
 weak to give tight continuum errors at these cutoffs.
 
+\section{Boundary jumps and prime-resonant first-moment tails}
+For a fixed piecewise $C^2$ supported seed $v$ with
+piecewise derivative of bounded variation, let $J_j$
+be its jumps at distinct circle points $x_j$,
+including zero-extension endpoints. Integration
+by parts in distributions gives
+\[
+c_n=-\frac{\sum_jJ_je^{it_nx_j}}{it_n\sqrt{2L}}
++O(n^{-2}).
+\]
+The digamma asymptotic and the integrable BV cutoff
+correction away from the singular origin give
+$S(t_n)=\log n-\log(2L)-2\sum_l b_l\cos(t_ns_l)
++O(n^{-1})$ for $n>0$, where $s_l=\log l$ and
+$b_l=\Lambda(l)\chi(s_l)/\sqrt l$ are the finite
+cutoff prime-power weights, $0<s_l<L$.
+The compact pole kernel contributes only $O(n^{-1})$.
+Define $D_0=\sum_j|J_j|^2$ and
+$D(s)=\sum_{x_j-x_k\equiv s\ {\rm mod}\ 2L}J_j\bar J_k$.
+Pairing the positive and negative Fourier terms
+gives the leading squared-coefficient cosine polynomial
+with factor $L/(\pi^2n^2)$ and error $O(n^{-3})$.
+Its constant coefficient is $D_0$; after multiplication
+by $\cos(t_ns_l)$ the constant coefficient is
+$\Re D(s_l)$. Thus the true first-moment tail is
+\[
+\langle Bv,v\rangle-\langle B_Nv,v\rangle
+=\frac{L}{\pi^2N}
+\left[D_0(\log N+1-\log(2L))
+-2\sum_l b_l\Re D(s_l)\right]
++O(\log N/N^2).
+\]
+Indeed geometric partial sums at every nonzero
+circle frequency $\theta$ are bounded by
+$1/|\sin(\theta/2)|$. Abel summation bounds their
+weighted tails for $\log n/n^2$ and $1/n^2$;
+integral comparison evaluates the two constant
+frequency sums. The coefficient and symbol errors
+sum to $O(\log N/N^2)$. The leading correction
+detects exact prime resonances, not merely large
+prime contributions to the moment itself.
+The constants are fixed-window and depend on
+jump separations; near resonances are not uniform.
+Polarization gives bilinear tails. The formula is
+not a diagonal second-moment correction.
+
+\section{Explicit accelerated constant-seed first moment}
+For the preceding length-one seed and $L=2$,
+$D_0=2$ and the prime shift $\log2$ is not a jump
+separation. The exact tail is
+\[
+R_N=\frac4{\pi^2}\sum_{n>N}
+(1-\cos(n\pi/2))S(\pi n/2)/n^2 .
+\]
+For $t\ge1$ write $S(t)=\log(t/(2\pi))
+-2b\cos(t\log2)+e(t)$, $b=\log2/\sqrt2$.
+The classical digamma remainder bound at
+$z=1/4+it/2$ is
+$\sec^3(\arg z/2)/(12|z|^2)\le2\sqrt2/(3t^2)$
+after subtracting $\log z-1/(2z)$.
+The real logarithm and reciprocal corrections
+are at most $1/(8t^2)$ and $1/(2t^2)$.
+The sharp archimedean cutoff correction is
+$2\int_1^\infty k(s)\cos(ts)\,ds$, bounded by
+$4k(1)/t<4/t$ by monotonicity and integration
+by parts. The pole correction has bound
+$4(2\cosh(1/2)-1)/t<6/t$.
+Together $|e(t)|\le2/t^2+10/t$ for both operators.
+For $N\ge8$, $\log(x/4)/x^2$ is decreasing on
+$[N,\infty)$. Geometric partial sums at angles
+$\pi/2$, $\pi\log2/2$ and their difference and sum
+are bounded respectively by $2,3,6,2$,
+using elementary sine bounds. Integral comparison
+and Abel summation give the log term error
+$3\log(N/4)/N^2$, the prime term error $7/N^2$
+by product-to-sum and $2b<1$, and the symbol
+remainder at most $7/N^2+1/N^3$, inside the
+overall factor $4/\pi^2$. Hence
+\[
+\left|R_N-\frac4{\pi^2N}(\log(N/4)+1)\right|
+\le\frac4{\pi^2N^2}(3\log(N/4)+14+1/N).
+\]
+The historical V8 program
+\texttt{bfa02-accelerated-first-moment.js}
+added this correction and symmetric error to
+the preceding finite-cutoff integer intervals,
+with the same outward-rounded log and pi recipes.
+For the restored operator its accelerated intervals
+are, with decimal rounding outward to nine places:
+\begin{center}
+\begin{tabular}{rl}
+\toprule
+$N$ & actual first moment enclosure\\
+\midrule
+8 & $[-0.020326610,0.184927639]$\\
+16 & $[0.061677140,0.119409434]$\\
+32 & $[0.080151702,0.096265544]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The $N=8$ sign is inconclusive after correction;
+$N=16,32$ certify a positive expectation on this
+trial without using the physical-space enclosure
+in the accelerated calculation. The $N=32$ interval
+is strictly inside the earlier independent physical
+interval. This is not a full spectral sign result.
+
+\section{Singularity-subtracted compressed action}
+Choose the sharp physical cutoff $d_0=2a$.
+Write $k(s)=1/(2s)+j(s)$, where $j$ is analytic
+at zero with $j(0)=1/4$.
+The corrected archimedean symbol is exactly
+\[
+\alpha_\chi(t)=C+M(t)+r(t),\quad
+M(t)=\int_0^{d_0}\frac{1-\cos(ts)}s\,ds,\quad
+r(t)=-2\int_0^{d_0}j(s)\cos(ts)\,ds ,
+\]
+where $C=\alpha(0)+2\int_0^{d_0}j(s)ds+
+2\int_{d_0}^\infty k(s)ds$ retains the exterior
+diagonal constant. On supported positive-Sobolev
+vectors $M(D)$ compresses to the symmetric
+zero-extended difference integral with numerator
+$2v(x)-v(x+s)-v(x-s)$ and denominator $2s$.
+Compute this model action, the prime shifts $P$,
+and the optional pole $H_B$ without truncating
+them. Only truncate the regular residual:
+\[
+b_N=Cv+QM(D)v-Pv+H_Bv+Qr(D)R_Nv .
+\]
+Here $R_N$ is the Fourier projection, not the
+first-moment scalar tail of the previous section.
+If $J=2(|j(d_0)|+\int_0^{d_0}|j'(s)|ds)$,
+integration by parts gives $|r(t)|\le J/|t|$.
+For a BV seed of zero-extension variation $V$,
+$|c_n|\le V/(\sqrt{2L}|t_n|)$.
+Summing both frequency tails and using the physical
+restriction contraction proves
+\[
+\|Bv-b_N\|^2\le J^2V^2 L^3/(3\pi^4N^3).
+\]
+With $\varepsilon_N$ the square root of this bound,
+a certified squared lifted norm in $[l,u]$ yields
+\[
+(\sqrt{\max(0,l)}-\varepsilon_N)_+^2
+\le\|Bv\|^2\le(\sqrt u+\varepsilon_N)^2.
+\]
+This improves the fixed-BV action-tail scale from
+$O(\log N/\sqrt N)$ to $O(N^{-3/2})$ when the
+model action can be evaluated. No uniform
+high-degree or mesh-independent estimate is claimed.
+
+\section{Executed lifted second-moment benchmark}
+For the length-one constant seed,
+$QM(D)v=-\frac12\log(d(1-d))$ in physical
+coordinates $d=x+1/2$.
+The constant is
+$C=\alpha(0)+\log4+\pi/2=-\gamma-\log2-\log\pi$,
+as follows by taking the endpoint limit of
+$2F(d)+\log d$. The lifted action retains the
+prime step and restored pole exactly, and adds
+the smooth truncated residual polynomial.
+
+For explicit arithmetic bounds use
+$g(z)=e^{z/2}/(\sinh z/z)$ and $j(z)=(g(z)-1)/(2z)$.
+On $|z|=2$, the denominator has modulus at least
+$2-\sinh(2)/2>0.18$, so $|j(z)|<5$ there and
+the Taylor coefficients satisfy $|j_m|\le5\,2^{-m}$.
+On $[0,1]$ this gives $|j''|\le20$.
+Writing the denominator as $\int_0^1\cosh(sx)dx$
+bounds its first two derivatives by $0.6$ and $0.52$;
+it is at least one. Differentiation gives
+$|g'|<2$, $|g''|<4$ there, hence $|j|,|j'|\le1$
+by integrating from zero.
+The degree-30 series division used in the historical
+program has uniform discarded value bound
+$5\,2^{-30}$ and derivative bound $5\cdot32\,2^{-30}$.
+It encloses $J$ by
+$2(|j(1)|+\sum_{m=1}^{30}m|j_m|+
+5\cdot32\,2^{-30})\le0.604032829660374952$.
+For the residual cosine integrals composite
+midpoint quadrature with $M=2048$ has error
+$(20+2|t|+t^2)/(12M^2)$, including the factor
+two in the residual definition.
+The rational pi-grid cosines are reduced by
+integer symmetry and enclosed by 16 alternating
+Taylor terms with the next term.
+
+The residual action polynomial on the circle is
+$a_0/2+\sum_{n=1}^N a_n\cos(t_nx)$,
+$a_n=r(t_n)c_n$ by the normalized basis and even seed.
+On each physical half-interval cell the polynomial
+variation from its midpoint is bounded by the
+half-width times $\sum |a_n||t_n|$.
+The regular logarithm, optional pole and prime step
+are enclosed on each cell, including the uncertain
+prime threshold. For $L(d)=\frac12\log(1/d)$,
+integrate $L$ and $L^2$ exactly with primitives
+$d(\log(1/d)+1)/2$ and
+$d(\log^2(1/d)+2\log(1/d)+2)/4$,
+both zero at the limiting endpoint.
+With regular-part interval $R$ on a cell of
+width $h$, enclose the square integral by
+$\int L^2+2R\int L+hR^2$.
+This includes the boundary cell. The final
+triangle inequality uses the residual action tail,
+not a full-circle squared multiplier.
+
+The historical refined V8 program
+\texttt{bfa03-lifted-second-moments.js} used
+outward-rounded integer intervals over $10^{18}$
+throughout, including integer-square-root checks.
+Its restored continuum second-moment intervals,
+rounded outward to nine decimals, are:
+\begin{center}
+\begin{tabular}{rl}
+\toprule
+$N$ & actual second moment enclosure\\
+\midrule
+8 & $[0.137800081,0.154356576]$\\
+16 & $[0.141362617,0.149290386]$\\
+32 & $[0.142693286,0.147673234]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The exact historical $N=32$ endpoints are
+$0.142693286914523747$ and $0.147673233083609410$.
+The action-tail upper bound is
+$0.001104206228257657$.
+The resulting interval is about $94.8\%$ narrower
+than the earlier physical interval for the same
+trial, without using that earlier interval to
+calculate the new one. This is a comparison of
+enclosure widths, not runtime or eigenvalue accuracy.
+The pole-free intervals overlap the earlier
+physical enclosure; no strict containment is claimed.
+
 \section{Scope and reproducibility}
-Campaign XLI is integrated. Boundary Fourier tail
-acceleration and singularity lifts (XLII--XLIII)
-remain to be incorporated. The exact historical
+Campaigns XLI--XLII are integrated. Step/affine lifts
+and block moment benchmarks (XLIII) remain to be
+incorporated. BFA02--03 historical sources and exact
+integer outputs are retained at the pinned baseline;
+no fresh execution or independent validation is claimed. The exact historical
 integer outputs and arithmetic recipes are in
 the pinned CME03 note; the two dependency-free
 JavaScript sources are in \texttt{experiments/}.
