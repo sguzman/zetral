@@ -2449,3 +2449,16 @@ No coefficient error was found. The Gevrey contour/saddle calculation and
 the conditional distributional hypotheses were not independently verified.
 Full audit:
 `research/operators/HP03-62-theta-dilation-identity-audit.md`.
+
+## HP-03.62.72 — Distributional `H2` transfer audit
+
+Independently checked .69's one-sided convolution argument. The gamma kernel
+has transform `(1+i*pi*t)^(-M)`, convolution is defined because addition is
+proper on the two positive supports, and the polynomially normalized
+boundary transform is in `L2` for `M>N+1/2`. The resulting nonzero
+half-line-supported `L2` function has an `H2` lower-half-plane transform; its
+logarithmic-integral condition contradicts the assumed positive-ray
+exponential decay. No defect was found under the stated hypotheses. This
+does not validate the separate distributional hypotheses in the theta
+application. Audit:
+`research/operators/HP03-62-distributional-H2-transfer-audit.md`.

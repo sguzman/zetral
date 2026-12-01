@@ -252,6 +252,12 @@ Hedenmalm Eq. (1.2.3), including the `n^4` weight, Möbius inversion and the
 Gevrey steepest-descent argument or remove .69's conditional hypotheses.
 Full audit:
 `research/operators/HP03-62-theta-dilation-identity-audit.md`.
+HP-03.62.72 independently audited .69's convolution and Hardy transfer:
+proper support addition, the exact rational multiplier, the `L2` exponent
+threshold, and the lower-half-plane `H2` log-integral contradiction all
+check under .69's assumptions. The theta-specific distributional inversion
+remains conditional. Audit:
+`research/operators/HP03-62-distributional-H2-transfer-audit.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

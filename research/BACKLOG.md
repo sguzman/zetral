@@ -160,11 +160,18 @@ General noncompact analytic functionals remain open. Full proofs:
 `research/operators/HP03-62-tempered-halfline-transform-no-go.md` and
 `research/operators/HP03-62-q-zero-kernel-audit.md`.
 HP-03.62.71 independently audited the shared theta dilation coefficients and
-Möbius weights; no algebraic normalization error was found. The next highest
-value review is the Gevrey endpoint saddle and .69's distributional
-convolution/Hardy transfer, followed by a pivot to zero-independent operator
+Möbius weights; no algebraic normalization error was found. The remaining
+high-value checks are the Gevrey endpoint saddle and theta-specific
+distributional inversion, followed by a pivot to zero-independent operator
 construction if the carrier boundary stalls. Audit:
 `research/operators/HP03-62-theta-dilation-identity-audit.md`.
+HP-03.62.72 has now independently checked the convolution/Hardy transfer;
+the theorem is sound under its explicit function-valued Fourier and
+polynomial-growth assumptions. Next review the Gevrey saddle asymptotic and
+theta-specific distributional inversion independently. Then pivot to a
+zero-independent operator route if the saturated boundary class remains
+outside the test space. Audit:
+`research/operators/HP03-62-distributional-H2-transfer-audit.md`.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

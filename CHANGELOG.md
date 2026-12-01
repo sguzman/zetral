@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.72 distributional Hardy-transfer audit
+
+Independently audited the one-sided convolution and `H2` step in .69. The
+support, rational multiplier, polynomial-to-`L2` threshold and
+logarithmic-integral contradiction are valid under the stated assumptions.
+The theta-specific distributional identities remain conditional. Full audit:
+`research/operators/HP03-62-distributional-H2-transfer-audit.md`.
+
 ## 2026-12-01 — HP-03.62.71 theta dilation identity audit
 
 Independently re-derived the source theta-series continuation, carrier
