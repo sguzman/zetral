@@ -246,6 +246,12 @@ pending. Full records:
 `research/operators/HP03-62-half-line-carrier-no-go.md` and
 `research/operators/HP03-62-tempered-halfline-transform-no-go.md` and
 `research/operators/HP03-62-q-zero-kernel-audit.md`.
+HP-03.62.71 independently rederived the shared theta dilation identity from
+Hedenmalm Eq. (1.2.3), including the `n^4` weight, Möbius inversion and the
+`q=-2f'+3g` sign. No normalization error was found; this does not audit the
+Gevrey steepest-descent argument or remove .69's conditional hypotheses.
+Full audit:
+`research/operators/HP03-62-theta-dilation-identity-audit.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

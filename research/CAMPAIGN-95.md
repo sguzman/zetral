@@ -2437,3 +2437,15 @@ exceptional branch is absent for tempered original-variable carriers under
 the .69 transform hypotheses. Non-tempered analytic functionals remain
 unclassified. Full calculation:
 `research/operators/HP03-62-q-zero-kernel-audit.md`.
+
+## HP-03.62.71 — Independent theta-dilation identity audit
+
+Re-derived Eq. (1.2.3)'s analytic continuation, the `u` to `v` change of
+variables, the `n^4` dilation weights, the Möbius inverse and the sign in
+`q=-2f'+3g`. The correction term scales as `n^2/A` on both sides, confirming
+that the `n^4` factor applies to the full `K(n^2A)`. Uniform integration by
+parts also justifies the Abel boundary exchange in the regular carrier class.
+No coefficient error was found. The Gevrey contour/saddle calculation and
+the conditional distributional hypotheses were not independently verified.
+Full audit:
+`research/operators/HP03-62-theta-dilation-identity-audit.md`.

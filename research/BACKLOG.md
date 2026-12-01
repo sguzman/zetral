@@ -146,7 +146,8 @@ divide by `(1+i*pi*t)^M`, equivalently convolve with a one-sided exponential,
 to enter `H2` while preserving support. Exponential decay on one ray then
 violates the `H2` logarithmic-integral condition. Application to the theta
 family still assumes the dilation inversion and the distributional Fourier
-identity, and only handles `q != 0`; singular `q=0` carriers remain open.
+identity, and only handles `q != 0`; HP-03.62.70 subsequently classifies its
+zero-kernel branch for tempered original-variable carriers.
 HP-03.62.70 classifies the `q=0` kernel as `rho(u)=2C exp(-u/2)`, which is
 not tempered unless zero; hence that branch is removed for tempered
 original-variable carriers under .69's transform assumptions. Next test
@@ -158,6 +159,12 @@ General noncompact analytic functionals remain open. Full proofs:
 `research/operators/HP03-62-half-line-carrier-no-go.md` and
 `research/operators/HP03-62-tempered-halfline-transform-no-go.md` and
 `research/operators/HP03-62-q-zero-kernel-audit.md`.
+HP-03.62.71 independently audited the shared theta dilation coefficients and
+Möbius weights; no algebraic normalization error was found. The next highest
+value review is the Gevrey endpoint saddle and .69's distributional
+convolution/Hardy transfer, followed by a pivot to zero-independent operator
+construction if the carrier boundary stalls. Audit:
+`research/operators/HP03-62-theta-dilation-identity-audit.md`.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

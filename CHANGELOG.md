@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.71 theta dilation identity audit
+
+Independently re-derived the source theta-series continuation, carrier
+change of variables, `n^4` dilation identity, Möbius inverse and derivative
+multiplier. Constants and signs agree with the persisted derivation; the
+Gevrey endpoint saddle and distributional transfer remain unaudited. Full
+audit:
+`research/operators/HP03-62-theta-dilation-identity-audit.md`.
+
 ## 2026-12-01 — HP-03.62.70 zero-kernel audit
 
 Solved the exceptional differential kernel left by the half-line transform
