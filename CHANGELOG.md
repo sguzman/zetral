@@ -85,6 +85,13 @@ after restoring a conjugate omitted in the printed formula; without it the
 odd test has the wrong sign. Full conditional audit:
 `research/operators/HP03-62-lemma-5-9-tightness-audit.md`.
 
+## 2026-12-01 — HP-03.62.87 Cauchy-transform limit audit
+
+The corrected tightness estimate and finite-window convergence give the
+locally uniform paired Cauchy-transform limit away from the real axis and
+zero set. Full conditional audit:
+`research/operators/HP03-62-theorem-1-7-iii-cauchy-limit-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as

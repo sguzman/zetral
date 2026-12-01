@@ -288,6 +288,15 @@ comparison sampling sets. Preserve that this is conditional on finitely
 many off-line zeros and a zero-dependent operator space. Full note:
 `research/operators/HP03-62-lemma-5-9-tightness-audit.md`.
 
+HP-03.62.87 verifies the local uniform Cauchy-transform limit under the
+corrected tightness and weight results. Next audit Proposition 6.7's exact
+negative-square count from the regularized Cauchy sum, checking conjugate
+pairs, real negative weights, and whether the nonreal pair contributes
+exactly one negative square. Then choose the next campaign pivot; this
+zero-dependent theory has completed its current global-convergence chain
+but is not a zero-independent operator construction. Full note:
+`research/operators/HP03-62-theorem-1-7-iii-cauchy-limit-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

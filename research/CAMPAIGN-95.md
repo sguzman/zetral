@@ -2641,3 +2641,14 @@ formula: for odd `u_2`, the un-conjugated real-axis product is negative;
 restoring `overline(H_j(bar zeta))` makes it `|H_j|^2` and repairs the
 proof. Full audit:
 `research/operators/HP03-62-lemma-5-9-tightness-audit.md`.
+
+## HP-03.62.87 — Theorem 1.7(iii) Cauchy-limit audit
+
+Paired `±t` terms cancel the regularizers and have kernel
+`2z/(t^2-z^2)=O_K((1+|t|^2)^-1)`. Finite poles converge by Theorems
+1.6(i) and 1.7(ii); the corrected Lemma 5.9 tight tails and the order-one
+zero-side sum make both remainders uniformly small. The logarithmic
+derivative sign is correct. This yields locally uniform convergence only
+off `R union Z`; Proposition 6.7's negative-square count remains separate.
+Conditional, zero-dependent result. Full audit:
+`research/operators/HP03-62-theorem-1-7-iii-cauchy-limit-audit.md`.

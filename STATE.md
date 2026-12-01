@@ -1749,3 +1749,12 @@ conjugate, giving the wrong sign for the odd test whose transform is
 imaginary on the real axis. Restoring `overline(H(bar zeta))` repairs the
 proof. Full audit:
 `research/operators/HP03-62-lemma-5-9-tightness-audit.md`.
+
+HP-03.62.87 audits Theorem 1.7(iii)'s Cauchy-transform convergence. Pairing
+`±t` cancels regularizers; the corrected tightness lemma bounds the tails
+uniformly, while finite-window eigenvalues and weights converge. The
+logarithmic derivative signs and order-one canonical products agree. This
+proves local uniform convergence only off `R union Z`; the negative-square
+count remains a separate Proposition 6.7 gate. The result is conditional
+and zero-dependent. Full note:
+`research/operators/HP03-62-theorem-1-7-iii-cauchy-limit-audit.md`.
