@@ -27,6 +27,22 @@ verify its division-stability axiom, or construct a continuous separator for
 the zero-jet criterion. See
 `research/operators/HP03-62-weighted-entire-synthesis-transfer-audit.md`.
 
+**HP-03.62.125 disposition (2026-12-01):** The natural weighted-dual
+Laplace model `F_mu(lambda)=mu(w e^(lambda x))` repairs polynomial inclusion
+and gives an injective entire transform, but its dual multiplication action
+`d/dx-w'/w` does not preserve the exact closure of real theta translates.
+The separator uses a certified real Xi zero and the theta tail, with
+`widehat w(a+2i) != 0` by the functional equation and Euler-product
+zero-free region. This rejects that particular transfer into
+differentiation-invariant synthesis; it neither refutes synthesis nor rules
+out other models. Next investigate the proper-domain operator route through
+the compact-test quotient: specify the source topology and candidate
+intertwiner, and determine whether closability plus dense image can yield
+full spectral correspondence without encoding the zeros. If that fails,
+derive the exact spectral-support consequence and identify the remaining
+faithfulness obstruction. Detailed record:
+`research/operators/HP03-62-weighted-Laplace-model-obstruction.md`.
+
 The noncompact boundary-smoothing subtrack excludes the Gaussian (.112),
 quartic (.113), all even polynomial dampers of degree at least four (.114),
 and the cosh damper (.115) at the test-space membership gate. The even-power

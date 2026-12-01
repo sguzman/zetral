@@ -2151,3 +2151,24 @@ no-transfer result, not a counterexample to synthesis. Next seek a weighted
 entire space whose strong dual is `T_theta`, or a continuous separator for the
 zero-jet criterion. Full analysis:
 `research/operators/HP03-62-weighted-entire-synthesis-transfer-audit.md`.
+
+## HP-03.62.125 — Weighted Laplace model obstruction (2026-12-01)
+
+The weighted-dual transform `F_mu(lambda)=mu(w e^(lambda x))` repairs the
+direct Laplace image's missing-polynomial issue: it is injective, contains
+all polynomials, and compact-open convergence is controlled by strong-dual
+seminorms. However, multiplication by `lambda` is dual to
+`B=d/dx-w'/w`, and the exact real-translate closure is not B-invariant. A
+Fourier-evaluation functional at the certified real Xi zero `a` annihilates
+all translates, while its value on `B w(.-t)` has nonzero leading term
+proportional to `widehat w(a+2i)`. This nonvanishing follows unconditionally
+from the functional equation and Euler-product zero-free region. The
+weighted model therefore cannot directly apply a differentiation-invariant
+synthesis theorem to the translate closure. This is not a failure of
+synthesis or a general operator obstruction. Uniform division stability
+and independent review of the differentiated theta remainder remain open.
+Full note: `research/operators/HP03-62-weighted-Laplace-model-obstruction.md`.
+Next pivot: test a zero-independent closable intertwiner on the compact-test
+quotient, with dense image and full Xi spectral correspondence, and audit
+whether theta-annihilation already forces divisor support without
+faithfulness.

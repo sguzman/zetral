@@ -3142,3 +3142,24 @@ weighted analytic model or prove synthesis false. Next seek a space `P` with
 `P'_beta` topologically equal to `T_theta`, or a continuous separator for the
 zero-jet criterion. Full audit:
 `research/operators/HP03-62-weighted-entire-synthesis-transfer-audit.md`.
+
+## HP-03.62.125 — Weighted Laplace model obstruction
+
+Tested the natural repair `F_mu(lambda)=mu(w e^(lambda x))` for
+`mu in T_theta'_beta`. The model is injective, contains every polynomial,
+and its compact-open topology is controlled by strong-dual seminorms. Its
+dual multiplication operator is `B=d/dx-w'/w`. A Fourier-evaluation
+separator at a certified real Xi zero annihilates the real-translate
+closure, while the theta-tail asymptotic gives
+`e^(-2t)J_a(t) -> -2 pi widehat w(a+2i) != 0`; hence that closure is not
+`B`-invariant. Nonvanishing uses the functional equation and Euler-product
+zero-free region, not RH. This rejects direct application of
+differentiation-invariant synthesis through this model, but not other
+weighted models or synthesis itself. Uniform division stability remains
+unchecked; differentiated theta-remainder review is outstanding. Full note:
+`research/operators/HP03-62-weighted-Laplace-model-obstruction.md`.
+Next investigate a genuinely different operator route: whether a
+zero-independent closable intertwiner on the compact-test quotient can be
+constructed with dense image and complete Xi spectral correspondence, or
+whether existing theta-annihilation identities force its Hilbert closure to
+be divisor-supported without faithfulness.
