@@ -18,6 +18,13 @@ used, but the finiteness hypothesis is essential. The local form-norm
 equivalence and compressed spectral convergence remain unaudited. Full
 audit: `research/operators/HP03-62-sampling-map-audit.md`.
 
+## 2026-12-01 — HP-03.62.78 logarithmic form-domain audit
+
+The localized Weil form's logarithmic Fourier-domain comparison checks
+after correcting an omitted bounded tail term beyond `2a`; this does not
+change the claimed domain or equivalent norm. Full derivation:
+`research/operators/HP03-62-log-form-domain-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as

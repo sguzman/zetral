@@ -2527,3 +2527,14 @@ is used, but finiteness of off-line zeros is essential. The source's local
 form-domain/log-norm equivalence and later norm equivalence remain separate
 gates. Full audit:
 `research/operators/HP03-62-sampling-map-audit.md`.
+
+## HP-03.62.78 — Logarithmic form-domain audit
+
+Independently checked the explicit kernel proof of the localized Weil form
+domain. The comparison with `K_a(xi)~log(2+|xi|)` is correct, but its
+displayed translation-difference identity omits
+`2||u||_2^2 integral_(2a)^infinity k(x) dx`, since the shifted supports are
+disjoint for `x>2a`. This is a fixed-`a` bounded `L2` term, absorbed by the
+stated form-equivalence constants; the logarithmic form domain and core
+claim survive. Full derivation:
+`research/operators/HP03-62-log-form-domain-audit.md`.

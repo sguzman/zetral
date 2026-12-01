@@ -310,6 +310,15 @@ density argument is conditional on finitely many off-line zeros; no RH is
 used. Proposition 5.4's norm equivalence and the source-definition repair
 remain open. Full audit:
 `research/operators/HP03-62-sampling-map-audit.md`.
+
+HP-03.62.78 verified the localized Weil form's logarithmic Fourier domain.
+The kernel multiplier is comparable to `log(2+|xi|)`, and the closure/core
+argument checks. The source omits the exact finite tail
+`2||u||_2^2 integral_(2a)^infinity k` when truncating at `2a`; this is a
+bounded `L2` correction and does not alter its form-domain or norm-equivalence
+claim. Next combine .77 and .78 to audit Proposition 5.4's closed-range
+equivalence under the corrected pairing. Full note:
+`research/operators/HP03-62-log-form-domain-audit.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
