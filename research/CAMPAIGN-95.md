@@ -3163,3 +3163,23 @@ zero-independent closable intertwiner on the compact-test quotient can be
 constructed with dense image and complete Xi spectral correspondence, or
 whether existing theta-annihilation identities force its Hilbert closure to
 be divisor-supported without faithfulness.
+
+## HP-03.62.126 — Zero-isolating filters strengthen the proper-domain gate
+
+For a real Xi zero `a` of order `m`, constructed the inverse-Fourier filter
+`K_a=Xi/(z-a)^m`. Its kernel solves
+`(-i d/dt-a)^m k_a=w`; vanishing of the first `m` theta moments gives
+two-sided double-exponential tails, so its convolution against compact tests
+converges in a weighted step. Fourier jets show the filtered quotient class
+is nonzero, with at least `m` independent classes localized at `a`.
+Consequently any dense translation-intertwining compact-test map whose
+closure is injective, and which transfers the theta average by
+closability, must have every real Xi zero in its self-adjoint spectrum with
+eigenspace dimension at least the analytic multiplicity. Together with
+HP-03.62.119/.120 this gives exact spectral-set correspondence under the
+stated conditional gates, but no such map is constructed and no upper bound
+on eigenspace dimension is obtained. Full note:
+`research/operators/HP03-62-zero-isolating-proper-domain-test.md`.
+Next attempt a zero-independent construction meeting the faithful closed-map
+gate, and separately audit whether the kernel tail estimate and jet argument
+survive an explicit differentiated-theta proof.

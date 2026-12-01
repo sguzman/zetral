@@ -43,6 +43,17 @@ derive the exact spectral-support consequence and identify the remaining
 faithfulness obstruction. Detailed record:
 `research/operators/HP03-62-weighted-Laplace-model-obstruction.md`.
 
+**HP-03.62.126 next gate:** For a real Xi zero `a` of order `m`, the
+multiple-primitive kernel for `Xi(z)/(z-a)^m` gives a source convolution
+that isolates the spectral projection at `a`. Under a dense closable
+translation intertwiner whose closed extension is injective, every real
+zero must occur and its eigenspace dimension is at least `m`. This is a
+conditional criterion, not a construction. The best next work is to pursue
+a zero-independent faithful intertwiner candidate and audit the differentiated
+theta-tail bounds; retain simplicity/synthesis as separate obligations.
+Full result:
+`research/operators/HP03-62-zero-isolating-proper-domain-test.md`.
+
 The noncompact boundary-smoothing subtrack excludes the Gaussian (.112),
 quartic (.113), all even polynomial dampers of degree at least four (.114),
 and the cosh damper (.115) at the test-space membership gate. The even-power

@@ -2172,3 +2172,22 @@ Next pivot: test a zero-independent closable intertwiner on the compact-test
 quotient, with dense image and full Xi spectral correspondence, and audit
 whether theta-annihilation already forces divisor support without
 faithfulness.
+
+## HP-03.62.126 — Zero-isolating proper-domain filters (2026-12-01)
+
+Strengthened the proper-domain criterion: for every real Xi zero `a` of
+order `m`, the multiplier `Xi(z)/(z-a)^m` has an inverse-Fourier kernel
+obtained by an `m`-fold theta-tail primitive. Vanishing of the first `m`
+moments gives two-sided double-exponential decay, making convolution of a
+compact test admissible in `T_theta`. The filtered class is nonzero in
+`Q=T_theta/S`; its first `m` Fourier jets give `m` independent such classes.
+If a dense translation intertwiner on the compact-test quotient is
+closable, transfers the theta average, and its closed extension is
+injective, the spectral theorem plus these filters forces every real Xi
+zero into `spec(A)` and forces eigenspace dimension at least analytic
+multiplicity. This completes the conditional spectral-set correspondence
+gate, not the construction: no candidate faithful intertwiner exists yet,
+and no upper bound on eigenspace dimension is proved. Full note:
+`research/operators/HP03-62-zero-isolating-proper-domain-test.md`.
+Next direction: seek a zero-independent faithful closed intertwiner and
+independently audit the multiple-primitive tail estimate.
