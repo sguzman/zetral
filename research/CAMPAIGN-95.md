@@ -2462,3 +2462,15 @@ exponential decay. No defect was found under the stated hypotheses. This
 does not validate the separate distributional hypotheses in the theta
 application. Audit:
 `research/operators/HP03-62-distributional-H2-transfer-audit.md`.
+
+## HP-03.62.73 — Gevrey endpoint saddle audit
+
+Independently recomputed the left saddle `s=(i*xi)^(-1/2)`, its
+`xi^(-3/4) exp(-sqrt(2*xi))` scale and nonzero coefficient; the right saddle
+has scale `exp(-3 xi^(2/3)/2^(5/3))`. A lower-half-plane connector contributes
+`O(exp(-delta*xi))`. The `I_g/I_f` ratio, `n=1` theta-mode dominance and
+prefactor `A^(9/4)` yield the claimed tail
+`exp(3x-sqrt(2*pi)exp(x))`. No leading-order error was found. The contour
+error is still manual and should be made publication-grade before treating
+this as independently proved. Full audit:
+`research/operators/HP03-62-gevrey-saddle-audit.md`.

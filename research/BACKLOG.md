@@ -172,6 +172,12 @@ theta-specific distributional inversion independently. Then pivot to a
 zero-independent operator route if the saturated boundary class remains
 outside the test space. Audit:
 `research/operators/HP03-62-distributional-H2-transfer-audit.md`.
+HP-03.62.73 has also rederived the .65 saddle rates, nonzero left coefficient,
+right-end suppression and `n=1` dominance. The leading formula is consistent;
+the contour error remains a manual gap for publication-grade rigor. Next
+strengthen that contour lemma, then pivot from boundary carriers to the
+zero-independent operator construction portfolio. Audit:
+`research/operators/HP03-62-gevrey-saddle-audit.md`.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

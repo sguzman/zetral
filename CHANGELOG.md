@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.73 Gevrey saddle audit
+
+Independently recomputed the endpoint saddle locations and decay scales in
+.65. The nonzero left contribution has `xi^(-3/4) exp(-sqrt(2*xi))` size;
+the right endpoint and theta modes `n>=2` are smaller, yielding the stated
+boundary tail. No leading asymptotic error was found. The contour deformation
+and uniform error bounds remain manual and need strengthening for
+publication-grade rigor. Full audit:
+`research/operators/HP03-62-gevrey-saddle-audit.md`.
+
 ## 2026-12-01 — HP-03.62.72 distributional Hardy-transfer audit
 
 Independently audited the one-sided convolution and `H2` step in .69. The

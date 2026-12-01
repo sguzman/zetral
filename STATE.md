@@ -258,6 +258,12 @@ threshold, and the lower-half-plane `H2` log-integral contradiction all
 check under .69's assumptions. The theta-specific distributional inversion
 remains conditional. Audit:
 `research/operators/HP03-62-distributional-H2-transfer-audit.md`.
+HP-03.62.73 independently recomputed the asymmetric endpoint saddles and
+mode comparison in .65. The exponents and prefactor give the stated tail; no
+leading-order error was found. The contour deformation remains manual, so
+publication-grade error bounds and external review are still open. Full
+audit:
+`research/operators/HP03-62-gevrey-saddle-audit.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
