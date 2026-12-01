@@ -180,6 +180,13 @@ includes all compactly supported positive exponential mixtures and does not
 allow cancellations to restore orthogonality. The next boundary is
 super-exponential weights. Full proof:
 `research/operators/HP03-62-exponential-growth-shift-kernel-no-go.md`.
+HP-03.62.21 identifies the common limit exactly as `k=w*w` and derives
+`k(r)~2 pi^4 exp(4|r|-2 pi exp(|r|))` by a theta-tail saddle estimate. For
+model weights `exp(lambda exp(|r|)-beta|r|)`, its weighted square-integrability
+threshold is `lambda<4 pi`, or at equality `beta>8`. This is only a limit-
+profile frontier: it does not establish weighted convergence of the root
+images beyond exponential weights. Full derivation:
+`research/operators/HP03-62-common-limit-tail-frontier.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

@@ -1807,11 +1807,23 @@ mixtures can repair the off-diagonal Gram entries. The proof uses Fourier
 modulation and a three-region tail estimate:
 `research/operators/HP03-62-exponential-growth-shift-kernel-no-go.md`.
 
+**Analytic frontier (HP-03.62.21).** The shared limiting profile is exactly
+`k=w*w`. Theta inversion and the leading positive-tail expansion, followed
+by a Laplace saddle at the midpoint of the convolution, give
+`k(r)~2 pi^4 exp(4|r|-2 pi exp(|r|))`. Thus for the model
+`m(r)=exp(lambda exp(|r|)-beta|r|)`, `k` lies in `L2(m dr)` precisely when
+`lambda<4 pi`, or `lambda=4 pi` and `beta>8`. This is not an extension of
+the root-image convergence or orthogonality obstruction; those remain open
+for super-exponential weights. Full derivation:
+`research/operators/HP03-62-common-limit-tail-frontier.md`.
+
 **Next precise question.** Extend the shift-kernel no-go beyond exponential
 growth: identify the weakest tail condition on positive `m` for which
-`alpha h_alpha -> -i k` still holds in `L2(m dr)`. If that asymptotic fails,
-determine whether a super-exponentially growing weight can make the root
-images orthogonal without losing finite pairings, density, or closability.
+`alpha h_alpha -> -i k` still holds in `L2(m dr)`. For subcritical model
+weights, seek a direct weighted remainder estimate; at and above the
+profile threshold, determine whether root-image orthogonality forces
+impossible tail cancellation without losing finite pairings, density, or
+closability.
 Keep the sign-split mixed-completeness route open in parallel; its joint
 constraints and multiplier-domain gap are recorded in HP-03.62.17–.18. Then
 determine whether any kernel result transfers to a full self-adjoint

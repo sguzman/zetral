@@ -94,6 +94,14 @@ Super-exponential weights remain open. Full proof:
 An independent Fourier-sign audit corrected the modulation shift in the
 HP-03.62.19 note; the Cauchy-transform conclusion is unchanged.
 
+## 2026-11-30 — HP-03.62.21 limiting-profile tail frontier
+
+Identified the common Fourier limit as the exact convolution `w*w` and
+derived its double-exponential tail by a midpoint saddle estimate. This gives
+a sharp integrability threshold for a two-parameter super-exponential weight
+model, but does not extend the root-image convergence or operator obstruction.
+Full derivation: `research/operators/HP03-62-common-limit-tail-frontier.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes
