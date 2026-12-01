@@ -2300,3 +2300,11 @@ finite profile order `exp(-1/s^p)`, `p>0`, using an exact scaled phase and a
 persistent simple complex saddle. General oscillatory carriers remain open.
 Full derivation:
 `research/operators/HP03-62-all-finite-flatness-boundary-carriers.md`.
+
+## 2026-12-01 — HP-03.62.101 reciprocal-phase carrier
+
+Tested the oscillatory endpoint `exp(-1/s)exp(i/s)`. Its complex saddle is
+nonzero with sublinear `sqrt(R)` decay; the Fourier-line transform remains
+Schwartz, but the inverse misses every theta-test step. This is one rejected
+candidate, not a general oscillatory no-go. Full derivation:
+`research/operators/HP03-62-oscillatory-boundary-carrier.md`.

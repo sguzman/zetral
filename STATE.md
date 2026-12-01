@@ -1895,3 +1895,12 @@ and full Xi zero jets. This closes only the positive `exp(-1/s^p)` family,
 not general saturated synthesis. The uniform contour/sum estimates remain
 manual and merit independent review. Full note:
 `research/operators/HP03-62-all-finite-flatness-boundary-carriers.md`.
+
+HP-03.62.101 tests the complex endpoint profile
+`exp(-1/s)exp(i/s)`. Its boundary quotient still saturates the vertical
+indicator and the zero-jet product is Schwartz on the Fourier line. The
+complex saddle has rate `2 sqrt(2*pi) Re(sqrt(1-i)) sqrt(R)`; higher theta
+modes have a strict gap, so the inverse remains outside every `T_a`. This
+rejects one oscillatory cancellation candidate only. The complex contour and
+mode-sum estimates remain manual. Full note:
+`research/operators/HP03-62-oscillatory-boundary-carrier.md`.

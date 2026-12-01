@@ -227,6 +227,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Dependencies:** HP-03.62.64–.70, .73, .97–.100; theta series Eq. (1.2.3); uniform complex steepest descent, including Stokes transitions.
   - **Acceptance:** Either construct an explicit carrier with `F=L_wQ`, Schwartz `F(i .)`, and a proved inverse belonging to some `T_a`, or prove a nonzero sublinear-in-`R` decay exponent for a specified oscillatory class. No synthesis counterexample claim until the test-space membership and failure of translate-closure membership are both proved.
   - **Verification:** Independently check branch choices and saddle locations; control contour deformation and mode sums; verify Fourier signs and derivative decay; compute the exact weighted tail criterion.
+  - **Progress (2026-12-01, q=1):** The explicit complex carrier `exp(-1/s)exp(i/s)` has a nonzero saddle with rate `2 sqrt(2*pi)Re(sqrt(1-i))*sqrt(R)`; its Fourier-line data are Schwartz, but its inverse misses every `T_a`. This falsifies one cancellation attempt only. Full note: `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
+  - **Status:** Partial: reciprocal-phase q=1 excluded. Higher oscillation orders and signed multi-carrier cancellation remain open.
+  - **Next investigation:** HP-03.62.102, phase `exp(i*c/s^q)` for `q>1`.
+
+- **HP-03.62.102 — Higher-order oscillatory boundary phase:**
+  - **Question / hypothesis:** For fixed `p>0`, `q>1`, and real `c!=0`, can the carrier `exp(-1/s^p)exp(i*c/s^q)` produce an inverse in `T_theta`, or is its saddle decay still `exp(-C R^alpha)` with `alpha<1`?
+  - **Evidence / prior art:** HP-03.62.100 treats nonoscillatory positive profiles for all p; .101 handles p=q=1 by a complex Bessel saddle. The oscillatory derivative balances the theta derivative at `s~R^(-1/(q+1))`, while the endpoint flatness contributes a distinct scale.
+  - **Expected information gain:** Determine whether stronger endpoint phase can approach the double-exponential threshold or instead gives a new sublinear exponent and Stokes structure. A member of `T_theta` would be a concrete saturated zero-jet candidate.
+  - **Design / falsification:** Start with `p=1,q=2,c=1`; derive all complex saddles of `-s^-p+i c s^-q-2*pi*R*s`, establish which saddles lie on the deformed contour, and compute the leading real action. Then compare the n=1 theta term against the full n>=2 sum and verify Fourier-line Schwartz decay.
+  - **Dependencies:** HP-03.62.64–.70, .100–.101; DLMF §2.4(iv); theta series Eq. (1.2.3); sector-specific steepest descent and Stokes analysis.
+  - **Acceptance:** Prove either test-step membership for an explicit carrier or a nonzero saddle asymptotic with `log|phi|=-C R^alpha+o(R^alpha)`, `alpha<1`, including all-mode remainder and Fourier topology. Do not infer nonsynthesis from zero jets alone.
+  - **Verification:** Independently solve the saddle equation and branch choices; show the original contour intersects the contributing steepest path; bound competing saddles, cutoff contributions, and all higher theta modes.
 
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem

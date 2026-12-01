@@ -2814,3 +2814,16 @@ remain open. Full argument and contour qualifications:
 `research/operators/HP03-62-all-finite-flatness-boundary-carriers.md`.
 Next test a genuinely oscillatory endpoint profile that could cancel or
 alter the single-saddle leading contribution.
+
+## HP-03.62.101 — Reciprocal-phase oscillatory carrier
+
+For `rho(s)=exp(-(1-i)/s)chi(s)`, the Fourier-line transform remains
+Schwartz with the full Xi zero divisor. The displaced saddle has a
+nonvanishing leading coefficient and decay rate
+`2 sqrt(2*pi) Re(sqrt(1-i)) sqrt(R)`; all higher theta modes are separated
+by an absolute damping bound. The inverse misses every `T_a`, so this
+oscillatory cancellation attempt fails. General signed profiles remain
+open. Full calculation:
+`research/operators/HP03-62-oscillatory-boundary-carrier.md`.
+Next test `exp(-1/s)exp(i c/s^q)` for `q>1`, where the oscillatory phase
+changes the saddle scale.
