@@ -1,0 +1,12 @@
+# P12 editorial audit
+
+Pinned baseline c304f72329654027a41faa273eb9b8fa0474941d; v0.5 source 06ca238ba50efb1d1d3a674dcf0832b1ede944c3. Reopened consolidated Campaign VII, VIII and IX notes and compared to manuscript.
+
+- M07.1–3: rank-one inverse and phase-zero reduced inverse, evaluation-direction escape, signed ordered spectral convergence. Boundary coefficient b/(2N), perturbation eta cot(theta/2), and phase-zero kernel retained. The norm/HS comparison is uniform in inverse eigenvalues, not reciprocals. Distinct ordinates contribute one direction regardless of analytic multiplicity.
+- M08.1–3: evaluation identity, normalized kernel error O(d_a²), projection defects at ordinates, microscopic kernel and phase characteristic/determinant. Restored mixed-kernel sublinear estimate and near-ordinate diagonal regimes. Inner product linear first; evaluation Riesz convention q(f,u_z)=F_f(conj z); kernel anti-holomorphic in first variable and holomorphic in second. Local inverse projection at 1/t differs from global projection onto embedded space.
+- M09.1–2: isolated pole residue, moving cardinal-row limit, tuned and larger-detuning splitting, overlap weights and unresolved fixed-phase scale. Restored angular detuning conversion and tuned-gap upper bound from the evaluation norm lower bound. Fixed phase has no positive finite limiting detuning; no actual limit of M_a d_a² established. Synthetic paired inverse illustrates insufficiency of abstract estimates, not actual Weil counterexample.
+- M09.3 is routed to P13; derivative witness and coercivity threshold are not additional P12 theorem counts.
+
+Primary source and theta normalization are imported, not freshly externally verified. Historical source notes cite Suzuki arXiv:2610.32704v1 and arXiv:2606.09096v4, and Lagarias–Montague arXiv:1106.4348v3. Verify exact source versions, characteristic normalization, compact convergence and local spectral simplicity before publication. No independent proof audit or novelty finding; no numerical or Lean execution for these analytic results. Suitable formalization limited to scalar rank-one algebra and finite-dimensional insertion/characteristic identities; analytic extension, entire kernel, and resonance convergence need independent review and documented exclusions rather than unsupported formal-verification claims. PDF freshness and visual QA for v0.5 pending.
+
+Disposition: retain one RH-conditional manuscript, no proof of RH or original-priority assertion.
