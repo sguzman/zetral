@@ -116,6 +116,15 @@ doubling and integrability weight hypotheses exclude the direct envelope
 `exp(2|x|)`. Full criterion and scope audit:
 `research/operators/HP03-62-compact-measure-quotient-synthesis.md`.
 
+HP-03.62.42 extends the sufficient quotient class to every compactly
+supported distribution, whose transform satisfies the order-`N`
+Paley–Wiener bound `C(1+|lambda|)^N exp(R|Re lambda|)`. The proof smooths the
+distribution parameter and uses convergence in a single common `T_a` step;
+it includes derivatives of point masses and compactly supported limits.
+The general zero-jet quotient may not be of compact support type, so full
+predual synthesis remains open. Full proof:
+`research/operators/HP03-62-compact-distribution-quotient-synthesis.md`.
+
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
 `experiments/hp03-58-h-integral.c` certified a unique simple positive

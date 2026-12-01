@@ -2024,6 +2024,16 @@ sufficient subclass, not all entire quotients allowed by zero-jet
 vanishing. Full estimates:
 `research/operators/HP03-62-compact-measure-quotient-synthesis.md`.
 
+**Compact-distribution quotient class (HP-03.62.42).** Extend `mu` from a
+finite measure to any compactly supported distribution of finite order. Its
+Laplace transform obeys the compact-support polynomial exponential-type
+bound, and `mu*w` is a `T_theta`-limit of finite translate sums: smooth `mu`
+in its compact parameter, obtain convergence in one common weighted Frechet
+step, then approximate each smooth convolution integral by finite sums. This
+includes derivatives of point masses. It does not show the quotient forced
+by zero-jet vanishing has compact support type. Full proof:
+`research/operators/HP03-62-compact-distribution-quotient-synthesis.md`.
+
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint

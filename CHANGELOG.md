@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.42 compact-distribution quotient synthesis
+
+Extended the compact-measure translate-closure result to every compactly
+supported distribution of finite order. Smooth approximation in the compact
+parameter and a common weighted Frechet step show its convolution with `w`
+is a limit of finite translate sums. This includes derivatives of point
+masses and the compact-support Paley–Wiener–Schwartz quotient class. The
+general zero-jet division criterion remains open. Full proof:
+`research/operators/HP03-62-compact-distribution-quotient-synthesis.md`.
+
 ## 2026-12-01 — HP-03.62.41 compact-measure quotient synthesis
 
 Established a sufficient subcase of the predual division criterion: if
