@@ -53,8 +53,10 @@ The theta kernel belongs for `a<pi`, translations map between decay levels,
 and their inductive-limit dual contains every `log|Psi|=o(exp(2|x|))`
 feature with analytic theta convolution. This is only a candidate framework:
 the strong-dual convolution map is continuous with closed invariant kernel,
-but completeness of the inductive limit/strong dual and spectral synthesis
-remain unproved. Full note:
+and HP-03.62.36 proves the strong dual complete by bornologicity.
+HP-03.62.35 proves the inductive spectrum is non-strict, so the standard
+strict-LF completeness theorem does not apply. Completeness of the test limit
+itself and spectral synthesis remain open. Full note:
 `research/operators/HP03-62-double-exponential-test-space.md`.
 HP-03.62.35 shows the defining Frechet-stage inclusions are not strict: an
 explicit shrinking translated-bump sequence tends to zero in the weaker
@@ -62,17 +64,19 @@ induced topology but not in the stronger stage topology. Thus the standard
 strict-LF completeness theorem does not apply; this does not prove
 incompleteness. Full audit:
 `research/operators/HP03-62-weighted-limit-strictness-audit.md`.
+`research/operators/HP03-62-strong-dual-completeness.md` records the dual
+completeness argument.
 Full notes:
 `research/operators/HP03-62-higher-feature-moment-obstruction.md`,
 `research/operators/HP03-62-tempered-flat-moment-classification.md`,
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`,
 and `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
-Next prove completeness using a criterion applicable to this non-strict
-spectrum, construct a different complete translation-invariant weighted
-space, or exhibit an actual incompleteness obstruction. Then test surviving
-features against root-image norms and orthogonality, and resume the broader
-variable-kernel search and parallel Burnol / Sonine routes. No Lean proof,
-external review or operator construction is claimed.
+Next resolve completeness of the test-space limit itself using a criterion
+applicable to this non-strict spectrum, or construct a different complete
+translation-invariant weighted space. Then establish or rule out spectral
+synthesis in the complete strong dual, and test surviving features against
+root-image norms and orthogonality. No Lean proof, external review or
+operator construction is claimed.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),

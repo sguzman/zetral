@@ -73,9 +73,17 @@ An explicit shrinking translated-bump sequence shows that the Frechet-stage
 topologies in the theta-adapted inductive system do not agree with the
 topologies induced by the weaker stages. The system is non-strict, so the
 standard completeness theorem for strict LF-spaces does not apply. This does
-not show the candidate limit is incomplete; its completeness and the strong
-dual's completeness remain open. Full audit:
+not show the candidate limit is incomplete; completeness of the test space
+itself remains open. Full audit:
 `research/operators/HP03-62-weighted-limit-strictness-audit.md`.
+
+## 2026-12-01 — HP-03.62.36 strong-dual completeness
+
+Applied standard bornological duality: the Hausdorff inductive limit of the
+Frechet test steps is bornological, and its strong dual is complete. This
+removes strong-dual completeness as a gate. The test-space limit itself and
+spectral synthesis remain unresolved. Full derivation:
+`research/operators/HP03-62-strong-dual-completeness.md`.
 
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
