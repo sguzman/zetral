@@ -1601,18 +1601,26 @@ on `H_comp`. The remaining gap is an unbounded or weaker non-core form
 outside the known formal-kernel class; do not reopen the common-core PDE
 classification.
 
-**Precise first question.** For a positive form `q` on the algebraic
-root-chain span `V`, pair symmetry requires distinct simple real root
-vectors to be `q`-orthogonal. Under what explicit continuity or growth
-hypotheses on a fixed kernel pairing `q(u_alpha,u_beta)` can these
-constraints be reduced to the Cauchy-transform rigidity mechanism of
-HP-03.29 without assuming the formal PDE? First test smooth kernels
-`K(x,y)=w(x)w(y)H(x,y)` whose derivatives have polynomial growth and whose
-pairings with all source root chains converge. Attempt separable and
-finite-rank positive counterexamples; otherwise derive a zero-support
-theorem or identify a counterexample in this class. Any candidate must also
-be checked for zero-independence, faithfulness, dense form domain,
-closability and complete spectral correspondence.
+**Result (HP-03.62.1).** A positive kernel feature representation makes
+the root-vector form a Gram matrix of `v_alpha=integral u_alpha Phi`.
+Pair symmetry forces distinct simple-real roots to map to orthogonal
+vectors. A finite-dimensional feature space can therefore give positive
+norm to at most finitely many roots and cannot be faithful on the full
+infinite family. HP-03.9/.31's divisor-supported model is an infinite-rank
+counterexample to extending this obstruction to arbitrary feature rank, but
+is explicitly zero-dependent. Full proof and hypotheses:
+`research/operators/HP03-62-finite-feature-obstruction.md`.
+
+**Next precise question.** For an infinite-dimensional feature map
+independent of the zero list, what conditions on `Phi` make
+`v_alpha=integral u_alpha Phi` mutually orthogonal, nonzero and complete
+for all distinct real Xi zeros? First test smooth kernels
+`K(x,y)=w(x)w(y)H(x,y)` with polynomial-growth derivatives and convergent
+root pairings. Derive their off-diagonal constraints, and either prove
+rigidity without assuming the common-core PDE or construct a positive
+counterexample. Any candidate must also be checked for zero-independence,
+faithfulness, dense form domain, closability and complete spectral
+correspondence.
 
 **Expected information gain.** Rigidity would show that the formal-kernel
 obstruction is not merely a compact-core artifact within a useful regularity

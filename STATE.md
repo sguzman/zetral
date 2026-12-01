@@ -42,8 +42,14 @@ interval runs passed locally; no hosted CI result is involved. HP-03.62 is
 narrowed to positive non-core metrics on the root-chain span. HP-03.9
 already classifies positive distribution-kernel symmetrizers on the
 compact-test core, while HP-03.29 extends the obstruction to the source span
-within that formal-kernel class. The unresolved question concerns metrics on
-the root span that do not extend to that class.
+within that formal-kernel class. HP-03.62.1 expresses a positive kernel
+pairing through its feature map: pair symmetry makes distinct simple-real
+root images pairwise orthogonal. A finite-dimensional feature space cannot
+be faithful on infinitely many roots. The infinite-rank divisor-supported
+model falsifies extending this rank obstruction to arbitrary feature rank.
+The next target is an infinite-dimensional variable feature map that is
+zero-independent, faithful and complete. Note:
+`research/operators/HP03-62-finite-feature-obstruction.md`.
 Records: `research/operators/HP03-60-moment-asymptotic-insufficiency.md`,
 `research/operators/HP03-61-zero-sequence-boundary-decay.md`,
 `research/CAMPAIGN-95.md`, and `research/BACKLOG.md`.

@@ -29,7 +29,9 @@ metrics on the common test core, and HP-03.29 extends the divisor-support
 obstruction to the source span within that formal-kernel class; these are
 completed evidence, not new tasks. The active question is whether a fixed
 theta-defined kernel outside the formal PDE class can be positive and make
-the distinct root vectors orthogonal without encoding the divisor.
+the distinct root vectors orthogonal without encoding the divisor. HP-03.62.1
+excludes finite-dimensional feature maps by an exact rank argument; the
+remaining investigation is the infinite-rank variable-feature case.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
@@ -1258,3 +1260,4 @@ campaign transitions; do not imply background monitoring between sessions.
 - **Design / falsification:** First analyze smooth `K(x,y)=w(x)w(y)H(x,y)` with polynomial-growth derivatives and convergent pairings against every root chain. Derive and test the exact off-diagonal orthogonality equations. Try separable and finite-rank positive counterexamples; otherwise prove a Cauchy-transform rigidity result without assuming the formal PDE. Audit positivity, faithfulness, domain density, and closability.
 - **Dependencies:** Campaign XCV gauge/root-chain crosswalk; HP-03.9/.29/.30/.47; precise source domain definitions; estimates for theta root vectors.
 - **Acceptance / verification:** Prove the rigidity result under explicit pairing/growth hypotheses, or construct a positive kernel satisfying every constraint. A quadratic-form identity is not a self-adjoint realization; require dense domain, closability, resolvent and full spectral correspondence before any HP claim. No numerical fit or abstract zero-indexed orthogonalizer counts as zero-independent.
+- **Progress (2026-11-30, HP-03.62.1):** A positive kernel feature representation `H(x,y)=<Phi(x),Phi(y)>` turns the root form into a Gram matrix of `v_alpha=integral u_alpha Phi`. Pair symmetry forces these vectors to be orthogonal; if the feature space has dimension `r`, at most `r` can be nonzero. Thus finite-rank positive kernels cannot be faithful on the infinite simple-real root family. The infinite-rank divisor-supported HP-03.9/.31 construction falsifies any extension beyond finite rank but remains zero-dependent. Exact hypotheses and limits: `research/operators/HP03-62-finite-feature-obstruction.md`. Infinite-rank variable features remain open; no novelty or RH claim.
