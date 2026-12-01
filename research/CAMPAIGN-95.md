@@ -3068,3 +3068,21 @@ intertwining/annihilation and density, then separately address faithfulness,
 zero independence and multiplicity. A direct-sum example shows why density
 cannot be dropped. Full statement and proof:
 `research/operators/HP03-62-dense-domain-spectral-support.md`.
+
+## HP-03.62.120 — Closability transfers the quotient average to Hilbert space
+
+The dense source core `D_Q=pi(C_c^infinity)` suffices. For compactly
+supported `phi`, the weighted integral `int w(t) tau_t phi dt` converges in
+some `T_b` with `b exp(2R)<pi`, by the double-exponential theta tail; after
+changing variables it is a limit of finite sums of translates of `w`, hence
+is zero in `Q`. If a translation-intertwining map `J:D_Q->H` is closable and
+has dense range, the corresponding finite sums converge to zero in `Q` and
+their images converge to `int w(t)U_tJq dt` in `H`. Closability makes this
+Hilbert integral zero on the dense image. HP-03.62.119 then forces
+`Xi(A)=0` and pure-point spectrum on real Xi zeros.
+
+This isolates a viable proper-domain criterion without assuming continuity
+of `J`: closability and dense image transfer the source identity. It remains
+conditional; no zero-independent such `J`, faithfulness, or multiplicity
+correspondence has been constructed. Full weighted estimate and proof:
+`research/operators/HP03-62-closable-quotient-transfer.md`.

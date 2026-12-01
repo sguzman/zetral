@@ -20,13 +20,12 @@ shows the generalized Bochner–Schwartz theorems do not automatically cover
 the proper-domain topology. HP-03.62.118 proves Xi-zero support for
 positive-definite Fourier-hyperfunction null features. HP-03.62.119 gives the
 operator-level version: a dense subspace annihilated by the bounded theta
-average forces `Xi(A)=0` and pure-point spectrum on real Xi zeros. The next
-task is to construct a zero-independent dense proper domain for which the
-source quotient relation transfers to this Hilbert-space Bochner integral.
-Then prove that every required zero occurs, with correct multiplicity and
-faithfulness, and construct the self-adjoint closure. The integrated identity
-must be shown directly if the embedding is unbounded or discontinuous. A
-domain spanned by listed Xi roots is not an acceptable construction.
+average forces `Xi(A)=0` and pure-point spectrum on real Xi zeros. HP-03.62.120
+shows closability suffices to transfer the source quotient average on the
+dense compact-test core. The next task is to find a zero-independent
+closable translation intertwiner from that core with dense, faithful image.
+Then prove every required zero occurs with correct multiplicity. A domain
+spanned by listed Xi roots is not an acceptable construction.
 
 ### Current execution priority — XCV / HP-03.62
 

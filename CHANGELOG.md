@@ -2493,3 +2493,13 @@ gate is proving the Hilbert-space integral identity for a zero-independent
 dense domain; the source quotient identity alone does not cross an
 unbounded or discontinuous embedding. Full lemma and falsification:
 `research/operators/HP03-62-dense-domain-spectral-support.md`.
+
+## 2026-12-02 — HP-03.62.120 Closable quotient transfer criterion
+
+Showed that the dense compact-test core of the theta quotient has zero theta
+average in the source topology, by a weighted tail estimate and approximation
+by translates of the kernel. A closable translation intertwiner with dense
+Hilbert image transfers this identity to the unitary group, so HP-03.62.119
+forces its spectrum onto real Xi zeros. The criterion does not construct a
+faithful, zero-independent intertwiner. Full proof:
+`research/operators/HP03-62-closable-quotient-transfer.md`.

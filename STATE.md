@@ -2095,3 +2095,14 @@ to construct a zero-independent dense domain satisfying the Hilbert-space
 integral identity, then prove every required zero occurs with correct
 multiplicity and faithfulness. Full conditional lemma and density
 counterexample: `research/operators/HP03-62-dense-domain-spectral-support.md`.
+
+HP-03.62.120 supplies the transfer condition: on the dense core
+`pi(C_c^infinity) subset Q`, the theta average converges in a sufficiently
+weak weighted step and lands in `S`, since it is a limit of translates of
+`w`. Any closable translation-intertwining map from this core to a Hilbert
+space with dense image therefore transfers the zero average to the Hilbert
+unitary group. Combined with .119, this forces pure-point spectrum contained
+in real Xi zeros. The remaining construction is an actual zero-independent
+closable intertwiner with faithful image and correct occurrence/multiplicity
+of every required zero. Full proof and tail estimate:
+`research/operators/HP03-62-closable-quotient-transfer.md`.
