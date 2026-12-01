@@ -12,19 +12,17 @@
 \newcommand{\norm}[1]{\lVert #1\rVert}
 \title{A Common Clark Endpoint for Shifted and Heat Deformations of the Riemann \texorpdfstring{$\xi$}{xi} Function}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We compare Suzuki's symmetric horizontal shifts of the Riemann xi function
-with the de Bruijn--Newman heat deformation. Their exact Fourier multipliers
-are different: they agree to second order after the scale $t=2\omega^2$,
-but differ at fourth order. A positive probability mixture of real heat
-times is also impossible by a negative-variance calculation. Under RH, a
+We study common spectral endpoints of Suzuki's symmetric horizontal
+shifts of the Riemann xi function and the de Bruijn--Newman heat
+deformation, notwithstanding their finite-parameter inequivalence. Under RH, a
 positive rescaling of the imaginary part of Suzuki's Hermite--Biehler pair
 has a nontrivial endpoint limit. Its normalized model-space projections
-converge strongly in a common Hardy space, its alpha=-1 Clark measure is
+converge strongly in a common Hardy space, its real-line Herglotz measure is
 the xi zero-divisor measure, and the corresponding scalar Clark operators
 converge in strong-resolvent sense. Under RH, the heat family has the same
 normalized Clark endpoint, so the shifted and heat Clark resolvents have
@@ -64,85 +62,26 @@ All Fourier integrals are locally normally convergent because $\Phi$
 decays super-exponentially. We use the standard real-variable Fourier
 conventions in \cite{Polymath}; no numerical zeros are inputs.
 
-\section{Exact multiplier mismatch and a positive-mixture obstruction}
-The symmetric imaginary translation has multiplier $\cosh(2\omega u)$,
-whereas the heat deformation has multiplier $e^{tu^2}$. Their expansions
-are
+\section{Relation to the finite-parameter obstructions}
+The companion manuscript P04 \cite{P04} proves the
+unconditional scalar-time mismatch, the positive
+real heat-time mixture obstruction without an extra
+moment assumption, and the conditional local
+zero-motion comparison. It also treats the
+fixed-normalization Weyl mismatch and smooth
+near-identity constant projective changes.
+We recall only the normalization relevant here:
+the two Fourier multipliers are $\cosh(2\omega u)$
+and $e^{tu^2}$, and at $t=2\omega^2$ their entire
+functions satisfy, locally uniformly,
 \[
-\cosh(2\omega u)
- =1+2\omega^2u^2+\frac23\omega^4u^4+O(\omega^6u^6),
-\]
-\[
-e^{2\omega^2u^2}
- =1+2\omega^2u^2+2\omega^4u^4+O(\omega^6u^6).
-\]
-Equivalently, locally uniformly in $z$,
-\begin{align*}
-A^\omega&=F-\frac{\omega^2}{2}F''
-                 +\frac{\omega^4}{24}F''''+O(\omega^6),\\
-F_{2\omega^2}&=F-\frac{\omega^2}{2}F''
-                 +\frac{\omega^4}{8}F''''+O(\omega^6).
-\end{align*}
-Hence
-\begin{equation}\label{eq:mult}
 A^\omega-F_{2\omega^2}
-=-\frac{\omega^4}{12}F''''+O(\omega^6).
-\end{equation}
-The quadratic coefficient forces $t=2\omega^2$, after which the quartic
-coefficients disagree. Since the Fourier kernel is nonzero and the
-transform is injective on this class, the two deformations are not
-identical at any nonzero scalar time.
-
-A positive probability mixture of heat times is ruled out even more
-directly. Such a representation would require, near $u=0$,
-\[
-\cosh(2\omega u)=\int_{\mathbb R}e^{tu^2}\,d\nu(t),
+=-\frac{\omega^4}{12}F^{(4)}+O(\omega^6).
 \]
-where $\nu$ is a probability measure with an exponential moment near zero.
-Writing $x=u^2$ and comparing coefficients gives
-\[
-\mathbb E_\nu T=2\omega^2,\qquad
-\mathbb E_\nu T^2=\frac43\omega^4.
-\]
-Thus
-\[
-\operatorname{Var}_\nu(T)
-=\frac43\omega^4-4\omega^4
-=-\frac83\omega^4<0
-\]
-for $\omega\ne0$, a contradiction. This excludes positive probability
-mixtures of real heat times, including mixtures with negative time values
-when the requisite moments exist. It does not exclude signed mixtures,
-nonlocal transformations, or general operator intertwiners.
-
-\section{Local zero motion: simple and hypothetical multiple zeros}
-If $r$ is a simple zero of $F$, the implicit-function theorem gives a
-nearby zero branch for each deformation. Writing
-$r+c_2\omega^2+c_4\omega^4+O(\omega^6)$ gives the common quadratic
-coefficient
-\[
-c_2=\frac{F''(r)}{2F'(r)}
-\]
-and the quartic difference
-\[
-c_{4,\mathrm{shift}}-c_{4,\mathrm{heat}}
-=\frac{F''''(r)}{12F'(r)}.
-\]
-This is conditional on a simple selected zero; it does not assume or prove
-simplicity of all xi zeros, and the displayed difference may vanish at a
-particular zero.
-
-For comparison only, suppose an analytic function has a zero of order
-four at $r$. On the scale $z=r+\omega x$, the two leading polynomials are
-\[
-P_{\rm shift}(x)=x^4-6x^2+1,\qquad
-P_{\rm heat}(x)=x^4-6x^2+3.
-\]
-Their four simple roots differ, and Rouch\'e's theorem transfers the
-distinct scaled root clusters to the two deformations for sufficiently
-small positive $\omega$. This conditional local model shows why a
-simple-zero expansion cannot be extended across arbitrary multiplicity
-by continuity. No multiple zero of xi is asserted.
+Finite-parameter inequivalence is compatible with
+a common endpoint; it neither proves nor rules out
+the operator limits studied below. The detailed
+proofs and their restrictions belong to P04.
 
 \section{A normalized Hermite--Biehler endpoint under RH}
 For $\omega>0$ define
@@ -520,8 +459,9 @@ multiplicity as measure weight; it does not create geometric multiplicity
 fibers. The augmented spectral-basis limit above is a distinct construction.
 This AI-assisted manuscript under human direction retains Campaign 86
 alongside the normalized endpoint results of Campaign 88.
-The multiplier and local-zero comparison is shared with P04 and
-is not counted twice. No novelty claim, independent human review,
+P04 is the canonical home of the multiplier, local-zero and
+restricted Weyl inequivalence proofs; only their normalization
+and relevance to the common endpoint are recalled here. No novelty claim, independent human review,
 or external submission is made.
 
 \begin{thebibliography}{10}
@@ -547,5 +487,8 @@ arXiv:2201.01522v2.
 \bibitem{SuzukiSpectral} M. Suzuki, Spectral convergence associated
 with Weil's quadratic form, arXiv:2610.32704v1,
 equations (2.3), (2.8), (2.9) and Theorem 3.3.
+\bibitem{P04} Zetral research project, Shift and Heat Deformations
+of the Riemann Xi Function: Restricted Inequivalence Results,
+companion working manuscript P04, draft 0.3 (2026).
 \end{thebibliography}
 \end{document}
