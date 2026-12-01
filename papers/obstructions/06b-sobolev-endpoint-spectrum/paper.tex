@@ -13,7 +13,7 @@
 \newcommand{\tr}{\operatorname{tr}}
 \title{Sobolev Endpoint Couplings and Indexed Spectral Growth of the Paired Weil Form}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -65,8 +65,11 @@ $L^2$ eigenvalues of the closed Weil form.
 The Riesz vector $k_z$ for Fourier evaluation satisfies
 \[
  (1+|z|^2)|\F f(z)|^2
- \leq \left(\int_{-a}^a e^{-2dx}\,dx\right)\norm{f}_S^2
- \leq 2ae^a(1+u^2)^{-1}\norm{f}_S^2 .
+ \leq \left(\int_{-a}^a e^{-2dx}\,dx\right)\norm{f}_S^2 .
+\]
+Since $|d|\leq1/2$ and $1+|z|^2\geq1+u^2$, this gives
+\[
+ \norm{k_z}_S^2\leq 2ae^a/(1+u^2).
 \]
 Thus
 \[
