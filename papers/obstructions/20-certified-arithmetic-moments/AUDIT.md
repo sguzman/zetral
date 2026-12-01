@@ -1,0 +1,17 @@
+# P20 editorial audit
+
+Pinned baseline c304f72329654027a41faa273eb9b8fa0474941d; manuscript v0.3 source 31e2f217ca0122065c36f9dafff9264f92c18fcf. Retain one methods paper, not three numerical positivity papers.
+
+All nine principal intake entries M41.1–3, M42.1–3, M43.1–3 are represented. CME01–04 cover full-line/periodic Sobolev constants, supported power truncation, and the fixed constant-seed benchmark. BFA01–04 cover the jump/resonance first-moment correction and singularity-subtracted second moment. BSL01–04 cover step/affine model actions, block error propagation and two-cell parity benchmark. M40.3 is shared with P19 and should not be double-counted; its heat-matrix-specific estimates require separate coverage reconciliation.
+
+## Scoped checks
+- The full-line and periodic cutoff estimates are distinct. The generic fixed-degree truncation bound is conservative, not a useful small numerical error at the displayed cutoffs.
+- The finite matrix second moment retains the intermediate support projection. The continuum second moment is the physical squared action norm, not a squared first moment or full-circle symbol square.
+- Boundary jump and prime resonance corrections use fixed knot separations; the lifted action error is N^(-3/2) for BV and N^(-5/2) for continuous piecewise affine seeds. No mesh-uniform claim.
+- The historical restored N=8 first moment is negative only at finite cutoff, whereas the physical expectation is positive. The accelerated N=16 and N=32 enclosures are positive for the same trial.
+- The refined restored second moment endpoints 0.142693286914523747 and 0.147673233083609410 agree with BFA03 and BSL03; improvement is enclosure width, approximately 94.8%, not accuracy of an eigenvalue or timing.
+- Both restored two-cell Ritz diagonals are positive, but the residual inclusion intervals cross zero. No global positivity or negative eigenvalue certificate. The complement argument requires independently certified coercivity and retains the finite rank K action.
+- Historical V8 programs and exact outputs are at the pinned baseline: experiments/cme03-pole-free-moments.js, cme03-periodic-moments.js, bfa02-accelerated-first-moment.js, bfa03-lifted-second-moments.js, bsl03-two-cell-parity-moments.js. No fresh replay or independent rounding review in the editorial campaign.
+- Before publication: replay all five programs, compare exact integer outputs, audit interval series and endpoint inequalities, verify primary paired-form normalization and classical digamma remainder, compare logarithmic Laplacian FEM/quadrature prior art, and check PDF typesetting. No independent novelty finding or Lean verification. Selective formal arithmetic checks or explicit exclusions remain pending.
+
+This disposition does not incorporate the prospective next cell-complement campaign, which belongs to other intake entries. Current PDF generation is unconfirmed.
