@@ -2125,3 +2125,16 @@ the Hilbert space is constructed from the divisor and has no demonstrated
 theta-quotient correspondence. It is rejected as an independent
 Hilbert–Pólya construction. Full note:
 `research/operators/HP03-62-divisor-normal-operator-tautology.md`.
+
+## HP-03.62.123 — External RH verification narrows the operator problem (2026-12-01)
+
+The Lean FRO / Mathlib Initiative certifies the RH statement and Alpöge's Lean
+proof; Zetral has not replayed the archive. The reviewed roadmap uses
+arithmetic theta lifts to control period divisibility inside a Landau/Stepanov
+argument, and supplies no identified self-adjoint Xi operator. For the
+zero-independent theta-translate quotient, external RH removes the realness
+gate. Simplicity and the exact `T_theta` zero-set synthesis identity remain
+open. HP-03.62.96 gives a conditional sample-space model if those gates hold,
+but its form uses the zeros and is not an unconditional zero-independent
+Hilbert–Pólya construction. Full evidence and limits:
+`research/operators/HP03-62-external-RH-operator-reduction.md`.

@@ -2522,3 +2522,16 @@ uses the zeros as its Hilbert-space index and has no theta-quotient
 correspondence, it is not an independent Hilbert–Pólya construction. Full
 negative disposition:
 `research/operators/HP03-62-divisor-normal-operator-tautology.md`.
+
+## 2026-12-01 — HP-03.62.123 External RH result integrated into operator criteria
+
+Reviewed the Lean FRO / Mathlib certification and newer explanatory accounts.
+The certified RH theorem removes the realness condition from Zetral's
+theta-translate quotient criterion, but leaves simplicity and weighted
+spectral synthesis unresolved. The reviewed roadmap describes an arithmetic
+theta-lift/Stepanov argument and supplies no Hilbert–Pólya operator. Zetral's
+conditional sample-space model still depends on zero samples; no unconditional
+zero-independent operator has been constructed. No local Lean replay or
+independent audit of the new written account was performed.
+Full scope and next investigation:
+`research/operators/HP03-62-external-RH-operator-reduction.md`.

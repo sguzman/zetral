@@ -44,3 +44,30 @@ a trivially inhabited intermediate predicate alone is not a refutation of a
 closed derivation accepted by a sound checker. This does not replace the
 Lean FRO/Mathlib Initiative's existing external certification, nor constitute
 a Zetral replay or human reconstruction. Source: https://arxiv.org/abs/2611.37492.
+
+## Update — 2026-12-01: operator relevance and written accounts
+
+Rechecked the primary Lean FRO / Mathlib Initiative statement. It explicitly
+certifies the Mathlib RH statement and Alpöge's Lean proof after statement
+comparison, compilation, and kernel plus independent-checker validation. Zetral
+has not replayed or imported that archive.
+
+The 21 November *Roadmap to the Alpöge_Claude Lean Proof* describes a
+Landau/Stepanov-style arithmetic argument. Its theta lifts between definite
+unitary groups control divisibility of periods; the roadmap lists intermediate
+pieces still to be traced in a conventional exposition. Baiying Liu's
+27 November arXiv note, *On a complete written proof of the Riemann
+Hypothesis* (arXiv:2611.38136), says it follows Sernau's shorter arrangement
+and relies on published mathematics rather than the Lean formalization.
+Neither record, as inspected, provides a Hilbert space, a self-adjoint
+generator, or an operator spectral correspondence for Xi. This is a scope
+observation about those records, not an exhaustive impossibility claim.
+
+For Zetral, external RH discharges the real-zero condition in the
+theta-translate quotient criteria, but not simplicity or weighted zero-set
+synthesis. See `research/operators/HP03-62-external-RH-operator-reduction.md`
+for the exact reduction and remaining gates.
+
+Sources: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/;
+https://rh-lean-roadmap.github.io/rh-lean-roadmap/paper/roadmap.pdf;
+https://arxiv.org/abs/2611.38136.

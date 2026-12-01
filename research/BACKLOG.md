@@ -6,6 +6,17 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
+externally certified the RH statement and Alpöge's Lean proof; Zetral has not
+replayed it. This removes the real-zero gate from the theta-translate quotient
+route, but not simplicity or `T_theta` zero-set synthesis. Audit the exact
+weighted synthesis transfer first; pursue zero-independent construction of a
+closable dense intertwiner only if its full spectral correspondence can be
+made explicit. The reviewed arithmetic theta-lift proof route provides no
+identified self-adjoint Xi operator. Details and sources:
+`research/operators/HP03-62-external-RH-operator-reduction.md` and
+`literature/rh-2026-verification.md`.
+
 The noncompact boundary-smoothing subtrack excludes the Gaussian (.112),
 quartic (.113), all even polynomial dampers of degree at least four (.114),
 and the cosh damper (.115) at the test-space membership gate. The even-power
