@@ -12,7 +12,7 @@
 \newcommand{\norm}[1]{\lVert #1\rVert}
 \title{A Common Clark Endpoint for Shifted and Heat Deformations of the Riemann \texorpdfstring{$\xi$}{xi} Function}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
 \begin{document}
 \maketitle
 
@@ -202,6 +202,84 @@ This is a nontrivial common-space subspace limit after normalization.
 It is distinct from the unnormalized model-space collapse at zero shift.
 No operator resolvent convergence has yet been used.
 
+\section{Unnormalized collapse and the first-order kernel}
+To distinguish the two normalizations, write
+$\Theta_\omega^{\rm raw}(z)=
+\xi(1/2-\omega-iz)/\xi(1/2+\omega-iz)$.
+Under RH this is inner and tends locally uniformly
+to one in the upper half-plane. The raw projection
+onto its model space tends strongly to zero: the
+squared norm of the projection of a Hardy kernel
+at $w$ is $(1-|\Theta_\omega^{\rm raw}(w)|^2)/
+(4\pi\Im w)$, which tends to zero. Density of
+Hardy kernels and contractivity finish the proof.
+This is not the normalized subspace limit above.
+
+Put $s_z=1/2-iz$ and $L(s)=\xi'(s)/\xi(s)$.
+On fixed compact subsets of the upper half-plane,
+the zero-free analytic logarithm gives
+$\log\Theta_\omega^{\rm raw}(z)
+=-2\omega L(s_z)+O(\omega^3)$.
+Thus the raw model kernel divided by $\omega$ tends
+locally uniformly to
+\[
+K(z,w)=\frac{q(z)-\overline{q(w)}}{\pi(z-\bar w)},
+\qquad q(z)=iL(s_z).
+\]
+This kernel is positive semidefinite by passage to
+the limit. The paired Hadamard product under RH,
+with the multiplicity-weighted sum of reciprocal
+squared ordinates finite, gives
+\[
+q(z)=\sum_{\gamma>0}m_\gamma
+\left(\frac1{\gamma-z}+\frac1{-\gamma-z}\right).
+\]
+Here $\gamma$ runs over distinct positive ordinates;
+the center is not a zero, by the alternating zeta
+series at $1/2$. Let
+$\mu=\sum_{\gamma>0}m_\gamma(\delta_\gamma+
+\delta_{-\gamma})$. Then
+\[
+K(z,w)=\frac1\pi\int_{\mathbb R}
+\frac{d\mu(t)}{(t-z)(t-\bar w)}.
+\]
+The resulting RKHS is unitarily identified with
+$L^2(\mu)$ by the Cauchy transform
+\[
+(C_\mu g)(z)=\pi^{-1/2}\int\frac{g(t)}{t-z}\,d\mu(t).
+\]
+Indeed the feature vectors have dense span: an
+orthogonal vector has identically zero Cauchy
+transform in the upper half-plane. Cauchy--Schwarz
+and reciprocal-square summability give normal
+convergence off the discrete support, so analytic
+continuation and the residues force every coordinate
+to vanish. Multiplication by $t$ transports to a
+self-adjoint operator $D_0$ in this RKHS with domain
+the image of $\{g:\int t^2|g|^2d\mu<\infty\}$.
+Its inverse is compact and its eigenspaces are
+one-dimensional.
+
+Suzuki's RH-conditional global sampling unitary
+$S:H_W\to L^2(\mu)$ and inverse-compression theorem
+\cite{SuzukiSpectral} transport exactly:
+put $U=C_\mu S$ and $j_a^0=Uj_a$ for the isometric
+local embedding $j_a$ into $H_W$. Then
+\[
+D_{a,\pi}^{-1}=(j_a^0)^*D_0^{-1}j_a^0 .
+\]
+The domain of the global transported operator is
+$U\operatorname{Dom}D_W$, and the local inverse
+and its domain are unchanged by this unitary
+transport. On compact tests the embedding has the
+explicit formula
+$(Uf)(z)=\pi^{-1/2}\sum_\gamma
+m_\gamma\widehat f(\gamma)/(\gamma-z)$,
+where the sum now includes signed distinct ordinates.
+This does not establish convergence of the raw
+positive-shift generators or any zero-independent
+spectral construction.
+
 \section{Clark measure and the limiting scalar spectral model}
 Map $\C_+$ to the disk and write the limiting inner function as
 $\vartheta_0$. For Clark parameter $\alpha=-1$, the associated
@@ -256,6 +334,63 @@ boundary zeros. Hurwitz gives exactly $m$ simple real zeros of the
 positive-shift function inside; the contour integral of
 $-q_\omega/(2\pi i)$ converges to $m$. This establishes convergence of
 cluster masses, not by itself operator or resolvent convergence.
+
+\section{Counting measures and multiplicity-augmented limit}
+Under RH the positive-shift zeros of $A^\omega$ are
+real and simple, by the imported strict
+Hermite--Biehler property. Independently of the
+Herglotz atom masses above, the counting measures
+$\sum_{A^\omega(r)=0}\delta_r$ converge vaguely to
+$\sum_{F(r)=0}m_r\delta_r$: on disjoint small disks
+about the finitely many limiting zeros in a compact
+range, Rouch\'e counts exactly their analytic
+multiplicities, and uniform convergence excludes
+zeros on the remaining compact set.
+Thus fixed positive ordered roots
+$\lambda_{\omega,n}$ converge to the ordered
+positive ordinates repeated by their multiplicities,
+$\lambda_n^0$. The center is not a limiting zero,
+so positive ordering is preserved for sufficiently
+small $\omega$ at any fixed index.
+
+For the separate spectral-basis construction use
+$\mathcal H_{\rm mult}=\ell^2(\{(j,k,\pm):
+1\le k\le m_{\gamma_j}\})$.
+Let $T_0$ multiply the coordinates in the $j$th
+signed fiber by $\pm\gamma_j$, with domain the
+weighted square-summability domain of that diagonal.
+The inverse is Hilbert--Schmidt by the zero count.
+Choose orthonormal eigenvectors of each positive-shift
+self-adjoint extension and identify its $n$th
+positive and negative eigenvectors with the
+corresponding ordered repeated coordinates.
+These noncanonical unitaries $V_\omega$ give diagonal
+operators $V_\omega T_\omega V_\omega^{-1}$ with
+pointwise converging diagonal entries.
+At nonreal $z$ the resolvent entries are bounded
+by $1/|\Im z|$, so dominated convergence in
+$\ell^2$ proves strong-resolvent convergence to $T_0$.
+No natural eigenfunction convergence follows.
+
+The weighted scalar space embeds isometrically by
+$(Jc)_{\gamma,k}=c_\gamma$ into the repeated fibers.
+Its adjoint sums over the fiber and divides by
+$m_\gamma$. Consequently
+$J^*T_0^{-1}J$ is exactly scalar multiplication by
+$1/\gamma$ in $L^2(\mu)$. The arithmetic compression
+can therefore be written with $j_a^{\rm mult}=JSj_a$:
+\[
+D_{a,\pi}^{-1}=(j_a^{\rm mult})^*T_0^{-1}j_a^{\rm mult}.
+\]
+The extra $m_\gamma-1$ dimensions are orthogonal
+to the arithmetic observation line. This augmented
+limit is distinct from both the raw rescaled kernel
+and the normalized scalar Hardy-space Clark limit.
+Vague counting convergence alone does not imply
+either operator limit. In particular the existence
+of a scalar strong-resolvent limit does not preclude
+loss of geometric multiplicity through escaping
+directions.
 
 \section{Endpoint canonical system and its boundary average}
 The normalized Weyl quotients
@@ -375,15 +510,19 @@ The two limits differ. Thus fixed-spectral-parameter strong-resolvent
 convergence does not give uniformity in the spectral parameter, nor does
 it supply a finite-parameter intertwiner or zero-set equality.
 
-The entire construction assumes RH to obtain the Herglotz/HB families
+The endpoint and operator-limit constructions assume RH to obtain the Herglotz/HB families
 for all positive shifts and nonnegative heat times. The limit is built
 from the xi zero divisor; it is not independent of zero data. It does
 not identify the operators with Suzuki's original arithmetic Hamiltonians,
 prove convergence of those Hamiltonians, or yield a zero-independent
 Hilbert--Pólya operator. The scalar Clark model retains analytic
 multiplicity as measure weight; it does not create geometric multiplicity
-fibers. B3-12's augmented spectral-basis limit is a distinct construction.
-No novelty claim, independent human review, or external submission is made.
+fibers. The augmented spectral-basis limit above is a distinct construction.
+This AI-assisted manuscript under human direction retains Campaign 86
+alongside the normalized endpoint results of Campaign 88.
+The multiplier and local-zero comparison is shared with P04 and
+is not counted twice. No novelty claim, independent human review,
+or external submission is made.
 
 \begin{thebibliography}{10}
 \bibitem{Suzuki2012} M. Suzuki, \emph{A canonical system of differential
@@ -405,5 +544,8 @@ Math. 736 (2018), 285--315.
 \bibitem{LPW} M. Langer, R. Pruckner and H. Woracek, \emph{Canonical
 systems whose Weyl coefficients have regularly varying asymptotics},
 arXiv:2201.01522v2.
+\bibitem{SuzukiSpectral} M. Suzuki, Spectral convergence associated
+with Weil's quadratic form, arXiv:2610.32704v1,
+equations (2.3), (2.8), (2.9) and Theorem 3.3.
 \end{thebibliography}
 \end{document}
