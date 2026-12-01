@@ -2331,3 +2331,23 @@ complex measure on a compact neighborhood and applying .46 gives
 saturation can evade this route. No saturated counterexample or general
 synthesis theorem is established. Full proof:
 `research/operators/HP03-62-subcritical-quotient-synthesis.md`.
+
+## HP-03.62.64 — Boundary-carried quotient test
+
+Constructed `Q_+=exp(-i*pi*lambda/4)G(lambda)`, with `G` the Laplace
+transform of a nonzero compactly supported smooth real density. `F=L_wQ_+`
+is entire, has the full Xi zero divisor, and its restriction to the Fourier
+axis is Schwartz: the exponential gamma decay is exactly canceled on one
+half-axis, where `G(i*tau)` supplies rapid decay. The quotient has indicator
+`pi/4` in one vertical direction. This is not yet an element of `T_theta`:
+the exact inverse-Fourier weighted-tail seminorms are unresolved. A scoped
+prior-art audit found that Odinokov's real compact-support exponential-type
+synthesis theorem and Semenov's weighted-`L2` hereditary-completeness result
+do not directly establish anything for this weighted Frechet/LF topology.
+The candidate is the Schwartz limit of the inward complex-shift averages,
+which are already in the translate closure; this weaker convergence does not
+control the defining weighted seminorms.
+Next obtain a two-tail representation/asymptotic for the inverse transform
+and decide step membership. Do not call it a counterexample without proving
+membership and nonsynthesis. Full note:
+`research/operators/HP03-62-boundary-carrier-test.md`.

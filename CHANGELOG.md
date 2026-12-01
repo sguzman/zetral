@@ -1986,3 +1986,15 @@ that strict subcriticality on both sides implies translate synthesis via
 Fourier-Borel analytic functionals carried inside the theta strip. The
 saturated boundary case remains open. Full proof:
 `research/operators/HP03-62-subcritical-quotient-synthesis.md`.
+
+## 2026-12-01 — HP-03.62.64 boundary-carrier test
+
+Specified a saturated-indicator zero-jet quotient whose Fourier-axis values
+are Schwartz, reducing the next step to the exact inverse-Fourier weighted
+tail seminorms. The candidate is not claimed to lie in `T_theta`; a prior-art
+scope check also found no direct transfer from real compact-support
+exponential-type synthesis or unrelated weighted-`L2` completeness results.
+It is the Schwartz limit of inward complex-shift averages already in the
+translate closure, without established convergence in the defining weighted
+seminorms.
+Full record: `research/operators/HP03-62-boundary-carrier-test.md`.

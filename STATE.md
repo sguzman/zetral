@@ -190,6 +190,18 @@ The only possible unsynthesized branch left by this criterion saturates the
 critical indicator in at least one vertical direction; no such example is
 known. Full proof and limits:
 `research/operators/HP03-62-subcritical-quotient-synthesis.md`.
+HP-03.62.64 constructs an explicit saturated-indicator quotient model
+`Q_+=exp(-i*pi*lambda/4)G(lambda)` with `G` the transform of a nonzero smooth
+compactly supported real density. Its product with `L_w` has a Schwartz
+restriction to the Fourier axis and automatically satisfies all Xi zero
+jets. It is the Schwartz limit of inward complex-shift averages already in
+the translate closure. The decisive inverse-Fourier weighted seminorms are
+not yet controlled, so it is only a falsification target, not a `T_theta`
+example. Literature
+scope checks found no direct transfer from real compact-support exponential-
+type synthesis or unrelated weighted-`L2` hereditary-completeness results.
+Next derive the exact inverse-transform tails and test step membership. Full
+record: `research/operators/HP03-62-boundary-carrier-test.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

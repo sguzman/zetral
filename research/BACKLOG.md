@@ -104,6 +104,18 @@ exclude saturation or construct an actual saturated zero-jet example and
 test whether its boundary carrier is synthesizable. Keep the fixed-step and
 LF conclusions distinct. No general synthesis theorem is in hand.
 
+HP-03.62.64 gives a concrete test: `Q_+=exp(-i*pi*lambda/4)G(lambda)` for
+`G` the transform of a nonzero real `C_c^infinity` density. Then `F=L_w Q_+`
+has the required Xi zero jets and a Schwartz restriction to the imaginary
+axis, while one vertical indicator is exactly `pi/4`. Its inverse-Fourier
+weighted seminorms remain unknown, so it is not yet a `T_theta` example.
+Next derive its tails and either prove membership in one `T_a` or rule it out
+for every step; if membership holds, test convergence of inward shifts in the
+actual LF topology. Odinokov's real compact-support exponential-type
+synthesis theorem and Semenov's weighted-`L2` hereditary-completeness result
+do not directly cover this topology. Details and source audit:
+`research/operators/HP03-62-boundary-carrier-test.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that
