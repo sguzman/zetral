@@ -2418,3 +2418,13 @@ tail `log|phi(x)|=-x^2/(2sigma^2)+O(x log x)`. The candidate therefore lies
 outside every double-exponential test step. This is one negative result,
 not a general boundary-quotient obstruction. Full note:
 `research/operators/HP03-62-gaussian-boundary-smoothing-no-go.md`.
+
+## 2026-12-01 — HP-03.62.113 Quartic boundary smoothing rejected
+
+The inverse of the quartically damped boundary quotient has two lower
+saddles; the gamma cancellation in `exp(pi*tau/4)` makes the right saddle
+dominant and nonzero. Its tail is
+`log|phi_4(x)|=-C*x^(4/3)+O(x^(1/3) log x)`, so it also lies outside every
+double-exponential test step. The saddle
+analysis is manual and awaits independent review. Full note:
+`research/operators/HP03-62-quartic-boundary-smoothing-no-go.md`.

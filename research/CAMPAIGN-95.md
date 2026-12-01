@@ -2950,3 +2950,14 @@ nonzero limiting integral and the tail
 slow for every `T_a`, so this candidate is not an actual zero-jet element in
 the synthesis problem. Full manual derivation:
 `research/operators/HP03-62-gaussian-boundary-smoothing-no-go.md`.
+
+HP-03.62.113 tests the quartic entire multiplier `exp(-lambda^4)`. The
+dominant lower saddle `tau_+=(x/4)^(1/3)exp(-i*pi/6)` lies where the
+boundary exponential cancels the gamma decay; the competing lower saddle
+is suppressed by `exp(-pi*sqrt(3)*(x/4)^(1/3)/4+O(log x))`. The leading
+coefficient is nonzero because zeta tends to one in the saddle's right
+half-plane. The inverse tail is
+`log|phi_4(x)|=-3/(2*4^(4/3))*x^(4/3)+O(x^(1/3)log x)`, so this candidate
+also lies outside every `T_a`. The contour proof remains manual pending
+independent review. Full note:
+`research/operators/HP03-62-quartic-boundary-smoothing-no-go.md`.

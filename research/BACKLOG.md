@@ -359,7 +359,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Acceptance / verification:** Prove the leading contour integral is nonzero and establish a tail slower than every `exp(-a exp(2x))`; do not call this a synthesis counterexample because the candidate must first belong to `T_theta`.
   - **Progress (2026-12-01):** The shifted contour gives `J_y -> integral exp(-sigma^2*u^2/2+pi*u/4)du >0`, with `x=sigma^2*y+c_y`, `c_y=0.5 log(y/(2pi))+O(1/y)`. Hence `log|phi_sigma(x)|=-sigma^2*y^2/2-y/2+O(log y)=-x^2/(2sigma^2)+O(x log x)`, so the candidate lies in no `T_a`. Full note: `research/operators/HP03-62-gaussian-boundary-smoothing-no-go.md`.
   - **Status:** Closed negative result for this Gaussian multiplier only; general noncompact boundary quotients remain open.
-  - **Next investigation:** Test a different noncompact multiplier whose inverse tail can decay at least double-exponentially, or establish a general boundary-multiplier obstruction.
+  - **Next investigation:** A quartic entire multiplier was tested in .113 and excluded; next unify the finite even-degree polynomial smoothers or pivot if their saddle mechanisms do not extend.
+
+- **HP-03.62.113 — Quartic noncompact boundary smoothing:**
+  - **Question / hypothesis:** Does `exp(-lambda^4)` regularize the saturated boundary quotient enough to put its inverse in `T_theta`?
+  - **Evidence / prerequisites:** .112 excludes quadratic Gaussian smoothing; .63 says strict-indicator synthesis applies only after test-space membership; .64-.67 exclude compact boundary carriers.
+  - **Expected information gain:** Determine whether stronger Fourier-line damping changes the inverse-tail obstruction for a noncompact entire multiplier.
+  - **Design / falsification:** Analyze the inverse phase `-tau^4-i*x*tau`; track both lower saddles and the gamma/zeta prefactor `Xi(tau)exp(pi*tau/4)`. Use the right-half-plane Dirichlet series at the dominant saddle and compare the competing saddle before claiming a nonzero asymptotic.
+  - **Dependencies:** .61-.67/.112; NIST DLMF §§5.11, 25.2, 25.4; complex steepest descent.
+  - **Acceptance / verification:** Prove a nonzero dominant saddle and an inverse tail slower than `exp(-a exp(2x))`; audit all contour pieces and competing saddles. Outside `T_theta` is a candidate rejection only.
+  - **Progress (2026-12-01):** The saddles are `tau_±=(x/4)^(1/3)exp(-i*pi/6), (x/4)^(1/3)exp(-5i*pi/6)`. The factor `exp(pi*tau/4)` cancels the gamma decay at the right saddle and reinforces it at the left, making the right saddle dominant and nonzero. The resulting `log|phi_4|=-3/(2*4^(4/3))*x^(4/3)+O(x^(1/3)log x)`, so it misses every `T_a`. Full note: `research/operators/HP03-62-quartic-boundary-smoothing-no-go.md`.
+  - **Status:** Manual negative result for this quartic multiplier; contour geometry and uniform prefactor estimates need independent review.
+  - **Next investigation:** Derive the corresponding saddle pattern for all even polynomial dampers, or find a non-polynomial multiplier outside this obstruction family.
 
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem

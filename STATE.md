@@ -2011,3 +2011,13 @@ Gaussian integral. It yields
 `-x^2/(2sigma^2)+O(x log x)`. Therefore `phi_sigma` is outside every `T_a`.
 This rejects one regularization, not all saturated quotients. Full note:
 `research/operators/HP03-62-gaussian-boundary-smoothing-no-go.md`.
+
+HP-03.62.113 tests the quartic multiplier
+`Q_4=exp(-i*pi*lambda/4-lambda^4)`. Its inverse has two lower saddles at
+`tau_±=(x/4)^(1/3)exp(-i*pi/6), (x/4)^(1/3)exp(-5i*pi/6)`. The completed
+gamma factor is canceled by `exp(pi*tau/4)` at the right saddle but
+reinforced at the left, leaving a nonzero dominant term with
+`log|phi_4(x)|=-3/(2*4^(4/3))*x^(4/3)+O(x^(1/3)log x)`. It lies outside
+every `T_a`. The steepest-descent details remain manual and need independent
+review; this is one multiplier only. Full note:
+`research/operators/HP03-62-quartic-boundary-smoothing-no-go.md`.
