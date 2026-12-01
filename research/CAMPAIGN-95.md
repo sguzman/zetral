@@ -3101,3 +3101,15 @@ is still precisely the unresolved `T_theta` synthesis statement. Thus this
 regularization is a useful alternative description, not a zero-independent
 Hilbert–Pólya construction. The local approximate-identity proof and limits
 are in `research/operators/HP03-62-regularized-real-zero-measure.md`.
+
+## HP-03.62.122 — Full-divisor multiplication is an RH tautology
+
+Defined the normal multiplication operator on the multiset of all complex
+Xi zeros, with each zero repeated by its analytic multiplicity. It is
+self-adjoint exactly when every zero is real, so RH is equivalent to its
+self-adjointness. The full divisor measure is also
+`(2*pi)^(-1)Delta log|Xi|` by local holomorphic factorization. This provides
+an exact equivalent formulation, but the Hilbert space is built from the
+divisor itself and no theta-quotient correspondence is established; it is
+therefore rejected as a Hilbert–Pólya construction. Full audit:
+`research/operators/HP03-62-divisor-normal-operator-tautology.md`.

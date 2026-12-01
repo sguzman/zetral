@@ -2512,3 +2512,13 @@ conditional sample construction and retains the same RH, simplicity and
 synthesis barriers; it does not detect off-line zeros. Full derivation and
 negative disposition:
 `research/operators/HP03-62-regularized-real-zero-measure.md`.
+
+## 2026-12-02 — HP-03.62.122 Full-divisor operator rejected
+
+Audited the normal multiplication operator on the full Xi divisor. Its
+self-adjointness is equivalent to RH by construction, and the divisor measure
+is the classical distribution `(2*pi)^(-1)Delta log|Xi|`. Since this model
+uses the zeros as its Hilbert-space index and has no theta-quotient
+correspondence, it is not an independent Hilbert–Pólya construction. Full
+negative disposition:
+`research/operators/HP03-62-divisor-normal-operator-tautology.md`.

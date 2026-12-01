@@ -2116,3 +2116,12 @@ root-chain classes at multiple zeros; under RH/simplicity, injectivity still req
 translate-synthesis equality. This is an alternative formula, not an
 independent operator construction. Full audit:
 `research/operators/HP03-62-regularized-real-zero-measure.md`.
+
+HP-03.62.122 examined the full complex divisor as a spectral model. The
+normal multiplication operator on all Xi zeros, repeated by analytic
+multiplicity, is self-adjoint iff RH; equivalently the divisor measure is
+`(2*pi)^(-1)Delta log|Xi|`. This is an exact but tautological RH criterion:
+the Hilbert space is constructed from the divisor and has no demonstrated
+theta-quotient correspondence. It is rejected as an independent
+Hilbert–Pólya construction. Full note:
+`research/operators/HP03-62-divisor-normal-operator-tautology.md`.

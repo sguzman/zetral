@@ -22,10 +22,12 @@ positive-definite Fourier-hyperfunction null features. HP-03.62.119 gives the
 operator-level version, and .120 shows closability transfers the source
 average from the dense compact-test core. HP-03.62.121 tests a regularized
 real-zero measure; it reproduces the known sample model and retains its RH,
-simplicity and synthesis barriers. Next seek a zero-independent closable
-translation intertwiner with dense, faithful image, or a different operator
-route that derives rather than prescribes its spectrum. A domain spanned by
-listed Xi roots is not an acceptable construction.
+simplicity and synthesis barriers. .122 shows that the full-divisor
+multiplication model only restates RH as self-adjointness. Next seek a
+zero-independent closable translation intertwiner with dense, faithful
+image, or a genuinely different operator route that derives rather than
+prescribes its spectrum. A domain or Hilbert space built from listed Xi roots
+is not an acceptable construction.
 
 ### Current execution priority — XCV / HP-03.62
 
