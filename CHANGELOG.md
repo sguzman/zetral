@@ -2428,3 +2428,14 @@ dominant and nonzero. Its tail is
 double-exponential test step. The saddle
 analysis is manual and awaits independent review. Full note:
 `research/operators/HP03-62-quartic-boundary-smoothing-no-go.md`.
+
+## 2026-12-02 — HP-03.62.114 Even polynomial boundary smoothing family
+
+Extended the quartic boundary-smoothing asymptotic to all even damping
+degrees `p>=4`, with a leading stretched-exponential rate and an exponentially
+dominant right saddle after the Xi boundary factor is included. The bare
+super-Gaussian saddle pair is established prior art (Boyd 2014); the amplitude
+transfer remains a manual argument requiring independent contour audit. The
+family lies outside every `T_b`, so it does not supply a synthesis
+counterexample. Next: a non-polynomial double-exponential Fourier damper.
+Full note: `research/operators/HP03-62-even-polynomial-boundary-smoothing-no-go.md`.

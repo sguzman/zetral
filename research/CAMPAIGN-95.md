@@ -2961,3 +2961,19 @@ half-plane. The inverse tail is
 also lies outside every `T_a`. The contour proof remains manual pending
 independent review. Full note:
 `research/operators/HP03-62-quartic-boundary-smoothing-no-go.md`.
+
+## HP-03.62.114 — Even polynomial boundary smoothing family
+
+For every even degree `p>=4`, the quotient multiplier
+`exp(-i*pi*lambda/4+(-1)^(p/2+1)*a*lambda^p)`, `a>0`, restricts to a Schwartz
+Fourier-line product while retaining the Xi divisor. The standard
+super-Gaussian saddle pair has equal phase action; the factor
+`exp(pi*tau/4)` suppresses the left saddle by `exp(-pi*R*cos(delta)/2)`,
+where `R=(x/(pa))^(1/(p-1))` and `delta=pi/(2(p-1))`. At the surviving right
+saddle the zeta factor tends to one. The predicted inverse tail is
+`log|phi(x)|=-C_(p,a)*x^(p/(p-1))+O(x^(1/(p-1))*log x)`, so this entire family
+misses every `T_b` step. Boyd (2014) is prior art for the bare even-power
+Fourier saddle pair; the Xi-amplitude transfer is a manual argument, not a
+machine-checked theorem, and its uniform contour estimates need independent
+review. This is not a synthesis counterexample. Full note:
+`research/operators/HP03-62-even-polynomial-boundary-smoothing-no-go.md`.

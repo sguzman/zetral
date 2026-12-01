@@ -2021,3 +2021,15 @@ reinforced at the left, leaving a nonzero dominant term with
 every `T_a`. The steepest-descent details remain manual and need independent
 review; this is one multiplier only. Full note:
 `research/operators/HP03-62-quartic-boundary-smoothing-no-go.md`.
+
+HP-03.62.114 extends this manual saddle comparison to every even polynomial
+damping degree `p>=4`: the established bare super-Gaussian saddle pair has
+equal phase decay, but the boundary exponential suppresses the left saddle
+relative to the right by `exp(-pi*R*cos(delta)/2)`. The resulting inverse has
+`log|phi(x)|=-C*x^(p/(p-1))+O(x^(1/(p-1))*log x)` and lies outside every
+double-exponential test step. Boyd's 2014 paper already supplies the bare
+even-power Fourier saddle geometry; no novelty is claimed for that. Transfer
+to the Xi amplitude is manual and needs independent contour-error review.
+This closes the finite even-polynomial damping family only. Next test the
+non-polynomial multiplier `exp(-exp(-lambda^2))`. Full note:
+`research/operators/HP03-62-even-polynomial-boundary-smoothing-no-go.md`.

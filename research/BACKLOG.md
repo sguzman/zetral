@@ -1,10 +1,21 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-12-01. This is a prioritized queue, not a claim that any open
+Updated: 2026-12-02. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
+
+The noncompact boundary-smoothing subtrack now excludes the Gaussian
+(.112), quartic (.113), and all even polynomial dampers of degree at least
+four (.114), at the test-space membership gate. The even-power saddle geometry
+is prior art (Boyd 2014); only the Xi-amplitude asymmetry is the project
+calculation, still awaiting independent contour review. The next bounded
+question is whether the genuinely non-polynomial Fourier-line damping
+`exp(-exp(tau^2))`, from quotient `exp(-exp(-lambda^2))`, produces any stronger
+inverse tail. Acceptance requires a justified contributing-saddle analysis
+and comparison with `exp(-b*exp(2x))`; no synthesis conclusion follows unless
+the inverse actually lies in a `T_b` step.
 
 ### Current execution priority — XCV / HP-03.62
 
