@@ -1332,13 +1332,19 @@ inert proof export accepted by Lean's kernel and other checkers. Michael
 Rubinstein's page reports further checks of the original and a shorter Lean
 version. Zetral did not reproduce these builds. His 2026-11-29 outline
 identifies an inert-prime sum reduction and three deep Lean theorems A–C
-feeding a main inequality `(M)`; the human-readable outline does not prove
-those theorems. Schiller's dependency audit confirms a trivial geometry
+feeding a main inequality `(M)`; the outline did not prove those theorems. A
+new 2026-11-27, 603-page arXiv preprint by Baiying Liu gives a full written
+account following Sernau's shorter arrangement. Zetral checked only its final
+twist-selection exponent and reciprocal-sum counting step; the theta
+mean-square estimate and full proof remain unaudited. Schiller's dependency
+audit confirms a trivial geometry
 predicate on the dependency path but explicitly does not establish invalidity
 or certify the proof. This result changes the external RH status but does not
 provide the separate Hilbert–Pólya operator sought here. Active HP-03.58
 continues; secondary audit EXT-LRH-01 is recorded in `research/BACKLOG.md`.
 Source map and limits: `research/discovery/2026-11-30-alpoge-lean-rh-status-and-research-route.md`.
+Update and scoped exponent audit:
+`research/discovery/2026-12-01-liu-written-rh-proof-exponent-audit.md`.
 
 ## HP-03.58.2 checkpoint — pinned interval toolchain prepared
 
