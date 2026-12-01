@@ -43,9 +43,10 @@ quotient class remain open. Proof and limits:
 ## 2026-12-01 — HP-03.62.46 imaginary-shift average
 
 Integrated the holomorphic theta-translate curve against finite complex
-measures on compact subsets of its parameter disk. These features remain in
-the closure of real translates; the moment estimate places their quotients
-inside the existing coefficient class.
+measures on compact subsets of its holomorphy strip, using finite disk covers
+and real translation covariance. These features remain in the closure of
+real translates; disk-supported quotients satisfy the existing coefficient
+condition.
 The imaginary-segment example gives `sin(epsilon*lambda)/(epsilon*lambda)`,
 which grows exponentially on the imaginary axis and is not a compactly
 supported real-distribution transform. This is a sufficient class, not a

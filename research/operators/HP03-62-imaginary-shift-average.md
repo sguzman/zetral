@@ -1,7 +1,8 @@
 # HP-03.62.46 — Complex-parameter measure averages in the real translate closure
 
-Date: 2026-12-01. Status: explicit sufficient family proved in one weighted
-Frechet step; no general quotient characterization or operator construction.
+Date: 2026-12-01. Status: local disk family proved in one weighted Frechet
+step and compact supports throughout the holomorphy strip reduced to it;
+no general quotient characterization or operator construction.
 
 ## Question
 
@@ -75,15 +76,45 @@ the real line: for such a distribution the Paley–Wiener–Schwartz bound is
 `|G(lambda)|<=C(1+|lambda|)^N exp(R |Re(lambda)|)`, which is polynomial on
 `lambda=i y`.
 
+## Extension to compact supports throughout the holomorphy strip
+
+The local disk construction extends to every finite complex measure `mu`
+supported on a compact subset of
+
+    S = {z in C : |Im(z)| < pi/4}.
+
+Put `b=max_(z in supp mu)|Im(z)|<pi/4`, and choose
+`b<r0<r1<pi/4`. Compactness lets us cover the support by finitely many
+open disks of radius `r0` centered at real points `u_j`, then split `mu`
+into finitely many measures `mu_j` supported in the corresponding closed
+disks. Each translated support is a compact subset of `|v|<r1`. Write
+`z=u_j+v`. Then
+
+    F(z)(x)=w(x-u_j-v)=F(v)(x-u_j).
+
+The local disk theorem puts `integral F(v) dmu_j(z)` in the `T_a`-closure
+of local real translates. Translation by `u_j` is continuous on
+`T_theta` (it maps between weighted levels), so
+`integral F(z) dmu_j(z)` belongs to the `T_theta`-closure of real
+translates. Summing the finite pieces proves the claim for `mu`.
+
+The quotient remains
+`G_mu(lambda)=integral exp(lambda*z)dmu(z)`, an entire function of
+exponential type at most `max_(supp mu)|z|`. This strip-wide formulation
+uses local holomorphy and translation covariance only; it does not identify
+the full translate closure or settle zero-jet synthesis.
+
 ## Scope and checks
 
 - This is an exact analytic construction, not a numerical observation. It
   uses common-step holomorphy of the translate curve, continuity of the
   Laplace functional, and theta decay needed to shift the integration
   contour.
-- The finite-complex-measure class is contained in the HP-03.62.45
-  coefficient class by the moment bound above. It gives a geometric
-  representation of a subfamily, not a larger class or full criterion.
+- Measures supported in the disk about zero are contained in the
+  HP-03.62.45 coefficient class by the moment bound above. General compact
+  supports in the strip reduce to finitely many real translates of that
+  local class; no single fixed-delta coefficient condition is asserted for
+  the full strip family.
 - The extra zeros of `G_mu` are allowed; `L_(phi_mu)` still
   vanishes on the Xi divisor with its multiplicities because it contains
   `L_w` as a factor.

@@ -157,9 +157,10 @@ translates explicitly show the condition is not necessary. Full argument:
 `research/operators/HP03-62-analytic-multiplier-class.md`.
 
 HP-03.62.46 proves that integrating the holomorphic translate curve against
-any finite complex measure on a compact subset of its parameter disk gives a
-feature in the local real-translate closure, with an exponential-type
-quotient. The imaginary-segment example is real-valued, has quotient
+any finite complex measure on a compact subset of its holomorphy strip
+`|Im(z)|<pi/4` gives a feature in the real-translate closure, by a finite
+disk cover and translation covariance. The quotient is exponential type.
+The imaginary-segment example is real-valued, has quotient
 `sin(epsilon*lambda)/(epsilon*lambda)`, and grows exponentially on the
 imaginary Laplace axis, excluding compactly supported real-distribution
 representation. This gives no general synthesis criterion. Note:
