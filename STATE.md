@@ -1831,3 +1831,14 @@ within the already established moment class, not the general infinite-rank
 case. Next target features beyond polynomial growth and test the flat-moment
 branch with explicit topology and root-image existence. Full note:
 `research/operators/HP03-62-chirp-kernel-moment-falsification.md`.
+
+HP-03.62.95 examined a different zero-independent route: the quotient of
+`T_theta` by the closed span of real translates of `w`. Fourier jets show
+that a zero of multiplicity `m` contributes `m` independent nonzero root
+classes, and the induced translation generator acts on them as a Jordan
+block. Any faithful Hilbert embedding that makes translations a strongly
+continuous unitary group would therefore force every Xi zero parameter real
+and simple. This gives a precise conditional RH criterion and an extra
+simplicity obstruction for this quotient route; it does not construct the
+Hilbert norm, and multiple zeros have not been ruled out. Full note:
+`research/operators/HP03-62-translation-quotient-unitarity-obstruction.md`.

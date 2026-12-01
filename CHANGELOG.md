@@ -2251,3 +2251,11 @@ nonzero zeroth theta moment forces high positive-root cross-Grams to remain
 nonzero by the established root-ODE limit. The result falsifies this
 candidate, not general variable kernels. Full application:
 `research/operators/HP03-62-chirp-kernel-moment-falsification.md`.
+## 2026-12-01 — HP-03.62.95 theta-translate quotient criterion
+
+Derived a route-specific criterion: a faithful Hilbert realization of the
+theta-translate quotient with unitary translations would force every Xi zero
+parameter to be real and simple. Multiple zeros create nontrivial Jordan
+chains and obstruct self-adjointness. The Hilbertization is not constructed.
+Full derivation:
+`research/operators/HP03-62-translation-quotient-unitarity-obstruction.md`.

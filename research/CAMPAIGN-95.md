@@ -2734,3 +2734,18 @@ class is not enough. Full application:
 `research/operators/HP03-62-chirp-kernel-moment-falsification.md`.
 Next move beyond polynomial-growth features and test the flat-moment branch
 under a topology that still defines root images.
+
+## HP-03.62.95 — Unitary theta-translate quotient obstruction
+
+For `Q=T_theta/closure(span{w(.-t)})`, Fourier jets at a zero of order `m`
+show that the first `m` parameter root-chain classes are independent and
+nonzero. The induced translation generator has a Jordan block of size `m`.
+A faithful Hilbert embedding intertwining translations with a strongly
+continuous unitary group would make its generator self-adjoint, forcing all
+zero parameters real and all multiplicities one. This is a conditional
+criterion plus a multiplicity obstruction for this quotient construction;
+the Hilbertization itself remains open. Full derivation:
+`research/operators/HP03-62-translation-quotient-unitarity-obstruction.md`.
+Next investigate whether any natural Hilbert seminorm on the zero-independent
+quotient can be positive, translation-invariant, and injective on all root
+chains; a multiple zero would falsify this route outright.
