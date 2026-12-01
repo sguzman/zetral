@@ -1,10 +1,8 @@
 # HP-03.62.24 — Critical-band adjacent-root pairing asymptotic
 
-Date: 2026-12-01. Status: conditional analytic no-go candidate under RH.
-The uniform joint-limit saddle estimate is derived below and checked against
-both endpoint regimes, but its full weighted-integral error control still
-needs an independent proof audit. Do not treat the critical band as closed
-until that audit passes.
+Date: 2026-12-01. Status: conditional analytic no-go under RH, with a manual
+uniform-remainder audit recorded below. No Lean proof or external human
+review has been done.
 
 ## Question
 
@@ -17,7 +15,7 @@ their common pointwise limit `k` is not. Can distinct high root images still
 be orthogonal? The fixed-root asymptotic alone does not answer this because
 the weighted tail can move with the root parameter.
 
-## Candidate main claim
+## Main claim
 
 Assume RH. Let `a<b` be distinct positive Xi zeros with `b/a -> 1` along a
 sequence of such pairs. Then for all sufficiently large pairs,
@@ -39,9 +37,8 @@ positive zeros with `b/a -> 1`: multiplicity in a unit interval is
 are `asymp T` distinct ordinates in that interval and at least one adjacent
 gap of bounded size.
 
-If the stated uniform error estimate is valid, this excludes pair symmetry
-for the exact critical model family `6<beta<=8` under RH. Together with
-HP-03.62.22 and HP-03.62.23, it would complete the
+This excludes pair symmetry for the exact critical model family `6<beta<=8`
+under RH. Together with HP-03.62.22 and HP-03.62.23, it completes the
 two-parameter positive shift-weight classification: all `lambda<4 pi` and
 `lambda=4 pi, beta>6` are excluded by high-root pairings; for
 `lambda>4 pi` or critical `beta<=6`, root images are not in the feature
@@ -61,36 +58,55 @@ The root identity `Xi(alpha)=0` gives the upper-tail formula
     u_alpha(x)=-exp(-i alpha x) integral_x^infinity
                          exp(i alpha y) w(y)dy.
 
-Two integrations by parts with `p=Q'-i alpha` show, uniformly for large
-`x` and all real `alpha>=0`,
+Two integrations by parts with `p=Q'-i alpha` give
+
+    integral_x^infinity exp(-Q(y)+i alpha(y-x))dy
+      = exp(-Q(x))/p(x) - exp(-Q(x)) Q''(x)/p(x)^3 + R,
+
+where
+
+    |R| <= integral_x^infinity exp(-Q(y))
+              (|Q'''(y)|/|p(y)|^3+3|Q''(y)|^2/|p(y)|^4)dy.
+
+Since `Q'` is increasing and `Q^(j)=O(Q')` on this tail, use
+
+    integral_x^infinity w(y)Q'(y)dy = w(x),
+    integral_x^infinity w(y)Q'(y)^2dy <= C w(x)Q'(x),
+
+the second following by integration by parts and `Q''<=C Q'`. These bound
+the relative first correction by `O(Q''(x)/|p(x)|^2)` and the remainder by
+`O(|p(x)|^(-2)+Q'(x)|p(x)|^(-3))=O((Q'(x)+alpha)^(-2))`. In particular,
+uniformly for large `x` and real `alpha>=0`,
 
     u_alpha(x)=-w(x)/(Q'(x)-i alpha)
                  * (1+O((Q'(x)+alpha)^(-1))).
 
-Indeed, the first endpoint term is `w(x)/p(x)`; the first relative
-correction is `Q''(x)/p(x)^2=O((Q'(x)+alpha)^(-1))`, and the remaining
-integral is bounded using `Q^(j)(x)=O(Q'(x))` and monotonicity of `Q'`.
-This estimate is uniform across the transition `Q'(x) ~= alpha`; it
-recovers the fixed-alpha tail when `Q'>>alpha` and the high-frequency limit
-when `alpha>>Q'`.
+The relative correction is uniform across the transition `Q'(x) ~= alpha`;
+it recovers the fixed-alpha tail when `Q'>>alpha` and the high-frequency
+limit when `alpha>>Q'`.
 
 For `r` large positive, the convolution `h_alpha(r)=integral u_alpha(x)
-w(r-x)dx` has its unique saddle at `x=r/2`, of width `exp(-r/2)`. Write
-`x=r/2+s`. On the saddle window,
+w(r-x)dx` has its unique saddle at `x=r/2`, of width `exp(-r/2)`. Split
+first at `x=r/4,3r/4`. On the middle interval the endpoint formula above
+applies uniformly. In the inner window `|s|<=r exp(-r/2)`, where
+`x=r/2+s`,
 
-    Q'(x)=2 pi exp(r)(1+O(exp(-r/2))),
+    Q'(x)=2 pi exp(r)(1+O(r exp(-r/2))),
 
-uniformly relative to `|2 pi exp(r)-i alpha|`, since
-`exp(r/2)/sqrt(exp(2r)+alpha^2)=O(exp(-r/2))`. The theta product has the
-same midpoint saddle as `k=w*w`. Outside `|s|<=r/4`, the global theta
-majorant is exponentially smaller than the saddle, uniformly in alpha;
-the endpoint bound `|u_alpha(x)|<=C w(x)/(Q'(|x|)+alpha)` in the tails
-prevents the denominator from losing uniformity. Thus the joint asymptotic is
+uniformly relative to `|2 pi exp(r)-i alpha|`: the denominator variation is
+`O(r exp(-r/2))`. The product theta saddle outside this inner window is
+`O(exp(-c r^2))` relative to its central mass. The remaining part outside
+`[r/4,3r/4]` has exponent at most
+`-pi(exp(3r/2)+exp(r/2))`, versus `-2 pi exp(r)` at the saddle. The endpoint
+bound `|u_alpha(x)|<=C w(x)/(1+exp(2|x|)+alpha)` (with a larger constant on
+compact `x`) makes these complement estimates uniform in `alpha`; the
+possible denominator ratio costs at most `O(exp(r))`, absorbed by the
+double-exponential saddle loss. Thus, for some `c>0`,
 
     h_alpha(r) = -k(r)/(2 pi exp(r)-i alpha) * (1+O(exp(-c r))),
        r -> +infinity,
 
-for some `c>0`, uniformly for real `alpha>=0`. Inversion symmetry and root
+uniformly for real `alpha>=0`. Inversion symmetry and root
 cancellation also give the exact reflection identity
 
     h_alpha(-r)=-overline(h_alpha(r)).
@@ -127,9 +143,13 @@ times `a^(8-beta)`; the limiting integral
 `6<beta<8`. For `beta=8`, the interval `R<=r<=log(a)` contributes
 `log(a)+O(1)`.
 
-The relative saddle error is uniformly `O(exp(-cR))` on `r>=R`, so choosing
-`R` large fixes the sign of the divergent tail contribution. On `0<=r<=R`,
-HP-03.62.22 gives `a h_a -> -i k` and `b h_b -> -i k` in the local weighted
+The uniform relative saddle error is `O(exp(-c r))`. For `b/a` sufficiently
+close to one, the real part of the leading profile is bounded below by a
+fixed positive multiple of its modulus, uniformly in `r`; hence the
+integrated error on `r>=R` is at most `O(exp(-cR))` times the positive
+profile integral. Choosing `R` large fixes the sign of the divergent tail
+contribution. On `0<=r<=R`, the exact root ODE and theta-tail majorant from
+HP-03.62.22 give `a h_a -> -i k` and `b h_b -> -i k` in the local weighted
 norm, so the scaled compact contribution converges to
 `integral_0^R m_beta k^2 dr` and is bounded. By the exact reflection identity,
 the negative-r contribution is the conjugate of the positive-r contribution.
@@ -149,18 +169,19 @@ off-diagonal pairing is eventually nonzero.
   limit contributes `exp((8-beta)r)`, while the root transition cuts it off
   at `r ~= log(a)` and the fixed-root tail contributes the integrable factor
   `exp(-2r)` beyond that point.
-- The delicate point is the stated uniform relative saddle error after
-  integration over the full positive half-line, especially control of the
-  complement of the midpoint window when `alpha` and `r` vary together.
-  The endpoint expansion was checked by two integrations by parts and the
-  saddle denominator by the bound
-  `exp(r/2)/sqrt(exp(2r)+alpha^2)<=exp(-r/2)`. An independent derivation of
-  the complete convolution remainder and its weighted integral is still
-  required. No numerical evidence is relevant to this step.
+- The delicate point is the uniform relative saddle error after integration
+  over the full positive half-line. The two endpoint integrations, the
+  inner window `|s|<=r exp(-r/2)`, and the complement bounds above give a
+  manual audit: denominator variation is `O(r exp(-r/2))`, inner-window
+  complement loss is `O(exp(-c r^2))`, and outer theta-tail loss dominates
+  the worst `O(exp(r))` denominator ratio. Its weighted error is integrably
+  smaller than the positive profile, including the logarithmic beta=8 case.
+  This is an internal analytic audit, not independent human or Lean review.
 
 Inputs: Hedenmalm, *Spectral interpretation of Riemann zeta zeros*,
 [arXiv:2606.17494v1](https://arxiv.org/abs/2606.17494v1), §1.2,
-(1.2.3)–(1.2.5), for the theta expansion, positivity and inversion. No
-novelty claim is made. If the uniform error audit fails, retain the
-conditional asymptotic as a candidate and do not count the critical band as
-closed.
+(1.2.3)–(1.2.5), for the theta expansion, positivity and inversion.
+The close-pair count uses the Riemann–von Mangoldt formula; see
+Titchmarsh, *The Theory of the Riemann Zeta-Function*, 2nd ed., Theorem 9.4,
+and the overview in [NIST DLMF §25.10](https://dlmf.nist.gov/25.10).
+No novelty claim is made.

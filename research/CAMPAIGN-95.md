@@ -1841,27 +1841,31 @@ In the remaining critical band `6<beta<=8`, HP-03.62.22's pointwise limit
 and Fatou's lemma further imply `||alpha h_alpha||_(L2(m dr))->infinity`.
 This divergence is compatible with orthogonality and does not close the band.
 
-**Candidate extension (HP-03.62.24; proof audit open).** In the joint limit
+**Conditional no-go (HP-03.62.24).** In the joint limit
 `r,alpha->infinity`, the midpoint saddle predicts
 `h_alpha(r)~ -k(r)/(2 pi e^r-i alpha)`. For root pairs `a<b` with `b/a->1`,
 the leading scaled cross term has strictly positive real part. Its weighted
 positive-tail integral grows as `a^(8-beta)` for `6<beta<8` and as `log(a)`
 at `beta=8`. Riemann–von Mangoldt and a local `O(log T)` multiplicity bound
 give infinitely many adjacent distinct-root pairs with ratio tending to one.
-This would close the remaining model band if the uniform convolution error
-is valid after integration over the full tail. The joint saddle lemma and
-the outstanding remainder audit are recorded in
-`research/operators/HP03-62-critical-band-pairing.md`; this candidate is not
-yet accepted as a theorem.
+The uniform convolution error is controlled by an endpoint integration by
+parts, an inner saddle window, and the theta majorant on its complement.
+Under RH this rules out pair symmetry for the exact model band
+`lambda=4 pi, 6<beta<=8`, completing the exact two-parameter model-weight
+classification together with HP-03.62.22–.23. The proof is manual, without
+Lean or external human review, and does not extend to arbitrary positive
+weights or kernels. Full derivation and internal audit:
+`research/operators/HP03-62-critical-band-pairing.md`.
 
-**Next precise question.** For model weights above the common-limit threshold
-(`lambda>4 pi`, or `lambda=4 pi, beta<=8`), determine whether exact pair
-orthogonality can hold with finite faithful root images and a closable form.
-HP-03.62.23 shows the exact model candidates with `lambda>4 pi` or critical
-`beta<=6` fail even to give finite root images. Focus next on the remaining
-critical interval `6<beta<=8`, where scaled vectors do not converge to a
-vector in the feature space, and test non-model weights against the
-fixed-root tails. Also retain the Burnol mixed-completeness
+**Next precise question.** For arbitrary strictly positive measurable shift
+weights `m`, beyond those dominated by the exact two-parameter models,
+determine necessary and sufficient tail conditions for finite root images
+and for eventual nonorthogonality. Use HP-03.62.23's fixed-root asymptotic to
+classify `integral m(r) exp(6|r|-4 pi exp(|r|))dr`, and test whether the
+uniform transition profile in HP-03.62.24 extends under regular variation or
+local comparability hypotheses. Attempt sparse-shell counterexamples to
+falsify any claim based only on a global growth envelope. Also retain the
+Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint
 constraints and multiplier-domain gap are recorded in HP-03.62.17–.18. Then

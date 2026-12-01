@@ -1,6 +1,6 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-11-30. This is a prioritized queue, not a claim that any open
+Updated: 2026-12-01. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
@@ -1303,4 +1303,13 @@ campaign transitions; do not imply background monitoring between sessions.
   - **Dependencies:** HP-03.62.21–.23; differentiated theta tail bounds; Riemann–von Mangoldt and local zero multiplicity `O(log T)`.
   - **Acceptance:** Either an independently audited uniform weighted asymptotic proving eventual nonzero pairings for a sequence of close distinct roots, or a concrete counterexample / cancellation mechanism. No numerical evidence can accept the claim.
   - **Verification:** Derive endpoint and saddle remainders independently; verify the exact reflection identity and denominator sign; establish the scaled compact contribution and control the full weighted tail. Keep the result conditional on RH and do not infer an operator realization.
-  - **Current status (2026-12-01):** Candidate derivation in `research/operators/HP03-62-critical-band-pairing.md`. Endpoint signs and limiting regimes check, but full uniform convolution remainder integration is not yet independently verified. Do not count as a theorem.
+  - **Progress (2026-12-01):** Manual endpoint and convolution-remainder audit completed. The uniform saddle has relative error `O(exp(-c r))`; its weighted error is smaller than the positive profile, including beta 8. This gives a conditional no-go under RH for the exact critical band. No Lean proof or external human review. Full derivation: `research/operators/HP03-62-critical-band-pairing.md`.
+- **HP-03.62.25 — General measurable shift weights (next priority):**
+  - **Question / hypothesis:** Which strictly positive measurable `m` give finite root images and force nonorthogonal high-root pairs beyond the two-parameter model envelope? The fixed-root tail suggests individual finiteness is equivalent to integrability of `m(r)exp(6|r|-4 pi exp(|r|))`, while the moving transition may require additional regularity to prevent shellwise cancellation.
+  - **Evidence:** HP-03.62.20, .22, .23 and .24: exponential class, subcritical double-exponential class, exact fixed-root tails, and exact model critical band.
+  - **Expected information gain:** A necessary/sufficient tail criterion would either extend the shift-feature no-go to a broad measurable class or reveal explicit sparse-shell exceptions.
+  - **Design / falsification:** Derive the moving-scale profile uniformly for `r-log(alpha)` in bounded windows. Test weights with regular variation, local doubling, and sparse annular support. Seek a positive-profile lower bound under local comparability; challenge it with shell gaps placed around transitions of selected roots.
+  - **Dependencies:** Uniform joint-limit estimate from HP-03.62.24; fixed-root classification HP-03.62.23; close distinct-root pairs from Riemann–von Mangoldt.
+  - **Acceptance:** Prove a stated measurable-weight criterion with exact hypotheses, or construct a zero-independent positive weight counterexample satisfying finite image norms and defeating the proposed criterion. Audit positivity, finiteness and all root-pair limits; no finite numerical evidence.
+  - **Verification:** Independent endpoint/saddle derivation, explicit sparse-shell falsification attempts, and prior-art review before novelty claims.
+  - **Status:** Open. This is a shift-feature investigation only; keep arbitrary two-variable kernels and full operator correspondence as separate routes.

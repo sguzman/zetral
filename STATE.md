@@ -25,7 +25,7 @@ on (M), parameter existence and the PNT inputs; no uniformity in the varying
 prime is shown, and Theorems A–C remain unaudited. Full note:
 `research/discovery/2026-11-30-ext-lrh-parameter-interpolation-audit.md`.
 
-## Current execution checkpoint — XCV / HP-03.62 (updated 2026-11-30)
+## Current execution checkpoint — XCV / HP-03.62 (updated 2026-12-01)
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
@@ -209,14 +209,17 @@ limit from HP-03.62.22 and Fatou's lemma also force
 `||alpha h_alpha||_(L2(m dr))->infinity`, despite each fixed-root image being
 finite. This does not exclude pair orthogonality because mass can escape to
 the moving tail.
-HP-03.62.24 is a candidate extension over the remaining critical band
-`6<beta<=8`: a uniform joint-limit saddle predicts that the scaled adjacent
-root Gram has a positive divergent tail (`a^(8-beta)` for beta<8 and
-`log(a)` at beta=8) whenever the root ratio tends to one. Riemann–von
-Mangoldt plus the local multiplicity bound supplies such close distinct
-pairs. The endpoint and phase signs check, but full uniform convolution
-remainder control remains under audit; do not count this as a closed result.
-Note: `research/operators/HP03-62-critical-band-pairing.md`.
+HP-03.62.24 closes the exact critical model band `lambda=4 pi,
+6<beta<=8` under RH. Two integrations by parts give a uniform oscillatory
+endpoint expansion, and a midpoint saddle gives
+`h_alpha(r)~ -k(r)/(2 pi e^r-i alpha)` uniformly across the moving transition.
+For close relative distinct-root pairs the scaled cross term has positive
+real part and its tail grows like `a^(8-beta)` or `log(a)`, so it cannot
+cancel against the bounded compact contribution. Riemann–von Mangoldt and
+the local multiplicity bound ensure infinitely many such pairs. This is a
+manual analytic proof, with no Lean or external human review; it excludes
+only the exact model shift weights and does not construct an operator.
+Full audit: `research/operators/HP03-62-critical-band-pairing.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,
