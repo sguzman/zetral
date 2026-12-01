@@ -16,15 +16,15 @@ saddle approaches the critical line and may require zeta lower-bound input.
 HP-03.62.116 closes the full-core non-invariant-form loophole: if a continuous
 embedding makes `i*partial_Q` self-adjoint on the full smooth quotient core,
 unitary evolution forces translation invariance, so .96 applies. HP-03.62.117
-shows the known generalized Bochner–Schwartz theorems do not automatically
-cover the proper-domain topology. Next formulate a zero-independent proper
-translation domain and test its compact-test restriction: if continuous,
-Bochner–Schwartz reduces it to the tempered classification; if discontinuous
-or omitting compact tests, identify a valid positive spectral representation
-and prove Xi-zero support from a complete root span. Require an explicit
-domain, dense image, self-adjoint closure, no residual spectrum and a
-zero-independent definition. A domain spanned by listed Xi roots is not an
-acceptable construction.
+shows the generalized Bochner–Schwartz theorems do not automatically cover
+the proper-domain topology. HP-03.62.118 proves Xi-zero support for
+positive-definite Fourier-hyperfunction null features, but deriving that
+topology and positivity from a zero-independent operator domain is open. Next
+test whether a dense translation domain can embed into `F'` with a positive
+form and the exact theta-convolution identity; check whether its compact-test
+restriction is continuous (which returns to tempered Bochner–Schwartz). Then
+prove density, self-adjoint closure and absence of residual spectrum. A domain
+spanned by listed Xi roots is not an acceptable construction.
 
 ### Current execution priority — XCV / HP-03.62
 

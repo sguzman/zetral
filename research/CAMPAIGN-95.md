@@ -3025,3 +3025,27 @@ the form is continuous on the compact-test core, ordinary
 Bochner–Schwartz applies and forces tempered spectral measure. Full prior-art
 and topology audit:
 `research/operators/HP03-62-nontempered-bochner-scope-audit.md`.
+
+## HP-03.62.118 — Positive Fourier-hyperfunction null features have Xi-supported spectrum
+
+The HP-03.62.117 scope audit left open whether Fourier-hyperfunction
+Bochner–Schwartz gives any useful support information inside its proper
+domain. For a positive-definite `u in F'`, Chung–Kim's Theorem 3.3 gives a
+positive infra-exponentially tempered measure `mu` with `u=widehat mu`.
+The theta kernel `w` belongs to `F` by its uniform double-exponential decay
+on smaller strips and Cauchy's derivative bounds. If the convolution is
+defined in `F'` and `w*u=0`, Fourier transformation gives
+`Xi·widehat u=0` up to the fixed Fourier normalization. Since `Xi` is smooth
+and nonzero away from its real zero set, the spectral measure is
+supported on `Z_R(Xi)` and is therefore atomic there. This is an exact
+classification implication for this restricted positive nullspace, not for
+all of `T_theta'`.
+
+The conclusion sharpens .117 but does not close the operator problem:
+positivity in `F'` has not been derived from a zero-independent dense domain,
+and divisor support gives neither Hilbert-norm completeness nor a
+self-adjoint realization. See
+`research/operators/HP03-62-positive-hyperfunction-zero-support.md` for the
+Fourier convention, multiplier hypotheses, support proof, prior art and
+limitations. The cited theorem was checked in its publisher-hosted PDF; the
+application is a manual derivation, with no Lean proof or independent review.

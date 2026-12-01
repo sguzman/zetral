@@ -2471,3 +2471,14 @@ measures for strongly continuous unitary translation orbits; exact Xi-zero
 support depends on root-span completeness. Compact-core continuity returns
 the problem to the tempered theorem. Full audit:
 `research/operators/HP03-62-nontempered-bochner-scope-audit.md`.
+
+## 2026-12-02 — HP-03.62.118 Positive hyperfunction nullspace localized
+
+Applied the published Fourier-hyperfunction Bochner–Schwartz theorem to the
+theta-convolution nullspace: for positive-definite features in the theorem's
+actual dual space, theta annihilation forces the positive spectral measure to
+be supported on the real Xi divisor. This narrows the proper-domain
+obstruction to realizing that positivity and topology from a zero-independent
+dense operator domain. It does not provide a self-adjoint operator or prove
+RH. Full scope and proof:
+`research/operators/HP03-62-positive-hyperfunction-zero-support.md`.

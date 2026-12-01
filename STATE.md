@@ -2071,3 +2071,15 @@ classical Bochner–Schwartz forces a tempered measure; a non-tempered escape
 must lose that compact-core continuity or omit the core. Full literature and
 hypothesis audit:
 `research/operators/HP03-62-nontempered-bochner-scope-audit.md`.
+
+HP-03.62.118 sharpens that scope result: within the genuine Fourier-
+hyperfunction dual, a positive-definite feature annihilated by theta
+convolution has a positive infra-exponentially tempered spectral measure
+supported on the real Xi zero divisor. This follows from Chung–Kim's
+Bochner–Schwartz theorem and the multiplier identity `widehat w=Xi/sqrt(2pi)`.
+It does not cover arbitrary `T_theta'` functionals or establish a
+zero-independent positive domain, Hilbert completeness, self-adjointness, or
+RH. Next determine whether positivity and `F'` continuity can follow from a
+zero-independent dense operator domain; test compact-core continuity and the
+exact convolution hypotheses first. Full conditional classification:
+`research/operators/HP03-62-positive-hyperfunction-zero-support.md`.
