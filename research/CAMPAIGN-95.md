@@ -1743,8 +1743,47 @@ pair-deleted zeta evaluators; their system-specific hereditary completeness
 and Riesz property remain open. Full theorem transfer:
 `research/operators/HP03-62-ambient-spectral-synthesis-classification.md`.
 
-**Next precise question.** First establish or disprove the Riesz-basis
-property of the normalized Burnol quotient family. The projected-frame route
+**Result (HP-03.62.15).** A sharper ambient-space consequence follows from
+Baranov–Belov–Borichev Theorem 1.3. The phase-lattice data are power
+separated, and `mu_n |t_n|^N -> infinity` for every fixed `N>0`; their
+criterion therefore rules out an infinite supremum of mixed defects over
+all kernel `M`-bases of `K_1`. Yet a subsequence with
+`sum mu_(n_k)<infinity` exists, so the same theorem supplies some M-basis
+with defect at least one. Thus the ambient defect envelope is finite but
+nonzero (with no explicit maximum from this application). Burnol's selected
+zeta system still has defect at most one and its actual defect is unresolved.
+Full derivation: `research/operators/HP03-62-ambient-defect-envelope.md`.
+
+**Result (HP-03.62.16).** For any complete minimal system whose biorthogonal
+family is also complete, every mixed system with a finite primal side or a
+finite dual side is complete. The proof subtracts the finite primal expansion
+and invokes completeness of the biorthogonal family; the dual case is
+symmetric. Consequently no finite or cofinite split of Burnol's projected
+zeta-evaluator system can realize the possible codimension-one defect. Under
+RH and simplicity, a conjugation-invariant witness would need infinitely many
+conjugate pairs on each side. This leaves genuinely infinite/infinite splits
+open. Proof and hypotheses: `research/operators/HP03-62-finite-mixed-swaps-complete.md`.
+
+**Result (HP-03.62.17).** For Burnol's full zeta quotient system, the split
+that uses quotients at upper-half-plane zeros and complementary dual vectors
+at lower-half-plane zeros is admissible. The antiunitary real structure maps
+it to the complementary split. Therefore a defect, if present, has a
+conjugate one-dimensional partner; the two defect lines must be distinct,
+since a common vector would be orthogonal to the complete primal system.
+Conjugation does not prove completeness. This result is for Burnol's full
+system, not automatically the pair-deleted Sonine evaluator family. Full
+argument: `research/operators/HP03-62-sign-split-symmetry.md`.
+
+**Next precise question.** For the admissible upper/lower sign split in
+Burnol's full system, prove completeness or construct a nonzero defect.
+Burnol's theorem bounds defect dimension by one and HP-03.62.6 shows any
+defect must lie outside `Dom(M_s)`, so an exclusion proof must use boundary
+regularity beyond a finite second spectral moment. Preserve the conjugate
+partner constraint from HP-03.62.17. Then determine whether any resulting
+argument transfers to the pair-deleted Sonine evaluator family under RH and
+simplicity. The finite/cofinite cases are settled by HP-03.62.16. In
+parallel, establish or disprove the Riesz-basis property of the normalized
+Burnol quotient family. The projected-frame route
 now reduces to proving or disproving that one allowed pair-deleted evaluator
 system is a Riesz basis in `widehat{K_1}`; seek uniform Riesz bounds or a
 sequence violating one. In particular, attempt the sharper spacing test

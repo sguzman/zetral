@@ -139,6 +139,25 @@ so the space does not make every `M`-basis hereditarily complete. This is
 space-wide only; it does not decide Burnol's selected zeta-kernel family.
 Full transfer:
 `research/operators/HP03-62-ambient-spectral-synthesis-classification.md`.
+HP-03.62.15 refines this: the phase spectrum is power-separated and
+`mu_n |t_n|^N -> infinity` for each `N>0`, so the Baranov–Belov–Borichev
+criterion gives a finite uniform defect envelope over all kernel M-bases;
+a sparse summable-mass subsequence also gives some M-basis with nonzero
+defect. Neither identifies Burnol's particular zeta system, whose defect
+remains at most one and undecided. Full transfer:
+`research/operators/HP03-62-ambient-defect-envelope.md`.
+HP-03.62.16 proves that finite or cofinite primal/dual mixed splits are
+complete whenever both a complete minimal system and its biorthogonal family
+are complete. Thus any Burnol mixed defect must split infinitely many indices
+on both sides; under conjugation invariance and RH/simple zeros, infinitely
+many conjugate pairs are required on each side. This does not decide a
+genuinely infinite split. HP-03.62.17 verifies that the positive- versus
+negative-ordinate split is admissible for Burnol's full system and
+conjugation exchanges it with its complement. Any defect has a distinct
+conjugate partner; this is no contradiction. Transfer to the pair-deleted
+Sonine family remains unproved. Proofs:
+`research/operators/HP03-62-finite-mixed-swaps-complete.md`;
+`research/operators/HP03-62-sign-split-symmetry.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

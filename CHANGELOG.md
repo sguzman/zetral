@@ -35,6 +35,34 @@ space. This guarantees some bad M-basis exists in `K_1`, but does not decide
 whether Burnol's specific zeta-evaluator system is hereditarily complete.
 Derivation and scope: `research/operators/HP03-62-ambient-spectral-synthesis-classification.md`.
 
+## 2026-11-30 — HP-03.62.15 ambient defect envelope
+
+Applied the finite/infinite defect criterion to the same phase-lattice data.
+The Sonine weights grow polynomially when multiplied by any positive power
+of the node height, so the supremum defect over all kernel M-bases is finite;
+a sparse subsequence with summable Clark masses gives a M-basis with a
+nonzero mixed defect. The resulting envelope is finite and nonzero, but not
+explicit, and does not determine the Burnol zeta family. Record:
+`research/operators/HP03-62-ambient-defect-envelope.md`.
+
+## 2026-11-30 — HP-03.62.16 finite mixed splits
+
+Proved that finite or cofinite primal/dual splits of a complete minimal
+system with complete biorthogonal family remain complete. Applied to Burnol's
+projected pair-deleted evaluator family conditionally on RH and simple zeros,
+this rules out finite/cofinite defect witnesses there. The full zeta quotient
+system satisfies the lemma under Burnol's unconditional completeness results.
+Proof:
+`research/operators/HP03-62-finite-mixed-swaps-complete.md`.
+
+## 2026-11-30 — HP-03.62.17 sign-split symmetry
+
+Audited the upper/lower zero-ordinate mixed split in Burnol's full zeta
+quotient system. It is admissible; conjugation maps it to the complementary
+split. If a defect exists, it has a distinct conjugate defect line. This
+does not decide completeness and does not yet transfer to the projected
+Sonine system. Note: `research/operators/HP03-62-sign-split-symmetry.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes
