@@ -2925,3 +2925,12 @@ test topology, and a recent weighted-L2 hereditary-completeness result is
 not transferable. The exact bound is proved; Fourier-image characterization,
 Xi division and synthesis remain open. Full note:
 `research/operators/HP03-62-critical-Fourier-growth-division.md`.
+
+HP-03.62.111 gives the compatible-horizontal-line Fourier criterion for
+`T_theta` up to arbitrarily small loss in the step parameter. Weighted line
+`L2` norms give the forward incomplete-gamma envelope; the converse uses
+Plancherel, Sobolev and the optimized line height `k=2A exp(2|x|)` to recover
+all smaller weights. This supplies an explicit function-space gate for
+Xi-division, not a synthesis theorem. Independent functional-analysis review
+remains open. Full note:
+`research/operators/HP03-62-Fourier-image-test-space.md`.

@@ -336,7 +336,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Acceptance / verification:** Either prove division and topology estimates sufficient for `S=N`, or construct a function/continuous functional separating the zero-set nullspace from the translate span. Pointwise divisibility alone is insufficient. Independent functional-analysis review required.
   - **Progress (2026-12-01):** Derived the exact incomplete-gamma vertical growth bound for each `T_a` and isolated the critical Xi-division step. A 2025 weighted-L2 non-hereditary-completeness result was checked and found not to transfer to this topology. Full note: `research/operators/HP03-62-critical-Fourier-growth-division.md`.
   - **Status:** Open; exact bound proved, converse Fourier characterization and Xi division unproved.
-  - **Next investigation:** Derive the full Fourier image of `T_a` via Plancherel on horizontal lines, then test quotient closure without assuming RH except where explicitly conditional.
+  - **Next investigation:** The horizontal-line Fourier characterization was derived in .111; next obtain Xi lower bounds at this growth scale and test quotient closure, keeping RH-dependent claims explicitly conditional.
+
+- **HP-03.62.111 — Fourier image of the double-exponential test steps:**
+  - **Question / hypothesis:** Can membership in `T_a` be characterized by weighted L2 norms of an entire Fourier transform on horizontal lines, with the same critical `k log k` envelope?
+  - **Evidence / prerequisites:** .110 gives the vertical incomplete-gamma bound; Plancherel identifies shifted horizontal-line norms with exponential weights in x.
+  - **Expected information gain:** Convert the abstract zero-set synthesis problem into an explicit entire-function division and weighted-line-closure problem.
+  - **Design / falsification:** Derive the forward incomplete-gamma estimate for every derivative; reverse it using compatible bilateral Fourier lines, Plancherel and 1D Sobolev, optimizing k against `exp(2|x|)`. Check parameter slack and LF union carefully.
+  - **Dependencies:** .34/.38/.95/.96/.110; Plancherel, Stirling and Sobolev estimates.
+  - **Acceptance / verification:** Prove both implications with explicitly named horizontal-line compatibility and parameter loss; do not claim pointwise vanishing implies synthesis.
+  - **Progress (2026-12-01):** The line norms `||(i z)^j F||_2` at `Im z=±k` equal `sqrt(2pi)||e^(±kx)phi^(j)||_2`. Incomplete-gamma estimates give the forward `k log k` envelope; Sobolev plus the optimizing height `k=2A exp(2|x|)` recovers every `T_a`, `a<A`, from compatible line bounds. Full note: `research/operators/HP03-62-Fourier-image-test-space.md`.
+  - **Status:** Complete at the stated compatible-line and parameter-slack scope; independent functional-analysis review pending. Xi division and translate-span closure remain open.
+  - **Next investigation:** Bound Xi from below away from zero disks at matching `k log k` scale, then test quotient-line estimates.
 
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem

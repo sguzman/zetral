@@ -2392,3 +2392,11 @@ closure as the exact outstanding quotient-synthesis gates. The bound is
 proved; division and synthesis are open. A 2025 weighted-L2 result was
 reviewed and found inapplicable to this topology. Full note:
 `research/operators/HP03-62-critical-Fourier-growth-division.md`.
+
+## 2026-12-01 — HP-03.62.111 Fourier image of the theta test space
+
+Derived compatible horizontal-line L2 criteria for the double-exponential
+test-step union, up to parameter slack. The converse uses Plancherel,
+Sobolev, and optimization at `k=2A exp(2|x|)`. Xi division and synthesis
+remain open. Full note:
+`research/operators/HP03-62-Fourier-image-test-space.md`.

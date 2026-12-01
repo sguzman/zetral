@@ -1989,3 +1989,12 @@ finite-translate closure in the LF topology. The bound is rigorous;
 Fourier characterization, Xi lower bounds and synthesis remain open. A
 recent weighted-L2 non-hereditary-completeness result is not in this
 topology. Full note: `research/operators/HP03-62-critical-Fourier-growth-division.md`.
+
+HP-03.62.111 characterizes the `T_a` union up to parameter slack using
+compatible Fourier-Laplace lines: `||(iz)^j F||_2` at `Im z=±k` equals
+`sqrt(2pi)||e^(±kx)phi^(j)||_2`. Incomplete-gamma estimates prove the
+forward `k log k` envelope; Sobolev and the optimal height
+`k=2A exp(2|x|)` recover membership in every `T_a`, `a<A`. The line-data
+compatibility is explicit; this does not establish Xi division or synthesis.
+Independent review remains pending. Full note:
+`research/operators/HP03-62-Fourier-image-test-space.md`.
