@@ -1662,6 +1662,15 @@ completeness for all such splits; check every Mellin-space and
 multiplication-domain hypothesis. Full note:
 `research/operators/HP03-62-hereditary-completeness-gate.md`.
 
+**Result (HP-03.62.6).** Burnol's Theorem 2 implies any orthogonal vector to
+an admissible mixed system that lies in `Dom(M_s)` must vanish: its zero
+multiplicities force it into the closed span of the selected quotient
+vectors, to which it is also orthogonal. Thus a one-dimensional mixed-system
+defect, if it exists, must lie outside the `s`-multiplier domain, requiring an
+infinite second spectral moment on the critical line. This is a regularity
+constraint, not proof of a defect or its absence. Full derivation:
+`research/operators/HP03-62-mixed-defect-regularity.md`.
+
 **Next precise question.** First establish or disprove the Riesz-basis
 property of the normalized Burnol quotient family; if it fails, all
 uniformly equivalent Sonine metrics are excluded. Independently continue

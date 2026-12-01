@@ -94,6 +94,11 @@ Burnol's 2011 paper for this same quotient family proves codimension at most
 one for admissible mixed systems, but leaves open whether codimension one
 occurs. No incomplete split has been found; this is a precise next test, not
 a no-go result. Record: `research/operators/HP03-62-hereditary-completeness-gate.md`.
+HP-03.62.6 applies Burnol's Theorem 2: any orthogonal vector to an admissible
+mixed system in `Dom(M_s)` must vanish. A possible codimension-one defect
+must therefore have infinite `s`-weighted second moment on the critical line.
+This constrains the defect but does not prove one exists. Note:
+`research/operators/HP03-62-mixed-defect-regularity.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,
