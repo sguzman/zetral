@@ -10,7 +10,7 @@
 \newcommand{\norm}[1]{\lVert #1\rVert}
 \title{A Fixed Discrete Zero-System Countermodel to Geometric Spectral Growth Bounds}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -487,6 +487,280 @@ projection prerequisites in Campaign 34. A limited
 literature search is not a priority determination.
 No RH implication, independent review, formal verification
 or external submission is claimed.
+\section{Arithmetic motivation for the projection constraints}
+We now distinguish the actual arithmetic sweep from
+the synthetic projection estimates proved above.
+Let $F_{\rm omit}$ be a fixed finite symmetric set
+of omitted actual nonreal zero ordinates, including
+their full multiplicities, and suppose the remaining
+deviations have absolute value at most $b<1/2$.
+For $c>b$ write $p_c(T)$ for the positive sweep of
+the remaining zeros using $Q_{c,v}$.
+Put $\alpha(t)=\Re\psi(1/4+it/2)-\log\pi$,
+where $\psi$ is the digamma function, and define
+$\widetilde Q_{c,v}$ by the same shifted-sech formula
+as $Q_{c,v}$, now as a meromorphic expression even
+when $|v|\ge c$. Positivity is used only inside the
+strip. For $c>1/2$ the scalar explicit formula gives
+\begin{align*}
+p_c(T)={}&\frac1{2\pi}\int_{\mathbb R}
+\alpha(t)Q_{c,0}(t-T)\,dt\\
+&+\frac2\pi\Re\sum_{k\ge0}(-1)^k
+\frac{\zeta'}{\zeta}(1/2+(2k+1)c+iT)\\
+&+2\widetilde Q_{c,1/2}(T)
+-\sum_{z=u+iv\in F_{\rm omit}}
+m_z\widetilde Q_{c,v}(T-u).
+\end{align*}
+Indeed the test $h(x)=e^{-iTx}/\cosh(cx)$ has transform
+$2\pi Q_{c,0}(t-T)$ on the real axis. Apply the scalar
+explicit formula first to $h$ times an even smooth
+cutoff tending to one. All weighted derivatives on
+the closed ordinate strip have uniform integrable
+bounds by exponential decay, giving rapid uniform
+ordinate decay of the transforms. The prime series
+is dominated by $\sum\Lambda(n)n^{-1/2-c}$, and
+the pole integral converges absolutely.
+The expansion
+$\operatorname{sech}(c\log n)=
+2\sum_{k\ge0}(-1)^kn^{-(2k+1)c}$
+and the Dirichlet series for $-\zeta'/\zeta$ give
+the indicated sign and factor of the odd-line sum.
+The exponential pole integral gives the shifted
+sech term with coefficient two. Finite omission
+then subtracts the last term exactly.
+
+For fixed sufficiently large $|T|$ exceeding every
+omitted ordinate height, both sides are real analytic
+in $c>b$. For the remaining sweep the shifted-sech
+denominators have no zeros for $\Re c>b$ and decay
+uniformly in the horizontal distance on compact
+complex neighborhoods of positive $c$. The archimedean
+integral is locally analytic by exponential decay.
+The real part of the logarithmic-derivative sum is
+expressed using the two signs of $T$, and the sum
+has no pole on the real $c$ interval: the remaining
+zeros have real parts at most $1/2+b$ and the omitted
+zeros have different heights. The far-right terms
+converge normally by geometric Dirichlet-series
+decay. The finite shifted-sech terms are also
+analytic there since $T$ differs from their centers.
+Thus the equality extends to $c>b$ at these heights,
+not by extending convergence of the prime series.
+
+Write $\sigma_0=1/2+b$ and $L_T=\log(2+|T|)$.
+For fixed $\sigma>\sigma_0$ the zero-free tail
+half-plane gives
+\[
+|\zeta'/\zeta(\sigma+iT)|
+\le C_{\sigma,\epsilon}
+L_T^{\max(0,(1-\sigma)/(1-\sigma_0))+\epsilon}.
+\]
+For completeness, the initial $O(L_T)$ bound
+on a compact substrip follows by choosing a fixed
+far-right disk center $R+iT$ with bounded analytic
+logarithm there, using polynomial growth of zeta
+from Euler summation to bound its real logarithm,
+then applying Borel--Carath\'eodory and Cauchy's
+derivative estimate on smaller disks inside the
+zero-free region. A fixed right boundary
+$\sigma_R>1$ has bounded logarithmic derivative.
+For $\sigma_0<\sigma_L<\sigma<\sigma_R$, apply
+the maximum modulus principle in the rectangle
+of half-height $\sqrt{2\log L_T}$ to
+\[
+\frac{\zeta'}{\zeta}(s)
+L_T^{(s-\sigma_R)/(\sigma_R-\sigma_L)}
+e^{(s-iT)^2}.
+\]
+The two vertical edges are bounded; the Gaussian
+makes the horizontal edges bounded as well.
+At $\sigma+iT$ the resulting exponent is
+$(\sigma_R-\sigma)/(\sigma_R-\sigma_L)$.
+Choose the fixed boundaries sufficiently close
+to $\sigma_0$ and $1$ for the stated loss
+$\epsilon>0$ when $\sigma\le1$; for $\sigma>1$
+use absolute convergence directly. No uniform
+constant near the zero-free boundary is asserted.
+Consequently the signed discrepancy
+\[
+D_c(T)=p_c(T)-\frac1{2\pi}
+\int\alpha(t)Q_{c,0}(t-T)\,dt
+\]
+is $O(L_T^{\theta_c+\epsilon})$ for fixed $c>b$,
+where $\theta_c=\max(0,(1/2-c)/(1/2-b))$.
+The far-right odd-line tail is bounded, and the
+finite pole and omitted terms decay exponentially.
+For bounded $T$ the positive sweep definition gives
+a bounded discrepancy without continuing through any
+meromorphic singularity. For $c>1/2$ the stronger
+$O(1)$ estimate holds.
+
+For a compact smooth correlation $h(x)=
+\int f(y+x)\overline{g(y)}\,dy$, the multiplier
+identity gives
+$q_{\rm rem}(f,g)=\int p_c(t)\F[h\cosh(c\,\cdot)](t)\,dt$.
+The archimedean convolution similarly reconstructs
+$q_\alpha$. On the diagonal the Fourier factor is
+$\Re(\F f(t+ic)\overline{\F f(t-ic)})$.
+If independently $|D_c(t)|\le Cw(t)^\theta$,
+$w(t)=1+\log(2+|t|)$ and $0\le\theta<1$,
+weighted Cauchy--Schwarz and weighted Young convolution
+for smooth supported exponential multipliers give
+\[
+|q_{\rm rem}(f,f)-q_\alpha(f,f)|
+\le C(a+1)^K e^{2ca}\mathcal L_\theta(f),
+\]
+where $\mathcal L_\theta=(2\pi)^{-1}\int w^\theta
+|\F f|^2$ and $K$ is fixed.
+For a unit negative vector, $q_\alpha=\mathcal L_1+O(1)$
+and Jensen's inequality give the energy and depth
+upper exponent $2c/(1-\theta)$.
+The established $\theta_c$ does not improve exponent
+one, since $2c/(1-\theta_c)\ge1$ for $b<c<1/2$,
+and $2c\ge1$ otherwise. A stronger independent
+discrepancy estimate with $\theta<1-2c$ would
+improve the coarse exponent; subpower bounds for
+$c$ arbitrarily close to $b$ would give rate $2b$.
+Neither is established here.
+
+\section{Local and moving-strip countermodels}
+Let $\nu_d$ be the equally weighted vertical measure
+at $\pm d$ (one atom at zero when $d=0$).
+For $0\le d_1<d_2\le b$ and sufficiently small
+$\lambda>0$, the measure
+\[
+\left[\frac1{2\pi}-\lambda Q_{d_2,d_1}(u)\right]
+du\,\nu_{d_2}(dv)+\lambda\delta_0(du)\nu_{d_1}(dv)
+\]
+is positive. The multiplier identity gives
+$Q_{c,d_2}*Q_{d_2,d_1}=Q_{c,d_1}$, so its
+sweep is the constant $1/(2\pi)$ for every $c>b$.
+Thus analytic normalization does not determine the
+full local complex measure, even allowing an interior
+atom. There is nonetheless a boundary restriction:
+if a positive translation-bounded measure has these
+constant projections, its marginal $\mu_b$ on the
+extreme lines satisfies
+$Q_{c,b}*\mu_b\le1/(2\pi)$.
+As $c\downarrow b$ the unit-mass kernels form an
+approximate identity by the shifted-sech formula,
+so $\mu_b\le du/(2\pi)$ in measure order.
+For $b=0$ this follows by dilation instead.
+Vague compactness gives the successive-limit bound
+for actual normalized high-carrier measures on compact
+intervals $I$:
+\[
+\lim_{\delta\downarrow0}\limsup_{|T|\to\infty}
+\mu_T(I\times\{|v|\ge b-\delta\})
+\le |I|/(2\pi),
+\]
+provided the measures are supported in the residual
+strip and obey the fixed-window normalization.
+Indeed take a contradicting subsequence and a vague
+limit, use the upper bound for compact sets with
+fixed $\delta$, then decrease $\delta$ to zero.
+This is a fixed-resolution coefficient bound.
+
+An earlier moving countermodel uses
+$k_a=2a-4r$, $r>0$, and the positive measures
+\[
+\mu_a(du,dv)=\frac{1+\epsilon\cos(k_au)}{2\pi}
+du\,\nu_b(dv),\qquad 0<\epsilon\le1.
+\]
+Fourier inversion gives exactly
+$\int\F h(u+iv)d\mu_a=h(0)+
+(\epsilon/2)\cosh(bk_a)[h(k_a)+h(-k_a)]$.
+Every fixed compact test eventually has the constant
+normalization. The sweep is
+$[1+\epsilon\cos(k_at)\cosh(bk_a)/\cosh(ck_a)]/(2\pi)$.
+Scale this measure by $L_a=e^{(1-2b)a}$ for
+$0<b<1/2$. Its projected discrepancy from
+$L_a/(2\pi)$ is $O(L_a^{\theta_c})$ for each
+$b<c<1/2$, and $O(1)$ for $c\ge1/2$.
+Nevertheless, for a real unit smooth envelope $g$
+supported in $(-r,r)$, the disjoint-endpoint trial
+$f_a=[g(\cdot+k_a/2)-g(\cdot-k_a/2)]/\sqrt2$
+has autocorrelation one at zero and $-1/2$ at
+both $\pm k_a$. Its form value is
+$L_a[1-(\epsilon/2)\cosh(bk_a)]$.
+Hence $-e^{-a}q_{\rm model,a}(f_a)$ tends to
+$(\epsilon/4)e^{-4br}>0$. The bounded shift norm
+also gives an $O(e^a)$ upper depth bound.
+This is a moving continuous model, not a fixed
+discrete zero system or the arithmetic operator.
+The main theorem of this manuscript strengthens
+this earlier obstruction to one fixed discrete system.
+
+\section{Necessary arithmetic large values}
+Finally consider an actual residual anomaly of rate
+$s>2b$, with the fixed-moment packet hypothesis
+established in the companion P15 analysis.
+There are ordinary unit packets $v_l$ on
+$(-A_l,A_l)$, centered at $\omega_l$, with
+$-q_{\rm rem}(v_l)=e^{(s+o(1))A_l}$ and
+$\log\log(3+|\omega_l|)/A_l\to\kappa\in[s-2b,1]$.
+The sequence can be chosen for any fixed sufficiently
+large relative moment order $2m$. Fix $b<c<s/2$.
+The archimedean expectation is
+$\log(2+|\omega_l|)+O(1)$ by the relative moment
+bound, so the magnitude of
+$q_{\rm rem}(v_l)-q_\alpha(v_l)$ has rate
+$\max(s,\kappa)$.
+Integration by parts up to order $m$ in the
+demodulated packet times $e^{\pm cx}$, using
+bounded demodulated $H^m$ norm and the support
+length, gives
+\[
+|\F v_l(t+ic)\F v_l(t-ic)|
+\le C_m A_l e^{2cA_l}(1+|t-\omega_l|)^{-2m}.
+\]
+The exact discrepancy reconstruction implies
+\[
+\int |D_c(t)|(1+|t-\omega_l|)^{-2m}dt
+\ge e^{(\max(s,\kappa)-2c-o(1))A_l}.
+\]
+For each fixed $\delta>0$, choose $m$ before
+the sequence so that $1-(2m-1)\delta<s-2c$.
+The coarse bound $|D_c(t)|\le Cw(t)$ and
+$\log(2+|\omega_l|)=O(e^{A_l})$ make the weighted
+tail beyond $e^{\delta A_l}$ negligible.
+Since the weight has bounded integral, some
+$t_l$ in that carrier neighborhood satisfies
+$|D_c(t_l)|\ge e^{(\max(s,\kappa)-2c-o(1))A_l}$.
+The log-log height exponent remains $\kappa$.
+The established discrepancy bound therefore requires
+$\max(s,\kappa)\le2c+\kappa\theta_c$, which does
+not exclude the anomaly.
+
+In the exact arithmetic sweep, the finite pole and
+omitted terms decay and the far-right odd-line
+derivatives are bounded. Thus at least one of the
+finitely many lines $\sigma_j=1/2+(2j+1)c\le1$
+has a logarithmic derivative of magnitude at least
+$e^{(\max(s,\kappa)-2c-o(1))A_l}$ along a subsequence.
+If $\sigma_j>1/2+c$, use the zero-free rectangle
+from the first line to a fixed right edge above two,
+centered at height $t_l$ and of half-height
+$\sqrt{2\log\log(2+|t_l|)}$. Multiplication by
+$e^{(s'-it_l)^2}$, where $s'$ is the complex
+variable, bounds the horizontal and right edges
+by constants, while preserving a comparably large
+interior value. The maximum modulus principle gives
+a comparably large value on the first line at a
+height within that half-height. This proves a
+necessary large-value condition on the actual
+logarithmic derivative, not the existence or
+exclusion of such values.
+
+These three sections reconstruct LZC02--04
+(M34.2--4), with LZC01 represented by the main
+local-projection argument. The inherited arithmetic
+explicit formula and packet estimates require
+independent review; the local and moving models
+are distinct from the fixed discrete construction.
+No new arithmetic computation or zero discovery
+is asserted.
+
 \section{An earlier abstract regularization obstruction}
 Campaign XXIV gives a separate, simpler obstruction to
 using norm estimates and a vanishing logarithmic metric
