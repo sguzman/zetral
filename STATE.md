@@ -2001,3 +2001,13 @@ The criterion complements known sufficient classes .42/.45 and does not
 show that all zero-jet transforms are synthesized. Independent review
 remains pending. Full notes:
 `research/operators/HP03-62-Fourier-image-test-space.md`.
+
+HP-03.62.112 tests the noncompact Gaussian quotient
+`Q_sigma=exp(-i*pi*lambda/4+sigma^2 lambda^2/2)`. Although the Fourier-line
+product is Schwartz and retains the Xi divisor, a shifted contour with
+`x=sigma^2*y+c_y`, `c_y=(log xi)'(y+1/2)`, has a positive nonzero limiting
+Gaussian integral. It yields
+`log|phi_sigma(x)|=-sigma^2*y^2/2-y/2+O(log y)`, hence
+`-x^2/(2sigma^2)+O(x log x)`. Therefore `phi_sigma` is outside every `T_a`.
+This rejects one regularization, not all saturated quotients. Full note:
+`research/operators/HP03-62-gaussian-boundary-smoothing-no-go.md`.

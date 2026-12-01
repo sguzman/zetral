@@ -2408,3 +2408,13 @@ the translate span and its quotient is the point-mass transform `1`. The
 actual target is the closure of the Xi-generated multiplier ideal. Existing
 sufficient subclasses HP-03.62.42 and .45 are now cross-referenced; the
 general zero-jet synthesis gap remains open.
+
+## 2026-12-01 — HP-03.62.112 Gaussian boundary regularization rejected
+
+For the noncompact multiplier
+`exp(-i*pi*lambda/4+sigma^2*lambda^2/2)`, the Fourier restriction is
+Schwartz, but an exact shifted-contour asymptotic gives a Gaussian inverse
+tail `log|phi(x)|=-x^2/(2sigma^2)+O(x log x)`. The candidate therefore lies
+outside every double-exponential test step. This is one negative result,
+not a general boundary-quotient obstruction. Full note:
+`research/operators/HP03-62-gaussian-boundary-smoothing-no-go.md`.

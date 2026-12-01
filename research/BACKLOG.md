@@ -336,7 +336,7 @@ and check whether its distinct saddle can cancel the leading term.
   - **Acceptance / verification:** Either prove multiplier-ideal closure sufficient for `S=N`, or construct a function/continuous functional separating the zero-set nullspace from the translate span. Pointwise divisibility alone is insufficient. Independent functional-analysis review required.
   - **Progress (2026-12-01):** Derived the exact incomplete-gamma vertical growth bound for each `T_a` and narrowed division in the test space to one sufficient route, not the necessary synthesis condition. The exact remaining target is the Xi-generated multiplier-ideal closure beyond .42/.45. A 2025 weighted-L2 non-hereditary-completeness result was checked and found not to transfer to this topology. Full note: `research/operators/HP03-62-critical-Fourier-growth-division.md`.
   - **Status:** Open; exact bound proved, Fourier characterization and multiplier-ideal closure unresolved.
-  - **Next investigation:** The horizontal-line Fourier characterization was derived in .111; next obtain Xi lower bounds at this growth scale and characterize multiplier-ideal closure, keeping RH-dependent claims explicitly conditional.
+  - **Next investigation:** The horizontal-line Fourier characterization was derived in .111; the Gaussian boundary regularization was tested in .112 and excluded. Next test non-Gaussian noncompact multiplier classes with exact inverse seminorm control.
 
 - **HP-03.62.111 — Fourier image of the double-exponential test steps:**
   - **Question / hypothesis:** Can membership in `T_a` be characterized by weighted L2 norms of an entire Fourier transform on horizontal lines, with the same critical `k log k` envelope?
@@ -348,7 +348,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Progress (2026-12-01):** The line norms `||(i z)^j F||_2` at `Im z=±k` equal `sqrt(2pi)||e^(±kx)phi^(j)||_2`. Incomplete-gamma estimates give the forward `k log k` envelope; Sobolev plus the optimizing height `k=2A exp(2|x|)` recovers every `T_a`, `a<A`, from compatible line bounds. Full note: `research/operators/HP03-62-Fourier-image-test-space.md`.
   - **Status:** Complete at the stated compatible-line and parameter-slack scope; independent functional-analysis review pending. The characterization does not close the gap between the .42/.45 sufficient subclasses and the full Xi-zero-jet class.
   - **Falsification correction:** `phi=w` lies in the translate span although `Fphi/Xi=1` is only a point-mass transform, not a `T_theta` transform. Test-space division is sufficient at most; the target is closure of the Xi-generated multiplier ideal.
-  - **Next investigation:** Bound Xi from below away from zero disks at matching `k log k` scale, then characterize multiplier-ideal closure.
+  - **Next investigation:** The Gaussian noncompact boundary regularization was tested in .112 and excluded; next test non-Gaussian noncompact multiplier classes while retaining the exact weighted inverse seminorms.
+
+- **HP-03.62.112 — Gaussian regularization of the saturated boundary quotient:**
+  - **Question / hypothesis:** Does multiplying the boundary quotient `exp(-i*pi*lambda/4)` by a Gaussian entire multiplier yield a genuine zero-jet element of `T_theta`?
+  - **Evidence / prerequisites:** .63 synthesizes strict indicators; .64-.67 exclude compact boundary carriers. The Gaussian makes the Fourier restriction Schwartz but does not by itself control double-exponential inverse tails.
+  - **Expected information gain:** Test a concrete noncompact multiplier outside compact-support quotient classes and distinguish Fourier-line regularity from `T_theta` membership.
+  - **Design / falsification:** Use `Q_sigma=exp(-i*pi*lambda/4+sigma^2 lambda^2/2)`. Shift inverse Fourier integration to `tau=u-i*y`, choose `x=sigma^2*y+(d/ds)log xi(s)` at `s=y+1/2`, and evaluate the remaining integral by dominated convergence using the right-half-plane zeta series and gamma integral bound.
+  - **Dependencies:** .61-.67; NIST DLMF §§5.11, 25.2, 25.4; contour-shift justification from entire growth.
+  - **Acceptance / verification:** Prove the leading contour integral is nonzero and establish a tail slower than every `exp(-a exp(2x))`; do not call this a synthesis counterexample because the candidate must first belong to `T_theta`.
+  - **Progress (2026-12-01):** The shifted contour gives `J_y -> integral exp(-sigma^2*u^2/2+pi*u/4)du >0`, with `x=sigma^2*y+c_y`, `c_y=0.5 log(y/(2pi))+O(1/y)`. Hence `log|phi_sigma(x)|=-sigma^2*y^2/2-y/2+O(log y)=-x^2/(2sigma^2)+O(x log x)`, so the candidate lies in no `T_a`. Full note: `research/operators/HP03-62-gaussian-boundary-smoothing-no-go.md`.
+  - **Status:** Closed negative result for this Gaussian multiplier only; general noncompact boundary quotients remain open.
+  - **Next investigation:** Test a different noncompact multiplier whose inverse tail can decay at least double-exponentially, or establish a general boundary-multiplier obstruction.
 
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem

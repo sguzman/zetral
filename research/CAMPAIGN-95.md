@@ -2941,3 +2941,12 @@ ideal is the actual gate. Independent functional-analysis review remains
 pending. This criterion complements, rather than supersedes, the sufficient
 classes .42/.45. Full notes:
 `research/operators/HP03-62-Fourier-image-test-space.md`.
+
+HP-03.62.112 tests a Gaussian noncompact smoothing of the boundary quotient.
+The Fourier restriction is Schwartz, but shifting the inverse contour to
+`tau=u-i*y` and centering with `x=sigma^2*y+(log xi)'(y+1/2)` yields a
+nonzero limiting integral and the tail
+`log|phi_sigma(x)|=-sigma^2*y^2/2-y/2+O(log y)`. This Gaussian tail is too
+slow for every `T_a`, so this candidate is not an actual zero-jet element in
+the synthesis problem. Full manual derivation:
+`research/operators/HP03-62-gaussian-boundary-smoothing-no-go.md`.
