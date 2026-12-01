@@ -3086,3 +3086,18 @@ of `J`: closability and dense image transfer the source identity. It remains
 conditional; no zero-independent such `J`, faithfulness, or multiplicity
 correspondence has been constructed. Full weighted estimate and proof:
 `research/operators/HP03-62-closable-quotient-transfer.md`.
+
+## HP-03.62.121 — Regularized real-zero measure is not an independent operator
+
+Tested the positive regularization
+`dmu_eps=(eps/pi)|Xi'|/(Xi^2+eps^2) dt`. Local rescaling at a real zero of
+any finite multiplicity gives unit limiting mass, so `mu_eps` converges
+vaguely to counting measure on distinct real Xi zeros. The induced
+multiplication operator on `ell^2(Z_R(Xi))` is exactly the sample model
+already described in .96, in a zero-list-free formula. Its sample map kills
+the translate span and is continuous, but it is not faithful if there are
+off-line zeros or lower root-chain classes at multiple real zeros; under RH and simplicity, faithfulness
+is still precisely the unresolved `T_theta` synthesis statement. Thus this
+regularization is a useful alternative description, not a zero-independent
+Hilbert–Pólya construction. The local approximate-identity proof and limits
+are in `research/operators/HP03-62-regularized-real-zero-measure.md`.

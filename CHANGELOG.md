@@ -2503,3 +2503,12 @@ Hilbert image transfers this identity to the unitary group, so HP-03.62.119
 forces its spectrum onto real Xi zeros. The criterion does not construct a
 faithful, zero-independent intertwiner. Full proof:
 `research/operators/HP03-62-closable-quotient-transfer.md`.
+
+## 2026-12-02 — HP-03.62.121 Real-zero regularization audited
+
+Derived a zero-list-free Lorentzian regularization of the real Xi-zero
+counting measure. It yields the same multiplication model as the existing
+conditional sample construction and retains the same RH, simplicity and
+synthesis barriers; it does not detect off-line zeros. Full derivation and
+negative disposition:
+`research/operators/HP03-62-regularized-real-zero-measure.md`.

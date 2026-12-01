@@ -2106,3 +2106,13 @@ in real Xi zeros. The remaining construction is an actual zero-independent
 closable intertwiner with faithful image and correct occurrence/multiplicity
 of every required zero. Full proof and tail estimate:
 `research/operators/HP03-62-closable-quotient-transfer.md`.
+
+HP-03.62.121 tested a purported zero-list-free operator formula. The positive
+measures `(eps/pi)|Xi'|/(Xi^2+eps^2) dt` converge locally to counting measure
+on distinct real Xi zeros, by a rescaling argument valid at every finite
+multiplicity. The resulting multiplication operator is the same real-zero
+sample model as .96: it misses nonreal zero classes and annihilates lower
+root-chain classes at multiple zeros; under RH/simplicity, injectivity still requires the unresolved
+translate-synthesis equality. This is an alternative formula, not an
+independent operator construction. Full audit:
+`research/operators/HP03-62-regularized-real-zero-measure.md`.

@@ -19,13 +19,13 @@ unitary evolution forces translation invariance, so .96 applies. HP-03.62.117
 shows the generalized Bochner–Schwartz theorems do not automatically cover
 the proper-domain topology. HP-03.62.118 proves Xi-zero support for
 positive-definite Fourier-hyperfunction null features. HP-03.62.119 gives the
-operator-level version: a dense subspace annihilated by the bounded theta
-average forces `Xi(A)=0` and pure-point spectrum on real Xi zeros. HP-03.62.120
-shows closability suffices to transfer the source quotient average on the
-dense compact-test core. The next task is to find a zero-independent
-closable translation intertwiner from that core with dense, faithful image.
-Then prove every required zero occurs with correct multiplicity. A domain
-spanned by listed Xi roots is not an acceptable construction.
+operator-level version, and .120 shows closability transfers the source
+average from the dense compact-test core. HP-03.62.121 tests a regularized
+real-zero measure; it reproduces the known sample model and retains its RH,
+simplicity and synthesis barriers. Next seek a zero-independent closable
+translation intertwiner with dense, faithful image, or a different operator
+route that derives rather than prescribes its spectrum. A domain spanned by
+listed Xi roots is not an acceptable construction.
 
 ### Current execution priority — XCV / HP-03.62
 
