@@ -1,6 +1,6 @@
 # Campaign coverage ledger
 
-All 95 campaign plan files confirmed present at the pinned baseline. Assignment is preliminary indexing, not a completed line-by-line audit. Each row stays pending until its primary notes and closure have been checked and theorem-level dispositions recorded.
+All 95 campaign plan files confirmed present at the pinned baseline. Original screening rows below are preserved as historical intake. The reconciliation appendix supersedes their preliminary cluster assignments. Manuscript-level coverage and independent proof verification remain distinct.
 
 | Campaign | Intake cluster | Audit |
 |---|---|---|
@@ -99,3 +99,109 @@ All 95 campaign plan files confirmed present at the pinned baseline. Assignment 
 | [93](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-93.md) | P09 | Screened consolidated sources; proof audit pending |
 | [94](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-94.md) | P09 | Screened consolidated sources; proof audit pending |
 | [95](https://github.com/sguzman/zetral/blob/c304f72329654027a41faa273eb9b8fa0474941d/research/CAMPAIGN-95.md) | P02 | Screened consolidated sources; proof audit pending |
+
+## Final reconciliation checkpoint — 2026-12-01
+
+Recounted all seven intake tables directly: 235 rows, 235 distinct IDs, 95 distinct numbered campaign prefixes. All 22 clusters have editorial dispositions. This is a routing reconciliation, not a proof-level coverage pass.
+
+| Campaign | Reconciled intake clusters | Entries |
+|---|---|---:|
+| 1 | P11 | 2 |
+| 2 | P11 | 1 |
+| 3 | P11 | 3 |
+| 4 | P01/P11 | 4 |
+| 5 | P01 | 1 |
+| 6 | P01 | 2 |
+| 7 | P12 | 3 |
+| 8 | P12 | 3 |
+| 9 | P12/P13 | 3 |
+| 10 | P13 | 4 |
+| 11 | P13/P14 | 4 |
+| 12 | P14 | 3 |
+| 13 | P14 | 4 |
+| 14 | P15 | 3 |
+| 15 | P03/P15 | 3 |
+| 16 | P03/P15/P16 | 4 |
+| 17 | P16 | 3 |
+| 18 | P16 | 1 |
+| 19 | P17 | 3 |
+| 20 | P17 | 3 |
+| 21 | P17 | 2 |
+| 22 | P06 | 4 |
+| 23 | P06 | 3 |
+| 24 | P03 | 4 |
+| 25 | P03/P18 | 3 |
+| 26 | P03/P18 | 4 |
+| 27 | P18 | 3 |
+| 28 | P03/P18 | 3 |
+| 29 | P18 | 3 |
+| 30 | P18 | 3 |
+| 31 | P18 | 3 |
+| 32 | P18 | 3 |
+| 33 | P03/P18 | 3 |
+| 34 | P03 | 4 |
+| 35 | P03 | 4 |
+| 36 | P19 | 4 |
+| 37 | P19 | 3 |
+| 38 | P19 | 3 |
+| 39 | P19 | 4 |
+| 40 | P19/P20 | 3 |
+| 41 | P20 | 3 |
+| 42 | P20 | 3 |
+| 43 | P20 | 3 |
+| 44 | P16 | 2 |
+| 45 | P16 | 3 |
+| 46 | P16 | 2 |
+| 47 | P16 | 2 |
+| 48 | P16 | 2 |
+| 49 | P16 | 2 |
+| 50 | P16 | 3 |
+| 51 | P16 | 2 |
+| 52 | P16 | 2 |
+| 53 | P16 | 2 |
+| 54 | P16 | 2 |
+| 55 | P16 | 2 |
+| 56 | P16 | 4 |
+| 57 | P16 | 3 |
+| 58 | P16 | 3 |
+| 59 | P16 | 2 |
+| 60 | P16 | 2 |
+| 61 | P16 | 1 |
+| 62 | P16 | 1 |
+| 63 | P16 | 2 |
+| 64 | P16 | 2 |
+| 65 | P16 | 1 |
+| 66 | P16 | 1 |
+| 67 | P16 | 1 |
+| 68 | P16 | 1 |
+| 69 | P16 | 1 |
+| 70 | P16 | 1 |
+| 71 | P16 | 1 |
+| 72 | P16 | 1 |
+| 73 | P16 | 1 |
+| 74 | P16 | 1 |
+| 75 | P16 | 1 |
+| 76 | P16 | 4 |
+| 77 | P22 | 2 |
+| 78 | P05/P07 | 2 |
+| 79 | P21 | 1 |
+| 80 | P08/P21 | 3 |
+| 81 | P21 | 1 |
+| 82 | P21 | 1 |
+| 83 | P08 | 2 |
+| 84 | P05 | 1 |
+| 85 | P05 | 2 |
+| 86 | P07 | 4 |
+| 87 | P10 | 2 |
+| 88 | P04/P07 | 6 |
+| 89 | P08/P21 | 1 |
+| 90 | P08 | 1 |
+| 91 | P08 | 1 |
+| 92 | P08 | 1 |
+| 93 | P09 | 2 |
+| 94 | P09 | 3 |
+| 95 | P02 | 6 |
+
+Known outstanding coverage: M33.1–3 (deviation-density envelope), M40.3 (heat-matrix estimates), P12 standalone audit, P16 integrity gate. Other entries must still be checked against actual manuscript sections or justified exclusions; routing is not evidence of integration.
+
+Repository directory inspection confirmed 24 canonical paper.tex/paper.pdf pairs, three audit-only clusters P09/P16/P22, and the archived P08 duplicate without a PDF. P12 has no standalone audit; P13-B and P18-B/C share their companion audits. Six canonical manuscript directories contain Proof.lean (P02, P03, P04, P05, P10, P19). PDF freshness, visual rendering, strict Lean results and independent review remain unverified at this checkpoint.
