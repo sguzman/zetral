@@ -1962,3 +1962,11 @@ with a `sqrt(R)` rate. Both cases miss every `T_a`. This is one mixing law,
 not a result for general signed or flat densities. Full note:
 `research/operators/HP03-62-uniform-phase-mixture.md`. Next analyze a phase
 density flat at its lower endpoint.
+
+HP-03.62.108 uses the continuous law `exp(-c-1/c)dc` for phases
+`exp(i*c/s^2)`. Its Bessel transform gives an endpoint factor
+`s^(3/2)exp(-beta/s)`, `beta=1+sqrt(2)-i*sqrt(2)`. The theta inverse has
+a nonzero `sqrt(R)` saddle and a strict higher-mode gap, so this mixing law
+also misses every `T_a`. Full note:
+`research/operators/HP03-62-bessel-phase-mixture.md`. DLMF identity/asymptotic
+checked; inverse contour remains manual.

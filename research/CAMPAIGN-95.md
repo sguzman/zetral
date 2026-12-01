@@ -2893,3 +2893,13 @@ For `c0=0`, a nonoscillatory `s^q exp(-1/s)` term appears and its p=1
 compact continuous mixture remains outside every `T_a`. General signed or
 flat phase densities remain open. Full note:
 `research/operators/HP03-62-uniform-phase-mixture.md`.
+
+HP-03.62.108 averages `exp(i*c/s^2)` against `exp(-c-1/c)dc`. Its exact
+transform is `2*(1-i*u)^(-1/2)K_1(2*sqrt(1-i*u))`; with `u=s^-2`, the
+endpoint carrier becomes `s^(3/2)exp(-beta/s)` with
+`beta=1+sqrt(2)-i*sqrt(2)`. The inverse has a nonzero `sqrt(R)` saddle, and
+the exact real damping gives a strict higher-mode gap. Thus this continuous
+noncompact mixing law also misses every `T_a`. Full manual calculation:
+`research/operators/HP03-62-bessel-phase-mixture.md`. Bessel identities are
+checked against NIST DLMF; contour and mode estimates remain manual. General
+phase measures remain open.

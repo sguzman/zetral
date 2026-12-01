@@ -303,6 +303,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Status:** This compact uniform law is excluded; general signed/flat phase densities remain open.
   - **Next investigation:** Choose a compact density flat at its lower endpoint, derive the coupled c/t saddle, and test if any sublinear exponent can be eliminated.
 
+- **HP-03.62.108 — Bessel-weighted continuous phase mixture:**
+  - **Question / hypothesis:** Can a noncompact positive phase measure suppress the endpoint tail more strongly than compact/Gaussian mixing?
+  - **Evidence / prior art:** .106 and .107 reduce their mixing laws to known positive or endpoint carriers; the Bessel K integral represents a new noncompact phase law exactly.
+  - **Expected information gain:** Test a continuous distribution vanishing at both c endpoints and determine its induced flatness and inverse rate.
+  - **Design / falsification:** Use `dmu=e^(-c-1/c)dc`, evaluate its characteristic integral in terms of `K_1`, derive the small-s profile, then insert it into the theta first-mode saddle and compare all higher modes.
+  - **Dependencies:** DLMF §§10.32, 10.40; HP-03.62.101, .104, .106; complex beta saddle.
+  - **Acceptance:** Establish the Bessel transform, nonzero first-mode saddle, Fourier-line Schwartz property, and a strict higher-mode gap; keep conclusions scoped to this measure.
+  - **Verification:** Check branches and Bessel prefactors, recompute the inverse saddle in s and Bessel variables, and verify the n=2 rate inequality.
+  - **Progress (2026-12-01):** The phase average is `2*(1-i*u)^(-1/2)K_1(2*sqrt(1-i*u))`; at `u=s^-2` it yields `s^(3/2)exp(-sqrt(2)(1-i)/s)`. Combined with `e^-1/s`, its inverse still has a nonzero `sqrt(R)` tail and a strict higher-mode gap. Full note: `research/operators/HP03-62-bessel-phase-mixture.md`.
+  - **Status:** This explicit noncompact mixing law is excluded from every `T_a`; general phase measures remain open.
+  - **Next investigation:** Analyze compact phase densities flat at an endpoint, or pivot to a different zero-independent operator construction if the coupled saddle does not admit robust bounds.
+
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem
 defines them using a neutral self-pairing, while its Riesz-projection proof

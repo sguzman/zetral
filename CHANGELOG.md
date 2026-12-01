@@ -2364,3 +2364,13 @@ endpoint dominates; if `c0=0`, the nonoscillatory p=1 component dominates.
 This compact continuous mixing law also misses every `T_a`; general signed
 phase densities remain open. Full note:
 `research/operators/HP03-62-uniform-phase-mixture.md`.
+
+## 2026-12-01 — HP-03.62.108 Bessel phase mixture
+
+For the continuous law `exp(-c-1/c)dc`, the reciprocal-phase average is an
+exact modified-Bessel K transform. At `u=s^-2` it yields a complex flat
+endpoint `s^(3/2)exp(-beta/s)`, whose inverse has a nonzero `sqrt(R)` saddle
+and a strict higher-mode gap. This mixing law also misses every `T_a`; no
+general continuous-measure result follows. Bessel identity and asymptotic
+checked against NIST DLMF; full note:
+`research/operators/HP03-62-bessel-phase-mixture.md`.
