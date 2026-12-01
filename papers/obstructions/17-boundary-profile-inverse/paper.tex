@@ -1,0 +1,308 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Boundary spectral profiles and conditional inverse recovery for localized Weil operators}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+We import the localized closed Weil form and compact smooth
+core of Suzuki \cite{Suzuki}, using the Fourier convention
+$F_f(z)=\int f(x)e^{izx}\,dx$ and inner products linear first.
+Throughout the ordinary spectral analysis assume a nonempty
+finite set of off-line conjugate pairs, except where an
+additional infinite-remainder hypothesis is stated.
+This is hypothetical, not evidence of any off-line zero.
+Write the upper member of pair $j$ as $z_j=u_j+id_j$,
+$d_j>0$, with multiplicity $m_j$, and
+$e_z(x)=e^{-i\bar z x}$. The off-line operator is
+\[
+O_a=\sum_j m_j(e_{z_j}\otimes e_{\bar z_j}
++e_{\bar z_j}\otimes e_{z_j}),
+\]
+where $(v\otimes w)f=\langle f,w\rangle v$.
+The remaining real-zero form is closed and nonnegative
+on the same domain, by bounded perturbation and the core.
+It is not assumed bounded on the whole $L^2$ space.
+
+\section{Leading endpoint factorization}
+Let $B=\max_j d_j$, with $r$ pairs at this deviation,
+and $b$ the largest subordinate deviation if present.
+Embed $L^2(-a,a)$ isometrically into two half-lines by
+$(U_af)_L(s)=f(-a+s)1_{(0,a)}(s)$ and
+$(U_af)_R(s)=f(a-s)1_{(0,a)}(s)$.
+Put $\ell_j(s)=e^{-(B+iu_j)s}$ and $r_j=\bar\ell_j$ for
+the maximal group. The scaled evaluation columns
+$e^{-Ba}U_ae_{z_j}$ and $e^{-Ba}U_ae_{\bar z_j}$
+differ from $e^{iu_ja}(\ell_j,0)$ and
+$e^{-iu_ja}(0,r_j)$ respectively by $O(e^{-Ba})$ in norm:
+both wrong-half components and omitted tails obey this
+bound by integrating exponentials. Thus
+\[
+e^{-2Ba}U_aO_aU_a^*=
+\begin{pmatrix}0&T_a\\T_a^*&0\end{pmatrix}
++O_{\rm op}(\delta_a),\qquad
+T_a=\sum_{d_j=B}m_je^{2iu_ja}\ell_j\otimes r_j,
+\]
+where $\delta_a=e^{-Ba}+e^{-2(B-b)a}$, omitting the
+second term if there is no subordinate group.
+The nonzero singular values $\sigma_j(a)$ of $T_a$
+are those of $G_L^{1/2}M_aG_R^{1/2}$,
+where $(G_L)_{ij}=1/[2B+i(u_j-u_i)]$,
+$G_R=\bar G_L$ and $M_a=\operatorname{diag}(m_je^{2iu_ja})$.
+The two Grams are strictly positive by distinct-exponential
+independence (differentiate at zero and use Vandermonde).
+In particular every singular value is uniformly bounded
+above and below away from zero, independently of phases.
+
+The physical span of the truncated endpoint profiles has
+uniform coefficient conditioning for large $a$. Its unit
+vectors have bounded $L^1$ norm and total variation, including
+all endpoint and midpoint jumps. Thus their real-axis Fourier
+transforms are bounded by $C/(1+|t|)$. Trim and mollify inside
+the window with uniform variation bounds: the local zero count
+$O(\log(2+|t|))$ gives dominated convergence of the real sample
+norm, and the finite nonreal samples converge by $L^2$
+convergence at fixed $a$. Closure proves form membership and
+$0\le q_{\rm real}(f)\le C\|f\|^2$ on this span.
+Using truncated negative model eigenvectors as trials
+(their Gram distortion is exponentially small), and using
+$A_a\ge O_a$ for the reverse inequality, minmax gives
+\[
+-e^{-2Ba}\lambda_j(A_a)=\sigma_j(a)+O(\delta_a),
+\qquad 1\le j\le r.
+\]
+The next eigenvalue is bounded below by $-O(e^{2Ba}\delta_a)$.
+For the projection $P_a$ onto the embedded first $r$
+eigenvectors and the negative projection $\Pi_a^-$ of
+the limiting block, the sum of the first $r$ eigenvalues
+and nonnegativity of the real form give
+$\operatorname{tr}(D_aP_a)\le-\sum_j\sigma_j+O(\delta_a)$,
+where $D_a$ denotes the displayed endpoint block.
+Its uniform negative gap bounds
+$\operatorname{tr}(\Pi_a^-(I-P_a))$ by $O(\delta_a)$.
+Both projections have rank $r$, hence
+$\|P_a-\Pi_a^-\|_{\rm HS}^2=O(\delta_a)$.
+This concerns the leading subspace, not individually
+ordered eigenvectors at crossings.
+
+\section{Parity and oscillatory prefactors}
+For a reflection-symmetric maximal group, $\ell_{-u}=r_u$
+and $m_{-u}=m_u$. No $u=0$ occurs for zeta, by the
+alternating eta identity on the real interval $(0,1)$.
+Thus $T_a$ is Hermitian, and the endpoint block reduces
+to $T_a$ on even and $-T_a$ on odd vectors.
+Each signed pair of indices $\pm u$ contributes one
+positive and one negative eigenvalue of $T_a$, by
+congruence with the phased signed permutation matrix.
+The same BV trial and minmax argument in each sector
+transfers negative and positive magnitudes of $T_a$
+to even and odd scaled negative depths, respectively.
+
+For a single maximal quartet $\pm u$, $u>0$, of
+multiplicity $m$, define
+\[
+\tau=\frac{m(B\cos(2ua)+u\sin(2ua))}{B^2+u^2},
+\qquad D=\frac{m^2u^2}{4B^2(B^2+u^2)}.
+\]
+The trace is $\tau$ and the determinant is $-D$,
+so the odd and even negative prefactors are respectively
+$p=(\sqrt{\tau^2+4D}+\tau)/2$ and
+$n=(\sqrt{\tau^2+4D}-\tau)/2$.
+Both are periodic and have exact range
+\[
+\left[\frac m{2B}-\frac m{2\sqrt{B^2+u^2}},
+\frac m{2B}+\frac m{2\sqrt{B^2+u^2}}\right].
+\]
+Their product is $D$ and their difference is $\tau$.
+Uniform errors give these extrema as the actual scaled
+liminf and limsup and alternating parity ordering at
+arbitrarily large windows. Exact crossings additionally
+use continuity of the parity eigenvalues; no crossing
+at the zeros of the model trace is asserted.
+
+For a general symmetric maximal group,
+\[
+\operatorname{tr}T_a=\sum_u\frac{m_ue^{2iua}}{2B+2iu},
+\qquad
+\operatorname{tr}T_a^2=
+\sum_{u,v}\frac{m_um_ve^{2i(u+v)a}}{(2B+i(u+v))^2}.
+\]
+The first is nonconstant by distinct nonzero frequencies;
+the second has a nonzero highest-frequency coefficient
+from the largest signed ordinate paired with itself.
+A nonconstant finite trigonometric polynomial cannot
+converge at infinity, as seen by Cesaro averaging
+against its nonzero frequency. Thus at least one parity
+prefactor and at least one full sorted prefactor fail
+to converge. Their product in the full group is nevertheless
+$\det G_L\prod_jm_j$, independently of phase.
+The joint cluster set is the continuous spectral image
+of the phase-orbit closure: recurrence follows by
+pigeonholing integer-time phases in successively finer
+finite torus covers and taking arbitrarily large
+positive differences. No density in the whole torus
+is assumed.
+
+\section{Hierarchy of subordinate deviations}
+List deviations $d^{(1)}>\cdots>d^{(g)}>0$ with $r_k$
+pairs in group $k$ and $t_k=e^{2d^{(k)}a}$.
+Use exact scaled synthesis $E_a$ with columns
+$e^{-d_ja-iu_ja}e_{z_j}$ and
+$e^{-d_ja+iu_ja}e_{\bar z_j}$. Then
+$O_a=E_aD_aE_a^*$ exactly, with
+$D_a=\operatorname{diag}_k(t_kH_k(a))$,
+$H_k=\left(\begin{smallmatrix}0&M_k\\M_k^*&0\end{smallmatrix}\right)$
+and $M_k=\operatorname{diag}_{j\in k}(m_je^{2iu_ja})$.
+The exact Gram $G_a=E_a^*E_a$ converges to a positive
+Gram $G$ of the half-line profiles; its left block
+has entries $1/(\bar\alpha_i+\alpha_j)$ with
+$\alpha_j=d_j+iu_j$, its right block is the conjugate.
+Both $G_a$ and its inverse are uniformly bounded
+for large $a$.
+
+The negative eigenvalue count below $t_kx$, $x<0$,
+is the negative inertia of $D_a/t_k-xG_a^{-1}$.
+Partition into faster indices $H$, current $C$, slower
+$L$. On a fixed compact negative $x$ interval the
+fast block is invertible with inverse $o(1)$ and
+negative inertia $\sum_{i<k}r_i$: its absolute
+eigenvalues diverge, not necessarily positively.
+Eliminate it by congruence. With $K=G^{-1}$, the
+remaining slow block tends to $-xK_{LL}>0$,
+and eliminating that block leaves
+\[
+H_k(a)-xS_k^{-1}+o(1),\qquad
+S_k=G_{CC}-G_{CH}G_{HH}^{-1}G_{HC}.
+\]
+The metric identity follows by the two block inverse
+identities, also when either eliminated set is empty.
+The matrix $S_k$ is the positive Gram after projecting
+the current profiles off the faster span.
+Threshold counts and Weyl inequalities compare the
+remaining inertia with that of
+$S_k^{1/2}H_k(a)S_k^{1/2}-xI$ at $x\pm\epsilon$,
+uniformly in phases, since the metric is fixed.
+This gives $r_k$ negative depths at scale $t_k$ with
+prefactors the negative eigenvalue magnitudes of
+$S_k^{1/2}H_k(a)S_k^{1/2}$, including at degeneracies.
+A leading-scale operator approximation alone would
+not suffice for this conclusion.
+
+The actual scaled synthesis span has uniformly bounded
+$L^1$ norm and variation for unit vectors, by the exact
+Gram and exponential column formulas. The earlier
+core argument gives $0\le q_{\rm real}\le C$ on its
+unit sphere. Thus for every negative index of $O_a$,
+$\lambda_j(O_a)\le\lambda_j(A_a)\le\lambda_j(O_a)+C$.
+This additive error is negligible at each selected scale.
+There are exactly $\sum_k r_k$ negative eigenvalues
+eventually by the global lower form comparison.
+
+For current indices $i,j$, the projected left Gram is
+\[
+(S_{L,k})_{ij}=\frac{\bar\beta_i\beta_j}{\bar\alpha_i+\alpha_j},
+\qquad
+\beta_j=\prod_{h:\,d_h>d_j}
+\frac{\alpha_j-\alpha_h}{\alpha_j+\bar\alpha_h}.
+\]
+A single Cauchy pivot gives one factor in numerator
+and denominator; induction gives the formula since
+previous diagonal factors cancel in the next pivot.
+Every factor has modulus below one and is nonzero
+by distinctness and positive real parts.
+The right Gram is conjugate. The current prefactors
+are singular values of
+$S_{L,k}^{1/2}M_k(a)\bar S_{L,k}^{1/2}$, whose product
+is $\det S_{L,k}\prod_{j\in k}m_j$.
+Telescoping Gram determinants gives the global invariant
+\[
+\lim_{a\to\infty}
+e^{-2a\sum_jd_j}\prod_{j=1}^{\sum_k r_k}[-\lambda_j(A_a)]
+=\det G_L\prod_jm_j.
+\]
+
+\section{Separated finite top group}
+The preceding ordinary conclusions also apply to all
+pairs with $d>b$ if they form a nonempty finite set
+with minimum deviation strictly above $b$, provided
+the remaining weighted local counts
+$\sum_{u\in[n,n+1),\,0<d\le b}m_zd^2$ are uniformly
+bounded in $n$. The paired derivative and holomorphic
+disk estimate of the companion growth manuscript then
+bounds the remaining form below by
+$-C(a+1)^3e^{2ba}\|\cdot\|^2$.
+On the selected synthesis span, multiplication by
+$e^{-vx}$ for $|v|\le b$ increases the uniform
+variation and $L^1$ bounds by at most $Ce^{ba}$.
+The local zero count bounds the absolute remaining
+paired sum there by $Ce^{2ba}\|f\|^2$.
+Trim/mollify at fixed $a$ with strip Fourier domination
+to justify the form-core transfer. Minmax now bounds
+the selected eigenvalues between those of the selected
+operator minus $C(a+1)^3e^{2ba}$ and plus $Ce^{2ba}$.
+Both errors are negligible at every selected scale.
+The next eigenvalue has the same lower error bound.
+No claim is made without the strict gap and density
+hypothesis, or for an infinite maximal group.
+
+\section{Conditional inverse parity trace}
+For symmetric selected groups the exact synthesis
+intertwines physical reflection with interchange of
+left $u$ and right $-u$ coefficients. Gram and pencil
+commute with this involution; restricting the two
+Schur eliminations to either sector gives one negative
+direction per faster quartet in each parity.
+The current projected profiles $\phi_u$ satisfy
+$\phi_{-u}=\bar\phi_u$ and the Hermitian coupling is
+$T_k=\sum_u m_ue^{2iua}\phi_u\otimes\phi_{-u}$.
+Its trace is
+\[
+\operatorname{tr}T_k=\sum_u
+\frac{m_u\beta_u^2}{2(d^{(k)}+iu)}e^{2iua}.
+\]
+For one quartet the previous formula consequently
+uses amplitude $m|\beta_u|^2$ and phase shift
+$2\arg\beta_u$. Parity minmax errors are negligible
+at each selected scale as above.
+
+Assume exact ordinary parity eigenvalue curves for all
+sufficiently large windows under the finite-pair hypothesis.
+Their eventually negative indices and the limits
+$\log(-\lambda_{p,j})/(2a)$ identify the deviations
+and group sizes. Form the group trace
+$f_k(a)=e^{-2d^{(k)}a}(\sum_{\rm odd}[-\lambda_{p,j}]
+-\sum_{\rm even}[-\lambda_{p,j}])$, with each sum
+restricted to that group. Then
+$f_k(a)=\sum_u c_ue^{2iua}+o(1)$ with
+$c_u=m_u\beta_u^2/[2(d^{(k)}+iu)]\ne0$.
+The Cesaro coefficients
+\[
+C_k(\omega)=\lim_{T\to\infty}\frac1T
+\int_{a_0}^{a_0+T}f_k(a)e^{-i\omega a}\,da
+\]
+equal $c_u$ for $\omega=2u$ and zero otherwise:
+nonmatching exponentials have vanishing mean, as
+does the bounded eventual $o(1)$ error.
+Starting at the fastest group, recover the signed
+ordinates from the nonzero frequencies, then recover
+$m_u=2(d^{(k)}+iu)C_k(2u)/\beta_u^2$ using the
+already determined faster exponents. This uniquely
+identifies the hypothetical finite off-line set with
+multiplicities, not the real ordinates. For the separated
+top set the next-eigenvalue bound identifies selected
+indices by rates above $b$, so only that set is recovered.
+The result uses exact infinite-window observations,
+not a practical finite-data inversion or actual zero
+discovery.
+
+\section{Scope}
+Campaign XIX is integrated. Finite-window recovery
+and log-metric boundary asymptotics from Campaigns
+XX--XXI remain to be incorporated. No independent
+mathematical review, novelty, numerical verification
+or RH proof is claimed.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
+\end{thebibliography}
+\end{document}
