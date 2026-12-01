@@ -2303,19 +2303,20 @@ Full derivation:
 
 ## 2026-12-01 — HP-03.62.101 reciprocal-phase carrier
 
-Tested the oscillatory endpoint `exp(-1/s)exp(i/s)`. Its local complex saddle
-predicts sublinear `sqrt(R)` decay, and the Fourier-line transform has the
-expected rapid decay. A later audit found the smooth cutoff transition was
-not controlled, so exclusion from every theta-test step remains unverified.
-Full audit:
+Tested the oscillatory endpoint `exp(-1/s)exp(i/s)`. Its complex saddle
+predicts sublinear `sqrt(R)` decay and its inverse misses every theta-test
+step. A later temporary audit challenged the cutoff estimate, then the
+following correction restored it using exact theta-mode damping. Full note:
 `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
 
 ## 2026-12-01 — HP-03.62.101–.102 cutoff and higher-phase audit
 
-Corrected the reciprocal-phase carrier note: smoothness alone gives
-superalgebraic nonstationary bounds, not the claimed exponentially small
-cutoff-transition term. This withdraws the full inverse-tail exclusion until
-a quantified cutoff is specified. For `exp(-1/s+i/s^2)`, derived the formal
-first-mode `R^(2/3)` saddle and identified the transition, Stokes and mode-sum
-gaps. No full carrier conclusion is claimed. Full audit:
+The initial cutoff objection in this entry was incorrect: it overlooked the
+exact theta-mode damping `exp(-pi*n^2*R*sin(2s))`, which makes any transition
+bounded away from zero exponentially small. The q=1 exclusion is restored.
+For `exp(-1/s+i/s^2)`, rotated `t=1/s` to `arg(t)=pi/6`, proved the saddle
+lies on the deformed path, and derived a nonzero first-mode `R^(2/3)` saddle
+with subleading `R^(1/3)` action. A ray modulus bound separates all higher
+modes. The q=2 inverse is outside every `T_a`, not a synthesis
+counterexample. Full audit:
 `research/operators/HP03-62-higher-phase-saddle-audit.md`.

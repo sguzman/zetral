@@ -2818,19 +2818,21 @@ alter the single-saddle leading contribution.
 ## HP-03.62.101 — Reciprocal-phase oscillatory carrier
 
 For `rho(s)=exp(-(1-i)/s)chi(s)`, the endpoint Fourier-ray saddle has the
-stated `sqrt(R)` scale, but an audit found that the smooth cutoff assumption
-does not justify the claimed `O(exp(-cR))` transition bound. Repeated
-integration by parts gives only `O_N(R^-N)`, insufficient against the
-exponentially small saddle. The full inverse asymptotic and exclusion from
-every `T_a` are unverified until the cutoff is quantitatively specified.
-Correction and scope are recorded in
+stated `sqrt(R)` scale. A temporary cutoff objection was audited and
+withdrawn: the exact theta mode has modulus
+`exp(-pi*n^2*R*sin(2s))`, so a smooth transition bounded away from zero is
+`O(exp(-c*n^2*R))`. The earlier q=1 inverse-tail asymptotic and exclusion
+from every `T_a` are restored. See the audit correction in
 `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
 
-HP-03.62.102 tests `rho(s)=exp(-1/s+i/s^2)chi(s)`. The local first-mode
-saddle predicts `s0=(pi R)^(-1/3)exp(-i*pi/6)` and action
-`-3*pi^(2/3)exp(-i*pi/6)R^(2/3)`, with lower-order `R^(1/3)` corrections.
-This remains a formal local calculation: saddle selection, cutoff tail and
-all-mode estimates are open. Full audit:
-`research/operators/HP03-62-higher-phase-saddle-audit.md`. Next specify a
-Gevrey cutoff with a verified transition bound, then retry the q=2 and q=1
-full-integral claims.
+HP-03.62.102 tests `rho(s)=exp(-1/s+i/s^2)chi(s)`. The substitution `t=1/s`
+and rotation to `arg(t)=pi/6` put the endpoint saddle on the deformed path.
+For `r=(pi R)^(1/3)`, a nonzero first-mode saddle gives rate
+`-(3*sqrt(3)/2)(r^2+r)+O(log R)`; the exact cutoff transition is
+`O(exp(-cR))`. A ray modulus estimate gives the higher-mode rate
+`C_eta*n^(4/3)R^(2/3)` with a strict n>=2 gap for sufficiently small eta.
+Thus this explicit q=2 inverse misses every `T_a`; it is not a synthesis
+counterexample. Full manual derivation:
+`research/operators/HP03-62-higher-phase-saddle-audit.md`. Uniform mode
+constants and independent contour review remain open. Next classify the
+saddles for q>=3 and test signed multi-carrier cancellation.

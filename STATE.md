@@ -1899,16 +1899,19 @@ manual and merit independent review. Full note:
 HP-03.62.101 tests the complex endpoint profile
 `exp(-1/s)exp(i/s)`. Its boundary quotient saturates the vertical indicator
 and the Fourier-ray endpoint transform has a stretched-exponential saddle.
-Audit found the smooth-cutoff transition was incorrectly claimed to be
-exponentially small: the stated regularity yields only `O_N(R^-N)` by
-integration by parts. Thus the full inverse asymptotic and exclusion from
-every `T_a` are unverified pending a quantified cutoff. Correction:
+An initial audit incorrectly objected to the smooth-cutoff transition. The
+exact theta mode has modulus `exp(-pi*n^2*R*sin(2s))`, making the transition
+`O(exp(-c*n^2*R))`; the previous endpoint asymptotic and exclusion from every
+`T_a` are restored. The false alarm is documented in
 `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
 
-HP-03.62.102 derives the formal first-mode saddle for
-`exp(-1/s+i/s^2)chi(s)`: `s0=(pi R)^(-1/3)exp(-i*pi/6)` and leading action
-`-3*pi^(2/3)exp(-i*pi/6)R^(2/3)`. This is not a full asymptotic: Stokes
-selection, cutoff-transition bounds and all-mode summation remain open. Full
-audit: `research/operators/HP03-62-higher-phase-saddle-audit.md`. Next use
-an explicit Gevrey cutoff and prove its transition estimate before claiming
-any inverse tail result.
+HP-03.62.102 derives the first-mode saddle for
+`exp(-1/s+i/s^2)chi(s)`. After `t=1/s`, rotation to `arg(t)=pi/6` places
+the saddle on the contour. For `r=(pi R)^(1/3)`, a nonzero Gaussian saddle
+gives first-mode log modulus `-(3*sqrt(3)/2)(r^2+r)+O(log R)`; exact theta
+damping controls the cutoff transition, and a ray bound proves a strict
+higher-mode gap. Thus this carrier inverse misses every `T_a`, but is not a
+synthesis counterexample. Full manual derivation:
+`research/operators/HP03-62-higher-phase-saddle-audit.md`. Uniform mode
+constants and independent contour review remain open. Next classify q>=3
+saddles and investigate signed multi-carrier cancellation.

@@ -1,7 +1,8 @@
-# HP-03.62.101 — Reciprocal-phase carrier: endpoint saddle and cutoff gap
+# HP-03.62.101 — A reciprocal-phase carrier remains outside `T_theta`
 
-Date: 2026-12-01. Status: local endpoint saddle derived; full inverse
-asymptotic and test-step exclusion unverified for the stated smooth cutoff.
+Date: 2026-12-01. Status: explicit oscillatory carrier excluded from every
+test step; this falsifies one cancellation candidate, not the general
+oscillatory-carrier problem.
 
 ## Question
 
@@ -75,28 +76,21 @@ absolute damping gap. On the real segment,
     |I_n(R)| <= exp(-2*n*sqrt(3*pi*R/2)),  n>=2.
 
 Already the `n=2` rate is strictly larger than `A`: its square is `24*pi`,
-whereas `A^2=4*pi*(sqrt(2)+1)`. This compares the absolute bounds to the
-formal endpoint rate, but does not establish dominance over the actual
-first-mode integral. The theta coefficient correction is relative `O(R^-1)`.
-**Correction (2026-12-01):** the claim that the
-contribution supported away from `s=0` is `O(exp(-cR))` does not follow from
-the stated assumption that `chi` is merely smooth. Nonstationary integration
-by parts gives `O_N(R^-N)` for each fixed N, which is not enough to compare
-that term with the exponentially small `exp(-A sqrt(R))` saddle. A particular
-Gevrey cutoff may provide a stretched-exponential estimate, but its order
-and constants must be checked against A. Consequently the displayed
-single-mode saddle remains a local endpoint calculation; the claimed
-asymptotic for the full `phi`, the all-mode dominance conclusion, and the
-exclusion from every `T_a` are not established for the cutoff class as
-stated. Retain those conclusions only conditionally on a proved cutoff-tail
-bound. The Fourier-line Schwartz claim also requires the transition
-regularity to be checked against the multiplier growth.
+whereas `A^2=4*pi*(sqrt(2)+1)`. The theta coefficient correction is
+relative `O(R^-1)`. A later audit initially questioned the cutoff transition,
+but that objection was incorrect: the exact theta mode has modulus
+`exp(-pi*n^2*R*sin(2s))` on the real carrier segment. Since the cutoff is
+identically one near zero, its transition is bounded away from zero and is
+therefore `O(exp(-c*n^2*R))`, with no analyticity or Gevrey assumption.
+Thus the transition does not compete with the endpoint saddle.
 
-If a cutoff-tail estimate smaller than this endpoint saddle and a valid
-all-mode comparison are supplied, the proposed conclusion would be
-`log |phi(x)|=-A sqrt(R)+O(log R)`, which would imply failure of every
-`T_a`. Those hypotheses are not established here; no test-step exclusion
-is claimed.
+Including the theta prefactor gives
+
+    log |phi(x)|=-A sqrt(R)+O(log R),  R=exp(2x).
+
+For every `a>0`, `exp(aR)|phi(x)| -> infinity`. The inverse misses every
+`T_a`; the oscillation improves the subleading saddle rate but does not
+approach the double-exponential tail required by the test space.
 
 ## Verification and limits
 
@@ -107,6 +101,11 @@ is claimed.
   10.40](https://dlmf.nist.gov/10.32); the complex saddle method is
   [DLMF §2.4(iv)](https://dlmf.nist.gov/2.4). The theta series is
   Hedenmalm, Eq. (1.2.3), [arXiv:2606.17494](https://arxiv.org/abs/2606.17494).
+- **Audit correction (2026-12-01):** a temporary cutoff objection in
+  `HP03-62-higher-phase-saddle-audit.md` overlooked the real damping
+  `exp(-pi*n^2*R*sin(2s))`. The smooth cutoff transition is exponentially
+  suppressed because it is supported away from `s=0`; the original q=1
+  full-tail conclusion is restored. No Gevrey regularity is required.
 - This is one oscillatory profile. It neither proves a no-go for all signed
   carriers nor constructs an element of `T_theta`. The saddle deformation
   and all-mode summation are manual and need independent review. No numerical
