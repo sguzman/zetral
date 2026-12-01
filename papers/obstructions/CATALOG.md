@@ -112,3 +112,7 @@ Retain [P21 smoothed prime endpoint discrepancies and phase orbits](21-paired-pa
 ## P22 disposition
 
 Retain [P22 external proof-status and scoped derivation audit](22-external-proof-audit/AUDIT.md) as internal evidence context, not a standalone original paper. M77.1–2 are mapped to the historical artifact distinctions and RHA-01–08 scoped derivations. No new external proof-status claim or proof replay. Editorial checkpoint: 22/22 provisional clusters dispositioned; this does not establish publication readiness or complete coverage reconciliation. P16 remains separately gated.
+
+## Final reconciliation amendments
+
+M33.1–3 are now retained in [P15 v0.5](15-global-semiboundedness/paper.tex), not counted separately in P03 or P18. M40.3 is now retained in [P20 v0.4](20-certified-arithmetic-moments/paper.tex), not duplicated in P19. [P12 v0.5](12-phase-resonance/paper.tex) now includes the restored kernel and resonance results and [standalone audit](12-phase-resonance/AUDIT.md). These supersede the corresponding earlier pending notes. The catalogue remains at 22/22 editorial dispositions with 24 canonical manuscript candidates; independent proof/novelty review, formal checks/exclusions and current PDF verification remain outstanding. P16 is gated, P09 and P22 audit-only.
