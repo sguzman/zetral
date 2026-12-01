@@ -76,11 +76,13 @@ O. V. Odinokov's 2000 paper proves spectral synthesis for shift-invariant
 subspaces of `P_Omega`, where `P_Omega` consists of Laplace transforms of
 distributions compactly supported in a convex real domain. Its defining
 growth is polynomial times `exp(H_K(Re(lambda)))`. A general `T_a` transform
-has the order-one upper bound `log M(r)=O(r log r)` and need not be of
-exponential type. The quotient `Q_+` instead has a complex carrier touching
-the strip boundary. Thus the theorem's space and real-carrier hypotheses do
-not establish synthesis here. This is a scope distinction, not a claim that
-no extension is possible. Source: O. V. Odinokov, “Spectral synthesis in
+has the necessary upper bound `log M(r)=O(r log r)` from HP-03.62.61,
+rather than the exponential-type estimate defining `P_Omega`; inclusion of
+the full `T_a` transform image in `P_Omega` has not been established. The
+quotient `Q_+` instead has a complex carrier touching the strip boundary.
+Thus the theorem's space and real-carrier hypotheses do not establish
+synthesis here. This is a scope distinction, not a claim that no extension
+is possible. Source: O. V. Odinokov, “Spectral synthesis in
 certain spaces of entire functions of exponential type and its
 applications,” *Izvestiya: Mathematics* 64 (2000),
 [MathNet full text](https://www.mathnet.ru/links/1e74559b7c2d4e3d1f49e6c3cfdc655c/im297_eng.pdf).
