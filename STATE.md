@@ -1982,11 +1982,9 @@ to a distinct zero-independent operator/positivity construction.
 
 HP-03.62.110 derives for `phi in T_a` the exact vertical Fourier bound
 `|Fphi(iy)| <= p_(a,0)(phi)[C_a+(1/2)a^(-y/2)Gamma(y/2,a)]`, hence leading
-log growth `(y/2)log(y/(2a))-y/2+O(log y)`. The quotient synthesis question
-is reduced to whether full Xi-zero cancellation permits division by Xi in
-the Fourier image of some step and whether that ideal closure matches
-finite-translate closure in the LF topology. The bound is rigorous;
-Fourier characterization, Xi lower bounds and synthesis remain open. A
+log growth `(y/2)log(y/(2a))-y/2+O(log y)`. This refines rather than
+replaces the sufficient quotient classes in .42/.45; the bound is rigorous,
+while Xi lower bounds and general multiplier-ideal closure remain open. A
 recent weighted-L2 non-hereditary-completeness result is not in this
 topology. Full note: `research/operators/HP03-62-critical-Fourier-growth-division.md`.
 
@@ -1996,5 +1994,10 @@ compatible Fourier-Laplace lines: `||(iz)^j F||_2` at `Im z=±k` equals
 forward `k log k` envelope; Sobolev and the optimal height
 `k=2A exp(2|x|)` recover membership in every `T_a`, `a<A`. The line-data
 compatibility is explicit; this does not establish Xi division or synthesis.
-Independent review remains pending. Full note:
+Correction: test-space division is sufficient at most, not necessary, since
+`w` is in the translate span while `F_w/Xi=1` corresponds to a point mass.
+The actual target is closure of the Xi-generated multiplier ideal.
+The criterion complements known sufficient classes .42/.45 and does not
+show that all zero-jet transforms are synthesized. Independent review
+remains pending. Full notes:
 `research/operators/HP03-62-Fourier-image-test-space.md`.

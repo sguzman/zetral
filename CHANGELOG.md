@@ -2387,9 +2387,8 @@ one law only. Full note:
 ## 2026-12-01 — HP-03.62.110 critical Fourier growth reduction
 
 Derived an incomplete-gamma vertical bound for Fourier transforms of the
-double-exponential weighted test steps, isolating Xi-division and LF ideal
-closure as the exact outstanding quotient-synthesis gates. The bound is
-proved; division and synthesis are open. A 2025 weighted-L2 result was
+double-exponential weighted test steps. The bound is proved; general
+multiplier-ideal closure and synthesis are open. A 2025 weighted-L2 result was
 reviewed and found inapplicable to this topology. Full note:
 `research/operators/HP03-62-critical-Fourier-growth-division.md`.
 
@@ -2397,6 +2396,15 @@ reviewed and found inapplicable to this topology. Full note:
 
 Derived compatible horizontal-line L2 criteria for the double-exponential
 test-step union, up to parameter slack. The converse uses Plancherel,
-Sobolev, and optimization at `k=2A exp(2|x|)`. Xi division and synthesis
-remain open. Full note:
+Sobolev, and optimization at `k=2A exp(2|x|)`. General multiplier-ideal
+closure and synthesis remain open. Full note:
 `research/operators/HP03-62-Fourier-image-test-space.md`.
+
+### Scope correction
+
+An audit showed that requiring `Fphi/Xi` to be the transform of a
+`T_theta` function is only sufficient, not necessary: `phi=w` is already in
+the translate span and its quotient is the point-mass transform `1`. The
+actual target is the closure of the Xi-generated multiplier ideal. Existing
+sufficient subclasses HP-03.62.42 and .45 are now cross-referenced; the
+general zero-jet synthesis gap remains open.

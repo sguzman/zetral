@@ -2918,19 +2918,26 @@ independent operator/positivity construction.
 HP-03.62.110 derives an exact incomplete-gamma upper bound for the vertical
 Fourier growth of every `T_a` test function. Its leading `y log y` scale
 matches the double-exponential tail of `w` and Xi, so a coarse entire-function
-bound cannot settle quotient synthesis. The remaining precise gate is
-division by Xi after full zero cancellation plus control of the LF closure of
-finite translates. Platonov's exponential-growth theorem does not cover this
+bound cannot settle quotient synthesis. Division by Xi in the test-function
+Fourier image is only a sufficient route, not a necessary one: `w` is in the
+translate span while `F_w/Xi=1` corresponds to a point mass. The actual gate
+is the closure of the Xi-generated multiplier ideal in the LF topology.
+Known sufficient quotient classes remain those in HP-03.62.42 and .45;
+whether the Fourier growth criterion extends to every zero-jet transform is
+open. Platonov's exponential-growth theorem does not cover this
 test topology, and a recent weighted-L2 hereditary-completeness result is
-not transferable. The exact bound is proved; Fourier-image characterization,
-Xi division and synthesis remain open. Full note:
+not transferable. The exact bound is proved; the remaining issue is closure
+of the full Xi-generated multiplier ideal. Full note:
 `research/operators/HP03-62-critical-Fourier-growth-division.md`.
 
 HP-03.62.111 gives the compatible-horizontal-line Fourier criterion for
 `T_theta` up to arbitrarily small loss in the step parameter. Weighted line
 `L2` norms give the forward incomplete-gamma envelope; the converse uses
 Plancherel, Sobolev and the optimized line height `k=2A exp(2|x|)` to recover
-all smaller weights. This supplies an explicit function-space gate for
-Xi-division, not a synthesis theorem. Independent functional-analysis review
-remains open. Full note:
+all smaller weights. This supplies an explicit function-space description,
+not a synthesis theorem. The quotient test-space division route was narrowed:
+it is sufficient, not necessary; closure of the Xi-generated multiplier
+ideal is the actual gate. Independent functional-analysis review remains
+pending. This criterion complements, rather than supersedes, the sufficient
+classes .42/.45. Full notes:
 `research/operators/HP03-62-Fourier-image-test-space.md`.

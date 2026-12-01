@@ -79,13 +79,21 @@ smaller positive parameter.
 
 This gives a Fourier-side description of the test-function union in terms
 of entire, horizontally compatible transforms whose weighted line norms
-have the critical `k log k` envelope. In the proposed quotient route, if
-`Fphi` vanishes at every Xi zero with full multiplicity, the quotient
-`Fphi/Xi` is entire. HP-03.62.110's synthesis gate is now precise: establish
-the same line bounds for this quotient with some positive parameter and
-show the corresponding Fourier ideal is the closure of finite exponential
-multipliers `Xi(z)exp(-itz)` in the LF topology. Neither follows from
-pointwise zero cancellation.
+have the critical `k log k` envelope. If `Fphi` vanishes at every Xi zero
+with full multiplicity, `Fphi/Xi` is entire. Showing this quotient is again
+the transform of a `T_theta` function would be one sufficient route to
+synthesis, but is not necessary: `phi=w` is in the translate span and
+`F_w/Xi=1` is the transform of a point mass, not a `T_theta` function. The
+actual target is closure of the Xi-generated multiplier ideal, including
+such distributional multipliers, in the Fourier-image topology. Pointwise
+zero cancellation or division within `F(T_theta)` alone does not decide
+that closure.
+
+This criterion complements the existing sufficient quotient classes:
+compactly supported distributions in HP-03.62.42 and analytic-translation
+multipliers in HP-03.62.45 already give elements of the translate closure.
+The open issue is whether the Fourier-line criterion can extend their reach
+to every admissible zero-jet transform, or produce a counterexample.
 
 The argument uses exact Plancherel identities, incomplete-gamma bounds,
 Stirling's formula, and Sobolev embedding. It does not estimate Xi below,
