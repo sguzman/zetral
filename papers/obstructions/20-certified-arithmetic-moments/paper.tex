@@ -1,0 +1,305 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\title{Certified compressed arithmetic moments and boundary singularity corrections}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+We study numerical moments of the ordinary localized
+Weil operator, with the closed form framework of
+Suzuki \cite{Suzuki}. All benchmark intervals reported
+below are historical outward-rounded V8 results from
+the pinned research baseline, not new executions or
+independent certificates of the full spectrum.
+Write $A$ for the restored operator and $T$ for
+the pole-removed operator on $I=(-a,a)$, with zero
+extension and Fourier convention
+$F_f(t)=\int f(x)e^{itx}dx$.
+
+\section{Explicit full-line Sobolev cutoff bound}
+Put
+\[
+D(f)=\iint_{\mathbb R^2}
+\frac{|f(x)-f(y)|^2}{|x-y|^{3/2}}\,dx\,dy .
+\]
+Average $|f(x)|^2\le2|f(x)-f(y)|^2+2|f(y)|^2$
+over $16x<y<32x$, for $x>0$, and integrate with
+weight $x^{-1/2}$. The difference term is bounded
+by $16\sqrt2 D_+(f)<24D_+(f)$, where both
+coordinates in $D_+$ are positive. Interchanging
+the second integral gives a coefficient
+$\sqrt2-1<1/2$ multiplying the original weighted
+integral. Hence
+$\int_0^\infty |f(x)|^2x^{-1/2}dx\le48D(f)$.
+Translation, reflection and approximation extend
+this to either oriented endpoint.
+For $Q=1_{(\ell,r)}$, splitting inside and cross
+pairs gives
+\[
+D(Qf)=D_{\rm inside}(f)+4\int_\ell^r
+|f(x)|^2[(x-\ell)^{-1/2}+(r-x)^{-1/2}]dx
+\le385D(f).
+\]
+By Plancherel and Tonelli the difference energy
+equals a fixed positive constant times
+$\int |t|^{1/2}|F_f(t)|^2dt/(2\pi)$.
+Comparison with the Bessel weight $(1+t^2)^{1/4}$
+therefore gives $\|Qf\|_{H^{1/4}}^2\le386
+\|f\|_{H^{1/4}}^2$. Interpolation with the ordinary
+norm-one projection bounds its $H^s$ norm by
+$20$ for $0\le s\le1/4$, uniformly in the interval.
+
+\section{Analytic moment constants}
+The archimedean symbol satisfies
+\[
+\alpha(t)-\alpha(0)=2\int_0^\infty
+k(u)(1-\cos(tu))du,\quad
+k(u)=\frac{e^{-u/2}}{1-e^{-2u}}.
+\]
+Use $|\alpha(0)|<7$, $k(u)\le4/(3u)$ for $u\le1$
+and $k(u)\le4e^{-u/2}/3$ thereafter.
+Splitting at $1/\max(1,|t|)$ and $1$ gives three
+bounds $2/3$, $(16/3)\log\max(1,|t|)$ and $32/3$.
+Consequently $|\alpha(t)|\le19+6\log\sqrt{1+t^2}$.
+For $0<\delta\le1/4$ the logarithmic multiplier loss
+is bounded by $19+6/(e\delta)<7/\delta$; compression
+therefore costs at most $140/\delta$.
+Write $S=\sum_{n<e^{2a}}\Lambda(n)/\sqrt n$ and
+$c(x)=\cosh(x/2)$, $d(x)=\sinh(x/2)$ on $I$,
+zero extended. The compressed shifts have $H^s$
+norm at most $20$ each. The restored pole is
+$2c\otimes c-2d\otimes d$. For either operator
+$B=A,T$ one may take the loss constant
+\[
+C_a=140+10S+\tfrac12(\|c\|_2\|c\|_{H^{1/4}}
++\|d\|_2\|d\|_{H^{1/4}}),
+\quad \|Bv\|_{s-\delta}\le C_a\|v\|_s/\delta .
+\]
+For $T$ omit the pole term. Equal losses
+$\delta=1/(4n)$ in $n$ powers, followed by
+$n^n\le e^n n!$, give
+$\|B^nv\|_2\le(4eC_a)^n n!\|v\|_{H^{1/4}}$.
+The support projection is retained at each action.
+For a compact BV seed of $L^1$ norm $J$ and total
+variation $V$, the Fourier bound
+$|F_v(t)|\le\min(J,V/|t|)$ gives
+$\|v\|_{H^{1/4}}^2\le(2J^2+4V^2)/\pi$ by
+splitting at unit frequency. For the two pole seeds
+$(J,V)$ respectively equal
+$(4\sinh(a/2),4\cosh(a/2)-2)$ and
+$(4(\cosh(a/2)-1),4\sinh(a/2))$.
+For a restricted normalized circle exponential
+$e^{itx}/\sqrt{2L}$, use $J=2a/\sqrt{2L}$ and
+$V\le(2+2a|t|)/\sqrt{2L}$.
+These are conservative fixed-window analytic constants.
+
+\section{Periodic truncation with intermediate support}
+Take a circle of length $2L$, $L>2a$, frequencies
+$t_n=\pi n/L$ and the normalized Fourier basis.
+For supported circle $H^s$ vectors the actual
+operator acts by $QD$, where $D$ is the diagonal
+arithmetic cutoff symbol (with or without the pole).
+The exact supported form identity follows on tests
+by the cutoff distribution representation, then
+by inward dilation and mollification in $H^s$;
+line and circle fractional norms are equivalent
+on the fixed localized support. The logarithmic
+symbol maps positive Sobolev regularity into
+ordinary $L^2$, giving operator-domain membership
+by form representation.
+
+A separate circle multiplier bound is needed.
+Define $D_{\rm per}$ by integrating the difference
+energy over one period in $x$ and over the full
+line in the displacement. Its Fourier constant
+$C_*=\int_{\mathbb R}|e^{ih}-1|^2|h|^{-3/2}dh$
+exceeds $1/4$ by restricting to $1<h<2$.
+For either endpoint orientation the integral $J_0$
+of $|f(x_0+x)|^2x^{-1/2}$ on $(0,L)$ obeys
+$J_0\le48D_{\rm per}+2\sqrt{32/L}\|f\|^2$:
+repeat the preceding Hardy average for $x<L/32$,
+and use the elementary weight bound for the rest.
+The inside and cross pair decomposition gives
+$D_{\rm per}(Qf)\le385D_{\rm per}(f)+
+16\sqrt{32/L}\|f\|^2$.
+Thus the periodic cutoff has $H^s$ norm at most
+$M_L=\sqrt{386+64\sqrt{32/L}}$ for $0\le s\le1/4$,
+by Fourier comparison and interpolation.
+This is not an automatic transfer of the line bound.
+
+Choose $C\ge1$ bounding the symbol by
+$C(1+\log\sqrt{1+t^2})$. Let $R_N$ project onto
+$|n|\le N$ and $B_N=QD R_N$ on supported vectors.
+Both $B$ and $B_N$ have Sobolev loss $K/\delta$,
+$K=2M_L C$, and the difference has loss $2\delta$
+with norm at most
+$(K/\delta)(1+t_{N+1}^2)^{-\delta/2}$,
+by spending one loss on the logarithm and one
+on the omitted Fourier frequencies.
+For fixed integer $k\ge1$ telescope the difference
+of powers into $k$ terms and assign
+$\delta=1/[4(k+1)]$ to each ordinary factor and
+$2\delta$ to the tail. This proves
+\[
+\|(B^k-B_N^k)v\|_2\le
+k(K/\delta)^k(1+t_{N+1}^2)^{-\delta/2}
+\|v\|_{H^{1/4}} .
+\]
+The bound is conservative and fixed-degree only.
+
+For supported seeds $v,w$, let $c_N=R_Nv$ and
+$D_N$ be the finite diagonal. The support matrix is
+$(Q_N)_{ii}=a/L$ and
+$(Q_N)_{ij}=\sin((t_i-t_j)a)/(L(t_i-t_j))$ otherwise.
+The exact finite moment is
+\[
+\langle B_N^kv,w\rangle
+=\langle D_N(Q_ND_N)^{k-1}c_N,R_Nw\rangle,\quad k\ge1 .
+\]
+The zeroth moment is the physical inner product.
+In particular the second moment uses the middle
+support matrix, not the squared full-circle symbol.
+A symbol norm error $\varepsilon$ gives a power
+error at most $k\varepsilon
+\max(\|B_N\|,\|\widetilde B_N\|)^{k-1}$.
+These bounds do not turn narrow finite-matrix
+intervals into narrow continuum intervals.
+
+\section{Constant-seed physical benchmark}
+At $a=1/2$, the unit seed is one on the length-one
+interval, zero outside; it is BV and in the operator
+domains. With $d=x+1/2$, only prime two contributes.
+Set $F(d)=\int_d^\infty k(s)ds$. Substitution
+$y=e^{-d/2}$ gives $F(d)=\operatorname{atanh}y+
+\arctan y$ by partial fractions. The exact actions are
+\begin{align*}
+Tu(d)&=\alpha(0)+F(d)+F(1-d)\\
+&\quad-\frac{\log2}{\sqrt2}
+[1_{d<1-\log2}+1_{d>\log2}],\\
+Au(d)&=Tu(d)+8\sinh(1/4)\cosh((d-1/2)/2).
+\end{align*}
+Both are reflection symmetric. Their first moments
+are twice the integral of the action over $(0,1/2)$;
+their second moments are twice the integral of its
+square on that half, retaining physical compression.
+
+The historical program \texttt{cme03-pole-free-moments.js}
+used integer interval endpoints over $10^{18}$ and
+outward rounding of arithmetic operations.
+Logarithms used range reduction and 24 terms of
+the atanh series with geometric tail; arctangents
+used alternating series and the first omitted term,
+with Machin's formula for pi. Euler gamma used
+$H_{256}-\log256-[1/514,1/512]$; exponential
+enclosures used 20 alternating terms on $[0,1/2]$.
+Square-root bounds were checked by exact squaring.
+With $N=2048$ equal physical cells, monotonic
+endpoint bounds enclose the action, and the cell
+containing the prime threshold uses the full
+possible prime interval. Interval squaring includes
+zero if the interval crosses it.
+
+The omitted first cell is controlled separately:
+for $0<d\le1/N$, the source estimates give
+$-6\le Tu(d)\le\frac12\log(1/d)$ and the pole lies
+between zero and three. Hence
+$|Tu|^2\le36+\frac14\log^2(1/d)$ and
+$|Au|^2\le45+3\log(1/d)+\frac14\log^2(1/d)$.
+Integrate these and the corresponding absolute
+first-moment bounds explicitly using
+$\int_0^h\log(1/d)dd=h(\log(1/h)+1)$ and
+$\int_0^h\log^2(1/d)dd=
+h(\log^2(1/h)+2\log(1/h)+2)$.
+The endpoint singularity is not discarded.
+
+The pinned historical V8 output gives the following
+intervals (decimal endpoints rounded outward here
+to nine decimal places):
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Operator & first moment & second moment\\
+\midrule
+$T$ & $[-1.967432045,-1.942857542]$&
+$[3.940390432,4.005775818]$\\
+$A$ & $[0.069587316,0.100083068]$&
+$[0.130675707,0.226354884]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The restored trial expectation is positive; this
+is not positivity of the full operator.
+
+\section{Finite-cutoff sign artifact}
+For the independent historical periodic computation
+use $L=2$, $t_n=\pi n/2$ and cutoff $|s|\le1$.
+The cutoff is constant on every test autocorrelation
+and near the singular origin, so it gives the exact
+compressed form. For $r_j=2j+1/2$, integrate the
+exponential series of $k$ to get
+\[
+\alpha_\chi(t)=\alpha(0)+2\sum_{j\ge0}
+\left[\frac{t^2}{r_j(r_j^2+t^2)}
++\frac{e^{-r_j}(r_j\cos t-t\sin t)}{r_j^2+t^2}\right].
+\]
+After $J>1$ terms the positive main tail is at most
+$t^2/[8(J-1)^2]$, and the exponential tail at most
+$2e^{-r_J}/[r_J(1-e^{-2})]$.
+Subtract $2(\log2/\sqrt2)\cos(t\log2)$ for the
+prime shift and add for the restored operator
+\[
+4\frac{\frac12\sinh(1/2)\cos t+
+t\cosh(1/2)\sin t}{1/4+t^2}.
+\]
+The seed coefficients are $c_0=1/2$ and
+$c_n=\sin(\pi n/4)/t_n$ otherwise.
+The finite support matrix has diagonal $1/4$
+and off-diagonal $\sin(\pi(i-j)/4)/(\pi(i-j))$.
+The historical program \texttt{cme03-periodic-moments.js}
+used $J=256$, exact algebraic sine intervals and
+range-reduced cosine Taylor enclosures, with the
+support projection in the second moment.
+Its restored finite moment output, rounded outward
+to nine decimal places, is:
+\begin{center}
+\begin{tabular}{rll}
+\toprule
+$N$ & first moment & second moment\\
+\midrule
+8 & $[-0.003486623,-0.003464024]$&
+$[0.000916973,0.000927810]$\\
+16 & $[0.030078662,0.030116828]$&
+$[0.042115291,0.042172497]$\\
+32 & $[0.049172531,0.049241550]$&
+$[0.065756819,0.065957516]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The negative finite-cutoff first moment at $N=8$
+contrasts with the positive physical interval.
+This is a sign artifact on one trial, not a negative
+restored continuum eigenvalue. The $N=32$ second
+moment remains below the physical interval.
+The analytic fixed-degree tail bound above is too
+weak to give tight continuum errors at these cutoffs.
+
+\section{Scope and reproducibility}
+Campaign XLI is integrated. Boundary Fourier tail
+acceleration and singularity lifts (XLII--XLIII)
+remain to be incorporated. The exact historical
+integer outputs and arithmetic recipes are in
+the pinned CME03 note; the two dependency-free
+JavaScript sources are in \texttt{experiments/}.
+Their historical V8 execution was reported in the
+source record; separate Node-process replay, Rust
+execution and independent rounding validation
+were not performed. The current manuscript does
+not claim a new execution, full spectral sign
+certificate, improved positivity range, novelty
+or RH proof.
+
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
+\end{thebibliography}
+\end{document}
