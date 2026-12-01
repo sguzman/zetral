@@ -1447,3 +1447,25 @@ indexing. A successful run would produce a root certificate, but hosted
 compilation remains pending. The workflow now caches the pinned Nix store and
 retains successful numeric readback. Current CI status is in `STATE.md` and
 the operator note.
+
+## 2026-11-30 — HP-03.58/.59 interval certificates; HP-03.60/.61 analytic results
+
+Locally certified two simple positive critical-line zeros near 14.1347 and
+21.0220 and enclosed their rank-one Stieltjes boundary values with Arb in the
+pinned `.#hp03` Nix shell. After the necessary normalization
+`M=H/(2a)`, the intervals are disjoint, ruling out complete zero
+correspondence for every parameter in this specific rank-one family. This is
+not an RH result and does not rule out other operator constructions. HP-03.60
+also constructs positive model measures with the same second-moment main
+term and opposite unbounded boundary values at quadratic density zeros,
+showing global moment asymptotics alone are insufficient. HP-03.61 proves
+`M(a_n^2+i0)=O_epsilon(a_n^(-1/2+epsilon))` along critical-line zeros by
+combining convexity/Cauchy local bounds with the explicit second-moment
+remainder. Together with the first-zero certificate, this analytically
+excludes full correspondence for every parameter in the HP-03.57 family.
+Human review and formalization remain outstanding. Detailed records:
+`research/operators/HP03-58-local-H-integral-certificate.md`,
+`research/operators/HP03-60-moment-asymptotic-insufficiency.md`, and
+`research/operators/HP03-61-zero-sequence-boundary-decay.md`. HP-03.62 now
+targets unbounded non-core metrics on the theta root-chain span, outside the
+formal-kernel classes already studied in HP-03.9 and HP-03.29.

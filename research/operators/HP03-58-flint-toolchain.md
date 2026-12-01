@@ -1,8 +1,19 @@
 # HP-03.58.2 — Pinned interval toolchain and hosted smoke
 
-Date: 2026-11-30. Status: package/API availability and flake evaluation
-verified; first hosted compile failed on missing direct includes; fixed and
-strengthened source is queued for hosted verification.
+## Superseding verification status — 2026-11-30
+
+The strengthened root check and full `H(a)` verifier have now been compiled
+and run locally inside `nix develop .#hp03` using GCC 14.3.0 and FLINT 3.2.1
+/ Arb. The locally accepted certificate is in
+`HP03-58-local-H-integral-certificate.md`; it passed at 65,536 and 131,072
+panels and establishes `H(a)>1` at one simple positive critical-line zero.
+The original hosted-CI plan below is historical context only. No GitHub
+Actions result is claimed or required under the local-first workflow.
+
+Initial status when the hosted workflow was set up: package/API availability
+and flake evaluation were verified; the first hosted compile failed on
+missing direct includes, which were fixed before the local verification
+recorded above.
 
 ## Toolchain selection
 
@@ -72,10 +83,10 @@ requires the first derivative coefficient to be finite and exclude zero.
 Together with continuity this certifies exactly one simple Hardy-Z zero in
 that interval; because `Z(t)=e^{i theta(t)} zeta(1/2+it)` on real `t`, it is a
 simple critical-line zeta zero. This local proof does not require the global
-index. The source, shell, and check code are committed, but this strengthened
-test is not accepted until hosted compilation and execution pass. The
-interval quadrature, removable-root factorization, tail aggregation and
-independent replay remain outstanding.
+index. At the time this hosted-smoke note was first written, the strengthened
+test was awaiting hosted compilation. That status is superseded by the local
+compilation and execution at the top of this file and the full interval
+certificate in `HP03-58-local-H-integral-certificate.md`.
 
 ## Sources and verification record
 
@@ -92,9 +103,9 @@ independent replay remain outstanding.
   not as a substitute for the pinned-version audit):
   <https://flintlib.org/doc/algorithms/special-functions/zeta-zeros.html>.
 
-Verified: locked package version/source and exact API declarations; Nix shell
-derivation evaluation; hosted FLINT 3.2.1 package build; first-run failure
-artifact retrieval and diagnosis; exact index-1 method dependency; and
-`git diff --check` on the strengthened source. Not yet verified: hosted C
-compilation and execution after the header fix, cache restoration, actual
-endpoint/derivative ball output, or any integral evaluation.
+Historical hosted-smoke checks: locked package version/source and API
+declarations; Nix shell derivation evaluation; hosted FLINT 3.2.1 package
+build; first-run failure artifact retrieval and diagnosis; and the index-1
+method dependency. The actual C compilation, strengthened endpoint/derivative
+checks, and integral evaluations have since passed locally as recorded above.
+No hosted cache or post-fix Actions result is claimed.

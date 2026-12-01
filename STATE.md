@@ -1,5 +1,53 @@
 # Research state
 
+## Current execution checkpoint — XCV / HP-03.62 (updated 2026-11-30)
+
+HP-03.58 is locally complete at its bounded test scope. In the pinned
+`nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
+`experiments/hp03-58-h-integral.c` certified a unique simple positive
+critical-line zero in a local interval near 14.1347 by opposite Hardy-Z
+endpoint signs and a derivative enclosure excluding zero. Arb interval
+quadrature, a derivative-based bound across the omitted root neighborhood,
+and nonnegativity of the tail beyond 512 gave `H(a)>1`. The final 65,536-
+and 131,072-panel enclosures are `[4.8554593677609, 10.952208330759]` and
+`[4.9694337450072, 10.838305404048]`, respectively. The certificate and corrections to
+withdrawn preliminary calculations are in
+`research/operators/HP03-58-local-H-integral-certificate.md`.
+
+HP-03.59 corrected for the parameter normalization: the extension criterion
+fixes `M(a^2+i0)`, not `H(a)=2aM(a^2+i0)`. Exact Arb interval division at
+131,072 panels gives `M(a_1^2+i0)` in `[0.17578812572174,0.38339286320843]`
+and `M(a_2^2+i0)` in `[0.035110679804347,0.079688423662446]`, disjoint by
+more than `0.0960997`. Thus no single boundary parameter in this specific
+rank-one family includes both locally certified simple zeros, so no member
+has complete zero correspondence. It does not rule out other operators or
+establish RH. Each integral was replayed at 65,536 and 131,072 panels; the
+final exact normalized comparison was printed at 131,072. A preliminary
+tail calculation using `R^-2` instead of `R^-3/2` was wrong and withdrawn.
+No GitHub Actions result is claimed or needed. HP-03.60.1 showed that global
+second-moment asymptotics alone cannot control local Stieltjes values, using
+positive model measures with the same main term and `O(1)` cumulative
+difference. HP-03.61.1 then combined classical convexity/Cauchy derivative
+bounds with the explicit second-moment error on dyadic annuli to prove
+`M(a_n^2+i0)=O_epsilon(a_n^(-1/2+epsilon))` along positive critical-line
+zeros, without assuming RH or simple zeros. This bounds the normalized
+boundary level and, together with the HP-03.58 first-zero certificate,
+excludes full zero correspondence for every parameter in the HP-03.57
+rank-one family. The proof is manual and review/formalization are pending.
+Both 131,072-panel calculations were replayed locally in `.#hp03`: the
+second root gives `H` in `[1.4761962182306, 3.3504263758146]` and `M` in
+`[0.035110679804347, 0.079688423662446]`, disjoint from the first-root
+interval above. Strict builds, the strengthened simple-root smoke, and both
+interval runs passed locally; no hosted CI result is involved. HP-03.62 is
+narrowed to positive non-core metrics on the root-chain span. HP-03.9
+already classifies positive distribution-kernel symmetrizers on the
+compact-test core, while HP-03.29 extends the obstruction to the source span
+within that formal-kernel class. The unresolved question concerns metrics on
+the root span that do not extend to that class.
+Records: `research/operators/HP03-60-moment-asymptotic-insufficiency.md`,
+`research/operators/HP03-61-zero-sequence-boundary-decay.md`,
+`research/CAMPAIGN-95.md`, and `research/BACKLOG.md`.
+
 ## Current investigation checkpoint — XCV / HP-03 (updated 2026-11-30)
 
 Campaign XCIV/HP-02 is closed within its audit scope: the fixed-low Schur

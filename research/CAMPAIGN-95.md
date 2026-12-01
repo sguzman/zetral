@@ -1378,12 +1378,16 @@ must use a certified root enclosure, exact root-factor treatment at the
 singular point, interval quadrature, an explicit tail estimate, and hosted
 CI replay under a pinned environment.
 
-HP-03.58 is the queued decisive falsification test, recorded in
-`research/BACKLOG.md`: certify a simple positive zero, then bound `H(a)` with
-root-factorized interval quadrature and explicit tails on a hosted runner.
-No root isolation or integral computation has been run yet. HP-03.58.2 below
-adds a separate pinned FLINT shell; hosted compilation and execution are
-pending.
+HP-03.58 completed locally in the pinned `.#hp03` Nix shell. A local sign
+change and derivative enclosure certify a simple positive zero near 14.1347;
+Arb interval quadrature plus a root-neighborhood derivative bound and a
+nonnegative-tail argument give `H(a)>1`. This falsifies complete
+correspondence for HP-03.57's selected rank-one extension parameter at this
+zero only. A preliminary tail computation had an incorrect power of `R` and
+was withdrawn; the corrected implementation and final enclosures are
+recorded in `research/operators/HP03-58-local-H-integral-certificate.md`.
+The development/verification workflow is local-first; historical CI setup
+details below are not acceptance criteria.
 
 ### HP-03.58.1 — Endpoint-tail estimates
 
@@ -1401,7 +1405,7 @@ Next: verify the pinned FLINT shell on hosted CI, inspect its root-isolation
 guarantees, then certify a zero interval and test root-factorized quadrature
 on `[r,R]`.
 
-### HP-03.58.2 — Pinned FLINT/Arb toolchain smoke
+### HP-03.58.2 — Pinned FLINT/Arb toolchain smoke (historical setup)
 
 The locked Nixpkgs source provides `flint3` 3.2.1, with
 `acb_dirichlet_hardy_z_zero` and `acb_dirichlet_zeta_zero`; no `python-flint`
@@ -1413,11 +1417,214 @@ compilation because direct Arb/Acb/Fmpz headers were missing; its failure
 artifact was retrieved and inspected, and those includes are now present.
 Exact v3.2.1 source inspection shows index 1 follows the fixed Gram-law
 branch; that routine output alone is not accepted as an independently audited
-root certificate. The C smoke now expands the ordinate ball by `2^-24`,
+root certificate. The local C verifier expands the ordinate ball by `2^-24`,
 evaluates `Z` at outward-rounded endpoints, requires opposite definite signs,
 and evaluates the derivative Taylor coefficient over the full interval,
-requiring it to exclude zero. If hosted execution passes, these local checks
-certify a unique simple positive critical-line zero without relying on global
-indexing; the exact numeric readback is retained as a success artifact. The
-strengthened compile/run is pending. The workflow also now caches the pinned
-Nix store. Details: `research/operators/HP03-58-flint-toolchain.md`.
+requiring it to exclude zero. The strengthened verifier and integral were
+compiled and run locally in `.#hp03`; see
+`research/operators/HP03-58-local-H-integral-certificate.md`. No hosted
+success is claimed. The earlier workflow setup is historical only. Details:
+`research/operators/HP03-58-flint-toolchain.md`.
+
+### HP-03.59 — Test parameter-uniform correspondence in the rank-one family (complete at bounded scope)
+
+**Question.** Can any single boundary parameter in the HP-03.57 rank-one
+extension family include two distinct positive critical-line zeros? The
+eigenvalue condition fixes `M(a^2+i0)=c_theta`. Since `H(a)=2aM(a^2+i0)`,
+the normalized `M` values, not raw `H` values, must be compared.
+
+**Hypothesis and evidence.** The same extension parameter can include two
+zeros only if their normalized boundary values agree. A local certificate
+for disjoint `M(a_n^2+i0)` intervals would rule out full correspondence for
+every parameter in this family. This remains a zeta-dependent model and
+cannot establish RH or a zero-independent operator.
+
+**Design.** Independently check the rank-one parameter convention in
+HP-03.57. Extend the local FLINT/Arb verifier to a second positive zero seed,
+again requiring a local endpoint sign change and derivative enclosure away
+from zero, without using global zero indexing as proof. Bound the same
+integral with root factorization and interval ranges. Compare the two Arb
+enclosures exactly. Attempt to falsify the conclusion by auditing parameter
+normalization, singular-point treatment, denominator signs and tail
+inequalities. Use only the pinned local `.#hp03` shell for builds and
+verification; do not rely on hosted CI.
+
+**Acceptance.** Either prove the normalized `M` intervals disjoint, which
+excludes one common extension parameter for both zeros, or obtain overlap and
+record that this test is inconclusive. Preserve the full interval outputs,
+compiler command, source theorem, and any failed computations. No novelty or
+RH claim without separate review.
+
+**Result (2026-11-30).** The HP-03.57 criterion fixes one real level
+`M(a^2+i0)=c_theta`; the parameter selected there has `c_theta=0`. Since
+`H(a)=2a M(a^2+i0)`, the `H` values themselves cannot be compared across
+different ordinates to decide whether one parameter works. The final C
+verifier therefore divides the full Arb `H` interval by the certified
+positive interval `2a`. At 128 bits and 131072 panels it certifies
+
+    M(a_1^2+i0) in [0.17578812572174, 0.38339286320843],
+    M(a_2^2+i0) in [0.035110679804347, 0.079688423662446].
+
+These intervals are disjoint by more than `0.0960997`. Thus no one boundary
+parameter in this rank-one family includes both locally certified simple
+critical-line zeros, and no member has complete critical-line zero
+correspondence. The same integral source was replayed for each zero at
+65536 panels; those intervals are also recorded in
+`research/operators/HP03-58-local-H-integral-certificate.md`. The second
+zero's broad-neighborhood/coarse-panel attempt was inconclusive and was
+preserved there, not counted as evidence. This is a computationally
+certified restricted negative result, conditional on the cited extension
+criterion and second-moment bound. No RH conclusion, independent code audit,
+Lean proof, human review or novelty claim follows.
+
+### HP-03.60 — Analytic asymptotics for the normalized boundary value (complete at bounded scope)
+
+**Question.** Does `M(a_n^2+i0)` have an analytic asymptotic or effective
+bound as positive critical-line zeros `a_n` tend to infinity? In particular,
+can the mean-square main term plus a controlled local contribution near the
+zero show `M(a_n^2+i0) -> 0`, or otherwise force infinitely many distinct
+boundary values without checking each zero numerically?
+
+**Evidence and hypothesis.** HP-03.59 gives two certified disjoint values,
+but that finite calculation does not describe the sequence. The Stieltjes
+measure has cumulative second moment
+`mu([0,T^2]) = integral_0^T |zeta(1/2+ix)|^2 dx`; its leading term is
+`T(log(T/(2pi))+2 gamma-1)`. A scaling calculation against
+`(u-a_n^2)^(-1)` suggests cancellation of the leading `log(a_n)` term and
+decay on the order of `1/a_n`, but the principal-value singularity and the
+second-moment remainder may invalidate a naive averaging argument.
+
+**Expected information gain.** A proved limit or bound would generalize the
+two-point obstruction to infinitely many zeros and eliminate dependence on
+finite numerical comparisons for this extension family. A precise failure
+would locate the local zero or error-term input that the asymptotic route
+needs.
+
+**Design / falsification.** Derive the Mellin-convolution kernel for the
+Stieltjes boundary transform after subtracting the second-moment main term.
+Split at `|x-a_n|=Delta_n`; use local Taylor factorization at the zero on the
+near interval and explicit second-moment/short-interval estimates elsewhere.
+Track the principal-value cancellation exactly. Attempt counterexamples by
+constructing nonnegative densities with the same global second-moment
+asymptotic but different local boundary values. Reject any inference from
+mean-square growth alone that does not control the singular neighborhood.
+
+**Dependencies.** HP-03.56/.57/.59; explicit second-moment remainder;
+local derivative bounds for zeta at zeros; Mellin transform of the principal
+value kernel.
+
+**Acceptance.** Prove a zero-sequence asymptotic/bound with all hypotheses
+explicit, or produce a rigorous obstruction showing the stated global
+moment information is insufficient. Label conditional and conjectural steps;
+do not overgeneralize from the two computed zeros. Work local-first in
+`.#hp03` for all C/Arb computation. No GitHub Actions development loop.
+
+**Progress (2026-11-30, HP-03.60.1).** Constructed two explicit positive
+model measures with exactly the same critical-line second-moment main term
+and only `O(1)` difference in cumulative mass. Both have quadratic density
+zeros at `lambda_n=16^n`, but localized mass-`n 2^(-n^2)` bumps placed at
+`lambda_n +/- 2^(-n^2)` make their Stieltjes boundary values tend to `+infty`
+and `-infty`, respectively. Thus global second-moment asymptotics, even
+with an error smaller than the classical zeta error allowance, do not
+determine these local boundary values. This does not model all zeta
+structure or say anything directly about actual zeta zeros. Full derivation:
+`research/operators/HP03-60-moment-asymptotic-insufficiency.md`.
+
+**Disposition.** Global moment asymptotics alone are insufficient, but HP-03.61
+adds the zeta-specific local convexity estimate and proves a zero-sequence
+decay bound. See the next investigation and its separate proof note.
+
+### HP-03.61 — Local zeta control near critical-line zeros (complete at bounded scope; review pending)
+
+**Question.** Which explicit local estimates on `zeta'(1/2+i a_n)` and
+short-interval second moments are sufficient to control the near-pole
+contribution to `M(a_n^2+i0)` uniformly as `a_n` grows?
+
+**Evidence / hypothesis.** At a zero, local factorization cancels the
+Stieltjes singularity and gives a near-window contribution bounded by a
+derivative supremum times the square of the window width. The model
+counterexample HP-03.60.1 shows global cumulative moments alone do not
+control this term; genuine zeta-specific local input is necessary.
+
+**Design.** Starting from `|zeta(1/2+ix)| <= M_n |x-a_n|` on
+`|x-a_n|<=Delta_n`, derive the exact contribution to `H` and `M`, then
+combine known convexity/Cauchy bounds with any available zero-spacing or
+short-interval moment estimates. Optimize `Delta_n` against the complementary
+principal-value integral and the second-moment remainder. Attempt to falsify
+each proposed estimate by tracking its dependence on `a_n` and multiplicity.
+
+**Expected information gain.** A uniform vanishing bound would close the
+near-pole gap in HP-03.60; an explicit lower threshold showing known estimates
+are too weak will prevent unsupported asymptotics and guide a different
+zero-independent operator route.
+
+**Dependencies.** HP-03.56/.59/.60; explicit zeta derivative bounds;
+short-interval second moments; local multiplicity behavior.
+
+**Acceptance.** Prove an explicit near-window bound and demonstrate whether
+it tends to zero under named unconditional or conditional hypotheses, or
+prove a precise insufficiency statement for the available bounds. No RH or
+operator correspondence claim from local estimates alone.
+
+**Result (2026-11-30, HP-03.61.1).** Combining the classical convexity bound
+and Cauchy derivative estimate in a fixed neighborhood of each zero with the
+explicit second-moment remainder on dyadic annuli proves
+`M(a_n^2+i0)=O_epsilon(a_n^(-1/2+epsilon))` for every positive
+critical-line zero sequence, without simplicity or RH. The proof splits off
+the removable root neighborhood, dyadic middle annuli, and two far tails.
+The asymptotic shows that a nonzero fixed boundary level in HP-03.57 can
+match only finitely many line zeros; the zero level misses the locally
+certified first zero because HP-03.58 gives `M(a_1^2+i0)>0`. Thus the entire
+one-parameter extension family has no full positive critical-line zero
+correspondence. This does not rule out other operators or establish RH. Full
+argument: `research/operators/HP03-61-zero-sequence-boundary-decay.md`.
+Manual proof, literature priority, independent review and Lean formalization
+remain open.
+
+### HP-03.62 — Non-core metrics on the theta root-chain span (active)
+
+**Question.** Can a positive metric on Hedenmalm's algebraic root-chain
+span be realized by a fixed, zero-independent kernel or form when it is not
+continuous on the common compact-test core? Can positivity and the pair
+identity force such a form to encode the real zero divisor, or is there a
+genuinely theta-defined non-core construction?
+
+**Existing evidence.** HP-03.9 already classifies positive distributional
+kernel symmetrizers on the common compact-test core as
+`K(x,y)=w(x)w(y)kappa(x-y)`. HP-03.29 shows that within this class, pair
+symmetry on the source root span forces the positive Fourier measure to be
+supported on real Xi zeros (assuming all zeros are real). HP-03.30 constructs
+abstract positive closable diagonal forms on complete root families, but
+these use the eigenvector-indexed family and do not yield a fixed
+theta-defined kernel. HP-03.47 excludes every bounded positive faithful form
+on `H_comp`. The remaining gap is an unbounded or weaker non-core form
+outside the known formal-kernel class; do not reopen the common-core PDE
+classification.
+
+**Precise first question.** For a positive form `q` on the algebraic
+root-chain span `V`, pair symmetry requires distinct simple real root
+vectors to be `q`-orthogonal. Under what explicit continuity or growth
+hypotheses on a fixed kernel pairing `q(u_alpha,u_beta)` can these
+constraints be reduced to the Cauchy-transform rigidity mechanism of
+HP-03.29 without assuming the formal PDE? First test smooth kernels
+`K(x,y)=w(x)w(y)H(x,y)` whose derivatives have polynomial growth and whose
+pairings with all source root chains converge. Attempt separable and
+finite-rank positive counterexamples; otherwise derive a zero-support
+theorem or identify a counterexample in this class. Any candidate must also
+be checked for zero-independence, faithfulness, dense form domain,
+closability and complete spectral correspondence.
+
+**Expected information gain.** Rigidity would show that the formal-kernel
+obstruction is not merely a compact-core artifact within a useful regularity
+class. A counterexample would identify why the formal kernel equation needs
+the compact-test core and might suggest a new construction. Neither result
+alone establishes RH.
+
+**Acceptance / verification.** Prove rigidity under explicit pairing and
+growth hypotheses, or exhibit a positive kernel meeting the class and all
+pair-orthogonality constraints. Check positivity and every root-chain
+pairing analytically; distinguish a quadratic-form result from a
+self-adjoint realization. No finite numerical fit or abstract
+eigenvector-indexed orthogonalizer counts as a zero-independent
+construction. Independent audit is required before calling a manual result
+verified.
