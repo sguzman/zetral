@@ -111,6 +111,16 @@ the critical growth with polynomial decay exponent above 8. Larger weights
 and general positive kernels remain open. Full derivation:
 `research/operators/HP03-62-subcritical-superexponential-no-go.md`.
 
+## 2026-12-01 — HP-03.62.23 individual root-image tail threshold
+
+Derived the fixed-root asymptotic `h_alpha(r)~ +/- k(r)/(2 pi e^{|r|})`
+with opposite signs on the two tails. For the exact double-exponential model
+weight, individual images are square-integrable precisely below `lambda=4
+pi`, or at equality when `beta>6`. This identifies weights where the
+candidate Gram form is not finite on root vectors and isolates the unresolved
+critical interval `6<beta<=8`; it does not settle pair orthogonality. Full
+derivation: `research/operators/HP03-62-supercritical-root-image-tail.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes

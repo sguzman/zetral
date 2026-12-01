@@ -1826,12 +1826,26 @@ weights dominated by `exp(lambda exp(|r|)-beta|r|)` for `lambda<4 pi`, and
 for `lambda=4 pi, beta>8`, under RH. It does not address larger weights.
 Full derivation: `research/operators/HP03-62-subcritical-superexponential-no-go.md`.
 
+**Root-image tail frontier (HP-03.62.23).** A fixed-root endpoint Laplace
+estimate followed by the same midpoint saddle as for `k` gives
+`h_alpha(r)~ -k(r)/(2 pi e^r)` as `r->+infinity` and
+`h_alpha(r)~+k(r)/(2 pi e^{|r|})` as `r->-infinity`. Hence for the exact
+model weight `exp(lambda e^{|r|}-beta|r|)`, a root image is in `L2(m dr)` iff
+`lambda<4 pi`, or `lambda=4 pi, beta>6`. This rules out treating the
+above-threshold model as a finite-valued `L2(m dr)` Gram form when
+`lambda>4 pi` or at critical `beta<=6`. The remaining gap is critical
+`6<beta<=8`, where root images are finite but the common limit is not. This
+does not determine pair orthogonality. Full derivation:
+`research/operators/HP03-62-supercritical-root-image-tail.md`.
+
 **Next precise question.** For model weights above the common-limit threshold
 (`lambda>4 pi`, or `lambda=4 pi, beta<=8`), determine whether exact pair
 orthogonality can hold with finite faithful root images and a closable form.
-The scaled vectors no longer converge to a vector in the feature space, so
-the current positive-limit argument does not apply. Also test weights not
-dominated by the two-parameter model and retain the Burnol mixed-completeness
+HP-03.62.23 shows the exact model candidates with `lambda>4 pi` or critical
+`beta<=6` fail even to give finite root images. Focus next on the remaining
+critical interval `6<beta<=8`, where scaled vectors do not converge to a
+vector in the feature space, and test non-model weights against the
+fixed-root tails. Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint
 constraints and multiplier-domain gap are recorded in HP-03.62.17–.18. Then

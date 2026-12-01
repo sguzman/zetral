@@ -195,6 +195,15 @@ majorant then proves convergence in `L2(m dr)` for every strictly positive
 `lambda=4 pi, beta>8`. Under RH this rules out pair symmetry throughout that
 super-exponential class. Larger weights remain open. Full proof:
 `research/operators/HP03-62-subcritical-superexponential-no-go.md`.
+HP-03.62.23 derives fixed-root tails `h_alpha(r)~ -k(r)/(2 pi e^r)` at
+positive infinity and `h_alpha(r)~+k(r)/(2 pi e^{|r|})` at negative infinity.
+For the exact model weight `exp(lambda e^{|r|}-beta|r|)`, individual root
+images belong to `L2(m dr)` exactly for `lambda<4 pi`, or `lambda=4 pi,
+beta>6`. Thus `lambda>4 pi` and the critical range `beta<=6` do not define
+finite Gram vectors, while `lambda=4 pi, 6<beta<=8` is the remaining
+integrable-image but nonintegrable-limit gap. This is a fixed-root tail
+calculation, not an orthogonality no-go; independent review remains pending.
+Full derivation: `research/operators/HP03-62-supercritical-root-image-tail.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,
