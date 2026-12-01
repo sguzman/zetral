@@ -2302,3 +2302,17 @@ characterize the transform image or control `L_phi/Xi`. Next derive the
 induced transform seminorms and examine usable Xi lower-bound contours. Full
 proof:
 `research/operators/HP03-62-Laplace-image-growth.md`.
+
+## HP-03.62.62 — Exact transform topology and zero-free contour
+
+For each `T_a`, the bilateral Laplace image is characterized exactly by its
+Schwartz restriction to the imaginary axis and finiteness of the inverse
+Fourier weighted-tail seminorms; these seminorms equal the original `p_(a,k)`.
+On the unconditional zero-free lines `Re λ=±c`, `c>3/2`, the Mellin identity,
+functional equation, Euler product, and Stirling give
+`|L_w(±c+iτ)| ~= (1+|τ|)^(7/4+c/2)e^(-π|τ|/4)`. Thus division loses an
+explicit exponential factor and the known Schwartz decay of `L_phi` is
+insufficient by itself to control the quotient. The next gate is weighted
+inverse-Fourier control of `L_phi/L_w` or a zero-jet counterexample. Full
+derivation:
+`research/operators/HP03-62-transform-topology-and-zero-free-contour.md`.

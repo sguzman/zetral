@@ -171,6 +171,16 @@ derive the induced transform seminorms and seek Xi lower bounds on division
 contours. Full notes:
 `research/operators/HP03-62-compact-open-topology-obstruction.md`.
 `research/operators/HP03-62-Laplace-image-growth.md`.
+HP-03.62.62 identifies the exact `T_a` transform image by inverse Fourier
+data on the imaginary axis, with the original weighted-tail seminorms
+expressed as inverse-transform suprema. It also proves unconditionally that
+the lines Re λ=±c, c>3/2, are zero-free and
+|L_w(±c+iτ)| is comparable to (1+|τ|)^(7/4+c/2)e^(-π|τ|/4). Dividing by
+L_w therefore incurs an explicit exponential loss; rapid vertical decay of
+L_phi alone does not bound the quotient in the image topology. Next seek
+uniform inverse-Fourier estimates for the quotient or construct a zero-jet
+counterexample. Full calculation:
+`research/operators/HP03-62-transform-topology-and-zero-free-contour.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

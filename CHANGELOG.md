@@ -1970,3 +1970,11 @@ transform and rapid decay on the imaginary axis. The resulting anisotropic
 growth envelope is necessary only and does not control the Xi quotient.
 Full derivation:
 `research/operators/HP03-62-Laplace-image-growth.md`.
+
+## 2026-12-01 — HP-03.62.62 transform topology and zero-free contour
+
+Characterized the weighted-step transform image through inverse Fourier
+seminorms and obtained two-sided theta-transform asymptotics on unconditional
+zero-free vertical lines outside the critical strip. Division carries an
+explicit exponential loss; general synthesis remains open. Full derivation:
+`research/operators/HP03-62-transform-topology-and-zero-free-contour.md`.
