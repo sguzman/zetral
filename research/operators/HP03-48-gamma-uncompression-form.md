@@ -1,7 +1,8 @@
 # HP-03.48 — The closed gamma-uncompression form
 
-Date: 2026-11-30. Status: exact zero-independent closed-form candidate; pair
-symmetry and a closed differential-pair realization remain unproved.
+Date: 2026-11-30. Status: exact zero-independent closed positive form;
+falsified as a symmetrizer by the certified opposite-root Gram entry in
+HP-03.49. A closed differential-pair realization is not obtained.
 
 ## Question
 
@@ -51,8 +52,8 @@ are zeros. The integral converges: the two denominator factors give
 `O(xi^-2)` and the classical second-moment bound for zeta implies
 integrability at infinity. Consequently the candidate passes the simple
 real-root symmetry test if and only if every off-diagonal `G_48` vanishes.
-No such vanishing has been proved; completeness and minimality in Burnol's
-theorem do not imply orthogonality.
+HP-03.49 now certifies a nonzero opposite-pair entry; completeness and
+minimality in Burnol's theorem do not imply orthogonality.
 
 Evenness of `|zeta(1/2+i xi)|^2` gives an exact scalar reduction. For a real
 zero `a`, define the convergent integral
@@ -66,11 +67,13 @@ gives, for distinct real zeros `a,b`,
     G_48(a,b) = (H(a)-H(b))/(a-b).
 
 Also `H(-a)=-H(a)`, so orthogonality of the opposite pair `a,-a` requires
-`H(a)=0`. Thus one possible analytic falsification target is to prove
-`H(a) != 0` at a single positive zero. Conversely, pairwise orthogonality
-requires `H` to take a common value on all positive zeros, and the
-opposite-pair condition forces that value to be zero. These identities do
-not establish either outcome.
+`H(a)=0`. A certified local interval now gives `H(a)>1` at the first
+positive simple root, so the opposite-pair Gram entry is nonzero and this
+candidate fails the pair symmetry test. Full derivation and local replay:
+`research/operators/HP03-49-opposite-pair-certificate.md`. Pairwise
+orthogonality for all roots would require `H` to take a common value on all
+positive zeros, with the opposite-pair condition forcing that value to
+zero; this candidate already fails at one pair.
 
 If RH and simplicity hold and all these Gram entries vanish, the root images
 are a complete orthogonal system in the `q_48` completion, by Burnol's

@@ -1,5 +1,20 @@
 # Research state
 
+## HP-03.48 / HP-03.49 candidate falsification (2026-11-30)
+
+Replayed the strengthened simple-root smoke and 131,072-panel `H(a)` Arb
+certificate in the pinned local `.#hp03` shell. The endpoint signs are
+opposite, the Hardy-Z derivative enclosure excludes zero, and
+`H(a) in [4.9694337450072,10.838305404048]`, so `H(a)>1` at a locally
+certified simple root `a in (14,15)`. The HP-03.48 opposite-root Gram entry
+is `H(a)/a` up to its fixed nonzero normalization, hence is nonzero (indeed
+`>1/15` for the displayed normalization); the zero-independent
+gamma-uncompression form fails pair symmetry. HP-03.49 is closed only at
+this explicit-pair falsification scope. The replay used the same code, with
+manual source and formula audit; independent implementation, Lean proof and
+external review remain absent. Full record:
+`research/operators/HP03-49-opposite-pair-certificate.md`.
+
 ## Secondary audit checkpoint — EXT-LRH-01.2 (2026-11-30)
 
 Independently checked the parameter exponents and integer-to-real

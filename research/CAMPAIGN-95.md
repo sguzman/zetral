@@ -1284,8 +1284,10 @@ while its quantitative constant is still implicit. Derivation and scope:
 and both endpoint residues. The restriction to K_1 of endpoint residues is
 trivial, while full-space membership fails. HP-03.46 closes the compact-core
 completion case within the classified tempered-kernel family. HP-03.48 finds
-one concrete unbounded zero-independent form. HP-03.49 shows standard
-second-moment shortcuts do not resolve its Gram sign. HP-03.50 finds a
+one concrete unbounded zero-independent form, but its opposite-root Gram
+entry is now certified nonzero at a local simple pair, so it is not a
+symmetrizer. HP-03.49 is closed at that falsification scope; it does not
+settle other Gram pairs or candidate forms. HP-03.50 finds a
 positive shifted kernel but its limit is a continuous approximate identity,
 not a zero-spectrum theorem. Its stronger asymptotic and analyticity restrict
 each fixed zero pair to finitely many possible exceptional window lengths.
@@ -1299,6 +1301,14 @@ surviving metric still needs extension through `L` and exact spectral
 correspondence. The
 results are manual and await
 independent human review; they do not rule out another metric or prove RH.
+
+The HP-03.49 result is independently consolidated in
+`research/operators/HP03-49-opposite-pair-certificate.md`: local interval
+replay gives `H(a)>1` and the exact evenness identity yields
+`G_48(a,-a)=H(a)/a>1/15`. The Nix smoke and 131,072-panel computation passed
+locally; this is a same-implementation replay, not an independent code
+implementation or external review. This conclusively falsifies the HP-03.48
+pair-symmetry condition at one pair only.
 
 ## HP-03.55 — Mellin-Hilbert form of the opposite-root Gram value
 

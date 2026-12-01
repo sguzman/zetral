@@ -452,13 +452,12 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   impossibility theorem under necessary form-domain hypotheses. Manual proof
   is not machine-checked; audit prior art and attempt counterexamples.
 
-- **HP-03.48 result so far:** The inverse gamma map on `Ran(T)` defines a
-  faithful, densely defined closed positive form on `H_comp`, with completion
-  the fixed Sonine space. This is zero-independent and genuinely unbounded.
-  Pair symmetry on simple real roots is equivalent to vanishing of the exact
-  off-diagonal critical-line Gram integrals `integral |zeta|^2/((xi-alpha)
-  (xi-beta)) dxi`; this has not been established. The differential-pair
-  extension through `L` is also open. Full record:
+- **HP-03.48 result:** The inverse gamma map on `Ran(T)` defines a faithful,
+  densely defined closed positive form on `H_comp`, with completion the
+  fixed Sonine space. This is zero-independent and genuinely unbounded. Its
+  pair-symmetry condition is falsified by the certified nonzero Gram entry
+  for the first opposite-root pair; see HP-03.49 below. A differential-pair
+  extension through `L` is not obtained. Full record:
   `research/operators/HP03-48-gamma-uncompression-form.md`.
 
 ### HP-03.49 — Falsify or prove Sonine Gram orthogonality
@@ -497,11 +496,22 @@ research/operators/HP03-37-scale-covariance-and-sonine-gap.md.
   establish tail convergence but do not preserve the local zero cancellation
   under partial summation. No sign conclusion follows. Full source audit:
   `research/operators/HP03-49-second-moment-scope-audit.md`.
-- **Next design:** Seek a shifted two-parameter second-moment formula on the
-  fixed critical line or a local explicit-formula remainder. The Dutta–
-  Ghoshal–Rajkumar shift kernel averages in the ordinate and reproduces in
-  shift variables, so it does not evaluate this fixed-line rational integral.
-  If no rigorous sign route emerges, pivot to a different unbounded metric.
+- **HP-03.49 completion:** A strict local `.#hp03` rebuild and replay at
+  131,072 panels certifies a simple positive root `a in (14,15)` and
+  `H(a) in [4.9694337450072,10.838305404048]`. Re-derived from HP-03.48,
+  `G_48(a,-a)=H(a)/a>1/15`, so the fixed gamma-uncompression form fails its
+  necessary pair-symmetry condition. This meets the campaign's one-pair
+  falsification criterion; the second-moment theorem and Arb computation
+  remain non-Lean and have no independent implementation or external human
+  review. Full certificate and audit boundary:
+  `research/operators/HP03-49-opposite-pair-certificate.md`.
+- **Disposition:** HP-03.49 CLOSED within the explicit opposite-pair test
+  scope. The universal Gram relation and other candidate forms remain open.
+- **Next direction:** Keep the negative result scoped to `q_48`; seek a
+  different theta/prime-defined unbounded form under active HP-03.62. Any
+  candidate must satisfy the HP-03.62.3 blow-up condition on every
+  root-omitting approximant as well as dense-domain, closability, and pair
+  symmetry requirements.
 
 ### HP-03.50 — Audit the shifted-zeta positive kernel as an HP model
 
