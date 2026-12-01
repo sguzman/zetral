@@ -9,7 +9,7 @@
 \newcommand{\sinc}{\operatorname{sinc}}
 \title{Small-Window Asymptotics for Weil-Form Differentiation Spectra}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.4 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -476,6 +476,47 @@ which is absorbed in the displayed error.
 It is positive for $0<\theta<\pi$ and negative for
 $\pi<\theta<2\pi$ at sufficiently small $a$.
 The positive-index shift must be retained.
+
+\section{An extreme-window analytic illustration}
+The pinned Campaign VI illustration uses the explicit
+coercivity and residual bounds of Campaign IV (C04).
+At $a=2^{-2049}$ those bounds give $c>1020$,
+a local lower form bound $\nu>1000$, and $ca^2<1$.
+In the following illustration we import the C04
+residual estimates, rather than treating asymptotic
+big-O constants as numerical bounds. In the strip
+$|\Im s|\le1/2$ they give
+\[
+|E-f|,\ |O+if'|
+\le e^{1/2}(18+ca^2)/\nu<0.038.
+\]
+On $|s|\le2$ within that strip, the integral expression
+for $f'$ gives $|f'|\le e^{1/2}$, hence $|O|<3$.
+It follows that $|X-\sin s|<0.076+3a^2$
+and $|Y-\cos s|<0.114$.
+Choose $\theta=2\arctan(1/a)$, so $\alpha=\pi/4$.
+The normalized characteristic differs from
+$\sin(s-\pi/4)$ by less than $0.190+3a^2<1/3$
+on both rectangles with real intervals $[0,3/2]$
+and $[1/4,3/2]$ and imaginary interval $[-1/2,1/2]$.
+On horizontal edges the modulus of the comparison
+function is at least $\sinh(1/2)>1/3$.
+On vertical edges the absolute real distances from
+$\pi/4$ are between $1/2$ and $1$ using $3<\pi<22/7$,
+so the modulus is at least $\sin(1/2)>1/3$.
+Each rectangle contains exactly one comparison zero.
+Rouch\'e's theorem and the real-simple-zero spectral
+correspondence give
+\[
+1/4<a t_{a,\theta,1}<3/2.
+\]
+The outer rectangle determines the positive index,
+and the inner rectangle determines the enclosure.
+This is an intentionally broad analytic illustration
+at an extremely small window, conditional on the
+explicit C04 estimates; no new numerical certificate,
+practical-window calculation or independent verification
+of those imported constants is claimed.
 
 \section{Discussion and verification boundary}
 The two coefficients in the phase-$\pi$ expansion have approximate
