@@ -41,12 +41,14 @@ remain open. Proof and limits:
 
 ## 2026-12-01 — HP-03.62.46 imaginary-shift average
 
-Integrated the holomorphic theta-translate curve over a short imaginary
-segment. The feature remains in the closure of real translates and has
-quotient `sin(epsilon*lambda)/(epsilon*lambda)`, which grows exponentially
-on the imaginary axis and is not a compactly supported real-distribution
-transform. This is a sufficient-family example, not a general synthesis
-criterion. Full note: `research/operators/HP03-62-imaginary-shift-average.md`.
+Integrated the holomorphic theta-translate curve against finite complex
+measures on compact subsets of its parameter disk. These features remain in
+the closure of real translates and have exponential-type Laplace quotients.
+The imaginary-segment example gives `sin(epsilon*lambda)/(epsilon*lambda)`,
+which grows exponentially on the imaginary axis and is not a compactly
+supported real-distribution transform. This is a sufficient class, not a
+general synthesis criterion. Full note:
+`research/operators/HP03-62-imaginary-shift-average.md`.
 
 ## 2026-12-01 — HP-03.62.44 analytic translate quotient
 

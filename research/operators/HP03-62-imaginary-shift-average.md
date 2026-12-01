@@ -1,30 +1,34 @@
-# HP-03.62.46 — Imaginary-shift averages in the real translate closure
+# HP-03.62.46 — Complex-parameter measure averages in the real translate closure
 
 Date: 2026-12-01. Status: explicit sufficient family proved in one weighted
 Frechet step; no general quotient characterization or operator construction.
 
 ## Question
 
-Can the closure of real translates of the theta kernel contain quotients
-whose growth on the imaginary Laplace axis is exponential, rather than only
-the subexponential example from `cos(sqrt(lambda))`?
+Can integration of the holomorphic theta-translate curve over complex
+parameter values produce a broad explicit family in the closure of real
+translates, including quotients with exponential growth on the imaginary
+Laplace axis?
 
 ## Construction
 
 Let `F(z)=w(.-z)`. By HP-03.62.34 and HP-03.62.45, choose `delta>0` and a
 weighted step `T_a` such that `F` is holomorphic into `T_a` on a neighborhood
-of `|z|<=delta`; take `0<epsilon<delta`. Define the Frechet-valued integral
+of the closed disk `|z|<=delta`. Let `K` be any compact subset of the open
+disk and let `mu` be a finite complex Borel measure supported on `K`. Define
+the Frechet-valued integral
 
-    phi_epsilon = (1/(2 epsilon)) integral_{-epsilon}^{epsilon} F(i t) dt.
+    phi_mu = integral_K F(z) d mu(z).
 
-Let `S_a=closure_(T_a) span{F(t): t real, |t|<delta}`. The curve `F(i t)`
-lies in `S_a`: the Taylor series of `F` at zero converges in `T_a` for
-`|z|<delta`; each derivative `F^(m)(0)` is a limit of real finite differences
-of `F`, hence is in `S_a`. Thus each `F(i t)` is in it. Continuity on the compact
-interval makes the Frechet-valued Riemann integral a limit of Riemann sums
-from the same closed subspace. Therefore `phi_epsilon` belongs to the
-`T_a`-closure of finite local real-translate combinations. Conjugation symmetry
-`F(-it)=overline(F(it))` also makes `phi_epsilon` real-valued.
+Let `S_a=closure_(T_a) span{F(t): t real, |t|<delta}`. By definition the
+real curve lies in `S_a`, and in fact `F(z)` lies in `S_a` for every `z` in
+the disk:
+the Taylor series of `F` at zero converges in `T_a`, while each derivative
+`F^(m)(0)` is a limit of real finite differences of `F`. The compact image
+`F(K)` is bounded and separable in the Frechet space, so the integral exists
+as a Frechet-valued (Bochner) integral. Finite simple-function
+approximations, with values in `S_a`, show `phi_mu in S_a`. Thus every such
+integral is a `T_a`-limit of finite local real-translate combinations.
 
 For `z` in this disk, contour shifting in the bilateral Laplace integral,
 with the theta decay on horizontal strips, gives
@@ -33,36 +37,50 @@ with the theta decay on horizontal strips, gives
 
 Applying the continuous Laplace functional to the integral yields
 
-    L_(phi_epsilon)(lambda) = G_epsilon(lambda) L_w(lambda),
-    G_epsilon(lambda) = sin(epsilon*lambda)/(epsilon*lambda),
+    L_(phi_mu)(lambda) = G_mu(lambda) L_w(lambda),
+    G_mu(lambda) = integral_K exp(lambda*z) d mu(z).
 
-with the removable value `G_epsilon(0)=1`. At `lambda=i y`,
+The quotient is entire and satisfies
+`|G_mu(lambda)|<=||mu|| exp(R |lambda|)`, where
+`R=max_(z in K)|z|`; hence it has exponential type at most `R`. If `K` is
+conjugation invariant and `mu` satisfies
+`mu(conjugate(A))=conjugate(mu(A))` for Borel `A`, then `phi_mu` is
+real-valued.
 
-    G_epsilon(i y) = sinh(epsilon*y)/(epsilon*y)
-                    ~ exp(epsilon*y)/(2 epsilon*y),   y -> +infinity.
+For the concrete choice of normalized arclength on `K={it: |t|<=epsilon}`,
+where `0<epsilon<delta`,
 
-Thus this explicit entire quotient grows exponentially on the imaginary
-axis. It cannot be the bilateral Laplace transform of a compactly supported
-distribution on the real line: for such a distribution the
-Paley–Wiener–Schwartz bound is
+    G_mu(lambda) = sin(epsilon*lambda)/(epsilon*lambda),
+    G_mu(i y) = sinh(epsilon*y)/(epsilon*y)
+               ~ exp(epsilon*y)/(2 epsilon*y),   y -> +infinity.
+
+Its coefficient expansion is
+`sum_(m>=0) (-1)^m epsilon^(2m) lambda^(2m)/(2m+1)!`; the HP-03.62.45
+majorant terms are `(epsilon/delta)^(2m)/(2m+1)`, so the segment example
+also satisfies that sufficient criterion.
+
+This explicit quotient grows exponentially on the imaginary axis. It cannot
+be the bilateral Laplace transform of a compactly supported distribution on
+the real line: for such a distribution the Paley–Wiener–Schwartz bound is
 `|G(lambda)|<=C(1+|lambda|)^N exp(R |Re(lambda)|)`, which is polynomial on
 `lambda=i y`.
 
 ## Scope and checks
 
 - This is an exact analytic construction, not a numerical observation. It
-  uses the already established common-step holomorphy of the translate curve,
-  continuity of the Laplace functional, and theta decay needed to shift the
-  integration contour.
-- `G_epsilon` is an admissible member of the HP-03.62.45 coefficient class
-  when `epsilon<delta`; the result is a geometric integral representation
-  and a sharper vertical-growth example, not a new proof of sufficiency.
-- The extra zeros of `G_epsilon` are allowed; `L_(phi_epsilon)` still
+  uses common-step holomorphy of the translate curve, continuity of the
+  Laplace functional, and theta decay needed to shift the integration
+  contour.
+- The segment quotient belongs to the HP-03.62.45 coefficient class when
+  `epsilon<delta`. The general finite-complex-measure construction gives a
+  geometric sufficient class; no containment relation with the full
+  coefficient class is claimed.
+- The extra zeros of `G_mu` are allowed; `L_(phi_mu)` still
   vanishes on the Xi divisor with its multiplicities because it contains
   `L_w` as a factor.
-- This rules out identifying every quotient in the translate closure with
-  the transform of a compactly supported real distribution. It gives no
-  criterion for all zero-jet quotients, no positivity, and no
+- The segment example rules out identifying every quotient in the translate
+  closure with the transform of a compactly supported real distribution.
+  It gives no criterion for all zero-jet quotients, no positivity, and no
   Hilbert–Pólya operator or spectral correspondence.
 - No novelty claim is made. Formalization and independent review remain
   pending.
