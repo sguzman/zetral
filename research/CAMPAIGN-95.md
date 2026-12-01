@@ -1942,9 +1942,11 @@ compact-open synthesis cannot be applied to it. Full proof:
 
 **Next precise question.** Determine whether the complete strong dual of the
 weighted test space admits a spectral-synthesis theorem applicable to its
-theta-convolution kernel, or find a concrete non-synthesizable theta-null
-solution. The test-space limit is now proved complete by HP-03.62.38. Then
-test surviving features against the root-image Hilbert norm and pair orthogonality.
+theta-convolution kernel. By HP-03.62.39 this is the concrete question
+whether Xi-divisor zero jets of the bilateral Laplace transform characterize
+the closure of theta-kernel translates in `T_theta`. The test-space limit is
+proved complete by HP-03.62.38. Then test surviving features against the
+root-image Hilbert norm and pair orthogonality.
 Keep faithfulness, density, closability and exact spectral correspondence as
 required operator criteria; continue the independent Burnol
 mixed-completeness and Sonine Riesz-basis routes.
@@ -1985,6 +1987,16 @@ zero. The standard criterion for inductive limits of Frechet-Montel spaces
 proves `T_theta` complete despite the non-strict inclusions. This closes the
 topological-completeness gate only; synthesis remains open. Full proof:
 `research/operators/HP03-62-weighted-limit-completeness.md`.
+
+**Strong-synthesis reduction (HP-03.62.39).** The complete LF-space is
+regular; since its stages are Montel, bounded sets are relatively compact in
+the limit. Hence `T_theta` is Montel and reflexive. Strong-dual density of
+the Xi-zero exponential monomials in the theta-convolution nullspace is
+equivalent to the predual identity that the Laplace-transform zero-jet
+subspace equals the `T_theta`-closure of the translates of `w`. This is a
+precise Paley–Wiener division/cyclicity problem; it is not yet solved. Full
+reduction:
+`research/operators/HP03-62-strong-synthesis-predual-criterion.md`.
 
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.

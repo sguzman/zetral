@@ -85,6 +85,12 @@ and `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
 Next establish or rule out spectral synthesis in the complete strong dual,
 then test surviving features against root-image norms and orthogonality. No
 Lean proof, external review or operator construction is claimed.
+HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
+reflexive, strong-dual synthesis is equivalent to the explicit predual
+criterion that vanishing of the bilateral Laplace transform on the Xi divisor
+with multiplicity forces membership in the `T_theta`-closure of translates
+of `w`. Full reduction:
+`research/operators/HP03-62-strong-synthesis-predual-criterion.md`.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),

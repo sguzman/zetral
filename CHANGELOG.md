@@ -104,6 +104,16 @@ complete. This resolves a framework gate but gives no spectral synthesis or
 operator correspondence. Full proof:
 `research/operators/HP03-62-weighted-limit-completeness.md`.
 
+## 2026-12-01 — HP-03.62.39 strong-synthesis predual criterion
+
+Used completeness of the weighted LF-space, regularity and Montel steps to
+show the test space is Montel and reflexive. Strong-dual synthesis by
+Xi-zero exponential modes is equivalent to a concrete predual identity:
+Laplace-transform zero jets on the Xi divisor characterize the closure of
+the translates of the theta kernel. The division/cyclicity identity remains
+open. Full reduction:
+`research/operators/HP03-62-strong-synthesis-predual-criterion.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its
