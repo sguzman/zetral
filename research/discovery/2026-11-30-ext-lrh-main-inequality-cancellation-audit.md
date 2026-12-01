@@ -80,3 +80,33 @@ external archive computation was run; no novelty claim is made.
 Michael O. Rubinstein, “An outline of the shortened proof of the Riemann
 Hypothesis,” §§9–10, especially (9.11)–(9.16):
 <https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf>.
+
+## Cross-check against Liu Proposition 5.3
+
+The 2026-11-27 written proof states the same cancellation as Proposition 5.3.
+Condition on its Propositions 5.1–5.2, and use the exact source bounds
+`Cov(y) <= n(A-mR+L)`, `Ind(y) <= D I0`, and
+`D(A-3L) <= c+2 delta`. Substituting `c=n(A-mR+L)` and `delta=D I0`
+into Proposition 5.2 gives
+
+    n*mR <= (n-D)(A+L) + D(4L+2I0).
+
+Since `n<=D` and the source has `A+L>=0`, the first term is nonpositive.
+For `b>=3`, the source's rank lower bound gives
+`n >= (1-4/b^2)D >= D/2`; hence
+
+    mR <= 8L + 4I0.
+
+With `B=log b`, `L=f*a*B^4`, and
+`I0=10*f*a*B^3*log(1+2b^2)`, the elementary bound
+`log(1+2b^2)<=3B` for `b>=3` gives `I0<=30L`. Thus
+`mR<=128L<=f*a*B^5` when `B>=128`. Every constant and sign in this final
+transfer checks. This does not independently establish Propositions 5.1 or
+5.2, especially the common-family short-image, index, and determinant
+estimates on which their hypotheses depend.
+
+This is a cross-check of the source's finite cancellation algebra, not a
+verification of the automorphic construction that supplies its inputs.
+Primary source: Baiying Liu, *On a complete written proof of the Riemann
+Hypothesis*, arXiv:2611.38136v1, Section 3.6 and Proposition 5.3, pp. 22,
+29–30: <https://arxiv.org/pdf/2611.38136>.

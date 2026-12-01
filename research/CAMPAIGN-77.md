@@ -577,3 +577,15 @@ tail and exponent bookkeeping are audited separately, but the automorphic
 common-family cancellation estimate from Proposition 5.3 is not independently
 verified here. This remains an audit of a component of a recent written RH
 proof, not a Zetral RH proof and not a Hilbert--Pólya construction.
+
+### RHA-10 — Proposition 5.3 cancellation algebra cross-check
+
+Compared Liu's exact Proposition 5.3 to the earlier abstract cancellation
+audit. Conditional on the paper's Propositions 5.1–5.2, substitution of the
+short-basis covolume and index bounds gives
+`n*mR <= (n-D)(A+L)+D(4L+2I0)`. The source sign `A+L>=0`, rank
+`n>=D/2`, `I0<=30L`, and `B>=128` yield the stated `mR<=faB^5`; constants
+and signs check. This verifies only the finite algebra transfer. The deep
+automorphic constructions and determinant/index estimates in Propositions
+5.1–5.2 remain unaudited. Record:
+`research/discovery/2026-11-30-ext-lrh-main-inequality-cancellation-audit.md`.

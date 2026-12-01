@@ -21,6 +21,14 @@ and one-sided remainder bound. Proposition 47.1's common-family automorphic
 cancellation estimate remains open. Full derivation:
 `research/discovery/2026-12-01-liu-mellin-zero-criterion-audit.md`.
 
+## 2026-12-01 — Liu Proposition 5.3 cancellation transfer
+
+Cross-checked the exact short-basis covolume and index substitutions in
+Proposition 5.3. The final constants imply the stated `mR <= f a B^5`
+conditional on Propositions 5.1–5.2; those deep automorphic inputs remain
+unaudited. Record:
+`research/discovery/2026-11-30-ext-lrh-main-inequality-cancellation-audit.md`.
+
 ## 2026-12-01 — HP-03.62.45 analytic multiplier class
 
 Generalized the analytic translate example to an explicit coefficient

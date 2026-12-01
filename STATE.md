@@ -1343,7 +1343,10 @@ equation. Section 46.1's one-sided Mellin criterion is now manually audited:
 the regularized transform, positive auxiliary Mellin integral and residue
 signs give the stated zero exclusion conditional on the twist zero-free box
 and one-sided remainder bound. Proposition 47.1's central automorphic
-common-family cancellation estimate and the full proof remain unaudited.
+common-family construction and its inputs in Propositions 5.1–5.2 remain
+unaudited. The final Proposition 5.3 cancellation algebra is cross-checked
+conditional on those inputs; this does not verify the automorphic estimate.
+The full proof remains unaudited.
 Schiller's dependency audit confirms a trivial geometry
 predicate on the dependency path but explicitly does not establish invalidity
 or certify the proof. This result changes the external RH status but does not
