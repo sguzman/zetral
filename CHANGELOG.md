@@ -7,7 +7,10 @@ Established a sufficient subcase of the predual division criterion: if
 supported measure, then `phi` is the corresponding average of translates
 of `w` and lies in their `T_theta`-closure. The translate map is continuous
 into one common weighted Frechet step over compact support. General
-zero-jet quotients remain unresolved. Full proof:
+zero-jet quotients remain unresolved. A nearby `S_omega` convolution
+framework was also checked and its doubling/integrability assumptions fail
+for the current `exp(2|x|)` envelope, so that theorem cannot be transferred
+directly. Full proof and scope audit:
 `research/operators/HP03-62-compact-measure-quotient-synthesis.md`.
 
 ## 2026-12-01 — HP-03.62.40 strong synthesis for exponential-growth features

@@ -111,7 +111,9 @@ supported measure, `phi=w*mu` and belongs to the translate closure in
 `T_theta`. The key topology check is continuity of `t -> w(.-t)` into one
 common weighted Frechet step over compact t-support. General zero-jet
 quotients need not have this representation; the full division problem stays
-open. Full criterion:
+open. An adjacent 2021 `S_omega` convolution framework was checked, but its
+doubling and integrability weight hypotheses exclude the direct envelope
+`exp(2|x|)`. Full criterion and scope audit:
 `research/operators/HP03-62-compact-measure-quotient-synthesis.md`.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned

@@ -84,3 +84,18 @@ HP-03.62.34 for `w in T_b` whenever `b<pi`, and HP-03.62.39 for the exact
 predual closure criterion. The proof uses only weighted seminorm estimates,
 Bochner integration in a Frechet space, Fubini, and injectivity of the
 Fourier transform on `L1`.
+
+## Adjacent framework check
+
+Albanese and Mele's 2021 treatment of convolution operators on
+`S_omega(R^N)` is relevant adjacent literature, but its stated weight class
+does not directly include the spatial envelope `omega(t)=exp(2t)` used here:
+the required doubling estimate `omega(2t)<=K(1+omega(t))` fails, as does
+the required integral `integral_1^infinity omega(t)/(1+t^2) dt < infinity`.
+This rules out direct invocation of that framework for this envelope only;
+it is not a general obstruction to using other weighted or
+ultradistribution spaces, nor does that paper assert the synthesis result
+sought here. Citation: A. A. Albanese and C. Mele, “Convolutors on
+`S_omega(R^N)`,” *Rev. Real Acad. Cienc. Exactas Fis. Nat. Ser. A-Mat.*
+115, 157 (2021), [DOI 10.1007/s13398-021-01097-1](https://doi.org/10.1007/s13398-021-01097-1),
+Definition 2.1 and Propositions 4.4–4.5.
