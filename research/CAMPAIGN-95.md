@@ -2192,3 +2192,14 @@ convolution vanishing for genuinely double-exponential growth. This makes
 the obstruction directly checkable from the kernel and adds no operator
 construction. Full note:
 `research/operators/HP03-62-subcritical-kernel-growth-dichotomy.md`.
+
+## HP-03.62.53 — Critical-coefficient moment obstruction
+
+At the exact theta-tail growth coefficient `pi`, the root-ODE finite-moment
+argument still applies if all feature derivatives satisfy
+`exp(pi exp(2|x|)-beta|x|)` with `beta>9/2` (or the recorded polynomial
+endpoint refinement). A mixed-derivative diagonal bound gives the same
+result for canonical RKHS features. When all moments vanish, root images are
+superalgebraically small, but the complex shift lens has no interior and
+there is no global divisor-support conclusion. Detailed proof and tail audit:
+`research/operators/HP03-62-critical-double-exponential-moment-boundary.md`.

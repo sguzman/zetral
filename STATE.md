@@ -111,6 +111,13 @@ orthogonality; the flat branch has only bounded-lens convolution information
 for genuine double-exponential growth. This is a kernel-level corollary, not
 an operator construction. Full record:
 `research/operators/HP03-62-subcritical-kernel-growth-dichotomy.md`.
+HP-03.62.53 reaches the critical growth coefficient `pi` for the
+finite-moment obstruction, provided every feature derivative has envelope
+`exp(pi exp(2|x|)-beta|x|)` with `beta>9/2` (or a stated polynomial endpoint
+factor). The flat branch still yields only superalgebraically small root
+images; the complex convolution lens collapses at this coefficient. A direct
+diagonal-kernel derivative criterion is included. Full audit:
+`research/operators/HP03-62-critical-double-exponential-moment-boundary.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

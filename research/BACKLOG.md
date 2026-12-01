@@ -59,6 +59,13 @@ derivative bounds for smooth positive kernels. It preserves the same open
 flat branch and does not imply an operator. Next priority remains to test
 whether root-ODE constraints force global divisor structure in the
 non-tempered case.
+HP-03.62.53 reaches the critical coefficient `pi` when the subleading
+feature decay is stronger than `exp(-(9/2)|x|)`; the same criterion is
+expressed for diagonal kernel derivatives. The flat branch remains open and
+has no convolution analyticity at this endpoint. Next investigate the
+critical flat-moment class or the supercritical regime, without assuming a
+zero-dependent sampling model. Full note:
+`research/operators/HP03-62-critical-double-exponential-moment-boundary.md`.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

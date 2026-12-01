@@ -1892,3 +1892,13 @@ on diagonal mixed derivatives of smooth positive kernels. The finite-moment
 branch still forbids root orthogonality; the flat branch remains locally,
 not globally, classified at genuine double-exponential growth. Full note:
 `research/operators/HP03-62-subcritical-kernel-growth-dichotomy.md`.
+
+## 2026-12-01 — HP-03.62.53 critical-coefficient moment obstruction
+
+Extended the finite-moment root-orthogonality obstruction to feature
+derivatives at the critical theta growth coefficient `pi`, under an explicit
+subleading decay condition; translated it to diagonal mixed derivatives of
+positive kernels. Flat moments still imply only superalgebraic decay of root
+images because the complex convolution lens has no interior at the endpoint.
+Full tail and boundary audit:
+`research/operators/HP03-62-critical-double-exponential-moment-boundary.md`.
