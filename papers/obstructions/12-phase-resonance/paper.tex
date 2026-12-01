@@ -4,7 +4,7 @@
 \newtheorem{theorem}{Theorem}
 \title{Arbitrary-phase spectral limits in localized Weil spaces}
 \author{Zetral Research Project}
-\date{November 29, 2026 --- candidate draft 0.4}
+\date{November 29, 2026 --- candidate draft 0.5}
 \begin{document}
 \maketitle
 Assume RH and Suzuki's sampling, extension and inverse-compression
@@ -182,6 +182,18 @@ J_a(\gamma+\eta/M_a,\rho+\zeta/M_a)
 \]
 In particular the diagonal limit is
 $1/m_\gamma+|\eta|^2|\Delta'(\gamma)|^2$.
+For fixed sampled $\gamma$ and $z$ in a compact,
+the vector estimate and weak escape give
+$J_a(\gamma,z)=o(M_a)$ uniformly there.
+For fixed $w,z$ outside $\Gamma$ the nonzero limiting
+product gives divergence of the unnormalized kernel
+at scale $M_a^2$. For offsets $\epsilon_a\to0$ from
+a fixed $\gamma$, Taylor expansion gives the diagonal
+limit $1/m_\gamma$ if $M_a|\epsilon_a|\to0$, and
+$J_a(\gamma+\epsilon_a,\gamma+\epsilon_a)/
+(M_a^2|\epsilon_a|^2)\to|\Delta'(\gamma)|^2$
+if $M_a|\epsilon_a|\to\infty$.
+These statements are not uniform in the ordinate.
 This does not establish an unnormalized mixed kernel limit at
 fixed nonzero separation.
 
@@ -241,6 +253,16 @@ the removable evaluation formula implies
 \[
 M_a^2\beta^2\longrightarrow c^2/\gamma^2.
 \]
+The exact moving cardinal row, obtained by pairing the
+residue vector with the evaluation resolvent, is
+\[
+J_a(t,z)=\|u_t\|_q^2\frac{P_a(z)}{(z-t)P_a'(t)}
+\longrightarrow
+\frac{\Delta(z)}{m_\gamma(z-\gamma)\Delta'(\gamma)}.
+\]
+The values at the removable poles are included by
+analyticity and maximum modulus. This is a moving
+local eigenvalue row, not a fixed-ordinate row.
 On a small fixed disk around $\gamma$ decompose
 $m_a(z)=\beta^2/(1-z/t)+r_a(z)$.
 On an enclosing circle the resolvent estimate gives
@@ -267,6 +289,11 @@ small circles gives one real root near each, uniformly for
 bounded $\sigma$; the fixed enclosing circle counts exactly
 two roots. Thus $M_a(z_\pm-\gamma)\to y_\pm$.
 At tuning the gap is $2c/M_a+o(M_a^{-1})$.
+The lower bound for $M_a$ gives the upper gap scale
+$O_\gamma(X^{7/4}\sqrt{\log X}e^{-\pi X})$, not a
+matching lower bound in $X$. The angular detuning
+$\theta_0+k/M_a$ corresponds to
+$\sigma=(1+\gamma^2)k/2+o(1)$.
 The microscopic kernel expansion gives embedded normalized
 eigenvectors with limiting squared overlap with the unit
 coordinate $\sqrt{m_\gamma}g_\gamma$ equal to
@@ -326,7 +353,13 @@ Thus along subsequences where $L_a=M_a d_a^2$ tends to zero,
 a finite positive $L$, or infinity, the fixed resonant phase
 has respectively symmetric microscopic splitting, microscopic
 detuning $\sigma=-\gamma(1+\gamma^2)L$, or larger negative
-detuning. The actual limit of $L_a$ is not established.
+detuning. The terms beyond the resonant index in the displayed
+sum are positive, while the other terms are
+$O_\gamma(M_a^{-2})$; with $t\ge\gamma$ this gives
+$\tau_0\ge\gamma-O_\gamma(M_a^{-2})$.
+Thus a strictly positive finite limiting detuning
+at the fixed resonant phase is excluded.
+The actual limit of $L_a$ is not established.
 Differentiating the evaluation identity at zero gives
 $L_a=\|u'_0\|_q^2/M_a$.
 
@@ -343,7 +376,7 @@ the paired symmetry and fixed-pole weight estimates alone;
 it is not a counterexample in the Weil system.
 
 \section{Scope}
-This draft consolidates Campaigns VII--IX. The actual fixed-phase scale remains unresolved; the classification is conditional on its subsequential behavior.
+This AI-assisted draft under human direction consolidates Campaigns VII--IX. The actual fixed-phase scale remains unresolved; the classification is conditional on its subsequential behavior.
 No fixed-phase splitting rate, RH proof, independent review,
 or originality claim is made. Rank-one extension and min--max
 mechanisms are classical; the local compression is imported.
