@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Boundary spectral profiles and conditional inverse recovery for localized Weil operators}
 \author{Zetral Research Project}
-\date{Candidate draft 0.2}
+\date{Candidate draft 0.3}
 \begin{document}
 \maketitle
 We import the localized closed Weil form and compact smooth
@@ -521,9 +521,251 @@ of the Hankel solver or certified arithmetic spectral
 observations. All actual observation and asymptotic
 constant enclosures remain prerequisites.
 
+\section{Logarithmic energy and absolute sampling}
+Use the positive metric
+$L(f)=\int w(t)|F_f(t)|^2dt/(2\pi)$,
+$w(t)=1+\log(2+|t|)$.
+The Cauchy probability kernel of scale $s$ has multiplier
+$e^{-s|t|}$. Integrating its symmetric difference form
+against $e^{-2s}ds/s$ and using Tonelli gives
+\[
+L(f)=(1+\log2)\|f\|^2+
+\frac12\int_{\mathbb R}J(h)\|f(\cdot+h)-f\|^2dh,
+\quad J(h)=\frac1\pi\int_0^\infty
+\frac{e^{-2s}}{s^2+h^2}\,ds.
+\]
+Here $J(h)\le\min(1/(2|h|),1/(2\pi h^2))$.
+The product difference inequality for a bounded
+Lipschitz multiplier $m$ with supremum $M$ and
+Lipschitz bound $D$ gives
+$L(mf)\le C(M^2+D^2)L(f)$: split the extra difference
+term at $|h|=1$ and integrate against $J$.
+A cutoff equal to one on $[-a,a]$ with a uniformly
+bounded transition of width one therefore gives
+$L(e^{-vx}f)\le Ce^{2|v|(a+1)}L(f)$
+for $|v|\le3/2$, $a\ge1$ and supported $f$.
+
+For ordinates in $|\Im z|\le b$, $0\le b\le1/2$,
+the disk mean-value inequality of radius $1/a$,
+the local multiplicity count $O(w(k))$ on unit
+real-coordinate intervals, and finite rectangle overlap
+give
+\[
+\sum_{|\Im z|\le b}m_z|F_f(z)|^2
+\le Ca^2\int_{|v|\le b+1/a}L(e^{-vx}f)\,dv
+\le Ca e^{2ba}L(f).
+\]
+Indeed the exponential integral is bounded by
+$Ce^{2ba}/a$. The bound applies to any subset of this
+strip. For conjugation-invariant subsets the paired
+form is absolutely bounded by the same expression
+using $2|xy|\le |x|^2+|y|^2$.
+This uses only the classical local logarithmic count,
+not uniformly bounded weighted off-line density.
+
+Let $\mathcal H_{w,a}$ be the closure of compact smooth
+window tests in the full-line metric $L$ and $j_a$ its
+inclusion into ordinary $L^2(-a,a)$. This inclusion is
+compact: Fourier truncation on bounded physical support
+is Hilbert--Schmidt and the remaining norm is at most
+$(\inf_{|t|>T}w(t))^{-1/2}$.
+The absolute sample bound gives a bounded Hermitian
+form operator $Q_a$ in $\mathcal H_{w,a}$. The arithmetic
+explicit formula differs from $L$ by a bounded ordinary
+form (the digamma multiplier minus $w$ is bounded,
+and the finite shifts and pole form are bounded).
+Thus $Q_a=I+j_a^*B_aj_a$ for bounded self-adjoint $B_a$,
+and its negative and zero spectra are finite discrete
+spectra. Equivalence of the shifted ordinary form norm
+and $L$ on the core identifies their completed domains.
+Negative index and nullspace agree with the ordinary
+operator by the common form; nonzero eigenvalues do not.
+The negative minmax depths are exactly those of the
+companion log-normalized growth manuscript.
+
+If all pairs of deviation greater than $b$ form a fixed
+finite selected set with strictly positive gap from $b$,
+their contribution $O_{w,a}$ is finite rank and
+\[
+\|Q_a-O_{w,a}\|\le Ca e^{2ba}.
+\]
+Continuity of the sampling map on the completed space
+follows from the absolute bound; its coordinates are the
+actual evaluations by bounded physical support.
+The comparison is in the logarithmic metric only.
+
+\section{Boundary representers in the logarithmic metric}
+Let $W^{-1}$ denote the full-line Fourier multiplier
+$1/w$ mapping $L^2$ into $\mathcal H_w$, and $P_I$ the
+$\mathcal H_w$ orthogonal projection onto the closure
+of compact smooth tests in $I$. The Riesz representer
+of $\langle f,g\rangle_2$ on that subspace is
+$P_IW^{-1}g$, not a mere restriction of the full-line
+inverse. Put $\ell_j(s)=1_{s>0}e^{-\alpha_js}$,
+$r_j=\bar\ell_j$, and define the truncated left and
+right representers
+$k_{L,j,a}=P_{(0,2a)}W^{-1}\ell_j$ and
+$k_{R,j,a}=P_{(0,2a)}W^{-1}r_j$.
+Increasing projections converge strongly to the
+corresponding half-line projections, since every
+compact smooth half-line test eventually belongs
+to an interval in the exhaustion.
+
+Translate the left representer to the left endpoint
+and reflect and translate the right one to the right
+endpoint. The resulting physical columns are the
+Riesz representers of the same scaled evaluations as
+in the ordinary synthesis, with functionals
+$e^{-d_ja+iu_ja}F_f(z_j)$ and
+$e^{-d_ja-iu_ja}F_f(\bar z_j)$.
+Consequently the exact selected operator again has
+factorization $E_aD_aE_a^*$ with unchanged phased
+deviation blocks. Opposite-side scalar products tend
+to zero: replace the truncated representers by their
+strong limits and apply Riemann--Lebesgue to the
+integrable weighted Fourier product of the two fixed
+vectors translated apart by $2a$.
+The limiting Gram is block diagonal with left block
+$(G_{w,L})_{ij}=\langle k_{L,j},k_{L,i}\rangle_w$
+and conjugate right block.
+It is strictly positive since a vanishing linear
+combination of representers would annihilate all
+compact smooth positive-half-line tests, contradicting
+distinct-exponential independence of the associated
+ordinary densities. Also $G_{w,L}\le G_L/\inf w$
+by the dual norm estimate.
+
+The exact finite-window Gram and its inverse converge
+to positive limits. The earlier two-stage pencil
+elimination applies without needing a quantitative
+projection-convergence rate: the fast inverse tends
+to zero and the divided slow metric is positive.
+For each selected group the effective negative depths
+are the magnitudes $s_{w,k,j}(a)$ of the negative
+eigenvalues of $S_{w,k}^{1/2}H_k(a)S_{w,k}^{1/2}$,
+with $S_{w,k}$ the limiting Gram Schur complement
+against faster columns. The two-sided remainder
+bound $Ca e^{2ba}$ is negligible compared with every
+selected $e^{2d^{(k)}a}$, so
+\[
+-e^{-2d^{(k)}a}\mu_{R_{<k}+j}(Q_a)
+=s_{w,k,j}(a)+o(1).
+\]
+The next minmax value is at least $-Ca e^{2ba}$.
+If all off-line pairs are selected, nonnegative
+remainder and finite rank imply the eventual exact
+negative count. With an infinite remainder there
+may be further slower negative eigenvalues.
+This removes the ordinary-metric auxiliary density
+assumption, not the finite separated-set hypothesis.
+The normalized product of all selected depths tends
+to $\det G_{w,L}\prod_jm_j$ by the successive Schur
+determinant identities. Reflection preserves the
+exact coefficient involution and the same argument
+restricts to each parity.
+
+\section{Hardy factorization of the limiting Gram}
+The closure of compact smooth positive-half-line tests
+in $\mathcal H_w$ equals its subspace of functions
+supported in $[0,\infty)$. For the reverse inclusion
+translate inward by a small positive distance, then
+truncate by smooth compact cutoffs tending pointwise
+to one with uniformly bounded supremum and Lipschitz
+constants. The removed part converges in $L^2$ and
+its difference integral tends to zero by dominated
+convergence using the product bound with integrable
+majorant
+$C\|f(\cdot+h)-f\|^2+C\min(h^2,1)\|f\|^2$.
+Mollification inside the positive half-line converges
+in the metric by bounded Fourier multipliers.
+
+Define the zero-free upper-half-plane factor
+\[
+h(z)=\exp\left\{\frac1{2\pi i}\int_{\mathbb R}
+\left(\frac1{t-z}-\frac{t}{1+t^2}\right)
+\log w(t)\,dt\right\}.
+\]
+Its exponent has integrable tails locally uniformly
+in the upper half-plane. Writing $\mathcal P_y$ for
+Poisson probability convolution, we have
+$|h(x+iy)|^2=\exp(\mathcal P_y\log w(x))$.
+In particular $1/h$ is bounded analytic and the
+boundary modulus squared equals $w$. The Poisson
+formula and $\log w(t)\le C+2\log(1+|t|)$ give
+$|h(z)|\le C(1+|z|)$ by substitution $t=x+yv$.
+Evenness and the normalization $h(i)>0$ imply
+$h(-\bar z)=\overline{h(z)}$.
+
+By the classical upper-half-plane Hardy Paley--Wiener
+theorem, $H^2$ with boundary measure $dt/(2\pi)$ is
+the Fourier--Laplace image of positive-half-line $L^2$.
+The map $Uf=hF_f$ on compact smooth half-line tests
+lands in $H^2$ by two integrations by parts and the
+growth bound on $h$, and has Hardy norm squared
+$L(f)$ by the boundary modulus formula.
+It extends isometrically to the completed half-line
+space, including pointwise evaluation by continuity.
+For surjectivity, given $G\in H^2$ use $G/h\in H^2$
+to recover a supported $L^2$ function. Its boundary
+norm weighted by $w$ equals $\|G\|_{H^2}^2$.
+The support closure proved above puts it in the
+domain of $U$. Hence $U$ is unitary; boundedness
+of $h$ itself as a Hardy multiplier is not assumed.
+
+Writing $\kappa_j=1/\overline{h(z_j)}$, the transformed
+evaluation representer is $\kappa_j$ times the
+ordinary Hardy kernel, by the first-slot-linear
+convention. Thus the exact limiting Gram and its
+projected group Gram are
+\[
+(G_{w,L})_{ij}=\frac{\bar\kappa_i\kappa_j}
+{\bar\alpha_i+\alpha_j},\qquad
+(S_{w,L,k})_{ij}=\frac{\overline{\kappa_i\beta_i}
+\kappa_j\beta_j}{\bar\alpha_i+\alpha_j}.
+\]
+Diagonal congruence survives Schur elimination since
+the eliminated diagonal factors cancel. The determinant
+product gains $\prod_j|\kappa_j|^2$ relative to the
+ordinary one. For reflection-symmetric groups
+$\kappa_{-u}=\bar\kappa_u$, so the parity trace has
+nonzero coefficients
+\[
+c_{w,u}=\frac{m_u\kappa_u^2\beta_u^2}{2(d+iu)}.
+\]
+The previous Cesaro recovery applies, now to the
+generalized parity depth curves. With known cutoff $b$,
+indices with growth rates above $b$ identify the selected
+groups by the remainder bound. Recover locations in
+descending deviation order and then
+\[
+m_u=\frac{2\sqrt{d^2+u^2}|h(u+id)|^2|c_{w,u}|}
+{|\beta_u|^2}.
+\]
+This is asymptotic identifiability without the extra
+uniform weighted-density assumption, not ordinary
+spectral equivalence or a finite-window algorithm
+with an explicit log-Gram error rate.
+
+For $0<y\le1/2$ the Poisson substitution gives
+$|\log w(x+yv)-\log w(x)|
+\le\log(1+|v|/4)/w(0)$.
+It follows that $|h(x+iy)|^2$ is comparable to $w(x)$
+uniformly in the strip and their ratio tends to one
+uniformly as $|x|\to\infty$, by dominated convergence
+with the Cauchy density. Thus the new attenuation
+$|\kappa|^2$ behaves as $1/w(x)$ at high ordinates.
+Truncating the centered Poisson log-ratio integral
+at $|v|\le V$ incurs at most $C(1+\log V)/V$ for
+$V\ge1$. No validated quadrature or uniform conditioning
+over arbitrary finite configurations is claimed.
+
 \section{Scope}
-Campaigns XIX--XX are integrated. Log-metric boundary
-asymptotics from Campaign XXI remain to be incorporated. No independent
+Campaigns XIX--XXI are integrated. The logarithmic metric
+removes an auxiliary lower-remainder density assumption,
+not the finite separated-set assumption. No ordinary-metric
+transfer or explicit finite-window log-Gram rate is claimed.
+The stronger Sobolev trace route belongs to the companion
+P06 manuscripts. No independent
 mathematical review, novelty, numerical verification
 or RH proof is claimed.
 \begin{thebibliography}{9}
