@@ -46,6 +46,16 @@ not cover faster-than-exponential growth or imply Hilbert-norm synthesis.
 Full source and hypothesis audit:
 `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
 
+## 2026-12-01 — HP-03.62.33 compact-open topology obstruction
+
+Showed the Xi-zero exponential monomials are dense in compact-open `C(R)`:
+a compactly supported measure annihilating them would have an exponential-
+type Fourier transform with `T log T` zero multiplicity, exceeding the
+linear Jensen bound. The theta-convolution nullspace contains these modes
+but excludes the constant, so it is dense and not closed in compact-open
+topology. Schwartz's closed-subspace theorem cannot classify it there. Full
+proof: `research/operators/HP03-62-compact-open-nullspace-not-closed.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its

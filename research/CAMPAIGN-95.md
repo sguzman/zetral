@@ -1930,12 +1930,22 @@ than-exponential part of HP-03.62.31 or imply convergence in a Hilbert norm.
 Full proof and source audit:
 `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
 
-**Next precise question.** Determine whether any faster-than-exponential,
-sub-double-exponential convolution-null feature can escape divisor-mode
-synthesis and satisfy the root-image Hilbert norm and pair orthogonality.
-Keep the topology explicit; the standard exponential-growth theorem does
-not cover this larger class. Any candidate must also establish faithfulness,
-density, closability and exact spectral correspondence; continue the
+**Disposition (HP-03.62.33).** In compact-open `C(R)`, the span of all Xi-zero
+exponential monomials is dense: a compactly supported measure annihilating
+them would have an exponential-type Fourier transform with at least
+`N(T)~T log T` zeros counted with multiplicity, impossible for a nonzero
+exponential-type entire function, which has `O(T)` zeros. The theta
+convolution nullspace is therefore dense but proper
+(`A1=Xi(0)/sqrt(2 pi)>0`) and not closed in this topology. Schwartz
+compact-open synthesis cannot be applied to it. Full proof:
+`research/operators/HP03-62-compact-open-nullspace-not-closed.md`.
+
+**Next precise question.** Determine whether a complete translation-
+invariant weighted topology can cover faster-than-exponential features,
+make theta convolution continuous, and satisfy a spectral-synthesis theorem.
+Then test whether any surviving feature can satisfy the root-image Hilbert
+norm and pair orthogonality. Keep faithfulness, density, closability and
+exact spectral correspondence as required operator criteria; continue the
 independent Burnol mixed-completeness and Sonine Riesz-basis routes.
 
 Also retain the Burnol mixed-completeness
