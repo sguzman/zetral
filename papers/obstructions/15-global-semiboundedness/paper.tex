@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Global semiboundedness and negative spectral growth of localized Weil forms}
 \author{Zetral Research Project}
-\date{Candidate draft 0.3}
+\date{Candidate draft 0.4}
 \begin{document}
 \maketitle
 We use the closed localized Weil operator $A_a$ on $(-a,a)$
@@ -493,10 +493,248 @@ The graph estimate does not establish this condition.
 Frequency escape is necessary for anomalous growth,
 not excluded by the argument.
 
+\section{Exact frequency partition}
+Choose a real even smooth window $\eta$ supported in
+$(-1,1)$ of unit $L^2$ norm. For $h>0$ put
+$\eta_h(x)=h^{-1/2}\eta(x/h)$,
+$\omega_n=\pi n/h$ and
+$p_n(x)=(2h)^{-1/2}\eta_h(x)e^{-i\omega_n x}$.
+Write $P_nf=p_n*f$ and
+$W_n(z)=2^{-1/2}F_\eta(hz-\pi n)$.
+The packets expand physical support by at most $h$.
+Fourier-series Parseval on $(-h,h)$ gives
+\[
+\sum_n W_n(z)\overline{W_n(w)}
+=\int_{-h}^h\eta_h(x)^2e^{i(z-\bar w)x}\,dx.
+\]
+In particular the paired identity at $w=\bar z$
+equals one, as does the real-axis squared partition.
+The sum of absolute paired products is at most
+$e^{2h|\Im z|}$ by Cauchy--Schwarz.
+Plancherel and Tonelli give
+$\sum_n\|P_nf\|_2^2=\|f\|_2^2$ and
+$\sum_n L(P_nf)=L(f)$.
+Absolute convergence of the smooth paired-zero sum
+and the strip bound justify exchange of the sums,
+proving
+\[
+q_a(f,g)=\sum_n q_{a+h}(P_nf,P_ng).
+\]
+For general form vectors extend by the core and
+equivalence of the form norm with the logarithmic
+norm at each fixed window; Cauchy--Schwarz bounds the
+sum of absolute form values by
+$C_{a+h}\sqrt{L(f)L(g)}$.
+Integration by parts in $\eta$ gives rapid decay
+in $|ht-\pi n|$. Uniform summability over the lattice
+therefore yields for each fixed $p\ge0$
+\[
+\sum_n E_n(f)\le C_p\|f\|_2^2,\qquad
+E_n(f)=\int(1+h|t-\omega_n|)^p
+|F_{P_nf}(t)|^2\frac{dt}{2\pi}.
+\]
+The constants depend on the chosen window and $p$.
+These are aggregate relative moments, not bounds
+on every normalized packet. Fast-pair constraints
+need not survive multiplication by $W_n$.
+
+\section{Carrier coercivity and packet selection}
+Write $A=a+h$, $m_n=\|P_nf\|_2^2$,
+$K_A=1+c+\|B_A\|=O(e^A)$, where
+$\alpha(t)\ge\log(2+|t|)-c$.
+For fixed $p\ge1$ the elementary logarithm inequality
+gives
+\[
+q_A(P_nf)\ge[\log(2+|\omega_n|)-K_A]m_n-D_hE_n(f),
+\]
+where $\log(1+s)\le D_h(1+hs)^p$.
+If $H=\log(2+\Omega/2)\ge K_A$, the total negative
+depth of packets with $|\omega_n|>\Omega$ is at most
+$\epsilon_A\|f\|_2^2$, where
+$\epsilon_A=K_AC_p(1+h\Omega/2)^{-p}$:
+their negative contribution comes only from
+$|t|<\Omega/2$, where relative distance exceeds
+$\Omega/2$. On a $k$-dimensional subspace with
+$q_a\le-\gamma\|\cdot\|_2^2$, $\gamma>\epsilon_A$,
+the finite low-carrier map is injective and its
+image in the direct sum has depth at least
+$\gamma-\epsilon_A$. This does not imply $k$
+negative directions in a single packet; the
+direct sum can repeat the same mode.
+
+For a unit negative ground state take
+$\tau=N(a)/(4C_p)$. The sum of
+$q_A(P_nf)+\tau E_n(f)$ is at most $-3N(a)/4$.
+Some nonzero packet, normalized to $v$, therefore
+has $q_A(v)\le-N(a)/2$ and relative moment at most
+$4C_pN(a+h)/N(a)$, by the lower bound $-N(A)$.
+
+If RH fails put $S=\limsup a^{-1}\log N(a)>0$.
+For any fixed $h$ and $\sigma>S$, there are
+near-limsup windows $a_j$ with
+$N(a_j+h)/N(a_j)\le e^{\sigma h}$.
+Indeed choose $t_j\to\infty$ and $e_j\downarrow0$
+with $\log N(t_j)\ge(S-e_j)t_j$ and
+$\log N(t)\le(S+e_j)t$ for $t\ge t_j$.
+If all successive steps exceeded the stated ratio
+over $\lceil\sqrt{e_j}t_j/h\rceil+1$ steps,
+telescoping contradicts the upper envelope for
+large $j$. The selected window differs by $o(t_j)$,
+so monotonicity preserves the limsup rate.
+The normalized packets thus have bounded relative
+$p$th moment for any fixed chosen $p$ and retain
+a fixed fraction of the negative depth.
+
+If $S>2B$, the logarithmic bound and the bounded
+relative moment give
+\[
+\log(2+|\omega_j|)\ge
+\frac{N(a_j)}{2C(A_j+1)^6e^{2BA_j}}-O(1),
+\qquad A_j=a_j+h.
+\]
+For any $0<\delta<S-2B$ this eventually exceeds
+$e^{\delta a_j}$, while carrier coercivity bounds
+it above by $O(e^{a_j})$. Thus anomalous bottom
+growth requires localized packets at doubly
+exponential carriers, not merely small far tails.
+This is a bottom-level result and does not
+transfer the indexed fast-pair constraints.
+
+\section{Exact cutoff symbol and rare resonances}
+Choose an even smooth cutoff $\chi_A$ equal to one
+on $[-2A,2A]$, zero outside $[-2A-1,2A+1]$,
+between zero and one, with uniformly bounded
+first two derivatives. Put $X=e^{2A+1}$ and
+\[
+P_A(t)=2\Re\sum_{n\le X}\frac{\Lambda(n)}{\sqrt n}
+\chi_A(\log n)e^{it\log n},
+\]
+\[
+H_A(t)=\int 2\cosh(s/2)\chi_A(s)e^{its}\,ds,
+\qquad S_A=\alpha-P_A+H_A.
+\]
+Autocorrelation support and Fourier inversion give
+the exact form on the supported domain,
+$q_A(f)=\int S_A(t)|F_f(t)|^2dt/(2\pi)$.
+This is not an unrestricted multiplication operator.
+Chebyshev and two integrations by parts give
+$|P_A|\le Ce^A$, $|H_A|\le Ce^A/(1+t^2)$,
+and $S_A\ge-Ce^A$.
+If a unit packet has depth $D>0$ and relative
+moment at most $M$, choose $L$ with
+$Ce^AM(1+hL)^{-p}<D/2$.
+Then some $t$ within $L$ of the carrier has
+$S_A(t)\le-D/2$, by splitting its Fourier mass.
+For the escaping packets take $L=e^{\kappa A}$
+with $p\kappa>1$. At such a doubly exponential
+carrier the pole term is negligible and
+$P_A(t)\ge\log|t|+D/2-C$.
+
+Write $P_A=2\Re(Q_A+R_A)$ with prime-only
+$Q_A=\sum_{p\le X}a_pp^{it}$ and proper-power
+remainder $R_A$. Chebyshev gives
+$V=\sum|a_p|^2=O((\log X)^2)$ and
+$\|R_A\|_\infty=O(\log X)$.
+Unique factorization and multinomial expansion
+give $\sum|b_n|^2\le m!V^m$ for
+$Q_A^m=\sum_{n\le Y}b_nn^{it}$, $Y=\lfloor X^m\rfloor$.
+Integration on any interval of length $T$ and
+$|\log(n/k)|\ge|n-k|/Y$ give
+\[
+\int_T^{2T}|Q_A|^{2m}dt
+\le[T+4Y(1+\log Y)]m!V^m.
+\]
+Indeed bound each off-diagonal product by half
+the sum of squares and sum the harmonic series.
+For $m=\lfloor\log T/(2\log X)\rfloor\ge1$ and
+large $T$, $Y\le\sqrt T$ and the bracket is at
+most $2T$. If $H\ge4\|R_A\|_\infty$, Markov gives
+\[
+T^{-1}|\{t\in[T,2T]:P_A(t)\ge H\}|
+\le2(16mV/H^2)^m.
+\]
+For fixed $\delta,c>0$, $\log\log T\ge\delta A$
+and $H=c\log T$, this is at most $2T^{-\delta/20}$
+for sufficiently large $A$, using
+$m\ge\log T/(5A)$ and
+$\log(\log T/(C_cA))\ge\delta A/2$.
+Evenness gives the negative-frequency counterpart.
+The absolute exceptional measure can still be huge.
+This does not exclude a variationally selected
+carrier or supply a uniform local mass bound.
+
+\section{Local concentration certificates}
+For a bounded nonnegative compactly supported weight
+$W$, let $K_W$ be the positive compressed Fourier
+multiplier on $L^2(-A,A)$. Its trace-norm integral
+representation uses $e_t(x)=e^{-itx}$:
+\[
+K_W=(2\pi)^{-1}\int W(t)(e_t\otimes e_t)\,dt,\quad
+\operatorname{tr}K_W=(A/\pi)\int W.
+\]
+For cells of length $\ell$ put
+$M_\ell(W)=\sup_j\int_{j\ell}^{(j+1)\ell}W$.
+On each cell the fundamental theorem of calculus
+and Cauchy--Schwarz give
+$\sup|F|^2\le(2/\ell)\int|F|^2+2\ell\int|F'|^2$.
+Summing and using Plancherel and $\|xf\|\le A\|f\|$
+gives $\|K_W\|\le(2/\ell+2\ell A^2)M_\ell(W)$,
+in particular $\|K_W\|\le4AM_{1/A}(W)$.
+
+For depth $D$ put $W_D=(-S_A-D/4)_+$.
+A unit vector with depth at least $D$ has
+$\langle K_{W_D}v,v\rangle\ge3D/4$.
+For a selected packet the contribution outside
+$|t-\omega|\le L$ is at most
+$Ce^AM(1+hL)^{-p}$; choose this at most $D/4$.
+The restricted weight then has operator expectation
+at least $D/2$, so some cell of length $1/A$ satisfies
+\[
+\int_J W_D(t)1_{|t-\omega|\le L}\,dt\ge D/(8A).
+\]
+Since $W_D\le Ce^A$, its positive set in the cell
+has measure at least $D/(8CAe^A)$. At escaping
+carriers this forces $P_A>\log|t|+D/4-C'$ on
+that set. The dyadic rarity bound does not control
+this worst cell.
+
+For a target lower bound $-s$ and $\mu>0$ use
+$W=(\mu-s-S_A)_+$. Pointwise comparison gives
+$q_A(f)+s\|f\|^2\ge\mu\|f\|^2-\langle K_Wf,f\rangle$.
+Either $\operatorname{tr}K_W\le\mu$ or
+$4AM_{1/A}(W)\le\mu$ suffices for the lower bound;
+strictness gives a gap. Minmax bounds the number
+of eigenvalues below $-s$ by the number of
+eigenvalues of $K_W$ strictly above $\mu$.
+
+Partition the support of $W$ into cells of diameter
+at most $\Delta$, with weights $w_j=\int_{\text{cell }j}W$
+and representatives $t_j$. The finite-rank integral
+approximation has nonzero eigenvalues of the Gram matrix
+\[
+G_{ij}=\frac{\sqrt{w_iw_j}}{2\pi}
+\frac{2\sin(A(t_i-t_j))}{t_i-t_j},
+\]
+with continuous diagonal value $Aw_i/\pi$.
+The bound
+$\|e_t-e_u\|_2\le|t-u|\sqrt{2A^3/3}$
+and rank-one factorization give the norm error
+\[
+E_\Delta=\frac{2A^2}{\pi\sqrt3}\Delta\int W.
+\]
+The same bound holds in trace norm. A certified
+upper bound $\lambda_k(G)+E_\Delta\le\mu$,
+padding by zeros, proves $\lambda_k(A_A)\ge-s$.
+The converse comparison does not certify actual
+negative eigenvalues, since the form comparison
+is one-sided. No weight integrals or enclosing
+support intervals have been numerically certified.
+
 \section{Scope}
-Campaigns XIV and XV are integrated. Campaign XVI's
-frequency localization and concentration results remain
-to be incorporated.
+Campaigns XIV--XVI are integrated. The local concentration
+method is supporting material for the separately gated
+arithmetic certification cluster; no numerical certificate
+is asserted.
 No unconditional matching ordinary upper exponent,
 RH proof, independent verification or novelty claim.
 \begin{thebibliography}{9}
