@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb,booktabs}
 \title{Certified compressed arithmetic moments and boundary singularity corrections}
 \author{Zetral Research Project}
-\date{Candidate draft 0.3}
+\date{Candidate draft 0.4}
 \begin{document}
 \maketitle
 We study numerical moments of the ordinary localized
@@ -729,9 +729,150 @@ exactly with the earlier lifted benchmark;
 this is consistency, not independent validation
 of the odd calculation.
 
+\section{Finite-time heat matrix depth certificates}
+The shared MVI03 result provides a different use of
+certified block moments, extending beyond the two
+degrees of the preceding numerical benchmarks.
+Assume the semibounded compact-resolvent operator
+$B$ admits an exact splitting $B-z=P-VV^*$ at a
+real threshold $z$, with $P\ge\mu I$, $\mu>0$,
+and finite seed synthesis $V:\mathbb C^m\to L^2(I)$.
+Here $V$ is the synthesis of the negative finite-rank
+part of the splitting, not an arbitrary Ritz trial space.
+Write $W_0\ge\|V\|^2$, $W_0>0$.
+If $V=0$, the splitting excludes spectrum below $z$.
+Let $\lambda_j$ be the increasing ordinary eigenvalues,
+with multiplicity, and $r=\#\{j:\lambda_j<z\}$.
+For $t>0$ form the finite positive matrix
+\[
+G(t)=V^*e^{-t(B-z)}V,
+\]
+and write $g_j(t)$ for its decreasing eigenvalues,
+including zeros through dimension $m$.
+The finite matrix exists even when the full heat
+operator is not trace-class.
+
+For $j\le r$, the projection $E_j$ onto any first
+$j$ eigenvectors satisfies $E_jVV^*E_j\ge\mu E_j$:
+indeed on its range the shifted form is negative
+and the positive part is bounded below by $\mu$.
+Thus $r\le m$, and the $j$ nonzero eigenvalues of
+$V^*E_jV$ are at least $\mu$.
+The spectral theorem gives
+$G(t)\ge e^{t(z-\lambda_j)}V^*E_jV$,
+hence $g_j(t)\ge\mu e^{t(z-\lambda_j)}$.
+For the opposite inequality remove the positive
+contribution of the first $j-1$ orthonormal eigenvectors.
+Its rank is at most $j-1$, and the remaining heat
+operator is bounded above by $e^{t(z-\lambda_j)}I$.
+Minmax in the seed space gives
+$g_j(t)\le W_0e^{t(z-\lambda_j)}$ for $1\le j\le m$.
+In particular $g_j(t)\le W_0$ for $j>r$.
+For $j\le r$ we obtain the finite-time enclosure
+\[
+\frac{\log(g_j(t)/W_0)}{t}\le z-\lambda_j
+\le\frac{\log(g_j(t)/\mu)}{t}.
+\]
+Its width is $\log(W_0/\mu)/t$, independent of $j$;
+the existence of a negative mode ensures $W_0\ge\mu$.
+The limit of $\log g_j(t)/t$ recovers the negative
+depth with multiplicity for $j\le r$.
+The number of $g_j(t)>W_0$ is a certified lower bound
+on $r$. All modes with $\lambda_j\le z-d$, $d>0$,
+are detected when $t>\log(W_0/\mu)/d$.
+If $r>0$, taking $d=z-\lambda_r$ gives eventual equality
+of counts, but this gap is not known from the finite
+heat matrix alone. Certified eigenvalue intervals
+$[g_j^-,g_j^+]$ give the depth bounds using the lower
+and upper endpoints respectively, with a positive
+lower endpoint for the logarithmic lower bound.
+This does not exclude unseen modes arbitrarily near $z$.
+
+\section{Laguerre approximation from finite block moments}
+Let $\ell\le\inf\sigma(B)$ be a certified lower bound
+and $X=B-\ell I\ge0$. Assume the splitting seeds have
+certified exponential moment data
+\[
+\operatorname{tr}(V^*e^{bX}V)\le C_b,\qquad b>0.
+\]
+For supported $H^{1/4}$ columns $v_i$, the earlier
+factorial estimate supplies one sufficient construction:
+write $K_a=4eC_a$ and take $bK_a<1$.
+By the spectral theorem and Cauchy--Schwarz,
+$\int|\lambda|^n\,d\mu_{v_i}(\lambda)
+\le\|v_i\|\,\|B^nv_i\|$.
+Summing the nonnegative exponential series gives
+\[
+C_b=e^{-b\ell}\sum_{i=1}^m\left(
+\|v_i\|^2+\|v_i\|\|Ev_i\|_{H^{1/4}}
+\frac{bK_a}{1-bK_a}\right)
+\]
+as an admissible upper bound, where $E$ denotes zero
+extension. This is a bound to be numerically enclosed,
+not a claimed executed exponential-moment evaluation.
+The shifted moments $N_j=V^*X^jV$ follow from the
+ordinary block moments by the binomial identity.
+
+For $0<c\le b$ use the polynomials
+\[
+L_k(y)=\sum_{j=0}^k\binom{k}{j}\frac{(-y)^j}{j!}.
+\]
+Summing the binomial series gives
+$\sum_{k\ge0}L_k(y)w^k=(1-w)^{-1}
+\exp(-yw/(1-w))$ for $|w|<1$.
+For the desired fixed time $t>0$ put
+$q=t/(t+c)\in(0,1)$. Substitution yields
+$e^{-tx}=(1-q)\sum_{k\ge0}q^kL_k(cx)$ for $x\ge0$.
+Choose $q<\rho<1$. On $|w|=\rho$, the real part of
+$w/(1-w)$ is bounded below by $-\rho/(1+\rho)$,
+as follows from its expression
+$(\rho\cos\vartheta-\rho^2)/
+(1-2\rho\cos\vartheta+\rho^2)$.
+Cauchy's coefficient estimate therefore gives
+\[
+|L_k(cx)|\le\frac{\rho^{-k}}{1-\rho}
+e^{cx\rho/(1+\rho)}.
+\]
+For $p_N(x)=(1-q)\sum_{k=0}^Nq^kL_k(cx)$,
+summing the geometric tail and using $c\le b$
+bounds $|e^{-tx}-p_N(x)|$ by
+$D_Ne^{bx}$, where
+\[
+D_N=\frac{1-q}{(1-\rho)(1-q/\rho)}
+(q/\rho)^{N+1}.
+\]
+This bound justifies the matrix spectral integration:
+the exponential moment of any unit coefficient vector
+is bounded by the positive matrix trace $C_b$.
+The moment polynomial matrix
+$G_N(t)=e^{t(z-\ell)}V^*p_N(X)V$ consequently satisfies
+\[
+\|G(t)-G_N(t)\|\le e^{t(z-\ell)}C_bD_N.
+\]
+It depends only on moments through degree $N$.
+Add any certified numerical moment propagation and
+rounding errors, then apply the Hermitian eigenvalue
+perturbation bound to obtain intervals for $g_j(t)$.
+The error converges to zero for every fixed positive
+time; this is not extrapolation of a local heat Taylor
+series. Given a strict negative mode, a sufficiently
+large finite time and subsequently sufficiently high
+degree preserve a strict margin above $W_0$, provided
+the moment and constant enclosures are accurate enough.
+This establishes a constructive finite-moment witness
+under the stated splitting and seed hypotheses, not a
+practical complexity guarantee or an absence certificate.
+The seed count, exponential moment constants, large time
+prefactor and polynomial conditioning can be prohibitive.
+No heat-matrix benchmark was executed in MVI03, and the
+preceding degree-two calculations do not implement this
+arbitrary-degree scheme.
+
 \section{Scope and reproducibility}
-Campaigns XLI--XLIII are integrated, with the shared
-finite residual propagation method from MVI03.
+Campaigns XLI--XLIII and shared M40.3 (MVI03) are integrated.
+The latter is a theoretical heat-matrix and finite-moment
+certificate under an independently coercive splitting;
+no heat-matrix computation is claimed.
 The historical BSL03 source and exact integer outputs
 are retained at the pinned baseline. A complementary
 coercivity certificate remains an independent requirement. BFA02--03 historical sources and exact
