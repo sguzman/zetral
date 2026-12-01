@@ -1314,7 +1314,34 @@ campaign transitions; do not imply background monitoring between sessions.
   - **Verification:** Independent endpoint/saddle derivation, explicit sparse-shell falsification attempts, and prior-art review before novelty claims.
   - **Progress (2026-12-01):** The compact-uniform high-root limit and uniform transition-tail phase imply pointwise positivity of `Re(h_a overline(h_b))` on all `r>=0` for sufficiently large positive roots with `b/a` close to one. Reflection then gives `Re q_m>0` for every asymmetric strictly positive measurable weight with finite root images. Full note: `research/operators/HP03-62-arbitrary-shift-weight-no-go.md`.
   - **Status:** Manual no-go established under RH. External human and Lean review are pending. This excludes only common-translate shift features; arbitrary two-variable kernels and full operator correspondence remain separate routes.
-- **HP-03.62.26 — Variable positive kernel / zero-independent feature construction (next priority):**
+- **HP-03.62.26 — Laplace/Hankel feature kernel (negative result):**
+  - **Question / hypothesis:** Can a concrete infinite-rank, non-translation-invariant positive kernel make the source root vectors orthogonal without using the zero divisor?
+  - **Evidence / design:** Use `Phi(x)(t)=w(x)e^(tx)` with a positive compactly supported measure in `t`; compute the exact bilateral Laplace transform of each root image using the two zero-cancelled tails.
+  - **Progress (2026-12-01):** `V_alpha(t)=-iW(t)/(alpha+it)` and `Re(V_a overline(V_b))=W(t)^2(ab+t^2)/((ab+t^2)^2+(b-a)^2t^2)>0` for distinct positive roots. The family is infinite-rank and faithful on finite root sets for interval-supported measures, yet fails orthogonality. Full note: `research/operators/HP03-62-laplace-feature-kernel-obstruction.md`.
+  - **Status:** Closed at this feature family. No full operator construction or novelty claim.
+- **HP-03.62.27 — Nonzero-mean regular feature obstruction (general lemma):**
+  - **Question / hypothesis:** What necessary condition must a smooth variable positive feature satisfy to avoid a common high-root Gram limit?
+  - **Evidence:** Exact root ODE `u_alpha'+i alpha u_alpha=w`; uniform tail envelope `U`; Riemann–Lebesgue for pointwise decay.
+  - **Expected information gain:** A nonzero weighted feature mean excludes broad smooth variable kernels beyond translation invariance; the vanishing-mean case gives a precise next boundary.
+  - **Design / falsification:** Integrate the root ODE against an H-valued feature, check boundary terms and Bochner dominated convergence, then falsify with Laplace and chirp examples.
+  - **Dependencies:** Theta tail and zero-cancelled root bounds from HP-03.62.22; injectivity of `D` on the source root span.
+  - **Acceptance:** Prove `alpha v_alpha -> -i integral w Psi` under explicit conditions, or identify a counterexample to any stated hypothesis/limit.
+  - **Progress (2026-12-01):** Manual proof obtained under strong `C^1`, integrability and boundary assumptions. Laplace/Hankel and quadratic-chirp examples satisfy it. A candidate symmetrizer in this class must have zero theta mean. Full note: `research/operators/HP03-62-nonzero-mean-feature-obstruction.md`.
+  - **Status:** Closed at the stated regularity class; no Lean or external human review.
+- **HP-03.62.28 — Centered Fourier feature (negative result):**
+  - **Question / hypothesis:** Can a theta-centered Fourier feature with zero mean and constant annihilation restore pair orthogonality?
+  - **Evidence:** HP-03.62.27 leaves the zero-mean case open; HP-03.29 supplies the exact root Fourier transform.
+  - **Progress (2026-12-01):** Centering `e^(isx)` by `Xi(s)/Xi(0)` gives exact root image `i s Xi(s)/(alpha(s-alpha))`. On a compact interval avoiding `s=0` and Xi zeros, all high positive-root Gram integrands are strictly positive. The kernel is infinite-rank, constant-annihilating and faithful on finite root sets, but fails pair orthogonality. Full note: `research/operators/HP03-62-centered-fourier-feature-obstruction.md`.
+  - **Status:** Closed at this centered Fourier family. The general zero-mean class remains open.
+- **HP-03.62.29 — Higher-moment feature asymptotic (next priority):**
+  - **Question / hypothesis:** If `integral w Psi=0`, does the first nonzero moment `integral w Psi^(j)` determine a common high-root feature profile and again force nonorthogonality? If every derivative moment vanishes, does analytic continuation force divisor-supported Fourier data?
+  - **Evidence:** HP-03.62.27 gives the first ODE integration; HP-03.62.28 is an exact zero-mean example whose first derivative moment is nonzero and whose Gram is positive.
+  - **Expected information gain:** Extend the regular-feature no-go to finite-order theta-moment cancellation and identify whether the only remaining regular candidates encode the Xi zero set.
+  - **Design / falsification:** Iterate integration by parts in `u_alpha'+i alpha u_alpha=w`; derive a remainder uniform in the feature Hilbert norm. Test the exact centered Fourier family and Gaussian/quadratic chirp features. For the all-moments-zero case, compare with injectivity of convolution by `w` on analytic or Fourier-Laplace classes; seek nontrivial counterexamples.
+  - **Dependencies:** HP-03.62.27 Bochner assumptions; growth conditions for higher derivatives and boundary terms; Fourier transform `Fw=Xi/sqrt(2 pi)`.
+  - **Acceptance:** A rigorous finite-order expansion with exact coefficients and nonzero Gram limit, or a counterexample; separately characterize the all-moments-zero class under stated analyticity.
+  - **Verification:** Independent repeated integration-by-parts derivation, all boundary terms and uniform remainders checked; distinguish conditional divisor support from zero-independence.
+  - **Status:** Open.
   - **Question / hypothesis:** Can theta/prime data define a positive variable two-point kernel outside the common-translate class whose feature images of distinct roots are orthogonal, nonzero and complete, with a dense closable form and a self-adjoint closure having exact Xi-zero spectrum?
   - **Evidence:** HP-03.9 classifies formal positive symmetrizer kernels on the compact-test core and forces divisor support there; HP-03.29 extends the obstruction on the source span for that formal class. HP-03.62.1–.2 exclude finite feature rank and square-integrable feature maps; HP-03.62.25 excludes all common-theta-translate weights. HP-03.30 shows abstract closability alone does not force the formal kernel PDE, while HP-03.31's exact model is divisor-dependent.
   - **Expected information gain:** A construction would give an actual zero-independent operator route; a no-go under explicit regularity/domain assumptions would isolate which non-core or unbounded mechanisms remain.

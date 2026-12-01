@@ -135,6 +135,14 @@ sparse-shell weights. The result is conditional on RH and says nothing about
 general two-variable kernels or operator closure. Full proof:
 `research/operators/HP03-62-arbitrary-shift-weight-no-go.md`.
 
+HP-03.62.26–.28 investigate variable positive features. The Laplace/Hankel
+kernel has an exact positive off-diagonal Gram sign; a general ODE argument
+shows every regular feature with nonzero theta mean has a common high-root
+limit; and a centered Fourier feature, despite annihilating the constant
+mode, still has strictly positive high-root Gram entries. These are scoped
+negative results, not operator constructions. Full notes are linked from
+the active campaign and backlog.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes

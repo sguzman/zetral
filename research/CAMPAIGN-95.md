@@ -1866,16 +1866,38 @@ the weighted real pairing positive for asymmetric `m` as well. This subsumes
 all model weights and sparse-shell weights in the common-translate feature
 class. Full proof: `research/operators/HP03-62-arbitrary-shift-weight-no-go.md`.
 
-**Next precise question.** Can a positive, zero-independent two-variable
-kernel or variable feature map outside the common-translate class make the
-root images orthogonal while remaining faithful, dense and closable? Focus
-on a concrete theta/prime-defined feature operator not representable as
-`Phi(x)(r)=sqrt(m(r))w(r-x)`. Derive its exact root Gram constraints; test
-them against the pair identity, HP-03.9's formal-kernel PDE, and the
-unbounded-form blowup condition HP-03.62.3. Preserve the Burnol mixed-
-completeness and Sonine Riesz-basis routes as distinct alternatives. No
-finite-zero-fitted metric counts as zero-independent, and no kernel pairing
-alone counts as an operator realization.
+**Negative result (HP-03.62.26).** The positive infinite-rank Laplace/Hankel
+kernel `K(x,y)=w(x)w(y)integral exp(t(x+y))d mu(t)` also fails: the exact
+feature transform is `-i W(t)/(alpha+i t)`, and every distinct positive-root
+Gram entry has a strictly positive real integrand. Full computation:
+`research/operators/HP03-62-laplace-feature-kernel-obstruction.md`.
+
+**General obstruction (HP-03.62.27).** For a strongly `C^1` Hilbert-valued
+feature `Psi` satisfying the stated `U||Psi||`, `U||Psi'||` integrability
+and boundary conditions, the exact root ODE gives
+`alpha v_alpha -> -i integral w Psi`. If this theta mean is nonzero, every
+pair of high positive root images has a positive limiting scaled Gram
+entry. Thus any candidate in this regular class must have zero theta mean or
+violate a stated regularity condition. Full theorem and examples:
+`research/operators/HP03-62-nonzero-mean-feature-obstruction.md`.
+
+**Negative result (HP-03.62.28).** A zero-mean centered Fourier feature
+`Psi_s(x)=e^(isx)-Xi(s)/Xi(0)` was tested. It annihilates the constant mode
+and has infinite rank, yet its root image is exactly
+`i s Xi(s)/(alpha(s-alpha))`; for all high positive roots its Gram
+integrand is strictly positive. Full note:
+`research/operators/HP03-62-centered-fourier-feature-obstruction.md`.
+
+**Next precise question.** Iterate the root ODE asymptotic through higher
+feature derivatives. Does every regular zero-independent feature with a
+first nonzero weighted moment `integral w Psi^(j)` have a common high-root
+profile and hence fail orthogonality? If so, characterize the exceptional
+features with all such moments zero; test whether analyticity forces their
+Fourier support onto Xi zeros (and therefore reintroduces divisor dependence).
+Keep general variable kernels, Burnol mixed-completeness and Sonine
+Riesz-basis routes distinct. Pair orthogonality alone is insufficient for a
+self-adjoint realization; retain density, closability and full spectrum
+requirements.
 
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.

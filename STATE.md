@@ -230,9 +230,20 @@ root images in `L2(m dr)` can symmetrize the root family under RH. This is a
 manual proof and remains limited to common-theta-translate feature kernels;
 external human/Lean review is pending. Full note:
 `research/operators/HP03-62-arbitrary-shift-weight-no-go.md`.
-Next: instantiate HP-03.62.26 with a concrete non-translation-invariant,
-zero-independent positive feature map; do not continue weight-envelope
-extensions unless a new counterexample or weakening appears.
+HP-03.62.26 tests a non-translation-invariant Laplace/Hankel feature kernel:
+its exact root Gram has strictly positive off-diagonal real part for every
+pair of positive roots, despite infinite rank and faithfulness on finite root
+sets. HP-03.62.27 proves the broader nonzero-theta-mean obstruction for
+regular Hilbert-valued features by integrating the exact root ODE; any such
+feature that could symmetrize must have zero theta mean. HP-03.62.28 then
+tests a theta-centered Fourier feature that annihilates the constant mode:
+its exact Gram entries are still positive for all sufficiently high positive
+roots. Notes: `research/operators/HP03-62-laplace-feature-kernel-obstruction.md`,
+`research/operators/HP03-62-nonzero-mean-feature-obstruction.md`, and
+`research/operators/HP03-62-centered-fourier-feature-obstruction.md`.
+Next question: iterate the ODE asymptotic through higher theta moments and
+determine whether any regular zero-independent feature can evade every
+nonzero-moment obstruction without becoming divisor-supported.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,
