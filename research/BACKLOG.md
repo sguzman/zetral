@@ -140,12 +140,20 @@ investigate the larger regular noncompact class: HP-03.62.68 proves the same
 no-go when the transformed half-line kernels `f` and `g=f/v` have every
 derivative in `L1`. The proof uses Möbius inversion and the half-plane
 log-integral theorem; it explicitly excludes the Gaussian boundary density.
-Next test half-line-supported tempered distribution carriers, normalizing
-their polynomial Fourier-Laplace growth by a lower-half-plane factor. General
-noncompact analytic functionals remain open. Full proofs:
+HP-03.62.69 proves the abstract normalization step for a half-line-supported
+tempered `q` whose Fourier transform is a polynomially bounded function:
+divide by `(1+i*pi*t)^M`, equivalently convolve with a one-sided exponential,
+to enter `H2` while preserving support. Exponential decay on one ray then
+violates the `H2` logarithmic-integral condition. Application to the theta
+family still assumes the dilation inversion and the distributional Fourier
+identity, and only handles `q != 0`; singular `q=0` carriers remain open.
+Next derive whether the theta map has a nontrivial `q=0` kernel in the
+distributional carrier class, then test transforms with singular boundary
+parts. General noncompact analytic functionals remain open. Full proofs:
 `research/operators/HP03-62-mobius-boundary-carrier-no-go.md` and
 `research/operators/HP03-62-compact-distribution-boundary-no-go.md` and
-`research/operators/HP03-62-half-line-carrier-no-go.md`.
+`research/operators/HP03-62-half-line-carrier-no-go.md` and
+`research/operators/HP03-62-tempered-halfline-transform-no-go.md`.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

@@ -2411,3 +2411,19 @@ independent review pending. Next examine tempered half-line distributions
 and whether polynomial normalization preserves the one-sided obstruction.
 Full note:
 `research/operators/HP03-62-half-line-carrier-no-go.md`.
+
+## HP-03.62.69 — Polynomially bounded half-line Fourier transform
+
+Proved a distributional extension under an explicit transform-side
+hypothesis: if `q` is tempered, supported on the positive half-line, and its
+Fourier transform is a polynomially bounded function with exponential decay
+on the positive ray, then `q=0`. Divide the transform by
+`(1+i*pi*t)^M`; this is convolution with a one-sided exponential kernel, so
+support is preserved and the normalized transform lies in `L2`. The
+half-line Paley-Wiener theorem puts it in `H2`, whose logarithmic-integral
+condition contradicts the one-sided exponential decay. Applied to the theta
+boundary formula, this excludes carriers yielding nonzero `q=-2f'+3g` under
+the specified absolute dilation/Möbius and Fourier-inversion hypotheses. The
+`q=0` singular-carrier branch remains open. Manual proof; independent review
+pending. Full note:
+`research/operators/HP03-62-tempered-halfline-transform-no-go.md`.

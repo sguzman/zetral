@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.69 polynomial half-line transform obstruction
+
+Extended the one-sided exponential-decay obstruction to a class of
+half-line-supported tempered distributions whose Fourier transforms are
+polynomially bounded functions. Rational normalization is convolution with
+a one-sided exponential kernel, preserving support while moving the
+transform into `L2`; the `H2` logarithmic-integral condition then rules out
+exponential decay on one ray. The theta-family application remains
+conditional on its distributional dilation/Fourier identities and `q != 0`;
+the singular `q=0` branch remains open. Manual proof, independent review
+pending. Full note:
+`research/operators/HP03-62-tempered-halfline-transform-no-go.md`.
+
 ## 2026-12-01 — HP-03.62.68 regular noncompact carrier obstruction
 
 Removed compactness for boundary densities whose transformed half-line
