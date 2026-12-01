@@ -1,0 +1,346 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Attainable prime-phase Hankel models and the ordinary Weil spectral coefficient}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+We use the ordinary localized Weil form
+$q_a=q_{\alpha,a}-P_a+H_a$ in quadratic-form notation,
+with the arithmetic conventions of the companion
+prime-shift rigidity manuscript and the closed form
+framework of Suzuki \cite{Suzuki}. Let
+$N_j(a)=\max(0,-\lambda_j(A_a))$ denote ordinary
+negative depths. No RH assumption is made.
+The companion norm-defect result gives
+$0\le S:=\limsup_{a\to\infty}e^{-a}N_1(a)\le1$.
+Our objective is an exact characterization of $S$,
+not a numerical evaluation of it.
+
+\section{Attainable twisted measures}
+For physical modulation $M_\omega f(x)=e^{i\omega x}f(x)$
+define the complex measure
+\[
+\mu_{a,\omega}=\sum_{2\le n\le e^{2a}}e^{-a}
+\frac{\Lambda(n)}{\sqrt n}e^{i\omega\log n}
+\delta_{2a-\log n}.
+\]
+The total variation is uniformly bounded for $a\ge1$,
+and its tail on $[R,\infty)$ is at most $Ce^{-R/2}$
+by Chebyshev partial summation. The untwisted positive
+measure tends vaguely to $e^{-r/2}dr$ by the PNT.
+Every sequence with expanding windows has a vaguely
+convergent subsequence of twisted measures: select
+diagonally on a countable dense family of compact
+continuous tests and apply the measure representation
+theorem to the bounded limit functional. The inequality
+$|\int F\,d\mu_{\rm lim}|\le\int|F(r)|e^{-r/2}dr$
+implies that the limit is $\phi(r)e^{-r/2}dr$ with
+$|\phi|\le1$ almost everywhere. The uniform tail bound
+extends convergence to bounded continuous tests.
+
+Call $(\phi,\tau)$ attainable if such a realizing
+sequence has $a\to\infty$, $|\omega|\to\infty$ and
+$e^{-a}\log(2+|\omega|)\to\tau<\infty$.
+The associated half-line Hankel operator is
+\[
+(K_\phi g)(t)=\int_0^\infty
+e^{-(t+s)/2}\phi(t+s)g(s)\,ds.
+\]
+It satisfies
+$\|K_\phi\|_{\rm HS}^2=\int_0^\infty r e^{-r}|\phi(r)|^2dr\le1$.
+It is compact, but not necessarily self-adjoint.
+The self-adjoint two-endpoint block
+$D_\phi=\left(\begin{smallmatrix}0&K_\phi\\K_\phi^*&0\end{smallmatrix}\right)$
+has positive and negative eigenvalues equal to the
+signed nonzero singular values of $K_\phi$.
+The attainable set is not identified with the entire
+unit ball of densities.
+
+\section{Strong endpoint limits and lower bounds}
+Let $U_a$ be the ordinary two-half-line isometry
+of the companion manuscript, with endpoints at
+$x=-a+t$ and $x=a-t$, $0<t<a$.
+The normalized modulated prime operator
+$B_a=e^{-a}U_aM_\omega^*P_aM_\omega U_a^*$
+has cross block
+\[
+(K_{a,\omega}g)(t)=1_{(0,a)}(t)
+\int1_{(0,a)}(r-t)g(r-t)\,d\mu_{a,\omega}(r).
+\]
+The other cross block is its adjoint; same-half
+blocks have norm $O(e^{-a/2})$ uniformly in $\omega$.
+The absolute value is dominated by the positive
+untwisted cross block, whose weighted Schur norm
+is at most $1+o(1)$. On compact smooth half-line
+tests the vague limit yields pointwise convergence
+with integrable squared majorant $C_ge^{-t}$.
+Density and uniform bounds therefore give
+$B_a\to D_\phi$ strongly along the realizing sequence.
+The same argument applies to the adjoint cross block.
+No norm convergence is asserted.
+For the projection $Q_R$ cutting both endpoints
+to $(0,R)$, the uniform tail estimate
+\[
+\|B_a-Q_R B_a Q_R\|\le Ce^{-R/2}+o(1)
+\]
+follows because a cross shift meeting either omitted
+endpoint range has $r_n\ge R$; its normalized
+weight sum is at most $Ce^{-R/2}$.
+
+For fixed compact smooth endpoint envelopes $G$,
+let $f=M_\omega U_a^*G$.
+The normalized pole vanishes for divergent carriers:
+its unmodulated endpoint limit is finite rank in
+operator norm, and the modulated fixed profiles
+are weakly null by Riemann--Lebesgue.
+The digamma symbol satisfies
+$\alpha(t)=\log(2+|t|)+O(1)$, and
+\[
+|\log(2+|t+\omega|)-\log(2+|\omega|)|
+\le\log(1+|t|).
+\]
+The unmodulated fixed envelopes have bounded log
+energy by translation and reflection invariance and
+the triangle inequality for the log norm. Hence
+\[
+e^{-a}q_a(M_\omega U_a^*G)
+\longrightarrow \tau\|G\|^2-\langle D_\phi G,G\rangle.
+\]
+The Fourier convention $F_f(t)=\int f(x)e^{itx}dx$
+shifts the Fourier center by $-\omega$, consistent
+with the positive phase in the twisted measure.
+Approximating the first $j$ positive eigenvectors of
+$D_\phi$ by smooth compact profiles and applying
+minmax on their fixed finite span yields
+\[
+\liminf e^{-a}N_j(a)\ge(\sigma_j(K_\phi)-\tau)_+
+\]
+along every realizing sequence (zero padding singular
+values). The form convergence is uniform on the
+finite span by polarization and Gram approximation.
+Bounded carriers must be excluded from attainability:
+after subsequences $\omega\to\omega_0$ and
+$e^{2ia\omega}\to c$, their prime density is
+$c e^{-i\omega_0r}$, and their modulated pole has
+the identical cross limit. Their residual gain is
+zero, not the Hankel norm.
+
+\section{Exact bottom limsup characterization}
+We claim, within the imported ordinary form framework,
+\[
+S=\sup_{(\phi,\tau)\ {\rm attainable}}
+(\|K_\phi\|-\tau)_+.
+\]
+The pair set is nonempty by taking $\omega=a$ and
+extracting a measure limit; the lower-bound argument
+already proves the supremum is at most $S$.
+Suppose $S>0$ and select windows $a_l$ approaching
+this limsup, with normalized bottom eigenvectors $f_l$.
+Fix support expansion $h>0$ and $0<2\delta<S$,
+and put $A_l=a_l+h$.
+Use the exact compact convolution frame of the companion
+global-growth manuscript: with packet Fourier centers
+$\omega'_n=\pi n/h$, its outputs $g_n=P_nf_l$ have
+support in $(-A_l,A_l)$, and
+\[
+\sum_n\|g_n\|^2=1,\qquad
+\sum_n q_{A_l}(g_n)=-N_1(a_l),\qquad
+\sum_n E_n\le C_2,
+\]
+where $E_n=\int(1+h|t-\omega'_n|)^2|F_{g_n}(t)|^2dt/(2\pi)$.
+The exact paired partition and its closed-form
+extension, rather than an approximate frequency
+cutoff, are essential here.
+Penalize the moments with $\delta e^{a_l}/C_2$.
+The weighted average is at most
+$-N_1(a_l)+\delta e^{a_l}$, so some nonzero packet
+normalized to $v_l$ has penalized quotient at most
+$-N_1(a_l)+2\delta e^{a_l}$.
+In particular
+\[
+q_{A_l}(v_l)\le-N_1(a_l)+2\delta e^{a_l},
+\]
+and the normalized second moment is at most
+$C_2[N_1(A_l)-N_1(a_l)+2\delta e^{a_l}]
+/(\delta e^{a_l})$ by the bottom variational bound.
+The latter is uniformly bounded for fixed $h,\delta$,
+using the coarse $O(e^{A_l})$ estimate.
+No lower bound on the mass of the chosen packet
+or growth-ratio hypothesis is needed.
+
+With physical carrier $\omega_l=-\omega'_n$,
+the demodulated $u_l=M_{\omega_l}^*v_l$ has uniformly
+bounded full-line $H^1$ norm and unit $L^2$ norm.
+Thus its log energy is bounded, and the shifted
+logarithm inequality gives
+$q_{\alpha,A_l}(v_l)=\log(2+|\omega_l|)+O_{h,\delta}(1)$.
+The residual norm bound and the negative depth
+ensure $e^{-A_l}\log(2+|\omega_l|)$ is bounded;
+pass to a subsequential limit $\tau$.
+
+The endpoint envelopes $G_l=U_{A_l}u_l$ converge
+after subsequences weakly on the full two-half-line
+space and strongly on each fixed pair of intervals
+$(0,R)$ by the uniform local $H^1$ bound and Rellich
+compactness. The limit $G$ has norm at most one.
+We do not require global tightness or impose
+a midpoint trace condition. Extract also a twisted
+measure limit $\phi$ at $(A_l,\omega_l)$.
+Strong operator convergence and strong local profile
+convergence imply convergence of each compressed
+prime expectation; the uniform tail bound allows
+$R\to\infty$. Therefore
+$\langle B_{A_l}G_l,G_l\rangle\to\langle D_\phi G,G\rangle$.
+
+If a carrier subsequence is bounded, its prime and
+pole limits coincide as above; local compactness
+and uniform tails transfer the cancellation to
+these varying envelopes. The normalized archimedean
+cost is zero, contradicting the positive selected
+depth. Thus the carriers diverge in absolute value.
+For divergent carriers the pole pairings against
+the fixed exponential endpoint weight vanish:
+truncate at $R$, replace $G_l$ by $G$ in local
+$L^2$, apply Riemann--Lebesgue to the fixed product
+and bound the remaining tail by the exponential
+weight's $L^2$ tail. The pole's norm approximation
+then proves its normalized expectation vanishes.
+Consequently
+\[
+-e^{-A_l}q_{A_l}(v_l)\to
+\langle D_\phi G,G\rangle-\tau
+\le\|K_\phi\|-\tau .
+\]
+The left side has lower limit at least
+$e^{-h}(S-2\delta)>0$. The pair is attainable at the
+expanded windows. Taking this numerical inequality
+first, then $h,\delta\downarrow0$, proves the claimed
+equality. No uniform compactness as the packet
+parameters vanish is needed. This characterizes a
+limsup, not the full limit or a smaller growth rate.
+
+\section{Attainable-set topology and norm-one kernels}
+Use weak convergence of the finite measures
+$\phi(r)e^{-r/2}dr$, metrized on the bounded density
+ball by countably many dense compact tests and the
+uniform tails. Attainable pairs with cost in a bounded
+closed interval form a sequentially compact set:
+precompactness is the measure compactness already
+proved, and closedness follows by selecting a late
+member of the $k$th realizing sequence with window
+and absolute carrier at least $k$, cost error at
+most $1/k$, and the first $k$ test errors at most $1/k$.
+For any fixed real $\beta$ and unit scalar $c$,
+$(c e^{-i\beta r}\phi(r),\tau)$ is also attainable.
+Replace the realizing carrier by
+$\omega+\beta+\epsilon_a$, with $|\epsilon_a|\le\pi/(2a)$
+chosen so $e^{2ia(\beta+\epsilon_a)}=c$.
+The new measure factor converges uniformly on compacts
+and the cost is unchanged. This transformation
+multiplies the Hankel operator on both sides by
+unitary half-line modulations and by $c$, preserving
+its singular values.
+Weak-measure convergence of densities implies strong
+operator and adjoint convergence by the same compact-test
+argument as before. Norm is merely lower semicontinuous;
+compactness alone does not prove attainment of a supremum.
+
+If $\|K_\phi\|=1$, the Hilbert--Schmidt bound forces
+rank one and $|\phi|=1$ almost everywhere.
+Conversely a density $\phi(r)=c e^{i\beta r}$ with
+$|c|=1$ gives rank one and norm one.
+To see necessity of this form, write the rank-one
+operator as $g\otimes v$ with first-slot-linear
+inner products. The Hankel identity
+$L_xK=K L_x^*$, where $L_xf(t)=f(t+x)$, implies
+$L_xg=c(x)g$, $L_xv=\overline{c(x)}v$.
+Strong continuity and the semigroup law give a
+continuous multiplicative scalar function with
+$c(0)=1$, nonvanishing by repeated halving.
+The continuous additive logarithm near zero and
+the semigroup extension yield $c(x)=e^{\lambda x}$.
+Difference quotients in distributions give
+$g'=\lambda g$ and $v'=\bar\lambda v$.
+The rank-one kernel is therefore a constant times
+$e^{\lambda(t+s)}$. Comparison with the given
+unit-modulus density implies $\Re\lambda=-1/2$,
+and the remaining constant has unit modulus.
+
+\section{Saturation and global coherence}
+Suppose attainable pairs $(\phi_k,\tau_k)$ have
+$\|K_{\phi_k}\|\to1$ and $\tau_k\to0$.
+A weak limit could lose the oscillation. To recenter,
+observe that the Hankel operator is a compression
+of convolution by $1_{r\ge0}e^{-r/2}\phi_k(r)$
+applied to a reflected zero extension. Plancherel
+bounds its norm by the supremum of absolute Fourier
+integrals of this kernel. Thus a unit exponential
+modulation and unit scalar of the density can make
+its total integral positive real at least $1/2$.
+Call the modified attainable density $\psi_k$.
+Extract a weak limit $\psi$, which is nonzero by
+the total integral and tightness. Its cost is zero.
+Both $K_k=K_{\psi_k}$ and their adjoints converge
+strongly to $K=K_\psi$ and its adjoint.
+For $s_k=\|K_k\|\to1$, the top singular tensor
+decomposition $K_k=s_ku_k\otimes v_k+E_k$ has
+$\|E_k\|_{\rm HS}^2\le1-s_k^2\to0$.
+Choose fixed $f$ with $Kf\ne0$. Rotate both singular
+vectors by a common phase so $\langle f,v_k\rangle$
+is nonnegative real. The convergence of $K_kf$
+forces $u_k\to Kf/\|Kf\|$ strongly. Adjoint strong
+convergence and $K_k^*u_k=s_kv_k$ then force $v_k$
+to converge strongly to a unit vector.
+Hence the limit has norm one, so the classification
+and recentering symmetry make $(1,0)$ attainable.
+
+The variational characterization now gives $S=1$
+if and only if $(1,0)$ is attainable.
+Equivalently, writing $X=e^{2a}$,
+\[
+\frac{\left|\sum_{n\le X}\Lambda(n)n^{i\omega}/\sqrt n\right|}
+{\sum_{n\le X}\Lambda(n)/\sqrt n}\to1
+\]
+along some $X\to\infty$, $|\omega|\to\infty$ with
+$\log(2+|\omega|)=o(\sqrt X)$.
+The forward implication uses convergence of total
+mass and PNT partial summation, giving normalized
+untwisted mass tending to two.
+For the reverse implication use normalized positive
+weights and the phase of their complex mean:
+the mean squared distance of the unit phases from
+that common phase is exactly twice one minus the
+mean magnitude. Cauchy--Schwarz gives total variation
+closeness to a unit scalar times the untwisted
+measure, and a convergent subsequence of scalars
+gives a constant unit density at zero cost.
+Proper prime powers have total weight
+$O((\log X)^2)$, by the square sum and convergent
+higher-power sum, negligible against $\sqrt X$.
+They may be removed in this criterion.
+
+This proves a conditional-on-framework equivalence,
+not occurrence or exclusion of the coherence sequence.
+Excluding it would give $S<1$, not necessarily $S=0$.
+For positive $S$ the convolution bound and recentering
+give a nonzero global Fourier mean exceeding its
+carrier cost; the scalar criterion at that threshold
+is only necessary, since the convolution norm is
+an upper bound for the Hankel norm.
+No attainment of intermediate suprema is established.
+
+\section{Scope}
+Campaign XXVII is integrated. Campaign XXIX's harmonic
+channels, indexed converse and parity characterization
+remain to be incorporated. The companion P18-A contains
+the zero-side constraints; the finite-mode decoupling
+route is a separate companion manuscript. The attainable
+set is not computed. No actual anomalous mode,
+independent verification, novelty or RH proof is claimed.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2606.09096v4.
+\bibitem{PNT} NIST DLMF, Section 25.16, prime number theorem.
+\end{thebibliography}
+\end{document}
