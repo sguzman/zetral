@@ -155,6 +155,14 @@ quotients remain open; large point-mass translates explicitly show the
 coefficient condition is not necessary. Full argument:
 `research/operators/HP03-62-analytic-multiplier-class.md`.
 
+HP-03.62.46 averages the holomorphic translate curve over an imaginary
+segment. The resulting real-valued feature remains in the local real-
+translate closure and has quotient `sin(epsilon*lambda)/(epsilon*lambda)`;
+on the imaginary Laplace axis it grows exponentially, so it is not the
+transform of a compactly supported real distribution. This refines the
+quotient-growth examples but gives no general synthesis criterion. Note:
+`research/operators/HP03-62-imaginary-shift-average.md`.
+
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
 `experiments/hp03-58-h-integral.c` certified a unique simple positive
