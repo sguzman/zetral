@@ -2749,3 +2749,19 @@ the Hilbertization itself remains open. Full derivation:
 Next investigate whether any natural Hilbert seminorm on the zero-independent
 quotient can be positive, translation-invariant, and injective on all root
 chains; a multiple zero would falsify this route outright.
+
+## HP-03.62.96 — Classification of continuous invariant positive forms
+
+The Bochner–Schwartz representation shows any jointly continuous,
+translation-invariant positive form on `T_theta` is a positive spectral
+measure. Requiring the theta translate class to vanish forces support onto
+the real Xi zeros, hence a weighted atomic sample form. Faithfulness on the
+quotient requires RH, simplicity, and the still-open Fourier zero-set
+synthesis equality in `T_theta`; conversely those conditions give a
+continuous faithful sample form that completes to a diagonal self-adjoint
+operator with every zero parameter as an eigenvalue. This sharply specifies
+the unresolved gates but is not an unconditional construction. Full proof
+and scope: `research/operators/HP03-62-translation-invariant-form-classification.md`.
+Next investigate whether the synthesis equality can be established in this
+topology, or whether a nonzero zero-set-flat test function yields a direct
+counterexample.

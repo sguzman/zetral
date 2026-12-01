@@ -2259,3 +2259,12 @@ parameter to be real and simple. Multiple zeros create nontrivial Jordan
 chains and obstruct self-adjointness. The Hilbertization is not constructed.
 Full derivation:
 `research/operators/HP03-62-translation-quotient-unitarity-obstruction.md`.
+
+## 2026-12-01 — HP-03.62.96 invariant-form classification
+
+Applied Bochner–Schwartz to classify continuous translation-invariant
+positive forms on the theta-translate quotient. Faithfulness is equivalent
+to RH, simplicity, and a Fourier zero-set synthesis equality in the chosen
+test-space topology. The result sharpens the existence question; it does not
+construct an unconditional Hilbert space. Full derivation:
+`research/operators/HP03-62-translation-invariant-form-classification.md`.

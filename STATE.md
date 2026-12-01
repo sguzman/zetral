@@ -1842,3 +1842,15 @@ and simple. This gives a precise conditional RH criterion and an extra
 simplicity obstruction for this quotient route; it does not construct the
 Hilbert norm, and multiple zeros have not been ruled out. Full note:
 `research/operators/HP03-62-translation-quotient-unitarity-obstruction.md`.
+
+HP-03.62.96 classifies every jointly continuous, positive semidefinite,
+translation-invariant form on this quotient by a positive tempered spectral
+measure. Because the theta kernel is null, that measure must be supported on
+the real Xi zeros and is therefore atomic. A faithful quotient seminorm in
+this class requires all Xi zeros real and simple, plus Fourier zero-set
+synthesis in the specific `T_theta` topology. Conversely, those conditions
+give a continuous sample form that completes to a diagonal self-adjoint
+operator with every root parameter as an eigenvalue. This is a conditional
+Hilbert–Pólya realization, not an unconditional construction: RH, simplicity
+and the synthesis equality remain unproved. Full note:
+`research/operators/HP03-62-translation-invariant-form-classification.md`.
