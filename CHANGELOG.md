@@ -1849,7 +1849,8 @@ proof and scope: `research/operators/HP03-62-complex-distribution-translates.md`
 
 Proved that convolution of the theta kernel with a finite positive measure
 having unbounded real support on either tail belongs to no double-exponential
-test step. A positive-mass interval far enough out lowers the tail decay
-coefficient below any fixed step weight. This blocks positive unbounded-shift
-averages as a predual extension; signed and complex cancellation remain
-open. Full proof: `research/operators/HP03-62-unbounded-positive-translate-obstruction.md`.
+test step. The result extends to real signed measures eventually one-signed
+on an unbounded tail because the opposite-signed bounded-side remainder
+decays faster. This blocks these unbounded-shift averages as predual
+extensions; oscillatory signed and complex cancellation remain open. Full
+proof: `research/operators/HP03-62-unbounded-positive-translate-obstruction.md`.
