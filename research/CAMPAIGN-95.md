@@ -2034,6 +2034,16 @@ includes derivatives of point masses. It does not show the quotient forced
 by zero-jet vanishing has compact support type. Full proof:
 `research/operators/HP03-62-compact-distribution-quotient-synthesis.md`.
 
+**Real-axis quotient growth (HP-03.62.43).** For `phi in T_a`, the explicit
+incomplete-gamma bound for `L_phi(s)` and a saddle lower bound for positive
+`L_w(s)` give `|L_phi(s)/L_w(s)| <= C(1+|s|)^A exp(R_a |s|)` on the real
+axis, with `R_a=(1/2)log(pi/a)`, whenever the quotient is entire. This is
+insufficient for compact-support Paley–Wiener: `cos(sqrt(z))` obeys such a
+real-axis bound but violates the polynomial imaginary-axis bound. Next seek
+vertical-axis control after zero cancellation or an actual weighted-test
+counterexample. Full audit:
+`research/operators/HP03-62-real-axis-quotient-growth.md`.
+
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint

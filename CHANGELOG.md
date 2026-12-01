@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.43 real-axis quotient growth
+
+Compared the weighted Laplace-transform upper bound with a saddle lower
+bound for the positive theta transform. Any entire quotient is exponentially
+bounded on the real Laplace axis with explicit rate
+`R_a=(1/2)log(pi/a)`. This does not imply compact-support
+Paley–Wiener–Schwartz growth; `cos(sqrt(z))` is a counterexample to that
+inference because of its imaginary-axis growth. Full derivation and limits:
+`research/operators/HP03-62-real-axis-quotient-growth.md`.
+
 ## 2026-12-01 — HP-03.62.42 compact-distribution quotient synthesis
 
 Extended the compact-measure translate-closure result to every compactly

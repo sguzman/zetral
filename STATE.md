@@ -125,6 +125,16 @@ The general zero-jet quotient may not be of compact support type, so full
 predual synthesis remains open. Full proof:
 `research/operators/HP03-62-compact-distribution-quotient-synthesis.md`.
 
+HP-03.62.43 compares the Laplace growth of `phi in T_a` with the positive
+theta transform on the real axis and proves
+`|L_phi(s)/L_w(s)| <= C(1+|s|)^A exp((1/2)log(pi/a)|s|)` whenever the
+quotient is entire. This is not enough for compact-support Paley–Wiener:
+`cos(sqrt(z))` obeys a real-axis exponential bound but grows
+superpolynomially on the imaginary axis. Next obtain vertical-axis quotient
+bounds using cancellation and local Xi zero information, or build an actual
+weighted test counterexample. Full derivation and falsification:
+`research/operators/HP03-62-real-axis-quotient-growth.md`.
+
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
 `experiments/hp03-58-h-integral.c` certified a unique simple positive
