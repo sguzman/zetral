@@ -43,7 +43,8 @@ remain open. Proof and limits:
 
 Integrated the holomorphic theta-translate curve against finite complex
 measures on compact subsets of its parameter disk. These features remain in
-the closure of real translates and have exponential-type Laplace quotients.
+the closure of real translates; the moment estimate places their quotients
+inside the existing coefficient class.
 The imaginary-segment example gives `sin(epsilon*lambda)/(epsilon*lambda)`,
 which grows exponentially on the imaginary axis and is not a compactly
 supported real-distribution transform. This is a sufficient class, not a

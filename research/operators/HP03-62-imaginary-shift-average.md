@@ -47,6 +47,16 @@ conjugation invariant and `mu` satisfies
 `mu(conjugate(A))=conjugate(mu(A))` for Borel `A`, then `phi_mu` is
 real-valued.
 
+This measure family is a subfamily of HP-03.62.45's coefficient class. If
+`G_mu(lambda)=sum b_m lambda^m`, then
+`b_m=(integral_K z^m d mu(z))/m!`, so
+
+    sum_m |b_m| m! delta^(-m)
+      <= ||mu|| sum_m (R/delta)^m < infinity
+
+because compactness gives `R<delta`. The integral representation makes this
+subclass geometrically explicit; it is not a larger sufficient class.
+
 For the concrete choice of normalized arclength on `K={it: |t|<=epsilon}`,
 where `0<epsilon<delta`,
 
@@ -71,10 +81,9 @@ the real line: for such a distribution the Paley–Wiener–Schwartz bound is
   uses common-step holomorphy of the translate curve, continuity of the
   Laplace functional, and theta decay needed to shift the integration
   contour.
-- The segment quotient belongs to the HP-03.62.45 coefficient class when
-  `epsilon<delta`. The general finite-complex-measure construction gives a
-  geometric sufficient class; no containment relation with the full
-  coefficient class is claimed.
+- The finite-complex-measure class is contained in the HP-03.62.45
+  coefficient class by the moment bound above. It gives a geometric
+  representation of a subfamily, not a larger class or full criterion.
 - The extra zeros of `G_mu` are allowed; `L_(phi_mu)` still
   vanishes on the Xi divisor with its multiplicities because it contains
   `L_w` as a factor.
