@@ -1936,3 +1936,12 @@ scale as `n^(2q/(q+1))`, giving a strict n>=2 gap; the inverse misses every
 `T_a` but is not a synthesis counterexample. Manual note:
 `research/operators/HP03-62-integer-phase-family.md`. Independent audit,
 uniformity as q varies, negative c and signed combinations remain open.
+
+HP-03.62.105 proves a finite-mixture dominance rule conditional on the
+fixed-q saddle family: among finitely many distinct `(q,c)` pairs, smallest
+q and then smallest c has the unique slowest tail, so complex coefficients
+cannot cancel it. Exact ties aggregate; if their coefficients cancel, the
+shared endpoint germ disappears and only interior cutoff support remains.
+This does not establish the tied residual's `T_a` membership. Full note:
+`research/operators/HP03-62-finite-phase-mixture.md`. Continuous phase
+superpositions and accumulating rates remain open.

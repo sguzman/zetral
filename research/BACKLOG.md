@@ -265,7 +265,19 @@ and check whether its distinct saddle can cancel the leading term.
   - **Verification:** Recompute in s and t variables, verify the contour arcs and saddle uniqueness, show C_eta tends to C_(q,c), and audit mode summation constants. Keep q=1, negative c, noninteger q and signed combinations as explicit limits.
   - **Progress (2026-12-01):** Derived the ray `theta_q=pi/(2(q+1))`, rate `C_(q,c)R^(q/(q+1))`, and mode rates proportional to `n^(2q/(q+1))`; q=2 and q=3 match prior explicit checkpoints. Manual proof: `research/operators/HP03-62-integer-phase-family.md`.
   - **Status:** Manual parameterized theorem for fixed integer q>=2,c>0; independent human review and detailed uniform-constant audit remain open.
-  - **Next investigation:** Attempt two-carrier cancellation with the same q and distinct positive c, then test whether a signed combination can eliminate the dominant saddle without losing Fourier-line Schwartz decay.
+  - **Next investigation:** HP-03.62.105 tests finite mixtures; afterward test continuous superpositions and endpoint germs with tied saddle rates.
+
+- **HP-03.62.105 — Finite signed phase-mixture cancellation:**
+  - **Question / hypothesis:** Can any finite linear combination of carriers with distinct integer q>=2 and c>0 cancel the dominant theta-inverse saddle?
+  - **Evidence / prior art:** HP-03.62.104 gives rate exponent alpha_q=q/(q+1), increasing in q, and coefficient C_(q,c) proportional to c^(1/(q+1)), increasing in c for each fixed q.
+  - **Expected information gain:** Falsify the finite multi-carrier cancellation route or discover a tied-rate mechanism requiring a different carrier family.
+  - **Design / falsification:** Order finitely many pairs lexicographically by (q,c); compare asymptotic moduli including their lower-order error terms. Treat equal pairs separately by aggregating coefficients before analyzing the residual cutoff difference.
+  - **Dependencies:** HP-03.62.101–.104; fixed-q nonzero saddle asymptotics and exact cutoff-transition damping.
+  - **Acceptance:** Prove a unique minimal (q,c) term dominates for every finite set of distinct pairs; explicitly classify exact ties and avoid claiming T_theta membership for the tied cancellation residual without a separate weighted-tail proof.
+  - **Verification:** Check strict rate ordering and show all stated remainders are lower than the leading exponent; verify the triangle-inequality lower bound for complex coefficients.
+  - **Progress (2026-12-01):** For distinct (q,c) pairs, the unique smallest q, then smallest c, has the slowest decay and dominates every finite signed sum in modulus. Equal pairs aggregate; if their coefficients cancel, the endpoint germs cancel and leave only interior cutoff support. Full note: `research/operators/HP03-62-finite-phase-mixture.md`.
+  - **Status:** Conditional on HP-03.62.104; rules out only finite mixtures with distinct rate pairs. Continuous mixtures, accumulating rates, and other endpoint germs remain open.
+  - **Next investigation:** Test continuous phase distributions and signed densities where a continuum of saddles can interfere; compare against the exact theta-test topology.
 
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem

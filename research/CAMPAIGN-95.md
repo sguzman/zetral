@@ -2862,3 +2862,13 @@ manual derivation:
 `research/operators/HP03-62-integer-phase-family.md`. Detailed mode-constant
 audit and independent review remain open. Next test signed two-carrier
 cancellation and define the limits of the fixed-q argument.
+
+HP-03.62.105 shows finite signed combinations with distinct `(q,c)` pairs
+cannot cancel the dominant tail: `q/(q+1)` increases with q, and for fixed
+q the coefficient `C_(q,c)` increases with c. The unique lexicographically
+smallest pair dominates all others in modulus. Exact ties combine their
+coefficients; cancellation then removes the shared endpoint germ and leaves
+only interior cutoff support. This excludes finite distinct-rate tuning only;
+it proves no `T_a` membership for the tied residual. Full note:
+`research/operators/HP03-62-finite-phase-mixture.md`. Next test continuous
+phase distributions and interference of a continuum of saddles.

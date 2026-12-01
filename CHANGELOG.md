@@ -2338,3 +2338,12 @@ decay exponent is `R^(q/(q+1))`, and higher theta modes scale as
 `n^(2q/(q+1))`, leaving a strict gap. This excludes the family from every
 `T_a` but does not give a synthesis counterexample. Full manual derivation:
 `research/operators/HP03-62-integer-phase-family.md`.
+
+## 2026-12-01 — HP-03.62.105 finite phase-mixture audit
+
+For finite signed combinations of distinct fixed-integer `(q,c)` carriers,
+the smallest q and then smallest c has a unique slowest asymptotic tail and
+dominates in modulus. Exact ties aggregate; canceling identical endpoint
+germs leaves only interior cutoff support, whose test-space membership is
+not claimed. This rules out finite distinct-rate tuning only. Full note:
+`research/operators/HP03-62-finite-phase-mixture.md`.
