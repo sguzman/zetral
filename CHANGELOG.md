@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.74 Pontryagin weight-definition audit
+
+Audited the November 2026 Skelly preprint on localized Weil operators. Its
+spectral-weight definition uses a neutral self-pairing at non-real
+eigenvalues, while its later Riesz-projection formula and multiplicity proof
+use the conjugate cross-pairing. This appears to be a repairable statement
+error, not a refutation of the intended conditional theorem. The paper's
+global spectral correspondence assumes finitely many off-line zeros and
+does not prove RH. Full audit:
+`research/operators/HP03-62-pontryagin-weight-notation-audit.md`.
+
 ## 2026-12-01 — HP-03.62.73 Gevrey saddle audit
 
 Independently recomputed the endpoint saddle locations and decay scales in

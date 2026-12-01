@@ -264,6 +264,19 @@ leading-order error was found. The contour deformation remains manual, so
 publication-grade error bounds and external review are still open. Full
 audit:
 `research/operators/HP03-62-gevrey-saddle-audit.md`.
+
+HP-03.62.74 audited a recent Skelly preprint on the Suzuki localized Weil
+operator. Its displayed spectral-weight definition uses the neutral
+self-pairing for every simple eigenvalue, which vanishes at non-real
+eigenvalues; the later Riesz projection and multiplicity proof use the
+conjugate cross-pairing instead. This appears to be a repairable notation
+error, not a refutation of the intended conditional result. The local
+Pontryagin operator/counting theory remains a distinct, relevant route; the
+global convergence result assumes finitely many off-line zeros and does not
+prove RH. Next audit the compression and Riesz-projection hypotheses and
+compare them with Suzuki's original theorem before relying on the global
+correspondence. Full source audit:
+`research/operators/HP03-62-pontryagin-weight-notation-audit.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

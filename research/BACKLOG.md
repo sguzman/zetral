@@ -179,6 +179,16 @@ strengthen that contour lemma, then pivot from boundary carriers to the
 zero-independent operator construction portfolio. Audit:
 `research/operators/HP03-62-gevrey-saddle-audit.md`.
 
+HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
+repairable notation defect in the off-line spectral weights: the theorem
+defines them using a neutral self-pairing, while its Riesz-projection proof
+uses the conjugate cross-pairing. Do not treat the all-zero multiplicity
+claim as verified from the displayed definition. Next independently audit
+the compression identity and Riesz-projection convergence under the finite
+off-line-zero hypothesis, then pivot to the zero-independent operator
+portfolio. Audit:
+`research/operators/HP03-62-pontryagin-weight-notation-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

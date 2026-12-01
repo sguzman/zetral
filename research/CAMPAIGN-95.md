@@ -2474,3 +2474,16 @@ prefactor `A^(9/4)` yield the claimed tail
 error is still manual and should be made publication-grade before treating
 this as independently proved. Full audit:
 `research/operators/HP03-62-gevrey-saddle-audit.md`.
+
+## HP-03.62.74 — Pontryagin spectral-weight notation audit
+
+Audited Skelly's November 2026 alphaXiv preprint on Suzuki's localized Weil
+operators. The stated definition `w_t=1/[u_{t,a},u_{t,a}]` is undefined for
+non-real eigenvalues because their root spaces are neutral; the later Riesz
+projection and multiplicity proof instead use the conjugate cross-pairing
+`[u_{t,a},overline(u_{t,a})]`. This appears to be a repairable statement
+error, not a refutation of the intended result. The local operator and
+counting results remain distinct from its conditional global convergence
+theorem, which assumes finitely many off-line zeros and does not prove RH.
+Full audit:
+`research/operators/HP03-62-pontryagin-weight-notation-audit.md`.
