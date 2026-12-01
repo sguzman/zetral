@@ -1758,3 +1758,12 @@ proves local uniform convergence only off `R union Z`; the negative-square
 count remains a separate Proposition 6.7 gate. The result is conditional
 and zero-dependent. Full note:
 `research/operators/HP03-62-theorem-1-7-iii-cauchy-limit-audit.md`.
+
+HP-03.62.88 audits Proposition 6.7. Its summability proof follows from the
+two-test frame and the local explicit formula. However, §6.3 prints a
+diagonal weighted form that is not generally Hermitian and cannot give one
+negative square per nonreal conjugate pair. Replacing it with the
+conjugate-cross pairing makes it Hermitian, yields pair signature `(1,1)`,
+and recovers the stated kernel and negative-index count. Proposition 6.7 is
+valid only with this explicit correction. Full audit:
+`research/operators/HP03-62-proposition-6-7-signature-audit.md`.

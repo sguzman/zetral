@@ -297,6 +297,15 @@ zero-dependent theory has completed its current global-convergence chain
 but is not a zero-independent operator construction. Full note:
 `research/operators/HP03-62-theorem-1-7-iii-cauchy-limit-audit.md`.
 
+HP-03.62.88 finds that the §6.3 diagonal weighted form must be corrected
+to conjugate-cross pairing before the generalized Nevanlinna index claim is
+valid. Next re-audit downstream Theorems 6.5–6.10 using this repaired form,
+especially the kernel Gram identity and any Pick-matrix transfer. Then
+select a qualitatively different campaign: the current chain remains
+conditional on finitely many off-line zeros and explicitly uses the zero
+set in its ambient space. Full note:
+`research/operators/HP03-62-proposition-6-7-signature-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

@@ -2652,3 +2652,14 @@ derivative sign is correct. This yields locally uniform convergence only
 off `R union Z`; Proposition 6.7's negative-square count remains separate.
 Conditional, zero-dependent result. Full audit:
 `research/operators/HP03-62-theorem-1-7-iii-cauchy-limit-audit.md`.
+
+## HP-03.62.88 — Proposition 6.7 signature audit
+
+The local summability proof checks by the two-test frame. A source-level
+defect appears in §6.3: the displayed diagonal weighted form is not
+generally Hermitian and does not have the claimed conjugate-pair index.
+Replacing it by the conjugate-cross form gives a Hermitian pair block of
+signature `(1,1)`, matches the subsequent Cauchy-kernel Gram formula, and
+recovers exactly `kappa(a)` negative squares. The theorem needs this
+correction to be valid. Full audit:
+`research/operators/HP03-62-proposition-6-7-signature-audit.md`.

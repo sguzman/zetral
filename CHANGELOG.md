@@ -92,6 +92,13 @@ locally uniform paired Cauchy-transform limit away from the real axis and
 zero set. Full conditional audit:
 `research/operators/HP03-62-theorem-1-7-iii-cauchy-limit-audit.md`.
 
+## 2026-12-01 — HP-03.62.88 signature-form audit
+
+The local negative-square count follows after replacing §6.3's printed
+diagonal weighted form by the conjugate-cross pairing used by its kernel
+calculation. The printed form is not generally Hermitian. Full audit:
+`research/operators/HP03-62-proposition-6-7-signature-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as
