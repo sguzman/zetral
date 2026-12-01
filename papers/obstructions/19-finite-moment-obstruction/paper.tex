@@ -5,9 +5,9 @@
 \setlength{\emergencystretch}{2em}
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
-\title{Finite Moment Data and Interior Resolvent Values: A Compensation Obstruction}
+\title{Pole Restoration and Moment-Based Spectral Tests for Localized Weil Operators}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -23,6 +23,241 @@ rank-one spectral tests. It is an elementary contribution to
 the exposition of classical truncated moment theory, not a
 claim of a new general moment theorem or a zeta-zero result.
 \end{abstract}
+
+\section{Pole-free arithmetic form and ground state}
+Let $I=(-a,a)$, $L=2a$, with functions extended by zero,
+and denote the full-line translation by $\tau_s$.
+Put $c_n=\Lambda(n)/\sqrt n$, $s_n=\log n$, and
+$k(s)=e^{-s/2}/(1-e^{-2s})$. The imported local
+explicit formula \cite{Suzuki} writes the pole-free
+operator $T_a$ as the closed form
+\[
+\begin{split}
+t_a(f)&=(\alpha_0-2\sum_{s_n<L}c_n)\|f\|^2+E_a(f),\\
+E_a(f)&=\int_0^\infty k(s)\|\tau_sf-f\|^2\,ds\\
+&\quad+\sum_{s_n<L}c_n\|\tau_{s_n}f-f\|^2,
+\qquad\alpha_0=\psi(1/4)-\log\pi .
+\end{split}
+\]
+The translation norms are on the full line, so exit
+killing is retained. The finite atomic part is bounded
+and the domain is the supported logarithmic form
+domain with compact embedding into $L^2(I)$.
+Taking absolute values or normal contractions
+decreases the jump energy.
+
+Here is a strict positivity argument. Since $k$ is
+decreasing, subtract $j_0=k(L)>0$ from the continuous
+jump density on $I\times I$ only, leaving a nonnegative
+jump form and the same exit killing. The removed
+energy is $j_0(L\|f\|^2-|\int_I f|^2)$.
+Thus $T_a=S-j_0(1\otimes1)$, with $S$ a scalar shift
+of a closed Markovian jump operator. Resolvent
+minimization using absolute values, followed by the
+Euler semigroup limit, makes $e^{-tS}$ positivity
+preserving. The bounded positive Dyson series gives,
+for nonzero nonnegative $f,g$ and $t>0$,
+\[
+\langle e^{-tT_a}f,g\rangle\ge
+j_0\int_0^t\langle e^{-rS}f,1\rangle
+\langle e^{-(t-r)S}1,g\rangle\,dr>0.
+\]
+Each factor is positive by positivity preservation and
+injectivity. The semigroup is compact by compact
+resolvent. Taking absolute values of a real ground
+eigenvector does not raise its energy; positivity
+improvement then gives a strictly positive ground
+state $\phi$. A sign-changing real ground state
+would strictly lower its energy on taking absolute
+values, by the positive interior cross kernel.
+Two orthogonal real ground states are therefore
+impossible. The normalized positive ground state
+is even by reflection invariance and simplicity.
+These are pole-free statements, not simplicity of
+the restored Weil operator.
+
+For $0<b<a$, zero extension preserves the form
+on the smaller interval: additional shifts have
+zero correlation and their scalar and exit terms
+cancel. Equality of bottom eigenvalues would give
+a minimizer vanishing on a positive-measure part
+of the larger window, contrary to strict positivity.
+Thus the pole-free bottom $\mu(a)$ strictly decreases.
+
+Using the prime-shift norm and strong boundary limit
+in the companion P18 analysis, one also has
+\[
+e^{-a}\mu(a)\longrightarrow-1.
+\]
+Indeed the archimedean multiplier is bounded below
+by $\alpha_0$ and the prime-shift norm divided by
+$e^a$ tends to one, giving the lower bound.
+A unit nonnegative smooth compact half-line envelope
+$g$ placed equally at both endpoints gives a prime
+expectation divided by $e^a$ tending to
+$|\langle g,h\rangle|^2$, $h(s)=e^{-s/2}$.
+Its archimedean expectation stays bounded by the
+Fourier estimate for the two translated reflected
+copies of $g$. Approximate the unit vector $h$
+by such envelopes to obtain the reverse bound.
+For the actual pole-free ground state its
+archimedean expectation is bounded above by
+$\mu(a)+\|P_a\|=o(e^a)$, where $P_a$ is the
+prime-shift operator. Thus its log Fourier
+energy is $o(e^a)$, not necessarily subexponential.
+
+\section{Exact parity rank-one restoration}
+With $c(x)=\cosh(x/2)$ and $s(x)=\sinh(x/2)$,
+the restored even and odd forms are respectively
+$A_e=T_e+2c\otimes c$ and $A_o=T_o-2s\otimes s$.
+Consider generically $B=T+\sigma u\otimes u$,
+$\sigma\ne0$, in one parity sector with compact
+resolvent. For a real threshold $z$, let
+$D=T-z$, $K=\ker D$, $k_0=\dim K$,
+$u_0=P_Ku$, $u_1=u-u_0$, and
+$D_1=D|_{K^\perp}$, $m=n_-(D_1)$.
+The inverse of $D_1$ is bounded on its complement.
+When $u_0=0$, put
+$r=-1/\sigma-\langle D_1^{-1}u_1,u_1\rangle$.
+The bordered form with blocks $D_1,u_1,u_1^*,-1/\sigma$
+is congruent both to the restored complementary
+form plus $-1/\sigma$ and to $D_1\oplus r$.
+The shears are bounded, invertible, and preserve the
+form domain since $D_1^{-1}u_1$ is in the operator
+domain. Hence
+\[
+n_-(B-z)=m+1_{\{r<0\}}-1_{\{-1/\sigma<0\}},
+\qquad \dim\ker(B-z)=k_0+1_{\{r=0\}}.
+\]
+When $u_0\ne0$, decompose into $K^\perp$, the line
+of $u_0$, and its kernel complement. Completing
+the square in the coordinate of that line removes
+the cross term and gives instead
+\[
+n_-(B-z)=m+1_{\{\sigma<0\}},
+\qquad \dim\ker(B-z)=k_0-1.
+\]
+In particular this calculation does not evaluate
+a secular function at a pole. At regular thresholds
+the new eigenvalues satisfy
+$1+\sigma\langle(T-z)^{-1}u,u\rangle=0$;
+the derivative of the scalar resolvent is
+$\|(T-z)^{-1}u\|^2>0$ for nonzero $u$, making
+such roots simple. Rank-one minmax interlacing
+also follows by restricting to $u^\perp$.
+
+At zero, strict even positivity with invertible
+$T_e$ is automatic if $T_e>0$, requires
+$1+2\langle T_e^{-1}c,c\rangle<0$ if there is
+exactly one negative eigenvalue, and is impossible
+if there are two or more. If $T_e$ is singular,
+strict positivity requires no negatives, a
+one-dimensional kernel and nonzero overlap of $c$
+with that kernel. Strict odd positivity requires
+$T_o>0$ and $2\langle T_o^{-1}s,s\rangle<1$.
+Equality in a secular condition gives nullity,
+not strict positivity. In large windows the
+pole-free bottom is negative and even, so full
+strict positivity requires one negative even
+mode, no even kernel, a positive odd sector and
+both capacity tests. No such all-window certificate
+is obtained here.
+
+\section{Ground-state gap and alignment limitation}
+For clarity write the jump form as interior energy
+plus $\int_I V(x)|f(x)|^2dx$, where $V$ contains
+the scalar and nonnegative exit killing, so it is
+bounded below. The ground state satisfies
+\[
+M=\|\phi\|_\infty\le C_\alpha
+e^{\mu+2\sum_{s_n<L}c_n},\qquad
+C_\alpha^2=\frac1{2\pi}\int_{\mathbb R}e^{-2\alpha(t)}dt,
+\]
+where $\alpha(t)=\Re\psi(1/4+it/2)-\log\pi$.
+To justify the bound, compare the interval killed
+resolvent with the full-line jump operator with
+symbol $\alpha(t)-2\sum c_n\cos(ts_n)$.
+For nonnegative interval data test the difference
+of the weak resolvent equations by its positive
+part. This is an admissible supported log-domain
+test by the lattice property; the inequality
+$(r-s)(r_+-s_+)\ge(r_+-s_+)^2$ and a sufficiently
+large common positive scalar shift force that
+positive part to vanish. Iteration and the Euler
+limit give killed semigroup domination. At time
+one, Fourier inversion and Cauchy--Schwarz bound
+the full-line semigroup from $L^2$ to $L^\infty$
+by $C_\alpha e^{2\sum c_n}$, since
+$\alpha(t)=\log(2+|t|)+O(1)$.
+Use $e^{-T_a}\phi=e^{-\mu}\phi$ to conclude.
+
+For bounded real form vectors $f$ test the ground
+equation by $f^2/(\phi+\varepsilon)$, admissible
+by bounded Lipschitz operations and the exit
+energy bound. With $p=\phi(x)+\varepsilon$ and
+$q=\phi(y)+\varepsilon$, use the identity
+\[
+(f(x)-f(y))^2-(p-q)(f(x)^2/p-f(y)^2/q)
+=pq(f(x)/p-f(y)/q)^2.
+\]
+Subtracting the ground equation from the form
+leaves this nonnegative interior jump integral
+with factor one half and the scalar remainder
+$\int(V-\mu)\varepsilon f^2/(\phi+\varepsilon)$.
+Its negative part tends to zero by dominated
+convergence. Fatou on the continuous interior
+jump term, with $k(|x-y|)\ge j_0$ and $\phi\le M$,
+gives
+\[
+t_a(f)-\mu\|f\|^2\ge
+\frac{j_0}{M^2}(\|f\|^2-|\langle f,\phi\rangle|^2).
+\]
+Here the variance identity uses $\|\phi\|=1$.
+Truncation converges in the form norm by dominated
+convergence of jump and exit energies; real and
+imaginary parts extend the result to complex vectors.
+In particular the next eigenvalue gap is at least
+$j_0 C_\alpha^{-2}e^{-2\mu-4\sum c_n}>0$.
+The bound is too weak to establish positivity
+of the complementary spectrum at large windows.
+
+Put $C=\|c\|^2=\sinh a+a$, $p_c=c/\sqrt C$,
+$N=\max(0,-\lambda_1(A_a))$ and
+$d^2=1-|\langle\phi,p_c\rangle|^2$.
+Testing the restored form on $\phi$ gives
+$2Cd^2\le N+\mu+2C$. Since $\mu/e^a\to-1$
+and $2C/e^a\to1$, the condition $N=o(e^a)$
+forces $d\to0$, and positivity of both vectors
+gives $\|\phi-p_c\|\to0$. In endpoint coordinates
+$p_c$ tends to $(h,h)/\sqrt2$.
+This is necessary alignment, not sufficient.
+
+Indeed if $c=\beta\phi+v$ and the even complement
+$D=T_e|_{\phi^\perp}$ obeys $D\ge\delta I>0$,
+minimizing the restored form over the complement
+at fixed ground coordinate gives the Schur
+coefficient
+$\mu+2\beta^2/(1+2\langle D^{-1}v,v\rangle)$.
+A sufficient strict positivity criterion is
+$\mu+2\beta^2/(1+2\|v\|^2/\delta)>0$.
+Alignment alone does not supply $\delta$ or the
+inverse capacity. For a finite-dimensional
+illustration use $T=\operatorname{diag}(-1,\epsilon)$,
+$c=(\sqrt{(1+d)/2},\sqrt{d/2})$, $d>0$,
+$0<\epsilon<1$. The ground trial has restored
+value $d>0$, but the exact Schur coefficient
+$-1+(1+d)/(1+d/\epsilon)$ is negative.
+Letting $d\downarrow0$ gives perfect limiting
+alignment without restored positivity.
+This is not an arithmetic zero-system example.
+
+These sections reconstruct M36.1--4 from AJP01--04.
+The basic pole-free positivity and regular rank-one
+capacity have prior-art overlap with the unreviewed
+Weil propagation research notes \cite{Related}; no
+novelty is claimed for those mechanisms. The
+quantitative gap and singular cases remain
+candidate deductions pending independent review.
 
 \section{Exterior moment bounds}
 Let $\mu$ be a finite positive measure on $[\ell,\infty)$ with
@@ -230,5 +465,10 @@ Section 18.40(ii), \emph{The Classical Moment Problem}.
 \bibitem{Schmudgen} K. Schm\"udgen, \emph{The Moment Problem},
 Springer, 2017.
 \href{https://doi.org/10.1007/978-3-319-64546-9}{DOI: 10.1007/978-3-319-64546-9}.
+\bibitem{Suzuki} M. Suzuki, Weil's quadratic form via the screw
+function, arXiv:2606.09096v4.
+\bibitem{Related} Weil propagation research notes, Proposition M
+and Section 2.6, historical unreviewed source cited in AJP01--04,
+\url{https://zeta.teal-sea.com/read/hunts/weil_propagation/theory/RESULTS.html}.
 \end{thebibliography}
 \end{document}
