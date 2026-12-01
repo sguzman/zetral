@@ -187,6 +187,14 @@ threshold is `lambda<4 pi`, or at equality `beta>8`. This is only a limit-
 profile frontier: it does not establish weighted convergence of the root
 images beyond exponential weights. Full derivation:
 `research/operators/HP03-62-common-limit-tail-frontier.md`.
+HP-03.62.22 extends the actual nonorthogonality obstruction: the root ODE
+gives `alpha h_alpha+ik=i h_alpha'`, and zero cancellation plus
+Riemann–Lebesgue yields pointwise `h_alpha'->0`. A theta-tail convolution
+majorant then proves convergence in `L2(m dr)` for every strictly positive
+`m<=C exp(lambda exp(|r|)-beta|r|)` with `lambda<4 pi`, or at the critical
+`lambda=4 pi, beta>8`. Under RH this rules out pair symmetry throughout that
+super-exponential class. Larger weights remain open. Full proof:
+`research/operators/HP03-62-subcritical-superexponential-no-go.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

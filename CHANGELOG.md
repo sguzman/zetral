@@ -102,6 +102,15 @@ a sharp integrability threshold for a two-parameter super-exponential weight
 model, but does not extend the root-image convergence or operator obstruction.
 Full derivation: `research/operators/HP03-62-common-limit-tail-frontier.md`.
 
+## 2026-11-30 — HP-03.62.22 subcritical super-exponential no-go
+
+Extended the weighted root limit by an exact root ODE and a real-variable
+theta-tail majorant. Under RH, this rules out pair symmetry for positive
+shift weights dominated by the subcritical double-exponential model, including
+the critical growth with polynomial decay exponent above 8. Larger weights
+and general positive kernels remain open. Full derivation:
+`research/operators/HP03-62-subcritical-superexponential-no-go.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes

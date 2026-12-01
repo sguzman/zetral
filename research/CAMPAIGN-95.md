@@ -1813,17 +1813,26 @@ by a Laplace saddle at the midpoint of the convolution, give
 `k(r)~2 pi^4 exp(4|r|-2 pi exp(|r|))`. Thus for the model
 `m(r)=exp(lambda exp(|r|)-beta|r|)`, `k` lies in `L2(m dr)` precisely when
 `lambda<4 pi`, or `lambda=4 pi` and `beta>8`. This is not an extension of
-the root-image convergence or orthogonality obstruction; those remain open
-for super-exponential weights. Full derivation:
+the root-image convergence by itself; HP-03.62.22 below supplies a separate
+real-variable extension for the subcritical weight class. Full derivation:
 `research/operators/HP03-62-common-limit-tail-frontier.md`.
 
-**Next precise question.** Extend the shift-kernel no-go beyond exponential
-growth: identify the weakest tail condition on positive `m` for which
-`alpha h_alpha -> -i k` still holds in `L2(m dr)`. For subcritical model
-weights, seek a direct weighted remainder estimate; at and above the
-profile threshold, determine whether root-image orthogonality forces
-impossible tail cancellation without losing finite pairings, density, or
-closability.
+**Conditional no-go (HP-03.62.22).** The exact root equation gives
+`alpha h_alpha+ik=i h_alpha'`. Using the two zero-cancelled integral
+representations of `u_alpha`, Riemann–Lebesgue gives pointwise decay of
+`h_alpha'`; theta-tail bounds give an integrable weighted majorant. This
+extends `alpha h_alpha -> -ik` and the adjacent-root nonorthogonality to
+weights dominated by `exp(lambda exp(|r|)-beta|r|)` for `lambda<4 pi`, and
+for `lambda=4 pi, beta>8`, under RH. It does not address larger weights.
+Full derivation: `research/operators/HP03-62-subcritical-superexponential-no-go.md`.
+
+**Next precise question.** For model weights above the common-limit threshold
+(`lambda>4 pi`, or `lambda=4 pi, beta<=8`), determine whether exact pair
+orthogonality can hold with finite faithful root images and a closable form.
+The scaled vectors no longer converge to a vector in the feature space, so
+the current positive-limit argument does not apply. Also test weights not
+dominated by the two-parameter model and retain the Burnol mixed-completeness
+and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint
 constraints and multiplier-domain gap are recorded in HP-03.62.17–.18. Then
 determine whether any kernel result transfers to a full self-adjoint
