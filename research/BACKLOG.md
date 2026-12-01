@@ -126,6 +126,16 @@ Attempt both Paley-Wiener lower-bound arguments and falsification with
 unequally flat endpoint profiles. Full manual derivation:
 `research/operators/HP03-62-gevrey-boundary-average-obstruction.md`.
 
+HP-03.62.66 proves that for every nonzero compactly supported smooth complex
+density `rho`, its saturated boundary average is outside every `T_a`. Exact
+theta dilation weights admit Möbius inversion; membership would force the
+Fourier transform of a nonzero compactly supported function to have one-sided
+exponential decay, contradicting the Wiener-Paley logarithmic-integral
+theorem. Next test compact distributions with Schwartz boundary profiles and
+genuinely noncompact boundary carriers; do not infer general saturation
+exclusion from this class result. Full proof:
+`research/operators/HP03-62-mobius-boundary-carrier-no-go.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

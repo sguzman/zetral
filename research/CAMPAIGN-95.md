@@ -2367,3 +2367,18 @@ boundary interchange are manual and need independent audit. Next test all
 compact smooth real carriers or construct a different saturated quotient
 that passes the exact weighted seminorms. Full derivation:
 `research/operators/HP03-62-gevrey-boundary-average-obstruction.md`.
+
+## HP-03.62.66 — Compact smooth boundary-carrier no-go
+
+For every nonzero compactly supported smooth complex density, the saturated
+boundary average misses all `T_a` steps. The exact dilation sum is
+`H(A)=sum_n n^4 K(n^2 A)`; Möbius inversion recovers `K`. If the average had
+the double-exponential tail of one `T_a`, then the Fourier transform of the
+nonzero compactly supported `q=-2f'+3f/v` would decay exponentially on the
+positive ray. After translating the support to a half-line, the Wiener-Paley
+logarithmic-integral theorem for bounded analytic functions rules this out.
+This closes the smooth compact-complex-density boundary-average family, not
+the saturated quotient problem generally. Manual proof; independent review
+pending. Next consider compact distributions with Schwartz boundary profiles
+and noncompact analytic-functional carriers. Full note:
+`research/operators/HP03-62-mobius-boundary-carrier-no-go.md`.

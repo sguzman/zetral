@@ -2007,3 +2007,11 @@ For one asymmetric Gevrey carrier, derived a boundary theta-average tail
 limit remains only Schwartz convergence, and the manual saddle/boundary
 interchange needs independent review. Full note:
 `research/operators/HP03-62-gevrey-boundary-average-obstruction.md`.
+
+## 2026-12-01 — HP-03.62.66 compact-carrier boundary no-go
+
+Extended the endpoint exclusion to every nonzero compactly supported smooth
+complex density by Möbius inversion of the theta dilation sum and the
+Wiener-Paley logarithmic-integral theorem for bounded analytic functions.
+General saturated quotients remain open. Full manual proof:
+`research/operators/HP03-62-mobius-boundary-carrier-no-go.md`.

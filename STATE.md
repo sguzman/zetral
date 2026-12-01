@@ -205,10 +205,18 @@ tail `|phi_+(x)|~C exp(3x-sqrt(2*pi)exp(x))`. Its zeroth `T_a` seminorm
 diverges for every `a>0`, so this candidate is outside `T_theta` and is not
 a synthesis counterexample. The endpoint asymptotic is manually derived;
 independent review remains open. Next test whether this exclusion holds for
-all compact smooth real carriers or find a different saturated transform
-that actually belongs to `T_theta`. Full records:
+all compact smooth carriers or find a different saturated transform that
+actually belongs to `T_theta`. HP-03.62.66 removes the bump and
+real-valuedness restrictions: Möbius inversion of the exact theta dilation
+sum makes any compact smooth complex boundary density in `T_a` yield a
+nonzero bounded analytic half-plane transform with forbidden one-sided
+exponential decay, by the Wiener-Paley logarithmic-integral theorem. Thus the
+entire compact smooth complex-carrier boundary family misses `T_theta`. This
+manual proof needs independent review. Nonsmooth carriers and general
+saturated quotients remain open. Full records:
 `research/operators/HP03-62-boundary-carrier-test.md` and
-`research/operators/HP03-62-gevrey-boundary-average-obstruction.md`.
+`research/operators/HP03-62-gevrey-boundary-average-obstruction.md` and
+`research/operators/HP03-62-mobius-boundary-carrier-no-go.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
