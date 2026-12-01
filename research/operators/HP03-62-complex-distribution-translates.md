@@ -77,9 +77,18 @@ neighborhood of \(K\).
 - This is not a new local multiplier class: after partitioning compact
   support into disks strictly inside the holomorphy strip, the local
   distribution multipliers satisfy HP-03.62.45's coefficient estimate
-  with polynomially weighted geometric-series terms. It closes a
-  distribution-valued formulation gap in HP-03.62.46, but does not enlarge
-  the local multiplier class.
+  with polynomially weighted geometric-series terms. Explicitly, center a
+  support disk at a real point \(u\), write \(v=z-u\), and choose radii
+  \(r<\delta\) with \(|v|\le r\) on the localized support and with the
+  translate curve holomorphic on a neighborhood of \(|v|\le\delta\). For
+  an order-\(m\) localized distribution \(T_u\), its Taylor coefficients
+  \(b_n=\langle T_u,v^n\rangle/n!\) obey
+  \(|b_n|n!\delta^{-n}\le C(n+1)^m r^{n-m}\delta^{-n}\) for \(n\ge m\).
+  The resulting series is summable; the finitely many lower indices are
+  harmless. The factor \(e^{u\lambda}\) is just real translation of the
+  feature. Thus the strip-wide construction closes a distribution-valued
+  formulation gap in HP-03.62.46 but does not enlarge the local multiplier
+  class.
 - The current [Hedenmalm arXiv record](https://arxiv.org/abs/2606.17494)
   describes the boundary-value pencil and formal pair self-adjointness, not a
   completed Hilbert-space realization. Semenov's [weighted finite-interval
