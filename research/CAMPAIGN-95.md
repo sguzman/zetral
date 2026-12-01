@@ -2800,3 +2800,17 @@ decay `exp(-3 pi^(2/3)R^(2/3))` and therefore misses every test step. This
 rejects one cancellation scenario, not arbitrary profiles. Full derivation:
 `research/operators/HP03-62-quadratic-flatness-boundary-carrier.md`.
 Next examine `p>2`, when phase variation exceeds the real Gaussian width.
+
+## HP-03.62.100 — All finite positive flatness orders
+
+For every fixed `p>0`, scaling by
+`epsilon=(p/(2*pi*R))^(1/(p+1))` puts the exact mode phase into a uniformly
+analytic perturbation of `-t^(-p)-p*t`. Its simple saddle persists at
+`t=1-2i*epsilon/(p+1)+O(epsilon^2)`, with leading real action
+`-C_p R^(p/(p+1))`. A strict absolute damping gap separates every `n>=2`
+theta mode. Thus all selected positive `exp(-1/s^p)` carriers miss every
+`T_a`, but general signed/oscillatory carriers and translate synthesis
+remain open. Full argument and contour qualifications:
+`research/operators/HP03-62-all-finite-flatness-boundary-carriers.md`.
+Next test a genuinely oscillatory endpoint profile that could cancel or
+alter the single-saddle leading contribution.

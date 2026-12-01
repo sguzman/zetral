@@ -108,16 +108,17 @@ LF conclusions distinct. No general synthesis theorem is in hand.
 gate as the remaining faithfulness condition for a continuous invariant
 positive form on the theta-translate quotient: besides RH and simplicity,
 one needs `closure(span{w(.-t)})={phi:F_phi(r)=0 for every real Xi zero r}`
-in `T_theta`. HP-03.62.97–.98 exclude an explicit infinitely flat interior
-boundary carrier and the family `exp(-1/s^p)`, `0<p<=1`, from every test
-step, even though their Fourier-line transforms are Schwartz and have all Xi
-zero jets. They are not synthesis counterexamples. The immediate mathematical
-gate is now to exclude all saturated zero-flat transforms from `T_theta` or
-construct one that tests failure of translate synthesis. The full carrier
-backlog HP-03.62.98 records hypotheses, designs and acceptance checks;
-`p>1` complex saddles and noncompact analytic-functional carriers remain
-open. The conditional quotient operator is recorded separately and does
-not count as an unconditional Hilbert–Pólya construction.
+in `T_theta`. HP-03.62.97–.100 exclude the explicit interior boundary
+carriers `exp(-1/s^p)` for every fixed finite `p>0` from every test step,
+even though their Fourier-line transforms are Schwartz and have all Xi zero
+jets. The displaced saddle proof closes the positive profile family, not
+general signed or oscillatory carriers. The immediate gate is to falsify
+oscillatory endpoint profiles or find one whose inverse belongs to
+`T_theta`, then test translate-closure membership. HP-03.62.101 records the
+question, expected information, design and acceptance checks. Noncompact
+analytic-functional carriers also remain open. The conditional quotient
+operator is recorded separately and does not count as an unconditional
+Hilbert–Pólya construction.
 
 HP-03.62.64 gives a concrete test: `Q_+=exp(-i*pi*lambda/4)G(lambda)` for
 `G` the transform of a nonzero real `C_c^infinity` density. Then `F=L_w Q_+`
@@ -214,7 +215,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Verification:** Derive the Fourier-line Schwartz estimates independently; audit exact shift/Fourier signs; prove termwise theta-series integration and bound the full `n>=2` tail.
   - **Progress (2026-12-01):** Proved the fixed-`p` family for `0<p<=1`. The exact leading rate is `C_p R^(p/(p+1))`, `C_p=(p+1)(2*pi/p)^(p/(p+1))`; the correction is bounded at the saddle, the leading coefficient is nonzero, and modes `n>=2` are exponentially separated. All inverses miss every `T_a`. Full note: `research/operators/HP03-62-finite-flatness-boundary-carriers.md`.
   - **Progress (2026-12-01, p=2):** The quadratic correction shifts the saddle by one Gaussian width. Its exact local Gaussian factor is nonzero, `exp(4/3) int exp(-3u^2-4iu)du=sqrt(pi/3)`, and the inverse tail is `R^(19/12) exp(-3*pi^(2/3)R^(2/3))` up to phase. No cancellation or test-step membership occurs for this profile. Full note: `research/operators/HP03-62-quadratic-flatness-boundary-carrier.md`.
-  - **Status:** Partial completion for `0<p<=2`; `p>2`, complex/oscillatory endpoint profiles, and arbitrary carriers remain open. Next derive the displaced complex saddle and test whether its real action retains a sublinear-in-`R` decay exponent.
+  - **Progress (2026-12-01, all fixed p):** The exact scaled phase is an analytic perturbation of a simple real saddle for every fixed finite `p>0`. Its complex saddle persists and has leading real action `-C_p R^(p/(p+1))+o(R^(p/(p+1)))`; absolute damping gives a strict higher-mode gap. Thus every carrier in this positive family lies outside all `T_a`. Full derivation: `research/operators/HP03-62-all-finite-flatness-boundary-carriers.md`.
+  - **Status:** Complete for the positive profile family `exp(-1/s^p)`, every finite `p>0`; not a theorem for arbitrary endpoint carriers. The steepest-descent contour and full mode sum remain manual and need independent review.
+  - **Next investigation:** HP-03.62.101, oscillatory/signed endpoint profiles.
+
+- **HP-03.62.101 — Oscillatory endpoint falsification:**
+  - **Question / hypothesis:** Can a complex oscillatory carrier approaching the strip boundary make the theta average decay at or faster than the `exp(-a exp(2x))` threshold, or cancel the leading saddle while retaining a saturated quotient indicator and Schwartz Fourier-line data?
+  - **Evidence / prior art:** HP-03.62.97–.100 exclude positive `exp(-1/s^p)` profiles; the root-moment and boundary-carrier notes show that signed cancellation and saturated indicators are the unresolved escapes. Compact boundary-carrier results .66–.70 do not cover arbitrary oscillatory interior approach.
+  - **Expected information gain:** A true `T_theta` example would provide a concrete saturated zero-jet test for the translate-synthesis equality. A no-go across a meaningful oscillatory class would show the positive-saddle obstruction is not an artifact of positivity.
+  - **Design / falsification:** Start with `rho(s)=exp(-1/s^p) exp(i c/s^q) chi(s)` and two-term signed combinations with distinct `(p,q,c)`. Derive the complex saddle and Stokes sectors, then verify all theta modes and Fourier-line Schwartz bounds. Search for exact leading-coefficient cancellation; if it occurs, compute the next term and check the actual inverse `T_a` seminorms.
+  - **Dependencies:** HP-03.62.64–.70, .73, .97–.100; theta series Eq. (1.2.3); uniform complex steepest descent, including Stokes transitions.
+  - **Acceptance:** Either construct an explicit carrier with `F=L_wQ`, Schwartz `F(i .)`, and a proved inverse belonging to some `T_a`, or prove a nonzero sublinear-in-`R` decay exponent for a specified oscillatory class. No synthesis counterexample claim until the test-space membership and failure of translate-closure membership are both proved.
+  - **Verification:** Independently check branch choices and saddle locations; control contour deformation and mode sums; verify Fourier signs and derivative decay; compute the exact weighted tail criterion.
 
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem

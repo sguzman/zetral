@@ -2292,3 +2292,11 @@ by one Gaussian width but the resulting Gaussian integral is explicitly
 nonzero. Its inverse still misses every theta-test step. This rules out one
 candidate cancellation only. Full derivation:
 `research/operators/HP03-62-quadratic-flatness-boundary-carrier.md`.
+
+## 2026-12-01 — HP-03.62.100 all finite flatness orders
+
+Extended the positive interior-boundary carrier exclusion to every fixed
+finite profile order `exp(-1/s^p)`, `p>0`, using an exact scaled phase and a
+persistent simple complex saddle. General oscillatory carriers remain open.
+Full derivation:
+`research/operators/HP03-62-all-finite-flatness-boundary-carriers.md`.

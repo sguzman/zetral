@@ -1884,3 +1884,14 @@ up to an oscillatory phase, `R=exp(2x)`, and is outside every `T_a`. This
 rules out cancellation for this specific profile, not for general complex
 carriers. The saddle remainder and higher-mode bounds remain manual. Full
 note: `research/operators/HP03-62-quadratic-flatness-boundary-carrier.md`.
+
+HP-03.62.100 extends the selected positive endpoint family to every fixed
+finite `p>0`. After scaling by `epsilon=(p/(2*pi*R))^(1/(p+1))`, the exact
+first-mode phase converges analytically near `t=1` to a nondegenerate real
+Laplace saddle. Its displaced saddle remains simple for all fixed `p`, with
+real action `-C_p R^(p/(p+1))+o(R^(p/(p+1)))`; higher theta modes have a
+strict gap. The inverse misses every `T_a` despite Schwartz Fourier data
+and full Xi zero jets. This closes only the positive `exp(-1/s^p)` family,
+not general saturated synthesis. The uniform contour/sum estimates remain
+manual and merit independent review. Full note:
+`research/operators/HP03-62-all-finite-flatness-boundary-carriers.md`.
