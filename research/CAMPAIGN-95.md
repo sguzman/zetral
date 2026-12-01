@@ -1904,11 +1904,13 @@ requirements.
 `M_j!=0`, then `alpha^(j+1)v_alpha -> (-i)^(j+1)M_j`, so the scaled
 cross-Gram entries for any two high positive roots tend to `||M_j||^2>0`.
 This closes the finite-order case under the listed smoothness, integrability
-and boundary assumptions. The all-moments-zero conclusion is only
-conditional: analyticity of the theta convolution and temperedness imply
-Fourier support on real Xi zeros. It does not classify arbitrary smooth,
-non-tempered features. Full derivation:
-`research/operators/HP03-62-higher-feature-moment-obstruction.md`.
+and boundary assumptions. HP-03.62.30 strengthens the remaining boundary:
+the explicit theta series makes convolution against a tempered distribution
+analytic in a strip, so all moments zero forces Fourier support on real Xi
+zeros without a separate analyticity assumption. Non-tempered features
+remain unclassified. Full derivations:
+`research/operators/HP03-62-higher-feature-moment-obstruction.md` and
+`research/operators/HP03-62-tempered-flat-moment-classification.md`.
 
 **Next precise question.** Construct or falsify a genuinely zero-mean feature
 outside every finite-order moment class (all moments zero, non-tempered, or

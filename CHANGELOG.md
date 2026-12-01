@@ -12,6 +12,17 @@ or general feature classification follows. Manual derivation; independent
 review and formalization remain pending. Full record:
 `research/operators/HP03-62-higher-feature-moment-obstruction.md`.
 
+## 2026-12-01 — HP-03.62.30 tempered flat-moment classification
+
+Used Hedenmalm's explicit theta series and inversion to show the theta
+translate is holomorphic as a Schwartz-valued map in every narrower strip
+inside `|Im t|<pi/4`. Pairing with a tempered distribution is therefore
+analytic; if all theta derivative moments vanish, its Fourier transform is
+supported on the real Xi divisor, with local delta-derivative order bounded
+by zero multiplicity. Non-tempered feature maps remain open. Manual
+derivation; formalization and independent review remain pending. Full note:
+`research/operators/HP03-62-tempered-flat-moment-classification.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its

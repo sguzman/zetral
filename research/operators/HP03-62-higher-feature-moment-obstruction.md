@@ -72,10 +72,12 @@ Define the theta convolution
     G(t)=integral_R w(x)Psi(x+t)dx.
 
 Under conditions justifying differentiation under the integral,
-`G^(k)(0)=M_k`. If `G` is analytic on a connected strip containing the real
-axis and every `M_k` vanishes, then the identity theorem gives `G(t)=0` on
-that strip. If in addition `Psi` is tempered (scalar-valued or
-Hilbert-valued distributionally), Fourier transformation gives
+`G^(k)(0)=M_k`. The theta series and inversion in HP-03.62.30 show that the
+translate `w(.-t)` is holomorphic as a Schwartz-valued map in
+`|Im t|<pi/4`. Consequently, for tempered scalar or weakly Hilbert-valued
+`Psi`, the convolution is automatically analytic; no separate analyticity
+assumption is needed. If every `M_k` vanishes, the identity theorem gives
+`G(t)=0`. Fourier transformation gives
 
     Xi(xi) widehat(Psi)(xi)=0
 
@@ -84,8 +86,9 @@ the real Xi-zero set. For a continuous Fourier density this forces
 `Psi=0`; nonzero tempered solutions must be distributions supported at Xi
 zeros, such as exponential-polynomial modes. Such support is divisor data,
 not a zero-independent continuous spectral feature. This conclusion is
-conditional on analyticity and temperedness; it is not asserted for every
-smooth feature.
+conditional on temperedness and existence of the distributional moments;
+it is not asserted for every smooth or non-tempered feature. Full strip
+argument: `research/operators/HP03-62-tempered-flat-moment-classification.md`.
 
 The centered Fourier example HP-03.62.28 is the case `j=1`: `M_0=0`, while
 `M_1(s)=i s Xi(s)` is nonzero on the chosen interval. Its exact Gram
@@ -101,9 +104,9 @@ calculation is stronger than the general limit theorem.
 - If a regular candidate has a finite first nonzero moment, pair symmetry
   fails. A candidate in this class must either have all moments zero or
   violate the stated conditions.
-- Under the additional analytic-convolution assumptions, all moments zero
-  forces Fourier support on Xi zeros. This is conditional divisor support,
-  not a proof that every non-core kernel is divisor-dependent.
+- For tempered features, HP-03.62.30 derives convolution analyticity from
+  the theta series; all moments zero forces divisor support. This does not
+  classify non-tempered features or every non-core kernel.
 - The next test is whether a genuinely zero-mean, non-tempered, or
   insufficiently regular feature can meet finite root norms and pair
   orthogonality while satisfying density and closability.

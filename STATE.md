@@ -34,9 +34,14 @@ nonzero theta moment is `M_j`, then
 high positive roots tends to `||M_j||^2>0`, contradicting pair orthogonality.
 This is conditional on the note's explicit differentiability,
 integrability and boundary assumptions. The proposed all-moments-zero
-Fourier-support conclusion additionally assumes analytic convolution and
-temperedness; arbitrary smooth features remain unclassified. Full note:
-`research/operators/HP03-62-higher-feature-moment-obstruction.md`.
+Fourier-support conclusion initially required analytic convolution and
+temperedness. HP-03.62.30 proves this analyticity automatically for tempered
+scalar distributions from the theta series in `|Im t|<pi/4`; all-moments-
+zero tempered features therefore have Fourier support on the real Xi
+divisor, with local delta-derivative order bounded by zero multiplicity.
+Non-tempered features remain unclassified. Full notes:
+`research/operators/HP03-62-higher-feature-moment-obstruction.md` and
+`research/operators/HP03-62-tempered-flat-moment-classification.md`.
 Next investigate zero-mean features outside finite-order regularity, then
 resume the broader variable-kernel candidate search and parallel Burnol /
 Sonine routes. No Lean proof, external review or operator construction is
