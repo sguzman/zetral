@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Smoothed prime endpoint discrepancies and phase orbits of paired Weil packets}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 We reconstruct the fixed-width paired-packet
@@ -290,10 +290,101 @@ phase approximations. Neither the conditional
 zero liminf nor positive variance supplies
 full-space coercivity.
 
+\section{Uniform logarithmic profile domain}
+For fixed $L$ define
+$N(g)=\int_{\mathbb R}\log(2+|\xi|)|G(\xi)|^2d\xi$.
+The residue bound above implies, under RH,
+$|\langle g*g,\Delta_h\rangle|\le C_\eta N(g)/(2\pi)$
+uniformly in $h\ge0$. This improves the earlier
+Chebyshev-based Sobolev estimate by a different
+argument, not by interpolation.
+
+The remaining direct terms admit unconditional
+bounds after the leading exponential cancellation.
+For every $h$, $\|f_h\|_2^2\le2\|g\|_2^2$,
+hence $|u_h(x)|\le2\|g\|_2^2$. The absolute
+sum of both signs of the prime powers $k\ge3$
+is at most
+\[
+4\|g\|_2^2\sum_p\frac{\log p}{p^{3/2}(1-p^{-1/2})},
+\]
+which converges. For $h>2L$ the square self terms
+sample finitely many primes and the square cross
+terms sample $p$ between $e^{(h-2L)/2}$ and
+$e^{h/2}$. Chebyshev and partial summation
+bound the sum of $\log p/p$ over this fixed
+multiplicative-width interval by $C_L$, including
+possible endpoint atoms. Small lower endpoints
+are handled by a bounded prime range.
+Thus the squares are bounded by $C_L\|g\|_2^2$.
+For $h\le2L$ all lags lie in $[-3L,3L]$ and the
+arithmetic terms are finite and uniformly bounded.
+
+For the subtracted continuous term put
+$a_n=2n+1/2$ and
+\[
+J(f)=\int_0^\infty
+[u(x)-\|f\|_2^2e^{-x/2}]
+\frac{e^{-x/2}}{1-e^{-2x}}\,dx .
+\]
+Here $f$ is real and $u=f*\widetilde f$.
+The contribution to $W$ is $-2J(f)$, whereas
+the diagonal term is $-(\log4\pi+\gamma_E)\|f\|_2^2$.
+Expanding the kernel into exponentials, first in
+finite sums, gives
+\[
+J(f)=\frac1{2\pi}\int |\widehat f(\xi)|^2M(\xi)d\xi,
+\quad
+M(\xi)=\sum_{n\ge0}
+\left[\frac{a_n}{a_n^2+\xi^2}-\frac1{a_n+1/2}\right].
+\]
+For $R=\max(1,|\xi|)$, the terms with $a_n\le R$
+are bounded in sum by $C\log(2+R)$; for $a_n>R$
+the absolute summands are at most
+$\xi^2/a_n^3+1/(2a_n^2)$, with bounded sum.
+These estimates also bound the partial sums.
+For smooth tests the physical bracket is $O(x)$
+near zero and the large-$x$ integral is absolutely
+convergent. Dominated convergence on both sides
+therefore proves the formula and
+$|M(\xi)|\le C\log(2+|\xi|)$.
+Translation and reflection preserve $N$, so
+$N(f_h)\le2N(g)$.
+Both the continuous and diagonal terms are
+bounded by $C N(g)$ uniformly in $h$.
+
+Writing $G_\pm=\int g(x)e^{\pm x/2}dx$, the
+exponential contribution is exactly
+$2G_+G_-+e^{-h/2}G_+^2+e^{h/2}G_-^2$.
+The last term cancels the first-prime smooth
+main term for separated packets; the other
+terms are bounded by $C_L\|g\|_2^2$.
+The first-prime self terms are finite. At
+$0\le h\le2L$ the bounded support gives the
+exponential bound directly.
+Combining the estimates gives
+\[
+|W(f_h*\widetilde f_h)|\le C_L N(g)
+\quad(h\ge0,\ {\rm RH}).
+\]
+The first-prime pairing and complete quadratic
+form extend by real polarization and continuity
+to the completion of the supported smooth
+profiles in this logarithmic norm. Constants
+depend on fixed $L$ and its chosen cutoff.
+The unconditional remainder bound after
+cancellation also yields
+$W(u_h)=-\langle\phi,\Delta_h\rangle+O_L(N(g))$.
+The converse boundedness criterion via a
+Laplace pole at an off-line zero is already
+proved in P08-B; we do not duplicate it here.
+These bounds concern this packet family only,
+not arbitrary supported tests or coercivity.
+
 \section{Scope}
-Campaigns LXXIX--LXXXII are integrated.
-The common logarithmic-domain extension from
-LXXXIX remains to be included. Campaign XC's
+Campaigns LXXIX--LXXXII and LXXXIX are integrated.
+The common logarithmic-domain extension is shared
+with P08-B and does not constitute a separate result. Campaign XC's
 boundedness equivalence is assigned to the
 companion P08 treatment rather than repeated
 as a separate original theorem.
