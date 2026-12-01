@@ -108,3 +108,7 @@ Retain [P20 certified compressed arithmetic moments and boundary singularity cor
 ## P21 disposition
 
 Retain [P21 smoothed prime endpoint discrepancies and phase orbits](21-paired-packet-oscillation/paper.tex). [Editorial audit](21-paired-packet-oscillation/AUDIT.md) covers seven principal entries M79.1, M80.1–3, M81.1, M82.1 and M89.1. The active-coordinate orbit criterion repairs the unconstrained-coordinate wording in B1-16. M80.1 and M89.1 overlap P08-B; M90.1 is already reconstructed there. Campaign 78 belongs to P05/P07, not P21. RH conditionality, unproved ordinate independence and absence of full-space coercivity retained. Editorial checkpoint 21/22 clusters dispositioned; P22 remains and P16 is separately gated.
+
+## P22 disposition
+
+Retain [P22 external proof-status and scoped derivation audit](22-external-proof-audit/AUDIT.md) as internal evidence context, not a standalone original paper. M77.1–2 are mapped to the historical artifact distinctions and RHA-01–08 scoped derivations. No new external proof-status claim or proof replay. Editorial checkpoint: 22/22 provisional clusters dispositioned; this does not establish publication readiness or complete coverage reconciliation. P16 remains separately gated.
