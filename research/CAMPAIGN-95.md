@@ -1998,6 +1998,17 @@ precise Paley–Wiener division/cyclicity problem; it is not yet solved. Full
 reduction:
 `research/operators/HP03-62-strong-synthesis-predual-criterion.md`.
 
+**Strong synthesis for exponential-growth features (HP-03.62.40).** The
+smooth exponential-growth LF space is itself covered by Platonov's
+Theorem 1.1. Its divisor-mode approximants converge also in the strong
+`T_theta'` topology: regularity puts bounded test sets in one weighted step,
+and local uniform convergence plus a common exponential envelope makes the
+tail uniformly negligible. Compact smoothing preserves the theta kernel and
+converges strongly, so this applies to continuous exponential-growth
+features. The faster sub-double-exponential part of the strong dual remains
+open. Full argument and topology checks:
+`research/operators/HP03-62-exponential-growth-strong-synthesis.md`.
+
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint

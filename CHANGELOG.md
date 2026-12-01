@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.40 strong synthesis for exponential-growth features
+
+Transferred Platonov's synthesis theorem from its smooth exponential-growth
+LF space to the strong dual of the theta-weighted test space. Local uniform
+convergence with a common exponential envelope controls all bounded-test
+pairings by a compact/tail split; compactly supported smoothing extends the
+result to continuous exponential-growth kernel features. Synthesis for
+faster sub-double-exponential features remains open. This is a scoped theorem
+transfer, not a Hilbert–Pólya construction or a novelty claim. Full proof:
+`research/operators/HP03-62-exponential-growth-strong-synthesis.md`.
+
 ## 2026-12-01 — HP-03.62.29 higher-moment feature obstruction
 
 Iterated the theta root ODE against Hilbert-valued feature derivatives.

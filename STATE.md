@@ -92,6 +92,17 @@ with multiplicity forces membership in the `T_theta`-closure of translates
 of `w`. Full reduction:
 `research/operators/HP03-62-strong-synthesis-predual-criterion.md`.
 
+HP-03.62.40 closes the ordinary exponential-growth subcase of that strong
+synthesis problem. Apply Platonov's Theorem 1.1 on its smooth exponential-
+growth LF space; its divisor-mode approximants converge locally uniformly
+with a common exponential envelope. Regularity of `T_theta` upgrades this to
+strong-dual convergence by splitting each bounded-set pairing into a compact
+part and a uniformly double-exponential tail. Compactly supported smoothing
+preserves the theta kernel and converges strongly, extending the result from
+smooth to continuous exponential-growth features. General sub-double-
+exponential features remain open. Full proof and scope audit:
+`research/operators/HP03-62-exponential-growth-strong-synthesis.md`.
+
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
 `experiments/hp03-58-h-integral.c` certified a unique simple positive
