@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Attainable prime-phase Hankel models and the ordinary Weil spectral coefficient}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 We use the ordinary localized Weil form
@@ -331,10 +331,365 @@ is only necessary, since the convolution norm is
 an upper bound for the Hankel norm.
 No attainment of intermediate suprema is established.
 
+\section{Harmonic families and separated trial channels}
+Along any realizing sequence $(a_l,\omega_l)$ the
+positive joint measures
+\[
+\sum_n e^{-a_l}\frac{\Lambda(n)}{\sqrt n}
+\delta_{(2a_l-\log n,\ e^{i\omega_l\log n})}
+\]
+on the half-line times the unit circle have a weakly
+convergent subsequence with marginal $e^{-r/2}dr$.
+Their phase moments define densities $\phi_k$ for
+every integer $k$, with $\phi_0=1$,
+$\phi_{-k}=\bar\phi_k$, and $|\phi_k|\le1$.
+Integrating $|\sum_{i=0}^m c_i z^i|^2$ against
+nonnegative compact tests of the first coordinate
+proves pointwise Toeplitz positivity
+$\sum_{i,j}c_i\bar c_j\phi_{i-j}\ge0$ almost everywhere:
+first take countably many rational coefficient vectors,
+then use continuity. All nonzero fixed harmonics
+$k\omega_l$ have the same limiting cost $\tau$.
+The zero harmonic is excluded by prime/pole cancellation.
+
+More generally, a finite separated family consists of
+carriers $\omega_{r,l}$ on common expanding windows
+such that each absolute carrier and every pairwise
+absolute difference diverge, and each channel realizes
+its own attainable pair $(\phi_r,\tau_r)$.
+For fixed smooth compact endpoint profiles in each
+channel, the physical modulated Gram matrices converge
+to the direct-sum Grams by Riemann--Lebesgue.
+The normalized cross prime matrix element between
+channels is the scalar product of a strongly converging
+demodulated prime image with a weakly null differently
+modulated fixed envelope. It vanishes.
+The normalized pole tends to zero on each modulated
+fixed profile in norm, by its finite-rank endpoint
+limit. For the archimedean part, the log-squared
+Fourier norm of fixed smooth unmodulated endpoint
+envelopes is uniformly bounded. The logarithm shift
+inequality therefore bounds the full multiplier action
+minus $\log(2+|\omega_{r,l}|)$ times the profile in
+$L^2$ by a fixed constant. After scaling, only the
+same-channel scalar cost contributes.
+Thus the Gram and normalized form matrices converge
+on every fixed finite-dimensional coefficient space
+to the direct sum of the model Grams and forms
+$\tau_r I-D_{\phi_r}$.
+
+For $c>0$, put
+$r_r(c)=\#\{i:\sigma_i(K_{\phi_r})>\tau_r+c\}$.
+Approximate the corresponding positive model eigenvectors
+by smooth compact envelopes, preserving the strict
+finite-dimensional margin. Their physical trial span
+has dimension $\sum_r r_r(c)$ for large $l$ by Gram
+convergence. Minmax yields
+$\liminf e^{-a_l}N_j(a_l)\ge c$ if this sum is at
+least $j$. This counts actual physical trial dimensions,
+not auxiliary frame packets.
+For a family of positive carriers, physical reflection
+maps each channel to its negative carrier with swapped
+endpoints and identical form. The positive and negative
+carriers are separated. Symmetrizing or antisymmetrizing
+each basis vector with its reflection preserves the
+limiting Gram and form within either parity.
+Thus the same count supplies either parity lower bound.
+
+If $S=1$, the attained pair $(1,0)$ above has a realizing
+sequence on which the positive weighted phase mean-square
+error from one tends to zero. For every fixed integer
+$k$, $|z^k-1|\le |k||z-1|$ on the unit circle.
+Consequently all nonzero harmonic densities are one
+and their costs zero on that same sequence.
+Each model has one singular value one. Taking any
+fixed finite number of harmonics and using the coarse
+upper bound proves, on one common sequence,
+\[
+e^{-a_l}N_j(a_l),\quad
+e^{-a_l}N_{{\rm even},j}(a_l),\quad
+e^{-a_l}N_{{\rm odd},j}(a_l)\ \longrightarrow 1
+\]
+for every fixed $j$. No claim of saturation is made;
+if it occurred, finite global off-line pair count
+would contradict the unbounded negative index.
+
+\section{Enlarged-space localization for the indexed converse}
+We now give the dimension argument for the converse,
+which cannot be obtained by simply counting outputs
+of the bottom convolution frame. Use oriented endpoint
+coordinates in the doubled full-line space: left
+$f(-a+t)$ on $(0,a)$, right $f(a+t)$ on $(-a,0)$,
+zero elsewhere, with isometry $U'_a$.
+In these coordinates the prime cross block is a
+compression of convolution by the positive measure
+$\mu_{a,0}$, and the reverse block its adjoint.
+Denote the corresponding full-line off-diagonal
+convolution by $C_a$ and the fixed endpoint pole
+limit by $C_{\rm pole}$.
+
+The weighted Schur bound also controls short endpoint
+distances: restricting one endpoint to $(0,\zeta)$,
+the other row bound is at most $1-e^{-\zeta}+o(1)$
+uniformly, by PNT applied to
+$X^{-1}\sum_{Xe^{-\zeta}<n<X}\Lambda(n)$,
+$X\ge e^a$. The unequal row/column Schur bound
+gives $\limsup\|1_{(0,\zeta)}K_a\|
+\le\sqrt{1-e^{-\zeta}}$, and the same input bound.
+Together with the large-distance tail and the pole
+norm limit, this permits approximation of the entire
+normalized residual in operator norm by
+\[
+B_a=\chi_{\rm diag}(C_a-C_{\rm pole})\chi_{\rm diag},
+\]
+where $\chi$ is a fixed smooth cutoff on the positive
+half-line, zero near zero and infinity, equal one on
+$[\zeta,R]$ and between zero and one, and the right
+cutoff is its reflection. For every prescribed
+$\epsilon>0$ choose $\zeta$ small and $R$ large first;
+the error is at most $\epsilon$ for large $a$.
+The bounded $B_a$ has fixed compact output support
+and uniformly bounded norm.
+
+Write $D_a$ for the diagonal full-line multiplier
+$e^{-a}w(t)$ in both oriented components (distinct
+from the model block $D_\phi$).
+The archimedean midpoint split costs a uniformly
+bounded ordinary form: on smooth physical tests the
+two zero-extended restrictions have finite log norm
+by BV Fourier decay. Their cross kernel is
+$-k(u+v)$, $u,v>0$, bounded in magnitude by $C/(u+v)$.
+The Carleman Schur weight $u^{-1/2}$ gives a uniform
+operator bound. Trimming and mollifying the halves
+in log norm justifies the cross identity, and the
+resulting two-sided norm inequality on smooth
+differences extends the split by the form core.
+Using $\alpha-w$ bounded gives
+\[
+|e^{-a}q_a(f)-\langle(D_a-B_a)U'_af,U'_af\rangle_{\rm form}|
+\le(\epsilon+O(e^{-a}))\|f\|^2.
+\]
+No midpoint trace condition is imposed.
+The enlarged operator $\mathcal L_a=D_a-B_a$ has
+discrete spectrum below zero: multiplication by the
+fixed compact cutoff composed with $(D_a+I)^{-1}$
+is compact by finite frequency truncation and its
+vanishing high-frequency tail, so $B_a$ is relatively
+compact. The comparison transfers physical negative
+subspaces into enlarged negative spectral counts.
+
+In doubled Fourier coordinates choose real
+$b\in C_c^\infty(\mathbb R)$ with $\int b^2=1$,
+and let $X_\xi$ multiply by $b((t-\xi)/L)$,
+$L\ge1$. Integrate centers against $d\xi/L$.
+Mass and the positive diagonal form decompose exactly
+by Tonelli. For the bounded term,
+\[
+\left|\int\langle B_aX_\xi f,X_\xi f\rangle
+\frac{d\xi}{L}-\langle B_af,f\rangle\right|
+\le C_\chi L^{-1}\|f\|^2 .
+\]
+Indeed a spatial cutoff is Schwartz convolution in
+Fourier coordinates; Minkowski bounds its integrated
+commutator norm by
+$\|f\|\int|\widehat\chi(v)|
+\min(2,|v|\|b'\|_2/L)\,dv$.
+The prime convolution commutes with $X_\xi$,
+so the product commutator has the same estimate.
+The cut-off pole has a finite Schwartz-product
+Fourier kernel $J(t,s)$; its integrated commutator
+squared Hilbert--Schmidt bound is at most
+$L^{-2}\|b'\|_2^2\iint|t-s|^2|J(t,s)|^2\,dt\,ds$.
+Cauchy--Schwarz against $X_\xi f$ and the exact
+mass decomposition prove the displayed error.
+This localization is in the enlarged space, after
+the controlled form comparison.
+
+\section{Dimension-controlled profile extraction}
+Let $S_j=\limsup e^{-a}N_j(a)$ and fix $0<c<c_0<S_j$.
+Choose the preceding comparison error small enough
+that along a sequence the enlarged operator has
+$j$ orthonormal eigenvectors $f_{l,i}$ with
+$\lambda_{l,i}\le-c_0$. Their eigenvalues lie in a
+fixed compact negative interval since $D_a\ge0$ and
+$B_a$ is uniformly bounded. Pass to limits
+$\lambda_i\le-c_0$. Let $X_l$ be their span.
+Choose $\delta>0$ with $c_0-2\delta>c$, then fix $L$
+large enough for localization error below $\delta/2$.
+
+The eigen-equation in Fourier coordinates reads
+$f_{l,i}=(e^{-a_l}w-\lambda_{l,i})^{-1}B_{a_l}f_{l,i}$.
+The Fourier transform of the right bounded-term vector
+has bounded $H^1$ norm, because its physical support
+is fixed compact and its ordinary norm bounded.
+The reciprocal diagonal multiplier and its Lipschitz
+constant are uniformly bounded on these negative
+thresholds. Hence all unit vectors of $X_l$ have
+uniform Fourier $H^1$ bounds (fixed $j$).
+Their translates are locally compact in Fourier $L^2$.
+
+At a selected Fourier center $\xi_l$ with finite
+cost $\tau$, the translated diagonal multiplier
+converges locally uniformly to $\tau$.
+The physical carrier is $-\xi_l$ by our Fourier sign.
+Common modulation in oriented coordinates introduces
+a relative endpoint phase compared with physical
+modulation; pass to a subsequence of the corresponding
+unit scalar. For divergent centers, strong modulated
+prime and adjoint convergence gives the compact
+cut-off block $B_\infty=\chi_{\rm diag}D_{\phi'}\chi_{\rm diag}$
+in oriented coordinates, where $\phi'$ differs from
+the actual attainable density by a unit phase.
+The fixed pole vanishes strongly after divergent
+modulation. For bounded centers the prime and pole
+limits coincide, giving zero residual.
+The coordinate reflection and unit phase leave the
+uncut block's positive spectrum unchanged.
+
+Take translated weak limits $F_i$ of the original
+$j$ eigenvectors at this center; local Fourier
+convergence is strong by the uniform $H^1$ bound.
+Testing the translated eigen-equation against compact
+Fourier tests, local multiplier convergence and strong
+adjoint convergence of the bounded part give
+\[
+(\tau I-B_\infty)F_i=\lambda_iF_i.
+\]
+Thus every such limit, including possible zero limits,
+lies in the finite gain space $Y$ of $B_\infty$
+with eigenvalues strictly greater than
+$\tau+c_0-2\delta$.
+
+Extract centers inductively. If previously selected
+pairwise separated centers have total model gain-space
+dimension $d<j$, choose a unit $g_l\in X_l$
+orthogonal to the translates back of all their model
+basis vectors. There are at most $d$ constraints.
+Pass to convergent coefficient vectors in the original
+$j$ eigenbasis. At each selected center the translated
+weak limit is in the corresponding $Y$, and orthogonal
+to it, hence zero. Local strong Fourier convergence
+then gives vanishing mass in any fixed union of
+bands around the previous centers. By a slow diagonal
+choice there are radii tending to infinity for which
+the union enlarged by the fixed localization band
+width still has vanishing mass.
+
+The integrated localized form on $g_l$ is at most
+$-c_0+\delta/2$. Packets with centers in the forbidden
+union have vanishing total mass; each packet form is
+bounded below by minus a fixed constant times its
+mass. Thus some nonzero packet outside that union
+has normalized quotient at most $-c_0+\delta$.
+The initial step has no forbidden union.
+Translate the selected packet to zero and normalize.
+It has fixed bounded Fourier support, hence uniform
+physical $H^1$ bound. Its negative depth and bounded
+arithmetic part force bounded carrier cost; the
+diagonal multiplier differs on its support from its
+center cost by $O_L(e^{-a_l})$.
+Extract the cost, twisted measure and relative phase,
+and a weak profile limit $G$, $\|G\|\le1$, strongly
+convergent locally in physical space. Since both
+cutoff supports are fixed compact, the modulated
+bounded expectation converges to
+$\langle B_\infty G,G\rangle$.
+The full unit packet pays cost $\tau$, not
+$\tau\|G\|^2$. Bounded centers cannot give negative
+depth. For the new divergent center,
+$\langle B_\infty G,G\rangle-\tau\ge c_0-\delta$.
+Hence its gain space above $\tau+c_0-2\delta$ is
+nonempty. Extract the original eigenvector limits
+there as well, to prepare the next step.
+Each step increases the total model dimension by
+at least one and preserves all earlier limits and
+separations by subsequences; after at most $j$ steps
+the count is at least $j$.
+
+Each cut-off positive threshold space injects under
+$\chi_{\rm diag}$ into the uncut block at the same
+positive Rayleigh threshold: its numerator is unchanged
+and its norm cannot increase. Minmax thus transfers
+its dimension to the uncut singular-value count.
+We obtain a finite jointly realized separated family
+with at least $j$ gains above $c$.
+Together with the finite-channel lower bound this proves
+\[
+\limsup_{a\to\infty}e^{-a}N_j(a)
+=\sup_{\text{finite separated families}}
+\sup\{c>0:\sum_r r_r(c)\ge j\}.
+\]
+Empty suprema are zero. The proof counts model
+dimensions constrained by actual negative subspaces;
+it does not treat overlapping packets as independent.
+This is for fixed indices only.
+
+\section{Parity converse and asymptotic duplication}
+The enlarged operator commutes with reflection
+$J(g_L(t),g_R(t))=(g_R(-t),g_L(-t))$:
+the diagonal is even, the cutoffs are reflected
+copies, and reflection interchanges the two
+convolution blocks and preserves the pole.
+Use an even band function $b$ and the original
+enlarged eigenbasis in one parity. In the extraction
+retain positive absolute centers and include both
+signs in each forbidden union. Orthogonality to
+the model space at the positive center implies
+orthogonality to its reflected space at the negative
+center by definite parity; the dimension cost is
+only that of one model space. The local limits
+vanish at both signs. A negative-center selected
+packet can be reflected to positive without changing
+its norm or quotient. Bounded centers are still
+impossible. The same induction therefore proves
+\[
+\limsup e^{-a}N_{p,j}(a)=
+\sup_{\text{positive separated families}}
+\sup\{c>0:\sum_r r_r(c)\ge j\},
+\quad p={\rm even,odd}.
+\]
+For general signed families, pass to subsequences
+where signs are fixed and absolute carrier differences
+either converge to finite limits or diverge.
+Group bounded absolute differences into equivalence
+classes. Each class has at most one carrier of
+each sign by signed separation. Reflecting the
+negative carrier in a double class gives a bounded
+shift of the positive one; costs coincide and the
+twisted densities differ by a unit exponential
+after extraction of the constant phase. Their
+singular values coincide. Thus each class contributes
+at most twice its positive representative's count,
+and distinct representatives are separated.
+Conversely every positive family can be doubled
+by adding its negative reflections.
+
+It follows that the full $(2j-1)$st and $2j$th
+scaled depths and the two parity $j$th scaled
+depths have equal limsups. More strongly their
+pairwise differences tend to zero: on any sequence
+where the four bounded quantities converge, apply
+the above extraction to whichever has a strictly
+positive larger limit, with a threshold strictly
+between that limit and a smaller one. Grouping or
+doubling as appropriate gives a common-subsequence
+family transferring the threshold to all four by
+the lower bounds, a contradiction. This proves
+\[
+e^{-a}(N_{2j-1}-N_{2j})\to0,\qquad
+e^{-a}(N_{2j}-N_{p,j})\to0 .
+\]
+No full limit of the common-scale depths is asserted.
+This does not give relative parity equality at
+smaller scales, where finite-group prefactors can
+oscillate differently.
+
 \section{Scope}
-Campaign XXVII is integrated. Campaign XXIX's harmonic
-channels, indexed converse and parity characterization
-remain to be incorporated. The companion P18-A contains
+Campaigns XXVII and XXIX are integrated, including the
+fixed-index and parity converses. The substantial enlarged-space
+localization and dimension-extraction arguments require
+independent scrutiny, especially the form-domain split and
+modulated model convergence. The companion P18-A contains
 the zero-side constraints; the finite-mode decoupling
 route is a separate companion manuscript. The attainable
 set is not computed. No actual anomalous mode,
