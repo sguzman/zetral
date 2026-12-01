@@ -2845,5 +2845,20 @@ rate `C_eta*n^(3/2)R^(3/4)` with a strict higher-mode gap. The full inverse
 has log tail `-C_3R^(3/4)+O(R^(1/2))` and misses every `T_a`; no
 synthesis-counterexample or operator claim follows. Full manual calculation:
 `research/operators/HP03-62-cubic-reciprocal-phase.md`. Uniform mode constants
-and independent human review remain outstanding. Next derive the accessible
-angle for q>=4 and test signed two-carrier cancellation.
+and independent human review remain outstanding. Next derive the fixed-
+integer q family and test signed two-carrier cancellation.
+
+HP-03.62.104 generalizes the rotated-ray method to every fixed integer
+`q>=2` and `c>0`. The accessible angle is
+`theta_q=pi/(2(q+1))`; on that ray the leading phase is
+`exp(i*(pi-theta_q))*(v^q+q/v)`, with one nondegenerate saddle at `v=1`.
+The first-mode rate is
+`C_(q,c)R^(q/(q+1))`, where
+`C_(q,c)=(q+1)c*cos(theta_q)*(2*pi/(c*q))^(q/(q+1))`. A common ray estimate
+gives higher-mode exponent rates proportional to `n^(2q/(q+1))`, yielding a
+strict gap for n>=2. Thus every such fixed-integer profile lies outside
+every `T_a`; no synthesis counterexample or operator result follows. Full
+manual derivation:
+`research/operators/HP03-62-integer-phase-family.md`. Detailed mode-constant
+audit and independent review remain open. Next test signed two-carrier
+cancellation and define the limits of the fixed-q argument.

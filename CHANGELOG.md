@@ -2329,3 +2329,12 @@ For `exp(-1/s+i/s^3)`, rotated the endpoint tail to `arg(t)=pi/8` after
 separate all higher theta modes. The inverse misses every `T_a`, but this is
 not a synthesis counterexample. Full manual derivation:
 `research/operators/HP03-62-cubic-reciprocal-phase.md`.
+
+## 2026-12-01 — HP-03.62.104 fixed-integer phase family
+
+Generalized the rotated-ray saddle to each fixed integer `q>=2`, `c>0` for
+`exp(-1/s+i*c/s^q)`. The accessible angle is `pi/(2(q+1))`, the inverse
+decay exponent is `R^(q/(q+1))`, and higher theta modes scale as
+`n^(2q/(q+1))`, leaving a strict gap. This excludes the family from every
+`T_a` but does not give a synthesis counterexample. Full manual derivation:
+`research/operators/HP03-62-integer-phase-family.md`.

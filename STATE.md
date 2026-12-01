@@ -1924,5 +1924,15 @@ transition and a ray estimate gives a strict summable higher-mode gap.
 Therefore this explicit inverse misses every `T_a` and is not a synthesis
 counterexample. Manual derivation:
 `research/operators/HP03-62-cubic-reciprocal-phase.md`. Uniform mode constants
-and independent review remain open. Next classify q>=4 sectors and test
-signed-carrier cancellation.
+and independent review remain open. Next establish the general fixed-integer
+q>=2 ray theorem and test signed-carrier cancellation.
+
+HP-03.62.104 proves a shared ray-saddle formula for each fixed integer
+`q>=2` and `c>0` in `exp(-1/s+i*c/s^q)chi(s)`. The accessible ray angle is
+`theta_q=pi/(2(q+1))`; the first-mode rate is
+`C_(q,c)R^(q/(q+1))`, with
+`C_(q,c)=(q+1)c*cos(theta_q)*(2*pi/(c*q))^(q/(q+1))`. Higher-mode rates
+scale as `n^(2q/(q+1))`, giving a strict n>=2 gap; the inverse misses every
+`T_a` but is not a synthesis counterexample. Manual note:
+`research/operators/HP03-62-integer-phase-family.md`. Independent audit,
+uniformity as q varies, negative c and signed combinations remain open.

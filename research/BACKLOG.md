@@ -241,7 +241,7 @@ and check whether its distinct saddle can cancel the leading term.
   - **Verification:** Independently solve the saddle equation and branch choices; show the original contour intersects the contributing steepest path; bound competing saddles, cutoff contributions, and all higher theta modes.
   - **Progress (2026-12-01, rotated-ray saddle):** With `t=1/s`, the analytic endpoint tail deforms to `arg(t)=pi/6`, a ray passing through the contributing saddle. For `r=(pi R)^(1/3)`, the first-mode exponent is `r^2 Phi(v)+r Psi(v)+O(1)`, with a unique nondegenerate saddle at `v=1`; its rate is `-(3*sqrt(3)/2)(r^2+r)+O(log R)`. Exact theta damping makes cutoff transitions `O(exp(-cR))`, and a common ray bound gives the higher-mode rate `C_eta*n^(4/3)*R^(2/3)` with `C_eta` arbitrarily close to the first-mode leading rate, leaving a strict n>=2 gap. Full manual derivation: `research/operators/HP03-62-higher-phase-saddle-audit.md`.
   - **Status:** Explicit q=2 carrier excluded from every `T_a` at manual asymptotic level. Uniform summation constants and independent contour review remain open. It is not a synthesis counterexample.
-  - **Next investigation:** Generalize the ray method to `exp(-1/s^p+i*c/s^q)`, beginning with the saddle-sector/Stokes classification for integer q>=3; retain a distinct campaign for signed multi-carrier cancellation.
+  - **Next investigation:** Generalize the ray method to all fixed integer q>=2 and c>0; retain a distinct campaign for signed multi-carrier cancellation.
 
 - **HP-03.62.103 — Cubic reciprocal phase and accessible ray:**
   - **Question / hypothesis:** Does `rho(s)=exp(-1/s+i/s^3)chi(s)` produce a zero-jet inverse with sublinear `R` decay, and which complex saddle is selected by the original positive-real carrier contour?
@@ -253,7 +253,19 @@ and check whether its distinct saddle can cancel the leading term.
   - **Verification:** Recompute the saddle in both `t` and `s`, verify the rotation arcs and Stokes sector, prove a uniform ray bound for all `n>=2`, check the exact weighted `T_a` tail, and obtain independent human review before publication claims.
   - **Progress (2026-12-01):** Derived a rotated-ray saddle at `arg(t)=pi/8`, leading action `4*exp(i*7*pi/8)*(2*pi*R/3)^(3/4)`, and a mode rate `C_eta*n^(3/2)R^(3/4)` with a strict `n>=2` gap for eta small. The inverse has log tail `-C_3 R^(3/4)+O(R^(1/2))`, so it misses every `T_a`. Full manual note: `research/operators/HP03-62-cubic-reciprocal-phase.md`. Uniform mode constants remain for audit.
   - **Status:** Manual asymptotic result for the explicit q=3 profile; no RH/operator consequence and no synthesis counterexample.
-  - **Next investigation:** Derive the general integer-q accessible angle and test whether Stokes-sector changes cause multiple competing saddles for q>=4; separately attempt exact cancellation by two carriers.
+  - **Next investigation:** HP-03.62.104, a general fixed-integer q>=2 theorem; separately attempt exact cancellation by two carriers.
+
+- **HP-03.62.104 — General fixed-integer reciprocal phase:**
+  - **Question / hypothesis:** For each fixed integer `q>=2` and `c>0`, does `exp(-1/s+i*c/s^q)` have a single accessible saddle with decay exponent `R^(q/(q+1))`, separated from every higher theta mode?
+  - **Evidence / prior art:** Explicit q=2 and q=3 ray calculations give angles `pi/6` and `pi/8`; the saddle equation predicts `theta_q=pi/(2(q+1))` and action constant `C_(q,c)=(q+1)c*cos(theta_q)*(2*pi/(c*q))^(q/(q+1))`.
+  - **Expected information gain:** Replace two isolated examples with an analytical exclusion for an infinite oscillatory phase family and identify how the saddle angle varies with q.
+  - **Design / falsification:** Rotate the analytic endpoint tail to `arg(t)=theta_q` after `t=1/s`; prove the leading phase along the ray is `exp(i*(pi-theta_q))*(v^q+q/v)`; control exact theta corrections and bound all n>=2 modes with a common ray modulus estimate.
+  - **Dependencies:** HP-03.62.101–.103; Hedenmalm theta expansion; DLMF §2.4(iv); sector rotation and exact theta-mode damping.
+  - **Acceptance:** For each fixed q and c in scope, establish a nonzero first-mode asymptotic, Fourier-line Schwartz data, a strict summable higher-mode gap, and `log|phi|=-C_(q,c)R^(q/(q+1))+o(R^(q/(q+1)))`. This only excludes these carriers from `T_theta`; no synthesis claim without membership.
+  - **Verification:** Recompute in s and t variables, verify the contour arcs and saddle uniqueness, show C_eta tends to C_(q,c), and audit mode summation constants. Keep q=1, negative c, noninteger q and signed combinations as explicit limits.
+  - **Progress (2026-12-01):** Derived the ray `theta_q=pi/(2(q+1))`, rate `C_(q,c)R^(q/(q+1))`, and mode rates proportional to `n^(2q/(q+1))`; q=2 and q=3 match prior explicit checkpoints. Manual proof: `research/operators/HP03-62-integer-phase-family.md`.
+  - **Status:** Manual parameterized theorem for fixed integer q>=2,c>0; independent human review and detailed uniform-constant audit remain open.
+  - **Next investigation:** Attempt two-carrier cancellation with the same q and distinct positive c, then test whether a signed combination can eliminate the dominant saddle without losing Fourier-line Schwartz decay.
 
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem
