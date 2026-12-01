@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Global semiboundedness and negative spectral growth of localized Weil forms}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 We use the closed localized Weil operator $A_a$ on $(-a,a)$
@@ -210,10 +210,135 @@ limit, not a transfer from finite truncation matrices.
 Comparison with Bombieri's negative-square results
 \cite{Bombieri} remains a review obligation.
 
+\section{Constructive finite-pair resolution}
+Select $k$ distinct nonreal pairs, with union $S$, and
+orthonormal negative sample vectors
+$y_j=(e_{z_j}-e_{\bar z_j})/\sqrt{2m_{z_j}}$.
+Fix $h>0$, $0<r<1$, and a complete conjugation-invariant
+band $\Gamma_R=\{z:|\Re z|\le R\}$ containing $S$.
+Write $U=\max_{w\in S}|\Re w|$ and require
+$R-U>e^{h/2}/(hr)$.
+For a small integral-one smooth bump $\chi$ supported
+strictly in $(-h_0,h_0)$ with transform nonzero on $S$,
+set
+\[
+p_w(z)=\prod_{v\in\Gamma_R\setminus\{w\}}(z-v),
+\qquad
+k_w=\frac{p_w(i\,d/dx)\chi}{p_w(w)F_\chi(w)}.
+\]
+The transform of $k_w$ is cardinal on the complete band.
+Let $g_w=e^{-i\Re(w)x}1_{[-h,h]}/(2h)$,
+$L_w=\sinh(h|\Im w|)/(h|\Im w|)>1$, and
+$b_{w,n}=k_w*g_w^{*n}/L_w^n$.
+Its samples are still cardinal on the band, while
+\[
+\|b_{w,n}\|_2\le A_w L_w^{-n},\qquad
+\|1_{\Gamma\setminus\Gamma_R}Vb_{w,n}\|
+\le C_w(r/L_w)^n,
+\]
+where $A_w=\|k_w\|_2$ and $C_w$ is the corresponding
+sampling tail norm of $k_w$. Two integrations by parts
+bound $C_w^2$ by $e^{h_0}\|k_w''\|_1^2$ times
+$\sum_{|\Re z|>R}m_z/|\Re z|^4$.
+
+Form $f_{j,n}=(b_{z_j,n}-b_{\bar z_j,n})/\sqrt{2m_{z_j}}$.
+Let $L=\min_{w\in S}L_w$, and let $A,C$ be the
+Euclidean norms of the vectors of pairwise triangle
+bounds $(A_{z_j}+A_{\bar z_j})/\sqrt{2m_{z_j}}$
+and $(C_{z_j}+C_{\bar z_j})/\sqrt{2m_{z_j}}$.
+For coefficient vector $c$ the exact band samples
+are $Yc=\sum_j c_jy_j$. The tail is orthogonal to
+this band even in the paired form, since $J$ preserves
+both regions. Hence
+\[
+q\left(\sum_jc_jf_{j,n}\right)
+\le-[1-C^2(r/L)^{2n}]\|c\|^2,
+\quad
+\left\|\sum_jc_jf_{j,n}\right\|_2\le AL^{-n}\|c\|.
+\]
+For any $0<\epsilon<1$, choosing $n\ge0$ with
+$C^2(r/L)^{2n}\le\epsilon$ gives, for $a\ge h_0+nh$,
+\[
+n_-(A_a)\ge k,\qquad
+\lambda_k(A_a)\le-(1-\epsilon)L^{2n}/A^2.
+\]
+The support is strictly inside the window.
+For fixed $h$ take $n=\lfloor(a-h_0)/h\rfloor$ and
+then let $h\to\infty$ after the window limit. This
+gives lower exponent $2\min_{w\in S}|\Im w|$.
+
+\section{Finite-data conditioning and location errors}
+Assume the complete band is known with multiplicities,
+conjugation pairing, distinct approximate nodes $\hat v$
+in the closed strip and certified errors $|v-\hat v|\le e
+\le1$. Selected approximate pairs must remain nonreal.
+Use integer $R\ge2$, $Z=R+2$, $M$ distinct band nodes,
+total multiplicity $W$, and minimum approximate
+separation $\Delta>0$. Set $h_0=1/(4Z)$,
+$q_0=M+1$, $\ell=h_0/[2(q_0+1)]$.
+For a fixed smooth nonnegative integral-one bump
+$\phi$ supported in $(-1,1)$ take
+$\chi=\phi_\ell*\rho_\ell^{*q_0}$, where
+$\phi_\ell(x)=\ell^{-1}\phi(x/\ell)$ and
+$\rho_\ell=1_{[-\ell,\ell]}/(2\ell)$.
+Distributing derivatives over separate box factors
+gives, through order $q_0$,
+$\|\chi^{(j)}\|_1\le\ell^{-j}$ and
+$\|\chi^{(j)}\|_2\le\ell^{-j-1/2}\|\phi\|_2$.
+Its transform differs from one at each approximate
+node by at most $Zh_0e^{Zh_0}<1/2$.
+Using approximate nodes in the cardinal polynomial
+and expanding coefficients gives for $j=0,1,2$
+\[
+\|k_w^{(j)}\|_1\le D\ell^{-j},\quad
+\|k_w^{(j)}\|_2\le D\ell^{-j-1/2}\|\phi\|_2,\quad
+D=2[(Z+\ell^{-1})/\Delta]^{M-1}.
+\]
+The denominator uses the separation product and
+the transform lower bound; the numerator uses
+$\prod_{v\ne w}(\ell^{-1}+|\hat v|)$.
+
+Define $U,L$ using the approximate targets and
+require the same tail-band inequality.
+Given a certified unit-shell multiplicity bound
+$C_Z\log(j+3)$ for $j\le|\Re z|<j+1$, the tail sum
+above is at most
+\[
+T_R=C_Z\frac{\log(4(R-1))/3+1/9}{(R-1)^3}
+\]
+by comparison with the integral of $\log(4x)x^{-4}$.
+Put $S_0=(\sum_j2/m_{z_j})^{1/2}$,
+$A_0=D\ell^{-1/2}\|\phi\|_2S_0$ and
+$C_0=D\ell^{-2}e^{h_0/2}\sqrt{T_R}S_0$.
+Then the synthesis norm is at most $A_0L^{-n}$ and
+the tail norm at most $t_n=C_0(r/L)^n$.
+For exact data $t_n\le1/4$ gives a negative Gram
+margin $15/16$.
+
+For approximate data use $a_n=h_0+nh$.
+The derivative of each cardinal transform is bounded
+on the strip by $a_ne^{a_n/2}DL^{-n}$, from its support
+and $L^1$ norm. The band sample error in synthesis
+operator norm is at most
+$u_n=e\sqrt W a_ne^{a_n/2}DS_0L^{-n}$.
+Band and tail remain $J$-orthogonal, giving
+\[
+|q(\textstyle\sum_j c_jf_{j,n})+\|c\|^2|
+\le(2u_n+u_n^2+t_n^2)\|c\|^2.
+\]
+Thus $t_n\le1/4$ and $u_n\le1/8$ suffice for
+$n_-(A_a)\ge k$ and
+$\lambda_k(A_a)\le-(43/64)L^{2n}/A_0^2$ for $a\ge a_n$.
+These bounds require complete certified finite data
+and a tail constant; no such data have been evaluated
+here. Conditioning is conservative, and the allowable
+location error need not increase with window width.
+
 \section{Scope}
-Campaign XIV is integrated. Quantitative finite-pair
-resolution, indexed growth and frequency escape from
-Campaigns XV--XVI remain to be incorporated.
+Campaign XIV and the constructive interpolation and
+location-error results of Campaign XV are integrated.
+Indexed upper growth, parity and frequency escape remain
+to be incorporated.
 No unconditional matching ordinary upper exponent,
 RH proof, independent verification or novelty claim.
 \begin{thebibliography}{9}
