@@ -1,0 +1,317 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Smoothed prime endpoint discrepancies and phase orbits of paired Weil packets}
+\author{Zetral Research Project}
+\date{Candidate draft 0.1}
+\begin{document}
+\maketitle
+We reconstruct the fixed-width paired-packet
+oscillation results of Campaigns LXXIX--LXXXII.
+The companion P08 manuscripts address the
+RH-equivalent boundedness and positivity criteria.
+Here RH is an explicit assumption for the zero-residue
+and spectral phase formulas. No independence of
+zero ordinates or positivity proof is assumed.
+The direct-form convention follows Suzuki
+\cite{Suzuki}; source verification remains pending.
+
+\section{Signed first-prime endpoint discrepancy}
+Fix $L>0$, real $g\in C_c^\infty((0,L))$,
+$\phi=g*g$, and a smooth compact cutoff $\eta$
+equal to one on $[0,2L]$ and supported in
+$[-1,2L+1]$. Use the positive exponential Fourier
+convention. The smoothed signed measure
+$\Delta_h$ is the pushforward under $v=h-\log t$
+of $t^{-1/2}\eta(h-\log t)d(\theta(t)-t)$,
+where $\theta(t)=\sum_{p\le t}\log p$.
+Its Fourier transform is exactly
+\[
+\widehat\Delta_h(\xi)=\int R_h(v)e^{i\xi v}
+[(1/2+i\xi)\eta(v)+\eta'(v)]\,dv,
+\quad
+R_h(v)=e^{-(h-v)/2}[\theta(e^{h-v})-e^{h-v}].
+\]
+Indeed differentiate the compact Stieltjes test
+$t^{-1/2}\eta(h-\log t)e^{i\xi(h-\log t)}$;
+the derivative is minus $t^{-3/2}$ times the
+displayed bracket and phase. Integration by parts
+has no endpoint term, and reversal of the limits
+under $dt=-t\,dv$ gives the stated sign.
+Under the classical RH Chebyshev bound
+$\theta(t)-t=O(\sqrt t\log^2t)$, this gives
+$|\widehat\Delta_h(\xi)|\le C_{\eta,L}h^2(1+|\xi|)$
+for large $h$. Since $\widehat\phi=\widehat g^2$,
+Fourier inversion yields a corresponding bound
+by $C_{\eta,L}h^2\int(1+|\xi|)|\widehat g|^2d\xi$.
+This crude upper estimate does not control the
+logarithmic form norm; its growth does not
+prove that the actual multiplier is unbounded.
+
+\section{Prime-zeta contour and logarithmic bound}
+Let $\widetilde\eta(s)=\int\eta(v)e^{sv}dv$ and
+$F(q)=-P'(q)$ for the prime zeta function.
+In $\Re q>1$ absolute convergence gives the
+classical differentiated Mobius identity
+\[
+F(q)=\sum_{k\ge1}\mu(k)(-\zeta'/\zeta)(kq).
+\]
+The derivative cancels the factor $1/k$ in the
+usual prime-zeta logarithm formula.
+Mellin inversion for the positive prime measure
+on the line $\Re s=c<-1/2$ gives
+\[
+\widehat\mu_h(\xi)=\frac{e^{i\xi h}}{2\pi i}
+\int_{(c)}\widetilde\eta(s)e^{-sh}
+F(1/2+i\xi-s)\,ds.
+\]
+The smooth main measure has transform
+$e^{h/2}\widetilde\eta(-1/2+i\xi)$.
+Assume RH. The $k\ge2$ terms converge normally
+on compact subsets of $\Re q>1/2$, and the
+only pole there is at $q=1$ with residue one.
+Move the upward line right to $\Re s=-a$,
+$0<a<1/4$. The residue at $s=-1/2+i\xi$
+has the negative sign from the reversed variable;
+the old integral equals the new integral minus
+the residue. This exactly subtracts the smooth
+main measure:
+\[
+\widehat\Delta_h(\xi)=\frac{e^{i\xi h}}{2\pi i}
+\int_{(-a)}\widetilde\eta(s)e^{-sh}
+F(1/2+i\xi-s)\,ds.
+\]
+The RH fixed-strip logarithmic-derivative bound
+and Schwartz decay on vertical lines give
+$O_{a,\eta}(e^{ah}\log(2+|\xi|))$,
+hence a subexponential dual estimate for every
+fixed positive exponent.
+
+Now choose $1/8<b<1/6$ and shift further to
+$\Re s=b$. In the corresponding strip
+$1/2-b\le\Re q\le1/2+a$, the $k\ge3$ tail
+converges normally since $3(1/2-b)>1$.
+The $k=2$ zero poles lie at real part $1/4$
+under RH and are outside the strip; its pole
+at $q=1/2$ remains. The crossed $k=1$ zero
+poles have $q$-residue $-m_\gamma$, and the
+$k=2$ pole has $q$-residue $-1/2$.
+Their $s$-residues have opposite signs.
+Thus
+\begin{align*}
+\widehat\Delta_h(\xi)
+={}&-\sum_\gamma m_\gamma e^{i\gamma h}
+\widetilde\eta(i(\xi-\gamma))
+-\tfrac12\widetilde\eta(i\xi)+R_{h,b}(\xi),\\
+R_{h,b}(\xi)
+={}&\frac{e^{i\xi h}}{2\pi i}
+\int_{(b)}\widetilde\eta(s)e^{-sh}
+F(1/2+i\xi-s)\,ds.
+\end{align*}
+For fixed $\xi$ the horizontal contour edges
+can be selected at heights avoiding the
+shifted zero ordinates by inverse-logarithmic
+distances, using the local zero count. The
+local partial-fraction estimate then bounds
+the logarithmic derivative by a polylogarithm;
+the Schwartz transform kills the edge integrals.
+The functional equation on the left line and
+the fixed-strip RH bound on the reflected line,
+and on $2q$, give $F(1/2-b+it)=O_b(\log(2+|t|))$.
+The $k\ge3$ terms are absolutely bounded there.
+Consequently
+$|R_{h,b}(\xi)|\le C_{b,\eta}e^{-bh}\log(2+|\xi|)$
+for $h\ge0$.
+Grouping signed ordinates into unit intervals
+and using the classical multiplicity-weighted
+local logarithmic count bounds the absolutely
+convergent residue sum by
+$C_\eta\log(2+|\xi|)$.
+In particular under RH,
+\[
+\sup_{h\ge0} c_h<\infty,\qquad
+c_h=\sup_\xi\frac{|\widehat\Delta_h(\xi)|}
+{\log(2+|\xi|)}.
+\]
+The extra prime-square pole is essential to the
+exact identity. No cutoff-family uniformity,
+sign, or numerical constant is claimed.
+
+\section{Nondecay of the isolated multiplier}
+At fixed $\xi$ the residue expansion is an
+absolutely uniformly convergent trigonometric
+series in $h$ plus a decaying remainder.
+Choose a nonzero ordinate $\gamma_0$ and a real
+$\xi$ with $\widetilde\eta(i(\xi-\gamma_0))\ne0$;
+such a frequency exists because the Fourier
+transform of the nonzero cutoff is not identically
+zero. Long-interval averaging of the squared
+absolute series gives the sum of the squared
+coefficients at distinct frequencies, by
+orthogonality in the mean and absolute convergence.
+The remainder tends to zero and does not change
+that mean. In particular
+\[
+\limsup_{h\to\infty}c_h\ge
+\frac{m_{\gamma_0}|\widetilde\eta(i(\xi-\gamma_0))|}
+{\log(2+|\xi|)}>0.
+\]
+The constant prime-square frequency cannot cancel
+a nonzero ordinate. This is an existential limsup
+bound under RH, not an eventual positive lower
+bound or a statement about the sign of the
+complete packet form.
+
+\section{Full direct form and persistent frequencies}
+Put $f_h=(g+g(h-\cdot))/\sqrt2$ and
+$u_h=f_h*\widetilde f_h$ where tilde denotes
+conjugate reflection. For real $g$ the correlation
+is even. The direct formula is
+\begin{align*}
+W(u)={}&\int_{\mathbb R}u(x)(e^{x/2}+e^{-x/2})dx\\
+&-\sum_{n\ge1}\frac{\Lambda(n)}{\sqrt n}
+[u(\log n)+u(-\log n)]\\
+&-(\log4\pi+\gamma_E)u(0)\\
+&-\int_0^\infty [u(x)+u(-x)-2e^{-x/2}u(0)]
+\frac{e^{-x/2}}{1-e^{-2x}}dx .
+\end{align*}
+For $h>2L$ the two packets are disjoint and
+the right cross correlation at positive lag $t$
+is $\phi(h-t)/2$; the self correlation is fixed.
+In the exponential integral the right and left
+cross terms together give
+$e^{h/2}\int e^{-v/2}\phi(v)dv+O_g(e^{-h/2})$.
+The first-prime cross term has coefficient minus
+one, and its smooth main term cancels this leading
+exponential exactly. Its remaining contribution
+is $-\langle\phi,\Delta_h\rangle$.
+Fourier inversion of the residue formula with
+$\eta=1$ on the support gives the nonzero
+frequency coefficients $m_\gamma\widehat g(-\gamma)^2$.
+
+The prime-square cross term before the minus sign
+is $\int t^{-1}\phi(h-2\log t)d\theta(t)$.
+Its smooth main part is $\frac12\int\phi$.
+The derivative of the compact test is $O_g(t^{-2})$;
+Stieltjes integration by parts and the PNT imply
+the error tends to zero on the expanding fixed
+multiplicative-width interval. For powers $k\ge3$,
+Chebyshev bounds the contribution by
+$C_{g,L}e^{-h(1/2-1/k)}$ per $k$; only $O(h+1)$
+exponents contribute. Thus their sum tends to zero.
+The self terms and diagonal coefficient are fixed,
+and the cross part of the continuous kernel
+decays as $O_g(e^{-h/2})$.
+The direct form is therefore bounded for fixed
+profiles under RH and has expansion
+\[
+W(u_h)=C_g+\sum_{\gamma\ne0}
+m_\gamma\widehat g(-\gamma)^2e^{i\gamma h}+o_g(1).
+\]
+For any selected nonzero ordinate, a nonnegative
+smooth bump of sufficiently narrow support
+has nonvanishing transform there: after
+removing the center phase all phases lie in a
+short arc. Its full form has nonzero mean-square
+variance by the distinct-frequency mean-square
+identity. The other components do not cancel
+that selected frequency.
+
+The RH spectral formula separately checks the
+normalization, giving for every $h$ exactly
+\[
+W(u_h)=\frac12\sum_\gamma m_\gamma
+|G(\gamma)+e^{i\gamma h}G(-\gamma)|^2,
+\qquad G=\widehat g .
+\]
+The constant is $C_g=\sum m_\gamma|G(\gamma)|^2$,
+positive for the chosen bump.
+The signed sum reproduces the displayed
+coefficients, so in fact the spectral expansion
+has no remainder. There is no ordinate zero
+under RH since $\zeta(1/2)<0$ by the alternating
+eta series. Nonnegativity here is inherited
+from RH, not established independently.
+
+\section{Phase-orbit characterization}
+Use only the active positive ordinates
+$\Gamma_g^+=\{\gamma>0:G(\gamma)\ne0\}$.
+The inactive coordinates impose no conditions;
+assigning them arbitrary fixed phases in the
+full orbit closure would introduce spurious
+constraints. This restriction corrects the
+unconstrained-coordinate wording in B1-16.
+For each active ordinate the cancellation
+target is $z_\gamma^*=-G(\gamma)/G(-\gamma)$,
+of unit modulus by reality. Negative signed
+coordinates are their conjugates.
+Let $H_g$ be the closure of the forward phase
+orbit $(e^{i\gamma h})_{\gamma\in\Gamma_g^+}$.
+The exact spectral sum is a continuous
+nonnegative function on this compact group:
+its uniform tail beyond $T$ is bounded by
+$2\sum_{|\gamma|>T}m_\gamma|G(\gamma)|^2$.
+The tail tends to zero by Schwartz decay
+and the local count. Every point in $H_g$
+is approached at arbitrarily large times:
+compactness of the rotations gives unbounded
+near-return times, and translation of an orbit
+approximation by such times preserves it.
+Thus the liminf equals the minimum on $H_g$.
+It vanishes precisely when $z^*\in H_g$;
+otherwise compactness gives a strictly positive
+minimum. This includes the empty active set,
+for which the form is identically zero.
+
+For a finite active set $\gamma_1,\ldots,\gamma_N$,
+the projected orbit is dense in the subgroup
+specified by the character annihilator
+\[
+\prod_{j=1}^N z_j^{n_j}=1
+\quad\text{whenever}\quad
+\sum_{j=1}^N n_j\gamma_j=0,\quad n_j\in\mathbb Z.
+\]
+Membership in every finite projected closure
+is equivalent to product-closure membership.
+Finite constrained-torus minima approximate
+the full liminf with the preceding uniform
+tail error. A single incompatible relation
+among active ordinates gives positive liminf.
+Translation of the profile multiplies each
+target by an exponential phase in $\gamma$;
+the relation phases cancel, so translation
+cannot repair incompatibility.
+If the positive ordinates are rationally
+linearly independent, the finite orbit closures
+are full tori and the liminf is zero for
+every real smooth profile. That independence
+is conjectural, not inferred from numerical
+phase approximations. Neither the conditional
+zero liminf nor positive variance supplies
+full-space coercivity.
+
+\section{Scope}
+Campaigns LXXIX--LXXXII are integrated.
+The common logarithmic-domain extension from
+LXXXIX remains to be included. Campaign XC's
+boundedness equivalence is assigned to the
+companion P08 treatment rather than repeated
+as a separate original theorem.
+The active-coordinate correction in the
+phase criterion is editorial mathematical
+repair, not a newly claimed research result.
+The contour argument and source normalization
+need independent review. No actual off-line
+zero, new numerical execution, novelty
+claim or proof of RH.
+\begin{thebibliography}{9}
+\bibitem{Suzuki} M. Suzuki, arXiv:2611.33001v1,
+equations (1.2)--(1.3).
+\bibitem{PrimeZeta} Hasegawa and Saito,
+Pacific Journal of Mathematics 273 (2015),
+Remark 6.
+\bibitem{LogDerivative} Chirre and Goncalves,
+arXiv:2103.06237v2.
+\bibitem{LI} Lamzouri, arXiv:2311.04860v2.
+\end{thebibliography}
+\end{document}
