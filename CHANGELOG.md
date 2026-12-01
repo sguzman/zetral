@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.44 analytic translate quotient
+
+Constructed a convergent derivative series in one weighted Frechet step
+whose Laplace quotient is `cos(sqrt(lambda))`. The element is a limit of
+finite linear combinations of theta translates, while its quotient cannot
+come from a compactly supported distribution because of imaginary-axis
+growth. This proves the compact-support sufficient class is not necessary;
+the full zero-jet synthesis problem remains open. Proof and scope:
+`research/operators/HP03-62-analytic-translate-quotient.md`.
+
 ## 2026-12-01 — HP-03.62.43 real-axis quotient growth
 
 Compared the weighted Laplace-transform upper bound with a saddle lower

@@ -2044,6 +2044,19 @@ vertical-axis control after zero cancellation or an actual weighted-test
 counterexample. Full audit:
 `research/operators/HP03-62-real-axis-quotient-growth.md`.
 
+**Analytic translate quotient beyond compact support (HP-03.62.44).** The
+holomorphic `T_a`-valued translate curve yields Cauchy bounds
+`p_(a,k)(w^(m))<=C_k m! delta^(-m)`. Thus
+`phi=sum_m w^(m)/(2m)!` converges in `T_a`; each derivative is a finite-
+difference limit of translates, and its quotient is the entire function
+`cos(sqrt(lambda))`. Its imaginary-axis growth excludes compactly supported
+distribution representation. This is an explicit element of the translate
+closure outside HP-03.62.42's sufficient class, not a general synthesis
+result. Next determine the multiplier class obtained from analytic
+translation and compare it to all entire quotients allowed by the Xi divisor.
+Full proof and limitations:
+`research/operators/HP03-62-analytic-translate-quotient.md`.
+
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint

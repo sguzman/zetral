@@ -135,6 +135,16 @@ bounds using cancellation and local Xi zero information, or build an actual
 weighted test counterexample. Full derivation and falsification:
 `research/operators/HP03-62-real-axis-quotient-growth.md`.
 
+HP-03.62.44 constructs an explicit element in the `T_a`-closure of finite
+translate combinations whose entire quotient is `cos(sqrt(lambda))`, which
+is not the transform of a compactly supported distribution. Holomorphy of
+the translate curve gives Cauchy bounds; the series
+`sum_m w^(m)/(2m)!` converges in one weighted step, and each derivative is a
+finite-difference limit of translates. This shows the compact-support
+quotient class is sufficient but not necessary, without characterizing all
+zero-jet quotients or proving general synthesis. Full derivation:
+`research/operators/HP03-62-analytic-translate-quotient.md`.
+
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
 `experiments/hp03-58-h-integral.c` certified a unique simple positive
