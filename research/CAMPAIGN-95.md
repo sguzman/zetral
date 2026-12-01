@@ -1920,17 +1920,23 @@ show the nullspace is nontrivial exactly at Xi zeros, but Fourier support
 classification for general non-tempered features is still open. Full note:
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`.
 
-**Next precise question.** Determine whether the convolution nullspace in
-the sub-double-exponential class is spectrally synthesized by exponential
-polynomials at Xi zeros, or exhibit a genuinely non-divisor solution. In
-the classical compact-open topology on `C(R)`, Schwartz spectral synthesis
-applies to closed translation-invariant subspaces; it is not yet shown that
-this theta-convolution nullspace is closed in that topology, since the
-kernel has noncompact support and growth tails need uniform control. In
-parallel, test whether any such feature can satisfy finite root norms and
-pair orthogonality. Any candidate must also establish faithfulness, density,
-closability and exact spectral correspondence; continue the independent
-Burnol mixed-completeness and Sonine Riesz-basis routes.
+**Disposition (HP-03.62.32).** Platonov's spectral-synthesis theorem for
+function spaces of exponential growth applies to the closed, translation-
+invariant kernel of theta convolution on `C_*^(0)(R)`. Its only exponential
+monomials are `x^k exp(-i alpha x)` for Xi zeros `alpha`, with
+`k<m_alpha`; hence every exponential-growth solution is a limit in that
+function-space topology of divisor modes. This does not cover the faster-
+than-exponential part of HP-03.62.31 or imply convergence in a Hilbert norm.
+Full proof and source audit:
+`research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
+
+**Next precise question.** Determine whether any faster-than-exponential,
+sub-double-exponential convolution-null feature can escape divisor-mode
+synthesis and satisfy the root-image Hilbert norm and pair orthogonality.
+Keep the topology explicit; the standard exponential-growth theorem does
+not cover this larger class. Any candidate must also establish faithfulness,
+density, closability and exact spectral correspondence; continue the
+independent Burnol mixed-completeness and Sonine Riesz-basis routes.
 
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.

@@ -41,19 +41,20 @@ zero tempered features therefore have Fourier support on the real Xi
 divisor, with local delta-derivative order bounded by zero multiplicity.
 HP-03.62.31 extends automatic analyticity to locally integrable features
 with `log|Psi(x)|=o(exp(2|x|))`, including all exponential growth. Flat
-moments then force the full theta convolution to vanish; Xi-zero
-exponentials witness a nontrivial divisor-dependent nullspace. General
-spectral synthesis, faster growth, and all operator properties remain open.
+moments then force the full theta convolution to vanish. HP-03.62.32 applies
+Platonov's exponential-growth spectral synthesis theorem: in `C_*^(0)`, the
+nullspace is the closure of Xi-zero exponential monomials with the correct
+multiplicities. Faster-than-exponential synthesis and all Hilbert/operator
+properties remain open.
 Full notes:
 `research/operators/HP03-62-higher-feature-moment-obstruction.md` and
 `research/operators/HP03-62-tempered-flat-moment-classification.md` and
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`.
-Next audit whether Schwartz spectral synthesis applies to this larger
-convolution nullspace in a topology compatible with its noncompact kernel
-and growth bounds; do not infer Hilbert norm or operator conclusions from
-compact-open approximation. Then resume the broader variable-kernel search
-and parallel Burnol / Sonine routes. No Lean proof, external review or
-operator construction is claimed.
+Next investigate spectral synthesis beyond exponential growth in the
+sub-double-exponential nullspace, and test whether any surviving feature can
+meet the root-image norm and orthogonality conditions. Then resume the
+broader variable-kernel search and parallel Burnol / Sonine routes. No Lean
+proof, external review or operator construction is claimed.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),

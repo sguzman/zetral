@@ -34,6 +34,18 @@ claimed. Manual proof; independent review and formalization remain pending.
 Full note:
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`.
 
+## 2026-12-01 — HP-03.62.32 exponential-growth spectral synthesis
+
+Applied Platonov's published spectral-synthesis theorem to theta convolution
+on `C_*^(0)(R)`: the operator is continuous on each exponential-growth step,
+and its nullspace is closed and translation invariant. The annihilating
+exponential monomials are exactly `x^k exp(-i alpha x)` for Xi zeros, with
+`k` below zero multiplicity. Thus every at-most-exponential-growth
+flat-moment feature is a function-space limit of divisor modes. This does
+not cover faster-than-exponential growth or imply Hilbert-norm synthesis.
+Full source and hypothesis audit:
+`research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its

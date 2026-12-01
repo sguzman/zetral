@@ -68,9 +68,9 @@ is identically zero. The identity theorem on the connected strip gives
   `G(t)=exp(st) Xi(i s)/sqrt(2 pi)`. It is flat only if `i s` is a zero of
   `Xi`; no off-divisor exponential survives.
 - For non-tempered `Psi`, the conclusion is the exact convolution equation,
-  not a distributional Fourier support statement. Whether the nullspace in
-  this growth class is spectrally synthesized by Xi-zero exponential
-  polynomials is a separate question.
+  not a distributional Fourier support statement. HP-03.62.32 classifies
+  its at-most-exponential-growth subspace by spectral synthesis; the
+  faster-than-exponential part remains open.
 - This does not establish finite root-feature norms, pair orthogonality,
   positivity, faithfulness, density, closability or a self-adjoint operator.
   No Lean proof, numerical evidence, external review or novelty claim is
