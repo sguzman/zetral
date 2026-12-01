@@ -219,7 +219,7 @@ and check whether its distinct saddle can cancel the leading term.
   - **Status:** Complete for the positive profile family `exp(-1/s^p)`, every finite `p>0`; not a theorem for arbitrary endpoint carriers. The steepest-descent contour and full mode sum remain manual and need independent review.
   - **Next investigation:** HP-03.62.101, oscillatory/signed endpoint profiles.
 
-- **HP-03.62.101 — Oscillatory endpoint falsification:**
+- **HP-03.62.101 — Oscillatory endpoint falsification (reopened for audit):**
   - **Question / hypothesis:** Can a complex oscillatory carrier approaching the strip boundary make the theta average decay at or faster than the `exp(-a exp(2x))` threshold, or cancel the leading saddle while retaining a saturated quotient indicator and Schwartz Fourier-line data?
   - **Evidence / prior art:** HP-03.62.97–.100 exclude positive `exp(-1/s^p)` profiles; the root-moment and boundary-carrier notes show that signed cancellation and saturated indicators are the unresolved escapes. Compact boundary-carrier results .66–.70 do not cover arbitrary oscillatory interior approach.
   - **Expected information gain:** A true `T_theta` example would provide a concrete saturated zero-jet test for the translate-synthesis equality. A no-go across a meaningful oscillatory class would show the positive-saddle obstruction is not an artifact of positivity.
@@ -227,8 +227,8 @@ and check whether its distinct saddle can cancel the leading term.
   - **Dependencies:** HP-03.62.64–.70, .73, .97–.100; theta series Eq. (1.2.3); uniform complex steepest descent, including Stokes transitions.
   - **Acceptance:** Either construct an explicit carrier with `F=L_wQ`, Schwartz `F(i .)`, and a proved inverse belonging to some `T_a`, or prove a nonzero sublinear-in-`R` decay exponent for a specified oscillatory class. No synthesis counterexample claim until the test-space membership and failure of translate-closure membership are both proved.
   - **Verification:** Independently check branch choices and saddle locations; control contour deformation and mode sums; verify Fourier signs and derivative decay; compute the exact weighted tail criterion.
-  - **Progress (2026-12-01, q=1):** The explicit complex carrier `exp(-1/s)exp(i/s)` has a nonzero saddle with rate `2 sqrt(2*pi)Re(sqrt(1-i))*sqrt(R)`; its Fourier-line data are Schwartz, but its inverse misses every `T_a`. This falsifies one cancellation attempt only. Full note: `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
-  - **Status:** Partial: reciprocal-phase q=1 excluded. Higher oscillation orders and signed multi-carrier cancellation remain open.
+  - **Progress (2026-12-01, q=1):** The local endpoint saddle for `exp(-1/s)exp(i/s)` predicts rate `2 sqrt(2*pi)Re(sqrt(1-i))*sqrt(R)`, and the Fourier-line transform has the expected rapid decay. Audit found the full inverse asymptotic is not established for an unspecified smooth cutoff. No `T_a` exclusion is currently claimed. Full note: `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
+  - **Status:** The Fourier-ray estimate remains plausible for the stated smooth compact carrier, but the inverse saddle calculation does not control the smooth cutoff transition. The previous claim that it is exponentially small was unsupported; exclusion from every `T_a` is unverified. Correction: `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
   - **Next investigation:** HP-03.62.102, phase `exp(i*c/s^q)` for `q>1`.
 
 - **HP-03.62.102 — Higher-order oscillatory boundary phase:**
@@ -239,6 +239,9 @@ and check whether its distinct saddle can cancel the leading term.
   - **Dependencies:** HP-03.62.64–.70, .100–.101; DLMF §2.4(iv); theta series Eq. (1.2.3); sector-specific steepest descent and Stokes analysis.
   - **Acceptance:** Prove either test-step membership for an explicit carrier or a nonzero saddle asymptotic with `log|phi|=-C R^alpha+o(R^alpha)`, `alpha<1`, including all-mode remainder and Fourier topology. Do not infer nonsynthesis from zero jets alone.
   - **Verification:** Independently solve the saddle equation and branch choices; show the original contour intersects the contributing steepest path; bound competing saddles, cutoff contributions, and all higher theta modes.
+  - **Progress (2026-12-01, p=1,q=2 formal saddle audit):** The leading endpoint saddle is `s0=(pi R)^(-1/3) exp(-i*pi/6)` and predicts action `-3*pi^(2/3)exp(-i*pi/6)R^(2/3)`, with flatness and quadratic-theta corrections of order `R^(1/3)`. This is only a formal local saddle: contour/Stokes selection, smooth-cutoff transition and mode sums remain unproved. The same cutoff gap was found in .101, so its full inverse exclusion is withdrawn pending a quantified cutoff estimate. Full note: `research/operators/HP03-62-higher-phase-saddle-audit.md`.
+  - **Status:** Partial formal saddle only; no carrier exclusion, test-space membership, or synthesis counterexample established.
+  - **Next investigation:** Specify a compact Gevrey cutoff and prove a transition bound under the nonlinear theta phase, then establish endpoint contour intersection and uniform mode summation. Re-audit q=1 using the same standard.
 
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem

@@ -1,8 +1,7 @@
-# HP-03.62.101 — A reciprocal-phase carrier remains outside `T_theta`
+# HP-03.62.101 — Reciprocal-phase carrier: endpoint saddle and cutoff gap
 
-Date: 2026-12-01. Status: explicit oscillatory carrier excluded from every
-test step; this falsifies one cancellation candidate, not the general
-oscillatory-carrier problem.
+Date: 2026-12-01. Status: local endpoint saddle derived; full inverse
+asymptotic and test-step exclusion unverified for the stated smooth cutoff.
 
 ## Question
 
@@ -68,25 +67,36 @@ In particular,
     log |I_1(R)|=-A sqrt(R)+O(log R),
     A=2 sqrt(2*pi) Re(sqrt(1-i))>0.
 
-Higher theta modes cannot cancel this saddle. On the real segment,
+For the endpoint saddle calculation, higher theta modes have a prospective
+absolute damping gap. On the real segment,
 `|exp(-beta/s)|=exp(-1/s)` and
 `sin(2s)>=3s/2`; therefore, up to polynomial factors,
 
     |I_n(R)| <= exp(-2*n*sqrt(3*pi*R/2)),  n>=2.
 
 Already the `n=2` rate is strictly larger than `A`: its square is `24*pi`,
-whereas `A^2=4*pi*(sqrt(2)+1)`. The sum over `n>=2` is consequently
-exponentially smaller than `I_1`. The theta coefficient correction is
-relative `O(R^-1)`, and the support away from `s=0` contributes
-`O(exp(-cR))`.
+whereas `A^2=4*pi*(sqrt(2)+1)`. This compares the absolute bounds to the
+formal endpoint rate, but does not establish dominance over the actual
+first-mode integral. The theta coefficient correction is relative `O(R^-1)`.
+**Correction (2026-12-01):** the claim that the
+contribution supported away from `s=0` is `O(exp(-cR))` does not follow from
+the stated assumption that `chi` is merely smooth. Nonstationary integration
+by parts gives `O_N(R^-N)` for each fixed N, which is not enough to compare
+that term with the exponentially small `exp(-A sqrt(R))` saddle. A particular
+Gevrey cutoff may provide a stretched-exponential estimate, but its order
+and constants must be checked against A. Consequently the displayed
+single-mode saddle remains a local endpoint calculation; the claimed
+asymptotic for the full `phi`, the all-mode dominance conclusion, and the
+exclusion from every `T_a` are not established for the cutoff class as
+stated. Retain those conclusions only conditionally on a proved cutoff-tail
+bound. The Fourier-line Schwartz claim also requires the transition
+regularity to be checked against the multiplier growth.
 
-Including the theta prefactor gives
-
-    log |phi(x)|=-A sqrt(R)+O(log R),  R=exp(2x).
-
-For every `a>0`, `exp(aR)|phi(x)| -> infinity`. The inverse misses every
-`T_a`; the oscillation improves the subleading saddle rate but does not
-approach the double-exponential tail required by the test space.
+If a cutoff-tail estimate smaller than this endpoint saddle and a valid
+all-mode comparison are supplied, the proposed conclusion would be
+`log |phi(x)|=-A sqrt(R)+O(log R)`, which would imply failure of every
+`T_a`. Those hypotheses are not established here; no test-step exclusion
+is claimed.
 
 ## Verification and limits
 

@@ -2817,13 +2817,20 @@ alter the single-saddle leading contribution.
 
 ## HP-03.62.101 — Reciprocal-phase oscillatory carrier
 
-For `rho(s)=exp(-(1-i)/s)chi(s)`, the Fourier-line transform remains
-Schwartz with the full Xi zero divisor. The displaced saddle has a
-nonvanishing leading coefficient and decay rate
-`2 sqrt(2*pi) Re(sqrt(1-i)) sqrt(R)`; all higher theta modes are separated
-by an absolute damping bound. The inverse misses every `T_a`, so this
-oscillatory cancellation attempt fails. General signed profiles remain
-open. Full calculation:
+For `rho(s)=exp(-(1-i)/s)chi(s)`, the endpoint Fourier-ray saddle has the
+stated `sqrt(R)` scale, but an audit found that the smooth cutoff assumption
+does not justify the claimed `O(exp(-cR))` transition bound. Repeated
+integration by parts gives only `O_N(R^-N)`, insufficient against the
+exponentially small saddle. The full inverse asymptotic and exclusion from
+every `T_a` are unverified until the cutoff is quantitatively specified.
+Correction and scope are recorded in
 `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
-Next test `exp(-1/s)exp(i c/s^q)` for `q>1`, where the oscillatory phase
-changes the saddle scale.
+
+HP-03.62.102 tests `rho(s)=exp(-1/s+i/s^2)chi(s)`. The local first-mode
+saddle predicts `s0=(pi R)^(-1/3)exp(-i*pi/6)` and action
+`-3*pi^(2/3)exp(-i*pi/6)R^(2/3)`, with lower-order `R^(1/3)` corrections.
+This remains a formal local calculation: saddle selection, cutoff tail and
+all-mode estimates are open. Full audit:
+`research/operators/HP03-62-higher-phase-saddle-audit.md`. Next specify a
+Gevrey cutoff with a verified transition bound, then retry the q=2 and q=1
+full-integral claims.

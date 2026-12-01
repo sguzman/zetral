@@ -2303,8 +2303,19 @@ Full derivation:
 
 ## 2026-12-01 — HP-03.62.101 reciprocal-phase carrier
 
-Tested the oscillatory endpoint `exp(-1/s)exp(i/s)`. Its complex saddle is
-nonzero with sublinear `sqrt(R)` decay; the Fourier-line transform remains
-Schwartz, but the inverse misses every theta-test step. This is one rejected
-candidate, not a general oscillatory no-go. Full derivation:
+Tested the oscillatory endpoint `exp(-1/s)exp(i/s)`. Its local complex saddle
+predicts sublinear `sqrt(R)` decay, and the Fourier-line transform has the
+expected rapid decay. A later audit found the smooth cutoff transition was
+not controlled, so exclusion from every theta-test step remains unverified.
+Full audit:
 `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
+
+## 2026-12-01 — HP-03.62.101–.102 cutoff and higher-phase audit
+
+Corrected the reciprocal-phase carrier note: smoothness alone gives
+superalgebraic nonstationary bounds, not the claimed exponentially small
+cutoff-transition term. This withdraws the full inverse-tail exclusion until
+a quantified cutoff is specified. For `exp(-1/s+i/s^2)`, derived the formal
+first-mode `R^(2/3)` saddle and identified the transition, Stokes and mode-sum
+gaps. No full carrier conclusion is claimed. Full audit:
+`research/operators/HP03-62-higher-phase-saddle-audit.md`.

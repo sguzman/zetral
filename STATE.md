@@ -1897,10 +1897,18 @@ manual and merit independent review. Full note:
 `research/operators/HP03-62-all-finite-flatness-boundary-carriers.md`.
 
 HP-03.62.101 tests the complex endpoint profile
-`exp(-1/s)exp(i/s)`. Its boundary quotient still saturates the vertical
-indicator and the zero-jet product is Schwartz on the Fourier line. The
-complex saddle has rate `2 sqrt(2*pi) Re(sqrt(1-i)) sqrt(R)`; higher theta
-modes have a strict gap, so the inverse remains outside every `T_a`. This
-rejects one oscillatory cancellation candidate only. The complex contour and
-mode-sum estimates remain manual. Full note:
+`exp(-1/s)exp(i/s)`. Its boundary quotient saturates the vertical indicator
+and the Fourier-ray endpoint transform has a stretched-exponential saddle.
+Audit found the smooth-cutoff transition was incorrectly claimed to be
+exponentially small: the stated regularity yields only `O_N(R^-N)` by
+integration by parts. Thus the full inverse asymptotic and exclusion from
+every `T_a` are unverified pending a quantified cutoff. Correction:
 `research/operators/HP03-62-oscillatory-boundary-carrier.md`.
+
+HP-03.62.102 derives the formal first-mode saddle for
+`exp(-1/s+i/s^2)chi(s)`: `s0=(pi R)^(-1/3)exp(-i*pi/6)` and leading action
+`-3*pi^(2/3)exp(-i*pi/6)R^(2/3)`. This is not a full asymptotic: Stokes
+selection, cutoff-transition bounds and all-mode summation remain open. Full
+audit: `research/operators/HP03-62-higher-phase-saddle-audit.md`. Next use
+an explicit Gevrey cutoff and prove its transition estimate before claiming
+any inverse tail result.
