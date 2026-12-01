@@ -9,7 +9,7 @@
 \newcommand{\sinc}{\operatorname{sinc}}
 \title{Small-Window Asymptotics for Weil-Form Differentiation Spectra}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -397,6 +397,85 @@ $O(at)=iat/3+O_\theta(a/c+a^3)$ on bounded $t$ sets.
 The equation first implies $t-\tau=O_\theta(a^2)$ and then the
 stated bounded-branch expansion. At $\theta=0$ the root is
 exactly zero. This proves Theorem~\ref{th:phase}.
+
+\section{Phase flow and transition regimes}
+For a fixed sufficiently small $a$, put $A=X/a$ and
+$B_{\rm ph}=Y$ (the latter is a scalar function, not the
+logarithmic operator $B$). The continuous phase lift
+$\vartheta(s)=2\arg(B_{\rm ph}+iA)$ satisfies
+\[
+\vartheta'(s)=
+\frac{2(A'B_{\rm ph}-AB_{\rm ph}')}{A^2+B_{\rm ph}^2}>0.
+\]
+Consequently along each continuous real eigenvalue branch,
+\[
+\frac{ds}{d\theta}=
+\frac{A^2+B_{\rm ph}^2}{2(A'B_{\rm ph}-AB_{\rm ph}')}>0.
+\]
+The denominators are nonzero by the Wronskian argument.
+Between consecutive roots of a given phase the continuous
+lift increases by exactly $2\pi$, since any intermediate
+multiple would give another root of that phase.
+Thus precisely one root of every distinct phase occurs
+in that open interval. A full phase cycle advances a
+continuously labeled branch to the next root whenever
+that root exists. This is the standard extension-theoretic
+flow mechanism, not a claim of originality. Strictly positive
+rank is not a continuous label across the zero crossing.
+
+The first-order correction $D(r)$ is strictly positive
+for every $r>0$. To see this put $x=2r$. On $(0,\pi]$,
+the derivative of $\Si(x)-\sin x$ is
+$(\sin x-x\cos x)/x>0$, since the numerator starts at
+zero and has derivative $x\sin x>0$ in the interior.
+For $x\ge\pi$, the successive minima of $\Si$ occur
+at even multiples of $\pi$ and increase by the strictly
+decreasing absolute half-period integrals.
+In particular
+\[
+\Si(x)\ge\Si(2\pi)
+\ge \pi/2-\pi^3/144-2/\pi.
+\]
+For the final inequality use $\sin t/t\ge1-t^2/6$
+on $[0,\pi/2]$, discard the positive remainder of
+the first half-period, and bound the next negative
+half-period by $2/\pi$.
+This crude bound alone is below one; to sharpen it,
+retain the positive integral over $[\pi/2,\pi]$,
+which is at least $1/\pi$, since $\sin t\ge0$ there
+and $1/t\ge1/\pi$. Thus
+$\Si(2\pi)\ge\pi/2-\pi^3/144-1/\pi>1$.
+It follows that $\Si(x)-\sin x>0$ also for $x\ge\pi$.
+Positivity of the coefficient does not imply a uniform
+sign of the actual displacement at targets tending to
+zero under the absolute error estimate.
+
+For a moving phase near $\pi$ write
+$\kappa_a=\cot(\theta(a)/2)/a$.
+Then $\alpha=\operatorname{arccot}\kappa_a\in(0,\pi)$,
+with the inverse cotangent taken on that interval.
+If $\kappa_a\to\kappa\in\mathbb R$, the fixed-index
+scaled limit is $(n-1)\pi+\operatorname{arccot}\kappa$.
+Equivalently $(\theta-\pi)/a\to\delta$ gives
+$\kappa=-\delta/2$. If
+$\kappa_a=\kappa+b/\ell+O(\ell^{-2})$, the correction
+relative to the fixed limiting target $r$ is
+$[D(r)-b/(1+\kappa^2)]/\ell$.
+Mere convergence of $\kappa_a$ does not give that
+first-order expansion at a fixed target.
+For $\kappa_a\to+\infty$ or $-\infty$, the angle
+tends to zero or $\pi$, respectively.
+For fixed $\theta\ne\pi$, the noncentral integer-labeled
+signed roots for $k\ne0$ obey
+\[
+s_k=k\pi+\Si(2k\pi)/(2\ell)+O_{k,\theta}(\ell^{-2}).
+\]
+Here the signed central root is separate; the exact
+angle target differs from $k\pi$ by $O_\theta(a)$,
+which is absorbed in the displayed error.
+It is positive for $0<\theta<\pi$ and negative for
+$\pi<\theta<2\pi$ at sufficiently small $a$.
+The positive-index shift must be retained.
 
 \section{Discussion and verification boundary}
 The two coefficients in the phase-$\pi$ expansion have approximate
