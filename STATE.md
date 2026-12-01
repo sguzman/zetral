@@ -149,10 +149,11 @@ HP-03.62.45 generalizes the construction: if an entire multiplier
 `G(lambda)=sum b_m lambda^m` satisfies
 `sum |b_m|m!delta^(-m)<infinity` for a disk of `T_a`-holomorphy of the
 translate curve, then `sum (-1)^m b_m w^(m)` lies in the translate closure
-and has quotient `G`. Every entire function of order below one satisfies
-this coefficient condition. Necessity and comparison with all Xi-divisor
-quotients remain open; large point-mass translates explicitly show the
-coefficient condition is not necessary. Full argument:
+and has quotient `G`. The coefficient condition forces exponential type at
+most `delta`, and every entire function of type strictly below `delta`
+satisfies it; the endpoint depends on the coefficient sum. Necessity and
+comparison with all Xi-divisor quotients remain open; large point-mass
+translates explicitly show the condition is not necessary. Full argument:
 `research/operators/HP03-62-analytic-multiplier-class.md`.
 
 HP-03.62.46 proves that integrating the holomorphic translate curve against

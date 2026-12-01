@@ -29,10 +29,12 @@ combinations of real translates of `w`, and satisfies
 
     L_(phi_G)(lambda)=G(lambda)L_w(lambda).
 
-Every entire function of finite order strictly less than one satisfies (1)
-for every fixed `delta>0`. This is a broad sufficient multiplier class; it
-does not characterize the translate closure or all quotients compatible
-with the Xi zero divisor.
+Every entire function of exponential type strictly less than `delta`
+satisfies (1), so in particular every entire function of order strictly
+less than one does. Conversely, (1) forces exponential type at most
+`delta`. The exact boundary case depends on the coefficient sum. This is a
+broad sufficient multiplier class; it does not characterize the translate
+closure or all quotients compatible with the Xi zero divisor.
 
 ## Proof
 
@@ -52,19 +54,25 @@ The Laplace functional at each fixed complex `lambda` is continuous on
 `L_(w^(m))(lambda)=(-lambda)^m L_w(lambda)`. Applying this functional to
 the convergent series gives the stated factorization.
 
-For the order claim, suppose `G` has order `rho<1`. Choose
-`rho<rho'<1`. By the definition of order, for all sufficiently large `r`,
-`M_G(r)<=exp(C r^rho')` for some `C`. Cauchy's coefficient estimate with
-`r=m^(1/rho')` gives
+If (1) holds, put `c_m=|b_m|m!delta^(-m)`. Then
 
-    |b_m| <= exp(Cm) m^(-m/rho').
+    |G(lambda)| <= sum_m c_m (delta |lambda|)^m/m!
+                <= (sum_m c_m) exp(delta |lambda|),
 
-Stirling's estimate then bounds the `m`th summand of (1) by
+so `G` has exponential type at most `delta`.
 
-    exp(-(1/rho'-1)m log(m) + O_delta(m)),
+Conversely, suppose the exponential type
+`sigma_G=limsup_(r->infinity) log M_G(r)/r` is strictly below `delta`.
+Choose `sigma_G<tau<delta`. For some constant `C`,
+`M_G(r)<=C exp(tau*r)` for every `r>=0`. Cauchy's coefficient estimate
+at `r=m/tau` and Stirling's upper bound imply
 
-which is summable because `1/rho'-1>0`. Polynomials satisfy (1)
-immediately.
+    |b_m| m! delta^(-m)
+      <= C' sqrt(m) (tau/delta)^m.
+
+The right side is summable, proving (1). Entire functions of order below
+one have exponential type zero, so the former corollary follows. At the
+boundary `sigma_G=delta`, (1) can hold or fail depending on the coefficients.
 
 ## Limits and falsification targets
 
@@ -76,9 +84,10 @@ immediately.
   `( |R|/delta )^m` and the series diverges. Yet `G L_w` is the transform of
   the single translate `w(.-R)`. Thus (1) is not a necessary criterion for
   translate-closure membership.
-- The order-below-one corollary is not itself a compact-support exclusion:
-  some multipliers in the class are compactly supported distribution
-  transforms. HP-03.62.44 supplies a member of this class that is not.
+- The exponential-type-below-`delta` corollary is not itself a
+  compact-support exclusion: some multipliers in the class are transforms
+  of compactly supported distributions, while HP-03.62.44 and HP-03.62.46
+  supply members that are not.
 - Every resulting `phi_G` inherits the zeros of `L_w`, but the argument says
   nothing about arbitrary `phi` with that zero divisor.
 - No RH proof, positive metric, self-adjoint operator, spectral
