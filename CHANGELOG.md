@@ -16,6 +16,16 @@ The failed transfer is preserved. Records:
 `research/operators/HP03-62-phase-density-mixed-completeness.md`, and
 `research/operators/HP03-62-biorthogonal-completeness-polynomial-phase.md`.
 
+## 2026-11-30 — HP-03.62.13 small-gap/Riesz audit
+
+Checked Lamzouri's recent unconditional small-gap theorem against the
+uniform-separation condition for a Riesz family of Sonine kernels. The
+theorem gives a fixed upper bound for many phase gaps, not phase clustering
+with separation tending to zero, so it does not decide the Riesz question.
+The sharper zero-spacing criterion and standard kernel-correlation identity
+are recorded with the preprint's scope and caveats in
+`research/operators/HP03-62-small-gap-riesz-obstruction-audit.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes

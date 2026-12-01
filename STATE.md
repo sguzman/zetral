@@ -127,6 +127,12 @@ bound and divergent sum by the logarithmic phase asymptotic. For the
 pair-deleted zeta evaluator system this is conditional on RH and simplicity;
 mixed completeness and Riesz bounds remain open. Full transfer:
 `research/operators/HP03-62-biorthogonal-completeness-polynomial-phase.md`.
+HP-03.62.13 checked a Nov 2026 small-gap preprint against the Riesz
+separation test. Its positive-proportion bound at `0.7892` yields only a
+fixed upper bound on many Sonine phase gaps; it does not force gaps tending
+to zero or violate a Riesz inequality. Thus this route has not falsified the
+candidate. Full implication audit:
+`research/operators/HP03-62-small-gap-riesz-obstruction-audit.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

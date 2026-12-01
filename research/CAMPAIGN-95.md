@@ -1722,11 +1722,23 @@ Burnol's pair-deleted projected evaluators, this is conditional on RH and
 simple zeros. It proves no mixed-system completeness or Riesz bounds. Full
 transfer and assumptions: `research/operators/HP03-62-biorthogonal-completeness-polynomial-phase.md`.
 
+**Negative audit (HP-03.62.13).** A current Lamzouri preprint proves that
+unconditionally a positive proportion of consecutive zeta-zero gaps are at
+most `2 pi * 0.7892/log T`. Mapping these through the Sonine phase gives an
+upper bound of about `0.7892 pi` on many phase gaps. This does not falsify a
+Riesz family: the Riesz obstruction needs phase gaps tending to zero (or a
+direct uniform synthesis failure), while the theorem gives a fixed upper
+bound and no such lower-gap sequence. The needed gap criterion and exact
+kernel-correlation comparison are recorded at
+`research/operators/HP03-62-small-gap-riesz-obstruction-audit.md`.
+
 **Next precise question.** First establish or disprove the Riesz-basis
 property of the normalized Burnol quotient family. The projected-frame route
 now reduces to proving or disproving that one allowed pair-deleted evaluator
 system is a Riesz basis in `widehat{K_1}`; seek uniform Riesz bounds or a
-sequence violating one. Mixed-system completeness remains open; do not
+sequence violating one. In particular, attempt the sharper spacing test
+`liminf (gamma_(n+1)-gamma_n) log(gamma_n)=0`; the current small-gap result
+does not imply it. Mixed-system completeness remains open; do not
 infer it from biorthogonal completeness or apply BBB Theorem 1.5, whose
 bounded-phase hypothesis fails. The primal/dual norm-product test remains
 independent. If the Riesz property fails, all uniformly
