@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Prime-shift boundary cancellation and rigidity at the largest ordinary spectral scale}
 \author{Zetral Research Project}
-\date{Candidate draft 0.2}
+\date{Candidate draft 0.3}
 \begin{document}
 \maketitle
 We use the localized ordinary Weil form of Suzuki
@@ -469,11 +469,221 @@ prime locations or a fixed zero system. It demonstrates
 the insufficiency of those untwisted assumptions,
 not saturation of the zeta Weil operator.
 
+\section{Separated-endpoint zero identity}
+For fixed compact smooth positive-half-line profiles
+$g_R,g_L$, take the physical trials
+$f_R(x)=e^{i\omega x}g_R(a-x)$ and
+$f_L(x)=e^{i\omega x}g_L(x+a)$ with disjoint supports
+for large $a$. Put $W=g_R*\overline{g_L}$ and
+$z=u+id=(\rho-1/2)/i$.
+Direct substitution in the paired Weil formula gives
+\[
+F_{f_R}(z)\overline{F_{f_L}(\bar z)}
+=e^{2ia(z+\omega)}\int W(r)e^{-i(z+\omega)r}\,dr.
+\]
+In this orientation the growing exponential corresponds
+to $d<0$, or $\Re\rho>1/2$.
+Define the twisted prime measure
+\[
+\mu_{a,\omega}=\sum_n e^{-a}
+\frac{\Lambda(n)}{\sqrt n}e^{i\omega\log n}\delta_{r_n}.
+\]
+On disjoint supports the archimedean kernel is
+$-k(|x-y|)$, with no diagonal multiplier term.
+Comparison of the arithmetic cross form with the
+paired-zero identity yields
+\begin{align*}
+\int W\,d\mu_{a,\omega}
+={}&e^{-a}\int W(r)e^{i\omega(2a-r)}
+ [2\cosh((2a-r)/2)-k(2a-r)]\,dr\\
+&-\sum_z m_z e^{-a+2ia(z+\omega)}
+ \int W(r)e^{-i(z+\omega)r}\,dr.
+\end{align*}
+The positive shift is counted once. The identity
+extends to arbitrary fixed $W\in C_c^\infty(0,\infty)$
+by taking $g_L=\bar W$ and $g_R$ a positive-side
+smooth approximate identity, for fixed $a$ exceeding
+the support and sufficiently small approximation width.
+The convolution tests converge in every smooth norm
+on a common compact support. Integration by parts
+provides uniform inverse-power decay in $|u+\omega|$
+over the closed strip, and the classical local zero
+count gives a summable majorant for fixed $a,\omega$.
+This is a test-function identity, not a pointwise
+expansion of the atomic prime measure.
+
+The scaled boundary integral equals
+$e^{2ia\omega}\int W(r)e^{-r/2-i\omega r}\,dr
++O_W(e^{-2a})$, since the secondary pole and the
+archimedean kernel are uniformly of the latter order
+on the fixed support. Consequently for any fixed $p>1$
+(integer $p$ suffices), writing $\beta=\Re\rho$ and
+$L_\omega=\log(2+|\omega|)$,
+\[
+\left|\int W\,d\mu_{a,\omega}\right|
+\le C_{W,p}[(1+|\omega|)^{-p}+e^{-2a}+Z_{a,\omega,p}],
+\]
+\[
+Z_{a,\omega,p}=\sum_z m_z e^{-2a(1-\beta)}
+(1+|u+\omega|)^{-p}.
+\]
+The unattenuated weighted count is at most $C_pL_\omega$,
+by unit-bin summation of the local logarithmic count.
+Its tail for $|u+\omega|>R$, $R\ge1$, is bounded by
+$C_p[L_\omega+\log(2+R)](1+R)^{1-p}$.
+These estimates retain the critical-line zeros.
+
+\section{Carrier exclusion and local zero geometry}
+The classical Korobov--Vinogradov zero-free region
+gives, with some positive constant $c_0$,
+\[
+1-\beta\ge
+\frac{c_0}{(\log(3+|u|))^{2/3}
+(\log\log(3+|u|))^{1/3}}.
+\]
+Reduce the constant if necessary on a bounded ordinate
+range. No numerical constant is asserted.
+Take $R=a^4$, fixed integer $p\ge3$, and divergent
+carriers satisfying
+$L_\omega\le c_1a^{3/2}/(\log a)^2$.
+The far tail tends to zero. On the local window the
+zero-free bound gives $a(1-\beta)\ge
+c_2c_1^{-2/3}\log a$ for large $a$.
+Choose $c_1$ small enough that $2c_2c_1^{-2/3}>3$;
+then the local sum is $O(L_\omega a^{-3})$.
+The boundary integral vanishes as the carrier diverges.
+Thus every fixed compact smooth test has
+$\int W\,d\mu_{a,\omega}\to0$ in this regime.
+The untwisted measures are uniformly tight by Chebyshev
+and converge weakly to $e^{-r/2}dr$; twisted limits
+are dominated by that density. Therefore every
+subsequential twisted density is zero in this range.
+This is a fixed-test exclusion, not a uniform
+band-restricted operator norm estimate.
+
+Call a phase density $\phi$ attainable at cost $\tau$
+if along expanding windows and divergent carriers
+$\mu_{a,\omega}$ converges weakly to
+$\phi(r)e^{-r/2}dr$, $|\phi|\le1$, and
+$e^{-a}L_\omega\to\tau$.
+If $\phi$ is nonzero, choose a fixed smooth detecting
+test. For any fixed $\theta>0$, take
+$R=L_\omega^\theta$ and integer $p>1+1/\theta$.
+The far tail vanishes, leaving a positive lower bound
+on the local weighted zero sum. The local count bound
+then forces at least one zero with
+\[
+|u+\omega|\le L_\omega^\theta,\qquad
+2a(1-\beta)\le\log L_\omega+C_{W,p}.
+\]
+If $\limsup(\log L_\omega)/a=\kappa<1$,
+these zeros have $\liminf\beta\ge1-\kappa/2$;
+if $\log L_\omega=o(a)$ they approach the right edge.
+At zero cost, the inequality forces
+$2a(\beta-1/2)\ge\log(e^a/L_\omega)-C_{W,p}\to\infty$,
+but does not necessarily force a fixed positive
+deviation. Positive cost alone need not make the
+detecting zero nonreal in ordinate coordinates.
+For a global deviation supremum $B<1/2$, the same
+weighted count shows that $L_\omega=o(e^{(1-2B)a})$
+excludes any nonzero limiting density.
+
+\section{Nonreal mass necessity for positive gain}
+For an attainable density define the compact Hankel
+operator $K_\phi$ with kernel
+$e^{-(t+s)/2}\phi(t+s)$ on the positive half-line.
+Its norm is at most one by domination by $h\otimes h$.
+The companion phase-limit argument (Campaign XXVII)
+gives fixed smooth endpoint envelopes of unit norm
+whose modulated ordinary Rayleigh depths are at least
+$ce^a$ along the realizing sequence whenever
+$\|K_\phi\|-\tau>0$. Here we use this implication
+only; the converse and its proof belong to P18-B.
+For these physical trials, the real ordinates contribute
+nonnegative squares. A conjugate pair $u\pm id$,
+$d>0$, has negative contribution bounded in magnitude
+by $(m_z/2)|F_f(u+id)-F_f(u-id)|^2$.
+The difference weight in the physical integral is
+$-2\sinh(dx)$. For fixed endpoint envelopes,
+its first $p$ derivatives in endpoint coordinates
+are bounded by $C_p\min(1,ad)e^{ad}$ on the support
+for $a\ge1$ and $0<d\le1/2$.
+Integration by parts in the real carrier coordinate
+therefore gives
+\[
+|F_f(u+id)-F_f(u-id)|
+\le C_{G,p}\min(1,ad)e^{ad}
+(1+|u+\omega|)^{-p}.
+\]
+The normalized negative trial depth forces
+\[
+\sum_{u+id:\,d>0}m_z\min(1,ad)^2
+e^{-(1-2d)a}(1+|u+\omega|)^{-2p}\ge c_{G,p}>0 .
+\]
+For any fixed $\theta>0$, choose $2p>1+1/\theta$;
+the preceding local count tail bound removes the
+complement of $|u+\omega|\le L_\omega^\theta$
+with vanishing error. If $d_a$ is the maximum
+positive deviation in this nonempty local set, then
+\[
+\min(1,ad_a)^2e^{2ad_a}\ge c'_{G,p}e^a/L_\omega.
+\]
+Positive gain has $\tau<1$, so the right side
+is bounded away from zero. Hence $\liminf ad_a>0$,
+and $ad_a\to\infty$ at zero cost.
+
+Assume separately the unproved narrowing hypothesis
+\[
+\lim_{T\to\infty}\sup_{|\Im\rho|\ge T}
+|\Re\rho-1/2|\log\log(3+|\Im\rho|)=0.
+\]
+Then no attainable positive-gain model exists:
+the local detecting-zero condition and bounded cost
+force $\log L_\omega/a\to1$, since the selected
+zero has real part tending to $1/2$.
+Throughout the polylogarithmic carrier window the
+log-log height divided by $a$ tends uniformly to one.
+The narrowing hypothesis would imply $ad_a\to0$,
+contradicting the nonreal mass necessity.
+Using the companion variational converse (Campaign
+XXVII) this implies $\limsup e^{-a}N_1(a)=0$.
+This is conditional on the narrowing hypothesis
+and that converse, and does not imply a smaller
+ordinary exponential growth rate.
+
+\section{Rarity at submaximal carrier scales}
+Fix a smooth compact detecting test $W$, a threshold
+$\epsilon>0$, and $0<\kappa<\kappa'<1$.
+For $a,T\to\infty$ with
+$\log\log(2+2T)\le\kappa a$, a carrier
+$\omega\in[T,2T]$ with
+$|\int W\,d\mu_{a,\omega}|\ge\epsilon$
+must lie within $R=(\log(2+T))^\theta$ of the opposite
+signed ordinate of a zero with
+$\beta>\sigma_0=1-\kappa'/2$.
+Indeed the far tail vanishes uniformly for
+$p>1+1/\theta$, and in the absence of such a local
+zero the local sum is at most
+$C_p e^{-(\kappa'-\kappa)a}$.
+By conjugation symmetry and the classical Ingham
+fixed-$\sigma$ density estimate
+$N(\sigma,T)\le T^{3(1-\sigma)/(2-\sigma)+o(1)}$,
+the union of these intervals has measure at most
+\[
+2R N(\sigma_0,3T)\le T^{3\kappa'/(2+\kappa')+o(1)}.
+\]
+The exponent is strictly below one. Reflection gives
+the analogous negative-carrier bound. This proves
+rarity, not pointwise exclusion; no fixed-$\sigma$
+estimate is used with a varying $\sigma\downarrow1/2$.
+
 \section{Scope}
-Campaigns XXV--XXVI are integrated. Zero-side constraints
-from Campaign XXVIII remain to be incorporated here.
+Campaigns XXV, XXVI and XXVIII are integrated.
 The lattice countermodel overlaps P03 and is not an
-independent fixed-zero-system construction.
+independent fixed-zero-system construction. The conditional
+narrowing implication uses the companion phase-limit
+variational characterization, not an independent proof
+of its converse.
 The phase variational characterization and spectral
 excision/decoupling will be separate companion drafts
 in cluster P18. No actual deep state, RH proof,
