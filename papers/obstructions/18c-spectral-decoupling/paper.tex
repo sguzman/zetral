@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Parity transfer and finite-mode decoupling of ordinary localized Weil spectra}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 Use the localized closed Weil form and compact smooth
@@ -274,11 +274,248 @@ pairs the error-free comparison holds after a
 fixed enlargement. This is compatible with
 distinct oscillatory same-window parity prefactors.
 
+\section{Exact finite-zero excision}
+Let $F$ be a fixed finite reflection-invariant collection
+of nonreal conjugate pairs, with full multiplicities,
+and write $q=q_F+q_{\rm rem}$. The remaining nonreal
+deviations are at most $b$. The removed form is bounded
+and finite rank at each fixed window, so the remainder
+is closed and semibounded on the same compactly
+embedded form domain. Let $K_{F,a}$ be the common
+kernel of all selected evaluations. The restricted
+form on $V_a\cap K_{F,a}$ is closed and densely defined
+in $K_{F,a}$: the finite evaluation map on compact
+smooth tests is surjective by distinct exponential
+independence, and subtracting a fixed smooth right
+inverse from approximating tests enforces the kernel.
+The same argument gives form-core approximation there.
+
+For a compact even annihilator start with $v_0=m_0^2$
+from the preceding sinc construction. It tends to
+one on both real tails, has compact convolution
+support radius two, and has margin
+$1-v_0(t)\asymp(1+|t|)^{-3}$.
+Use the same shifted cardinal correction with targets
+$-v_0(z_j)$ at the selected nodes, now symmetrizing
+for reality and evenness. For sufficiently large fixed
+shift the correction is smaller than half the real
+margin. The resulting entire even multiplier $v$
+satisfies
+\[
+v(z_j)=0,\quad |v(t)|\le1\ (t\in\mathbb R),\quad
+v(t)\to1,\quad
+|1-v(z)^2|\le C_F(1+|\Re z|)^{-3}
+\]
+on the strip for the last estimate. Its convolution
+support radius $H_F$ is finite, depending on the nodes.
+For an empty selected set use the base.
+The convolution $T_F$ is injective, preserves parity,
+contracts ordinary and log norms and maps $V_a$ into
+$V_{a+H_F}\cap K_{F,a+H_F}$, by the same core and
+evaluation-continuity argument as above.
+
+In the remainder form difference, real terms are
+nonpositive and the other terms are bounded by the
+summable strip deficit and $I_a(b)$. Hence
+\[
+q_{{\rm rem},a+H_F}(T_Ff)\le q_{{\rm rem},a}(f)
++E_F(a)\|f\|^2,\qquad E_F(a)=C_F I_a(b).
+\]
+Use zero error if $b=0$, and $O_{F,b}(e^{2ba})$
+otherwise. This also applies when annihilating a subset
+of the removed nodes, since only the remainder terms
+enter the difference. If $N_{{\rm rem},j}$ and
+$N_{{\rm ker},j}$ are the respective ordinary depths,
+minmax gives
+\[
+N_{{\rm ker},j}(a)\le N_{{\rm rem},j}(a),\qquad
+N_{{\rm ker},j}(a+H_F)\ge
+(N_{{\rm rem},j}(a)-E_F(a))_+.
+\]
+The comparison preserves the entire dimension and
+holds separately in either parity. The full form agrees
+with the remainder on the kernel, hence its depths
+dominate the kernel depths. No reverse full comparison
+or same-window relative comparison follows here.
+
+\section{Smooth dual profiles and shifted inertia}
+Assume the selected set is nonempty, containing $r$
+distinct conjugate pairs (including both signed real
+coordinates), with $d_j\ge d_{\min}>b$.
+For upper nodes $z_j=u_j+id_j$ put $\alpha_j=d_j+iu_j$.
+The normalized ordinary evaluation columns are
+$\ell_{j,a}(x)=e^{-\alpha_j(x+a)}$ and
+$r_{j,a}(x)=e^{-\bar\alpha_j(a-x)}$ on the window.
+With first-slot-linear inner products their evaluation
+coordinates are $e^{-d_ja+iu_ja}F_f(z_j)$ and
+$e^{-d_ja-iu_ja}F_f(\bar z_j)$.
+The synthesis Gram tends to the positive block
+diagonal Cauchy Gram of the companion boundary
+manuscript. Let $C_a$ be the coordinate map, uniformly
+bounded for large $a$.
+
+Approximate the limiting half-line columns by fixed
+compact smooth profiles sufficiently closely that
+their cross Gram with the limiting columns remains
+invertible. Translate and reflect the profiles to
+the physical endpoints, giving synthesis $E_a^s$.
+The finite matrix $C_a E_a^s$ tends to that invertible
+cross Gram by exponential tails and compact supports.
+Thus $W_a=E_a^s(C_a E_a^s)^{-1}$ is a smooth right
+inverse with uniformly bounded ordinary norm.
+The decomposition $f=W_ac+k$, $c=C_af$, $k\in K_{F,a}$,
+is an algebraic isomorphism on the form domain,
+uniformly bounded in both directions in ordinary
+direct-sum norms; it need not be orthogonal.
+
+Integration by parts in the fixed smooth envelopes
+gives for every fixed integer $p>1$
+\[
+|F_{W_ac}(u+id)|\le C_{F,p}e^{a|d|}
+(1+|u|)^{-p}\|c\|,\quad |d|\le1/2.
+\]
+The local zero count and evaluation norm bound
+therefore imply
+\[
+|q_{\rm rem}(W_ac,f)|\le C_F e^{ba}\sqrt{I_a(b)}
+\|c\|\|f\|.
+\]
+The sum with one smooth dual argument is absolutely
+ordinary-norm bounded, and agrees with the form
+by smooth approximation. This is not a bound for
+two arbitrary ordinary vectors. Put
+$L_a=1+e^{ba}\sqrt{I_a(b)}$.
+The remainder dual block and mixed block are
+$O_F(L_a)$.
+
+For the shifted form $q+t\|\cdot\|^2$ the finite
+coordinate block is $A_a(t)=D_a+E_a(t)$ with
+$\|E_a(t)\|\le C_F(L_a+t)$, where $D_a$ is the
+selected paired matrix with eigenvalues
+$\pm m_j e^{2d_ja}$. The mixed map $J_a(t)$ from
+the kernel into the finite coordinates has the same
+bound, and the kernel block is exactly
+$q_{\rm rem}(k)+t\|k\|^2$.
+When $C_F(L_a+t)e^{-2d_{\min}a}\le1/2$,
+Neumann inversion and straight-line homotopy give
+$\|A_a(t)^{-1}\|\le2e^{-2d_{\min}a}$ and inertia
+$(r,r)$. Completing the square by the bounded
+triangular coordinate change leaves the kernel form
+minus the Schur correction
+$\langle A_a(t)^{-1}J_a(t)k,J_a(t)k\rangle$.
+The latter has ordinary norm at most
+\[
+\Delta_a(t)=C'_F(L_a+t)^2e^{-2d_{\min}a}.
+\]
+No inverse of the remainder is used. Additivity
+of negative index for the resulting direct sum
+follows by projecting any strictly negative space
+onto the negative spectral subspaces of its two
+blocks; the projection is injective. The reverse
+bound is the sum of their actual negative spaces.
+Writing $n(a,t)$ for strict counts of depths above
+$t$, comparison with $\pm\Delta_a(t)$ yields
+\[
+r+n_{\rm ker}(a,t+\Delta_a(t))\le n_{\rm full}(a,t)
+\le r+n_{\rm ker}(a,t-\Delta_a(t))
+\]
+when $t\ge\Delta_a(t)$ and the inverse condition
+holds. Strict thresholds are preserved at equality.
+At $t=e^{sa}$ for $2b<s<2d_{\min}$, the correction
+is $o(t)$, including when the residual spectrum
+itself has anomalous deep modes.
+
+Reflection permutes the evaluation coordinates by
+interchanging left at $u$ and right at $-u$.
+For the coordinate involution $J$, replace $W_a$
+by $(W_a+RW_aJ)/2$ to make it equivariant without
+changing the right-inverse property or smooth
+bounds. Each reflection quartet gives one negative
+and one positive finite coordinate direction per
+parity. The shifted count inequalities therefore
+hold separately with $r/2$ instead of $r$.
+
+\section{Additive ordinary exponential rate counts}
+For a form $Q$ define the fixed-index rates
+$s_j^+(Q)=\limsup a^{-1}\log(1+N_{Q,j}(a))$
+and $s_j^-(Q)$ using liminf. They are finite by
+the coarse full bound and bounded finite removal.
+Fix $s>2b$ distinct from every selected rate $2d_j$.
+Let $F_{\rm high}$ consist of selected pairs with
+$2d_j>s$, and $r_s$ be their number. The remaining
+selected finite form has ordinary norm $O(e^{s_{\rm low}a})$
+with $s_{\rm low}<s$, or is zero if empty.
+Removing it perturbs every negative depth by at
+most this norm by minmax.
+
+For $s'>s$ below every high rate, apply the preceding
+Schur comparison to $q'=q_{\rm rem}+q_{F_{\rm high}}$
+at $t=e^{s'a}$. It gives the high count $r_s$ plus
+the residual kernel count with threshold error $o(t)$.
+If the high set is empty take its kernel to be the
+whole space and error zero. The even annihilator for
+the high set gives the preceding residual-to-kernel
+comparison at a fixed enlargement, with error
+$O(e^{2ba})$ (zero at $b=0$).
+
+It follows for either sign $\pm$ that
+\[
+s_j^\pm(q)>s\quad\Longleftrightarrow\quad
+j\le r_s\ \text{ or }\
+[j>r_s\ \text{ and }\ s_{j-r_s}^\pm(q_{\rm rem})>s].
+\]
+For the forward implication with $j>r_s$, choose
+$s'$ between $s$ and the full rate and below the
+high rates. Along a realizing subsequence for limsup
+(or eventually for liminf) the full depth exceeds
+$e^{s'a}$ by a divergent factor. Removing the low
+block is negligible; the upper count comparison
+then forces $j-r_s$ residual kernel depths above
+$e^{s'a}(1-o(1))$. Unrestricted residual depths
+dominate them. For the converse with $j\le r_s$,
+the lower count comparison alone gives those
+directions at every sufficiently large window.
+For $j>r_s$ and residual rate above $s$, choose
+$s'$ strictly below the residual rate and high
+rates. Transfer its actual negative space by the
+annihilator to windows $a+H_F$; its divergent
+depth margin absorbs both the fixed exponential
+shift factor and the additive error. The lower
+Schur count supplies $j$ directions there, and
+adding back the low block is negligible.
+For liminf the fixed shifted windows cover all
+sufficiently large windows, so the eventual margin
+is preserved.
+
+Thus above $2b$ the full limsup and liminf rate
+multisets are the ordered unions of the respective
+residual rates and the finite genuine rates $2d_j$,
+with one entry per distinct pair, not per multiplicity.
+Strict counts at thresholds outside the finite
+exceptional set determine all ordered rates above
+$2b$ by approaching from either side. Infinite
+counts are permitted. The same argument holds in
+each parity with half the genuine count.
+The residual sign-filter comparison pairs its
+anomalous parity rates above $2b$; real terms are
+nonpositive and the other error has exponent $2b$.
+
+For two cutoffs $B_{\rm tail}<b_1<b_2$ the residual
+forms differ by finitely many terms of ordinary norm
+$O(e^{2b_2a})$. Hence their fixed-index rates above
+$2b_2$ agree. At every threshold $s>2B_{\rm tail}$
+the residual anomaly count can consequently be
+defined independently of any removal cutoff
+$B_{\rm tail}<b<s/2$. Away from selected rates the
+full count is the genuine finite count plus this
+residual count. The decomposition does not bound
+the residual rate by the tail threshold, and does
+not add actual same-window eigenvalue magnitudes
+or equal-scale oscillating prefactors.
+
 \section{Scope}
-Campaign XXX is integrated. Finite-mode excision
-and additive ordinary spectral rates (Campaign XXXI)
-and same-window decoupling (Campaign XXXII) remain
-to be incorporated. The interpolated filter depends
+Campaigns XXX--XXXI are integrated. Same-window
+decoupling (Campaign XXXII) remains to be incorporated. The interpolated filter depends
 on hypothetical exact fast-node locations; it is
 not an arithmetic-only procedure for unknown zeros.
 No same-window relative pairing at smaller scales,
