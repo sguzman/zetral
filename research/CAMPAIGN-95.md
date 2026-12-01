@@ -2063,7 +2063,9 @@ entire `G(lambda)=sum b_m lambda^m`, the weighted coefficient condition
 `sum (-1)^m b_m w^(m)`, membership in the closed translate span, and
 transform quotient `G`. Every entire function of order less than one meets
 this condition. The criterion is sufficient only; its necessity and
-coverage of arbitrary Xi-divisor quotients are open. Full proof and scope:
+coverage of arbitrary Xi-divisor quotients are open. A large point-mass
+translate explicitly fails the coefficient condition while lying in the
+translate span, falsifying necessity. Full proof and scope:
 `research/operators/HP03-62-analytic-multiplier-class.md`.
 
 Also retain the Burnol mixed-completeness

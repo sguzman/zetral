@@ -151,7 +151,8 @@ HP-03.62.45 generalizes the construction: if an entire multiplier
 translate curve, then `sum (-1)^m b_m w^(m)` lies in the translate closure
 and has quotient `G`. Every entire function of order below one satisfies
 this coefficient condition. Necessity and comparison with all Xi-divisor
-quotients remain open. Full argument:
+quotients remain open; large point-mass translates explicitly show the
+coefficient condition is not necessary. Full argument:
 `research/operators/HP03-62-analytic-multiplier-class.md`.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned

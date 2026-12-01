@@ -70,6 +70,12 @@ immediately.
 
 - Condition (1) is sufficient and may not be necessary; it comes from a
   seminorm-by-seminorm Cauchy majorant and ignores possible cancellation.
+  More directly, for any fixed admissible `delta`, choose real `R` with
+  `|R|>=delta`. The multiplier `G(lambda)=exp(R lambda)` has coefficients
+  `b_m=R^m/m!`, for which the summands in (1) are
+  `( |R|/delta )^m` and the series diverges. Yet `G L_w` is the transform of
+  the single translate `w(.-R)`. Thus (1) is not a necessary criterion for
+  translate-closure membership.
 - The order-below-one corollary is not itself a compact-support exclusion:
   some multipliers in the class are compactly supported distribution
   transforms. HP-03.62.44 supplies a member of this class that is not.
