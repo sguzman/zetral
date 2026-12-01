@@ -60,6 +60,12 @@ model falsifies extending this rank obstruction to arbitrary feature rank.
 The next target is an infinite-dimensional variable feature map that is
 zero-independent, faithful and complete. Note:
 `research/operators/HP03-62-finite-feature-obstruction.md`.
+HP-03.62.2 now excludes every feature rank when `Phi` is square-integrable
+in the base variable: its analysis map is bounded on `L^2`, so the induced
+form is bounded on `H_comp` and HP-03.47 rules out faithfulness. The remaining
+feature route must induce an unbounded map; it must separately prove dense
+adjoint domain, pair orthogonality and completeness. Full note:
+`research/operators/HP03-62-square-integrable-feature-obstruction.md`.
 Records: `research/operators/HP03-60-moment-asymptotic-insufficiency.md`,
 `research/operators/HP03-61-zero-sequence-boundary-decay.md`,
 `research/CAMPAIGN-95.md`, and `research/BACKLOG.md`.

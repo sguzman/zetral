@@ -1611,16 +1611,26 @@ counterexample to extending this obstruction to arbitrary feature rank, but
 is explicitly zero-dependent. Full proof and hypotheses:
 `research/operators/HP03-62-finite-feature-obstruction.md`.
 
-**Next precise question.** For an infinite-dimensional feature map
-independent of the zero list, what conditions on `Phi` make
+**Result (HP-03.62.2).** If the variable feature map satisfies
+`Phi in L^2(R;K)`, its analysis map is bounded from `L^2(R)` to `K` by
+Bochner Cauchy–Schwarz. The induced positive form is therefore bounded on
+`H_comp`, and HP-03.47 excludes faithfulness when the pair identity holds.
+This rules out square-integrable feature maps at every feature rank; it does
+not rule out locally square-integrable or otherwise unbounded maps. Full
+argument: `research/operators/HP03-62-square-integrable-feature-obstruction.md`.
+
+**Next precise question.** For a theta-defined infinite-dimensional feature
+map independent of the zero list and outside the square-integrable class,
+what conditions on `Phi` make
 `v_alpha=integral u_alpha Phi` mutually orthogonal, nonzero and complete
 for all distinct real Xi zeros? First test smooth kernels
 `K(x,y)=w(x)w(y)H(x,y)` with polynomial-growth derivatives and convergent
 root pairings. Derive their off-diagonal constraints, and either prove
 rigidity without assuming the common-core PDE or construct a positive
-counterexample. Any candidate must also be checked for zero-independence,
-faithfulness, dense form domain, closability and complete spectral
-correspondence.
+counterexample. For any candidate feature operator `A_0` on the root span,
+first verify density of `dom(A_0^*)`, the exact closability criterion. Any
+candidate must also be checked for zero-independence, faithfulness, dense
+form domain and complete spectral correspondence.
 
 **Expected information gain.** Rigidity would show that the formal-kernel
 obstruction is not merely a compact-core artifact within a useful regularity
