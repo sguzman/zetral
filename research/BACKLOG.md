@@ -239,6 +239,15 @@ projection estimates suffice for the claimed compressed spectral limit.
 Full note:
 `research/operators/HP03-62-proposition-5-5-exceptional-set-audit.md`.
 
+HP-03.62.81 verifies Proposition 5.7 after correcting its adjoint-order
+identity in the second Hilbert–Schmidt limit. Next independently audit the
+compact-operator perturbation theorem application: isolate each reciprocal
+zero as a simple spectral point, control the compact annulus away from zero,
+and check the finite-region eigenvalue count and algebraic multiplicities
+before inversion. Preserve the finite-off-line and corrected-pairing
+hypotheses. Full note:
+`research/operators/HP03-62-proposition-5-7-projection-convergence-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

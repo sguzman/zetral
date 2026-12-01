@@ -41,6 +41,13 @@ set is bounded by a finite-rank weak-convergence contradiction. Full
 conditional audit:
 `research/operators/HP03-62-proposition-5-5-exceptional-set-audit.md`.
 
+## 2026-12-01 — HP-03.62.81 Proposition 5.7 audit
+
+The projection convergence argument checks after correcting a printed
+Hilbert-adjoint order in its second Hilbert–Schmidt identity. The correction
+preserves the claimed convergence conditionally. Full audit:
+`research/operators/HP03-62-proposition-5-7-projection-convergence-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as

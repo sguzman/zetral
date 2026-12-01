@@ -2566,3 +2566,16 @@ negative index stabilizes and `E` is bounded under the stated assumptions.
 No RH consequence is unconditional. Next: audit Proposition 5.7's uniform
 projections and Hilbert–Schmidt limit. Full audit:
 `research/operators/HP03-62-proposition-5-5-exceptional-set-audit.md`.
+
+## HP-03.62.81 — Proposition 5.7 projection-convergence audit
+
+The fixed maximal-negative-subspace decomposition gives uniformly bounded
+Pontryagin projections and strong convergence to the identity. Found an
+adjoint-order typo in the printed right Hilbert–Schmidt limit:
+`C(Pi-I)` equals `((Pi^*-I)C^*)^*`, not `((Pi-I)C^*)^*`. Since
+`Pi^*=J Pi J` also converges strongly, the corrected identity proves the
+needed limit and hence `Pi C Pi -> C` in Hilbert–Schmidt norm. This repairs
+the convergence argument conditionally; it does not fix the global pairing
+or prove RH. Next audit the compact-operator spectral perturbation and
+annular exclusion. Full audit:
+`research/operators/HP03-62-proposition-5-7-projection-convergence-audit.md`.

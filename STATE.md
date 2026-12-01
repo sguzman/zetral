@@ -1689,3 +1689,14 @@ finite-rank convergence. Both claims check under the corrected pairing,
 finite negative index, density, and sampling hypotheses. Next audit
 Proposition 5.7. Full note:
 `research/operators/HP03-62-proposition-5-5-exceptional-set-audit.md`.
+
+HP-03.62.81 audits Proposition 5.7. Fixing a maximal negative subspace
+reduces the projections to a fixed finite-dimensional part plus increasing
+Hilbert projections, giving uniform boundedness and strong convergence.
+The printed identity for `C(Pi_a-I)` has the Hilbert adjoint in the wrong
+place; with `((Pi_a^*-I)C^*)^*` the second Hilbert–Schmidt limit follows
+because `Pi_a^*=J Pi_a J` also converges strongly. The compressed inverse
+therefore converges in Hilbert–Schmidt norm under the prior hypotheses.
+Next audit the compact spectral perturbation and annular reciprocal step.
+Full note:
+`research/operators/HP03-62-proposition-5-7-projection-convergence-audit.md`.
