@@ -2379,6 +2379,35 @@ positive ray. After translating the support to a half-line, the Wiener-Paley
 logarithmic-integral theorem for bounded analytic functions rules this out.
 This closes the smooth compact-complex-density boundary-average family, not
 the saturated quotient problem generally. Manual proof; independent review
-pending. Next consider compact distributions with Schwartz boundary profiles
-and noncompact analytic-functional carriers. Full note:
+pending. Next consider noncompact analytic-functional carriers. Full note:
 `research/operators/HP03-62-mobius-boundary-carrier-no-go.md`.
+
+## HP-03.62.67 — Compact distribution boundary-carrier no-go
+
+The .66 obstruction extends to every compactly supported distribution
+carrier, provided its boundary Fourier multiplier defines a tempered
+distribution and its inverse is assumed to lie in `T_theta`. If it did,
+compact smooth mollification would remain in a weaker positive step by the
+weighted translation estimate, while the mollified carrier is a nonzero
+compact smooth density for small mollifier scale. Fourier convolution then
+identifies the result with the boundary model excluded by .66. This avoids
+any claim that smooth carriers are dense in the inductive-limit topology.
+Noncompact carriers and general saturated quotients remain open. Manual
+argument; independent review pending. Full proof:
+`research/operators/HP03-62-compact-distribution-boundary-no-go.md`.
+
+## HP-03.62.68 — Regular noncompact half-line-carrier no-go
+
+The compact-support hypothesis can be removed for boundary densities whose
+change-of-variables kernels `f` and `g=f/v`, extended by zero to the negative
+axis, are smooth with every derivative in `L1`. The theta dilation sum and
+Möbius inversion remain absolutely convergent. A `T_a` tail would force
+one-sided exponential decay of the Fourier-Laplace transform of the
+nonzero `L1` function `q=-2f'+3g`, supported on `[0,infinity)`, contradicting
+the same half-plane logarithmic-integral condition. The Gaussian density
+`rho(u)=exp(-u^2)` is an explicit noncompact example in this class. This
+excludes a carrier class, not arbitrary saturated quotients. Manual proof;
+independent review pending. Next examine tempered half-line distributions
+and whether polynomial normalization preserves the one-sided obstruction.
+Full note:
+`research/operators/HP03-62-half-line-carrier-no-go.md`.

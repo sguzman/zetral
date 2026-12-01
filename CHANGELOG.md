@@ -1,5 +1,27 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.68 regular noncompact carrier obstruction
+
+Removed compactness for boundary densities whose transformed half-line
+kernels `f` and `g=f/v` have all derivatives integrable. The exact theta
+dilation sum and Möbius inversion force one-sided exponential decay of a
+nonzero bounded half-plane Fourier-Laplace transform, which violates its
+logarithmic-integral condition. The explicit Gaussian density `exp(-u^2)` is
+included. This remains a class-specific manual no-go, with independent review
+open; arbitrary noncompact analytic functionals are not covered. Full note:
+`research/operators/HP03-62-half-line-carrier-no-go.md`.
+
+## 2026-12-01 — HP-03.62.67 compact-distribution boundary obstruction
+
+Extended the smooth compact-carrier no-go to compactly supported
+distributions: if the boundary Fourier multiplier is tempered and its inverse
+were in `T_theta`, compact smoothing would yield a nonzero smooth-carrier
+inverse in a weaker positive step, contradicting HP-03.62.66. The weighted
+step loss and Fourier convolution identity are recorded explicitly. This
+does not cover noncompact carriers or general saturated quotients; the proof
+is manual and awaits independent review. Full note:
+`research/operators/HP03-62-compact-distribution-boundary-no-go.md`.
+
 ## 2026-12-01 — Liu written RH proof literature update
 
 Recorded Liu's 603-page written proof preprint following Sernau's shorter

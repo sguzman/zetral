@@ -212,11 +212,25 @@ sum makes any compact smooth complex boundary density in `T_a` yield a
 nonzero bounded analytic half-plane transform with forbidden one-sided
 exponential decay, by the Wiener-Paley logarithmic-integral theorem. Thus the
 entire compact smooth complex-carrier boundary family misses `T_theta`. This
-manual proof needs independent review. Nonsmooth carriers and general
-saturated quotients remain open. Full records:
+manual proof needs independent review. HP-03.62.67 extends this by compact
+mollification: if a compactly supported distribution carrier's boundary
+inverse were in `T_theta`, smoothing it would produce a nonzero smooth
+compact-carrier boundary inverse in a weaker positive step, contradicting
+.66. This is conditional on the boundary multiplier defining a tempered
+distribution and on the Fourier-line identification. Manual proof; independent
+review pending. HP-03.62.68 removes compactness for regular noncompact densities
+whose transformed `f` and `g=f/v` have all derivatives in `L1` on the
+half-line. Möbius inversion forces one-sided exponential decay of the Fourier
+transform of a nonzero half-line `L1` function, again contradicting the
+Wiener-Paley logarithmic-integral condition. It includes `rho(u)=exp(-u^2)`.
+The precise regularity class and Gaussian check are recorded in the manual
+proof; independent review remains open. Next test half-line-supported
+tempered distribution carriers via polynomial normalization. Full records:
 `research/operators/HP03-62-boundary-carrier-test.md` and
 `research/operators/HP03-62-gevrey-boundary-average-obstruction.md` and
-`research/operators/HP03-62-mobius-boundary-carrier-no-go.md`.
+`research/operators/HP03-62-mobius-boundary-carrier-no-go.md` and
+`research/operators/HP03-62-compact-distribution-boundary-no-go.md` and
+`research/operators/HP03-62-half-line-carrier-no-go.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

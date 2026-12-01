@@ -131,10 +131,21 @@ density `rho`, its saturated boundary average is outside every `T_a`. Exact
 theta dilation weights admit Möbius inversion; membership would force the
 Fourier transform of a nonzero compactly supported function to have one-sided
 exponential decay, contradicting the Wiener-Paley logarithmic-integral
-theorem. Next test compact distributions with Schwartz boundary profiles and
-genuinely noncompact boundary carriers; do not infer general saturation
-exclusion from this class result. Full proof:
-`research/operators/HP03-62-mobius-boundary-carrier-no-go.md`.
+theorem. HP-03.62.67 extends this exclusion to compactly supported
+distribution carriers, conditional on the boundary multiplier being tempered
+and its inverse being represented by `T_theta`: compact mollification lands
+in a weaker positive step, where .66 gives the contradiction. Do not infer
+general saturation exclusion from these compact-support results. Next
+investigate the larger regular noncompact class: HP-03.62.68 proves the same
+no-go when the transformed half-line kernels `f` and `g=f/v` have every
+derivative in `L1`. The proof uses Möbius inversion and the half-plane
+log-integral theorem; it explicitly excludes the Gaussian boundary density.
+Next test half-line-supported tempered distribution carriers, normalizing
+their polynomial Fourier-Laplace growth by a lower-half-plane factor. General
+noncompact analytic functionals remain open. Full proofs:
+`research/operators/HP03-62-mobius-boundary-carrier-no-go.md` and
+`research/operators/HP03-62-compact-distribution-boundary-no-go.md` and
+`research/operators/HP03-62-half-line-carrier-no-go.md`.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
