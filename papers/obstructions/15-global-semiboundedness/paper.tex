@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Global semiboundedness and negative spectral growth of localized Weil forms}
 \author{Zetral Research Project}
-\date{Candidate draft 0.4}
+\date{Candidate draft 0.5}
 \begin{document}
 \maketitle
 We use the closed localized Weil operator $A_a$ on $(-a,a)$
@@ -730,8 +730,202 @@ negative eigenvalues, since the form comparison
 is one-sided. No weight integrals or enclosing
 support intervals have been numerically certified.
 
+\section{Fractional logarithmic density and indexed envelopes}
+We incorporate the shared Campaign XXXIII estimates here
+rather than duplicate them in the fixed-zero countermodel.
+Let $q_{\rm rem}$ omit any fixed finite reflection-invariant
+set of nonreal pairs. Define
+$L_\theta(f)=(2\pi)^{-1}\int w(t)^\theta|F_f(t)|^2dt$
+for $0\le\theta\le1$, with the weight $w$ above.
+For a deviation bin $I\subset(0,b]$ assume
+\[
+W_k(I)=\sum_{u\in[k,k+1),\,d\in I}m_zd^2
+\le C_I w(k)^\theta .
+\]
+The classical total count alone gives $\theta=1$.
+The negative-square deficit for this bin is
+$D_I=\frac12\sum_{d\in I}m_z|F_f(u+id)-F_f(u-id)|^2$.
+The fundamental theorem of calculus bounds it by
+$2\sum_k W_k(I)\sup_{u\in[k,k+1],|v|\le b}|F_f'(u+iv)|^2$.
+Use the disk estimate and enlarged rectangles from
+the earlier weighted estimate, now with $w^\theta$.
+The cutoff multiplier Fourier $L^1$ estimate with
+weight $w^{\theta/2}$ is bounded uniformly in $\theta$
+by the same two integrations by parts; weighted Young
+convolution gives
+\[
+D_I(f)\le CC_I(a+1)^6e^{2ba}L_\theta(f).
+\]
+The factor $d^2$ is retained even for bins near zero.
+Fatou and core approximation extend the deficit estimate
+to the log domain. Constants other than $C_I$ are uniform
+for $0\le b\le1/2$, $0\le\theta\le1$.
+
+The actual ordinary form has $q=L_1+\langle B_af,f\rangle$
+with $\|B_a\|\le Ce^a$, by the bounded difference between
+the archimedean symbol and $w$, and the arithmetic and
+pole bounds. Finite removal adds a bounded perturbation
+of norm at most $C_Fe^a$ by the finite evaluation bound
+$\int_{-a}^ae^{2dx}dx\le e^{2da}/(2d)$ for fixed $d>0$.
+Thus on unit vectors in any negative subspace of the
+remainder, $L_1\le C_Fe^a$ and concavity for the Fourier
+probability measure yields $L_\theta\le L_1^\theta$.
+For a finite partition into bins with parameters
+$(b_i,\theta_i)$, discarding positive squares gives,
+for every ordinary indexed negative depth,
+\[
+\limsup_{a\to\infty}\frac{\log(1+N_{{\rm rem},j}(a))}{a}
+\le\min(1,\max_i(2b_i+\theta_i)).
+\]
+This is an upper bound, not an attained exponent.
+
+For any deviation set $J$ define
+$\theta(J)=\limsup_{|k|\to\infty}\log(1+W_k(J))/\log w(k)$.
+It lies in $[0,1]$. Every exponent strictly above it
+gives a global bound after absorbing finitely many
+bins; use exponent one if necessary. Put
+\[
+\theta_*(d)=\inf_{r>0}\theta((d-r,d+r)\cap(0,1/2]).
+\]
+It is unchanged by fixed finite removal and is upper
+semicontinuous: a smaller neighborhood of any nearby
+point lies in a chosen neighborhood of $d$.
+For the compact closure $D$ of actual remaining
+deviations, let $H(D)=\max_{d\in D}(2d+\theta_*(d))$,
+with empty-set value zero. A finite relative open cover
+at fixed accuracy $\epsilon$ gives bins with suprema
+at most $d+\epsilon$ and density exponents at most
+$\min(1,\theta_*(d)+2\epsilon)$.
+Assign each deviation to its first covering set.
+The preceding estimate and then $\epsilon\downarrow0$
+give upper rate $\min(1,H(D))$. The constants are held
+fixed before taking the window limit.
+
+Let $D_\infty$ be the intersection of the closures
+of deviations at ordinates $|u|\ge T$, over $T\ge1$.
+Write $B_{\rm tail}=\max D_\infty$ and
+$H_{\rm tail}=H(D_\infty)$, with zero conventions
+when empty. The tail is empty exactly for finitely
+many distinct nonreal pairs. Outside $D_\infty$ the
+local exponent $\theta_*$ is zero.
+For the remainder after removing all pairs at bounded
+ordinate height, the nested compact deviation sets
+decrease to $D_\infty$. Their envelope maxima decrease
+to $H_{\rm tail}$ by upper semicontinuity and a convergent
+subsequence of maximizing points; an empty intersection
+forces an eventually empty remainder.
+
+Let $b_j$ be the supremum of the minima of deviations
+among $j$ distinct pairs, and assume at least $j$ pairs
+exist. In particular $b_j>0$, even if the tail
+deviations accumulate at zero. The earlier cardinal
+trials give lower rate $2b_j$. For any $b>b_j$, at most
+$j-1$ distinct pairs have deviation greater than $b$.
+Impose their paired-difference vanishing constraints
+on the actual first $j$ negative spectral span.
+A nonzero intersection remains, and its ordinary
+unit vectors retain the ORIGINAL negative energy
+budget. The faster pairs have nonnegative contribution.
+Applying the remaining deviation envelope to this
+intersection and letting $b\downarrow b_j$ yields
+\[
+2b_j\le s_j^-\le s_j^+
+\le\min(1,\max(2b_j,H_{\rm tail})),
+\]
+where $s_j^\pm$ are the liminf and limsup of
+$a^{-1}\log(1+N_j(a))$. If fewer than $j$ pairs
+exist the depth is identically zero. For parity
+use one fast constraint per quartet in the corresponding
+sector, as in the earlier indexed result.
+In particular the strict rate counts above $H_{\rm tail}$,
+at thresholds not equal to a finite selected rate,
+equal the number of genuine pair rates above the threshold,
+for both limsup and liminf. This follows directly from
+the bracket and $H_{\rm tail}\ge2B_{\rm tail}$.
+The sufficient condition
+$\theta_*(d)\le2(B_{\rm tail}-d)$ throughout $D_\infty$
+gives exact ordinary indexed rates $2b_j$.
+It permits positive density exponents away from the
+largest tail deviations, and is weaker than requiring
+uniform subpower logarithmic population growth.
+Neither condition is established for zeta.
+
+\section{Carrier-local necessity for excess ordinary rates}
+For the fixed finite remainder write $B_r$ for its
+deviation supremum and $s$ for its bottom limsup rate.
+Assume $s>2B_r$. The exact frequency partition survives
+finite removal because each omitted paired term separately
+satisfies the complex Parseval identity. Monotone depth
+and the coarse upper bound permit the bounded-ratio
+packet selection above. For fixed $h>0$ and any chosen
+even moment order $2m$, take smooth unit packets $v_l$
+on $(-A_l,A_l)$, $A_l\to\infty$, with carriers $\omega_l$,
+depth $\exp((s+o(1))A_l)$ and uniformly bounded
+$\int(1+h|t-\omega_l|)^{2m}|F_{v_l}(t)|^2dt/(2\pi)$.
+The sequence may depend on $m$.
+The one-bin fractional estimate at $\theta=1$ and the
+moment bound give $\log(2+|\omega_l|)\ge
+\exp((s-2B_r-o(1))A_l)$. The ordinary energy budget
+and the reverse logarithmic shift inequality bound
+it above by $C_Fe^{A_l}+C$. Pass to a subsequence with
+\[
+\frac{\log\log(3+|\omega_l|)}{A_l}\longrightarrow
+\kappa\in[s-2B_r,1].
+\]
+The demodulated function $e^{i\omega_l x}v_l(x)$ has
+bounded $H^m$ norm. Its product with $-2\sinh(dx)$
+has each derivative through order $m$ of $L^1$ norm
+at most $C_m\sqrt{A_l}\min(1,A_ld)e^{A_ld}$ by
+Leibniz and Cauchy--Schwarz. Integration by parts
+in the paired difference therefore gives
+\[
+|F_{v_l}(u+id)-F_{v_l}(u-id)|
+\le C_{m,h}\sqrt{A_l}\min(1,A_ld)e^{A_ld}
+(1+|u-\omega_l|)^{-m}.
+\]
+Discarding positive squares and absorbing the polynomial
+factor, the sum of $m_zd^2 e^{2A_ld}(1+|u-\omega_l|)^{-2m}$
+over remaining nonreal upper pairs is at least
+$\exp((s-o(1))A_l)$.
+
+For fixed $\epsilon>0$ choose $m$ with
+$2B_r+1-(2m-1)\epsilon<s$ before choosing the sequence.
+Grouping unit bins by the classical count shows that
+the sum outside radius $R_l=e^{\epsilon A_l}$ is at most
+$C_m e^{2B_r A_l}[\log(2+|\omega_l|)+\log(2+R_l)]
+(1+R_l)^{1-2m}$, negligible by the strict exponent margin.
+The weights summed over unit bins are uniformly bounded,
+so some bin $k_l$ within $R_l+1$ of the carrier satisfies
+\[
+\sum_{u\in[k_l,k_l+1)}m_zd^2e^{2A_ld}
+\ge\exp((s-o(1))A_l).
+\]
+Its log-log height has the same exponent $\kappa$.
+This is a necessary population in a single unit bin,
+not a large-window average.
+
+At sufficiently high ordinates all deviations are in
+any fixed open neighborhood of $D_\infty$. Apply a
+fixed finite deviation cover of this compact tail with
+accuracy $r>0$ as before. Each tilted bin portion is
+bounded by $C_r e^{2(d+r)A_l}
+w(k_l)^{\min(1,\theta_*(d)+2r)}$.
+Taking the window limit and then $r\downarrow0$ gives
+\[
+s\le\max_{d\in D_\infty}(2d+\kappa\theta_*(d)).
+\]
+The maximum exists by upper semicontinuity; an empty
+tail is incompatible with the assumed excess rate.
+Thus a deviation cluster must have sufficiently large
+weighted local density at the actual carrier cost
+exponent. Global zero-density bounds alone do not
+control every exceptional unit bin. No converse or
+actual anomalous state is asserted.
+
 \section{Scope}
-Campaigns XIV--XVI are integrated. The local concentration
+Campaigns XIV--XVI and shared XXXIII (M33.1--3) are integrated.
+The fractional-density and carrier-local results are conditional
+upper bounds or necessary conditions, not an attained spectrum. The local concentration
 method is supporting material for the separately gated
 arithmetic certification cluster; no numerical certificate
 is asserted.
