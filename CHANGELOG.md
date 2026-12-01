@@ -105,6 +105,13 @@ Under the corrected cross-pair form, the kernel Gram identity, completeness
 argument, and finite Pick-matrix negative-square count check out. Full
 audit: `research/operators/HP03-62-theorem-6-5-kernel-count-audit.md`.
 
+## 2026-12-01 — HP-03.62.90 Pick-index transfer audit
+
+Finite-matrix continuity proves the abstract transfer inequality, but the
+RH application still requires zero-index approximants and verified sample
+convergence. The local family gives only a conditional result. Full audit:
+`research/operators/HP03-62-theorem-6-6-transfer-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as

@@ -2674,3 +2674,15 @@ finite Pick matrices recover the full negative index: negative real
 weights plus one per nonreal pair. The printed diagonal pairing must be
 corrected. Full audit:
 `research/operators/HP03-62-theorem-6-5-kernel-count-audit.md`.
+
+## HP-03.62.90 — Theorem 6.6 transfer audit
+
+Finite Pick-matrix continuity proves the transfer inequality under the
+corrected signature and sampling hypotheses. The RH implication requires
+approximants of index zero and verified pointwise convergence; the local
+spectral family gives only a conditional, zero-dependent consistency result
+under the finite-off-line hypothesis. No independent RH proof or
+zero-independent operator arises from this chain. The current §5–6 audit is
+closed at this conditional scope; pivot to a distinct operator construction
+question. Full note:
+`research/operators/HP03-62-theorem-6-6-transfer-audit.md`.

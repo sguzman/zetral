@@ -315,6 +315,17 @@ pivot to a different campaign rather than extending this conditional chain
 indefinitely. Full note:
 `research/operators/HP03-62-theorem-6-5-kernel-count-audit.md`.
 
+HP-03.62.90 closes the current conditional spectral-convergence transfer
+chain. Next pivot to a zero-independent operator campaign already in the
+backlog: formulate and falsify a concrete non-translation-invariant
+two-point kernel/feature construction, beyond the common-theta-translate
+no-go class. Start with explicit roots and derive the full two-root Gram
+kernel; reject it if pair orthogonality forces zero-divisor support or if
+positivity/closability fails. Existing HP-03.62.2/.9/.29/.30/.31/.47
+provide constraints and failed constructions. No RH claim without exact
+operator-spectrum correspondence. Full transfer audit:
+`research/operators/HP03-62-theorem-6-6-transfer-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

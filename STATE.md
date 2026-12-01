@@ -1776,3 +1776,13 @@ weights plus one per nonreal pair). The diagonal-form typo in §6.3 remains
 a required source correction. Next audit the transfer inequality and its
 RH application. Full note:
 `research/operators/HP03-62-theorem-6-5-kernel-count-audit.md`.
+
+HP-03.62.90 audits Theorem 6.6. Finite Pick matrices depend continuously
+on finitely many point values, so negative eigendirections persist and
+Theorem 6.5 recovers the full target index from admissible samples. The RH
+application is conditional on convergence: for local `m_a`, both the
+convergence and index equality use the finite-off-line-zero hypothesis.
+No zero-independent approximation is supplied. This closes the current
+conditional §5–6 spectral-convergence chain; next pivot to an independent
+zero-independent operator question. Full audit:
+`research/operators/HP03-62-theorem-6-6-transfer-audit.md`.
