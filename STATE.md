@@ -99,6 +99,12 @@ mixed system in `Dom(M_s)` must vanish. A possible codimension-one defect
 must therefore have infinite `s`-weighted second moment on the critical line.
 This constrains the defect but does not prove one exists. Note:
 `research/operators/HP03-62-mixed-defect-regularity.md`.
+HP-03.62.7 adds a Riesz falsification condition from Burnol's projection
+`widehat{L_1} -> widehat{K_1}`: normalized evaluators must form an
+exact-excess-two frame in the codimension-two subspace. Burnol's deletion
+completeness result is qualitative and does not supply the required uniform
+frame bounds. This is a precise necessary test, not a Riesz decision. Full
+derivation: `research/operators/HP03-62-projected-evaluator-frame-criterion.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

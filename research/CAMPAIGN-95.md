@@ -1671,9 +1671,23 @@ infinite second spectral moment on the critical line. This is a regularity
 constraint, not proof of a defect or its absence. Full derivation:
 `research/operators/HP03-62-mixed-defect-regularity.md`.
 
+**Result (HP-03.62.7).** If the normalized quotient family is a Riesz basis
+in `widehat{L_1}`, its normalized biorthogonal evaluators, projected onto
+Burnol's codimension-two `widehat{K_1}`, must form a frame with exact excess
+two. This yields an explicit necessary two-sided bound for the normalized
+projected evaluation coefficients. Burnol's completeness/minimality after
+deleting two projected evaluators does not itself imply uniform frame bounds.
+The implication is proved directly from bounded invertible synthesis and
+orthogonal projection; it gives a concrete analytic falsification test, not
+a Riesz decision. Record and limits:
+`research/operators/HP03-62-projected-evaluator-frame-criterion.md`.
+
 **Next precise question.** First establish or disprove the Riesz-basis
-property of the normalized Burnol quotient family; if it fails, all
-uniformly equivalent Sonine metrics are excluded. Independently continue
+property of the normalized Burnol quotient family. First estimate or violate
+the exact-excess-two frame bounds for its projected evaluators in
+`widehat{K_1}`; the primal/dual norm-product and mixed-system tests remain
+independent falsification routes. If the Riesz property fails, all uniformly
+equivalent Sonine metrics are excluded. Independently continue
 testing theta-defined unbounded feature maps outside the square-integrable
 class: what conditions on `Phi` make
 `v_alpha=integral u_alpha Phi` mutually orthogonal, nonzero and complete
