@@ -2156,3 +2156,17 @@ steepest descent gives its theta convolution size
 This falsifies one natural oscillatory cancellation profile, not all signed
 or complex averages. Exact derivation and caveats:
 `research/operators/HP03-62-oscillatory-shift-test.md`.
+
+## HP-03.62.50 — Smooth positive-kernel moment/divisor dichotomy
+
+For a smooth positive kernel `H` whose diagonal mixed derivatives have
+polynomial growth, its canonical RKHS feature map has polynomial growth in
+every derivative. The existing finite-moment root-ODE theorem then says a
+first nonzero theta moment gives a positive high-root Gram limit, ruling out
+pair orthogonality. If all moments vanish, scalarizing the feature map and
+using theta-strip analyticity forces Fourier support into the real Xi
+divisor. This extends .27–.30 to the specified RKHS kernel class without
+assuming the formal common-core PDE. The all-moments-zero divisor branch
+remains possible and is the known zero-dependent construction; features
+outside the growth hypotheses remain open. Full proof and scope:
+`research/operators/HP03-62-smooth-kernel-moment-dichotomy.md`.

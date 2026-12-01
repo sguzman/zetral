@@ -87,11 +87,16 @@ HP-03.62.49 tests an explicit oscillatory signed density
 bounded on the imaginary axis, but steepest descent gives theta convolution
 of size `e^(7x/4-c e^x)` along a sequence. Thus it still lies in no `T_a`;
 this falsifies one natural cancellation attempt, not all signed averages.
-Next seek either a support-compactness theorem for signed averages under
-explicit regularity assumptions or a genuine predual counterexample outside
-the local multiplier classes. Pivot away from measure averages if these
-bounded approaches stop yielding discriminating results. No synthesis or
-operator conclusion is claimed.
+HP-03.62.50 now treats a qualitatively different route: smooth positive
+non-translation-invariant kernels `K=w(x)w(y)H(x,y)` with polynomially
+bounded diagonal mixed derivatives. Their canonical RKHS features have
+polynomial growth. A first nonzero theta moment forces a positive high-root
+Gram limit and destroys orthogonality; if all moments vanish, every feature
+scalarization has Fourier support on the real Xi divisor. This consolidates
+.27–.30 and identifies the only surviving branch in this class. Next target
+features beyond polynomial growth or with undefined moments, while keeping
+the exact divisor-sampling exception separate. No operator conclusion is
+claimed.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
@@ -199,6 +204,15 @@ sequence, still too slow for every double-exponential step. This is one
 failed cancellation profile; stronger oscillation and general signed
 quotients remain open. Full derivation:
 `research/operators/HP03-62-oscillatory-shift-test.md`.
+
+HP-03.62.50 upgrades the finite-moment and flat-moment results to smooth
+positive kernels whose canonical RKHS features are controlled by polynomial
+growth of diagonal mixed kernel derivatives. The dichotomy is: a first
+nonzero theta moment yields nonorthogonal high-root images; all moments zero
+forces weak Fourier support on the real Xi divisor. No common-core PDE is
+assumed. This consolidates .27–.30 and leaves divisor-supported and
+non-polynomial/non-core features open. Full argument:
+`research/operators/HP03-62-smooth-kernel-moment-dichotomy.md`.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),

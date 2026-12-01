@@ -1863,3 +1863,14 @@ of order `exp(-c exp(x))` along a phase sequence, still too slow for every
 double-exponential step. This is a failed candidate, not a general
 cancellation theorem. Full derivation:
 `research/operators/HP03-62-oscillatory-shift-test.md`.
+
+## 2026-12-01 — HP-03.62.50 smooth-kernel dichotomy
+
+Extended the root-moment obstruction to smooth positive kernels whose
+diagonal mixed derivatives have polynomial growth. Canonical RKHS features
+inherit polynomial derivative bounds: any finite first nonzero theta moment
+destroys high-root orthogonality, while all moments zero forces feature
+Fourier support onto the real Xi divisor. This closes the stated smooth
+kernel class except for the known divisor-dependent branch; it does not
+establish an operator realization. Full proof:
+`research/operators/HP03-62-smooth-kernel-moment-dichotomy.md`.
