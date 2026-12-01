@@ -1335,10 +1335,11 @@ identifies an inert-prime sum reduction and three deep Lean theorems A–C
 feeding a main inequality `(M)`; the outline did not prove those theorems. A
 new 2026-11-27, 603-page arXiv preprint by Baiying Liu gives a full written
 account following Sernau's shorter arrangement. Zetral checked the final
-twist-selection exponent and reciprocal-sum step, and independently derived
-its theta mean-square estimate by dyadic square/nonsquare correlations,
-conditional on Pólya–Vinogradov. The zero-implies-large-integral step and
-full proof remain unaudited. Schiller's dependency audit confirms a trivial geometry
+twist-selection exponent and reciprocal-sum step, derived its theta mean-
+square estimate by dyadic square/nonsquare correlations conditional on
+Pólya–Vinogradov, and checked the three-lines exponent conditional on the
+source's boundary estimates. The reciprocal-theta truncation, boundary
+estimates and full proof remain unaudited. Schiller's dependency audit confirms a trivial geometry
 predicate on the dependency path but explicitly does not establish invalidity
 or certify the proof. This result changes the external RH status but does not
 provide the separate Hilbert–Pólya operator sought here. Active HP-03.58

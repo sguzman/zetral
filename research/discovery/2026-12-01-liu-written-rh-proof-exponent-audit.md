@@ -2,7 +2,9 @@
 
 Date checked: 2026-12-01. Status: one final counting step independently
 checked and the dyadic mean-square estimate derived from Pólya–Vinogradov;
-the zero-implies-large-integral step and full proof remain unaudited.
+the strip-interpolation step in the zero-implies-large-integral argument is
+checked below conditional on its stated boundary estimates; the full proof
+remains unaudited.
 
 ## Literature update
 
@@ -134,13 +136,51 @@ gives an `O(X)` contribution, absorbed by the same bound. The finite sum
 over `xi mod q0` only changes the implied constant. Thus the stated average
 follows from this dyadic estimate.
 
+## Conditional three-lines check for the zero trigger
+
+The paper defines an analytic function `K(s)` from the product of the
+twisted L-function, a truncated reciprocal-theta Mellin integral, and gamma
+factors. Its source-established boundary bounds are
+
+    |K(1/2+it)| << 1 + J_(d,xi)(T)^2,
+    |K(2+it)|    << T^(-1),
+
+uniformly in `t` (and in the indicated conductor range), and it states that
+`K` is bounded on the closed strip `1/2<=Re(s)<=2`. Assume these three
+analytic facts. If `J_(d,xi)(T)<=T^kappa`, then the left boundary is
+`O(T^(2kappa))`. For `d_beta=beta-1/2` and `kappa=d_beta/8`, the three-lines
+parameter at `Re(s)=beta` is
+
+    lambda=(beta-1/2)/(2-1/2)=2 d_beta/3.
+
+The interpolated power of `T` is
+
+    2 kappa (1-lambda) - lambda
+      = -5 d_beta/12 - d_beta^2/6 < 0.
+
+Thus `K(s)=o(1)` uniformly on the fixed compact box
+`beta<=Re(s)<=1`, `|Im(s)|<=H0`. At a zero of the twisted L-function in
+that box, the defining product instead gives
+`K(s)=-Gamma_j(s)^2/2`. The gamma factor is continuous and nonzero on the
+compact box, so this value has a positive lower bound depending on
+`beta,H0` and parity. For sufficiently large `T` this contradicts `K=o(1)`.
+Therefore a zero forces `J_(d,xi)(T)>T^kappa`, as used in the preceding
+bad-prime count.
+
+This verifies the interpolation and compact-box contradiction conditional
+on the boundary estimates, boundedness, and exact identity at a zero. It
+does not independently prove the theta functional equation, the reciprocal
+theta truncation identities, or the two boundary estimates from the
+definitions. Those source lemmas remain the outstanding audit target.
+
 ## Scope and remaining verification
 
 - This checks the threshold-counting and reciprocal-sum step and derives the
   theta mean-square estimate from Pólya–Vinogradov.
-- It does not verify the zero-implies-large-theta-integral estimate, the
-  Mellin criterion, or the automorphic estimates used for the
-  prime-remainder bound.
+- The zero-implies-large-integral argument is only checked conditionally on
+  the stated theta identities and boundary bounds; those derivations, the
+  Mellin criterion, and the automorphic estimates for the prime-remainder
+  bound remain unaudited.
 - It does not reproduce the Lean build or proof checkers and is not a Zetral
   proof of RH.
 - The local Weil operator literature remains logically separate. Suzuki's
@@ -151,11 +191,10 @@ follows from this dyadic estimate.
 
 ## Next bounded question
 
-Independently audit the zero-implies-large-theta-integral step in Section
-46.2, especially the reciprocal-theta truncation, three-lines exponents,
-and uniformity over conductors `Q<=T^2`. This is the remaining analytic
-input to twist selection; do not treat the mean-square derivation as
-verification of that separate step.
+Audit the two boundary estimates and reciprocal-theta truncation underlying
+the Section 46.2 three-lines argument, including uniformity over conductors
+`Q<=T^2`. The interpolation exponent is checked, but those analytic inputs
+are not yet verified from the definitions.
 
 ## Primary sources
 

@@ -6,8 +6,9 @@ Recorded Liu's 603-page written proof preprint following Sernau's shorter
 arrangement, checked its bad-prime counting exponent, and derived the
 dyadic theta mean-square bound from Pólya–Vinogradov. These steps yield the
 stated reciprocal-summable exceptional set conditional on the source's
-zero-implies-large-integral estimate, which remains unaudited, as does the
-full proof. Full source map and scope:
+theta boundary estimates and reciprocal-truncation identities. The
+three-lines exponent is checked under those inputs; the full proof remains
+unaudited. Full source map and scope:
 `research/discovery/2026-12-01-liu-written-rh-proof-exponent-audit.md`.
 
 ## 2026-12-01 — HP-03.62.45 analytic multiplier class

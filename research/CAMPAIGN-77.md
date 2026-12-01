@@ -542,13 +542,16 @@ final exceptional-prime exponent and reciprocal-sum step, and derived the
 stated theta mean-square estimate by dyadic decomposition: square odd parts
 contribute `O(X log(2/y))`; nonsquare odd parts use Pólya–Vinogradov and
 contribute `O(y^(-2) log(2/y))`, absorbed into `O_eta(y^(-2-2eta))`. Cauchy
-and integration recover the stated `O(T^(2+eta))` average. Pólya–Vinogradov
-is an imported input. Full derivation:
+and integration recover the stated `O(T^(2+eta))` average. The three-lines
+interpolation exponent is also checked conditionally: with
+`d_beta=beta-1/2`, `kappa=d_beta/8`, and `lambda=2d_beta/3`, it is
+`-5d_beta/12-d_beta^2/6<0`, contradicting the nonzero gamma-factor value at
+a twisted zero in the compact box. Pólya–Vinogradov and the paper's boundary
+estimates/identities remain imported inputs. Full derivation:
 `research/discovery/2026-12-01-liu-written-rh-proof-exponent-audit.md`.
 
-Still open: audit the zero-implies-large-truncated-theta-integral step in
-Section 46.2, including reciprocal-theta truncation, the three-lines
-exponent, and uniformity over conductors `Q<=T^2`. Section 46.1's Mellin
-criterion and Proposition 47.1's automorphic remainder estimate also remain
-unaudited in full. Zetral did not download or build the Lean archive and
-makes no RH proof claim.
+Still open: derive the two boundary estimates and reciprocal-theta
+truncation in Section 46.2 from their definitions, including uniformity over
+conductors `Q<=T^2`. Section 46.1's Mellin criterion and Proposition 47.1's
+automorphic remainder estimate also remain unaudited in full. Zetral did not
+download or build the Lean archive and makes no RH proof claim.
