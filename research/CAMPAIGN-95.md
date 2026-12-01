@@ -2790,3 +2790,13 @@ Uniform saddle estimates need independent review. Full derivation:
 `research/operators/HP03-62-finite-flatness-boundary-carriers.md`.
 Next test `p=2`, where the phase correction grows and a complex saddle is
 required; try to falsify the real-saddle continuation.
+
+## HP-03.62.99 — Quadratic flatness with shifted Gaussian saddle
+
+For `rho(s)=exp(-1/s^2)chi(s)`, the `p=2` phase correction moves the saddle
+by one Gaussian width. Keeping that term gives the nonzero factor
+`exp(4/3) int exp(-3u^2-4iu)du=sqrt(pi/3)`; the inverse tail has principal
+decay `exp(-3 pi^(2/3)R^(2/3))` and therefore misses every test step. This
+rejects one cancellation scenario, not arbitrary profiles. Full derivation:
+`research/operators/HP03-62-quadratic-flatness-boundary-carrier.md`.
+Next examine `p>2`, when phase variation exceeds the real Gaussian width.

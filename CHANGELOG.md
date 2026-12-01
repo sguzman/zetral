@@ -2284,3 +2284,11 @@ Extended the excluded flat-boundary carrier to profiles `exp(-1/s^p)` for
 theta-test step despite Schwartz Fourier data and the Xi zero divisor. The
 general saturated-carrier synthesis problem remains open. Full derivation:
 `research/operators/HP03-62-finite-flatness-boundary-carriers.md`.
+
+## 2026-12-01 — HP-03.62.99 quadratic flatness saddle
+
+For the `p=2` boundary carrier, the oscillatory correction shifts the saddle
+by one Gaussian width but the resulting Gaussian integral is explicitly
+nonzero. Its inverse still misses every theta-test step. This rules out one
+candidate cancellation only. Full derivation:
+`research/operators/HP03-62-quadratic-flatness-boundary-carrier.md`.

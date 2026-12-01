@@ -1875,3 +1875,12 @@ and full Xi zero jets. This remains a carrier-family obstruction, not a
 general saturation theorem or synthesis counterexample. Independent review
 of uniform saddle and mode estimates remains open. Full note:
 `research/operators/HP03-62-finite-flatness-boundary-carriers.md`.
+
+HP-03.62.99 tests `p=2`, where the phase correction varies across the real
+Gaussian window. Rescaling to that window gives a shifted Gaussian integral
+`exp(4/3) int exp(-3u^2-4iu)du=sqrt(pi/3)`, so its leading coefficient is
+nonzero. The full inverse tail is `R^(19/12) exp(-3 pi^(2/3)R^(2/3))`
+up to an oscillatory phase, `R=exp(2x)`, and is outside every `T_a`. This
+rules out cancellation for this specific profile, not for general complex
+carriers. The saddle remainder and higher-mode bounds remain manual. Full
+note: `research/operators/HP03-62-quadratic-flatness-boundary-carrier.md`.
