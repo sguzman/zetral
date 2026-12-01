@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Boundary spectral profiles and conditional inverse recovery for localized Weil operators}
 \author{Zetral Research Project}
-\date{Candidate draft 0.3}
+\date{Candidate draft 0.4}
 \begin{document}
 \maketitle
 We import the localized closed Weil form and compact smooth
@@ -734,7 +734,7 @@ c_{w,u}=\frac{m_u\kappa_u^2\beta_u^2}{2(d+iu)}.
 \]
 The previous Cesaro recovery applies, now to the
 generalized parity depth curves. With known cutoff $b$,
-indices with growth rates above $b$ identify the selected
+indices with growth rates above $b$ in the convention $(2a)^{-1}\log(1+N_j)$ identify the selected
 groups by the remainder bound. Recover locations in
 descending deviation order and then
 \[
@@ -759,11 +759,130 @@ at $|v|\le V$ incurs at most $C(1+\log V)/V$ for
 $V\ge1$. No validated quadrature or uniform conditioning
 over arbitrary finite configurations is claimed.
 
+\section{Vanishing logarithmic regularization}
+For the actual arithmetic form write $q_a=L+\langle
+B_af,f\rangle$, where $L$ is the logarithmic energy above,
+$B_a$ is bounded self-adjoint and $D_a=\|B_a\|\le Ce^a$
+for $a\ge1$. Equip the same closed form domain with
+$\|f\|_\epsilon^2=\|f\|_2^2+\epsilon L(f)$, $\epsilon>0$.
+The representing operator is
+\[
+Q_{a,\epsilon}=\epsilon^{-1}I+
+j_\epsilon^*(B_a-\epsilon^{-1}I)j_\epsilon ,
+\]
+where $j_\epsilon$ is the compact inclusion into ordinary
+$L^2$. Its essential spectrum is $\{\epsilon^{-1}\}$.
+Negative index and kernel are unchanged, not the nonzero
+eigenvalues. Use negative magnitudes $N_j^\epsilon$ and
+$N_j$ for this operator and the ordinary operator,
+respectively, padded by zeros.
+Minmax on strictly negative subspaces gives
+$0\le N_j^\epsilon\le N_j$, monotonically increasing as
+$\epsilon\downarrow0$. On the first $j$ ordinary negative
+eigenvectors' span $X_j$ let $M_j$ be the maximal log
+energy of an ordinary unit vector. Testing on this span
+gives $N_j^\epsilon\ge N_j/(1+\epsilon M_j)$.
+This proves convergence for fixed $a$; the zero-depth
+case follows immediately. On $X_j$ one has
+$L(f)\le(D_a-N_j)\|f\|^2$. Substitution and rearrangement
+give the sharper enclosure
+\[
+N_j^\epsilon\le N_j\le
+\frac{(1+\epsilon D_a)N_j^\epsilon}
+{1+\epsilon N_j^\epsilon}.
+\]
+In particular $\epsilon e^a\to0$ suffices for relative
+ordinary-depth comparison even at varying indices.
+A discrepancy $N_j>(1+\delta)N_j^\epsilon>0$ requires
+$M_j>\delta/\epsilon$. None of these estimates permits
+an unrestricted exchange of the two limits.
+
+For a fixed finite selected family let $E_a$ synthesize
+the normalized ordinary endpoint evaluation densities,
+with $\alpha_j=d_j+iu_j$ and columns
+$e^{-\alpha_j(x+a)}$ and
+$e^{-\bar\alpha_j(a-x)}$ on the interval.
+Their zero extensions have uniformly bounded $L^1$
+norms and total variation, including endpoint jumps,
+so the Fourier decay is $O_j((1+|t|)^{-1})$.
+Thus $L(E_ac)\le C\|c\|^2$ uniformly in $a$.
+Trimming the endpoints and then mollifying gives
+compact smooth approximants with the same decay
+envelope and pointwise Fourier convergence. Dominated
+convergence proves membership in the supported log
+completion, without a trace condition.
+
+Let $E_{a,\epsilon}$ synthesize the Riesz representatives
+of the same ordinary functionals in the regularized
+metric and $G_{a,\epsilon}=E_{a,\epsilon}^*E_{a,\epsilon}$.
+Completing the square gives
+\[
+c^*G_{a,\epsilon}c=
+\sup_f(2\Re\langle f,E_ac\rangle-\|f\|_\epsilon^2).
+\]
+The upper bound follows by dropping the positive log
+term, and the lower by testing $f=E_ac$:
+$0\le G_{a,0}-G_{a,\epsilon}\le C\epsilon I$.
+The ordinary same-side Gram tails decay exponentially.
+For opposite sides split at the midpoint, where one
+factor is at most $e^{-d_{\min}a}$ and the other has
+bounded integral. Therefore for every $\epsilon(a)\to0$,
+\[
+\|G_{a,\epsilon(a)}-G_0\|
+\le C(\epsilon(a)+e^{-d_{\min}a}),
+\]
+with $G_0$ the strictly positive two-sided ordinary
+Cauchy Gram. This is a joint estimate, not an iterated
+limit.
+
+Assume the selected pairs are exactly the finite
+nonempty set above deviation $b$, with $d_{\min}>b$.
+The selected operator in the regularized metric is
+$E_{a,\epsilon}\mathcal D_a E_{a,\epsilon}^*$,
+where $\mathcal D_a$ is the exact block coefficient
+matrix of the earlier endpoint hierarchy, including
+the factors $e^{2d^{(k)}a}$ and phases $e^{2iu_ja}$.
+The same finite pencil elimination applies: at scale
+$e^{2d^{(k)}a}$ the fast-block inverse tends to zero,
+the slow metric block is strictly positive for negative
+spectral parameters, and the remaining Schur pencil
+uses the ordinary Cauchy Gram projected off faster
+profiles. The convergence is uniform in phases on
+compact negative spectral parameter sets away from
+zero. Its negative magnitudes have the same leading
+singular-value prefactors $s_{k,j}(a)$ as the ordinary
+selected operator, with a positive uniform smallest
+prefactor for each fixed group.
+
+The absolute remainder estimate in the preceding
+logarithmic section gives regularized remainder norm
+at most $Ca e^{2ba}/\epsilon$. Hence if
+\[
+\epsilon(a)\to0,\qquad
+a e^{-2(d_{\min}-b)a}/\epsilon(a)\to0,
+\]
+minmax perturbation gives
+$e^{-2d^{(k)}a}N^\epsilon_{R_{<k}+j}
+=s_{k,j}(a)+o(1)$, where $R_{<k}$ counts faster
+selected negative modes. The next depth is at most
+$Ca e^{2ba}/\epsilon$.
+Ordinary depths dominate these generalized depths,
+giving the corresponding leading lower prefactor,
+not a matching upper prefactor.
+The sufficient remainder condition and
+$\epsilon e^a\to0$ cannot both hold for
+$2(d_{\min}-b)\le1$. This is a limitation of these
+two estimates, not of all possible regularizations.
+All negative-depth comparisons restrict to reflection
+sectors with the corresponding index counts.
+
 \section{Scope}
-Campaigns XIX--XXI are integrated. The logarithmic metric
+Campaigns XIX--XXI and the joint-metric results M24.1--2
+are integrated. The excess-depth obstruction M24.3--4 is
+recorded in the companion P03 countermodel manuscript. The logarithmic metric
 removes an auxiliary lower-remainder density assumption,
-not the finite separated-set assumption. No ordinary-metric
-transfer or explicit finite-window log-Gram rate is claimed.
+not the finite separated-set assumption. No matching ordinary upper prefactor or explicit
+finite-window rate for the pure logarithmic Gram is claimed.
 The stronger Sobolev trace route belongs to the companion
 P06 manuscripts. No independent
 mathematical review, novelty, numerical verification
