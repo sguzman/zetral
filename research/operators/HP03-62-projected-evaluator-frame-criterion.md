@@ -123,6 +123,15 @@ critical-line test functions do not suffice.
   here. Even if that hypothesis applies, the theorem gives an upper bound on
   mixed defects, not Riesz bounds or hereditary completeness, so it does not
   decide the present basis question.
+- Burnol, *Sur les espaces de Sonine associés par de Branges à la
+  transformation de Fourier*, arXiv:math/0208121v1, Theorem 8, gives an
+  explicit structure function `E_1` through a Gamma factor and a finite-
+  interval cosine-resolvent correction:
+  https://arxiv.org/abs/math/0208121. The inspected theorem gives the
+  de Branges realization but no bound on the derivative of its phase. Thus
+  the bounded-phase hypothesis above is still an unverified prerequisite;
+  the next source-level task is to derive an upper bound or prove unboundedness
+  of this phase derivative from the explicit `E_1` representation.
 - HP-03.62.4 gives the equivalent-Sonine metric iff Riesz-basis reduction;
   HP-03.39 records the codimension-two quotient and residue coordinates.
 

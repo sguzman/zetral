@@ -1696,7 +1696,10 @@ now reduces to proving or disproving that one allowed pair-deleted evaluator
 system is a Riesz basis in `widehat{K_1}`; seek uniform Riesz bounds or a
 sequence violating one. The primal/dual norm-product and mixed-system tests
 remain independent falsification routes. If the Riesz property fails, all uniformly
-equivalent Sonine metrics are excluded. Independently continue
+equivalent Sonine metrics are excluded. Before importing the
+Baranov–Belov–Borichev bounded-phase mixed-defect theorem, establish whether
+the phase derivative of Burnol's explicit `E_1` structure function is
+bounded; the cited Sonine formulas do not supply this estimate. Independently continue
 testing theta-defined unbounded feature maps outside the square-integrable
 class: what conditions on `Phi` make
 `v_alpha=integral u_alpha Phi` mutually orthogonal, nonzero and complete

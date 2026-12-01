@@ -110,6 +110,11 @@ condition is equivalent to the remaining complete-minimal evaluator family
 being a Riesz basis. Burnol establishes completeness/minimality only; the
 uniform bounds remain unproved. The active target is now an explicit
 two-deletion Riesz-basis test, alongside the other HP-03.62 routes.
+HP-03.62.9 checks a possible de Branges shortcut: the Baranov–Belov–Borichev
+mixed-defect theorem assumes bounded phase derivative. Burnol's explicit
+`E_1` formula does not itself provide that estimate, so applicability is
+unverified. Next derive an upper bound or prove unboundedness of the phase
+derivative from that formula before transferring the theorem.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,
