@@ -207,6 +207,14 @@ calculation. Next independently audit the bandlimited sampling inequalities
 and the extension to the Weil form domain. Full note:
 `research/operators/HP03-62-corrected-compression-identity.md`.
 
+HP-03.62.77 found no gap in the sampling-map injection, upper/lower bounds,
+or density argument under the corrected Hermitian pairing and finitely many
+off-line zeros. The strict Beurling threshold is met; the lower bound does
+not generalize to infinitely many off-line zeros. Next independently audit
+the local logarithmic form norm and Proposition 5.4's closed-range
+equivalence; do not infer compression convergence yet. Full audit:
+`research/operators/HP03-62-sampling-map-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

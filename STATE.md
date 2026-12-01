@@ -299,6 +299,17 @@ conditional algebraic checkpoint only; the sampling estimates, full-domain
 extension and Riesz/Kato convergence remain unaudited. Next verify the
 sampling bounds and continuation from the core. Full note:
 `research/operators/HP03-62-corrected-compression-identity.md`.
+
+HP-03.62.77 checked the global sampling map under the corrected Hermitian
+pairing and finite-off-line-zero hypothesis. Injectivity follows from
+Littlewood's superlinear distinct-ordinate count versus Jensen's `O(r)` zero
+count; the real-zero lower sampling bound uses a separated set of lower
+uniform density `D/2>a/pi`; the upper bound follows from Titchmarsh's
+unit-interval multiplicity estimate and a Schwartz reproducing kernel. The
+density argument is conditional on finitely many off-line zeros; no RH is
+used. Proposition 5.4's norm equivalence and the source-definition repair
+remain open. Full audit:
+`research/operators/HP03-62-sampling-map-audit.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

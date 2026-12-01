@@ -9,6 +9,15 @@ only the algebraic step; sampling/domain and global convergence hypotheses
 remain open. Full derivation:
 `research/operators/HP03-62-corrected-compression-identity.md`.
 
+## 2026-12-01 — HP-03.62.77 sampling-map audit
+
+Under the corrected Hermitian pairing and finite-off-line-zero hypothesis,
+the sampling-map injectivity, weighted upper bound, Beurling lower bound and
+dense-range argument check out using the cited classical inputs. No RH is
+used, but the finiteness hypothesis is essential. The local form-norm
+equivalence and compressed spectral convergence remain unaudited. Full
+audit: `research/operators/HP03-62-sampling-map-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as

@@ -2513,3 +2513,17 @@ the sampling/form-domain hypotheses. It does not verify those hypotheses or
 Kato convergence, and the limit space remains zero-defined in the
 finite-off-line-zero argument. Full derivation:
 `research/operators/HP03-62-corrected-compression-identity.md`.
+
+## HP-03.62.77 — Sampling-map source audit
+
+Under the corrected Hermitian sequence-space form and the explicit
+finite-off-line-zero hypothesis, independently checked the source's
+sampling-map injectivity, upper bound, lower bound and density argument.
+Littlewood zero gaps plus Beurling sampling give the strict density threshold
+`D/2>a/pi`; Titchmarsh's unit-interval multiplicity bound and a Schwartz
+reproducing kernel yield the logarithmically weighted upper sum. The
+finite-exception exponential-polynomial argument gives dense range. No RH
+is used, but finiteness of off-line zeros is essential. The source's local
+form-domain/log-norm equivalence and later norm equivalence remain separate
+gates. Full audit:
+`research/operators/HP03-62-sampling-map-audit.md`.
