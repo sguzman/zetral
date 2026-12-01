@@ -63,6 +63,15 @@ split. If a defect exists, it has a distinct conjugate defect line. This
 does not decide completeness and does not yet transfer to the projected
 Sonine system. Note: `research/operators/HP03-62-sign-split-symmetry.md`.
 
+## 2026-11-30 — HP-03.62.18 sign-split regularity test
+
+Falsified the shortcut that one-sided zero vanishing forces a mixed defect
+into Burnol's multiplier domain: a fixed zeta quotient has all the lower
+zeros but fails that domain by the classical second moment. It fails the
+upper quotient-orthogonality condition, so this is not a defect example.
+The joint constraints remain unresolved. Note:
+`research/operators/HP03-62-sign-split-domain-test.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes

@@ -158,6 +158,12 @@ conjugate partner; this is no contradiction. Transfer to the pair-deleted
 Sonine family remains unproved. Proofs:
 `research/operators/HP03-62-finite-mixed-swaps-complete.md`;
 `research/operators/HP03-62-sign-split-symmetry.md`.
+HP-03.62.18 falsifies a shortcut for the sign-split test: lower-half-plane
+zero vanishing alone does not imply `Dom(M_s)`, as each fixed upper quotient
+`zeta(s)/(s-rho)` has those lower zeros but its multiplier norm diverges by
+the critical-line second moment. It fails the upper-side orthogonality, so
+it is not a defect vector. The unresolved issue is the joint constraint.
+Full note: `research/operators/HP03-62-sign-split-domain-test.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

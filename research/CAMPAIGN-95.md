@@ -1774,13 +1774,21 @@ Conjugation does not prove completeness. This result is for Burnol's full
 system, not automatically the pair-deleted Sonine evaluator family. Full
 argument: `research/operators/HP03-62-sign-split-symmetry.md`.
 
+**Negative test (HP-03.62.18).** For the upper/lower sign split, vanishing
+at every lower-half-plane zero does not by itself put a vector in
+`Dom(M_s)`: each fixed upper quotient `zeta(s)/(s-rho)` has those lower
+zeros but fails the multiplier domain by the classical second moment. It
+also fails the other half of the mixed constraints, so this is not a defect
+counterexample. The actual problem requires the upper quotient
+orthogonalities and lower-zero vanishing jointly. Note:
+`research/operators/HP03-62-sign-split-domain-test.md`.
+
 **Next precise question.** For the admissible upper/lower sign split in
-Burnol's full system, prove completeness or construct a nonzero defect.
-Burnol's theorem bounds defect dimension by one and HP-03.62.6 shows any
-defect must lie outside `Dom(M_s)`, so an exclusion proof must use boundary
-regularity beyond a finite second spectral moment. Preserve the conjugate
-partner constraint from HP-03.62.17. Then determine whether any resulting
-argument transfers to the pair-deleted Sonine evaluator family under RH and
+Burnol's full system, use both halves of the mixed constraints to prove
+completeness or construct a nonzero defect outside `Dom(M_s)`. One-sided
+zero vanishing is insufficient (HP-03.62.18); retain the conjugate-partner
+constraint from HP-03.62.17. Then determine whether any resulting argument
+transfers to the pair-deleted Sonine evaluator family under RH and
 simplicity. The finite/cofinite cases are settled by HP-03.62.16. In
 parallel, establish or disprove the Riesz-basis property of the normalized
 Burnol quotient family. The projected-frame route
