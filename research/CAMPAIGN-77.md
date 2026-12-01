@@ -542,16 +542,38 @@ final exceptional-prime exponent and reciprocal-sum step, and derived the
 stated theta mean-square estimate by dyadic decomposition: square odd parts
 contribute `O(X log(2/y))`; nonsquare odd parts use Pólya–Vinogradov and
 contribute `O(y^(-2) log(2/y))`, absorbed into `O_eta(y^(-2-2eta))`. Cauchy
-and integration recover the stated `O(T^(2+eta))` average. The three-lines
-interpolation exponent is also checked conditionally: with
+and integration recover the stated `O(T^(2+eta))` average. The boundary
+estimates for the three-lines argument are derived from the truncated
+Mellin definitions: the reciprocal theta has small-y bound `O(y^(-1/2))`,
+giving an `O(T^(-1))` omitted tail at `Re(s)=2`; the theta functional
+equation bounds the critical-line completed twist by `2J`. The interpolation
+exponent is also checked: with
 `d_beta=beta-1/2`, `kappa=d_beta/8`, and `lambda=2d_beta/3`, it is
 `-5d_beta/12-d_beta^2/6<0`, contradicting the nonzero gamma-factor value at
-a twisted zero in the compact box. Pólya–Vinogradov and the paper's boundary
-estimates/identities remain imported inputs. Full derivation:
+a twisted zero in the compact box. Pólya–Vinogradov and the Dirichlet theta
+functional equation remain imported inputs. Full derivation:
 `research/discovery/2026-12-01-liu-written-rh-proof-exponent-audit.md`.
 
-Still open: derive the two boundary estimates and reciprocal-theta
-truncation in Section 46.2 from their definitions, including uniformity over
-conductors `Q<=T^2`. Section 46.1's Mellin criterion and Proposition 47.1's
-automorphic remainder estimate also remain unaudited in full. Zetral did not
-download or build the Lean archive and makes no RH proof claim.
+Still open: audit Section 46.1's Mellin zero criterion and Proposition
+47.1's automorphic remainder estimate in full. Zetral did not download or
+build the Lean archive and makes no RH proof claim.
+
+### RHA-09 — Section 46.1 one-sided Mellin criterion
+
+Manually reconstructed the Mellin transform identity (106), including the
+regularization constant that removes the pole at `s=1`, and the positive
+auxiliary transform identity (107). The untwisted logarithmic derivatives
+give residue `sum_chi ord_rho(F_chi)/(phi*rho*(1-rho))`; on the real segment
+`beta<rho<1` this is positive. Since the auxiliary transform subtracts
+`M_R`, a hypothetical real abscissa above `beta` would have a negative
+residue, contradicting nonnegativity. The Taylor/Tonelli argument then
+forces convergence through `Re(s)>beta`; meromorphic continuation excludes
+nonreal untwisted zeros in the bounded-height rectangle as well. No gap was
+found in this conditional implication. Full derivation and scope:
+`research/discovery/2026-12-01-liu-mellin-zero-criterion-audit.md`.
+
+Proposition 47.1 remains the main open dependency: the fixed-modulus PNT
+tail and exponent bookkeeping are audited separately, but the automorphic
+common-family cancellation estimate from Proposition 5.3 is not independently
+verified here. This remains an audit of a component of a recent written RH
+proof, not a Zetral RH proof and not a Hilbert--Pólya construction.

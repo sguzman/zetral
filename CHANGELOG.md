@@ -5,11 +5,21 @@
 Recorded Liu's 603-page written proof preprint following Sernau's shorter
 arrangement, checked its bad-prime counting exponent, and derived the
 dyadic theta mean-square bound from Pólya–Vinogradov. These steps yield the
-stated reciprocal-summable exceptional set conditional on the source's
-theta boundary estimates and reciprocal-truncation identities. The
-three-lines exponent is checked under those inputs; the full proof remains
-unaudited. Full source map and scope:
+stated reciprocal-summable exceptional set conditional on Pólya–Vinogradov
+and the Dirichlet theta functional equation. Also derived the truncated
+Mellin boundary estimates and checked the three-lines exponent; the Mellin
+zero criterion and full automorphic remainder proof remain unaudited. Full
+source map and scope:
 `research/discovery/2026-12-01-liu-written-rh-proof-exponent-audit.md`.
+
+## 2026-12-01 — Liu Section 46.1 Mellin criterion audit
+
+Reconstructed the regularized prime-remainder Mellin identity and residue
+signs, then checked the positive-transform argument that excludes real and
+nonreal zeros in the stated box, conditional on the twist zero-free region
+and one-sided remainder bound. Proposition 47.1's common-family automorphic
+cancellation estimate remains open. Full derivation:
+`research/discovery/2026-12-01-liu-mellin-zero-criterion-audit.md`.
 
 ## 2026-12-01 — HP-03.62.45 analytic multiplier class
 

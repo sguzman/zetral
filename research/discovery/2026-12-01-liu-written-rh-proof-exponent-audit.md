@@ -1,10 +1,10 @@
 # Liu's written RH proof: twist-selection exponent audit
 
 Date checked: 2026-12-01. Status: one final counting step independently
-checked and the dyadic mean-square estimate derived from Pólya–Vinogradov;
-the strip-interpolation step in the zero-implies-large-integral argument is
-checked below conditional on its stated boundary estimates; the full proof
-remains unaudited.
+checked; the dyadic mean-square estimate is derived from
+Pólya–Vinogradov; and the strip-interpolation step and its boundary estimates
+are checked conditional on the stated Dirichlet theta functional equation.
+The full RH proof remains unaudited.
 
 ## Literature update
 
@@ -136,7 +136,7 @@ gives an `O(X)` contribution, absorbed by the same bound. The finite sum
 over `xi mod q0` only changes the implied constant. Thus the stated average
 follows from this dyadic estimate.
 
-## Conditional three-lines check for the zero trigger
+## Three-lines check and boundary estimates for the zero trigger
 
 The paper defines an analytic function `K(s)` from the product of the
 twisted L-function, a truncated reciprocal-theta Mellin integral, and gamma
@@ -161,26 +161,64 @@ The interpolated power of `T` is
 Thus `K(s)=o(1)` uniformly on the fixed compact box
 `beta<=Re(s)<=1`, `|Im(s)|<=H0`. At a zero of the twisted L-function in
 that box, the defining product instead gives
-`K(s)=-Gamma_j(s)^2/2`. The gamma factor is continuous and nonzero on the
+`K(s)=-Gamma_j(s)^2`. The gamma factor is continuous and nonzero on the
 compact box, so this value has a positive lower bound depending on
 `beta,H0` and parity. For sufficiently large `T` this contradicts `K=o(1)`.
 Therefore a zero forces `J_(d,xi)(T)>T^kappa`, as used in the preceding
 bad-prime count.
 
-This verifies the interpolation and compact-box contradiction conditional
-on the boundary estimates, boundedness, and exact identity at a zero. It
-does not independently prove the theta functional equation, the reciprocal
-theta truncation identities, or the two boundary estimates from the
-definitions. Those source lemmas remain the outstanding audit target.
+The boundary estimates and truncation identity can be checked directly from
+the definitions, conditional on the standard theta functional equation for
+the Dirichlet character `chi` used by the source. For the reciprocal theta,
+the coefficient bound `|mu(n)chi(n)|<=1` gives
+
+    |theta_(mu chi)(y)|
+      <= y^(1/2) sum_(n>=1) (ny)^j exp(-pi(ny)^2)
+      << y^(-1/2),                 0<y<=1, j in {0,1}.
+
+At `Re(s)=2`, the full Mellin integral is absolutely convergent and
+termwise integration gives
+
+    integral_0^infinity theta_(mu chi)(y)y^(s-1/2)dy/y
+      = Gamma_j(s) sum_(n>=1) mu(n)chi(n)n^(-s)
+      = Gamma_j(s)/L(s,chi).
+
+The removed segment `(0,1/T)` is `O(T^(-1))`: its integrand is
+`O(y^(3/2)y^(-1/2)dy/y)=O(dy)`. Also
+`|Gamma_j(2+it)L(2+it,chi)|` is uniformly bounded by the gamma integral and
+`|L(2+it,chi)|<=zeta(2)`. Therefore the truncated product differs from
+`Gamma_j(s)^2` by `O(T^(-1))`, yielding the right boundary bound. This also
+confirms that the subtracted term is the square `Gamma_j(s)^2`, with no
+factor `1/2`.
+
+On `Re(s)=1/2`, the truncated reciprocal integral has absolute value at
+most `J_(d,xi)(T)`. The source's theta functional equation and the change
+`y -> 1/(Qy)` bound the completed twist by
+`|Gamma_j(s)L(s,chi)|<=2J_(d,xi)(T)` because `1/T<=Q^(-1/2)` when
+`Q<=T^2`. The gamma square is uniformly bounded on this line, giving the
+left boundary estimate. Absolute convergence after theta reflection bounds
+the completed twist on the closed strip; the truncated reciprocal integral
+is also bounded there for fixed `T`, so the three-lines theorem applies.
+
+Thus the boundary estimates, reciprocal truncation and interpolation are
+verified conditional on the cited theta functional equation and the usual
+Euler product / gamma Mellin identities. The character-sum mean-square input
+is separately conditional on Pólya–Vinogradov. These checks do not audit the
+Mellin zero criterion or the 603-page automorphic prime-remainder argument.
+
+**Normalization check.** The PDF text extraction separates the superscript
+in `Gamma_j(s)^2`, which can be misread as a factor `1/2`. Both the PDF
+definition of `K` and the full reciprocal Mellin identity confirm the
+subtracted term is the square. At a zero, `K=-Gamma_j(s)^2`.
 
 ## Scope and remaining verification
 
-- This checks the threshold-counting and reciprocal-sum step and derives the
-  theta mean-square estimate from Pólya–Vinogradov.
-- The zero-implies-large-integral argument is only checked conditionally on
-  the stated theta identities and boundary bounds; those derivations, the
-  Mellin criterion, and the automorphic estimates for the prime-remainder
-  bound remain unaudited.
+- This checks the threshold-counting and reciprocal-sum step, derives the
+  theta mean-square estimate from Pólya–Vinogradov, and derives the
+  zero-trigger boundary estimates conditional on the cited theta functional
+  equation and standard Mellin identities.
+- The Mellin zero criterion and the automorphic estimates for the
+  prime-remainder bound remain unaudited.
 - It does not reproduce the Lean build or proof checkers and is not a Zetral
   proof of RH.
 - The local Weil operator literature remains logically separate. Suzuki's
@@ -191,10 +229,10 @@ definitions. Those source lemmas remain the outstanding audit target.
 
 ## Next bounded question
 
-Audit the two boundary estimates and reciprocal-theta truncation underlying
-the Section 46.2 three-lines argument, including uniformity over conductors
-`Q<=T^2`. The interpolation exponent is checked, but those analytic inputs
-are not yet verified from the definitions.
+Audit the Section 46.1 Mellin zero criterion and the automorphic
+prime-remainder estimate feeding Proposition 47.1. The twist-selection
+argument in Section 46.2 is checked within the imported classical inputs
+explicitly listed above.
 
 ## Primary sources
 

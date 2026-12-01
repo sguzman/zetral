@@ -1337,9 +1337,14 @@ new 2026-11-27, 603-page arXiv preprint by Baiying Liu gives a full written
 account following Sernau's shorter arrangement. Zetral checked the final
 twist-selection exponent and reciprocal-sum step, derived its theta mean-
 square estimate by dyadic square/nonsquare correlations conditional on
-Pólya–Vinogradov, and checked the three-lines exponent conditional on the
-source's boundary estimates. The reciprocal-theta truncation, boundary
-estimates and full proof remain unaudited. Schiller's dependency audit confirms a trivial geometry
+Pólya–Vinogradov, and derived the three-lines boundary estimates from the
+truncated Mellin formulas conditional on the Dirichlet theta functional
+equation. Section 46.1's one-sided Mellin criterion is now manually audited:
+the regularized transform, positive auxiliary Mellin integral and residue
+signs give the stated zero exclusion conditional on the twist zero-free box
+and one-sided remainder bound. Proposition 47.1's central automorphic
+common-family cancellation estimate and the full proof remain unaudited.
+Schiller's dependency audit confirms a trivial geometry
 predicate on the dependency path but explicitly does not establish invalidity
 or certify the proof. This result changes the external RH status but does not
 provide the separate Hilbert–Pólya operator sought here. Active HP-03.58
