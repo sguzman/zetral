@@ -222,6 +222,14 @@ Next audit Proposition 5.4's norm equivalence and closed sampling range by
 combining .77 with this corrected form estimate. Full audit:
 `research/operators/HP03-62-log-form-domain-audit.md`.
 
+HP-03.62.79 verifies Proposition 5.4's norm equivalence and closed sampling
+range, conditionally on the corrected pairing and finite off-line set. The
+lower sampling bound controls the `L2` correction; the local spectral gap
+for `a` outside `E` makes the form majorant equivalent. Next audit
+Proposition 5.5's stabilization/exceptional-set argument, then Proposition
+5.7's projection convergence. Full derivation:
+`research/operators/HP03-62-proposition-5-4-closed-range-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

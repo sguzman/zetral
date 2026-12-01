@@ -25,6 +25,14 @@ after correcting an omitted bounded tail term beyond `2a`; this does not
 change the claimed domain or equivalent norm. Full derivation:
 `research/operators/HP03-62-log-form-domain-audit.md`.
 
+## 2026-12-01 — HP-03.62.79 Proposition 5.4 closed-range audit
+
+Under the corrected Hermitian pairing and finite-off-line-zero hypothesis,
+the lower sampling estimate and finite negative-coordinate bound give the
+claimed local/global norm equivalence and closed sampling range for
+`a` outside the exceptional set. The full deduction and limits are recorded
+in `research/operators/HP03-62-proposition-5-4-closed-range-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as

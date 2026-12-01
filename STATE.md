@@ -1669,3 +1669,13 @@ advertised `(log b)^5` bound follows for the explicit sufficient threshold
 `log b>=127`. No gap was found in this deduction. It leaves the deep Lean
 Theorems A–C and the parameter selection untouched. Full record:
 `research/discovery/2026-11-30-ext-lrh-main-inequality-cancellation-audit.md`.
+
+HP-03.62.79 audits Proposition 5.4 under the corrected Hermitian pairing.
+The identity `||Su||^2=Q_W(u)+2||P_-Su||^2`, finite-dimensional control of
+`P_-Su` by `L2`, and the real-zero lower sampling bound give the two-sided
+comparison with `Q_W+C||u||_2^2`. For `a` outside `E`, the spectral gap
+makes that equivalent to the local form majorant, so the extended sampling
+map is bounded below and has closed range equal to `M_a`; its image is
+nondegenerate. This remains conditional on finitely many off-line zeros and
+the corrected pairing. Next audit Proposition 5.5 and then Proposition 5.7.
+Full audit: `research/operators/HP03-62-proposition-5-4-closed-range-audit.md`.

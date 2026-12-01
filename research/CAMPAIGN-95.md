@@ -2538,3 +2538,17 @@ disjoint for `x>2a`. This is a fixed-`a` bounded `L2` term, absorbed by the
 stated form-equivalence constants; the logarithmic form domain and core
 claim survive. Full derivation:
 `research/operators/HP03-62-log-form-domain-audit.md`.
+
+## HP-03.62.79 — Proposition 5.4 closed-range audit
+
+Under the corrected Hermitian pairing and finite-off-line-zero hypothesis,
+combined the upper sampling estimate, the lower real-zero sampling bound,
+the finite-dimensional negative-coordinate bound, and the local form-norm
+equivalence. This gives an explicit two-sided comparison between
+`||Su||_ell2^2` and `Q_W(u)+C||u||_2^2`, hence a lower bound in the local
+form majorant norm and a closed range equal to `M_a`. For `a` outside `E`,
+the spectral gap also removes the form radical. This verifies the step
+conditionally; it neither repairs the printed global pairing nor proves
+RH. Next: audit Proposition 5.5's negative-index stabilization and
+exceptional-set boundedness, then Proposition 5.7. Full derivation:
+`research/operators/HP03-62-proposition-5-4-closed-range-audit.md`.
