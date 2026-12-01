@@ -27,6 +27,21 @@ prime is shown, and Theorems A–C remain unaudited. Full note:
 
 ## Current execution checkpoint — XCV / HP-03.62 (updated 2026-12-01)
 
+HP-03.62.29 closes the finite-order moment-cancellation route for regular
+Hilbert-valued features. Iterating the root ODE shows that if the first
+nonzero theta moment is `M_j`, then
+`alpha^(j+1)v_alpha -> (-i)^(j+1)M_j`; the scaled Gram entry for any two
+high positive roots tends to `||M_j||^2>0`, contradicting pair orthogonality.
+This is conditional on the note's explicit differentiability,
+integrability and boundary assumptions. The proposed all-moments-zero
+Fourier-support conclusion additionally assumes analytic convolution and
+temperedness; arbitrary smooth features remain unclassified. Full note:
+`research/operators/HP03-62-higher-feature-moment-obstruction.md`.
+Next investigate zero-mean features outside finite-order regularity, then
+resume the broader variable-kernel candidate search and parallel Burnol /
+Sonine routes. No Lean proof, external review or operator construction is
+claimed.
+
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
 `experiments/hp03-58-h-integral.c` certified a unique simple positive

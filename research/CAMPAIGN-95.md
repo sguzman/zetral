@@ -1899,6 +1899,24 @@ Riesz-basis routes distinct. Pair orthogonality alone is insufficient for a
 self-adjoint realization; retain density, closability and full spectrum
 requirements.
 
+**Disposition (HP-03.62.29).** Iteration gives the exact recurrence
+`i alpha v_alpha^(k)-v_alpha^(k+1)=M_k`. If `M_0,...,M_(j-1)=0` and
+`M_j!=0`, then `alpha^(j+1)v_alpha -> (-i)^(j+1)M_j`, so the scaled
+cross-Gram entries for any two high positive roots tend to `||M_j||^2>0`.
+This closes the finite-order case under the listed smoothness, integrability
+and boundary assumptions. The all-moments-zero conclusion is only
+conditional: analyticity of the theta convolution and temperedness imply
+Fourier support on real Xi zeros. It does not classify arbitrary smooth,
+non-tempered features. Full derivation:
+`research/operators/HP03-62-higher-feature-moment-obstruction.md`.
+
+**Next precise question.** Construct or falsify a genuinely zero-mean feature
+outside every finite-order moment class (all moments zero, non-tempered, or
+insufficiently regular) whose root images still have finite norms and pair
+orthogonality. Any candidate must also establish faithfulness, density,
+closability and exact spectral correspondence; continue the independent
+Burnol mixed-completeness and Sonine Riesz-basis routes.
+
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint

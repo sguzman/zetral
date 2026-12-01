@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.29 higher-moment feature obstruction
+
+Iterated the theta root ODE against Hilbert-valued feature derivatives.
+Under explicit regularity, integrability and boundary hypotheses, a first
+nonzero weighted derivative moment forces a common high-root feature
+profile, so distinct root images cannot be orthogonal. The all-moments-zero
+Fourier-support statement is conditional on analytic convolution and
+temperedness. This closes the finite-order case only; no complete operator
+or general feature classification follows. Manual derivation; independent
+review and formalization remain pending. Full record:
+`research/operators/HP03-62-higher-feature-moment-obstruction.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its
