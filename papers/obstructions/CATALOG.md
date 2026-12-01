@@ -88,3 +88,7 @@ P13: retain [relative evaluation](13-relative-evaluation/paper.tex) and [spectra
 P14: retain [derivative-chain and edge quotient manuscript](14-derivative-chain/paper.tex) with [PDF](14-derivative-chain/paper.pdf) and [audit](14-derivative-chain/AUDIT.md). Seven milestones integrated. Fixed-window quotient construction unconditional; large-window weighted concentration RH-conditional. Full QER01 proof and literature comparison outstanding.
 
 Current editorial checkpoint: 16/22 clusters dispositioned. Remaining P15, P17, P18, P20, P21, P22; P16 separately gated. Automated PDF commit 33737d9b57e1ec65bd09947180917cb80df91616 confirms P13-B and P14 generation. Full CI and visual review not confirmed here. Counts are editorial, not publication readiness.
+
+## P15 disposition
+
+Retain [global semiboundedness and negative spectral growth](15-global-semiboundedness/paper.tex), v0.4, with [editorial audit](15-global-semiboundedness/AUDIT.md). All twelve result units from Campaigns XIV–XVI integrated. Ordinary matching exponent and uniform escape exclusion unresolved; concentration methods support P16 without numerical certification. PDF generation at the latest source is unconfirmed. Current editorial checkpoint: 17/22 clusters dispositioned; remaining P17, P18, P20, P21, P22. P16 separately gated.
