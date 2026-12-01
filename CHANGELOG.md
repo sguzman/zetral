@@ -1844,3 +1844,12 @@ order growth. The extension is locally covered by HP-03.62.45 after a
 finite disk decomposition, so it is a technical strengthening of HP-03.62.46,
 not a larger local multiplier class or a general synthesis result. Full
 proof and scope: `research/operators/HP03-62-complex-distribution-translates.md`.
+
+## 2026-12-01 — HP-03.62.48 positive unbounded-shift obstruction
+
+Proved that convolution of the theta kernel with a finite positive measure
+having unbounded real support on either tail belongs to no double-exponential
+test step. A positive-mass interval far enough out lowers the tail decay
+coefficient below any fixed step weight. This blocks positive unbounded-shift
+averages as a predual extension; signed and complex cancellation remain
+open. Full proof: `research/operators/HP03-62-unbounded-positive-translate-obstruction.md`.

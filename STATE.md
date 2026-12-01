@@ -82,12 +82,13 @@ Full notes:
 `research/operators/HP03-62-tempered-flat-moment-classification.md`,
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`,
 and `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
-Next investigate whether quotients outside the locally analytic-translate
-multiplier class occur in the strong predual zero-jet annihilator, using a
-weighted-test counterexample or a sharper division estimate. Avoid treating
-compact complex support as progress toward a positive metric. Then test any
-surviving features against root-image norms and orthogonality. No Lean proof,
-external review or operator construction is claimed.
+Next test whether signed or complex unbounded real-shift averages can evade
+HP-03.62.48 through cancellation while still producing an element of
+`T_theta` with an entire quotient. If that construction fails, seek a direct
+weighted-test counterexample or sharper division estimate for quotients
+outside the locally analytic-translate class. Then test any surviving
+features against root-image norms and orthogonality. No Lean proof, external
+review or operator construction is claimed.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
@@ -177,6 +178,15 @@ class after a finite disk decomposition, so it closes a formulation gap in
 general zero-jet synthesis, positive metric or operator. Full proof and
 scope:
 `research/operators/HP03-62-complex-distribution-translates.md`.
+
+HP-03.62.48 falsifies another route to quotients outside compact support:
+if a finite positive real-shift measure has unbounded support on either
+tail, its convolution with the positive theta kernel belongs to no `T_a`
+step. The proof fixes any `a>0`, takes a positive-mass interval of shifts
+far enough into the tail, and uses the theta decay coefficient
+`pi exp(-2s)` to violate the `T_a` zeroth seminorm. Signed or complex
+cancellation is not covered. Full argument:
+`research/operators/HP03-62-unbounded-positive-translate-obstruction.md`.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),

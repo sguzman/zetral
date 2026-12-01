@@ -2130,3 +2130,15 @@ real-distribution transform. The local family is already covered by
 HP-03.62.45 after a finite disk decomposition; this is a technical extension
 of .46, not an expansion of the local multiplier class. Full proof and
 limitations: `research/operators/HP03-62-complex-distribution-translates.md`.
+
+## HP-03.62.48 — Unbounded positive translate obstruction
+
+If a finite positive measure on real shifts has unbounded support on either
+tail, its convolution with the theta kernel lies in no weighted step
+`T_a`. For each proposed `a`, a positive-mass interval sufficiently far out
+has theta tail coefficient smaller than `a`, and positivity prevents
+cancellation. This excludes positive unbounded-shift averages as predual
+elements even when their measure has all exponential moments. Signed or
+complex cancellation, the general zero-jet quotient, and any operator
+construction remain open. Full proof:
+`research/operators/HP03-62-unbounded-positive-translate-obstruction.md`.
