@@ -1,5 +1,21 @@
 # Research history
 
+## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
+
+Derived the logarithmic growth of Burnol's Sonine de Branges phase from its
+explicit structure function. An attempted transfer of BBB Theorem 1.5 was
+withdrawn after checking its full assumptions: it requires bounded phase
+derivative, which this space does not have. A separate Baranov–Belov
+criterion does apply and, through a polynomial lower bound and divergent sum
+of phase-lattice weights, proves completeness of the biorthogonal family
+for exact kernel systems in this space. For Burnol's zeta evaluator system
+the conclusion is conditional on RH and simple zeros. Mixed-system
+completeness, Riesz bounds and an operator correspondence remain open.
+The failed transfer is preserved. Records:
+`research/operators/HP03-62-sonine-phase-growth.md`,
+`research/operators/HP03-62-phase-density-mixed-completeness.md`, and
+`research/operators/HP03-62-biorthogonal-completeness-polynomial-phase.md`.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes

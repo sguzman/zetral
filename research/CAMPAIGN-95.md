@@ -1690,16 +1690,50 @@ isomorphism because the full kernel is finite-dimensional. Conversely, a
 Riesz basis plus two added vectors is a frame. The deleted system's Riesz
 bounds remain unknown.
 
+**Result (HP-03.62.10).** Burnol's explicit structure function and the
+absolute convergence of its correction integral on every half-plane
+`Re(w)>0` imply by Riemann–Lebesgue that the correction factor and its first
+derivative tend to `1` and `0` respectively along the critical line. The
+Gamma factor therefore gives phase speed
+`phi_1'(x)=0.5 log(|x|/(2 pi))+o(1)`. This excludes the bounded-phase
+version of the Baranov–Belov–Borichev mixed-defect theorem for `K_1`, and
+the growth persists under Burnol's allowed structure-function
+normalizations. Full proof:
+`research/operators/HP03-62-sonine-phase-growth.md`.
+
+**Correction (HP-03.62.11; prior transfer withdrawn).** The proposed
+application of Baranov–Belov–Borichev Theorem 1.5 is invalid: besides its
+phase-ratio conditions, that theorem assumes `phi' in L^infinity(R)`,
+contradicted by HP-03.62.10. The phase-density comparison with the
+Riemann–von Mangoldt count is only a density calculation and implies no
+mixed-system completeness. The full record preserves the failed inference
+and a secondary numerator ambiguity in the theorem's displayed density
+definition. No BBB hereditary-completeness consequence for `K_1` is claimed:
+`research/operators/HP03-62-phase-density-mixed-completeness.md`.
+
+**Result (HP-03.62.12).** The withdrawal above does not rule out all
+biorthogonal-completeness criteria. Baranov–Belov Theorem 1.2 (2011) applies
+to a de Branges space when the weights `b_n=1/(pi phi'(t_n))` on an
+orthogonal kernel basis have a polynomial lower bound and divergent sum.
+The phase asymptotic gives `b_n >= c/log(2+|t_n|)`; phase-lattice counting
+gives `#{|t_n|<=T} ~ T log T/pi`, hence the sum diverges. Thus every exact
+kernel system in `K_1` has a complete biorthogonal family. Applied to
+Burnol's pair-deleted projected evaluators, this is conditional on RH and
+simple zeros. It proves no mixed-system completeness or Riesz bounds. Full
+transfer and assumptions: `research/operators/HP03-62-biorthogonal-completeness-polynomial-phase.md`.
+
 **Next precise question.** First establish or disprove the Riesz-basis
 property of the normalized Burnol quotient family. The projected-frame route
 now reduces to proving or disproving that one allowed pair-deleted evaluator
 system is a Riesz basis in `widehat{K_1}`; seek uniform Riesz bounds or a
-sequence violating one. The primal/dual norm-product and mixed-system tests
-remain independent falsification routes. If the Riesz property fails, all uniformly
+sequence violating one. Mixed-system completeness remains open; do not
+infer it from biorthogonal completeness or apply BBB Theorem 1.5, whose
+bounded-phase hypothesis fails. The primal/dual norm-product test remains
+independent. If the Riesz property fails, all uniformly
 equivalent Sonine metrics are excluded. Before importing the
-Baranov–Belov–Borichev bounded-phase mixed-defect theorem, establish whether
-the phase derivative of Burnol's explicit `E_1` structure function is
-bounded; the cited Sonine formulas do not supply this estimate. Independently continue
+Baranov–Belov–Borichev sparse-split results, determine whether their
+zero-density defect mechanisms can occur in the specific Sonine kernel
+system. Independently continue
 testing theta-defined unbounded feature maps outside the square-integrable
 class: what conditions on `Phi` make
 `v_alpha=integral u_alpha Phi` mutually orthogonal, nonzero and complete
