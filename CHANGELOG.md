@@ -1927,3 +1927,12 @@ distributional root ODE. The all-moments-zero branch is divisor-supported by
 HP-03.62.30. Also corrected HP-03.62.55: its fast-phase scalar example is
 tempered and has canonical test-function pairings, though not Bochner root
 integrals. Full proof: `research/operators/HP03-62-tempered-distribution-root-moment-dichotomy.md`.
+
+## 2026-12-01 — HP-03.62.57 weighted-step dual moment dichotomy
+
+Extended the finite-moment root obstruction to arbitrary continuous
+Hilbert-valued functionals on a fixed double-exponential test step. Proved
+alpha*u_alpha -> -i*w in the step topology; the flat branch is exactly
+annihilation of its admissible local theta translates. Global spectral
+synthesis remains open. Full proof:
+`research/operators/HP03-62-weighted-step-dual-moment-dichotomy.md`.

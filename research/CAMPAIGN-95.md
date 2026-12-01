@@ -2237,3 +2237,14 @@ earlier characterization as lacking a canonical test-space functional. It
 escapes Bochner integrability only. Non-tempered continuous functionals and
 operator domains remain open. Full derivation:
 `research/operators/HP03-62-tempered-distribution-root-moment-dichotomy.md`.
+
+## HP-03.62.57 — Weighted-step dual moment dichotomy
+
+For every continuous Hilbert-valued functional on the fixed test step T_a,
+0<a<pi, the weighted root functions satisfy alpha*u_alpha -> -i*w in
+T_a. Pairing the root ODE gives the same first-nonzero-moment obstruction as
+in the tempered case. If every moment vanishes, the theta convolution is
+identically zero on the bounded connected domain where translates belong to
+T_a; this is exactly annihilation of the admissible local translate family,
+not yet global Xi-divisor synthesis. Full proof:
+`research/operators/HP03-62-weighted-step-dual-moment-dichotomy.md`.

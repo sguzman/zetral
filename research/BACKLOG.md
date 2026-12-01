@@ -82,6 +82,11 @@ integral is a tempered-distribution pairing, and tempered features obey the
 full moment/divisor dichotomy. The remaining supercritical frontier must be
 genuinely non-tempered or fail to define a continuous functional; test those
 cases with the root recurrence in a specified topology.
+HP-03.62.57 now covers continuous non-tempered functionals on each fixed
+weighted step T_a. The open question is precise: does the annihilator of the
+admissible theta translates contain non-divisor non-tempered functionals?
+Check this predual closure against the weighted synthesis criterion and seek
+either a theorem or counterexample.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

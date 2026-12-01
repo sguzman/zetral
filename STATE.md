@@ -139,6 +139,13 @@ nonorthogonal high-root images, or all moments zero forces weak Fourier
 support on the Xi divisor. The fast-phase example therefore escapes Bochner
 integrability but not the distributional dichotomy. Full proof:
 `research/operators/HP03-62-tempered-distribution-root-moment-dichotomy.md`.
+HP-03.62.57 extends the finite-moment obstruction to any continuous
+Hilbert-valued functional on a fixed double-exponential Frechet step T_a,
+0<a<pi. The key limit alpha*u_alpha -> -i*w holds in the actual T_a
+topology. In the flat branch, the theta convolution vanishes on exactly the
+connected translate domain available in that step; global synthesis remains
+open. Full proof:
+`research/operators/HP03-62-weighted-step-dual-moment-dichotomy.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
