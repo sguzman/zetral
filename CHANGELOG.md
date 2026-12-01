@@ -1936,3 +1936,12 @@ alpha*u_alpha -> -i*w in the step topology; the flat branch is exactly
 annihilation of its admissible local theta translates. Global spectral
 synthesis remains open. Full proof:
 `research/operators/HP03-62-weighted-step-dual-moment-dichotomy.md`.
+
+## 2026-12-01 — HP-03.62.58 inductive-limit dual moment dichotomy
+
+Extended the finite-moment obstruction from one weighted Frechet step to
+every continuous Hilbert-valued functional on the full theta-test LF space.
+In the flat branch, the theta convolution is holomorphic and identically
+zero throughout the strip, yielding annihilation of all real translates.
+Xi-divisor support and strong spectral synthesis remain open. Full proof:
+`research/operators/HP03-62-inductive-dual-moment-dichotomy.md`.

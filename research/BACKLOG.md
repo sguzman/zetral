@@ -82,11 +82,16 @@ integral is a tempered-distribution pairing, and tempered features obey the
 full moment/divisor dichotomy. The remaining supercritical frontier must be
 genuinely non-tempered or fail to define a continuous functional; test those
 cases with the root recurrence in a specified topology.
-HP-03.62.57 now covers continuous non-tempered functionals on each fixed
-weighted step T_a. The open question is precise: does the annihilator of the
-admissible theta translates contain non-divisor non-tempered functionals?
-Check this predual closure against the weighted synthesis criterion and seek
-either a theorem or counterexample.
+HP-03.62.57 covers each fixed weighted step; HP-03.62.58 extends the
+moment dichotomy to the full LF dual and proves that a flat functional
+annihilates all real theta translates. It still does not establish Xi-divisor
+support. Immediate priority: independently audit the asserted full-strip
+holomorphic dependence on the LF limit, then attack the predual closure
+criterion by seeking either a non-divisor continuous functional in the
+translate annihilator or a weighted division theorem that rules one out.
+Keep the fixed-step and LF conclusions distinct. The quotient classes already
+proved in .39–.46 are sufficient cases only; no general synthesis theorem is
+in hand.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

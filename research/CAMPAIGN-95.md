@@ -2248,3 +2248,19 @@ identically zero on the bounded connected domain where translates belong to
 T_a; this is exactly annihilation of the admissible local translate family,
 not yet global Xi-divisor synthesis. Full proof:
 `research/operators/HP03-62-weighted-step-dual-moment-dichotomy.md`.
+
+## HP-03.62.58 — Inductive-limit dual moment dichotomy
+
+For any continuous Hilbert-valued functional on `T_theta`, restriction to
+each continuous Frechet-step inclusion transfers the weighted root limit and
+moment recurrence from .57. A first nonzero moment still obstructs
+high-root orthogonality. If all moments vanish, the convolution is
+holomorphic throughout `|Im z|<pi/4` by the local-in-one-step holomorphic
+translate estimate in .34, so the identity theorem gives annihilation of
+every real theta translate. This upgrades the fixed-step local nullspace
+description to the translation-stable LF dual. It does not prove
+Xi-divisor support for non-tempered functionals or solve the predual
+division problem. Next: independently audit the full-strip LF holomorphy
+claim, then seek an explicit non-divisor annihilator or a weighted division
+theorem. Full manual proof:
+`research/operators/HP03-62-inductive-dual-moment-dichotomy.md`.

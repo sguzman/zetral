@@ -146,6 +146,16 @@ topology. In the flat branch, the theta convolution vanishes on exactly the
 connected translate domain available in that step; global synthesis remains
 open. Full proof:
 `research/operators/HP03-62-weighted-step-dual-moment-dichotomy.md`.
+HP-03.62.58 composes this theorem with the continuous step inclusions into
+T_theta. For every continuous Hilbert-valued functional on the full LF test
+space, the same finite-moment obstruction holds; if all moments vanish, its
+theta convolution vanishes on the entire strip |Im z|<pi/4 and hence on all
+real translates. This does not imply Xi-divisor support for non-tempered
+functionals or solve the predual closure criterion. The next task is an
+independent audit of the full-strip holomorphic step and a direct attempt at
+constructing or excluding non-divisor continuous functionals in the
+translate annihilator. Full proof:
+`research/operators/HP03-62-inductive-dual-moment-dichotomy.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
