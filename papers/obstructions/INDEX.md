@@ -24,3 +24,15 @@ Pinned research snapshot: c304f72329654027a41faa273eb9b8fa0474941d. All 95 campa
 These priorities are editorial decisions, not an expansion of scope. The full 22-cluster catalogue is provisional; final manuscript count may be smaller or larger after merging/splitting justified themes. No manuscript submission or merging to main. 
 
 Publication infrastructure checkpoint 2026-11-29: seven current manuscript PDFs and all eight Lean statements passed the combined publication workflow (run 46312957532, source SHA b2028bd3ca059e306f77d2ef3f5b36398687d80b); separate research checks passed (46312957527). P06 audit commits do not affect those source files.
+
+## Current execution order (supersedes initial triage)
+
+All 22 editorial dispositions are complete. Known shared coverage gaps M33.1–3 and M40.3 were integrated into P15 and P20 respectively, and P12 received its revised manuscript and audit. See COVERAGE.md and STATE.md for commit provenance.
+
+Remaining approved scope:
+1. Batched manuscript-to-intake reconciliation and justified exclusions, including earlier candidate manuscripts.
+2. Source-level mathematical and literature checks; explicit AI-assistance disclosures and selective Lean targets/exclusions.
+3. Current PDF/Lean workflow evidence, source-revision matching, visual QA and numerical replay.
+4. Final P16 integrity disposition and readiness report, preserving independent-review and author/venue gates.
+
+No new main-branch intake, external submission or merge.
