@@ -17,6 +17,16 @@ identified self-adjoint Xi operator. Details and sources:
 `research/operators/HP03-62-external-RH-operator-reduction.md` and
 `literature/rh-2026-verification.md`.
 
+**Synthesis theorem audit (2026-12-01):** Shishkin's weighted-entire theorem
+does not apply to the direct Laplace image of `T_theta`, because that image
+contains no nonzero polynomial, contrary to a required axiom. Compact-open,
+Platonov exponential-growth and Yulmukhametov bounded-domain weighted
+frameworks likewise lack the required global weighted-topology transfer.
+Next either identify a weighted entire space with strong dual `T_theta` and
+verify its division-stability axiom, or construct a continuous separator for
+the zero-jet criterion. See
+`research/operators/HP03-62-weighted-entire-synthesis-transfer-audit.md`.
+
 The noncompact boundary-smoothing subtrack excludes the Gaussian (.112),
 quartic (.113), all even polynomial dampers of degree at least four (.114),
 and the cosh damper (.115) at the test-space membership gate. The even-power

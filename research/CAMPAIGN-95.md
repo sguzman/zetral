@@ -3127,3 +3127,18 @@ the zero set in its form and is not an unconditional zero-independent
 construction. A new written account is noted, but not treated as an
 independently verified proof. Full scope and next acceptance gate:
 `research/operators/HP03-62-external-RH-operator-reduction.md`.
+
+## HP-03.62.124 — Weighted entire synthesis transfer audit
+
+Tested a distinct weighted-entire-function synthesis framework. Shishkin's
+theorem requires a polynomial-containing weighted entire space `P`; the direct
+Laplace image `L(T_theta)` contains no nonzero polynomial because its
+restriction to the imaginary axis is Schwartz. Thus the direct transform
+model fails a stated theorem hypothesis. Compact-open analytic synthesis,
+Platonov's exponential-growth/free-growth theorems, and Yulmukhametov's
+bounded-domain weighted theorem also fail to transfer directly to the exact
+`T_theta` topology for the documented reasons. This does not rule out another
+weighted analytic model or prove synthesis false. Next seek a space `P` with
+`P'_beta` topologically equal to `T_theta`, or a continuous separator for the
+zero-jet criterion. Full audit:
+`research/operators/HP03-62-weighted-entire-synthesis-transfer-audit.md`.

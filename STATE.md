@@ -2138,3 +2138,16 @@ open. HP-03.62.96 gives a conditional sample-space model if those gates hold,
 but its form uses the zeros and is not an unconditional zero-independent
 Hilbert–Pólya construction. Full evidence and limits:
 `research/operators/HP03-62-external-RH-operator-reduction.md`.
+
+## HP-03.62.124 — Weighted synthesis frameworks audited (2026-12-01)
+
+Shishkin's weighted-entire synthesis theorem cannot be applied to the direct
+Laplace image `L(T_theta)`: every such transform is Schwartz on the imaginary
+axis, so that image contains no nonzero polynomial, while the theorem's
+weighted space must contain all polynomials. Nearby compact-open, exponential-
+growth and bounded-domain weighted synthesis theorems also do not control the
+exact `T_theta` topology under their stated hypotheses. This is a scoped
+no-transfer result, not a counterexample to synthesis. Next seek a weighted
+entire space whose strong dual is `T_theta`, or a continuous separator for the
+zero-jet criterion. Full analysis:
+`research/operators/HP03-62-weighted-entire-synthesis-transfer-audit.md`.

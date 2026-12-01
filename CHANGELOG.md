@@ -2535,3 +2535,13 @@ zero-independent operator has been constructed. No local Lean replay or
 independent audit of the new written account was performed.
 Full scope and next investigation:
 `research/operators/HP03-62-external-RH-operator-reduction.md`.
+
+## 2026-12-01 — HP-03.62.124 Weighted synthesis transfer falsification
+
+Audited Shishkin's weighted-entire synthesis theorem against the exact theta
+test-space transform. The direct Laplace image has no nonzero polynomial, so
+it fails a required theorem hypothesis. The nearby compact-open,
+exponential-growth and bounded-domain weighted results also do not transfer
+directly to `T_theta`. This is not a counterexample to synthesis; the next
+gate is an exact weighted-entire dual model or a separating functional. Full
+scope: `research/operators/HP03-62-weighted-entire-synthesis-transfer-audit.md`.
