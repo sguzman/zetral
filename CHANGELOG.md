@@ -1874,3 +1874,13 @@ Fourier support onto the real Xi divisor. This closes the stated smooth
 kernel class except for the known divisor-dependent branch; it does not
 establish an operator realization. Full proof:
 `research/operators/HP03-62-smooth-kernel-moment-dichotomy.md`.
+
+## 2026-12-01 — HP-03.62.51 subcritical double-exponential feature boundary
+
+Extended the finite-first-nonzero-moment orthogonality obstruction to smooth
+Hilbert-valued features with a common derivative growth coefficient below the
+theta tail coefficient `pi`. For flat moments, established holomorphic theta
+convolution only on a bounded real lens, identifying why global divisor
+support does not follow in this non-tempered class. This is conditional
+analysis, not a Hilbert–Pólya construction. Full note:
+`research/operators/HP03-62-subcritical-double-exponential-feature-boundary.md`.

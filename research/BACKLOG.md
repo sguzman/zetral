@@ -48,6 +48,12 @@ oscillatory cancellation remains open. HP-03.62.50 pivots to smooth
 non-translation-invariant kernels: polynomially controlled canonical RKHS
 features either have a finite nonzero theta moment (orthogonality fails) or
 are Fourier-supported on the Xi divisor (the known zero-dependent branch).
+HP-03.62.51 extends the finite-moment obstruction to common subcritical
+double-exponential derivative growth (`c<pi`). Its flat-moment branch gives
+only local convolution vanishing, leaving global divisor support open. Next
+test whether root-ODE constraints extend the local identity or admit a
+faithful non-tempered flat feature. Detailed note:
+`research/operators/HP03-62-subcritical-double-exponential-feature-boundary.md`.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

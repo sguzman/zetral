@@ -97,6 +97,13 @@ scalarization has Fourier support on the real Xi divisor. This consolidates
 features beyond polynomial growth or with undefined moments, while keeping
 the exact divisor-sampling exception separate. No operator conclusion is
 claimed.
+HP-03.62.51 extends the finite-moment obstruction to smooth Hilbert-valued
+features with derivative envelope `exp(c exp(2|x|))` for one `c<pi`. In the
+all-moments-zero branch, convolution is proved holomorphic only on the
+bounded real lens dictated by the growth/decay gap, so the tempered global
+Fourier-support argument does not transfer. This is an analytic extension,
+not a synthesis or operator result. Full record:
+`research/operators/HP03-62-subcritical-double-exponential-feature-boundary.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

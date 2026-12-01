@@ -2170,3 +2170,14 @@ assuming the formal common-core PDE. The all-moments-zero divisor branch
 remains possible and is the known zero-dependent construction; features
 outside the growth hypotheses remain open. Full proof and scope:
 `research/operators/HP03-62-smooth-kernel-moment-dichotomy.md`.
+
+## HP-03.62.51 — Subcritical double-exponential feature boundary
+
+For smooth Hilbert-valued features whose every derivative is bounded by
+`C_k exp(c exp(2|x|))` with one `c<pi`, the first-nonzero-moment obstruction
+still excludes high-root orthogonality. If every moment vanishes, the
+theta convolution is holomorphic only on the bounded real lens forced by the
+growth/decay gap; this does not give global Xi-divisor support. The open gate
+is whether root-ODE constraints extend local vanishing, or whether a
+non-tempered flat feature can retain faithful root images. No operator claim.
+Full note: `research/operators/HP03-62-subcritical-double-exponential-feature-boundary.md`.
