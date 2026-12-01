@@ -104,6 +104,21 @@ exclude saturation or construct an actual saturated zero-jet example and
 test whether its boundary carrier is synthesizable. Keep the fixed-step and
 LF conclusions distinct. No general synthesis theorem is in hand.
 
+**Priority refresh (2026-12-01):** HP-03.62.95–.96 recast this synthesis
+gate as the remaining faithfulness condition for a continuous invariant
+positive form on the theta-translate quotient: besides RH and simplicity,
+one needs `closure(span{w(.-t)})={phi:F_phi(r)=0 for every real Xi zero r}`
+in `T_theta`. HP-03.62.97–.98 exclude an explicit infinitely flat interior
+boundary carrier and the family `exp(-1/s^p)`, `0<p<=1`, from every test
+step, even though their Fourier-line transforms are Schwartz and have all Xi
+zero jets. They are not synthesis counterexamples. The immediate mathematical
+gate is now to exclude all saturated zero-flat transforms from `T_theta` or
+construct one that tests failure of translate synthesis. The full carrier
+backlog HP-03.62.98 records hypotheses, designs and acceptance checks;
+`p>1` complex saddles and noncompact analytic-functional carriers remain
+open. The conditional quotient operator is recorded separately and does
+not count as an unconditional Hilbert–Pólya construction.
+
 HP-03.62.64 gives a concrete test: `Q_+=exp(-i*pi*lambda/4)G(lambda)` for
 `G` the transform of a nonzero real `C_c^infinity` density. Then `F=L_w Q_+`
 has the required Xi zero jets and a Schwartz restriction to the imaginary
@@ -178,6 +193,27 @@ the contour error remains a manual gap for publication-grade rigor. Next
 strengthen that contour lemma, then pivot from boundary carriers to the
 zero-independent operator construction portfolio. Audit:
 `research/operators/HP03-62-gevrey-saddle-audit.md`.
+HP-03.62.97 now tests an interior vertical carrier approaching the strip
+boundary with infinite-order flatness `exp(-1/s)`. Its quotient saturates
+the indicator, and `L_w Q` is Schwartz with the full Xi zero divisor, but
+the inverse has tail `exp(3x-2 sqrt(2 pi) exp(x))` and is outside every
+`T_a`. This rejects that model only; general support-approaching-boundary
+carriers remain open. Manual saddle contour needs independent review. Full
+note: `research/operators/HP03-62-flat-interior-boundary-carrier.md`.
+Next vary the endpoint profile `exp(-1/s^p)` and seek a uniform finite-p
+tail obstruction; attempt cancellation by adding a second interior carrier
+and check whether its distinct saddle can cancel the leading term.
+
+- **HP-03.62.98 — Finite-order flat interior carriers:**
+  - **Question / hypothesis:** For each fixed `p>0`, does a nonnegative vertical carrier with density `exp(-1/s^p)` approaching `Im z=-pi/4` produce an inverse theta average whose decay is only `exp(-C exp(2p x/(p+1)))`, hence outside every `T_a`?
+  - **Evidence / prior art:** HP-03.62.64–.67 treat saturated compact line carriers; .97 treats the interior approach for `p=1`. Endpoint Laplace asymptotics predict the saddle `s~R^(-1/(p+1))`, `R=exp(2x)`, but the theta phase correction becomes unbounded when `p>1`.
+  - **Expected information gain:** Determine whether a whole regular carrier family is excluded by its endpoint tail, and identify where complex-phase saddle motion complicates the one-sided obstruction. A positive answer still would not prove all saturated quotients miss `T_theta`.
+  - **Design / falsification:** Start with `p=2` and `p=1/2`; derive the complex saddle including the `R s^2` phase correction; estimate the `n>=2` modes and cutoff tail; try asymmetric and complex amplitudes for cancellation. If a leading coefficient vanishes, compute the next saddle term rather than assuming exclusion.
+  - **Dependencies:** HP-03.62.64–.67, .73, .97; theta series Eq. (1.2.3); uniform steepest descent or NIST DLMF Bessel asymptotics in the applicable sector.
+  - **Acceptance:** For each tested `p`, prove a nonzero leading asymptotic or a rigorous upper/lower bound sufficient to show `exp(aR)|phi(x)|` is unbounded for every `a>0`; independently verify contour sector and remainder. Preserve any carrier that enters `T_theta` as a counterexample candidate, without calling it nonsynthesized absent closure failure.
+  - **Verification:** Derive the Fourier-line Schwartz estimates independently; audit exact shift/Fourier signs; prove termwise theta-series integration and bound the full `n>=2` tail.
+  - **Progress (2026-12-01):** Proved the fixed-`p` family for `0<p<=1`. The exact leading rate is `C_p R^(p/(p+1))`, `C_p=(p+1)(2*pi/p)^(p/(p+1))`; the correction is bounded at the saddle, the leading coefficient is nonzero, and modes `n>=2` are exponentially separated. All inverses miss every `T_a`. Full note: `research/operators/HP03-62-finite-flatness-boundary-carriers.md`.
+  - **Status:** Partial completion for `0<p<=1`; `p>1`, complex/oscillatory endpoint profiles, and arbitrary carriers remain open. Next test `p=2` with complex steepest descent and an explicit falsification search for saddle cancellation.
 
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem

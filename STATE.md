@@ -1854,3 +1854,24 @@ operator with every root parameter as an eigenvalue. This is a conditional
 Hilbert–Pólya realization, not an unconditional construction: RH, simplicity
 and the synthesis equality remain unproved. Full note:
 `research/operators/HP03-62-translation-invariant-form-classification.md`.
+
+HP-03.62.97 tests a different saturated-boundary scenario: a compact
+vertical carrier lies inside the theta strip but approaches its boundary
+with the infinitely flat density `exp(-1/s)`. Its quotient has a critical
+vertical indicator and its zero-jet product has Schwartz Fourier data.
+Nevertheless, direct theta-series saddle analysis gives inverse tail
+`exp(3x-2 sqrt(2 pi) exp(x))`, so its first `T_a` seminorm diverges for every
+`a>0`. This candidate is outside `T_theta`, not a nonsynthesis example. It
+does not settle saturation generally; manual saddle contour review remains
+open. Full note:
+`research/operators/HP03-62-flat-interior-boundary-carrier.md`.
+
+HP-03.62.98 extends that excluded candidate to every fixed endpoint profile
+`exp(-1/s^p)` with `0<p<=1`. The real saddle has scale
+`R^(p/(p+1))`, `R=exp(2x)`; for this range the complex theta-phase correction
+is bounded at the saddle and nonzero, while higher theta modes have a strict
+gap. The inverse therefore misses every `T_a`, despite Schwartz Fourier data
+and full Xi zero jets. This remains a carrier-family obstruction, not a
+general saturation theorem or synthesis counterexample. Independent review
+of uniform saddle and mode estimates remains open. Full note:
+`research/operators/HP03-62-finite-flatness-boundary-carriers.md`.

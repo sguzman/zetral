@@ -2765,3 +2765,28 @@ and scope: `research/operators/HP03-62-translation-invariant-form-classification
 Next investigate whether the synthesis equality can be established in this
 topology, or whether a nonzero zero-set-flat test function yields a direct
 counterexample.
+
+## HP-03.62.97 — Infinitely flat carrier approaching the strip boundary
+
+For a vertical carrier approaching `Im z=pi/4` with density `exp(-1/s)`,
+the quotient saturates one critical indicator and `L_w Q` is Schwartz on
+the Fourier line with all Xi zero jets. The inverse theta average has a
+nonzero `n=1` saddle tail `exp(3x-2 sqrt(2 pi) exp(x))`; hence it lies in no
+`T_a`. This extends the endpoint stress test beyond carriers supported
+directly on the boundary but does not settle the full synthesis equality.
+The contour/saddle remainder needs independent review. Full note:
+`research/operators/HP03-62-flat-interior-boundary-carrier.md`.
+Next analyze finite-order flat profiles and then the general compact complex
+carrier with support merely touching the critical boundary.
+
+## HP-03.62.98 — Finite-flatness carrier family
+
+For each fixed `0<p<=1`, the carrier density `exp(-1/s^p)` approaching the
+critical boundary yields a zero-jet product with Schwartz Fourier data, but
+the inverse tail is `exp(-C_p exp(2p x/(p+1)))`; it lies outside every
+`T_a`. The `p=1` constants reproduce .97, and the higher theta modes have a
+strict saddle gap. This is not a general boundary-carrier exclusion.
+Uniform saddle estimates need independent review. Full derivation:
+`research/operators/HP03-62-finite-flatness-boundary-carriers.md`.
+Next test `p=2`, where the phase correction grows and a complex saddle is
+required; try to falsify the real-saddle continuation.

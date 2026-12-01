@@ -2268,3 +2268,19 @@ to RH, simplicity, and a Fourier zero-set synthesis equality in the chosen
 test-space topology. The result sharpens the existence question; it does not
 construct an unconditional Hilbert space. Full derivation:
 `research/operators/HP03-62-translation-invariant-form-classification.md`.
+
+## 2026-12-01 — HP-03.62.97 flat interior boundary carrier
+
+An explicit infinitely flat carrier approaching the strip edge has a
+saturated quotient and Schwartz zero-jet transform, but its inverse theta
+average has only `exp(-c exp(x))` decay and misses every test step. This is
+an excluded candidate, not a synthesis counterexample. Full derivation:
+`research/operators/HP03-62-flat-interior-boundary-carrier.md`.
+
+## 2026-12-01 — HP-03.62.98 finite flatness family
+
+Extended the excluded flat-boundary carrier to profiles `exp(-1/s^p)` for
+`0<p<=1`. Each inverse has sub-double-exponential tail and misses every
+theta-test step despite Schwartz Fourier data and the Xi zero divisor. The
+general saturated-carrier synthesis problem remains open. Full derivation:
+`research/operators/HP03-62-finite-flatness-boundary-carriers.md`.
