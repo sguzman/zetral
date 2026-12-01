@@ -1833,3 +1833,14 @@ Human review and formalization remain outstanding. Detailed records:
 `research/operators/HP03-61-zero-sequence-boundary-decay.md`. HP-03.62 now
 targets unbounded non-core metrics on the theta root-chain span, outside the
 formal-kernel classes already studied in HP-03.9 and HP-03.29.
+
+## 2026-12-01 — HP-03.62.47 complex-distribution translates
+
+Extended the complex-shift averaging result from finite measures to
+compactly supported finite-order distributions in the theta holomorphy
+strip. Their features lie in the closed real-translate span and have
+Fourier–Borel quotient multipliers of exponential type with polynomial
+order growth. The extension is locally covered by HP-03.62.45 after a
+finite disk decomposition, so it is a technical strengthening of HP-03.62.46,
+not a larger local multiplier class or a general synthesis result. Full
+proof and scope: `research/operators/HP03-62-complex-distribution-translates.md`.

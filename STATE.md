@@ -82,11 +82,12 @@ Full notes:
 `research/operators/HP03-62-tempered-flat-moment-classification.md`,
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`,
 and `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
-Next extend or falsify synthesis for the faster sub-double-exponential part
-of the strong dual, beginning with the precise predual division criterion
-and weighted growth bounds for `L_phi/Xi`. Then test any surviving features
-against root-image norms and orthogonality. No Lean proof, external review or
-operator construction is claimed.
+Next investigate whether quotients outside the locally analytic-translate
+multiplier class occur in the strong predual zero-jet annihilator, using a
+weighted-test counterexample or a sharper division estimate. Avoid treating
+compact complex support as progress toward a positive metric. Then test any
+surviving features against root-image norms and orthogonality. No Lean proof,
+external review or operator construction is claimed.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
@@ -165,6 +166,17 @@ The imaginary-segment example is real-valued, has quotient
 imaginary Laplace axis, excluding compactly supported real-distribution
 representation. This gives no general synthesis criterion. Note:
 `research/operators/HP03-62-imaginary-shift-average.md`.
+
+HP-03.62.47 extends the strip-wide translate-closure statement from finite
+complex measures to compactly supported finite-order distributions. Their
+Fourier–Borel quotients obey a polynomial-times-exponential-type bound, and
+complex derivatives remain in the closed real-translate span by difference
+quotients. This is already locally covered by the HP-03.62.45 multiplier
+class after a finite disk decomposition, so it closes a formulation gap in
+.46 rather than enlarging the local multiplier class. It still gives no
+general zero-jet synthesis, positive metric or operator. Full proof and
+scope:
+`research/operators/HP03-62-complex-distribution-translates.md`.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),

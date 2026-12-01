@@ -2116,3 +2116,17 @@ self-adjoint realization. No finite numerical fit or abstract
 eigenvector-indexed orthogonalizer counts as a zero-independent
 construction. Independent audit is required before calling a manual result
 verified.
+
+## HP-03.62.47 — Compactly supported complex distributions
+
+Extended the compact complex-measure averaging statement to finite-order
+distributions with compact support in the holomorphy strip. Their action on
+the holomorphic translate curve remains in the closed real-translate span;
+the quotient is the Fourier–Borel transform of the distribution and has
+exponential type with a polynomial order factor. A conjugate-symmetric
+derivative-point-mass example yields a real feature with quotient
+`-2 lambda cos(epsilon lambda)`, which cannot be a compactly supported
+real-distribution transform. The local family is already covered by
+HP-03.62.45 after a finite disk decomposition; this is a technical extension
+of .46, not an expansion of the local multiplier class. Full proof and
+limitations: `research/operators/HP03-62-complex-distribution-translates.md`.
