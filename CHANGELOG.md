@@ -2347,3 +2347,12 @@ dominates in modulus. Exact ties aggregate; canceling identical endpoint
 germs leaves only interior cutoff support, whose test-space membership is
 not claimed. This rules out finite distinct-rate tuning only. Full note:
 `research/operators/HP03-62-finite-phase-mixture.md`.
+
+## 2026-12-01 — HP-03.62.106 Gaussian phase mixing
+
+The exact continuous Gaussian average of `exp(i*c/s^q)` is
+`exp(-1/(4*s^(2q)))`. After multiplication by `exp(-1/s)`, this is a
+positive flatness profile of order `2q`, so its inverse remains outside each
+`T_a` by the established finite-flatness saddle result. This rejects one
+mixing law only. Full note:
+`research/operators/HP03-62-gaussian-phase-mixture.md`.

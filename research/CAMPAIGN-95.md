@@ -2872,3 +2872,12 @@ only interior cutoff support. This excludes finite distinct-rate tuning only;
 it proves no `T_a` membership for the tied residual. Full note:
 `research/operators/HP03-62-finite-phase-mixture.md`. Next test continuous
 phase distributions and interference of a continuum of saddles.
+
+HP-03.62.106 averages the reciprocal phase `exp(i*c/s^q)` against the
+Gaussian law `pi^(-1/2)exp(-c^2)dc`. The c-integral is exactly
+`exp(-1/(4*s^(2q)))`, so after including `exp(-1/s)` it is a positive
+flatness profile of order `p=2q`. By HP-03.62.100 its inverse has a
+sublinear `R^(2q/(2q+1))` tail and misses every `T_a`. This rejects the
+Gaussian mixing law only; compact/signed phase measures remain open. Full
+note: `research/operators/HP03-62-gaussian-phase-mixture.md`. Next analyze a
+compact phase law with a flat lower endpoint.

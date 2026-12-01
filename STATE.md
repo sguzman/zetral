@@ -1945,3 +1945,12 @@ shared endpoint germ disappears and only interior cutoff support remains.
 This does not establish the tied residual's `T_a` membership. Full note:
 `research/operators/HP03-62-finite-phase-mixture.md`. Continuous phase
 superpositions and accumulating rates remain open.
+
+HP-03.62.106 tests continuous Gaussian phase mixing:
+`integral exp(i*c/s^q) pi^(-1/2)exp(-c^2)dc=exp(-1/(4*s^(2q)))`.
+Multiplication by `exp(-1/s)` gives a positive flatness carrier of order
+`p=2q`, whose inverse tail is still sublinear `R^(2q/(2q+1))` and misses
+every `T_a` by .100. This rejects one mixing law, not continuous mixtures
+generally. Full note:
+`research/operators/HP03-62-gaussian-phase-mixture.md`. Next test a compact
+phase law with a flat endpoint.

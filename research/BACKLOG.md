@@ -279,6 +279,18 @@ and check whether its distinct saddle can cancel the leading term.
   - **Status:** Conditional on HP-03.62.104; rules out only finite mixtures with distinct rate pairs. Continuous mixtures, accumulating rates, and other endpoint germs remain open.
   - **Next investigation:** Test continuous phase distributions and signed densities where a continuum of saddles can interfere; compare against the exact theta-test topology.
 
+- **HP-03.62.106 — Continuous Gaussian phase mixture:**
+  - **Question / hypothesis:** Can a continuous average over reciprocal phases suppress the endpoint saddle enough to yield a `T_theta` zero-jet example?
+  - **Evidence / prior art:** The fixed-q oscillatory family is excluded by .104 and finite distinct-rate sums by .105; positive flat profiles of every finite order are covered by .100.
+  - **Expected information gain:** Test whether continuum phase interference offers a genuine escape or simply creates a known positive flatness profile.
+  - **Design / falsification:** Average `exp(i*c/s^q)` against the Gaussian law `pi^(-1/2)exp(-c^2)dc`, evaluate the c-integral exactly, and transfer the resulting endpoint profile to the positive-carrier saddle criterion.
+  - **Dependencies:** Gaussian Fourier identity; HP-03.62.100 and .104; exact theta first-mode scaling.
+  - **Acceptance:** Prove the exact averaged profile and its theta-inverse tail, while distinguishing this example from general continuous/signed phase measures.
+  - **Verification:** Recompute the Gaussian transform and saddle constant; verify the flatness coefficient and exponent; do not infer a synthesis counterexample without `T_theta` membership.
+  - **Progress (2026-12-01):** Gaussian averaging gives `exp(-1/(4*s^(2q)))`; combined with `exp(-1/s)` this is a positive profile of order `p=2q`. Its inverse tail has exponent `R^(2q/(2q+1))<R`, so it still misses every `T_a`. Full note: `research/operators/HP03-62-gaussian-phase-mixture.md`.
+  - **Status:** This continuous mixing law is excluded by reduction to .100; compact and signed distributions remain open.
+  - **Next investigation:** Analyze a compactly supported phase law with a flat lower endpoint, where the c-integral has a separate endpoint saddle and can interfere with the theta saddle.
+
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem
 defines them using a neutral self-pairing, while its Riesz-projection proof
