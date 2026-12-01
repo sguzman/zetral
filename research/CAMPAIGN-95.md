@@ -1841,6 +1841,19 @@ In the remaining critical band `6<beta<=8`, HP-03.62.22's pointwise limit
 and Fatou's lemma further imply `||alpha h_alpha||_(L2(m dr))->infinity`.
 This divergence is compatible with orthogonality and does not close the band.
 
+**Candidate extension (HP-03.62.24; proof audit open).** In the joint limit
+`r,alpha->infinity`, the midpoint saddle predicts
+`h_alpha(r)~ -k(r)/(2 pi e^r-i alpha)`. For root pairs `a<b` with `b/a->1`,
+the leading scaled cross term has strictly positive real part. Its weighted
+positive-tail integral grows as `a^(8-beta)` for `6<beta<8` and as `log(a)`
+at `beta=8`. Riemann–von Mangoldt and a local `O(log T)` multiplicity bound
+give infinitely many adjacent distinct-root pairs with ratio tending to one.
+This would close the remaining model band if the uniform convolution error
+is valid after integration over the full tail. The joint saddle lemma and
+the outstanding remainder audit are recorded in
+`research/operators/HP03-62-critical-band-pairing.md`; this candidate is not
+yet accepted as a theorem.
+
 **Next precise question.** For model weights above the common-limit threshold
 (`lambda>4 pi`, or `lambda=4 pi, beta<=8`), determine whether exact pair
 orthogonality can hold with finite faithful root images and a closable form.

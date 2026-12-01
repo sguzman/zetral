@@ -209,6 +209,14 @@ limit from HP-03.62.22 and Fatou's lemma also force
 `||alpha h_alpha||_(L2(m dr))->infinity`, despite each fixed-root image being
 finite. This does not exclude pair orthogonality because mass can escape to
 the moving tail.
+HP-03.62.24 is a candidate extension over the remaining critical band
+`6<beta<=8`: a uniform joint-limit saddle predicts that the scaled adjacent
+root Gram has a positive divergent tail (`a^(8-beta)` for beta<8 and
+`log(a)` at beta=8) whenever the root ratio tends to one. Riemann–von
+Mangoldt plus the local multiplicity bound supplies such close distinct
+pairs. The endpoint and phase signs check, but full uniform convolution
+remainder control remains under audit; do not count this as a closed result.
+Note: `research/operators/HP03-62-critical-band-pairing.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

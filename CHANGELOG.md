@@ -123,6 +123,11 @@ derivation: `research/operators/HP03-62-supercritical-root-image-tail.md`.
 In that remaining band, the pointwise high-root limit and Fatou's lemma also
 force the scaled root-image norms to diverge; orthogonality remains undecided.
 
+Also opened HP-03.62.24, a candidate joint-limit saddle argument for the
+remaining critical interval `6<beta<=8`. It predicts positive divergent
+adjacent-root pairings for close relative ordinates, but the uniform weighted
+remainder still needs independent audit and is not counted as a theorem.
+
 ## 2026-11-30 — HP-03.35 compact gamma map
 
 Burnol's evaluator continuity gives local compactness, while Stirling makes
