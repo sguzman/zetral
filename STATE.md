@@ -81,6 +81,19 @@ form is bounded on `H_comp` and HP-03.47 rules out faithfulness. The remaining
 feature route must induce an unbounded map; it must separately prove dense
 adjoint domain, pair orthogonality and completeness. Full note:
 `research/operators/HP03-62-square-integrable-feature-obstruction.md`.
+HP-03.62.4 reduces all metrics uniformly equivalent to the fixed Sonine
+norm: such a metric orthogonalizes the normalized quotient system exactly
+when it is a Riesz basis. Burnol's source proves complete minimality but not
+the Riesz property. A negative answer would eliminate this whole bounded
+change-of-Sonine-norm class; a positive answer would still require a fixed,
+zero-independent metric specification. Full reduction:
+`research/operators/HP03-62-sonine-equivalent-metric-riesz-criterion.md`.
+HP-03.62.5 adds a second Riesz falsification gate: every Riesz basis has
+complete mixed systems of primal vectors and complementary biorthogonals.
+Burnol's 2011 paper for this same quotient family proves codimension at most
+one for admissible mixed systems, but leaves open whether codimension one
+occurs. No incomplete split has been found; this is a precise next test, not
+a no-go result. Record: `research/operators/HP03-62-hereditary-completeness-gate.md`.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

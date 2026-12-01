@@ -1639,9 +1639,34 @@ faithfulness. This is a necessary blow-up condition, not a no-go for
 unbounded forms. Full proof and limits:
 `research/operators/HP03-62-closable-form-blowup.md`.
 
-**Next precise question.** For a theta-defined infinite-dimensional feature
-map independent of the zero list and outside the square-integrable class,
-what conditions on `Phi` make
+**Result (HP-03.62.4).** For the fixed Sonine quotient family, a uniformly
+equivalent positive metric makes it orthogonal if and only if the normalized
+family is a Riesz basis in the original Sonine norm. Burnol proves complete
+minimality, not this stronger property. A negative Riesz-basis result would
+exclude the entire equivalent-Sonine metric class; a positive result would
+still need a zero-independent theta/prime specification. Full reduction:
+`research/operators/HP03-62-sonine-equivalent-metric-riesz-criterion.md`.
+The first falsification test is the normalized primal/dual norm product using
+Burnol's completed-Mellin evaluators; its unboundedness is sufficient to
+disprove the Riesz property, while boundedness alone is not sufficient.
+
+**Result (HP-03.62.5).** Every Riesz basis has complete mixed systems formed
+from any subset of its primal vectors and the complementary biorthogonal
+vectors. The proof uses a bounded invertible synthesis operator and
+orthogonality of complementary coordinate supports. Burnol's 2011 paper on
+this same zeta quotient/evaluator system proves codimension at most one for
+its admissible mixed systems but explicitly leaves open whether codimension
+one occurs. Thus it gives a targeted test, not a Riesz obstruction. Next,
+seek an explicit split with a nonzero orthogonal vector, or establish
+completeness for all such splits; check every Mellin-space and
+multiplication-domain hypothesis. Full note:
+`research/operators/HP03-62-hereditary-completeness-gate.md`.
+
+**Next precise question.** First establish or disprove the Riesz-basis
+property of the normalized Burnol quotient family; if it fails, all
+uniformly equivalent Sonine metrics are excluded. Independently continue
+testing theta-defined unbounded feature maps outside the square-integrable
+class: what conditions on `Phi` make
 `v_alpha=integral u_alpha Phi` mutually orthogonal, nonzero and complete
 for all distinct real Xi zeros? First test smooth kernels
 `K(x,y)=w(x)w(y)H(x,y)` with polynomial-growth derivatives and convergent
