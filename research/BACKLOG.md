@@ -72,6 +72,11 @@ example has M_0>0, so it does not resolve the flat branch. Continue with the
 existence/classification of critical flat features or stronger operator-side
 constraints. Full negative test:
 `research/operators/HP03-62-critical-shift-domain-test.md`.
+HP-03.62.55 shows why the supercritical class must specify its integration
+topology: saturated growth prevents Bochner root images, while faster phase
+oscillation allows conditional scalar limits in a rank-one example. Next
+test whether a regularization-independent higher-rank Hilbert pairing can be
+defined with density and closability.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

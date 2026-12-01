@@ -1910,3 +1910,11 @@ theta convolution has a one-sided real convergence domain at zero. Its
 zeroth moment is positive, so this blocks an automatic analyticity extension
 but does not address the flat-moment branch. Full calculation:
 `research/operators/HP03-62-critical-shift-domain-test.md`.
+
+## 2026-12-01 — HP-03.62.55 supercritical oscillatory feature integral
+
+Separated supercritical Bochner divergence from conditionally convergent
+oscillatory root integrals. A saturated feature with coefficient above `pi`
+fails Bochner integrability, while a rank-one phase-oscillatory example has
+finite improper values but cannot give pair orthogonality. Full note:
+`research/operators/HP03-62-supercritical-oscillatory-feature-integral.md`.

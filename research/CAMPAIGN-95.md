@@ -2213,3 +2213,14 @@ theta convolution converges for real shifts t<=0 and diverges for t>0.
 Thus the critical growth bound alone gives no two-sided analytic shift
 neighborhood. This is not a flat-moment or operator counterexample. Full
 calculation: `research/operators/HP03-62-critical-shift-domain-test.md`.
+
+## HP-03.62.55 — Supercritical oscillatory feature integral
+
+For a fixed root, the asymptotic `|u_alpha(x)|~w(x)/(2 pi exp(2x))` implies
+that a feature norm bounded below by `exp(a exp(2x))`, `a>pi`, is not Bochner
+integrable. A scalar feature with phase `exp(i exp(d exp(3x)))` nevertheless
+has a convergent one-sided improper integral by integration by parts, despite
+divergent absolute norm. Its rank-one Gram family cannot make root images
+orthogonal. This is a regularization/topology obstruction, not an operator
+candidate. Full calculation:
+`research/operators/HP03-62-supercritical-oscillatory-feature-integral.md`.

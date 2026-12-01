@@ -123,6 +123,14 @@ moments but no two-sided real shift neighborhood for its theta convolution.
 Its zeroth moment is positive, so this falsifies automatic endpoint
 analyticity only; it is not a flat-moment counterexample. Full calculation:
 `research/operators/HP03-62-critical-shift-domain-test.md`.
+HP-03.62.55 separates supercritical Bochner divergence from conditional
+oscillatory integration. A lower envelope with coefficient `a>pi` forces
+the fixed-root feature integral to fail Bochner integrability; an explicit
+one-sided scalar feature nevertheless has convergent improper root integrals
+through much faster phase oscillation. It is rank one and supplies no
+orthogonality or operator. The next gate is a canonical topology for higher-
+rank conditional pairings. Full note:
+`research/operators/HP03-62-supercritical-oscillatory-feature-integral.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
