@@ -2686,3 +2686,16 @@ zero-independent operator arises from this chain. The current §5–6 audit is
 closed at this conditional scope; pivot to a distinct operator construction
 question. Full note:
 `research/operators/HP03-62-theorem-6-6-transfer-audit.md`.
+
+## HP-03.62.91 — Rank-one repair of the Laplace feature kernel
+
+For an even compactly supported positive measure, the HP-03.62.26 Laplace
+feature kernel has strictly positive real Gram entries on distinct positive
+real roots. Adding one positive separable feature cannot orthogonalize three
+such roots: its three scalar pair products would all have to be negative
+real, whose cyclic product contradicts nonnegativity of a squared modulus.
+This is only a rank-one augmentation obstruction for that candidate, not a
+no-go for higher rank or general kernels. Full proof and scope:
+`research/operators/HP03-62-rank-one-laplace-repair-obstruction.md`.
+Next investigate the finite-rank extension, then pivot to a nonseparable
+variable feature candidate.

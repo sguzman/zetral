@@ -1786,3 +1786,16 @@ No zero-independent approximation is supplied. This closes the current
 conditional §5–6 spectral-convergence chain; next pivot to an independent
 zero-independent operator question. Full audit:
 `research/operators/HP03-62-theorem-6-6-transfer-audit.md`.
+
+HP-03.62.91 tested the backlog's suggested separable repair of the
+zero-independent Laplace feature kernel. For even compactly supported
+positive `mu`, the base cross-Gram entries between positive real Xi roots
+are strictly positive real. A single positive rank-one feature would need
+its scalar feature products negative real for every pair; multiplying the
+three constraints for any three roots gives a positive squared modulus equal
+to a negative number. This rules out rank-one repair of that specific
+infinite-rank kernel, not general positive augmentations or variable
+kernels. Full derivation and limits:
+`research/operators/HP03-62-rank-one-laplace-repair-obstruction.md`.
+Next test finite-rank augmentations and pivot to a genuinely nonseparable
+feature transform; no operator or RH conclusion follows.

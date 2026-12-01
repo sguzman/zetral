@@ -2222,3 +2222,10 @@ complex density by Möbius inversion of the theta dilation sum and the
 Wiener-Paley logarithmic-integral theorem for bounded analytic functions.
 General saturated quotients remain open. Full manual proof:
 `research/operators/HP03-62-mobius-boundary-carrier-no-go.md`.
+## 2026-12-01 — HP-03.62.91 rank-one Laplace-kernel repair obstruction
+
+Proved that no single positive separable feature can repair the even-measure
+Laplace kernel's positive cross-Gram entries on three positive real roots.
+The obstruction is limited to rank one and that base kernel; higher-rank and
+nonseparable variable kernels remain open. No operator or RH conclusion.
+Full proof: `research/operators/HP03-62-rank-one-laplace-repair-obstruction.md`.
