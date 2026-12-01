@@ -23,6 +23,17 @@ by zero multiplicity. Non-tempered feature maps remain open. Manual
 derivation; formalization and independent review remain pending. Full note:
 `research/operators/HP03-62-tempered-flat-moment-classification.md`.
 
+## 2026-12-01 — HP-03.62.31 sub-double-exponential feature growth
+
+Extended the theta-convolution analyticity argument to locally integrable
+features with `log|Psi(x)|=o(exp(2|x|))`, including every exponential-growth
+feature. Flat theta moments imply the convolution vanishes for all real
+shifts. Xi-zero exponentials verify the nullspace is nontrivial and
+divisor-dependent; no Fourier-support classification or operator result is
+claimed. Manual proof; independent review and formalization remain pending.
+Full note:
+`research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its

@@ -39,13 +39,21 @@ temperedness. HP-03.62.30 proves this analyticity automatically for tempered
 scalar distributions from the theta series in `|Im t|<pi/4`; all-moments-
 zero tempered features therefore have Fourier support on the real Xi
 divisor, with local delta-derivative order bounded by zero multiplicity.
-Non-tempered features remain unclassified. Full notes:
+HP-03.62.31 extends automatic analyticity to locally integrable features
+with `log|Psi(x)|=o(exp(2|x|))`, including all exponential growth. Flat
+moments then force the full theta convolution to vanish; Xi-zero
+exponentials witness a nontrivial divisor-dependent nullspace. General
+spectral synthesis, faster growth, and all operator properties remain open.
+Full notes:
 `research/operators/HP03-62-higher-feature-moment-obstruction.md` and
-`research/operators/HP03-62-tempered-flat-moment-classification.md`.
-Next investigate zero-mean features outside finite-order regularity, then
-resume the broader variable-kernel candidate search and parallel Burnol /
-Sonine routes. No Lean proof, external review or operator construction is
-claimed.
+`research/operators/HP03-62-tempered-flat-moment-classification.md` and
+`research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`.
+Next audit whether Schwartz spectral synthesis applies to this larger
+convolution nullspace in a topology compatible with its noncompact kernel
+and growth bounds; do not infer Hilbert norm or operator conclusions from
+compact-open approximation. Then resume the broader variable-kernel search
+and parallel Burnol / Sonine routes. No Lean proof, external review or
+operator construction is claimed.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),

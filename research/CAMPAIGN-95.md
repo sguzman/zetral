@@ -1912,10 +1912,23 @@ remain unclassified. Full derivations:
 `research/operators/HP03-62-higher-feature-moment-obstruction.md` and
 `research/operators/HP03-62-tempered-flat-moment-classification.md`.
 
-**Next precise question.** Construct or falsify a genuinely zero-mean feature
-outside every finite-order moment class (all moments zero, non-tempered, or
-insufficiently regular) whose root images still have finite norms and pair
-orthogonality. Any candidate must also establish faithfulness, density,
+**Disposition (HP-03.62.31).** The same theta strip estimates show that
+convolution is analytic for locally integrable features growing as
+`exp(o(exp(2|x|)))`, a class that includes all exponential growth. Flat
+moments force the full real theta convolution to vanish. Exponential modes
+show the nullspace is nontrivial exactly at Xi zeros, but Fourier support
+classification for general non-tempered features is still open. Full note:
+`research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`.
+
+**Next precise question.** Determine whether the convolution nullspace in
+the sub-double-exponential class is spectrally synthesized by exponential
+polynomials at Xi zeros, or exhibit a genuinely non-divisor solution. In
+the classical compact-open topology on `C(R)`, Schwartz spectral synthesis
+applies to closed translation-invariant subspaces; it is not yet shown that
+this theta-convolution nullspace is closed in that topology, since the
+kernel has noncompact support and growth tails need uniform control. In
+parallel, test whether any such feature can satisfy finite root norms and
+pair orthogonality. Any candidate must also establish faithfulness, density,
 closability and exact spectral correspondence; continue the independent
 Burnol mixed-completeness and Sonine Riesz-basis routes.
 
