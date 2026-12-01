@@ -1700,3 +1700,14 @@ therefore converges in Hilbert–Schmidt norm under the prior hypotheses.
 Next audit the compact spectral perturbation and annular reciprocal step.
 Full note:
 `research/operators/HP03-62-proposition-5-7-projection-convergence-audit.md`.
+
+HP-03.62.82 audits the compact spectral perturbation step in Theorem 1.6(i).
+Each nonzero reciprocal zero is an isolated simple coordinate eigenvalue;
+norm convergence preserves its Riesz-projection rank and hence algebraic
+multiplicity. Removing finitely many reciprocal discs from a compact annulus
+excludes extra local eigenvalues in each fixed finite `t` region; the zero
+block and the `t`-infinity tail are handled separately. No gap was found
+under the corrected pairing and finite-off-line hypothesis. This remains a
+zero-dependent conditional correspondence, not RH proof. Next audit the
+weight convergence and entire-function limit. Full note:
+`research/operators/HP03-62-compact-spectral-limit-audit.md`.

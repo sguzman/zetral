@@ -248,6 +248,14 @@ before inversion. Preserve the finite-off-line and corrected-pairing
 hypotheses. Full note:
 `research/operators/HP03-62-proposition-5-7-projection-convergence-audit.md`.
 
+HP-03.62.82 finds no gap in the finite-region compact spectral
+correspondence after the corrected Proposition 5.7 estimate. Next audit
+Theorem 1.6(ii–iii): finite off-line eigenvalue exhaustion, spectral type,
+reciprocal-square tail control, and the canonical-product convergence. Keep
+the zero-dependent construction and finite-off-line assumption explicit;
+do not turn this into an unconditional operator construction. Full audit:
+`research/operators/HP03-62-compact-spectral-limit-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

@@ -2579,3 +2579,16 @@ the convergence argument conditionally; it does not fix the global pairing
 or prove RH. Next audit the compact-operator spectral perturbation and
 annular exclusion. Full audit:
 `research/operators/HP03-62-proposition-5-7-projection-convergence-audit.md`.
+
+## HP-03.62.82 — Compact spectral-limit audit
+
+Checked the Kato compact-operator step under Proposition 5.7's corrected
+Hilbert–Schmidt convergence. Each reciprocal zero is an isolated simple
+coordinate eigenvalue, so Riesz projection rank gives one algebraically
+simple local eigenvalue. The compact annular exclusion, together with an
+operator-norm bound beyond its outer edge, rules out extra eigenvalues in a
+fixed finite local spectral region; reciprocal zero modes only represent
+the `t`-infinity tail. This is conditional and zero-dependent, not an
+independent RH proof. Next audit the spectral-weight and entire-function
+limits in the rest of Theorem 1.6. Full note:
+`research/operators/HP03-62-compact-spectral-limit-audit.md`.

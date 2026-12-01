@@ -48,6 +48,14 @@ Hilbert-adjoint order in its second Hilbert–Schmidt identity. The correction
 preserves the claimed convergence conditionally. Full audit:
 `research/operators/HP03-62-proposition-5-7-projection-convergence-audit.md`.
 
+## 2026-12-01 — HP-03.62.82 compact spectral-limit audit
+
+Under the corrected compression convergence, the finite-region Kato
+correspondence preserves algebraic multiplicities and excludes extra local
+eigenvalues in a fixed bounded region. This remains conditional and
+zero-dependent. Full audit:
+`research/operators/HP03-62-compact-spectral-limit-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as
