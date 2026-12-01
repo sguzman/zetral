@@ -1979,3 +1979,13 @@ The compact phase mixture therefore has the same nonzero `sqrt(R)` theta
 tail and misses every `T_a`. This is one explicit compact law only. Full
 note: `research/operators/HP03-62-compact-flat-phase-mixture.md`. Next pivot
 to a distinct zero-independent operator/positivity construction.
+
+HP-03.62.110 derives for `phi in T_a` the exact vertical Fourier bound
+`|Fphi(iy)| <= p_(a,0)(phi)[C_a+(1/2)a^(-y/2)Gamma(y/2,a)]`, hence leading
+log growth `(y/2)log(y/(2a))-y/2+O(log y)`. The quotient synthesis question
+is reduced to whether full Xi-zero cancellation permits division by Xi in
+the Fourier image of some step and whether that ideal closure matches
+finite-translate closure in the LF topology. The bound is rigorous;
+Fourier characterization, Xi lower bounds and synthesis remain open. A
+recent weighted-L2 non-hereditary-completeness result is not in this
+topology. Full note: `research/operators/HP03-62-critical-Fourier-growth-division.md`.

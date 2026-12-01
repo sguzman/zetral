@@ -2914,3 +2914,14 @@ general result for compact densities. Full note:
 `research/operators/HP03-62-compact-flat-phase-mixture.md`. The Gevrey
 Fourier estimate and inverse transfer remain manual; next pivot to an
 independent operator/positivity construction.
+
+HP-03.62.110 derives an exact incomplete-gamma upper bound for the vertical
+Fourier growth of every `T_a` test function. Its leading `y log y` scale
+matches the double-exponential tail of `w` and Xi, so a coarse entire-function
+bound cannot settle quotient synthesis. The remaining precise gate is
+division by Xi after full zero cancellation plus control of the LF closure of
+finite translates. Platonov's exponential-growth theorem does not cover this
+test topology, and a recent weighted-L2 hereditary-completeness result is
+not transferable. The exact bound is proved; Fourier-image characterization,
+Xi division and synthesis remain open. Full note:
+`research/operators/HP03-62-critical-Fourier-growth-division.md`.

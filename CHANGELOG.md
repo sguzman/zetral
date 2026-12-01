@@ -2383,3 +2383,12 @@ term `exp(-sqrt(2u))`; therefore the compact measure retains the same
 nonzero endpoint profile and its inverse still misses every `T_a`. This is
 one law only. Full note:
 `research/operators/HP03-62-compact-flat-phase-mixture.md`.
+
+## 2026-12-01 — HP-03.62.110 critical Fourier growth reduction
+
+Derived an incomplete-gamma vertical bound for Fourier transforms of the
+double-exponential weighted test steps, isolating Xi-division and LF ideal
+closure as the exact outstanding quotient-synthesis gates. The bound is
+proved; division and synthesis are open. A 2025 weighted-L2 result was
+reviewed and found inapplicable to this topology. Full note:
+`research/operators/HP03-62-critical-Fourier-growth-division.md`.

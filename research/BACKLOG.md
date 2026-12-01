@@ -327,6 +327,17 @@ and check whether its distinct saddle can cancel the leading term.
   - **Status:** Accepted at manual Fourier/saddle level for this specified compact law; general densities and independent review remain open.
   - **Next investigation:** Seek a genuinely different operator or positivity route instead of more phase-law variants; audit a zero-independent positive-kernel construction against the known root-moment and translation-invariant obstructions.
 
+- **HP-03.62.110 — Fourier division at the critical double-exponential scale:**
+  - **Question / hypothesis:** In the theta translation quotient, does vanishing of a test transform on the full Xi divisor imply that division by Xi remains in the Fourier image of some `T_a` step, and hence permit spectral synthesis?
+  - **Evidence / prerequisites:** For `phi in T_a`, `|Fphi(iy)|` is bounded by a constant plus `(1/2)a^(-y/2)Gamma(y/2,a)`, with logarithmic growth at most `(y/2)log(y/(2a))-y/2+O(log y)`. The theta kernel transform Xi lies at the same `y log y` scale. Exponential-growth synthesis does not cover this space.
+  - **Expected information gain:** A positive result could close the currently unresolved synthesis gate under RH and simplicity; a counterexample would disqualify this specific invariant quotient form class.
+  - **Design / falsification:** Characterize the Fourier image using horizontal-line L2 bounds; prove matching lower bounds for Xi away from zero disks; test quotient growth after full zero cancellation; connect Fourier ideal closure to finite-translate closure in the `T_theta` LF topology. Seek an explicit failure before attempting a general proof.
+  - **Dependencies:** HP-03.62.34/.38/.95/.96; Platonov exponential-growth synthesis theorem and its hypotheses; entire-function bounds for Xi.
+  - **Acceptance / verification:** Either prove division and topology estimates sufficient for `S=N`, or construct a function/continuous functional separating the zero-set nullspace from the translate span. Pointwise divisibility alone is insufficient. Independent functional-analysis review required.
+  - **Progress (2026-12-01):** Derived the exact incomplete-gamma vertical growth bound for each `T_a` and isolated the critical Xi-division step. A 2025 weighted-L2 non-hereditary-completeness result was checked and found not to transfer to this topology. Full note: `research/operators/HP03-62-critical-Fourier-growth-division.md`.
+  - **Status:** Open; exact bound proved, converse Fourier characterization and Xi division unproved.
+  - **Next investigation:** Derive the full Fourier image of `T_a` via Plancherel on horizontal lines, then test quotient closure without assuming RH except where explicitly conditional.
+
 HP-03.62.74 checked a recent Suzuki/Pontryagin operator preprint and found a
 repairable notation defect in the off-line spectral weights: the theorem
 defines them using a neutral self-pairing, while its Riesz-projection proof
