@@ -92,3 +92,7 @@ Current editorial checkpoint: 16/22 clusters dispositioned. Remaining P15, P17, 
 ## P15 disposition
 
 Retain [global semiboundedness and negative spectral growth](15-global-semiboundedness/paper.tex), v0.4, with [editorial audit](15-global-semiboundedness/AUDIT.md). All twelve result units from Campaigns XIV–XVI integrated. Ordinary matching exponent and uniform escape exclusion unresolved; concentration methods support P16 without numerical certification. PDF generation at the latest source is unconfirmed. Current editorial checkpoint: 17/22 clusters dispositioned; remaining P17, P18, P20, P21, P22. P16 separately gated.
+
+## P17 disposition
+
+Retain [boundary spectral profiles and conditional inverse recovery](17-boundary-profile-inverse/paper.tex), v0.3, with [editorial audit](17-boundary-profile-inverse/AUDIT.md). Eight result units from Campaigns XIX–XXI integrated. The logarithmic metric eliminates the additional uniform weighted lower-remainder density hypothesis, but finite separated leading set, exact asymptotic observations and finite-data certification prerequisites remain. No ordinary-metric transfer or actual zero discovery. Latest PDF generation unconfirmed. Current editorial checkpoint: 18/22 clusters dispositioned; remaining P18, P20, P21, P22; P16 separately gated.
