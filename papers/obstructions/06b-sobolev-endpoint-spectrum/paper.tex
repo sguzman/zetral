@@ -13,7 +13,7 @@
 \newcommand{\tr}{\operatorname{tr}}
 \title{Sobolev Endpoint Couplings and Indexed Spectral Growth of the Paired Weil Form}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -331,6 +331,163 @@ the maximal set contains at least that many pairs. This lower
 bound depends on the fixed zero set and the index; it is not
 uniform over different zero systems or over all indices.
 
+\section{Subordinate scales with finitely many faster pairs}
+Fix a deviation $d_0>0$ and suppose all pairs with
+$d>d_0$ form a finite set $H$ of $r_H$ conjugate pairs.
+The current group $C$ at $d=d_0$ may be finite, infinite,
+or empty. No gap below $d_0$ is required.
+Set $t_a=e^{2d_0a}$. The same three-group estimate as
+Theorem~\ref{th:max}, with small-deviation cutoff $d_0/2$,
+gives $t_a^{-1}\|Q_{\rm lower}(a)\|_1\to0$ for all
+lower and real ordinates by dominated convergence.
+Write $t_a^{-1}Q_S=F_a+W_a$, with $F_a$ the scaled
+exact faster finite-rank form. The remainder $W_a$
+is uniformly trace-norm bounded and satisfies
+\[
+W_a=J_aD_C(a)J_a^*+o_1(1),
+\]
+where $D_C$ is the current off-diagonal boundary block
+defined as for $D_B$ with $d_0$ in place of $B$.
+Here $o_1(1)$ denotes trace-norm convergence to zero.
+
+Let $Y_a$ be the span of the exact faster evaluation
+columns, normalized by their respective $e^{d_ha}$.
+Their Gram tends to a strictly positive two-sided Gram
+of the faster half-line profiles. This follows from
+the exponential tail estimates and finite distinct
+exponential independence. The restriction of $F_a$
+to $Y_a$ is a positive Gram congruence of the faster
+coefficient matrix with blocks of scales
+$e^{2(d_h-d_0)a}$ and fixed nonzero multiplicity weights.
+It has $r_H$ eigenvalues of each sign, and the norm
+of its inverse tends to zero. The Gram and its inverse
+stay bounded. Write $P_a^H$ for the projection onto
+$Y_a$. For a real negative threshold $x$ in a compact
+interval away from zero, the fast block of
+$F_a+W_a-xI$ remains invertible with inverse norm
+$o(1)$, uniformly in $x$, and retains negative index
+$r_H$. The off-diagonal blocks are uniformly bounded.
+Exact triangular block congruence reduces the remaining
+negative count to that of
+\[
+(I-P_a^H)W_a(I-P_a^H)-xI+o_{\rm op}(1)
+\]
+on $Y_a^\perp$, where the identity is on that
+complement. The count there is finite because the
+compressed remainder is compact and $-x>0$.
+This procedure does not subtract approximately
+computed large eigenvalues.
+
+In the fixed boundary space let $P_*^H$ project onto
+the faster left and right half-line profiles.
+This is a finite-rank, block-diagonal projection.
+By the exact normalized-column tail estimates,
+the faster physical columns differ in norm by $o(1)$
+from the $J_a$ images of these profiles, up to unit
+phase factors which do not change their span.
+The projection formula $E(E^*E)^{-1}E^*$ therefore
+gives $\|P_a^H-J_aP_*^HJ_a^*\|\to0$.
+Since $J_a^*J_a=P_a\oplus P_a\to I$ strongly,
+finite rank also gives
+$\|P_*^H(J_a^*J_a-I)\|\to0$.
+It follows that
+\[
+(I-P_a^H)W_a(I-P_a^H)
+=J_aD_{\rm eff}(a)J_a^*+o_1(1),
+\quad
+D_{\rm eff}=(I-P_*^H)D_C(I-P_*^H).
+\]
+Truncating the effective block to the range of
+$J_a^*J_a$ changes it by $o_1(1)$ uniformly in phases:
+the current rank-one series has a summable uniform
+tail and the faster projection is fixed finite rank.
+The partial isometry hence preserves the limiting
+signed depth lists. Compressing to $Y_a^\perp$ or
+extending by zero does not change nonzero depths.
+
+The effective off-diagonal block is obtained by
+projecting the current profiles off the faster spans
+on each side. Its left Gram is the Cauchy Gram
+with diagonal factors
+\[
+\kappa_j=(1+\alpha_j)^{-1},\qquad
+\beta_j=\prod_{h\in H}
+\frac{\alpha_j-\alpha_h}{\alpha_j+\bar\alpha_h},
+\quad \alpha_j=d_0+iu_j,
+\]
+where the product uses the faster left-profile nodes.
+More explicitly its entries are
+$\overline{\kappa_i\beta_i}\kappa_j\beta_j/
+(\bar\alpha_i+\alpha_j)$.
+This follows from the Cauchy Gram Schur complement
+and diagonal congruence, also for each finite set of
+entries of an infinite current Gram.
+
+For clarity, nondegeneracy after the faster projection
+can be checked directly by exact cardinal interpolation.
+The isometry $f\mapsto(1-iz)\F f(z)$ maps
+$\Hp$ onto upper-half-plane $H^2$ with boundary
+norm $dt/(2\pi)$: for a Hardy function represented
+as $\F g$ on the positive half-line, solve
+$f'+f=g$ by convolution with $e^{-s}1_{s>0}$.
+Young's inequality gives $f,f'\in L^2$ and zero
+trace at zero. For the union of faster and current
+upper nodes $z_l=u_l+id_l$, form normalized factors
+\[
+r_l(z)=\frac{z-z_l}{z-\bar z_l},\qquad
+b_l(z)=\frac{\overline{r_l(i)}}{|r_l(i)|}r_l(z).
+\]
+None of the nodes equals $i$. These factors have
+modulus at most one, and on each fixed upper-half-plane
+compact $K$ their deviations from one satisfy
+$\sup_K|1-b_l|\le C_Kd_l/(1+u_l^2)$ for sufficiently
+large $|u_l|$, by subtraction at $i$ and comparison
+of $|r_l(i)|^2$ with one. The local count makes
+this summable. Thus the product omitting one node
+$j$ converges normally, is bounded by one, vanishes
+at all other nodes and is nonzero at $z_j$ by the
+convergent logarithm of its tail.
+Dividing that product by $z+i$ gives an $H^2$
+function, whose inverse Hardy image can be rescaled
+to cardinal evaluation one at $z_j$. The resulting
+Sobolev vector is orthogonal to every faster
+evaluation representer and kills all other current
+evaluations. There is no uniform interpolation
+norm assertion over the entire infinite node set.
+For any finite symmetric current subset, the
+cardinal vectors give a finite synthesis norm bound
+independent of phases. The paired coefficient blocks
+have signed eigenvalues $\pm m_u$, giving a positive
+uniform lower bound for each fixed existing signed
+depth in the projected half-line coupling, as in
+the maximal-group argument. For a finite current
+group, rank gives the matching count.
+
+The threshold Schur comparison now yields for each
+fixed $j\ge1$
+\[
+\begin{aligned}
+t_a^{-1}n_{r_H+j}(Q_S(a))&=n_j(D_{\rm eff}(a))+o(1),\\
+t_a^{-1}p_{r_H+j}(Q_S(a))&=p_j(D_{\rm eff}(a))+o(1).
+\end{aligned}
+\]
+Indeed the existing effective depths are uniformly
+bounded and separated from zero at each fixed index.
+Squeeze negative counts at thresholds on either side
+of the effective eigenvalue using the uniform Schur
+error; use $-Q_S$ for the positive list.
+Beyond the rank of a finite effective group, every
+fixed nonzero threshold excludes further depths
+eventually, hence the scaled remaining depths tend
+to zero. For an empty current group the whole
+post-faster fixed-index list vanishes at this scale.
+Reflection-invariant faster groups allow the same
+argument separately in the even and odd sectors,
+with their respective faster signed counts.
+No $\ell^1$ comparison after removing the faster
+modes, scale below infinitely many faster pairs,
+or ordinary $L^2$ prefactor transfer is established.
+
 \section{Exact indexed Sobolev growth}
 For each distinct nonreal conjugate pair let $d=|\Im z|>0$.
 Define the order statistic without assuming a decreasing
@@ -472,7 +629,10 @@ is known from these arguments; if RH holds, there are no negative
 directions and the positive-deviation results are vacuous. The
 maximal-scale and indexed-rate theorems are internal candidate
 deductions using the classical paired explicit formula and local
-zero count. Independent mathematical review and originality
+zero count. The subordinate-scale reconstruction follows canonical SES03--04;
+the maximal common-space isometry and indexed rates also use the
+pinned recovery supplements. These are AI-assisted deductions under
+human direction. Independent mathematical review and originality
 assessment remain outstanding.
 
 The closest local spectral comparison is Suzuki's
