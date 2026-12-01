@@ -2045,3 +2045,15 @@ for every `T_b`. This rejects another concrete regularizer, not the full
 non-polynomial class. The limiting contour and stationary-phase remainder
 need independent audit. Full note:
 `research/operators/HP03-62-cosh-boundary-smoothing-no-go.md`.
+
+HP-03.62.116 proves that any continuous Hilbertization making the full smooth
+quotient derivative `i*partial_Q` self-adjoint automatically induces a
+translation-invariant form: its test-space translation orbit solves the
+unitary evolution uniquely. Hence a non-invariant continuous form cannot
+escape the .96 classification while retaining that full operator core. The
+remaining escapes are a smaller domain, a different operator, or a
+discontinuous embedding; each still needs dense domain, self-adjoint closure,
+and complete exact spectral correspondence. Combining .95–.96, the full-core
+route remains conditional on RH, simplicity, and zero-set synthesis. Full
+conditional lemma:
+`research/operators/HP03-62-selfadjoint-translation-form-invariance.md`.

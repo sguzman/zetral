@@ -13,12 +13,16 @@ saddle geometry is prior art (Boyd 2014); the Xi-amplitude asymmetry remains
 manual and awaits independent contour review. The separate candidate
 `exp(-exp(tau^2))`, from quotient `exp(-exp(-lambda^2))`, remains untested; its
 saddle approaches the critical line and may require zeta lower-bound input.
-The next priority is an operator-side audit: independently rederive the
-translation-quotient Jordan-chain obstruction and translation-invariant
-positive-form classification, then test whether a non-translation-invariant
-closed form escapes their hypotheses. Require exact domain, density,
-closability and spectral-correspondence gates; formal orthogonality alone is
-not an operator construction.
+HP-03.62.116 closes the full-core non-invariant-form loophole: if a continuous
+embedding makes `i*partial_Q` self-adjoint on the full smooth quotient core,
+unitary evolution forces translation invariance, so .96 applies. The next
+operator investigation is the proper-domain escape: determine whether a
+translation-invariant dense domain carrying all simple root classes can
+support a self-adjoint closure without extending its form continuously to
+`T_theta`; alternatively test a genuinely different zero-independent
+operator. Require an explicit domain, adjoint, density, closability and exact
+spectrum. Non-tempered forms remain a separate candidate class and must not
+be conflated with continuous forms classified by Bochner–Schwartz.
 
 ### Current execution priority — XCV / HP-03.62
 

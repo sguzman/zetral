@@ -2450,3 +2450,13 @@ bound excludes leading-coefficient vanishing. The bare integral is classical
 `2*K_(i*x)(2)`; the Xi-amplitude contour and stationary-phase estimates remain
 manual and need review. This is not a synthesis counterexample. Full note:
 `research/operators/HP03-62-cosh-boundary-smoothing-no-go.md`.
+
+## 2026-12-02 — HP-03.62.116 Non-invariant full-core forms reduced
+
+Proved a conditional Stone-evolution lemma: when a continuous Hilbert
+embedding makes the full translation derivative self-adjoint, its unitary
+group must implement the original translations. The pullback form is
+therefore translation-invariant, so non-invariant continuous forms cannot
+evade the existing quotient classification on that full core. Proper domains,
+different operators and discontinuous embeddings remain open. Full note:
+`research/operators/HP03-62-selfadjoint-translation-form-invariance.md`.
