@@ -66,6 +66,12 @@ form is bounded on `H_comp` and HP-03.47 rules out faithfulness. The remaining
 feature route must induce an unbounded map; it must separately prove dense
 adjoint domain, pair orthogonality and completeness. Full note:
 `research/operators/HP03-62-square-integrable-feature-obstruction.md`.
+HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
+simple zeros, every sequence of other-root combinations converging to a root
+in `H_comp` must have form norm tending to infinity, if the form is closable,
+faithful and symmetrizing. This follows by weak compactness in the closed
+form domain and HP-03.44 nonminimality; it is not a no-go for unbounded forms.
+Full note: `research/operators/HP03-62-closable-form-blowup.md`.
 Records: `research/operators/HP03-60-moment-asymptotic-insufficiency.md`,
 `research/operators/HP03-61-zero-sequence-boundary-decay.md`,
 `research/CAMPAIGN-95.md`, and `research/BACKLOG.md`.

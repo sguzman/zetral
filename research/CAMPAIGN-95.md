@@ -1619,6 +1619,16 @@ This rules out square-integrable feature maps at every feature rank; it does
 not rule out locally square-integrable or otherwise unbounded maps. Full
 argument: `research/operators/HP03-62-square-integrable-feature-obstruction.md`.
 
+**Result (HP-03.62.3).** Assuming RH and simple zeros, HP-03.44 supplies
+root-omitting approximants `v_n -> u_alpha` in `H_comp` for each root. If a
+positive form on the root span is closable, faithful and symmetrizes the
+pair, then `q[v_n] -> infinity` for every such approximating sequence. A
+bounded-form subsequence would be weakly compact in the closed form norm and
+converge weakly to `u_alpha`, contradicting pair orthogonality and
+faithfulness. This is a necessary blow-up condition, not a no-go for
+unbounded forms. Full proof and limits:
+`research/operators/HP03-62-closable-form-blowup.md`.
+
 **Next precise question.** For a theta-defined infinite-dimensional feature
 map independent of the zero list and outside the square-integrable class,
 what conditions on `Phi` make
@@ -1630,7 +1640,9 @@ rigidity without assuming the common-core PDE or construct a positive
 counterexample. For any candidate feature operator `A_0` on the root span,
 first verify density of `dom(A_0^*)`, the exact closability criterion. Any
 candidate must also be checked for zero-independence, faithfulness, dense
-form domain and complete spectral correspondence.
+form domain and complete spectral correspondence. Under RH and simplicity,
+also check the required blow-up on every root-omitting approximation from
+HP-03.44.
 
 **Expected information gain.** Rigidity would show that the formal-kernel
 obstruction is not merely a compact-core artifact within a useful regularity
