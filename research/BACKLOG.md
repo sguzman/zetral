@@ -272,6 +272,14 @@ check that the chosen test function never divides by a zero. Preserve the
 finite-off-line and zero-dependent-space assumptions. Full audit:
 `research/operators/HP03-62-theorem-1-6-iii-product-limit-audit.md`.
 
+HP-03.62.85 checks pointwise spectral-weight convergence after correcting
+the conjugation identity. Next audit the tightness lemma used to pass from
+weights to the generalized Nevanlinna/Cauchy-transform limit: independently
+verify the paired test functions give a uniform lower bound on the real
+axis, the finite nonreal contribution stays controlled, and the tail
+conclusion is uniform in the two limits. Full note:
+`research/operators/HP03-62-theorem-1-7-ii-weight-limit-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

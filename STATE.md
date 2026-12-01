@@ -1731,3 +1731,12 @@ distinct zeros, not multiplicities. This remains conditional and
 zero-dependent. Next audit the separate spectral-weight convergence.
 Full note:
 `research/operators/HP03-62-theorem-1-6-iii-product-limit-audit.md`.
+
+HP-03.62.85 audits Theorem 1.7(ii). With the neutral self-pairing replaced
+by the conjugate cross-pairing, transported Riesz projections give local
+and global quadratic expressions `w_t H(t)^2` and `m_zeta H(zeta)^2` for a
+real-even test transform. The printed proof conjugates at `t` where it
+needs `bar t`; correcting to `overline(H(bar t))=H(t)` repairs the pointwise
+weight limit. A nonvanishing test exists for each fixed zero. This remains
+conditional and zero-dependent. Full audit:
+`research/operators/HP03-62-theorem-1-7-ii-weight-limit-audit.md`.

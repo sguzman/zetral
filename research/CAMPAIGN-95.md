@@ -2618,3 +2618,14 @@ under the preceding conditional hypotheses. The limit does not recover
 multiplicities. Next audit the spectral-weight convergence independently.
 Full note:
 `research/operators/HP03-62-theorem-1-6-iii-product-limit-audit.md`.
+
+## HP-03.62.85 — Theorem 1.7(ii) spectral-weight audit
+
+Riesz-projection convergence yields the multiplicity limit after using the
+cross-pairing for nonreal eigenvalues and a real-even test transform `H`:
+both local and global pairings are respectively `w_t H(t)^2` and
+`m_zeta H(zeta)^2`. The source prints a conjugate at `t` in one place where
+`overline(H(bar t))=H(t)` is required. This repairs a conjugation error; the
+weight theorem remains conditional on the corrected pairing, prior
+spectral convergence, and finite off-line set. Full audit:
+`research/operators/HP03-62-theorem-1-7-ii-weight-limit-audit.md`.

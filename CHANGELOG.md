@@ -71,6 +71,13 @@ claimed locally uniform limit, under the previous conditional spectral
 correspondence. The normalized product records distinct zeros only. Full
 audit: `research/operators/HP03-62-theorem-1-6-iii-product-limit-audit.md`.
 
+## 2026-12-01 — HP-03.62.85 spectral-weight audit
+
+The pointwise weight limit follows from Riesz-projection convergence after
+correcting the source's complex-conjugation identity and using the
+conjugate-paired denominator. Full derivation:
+`research/operators/HP03-62-theorem-1-7-ii-weight-limit-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as
