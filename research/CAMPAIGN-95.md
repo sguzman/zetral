@@ -2427,3 +2427,13 @@ the specified absolute dilation/Möbius and Fourier-inversion hypotheses. The
 `q=0` singular-carrier branch remains open. Manual proof; independent review
 pending. Full note:
 `research/operators/HP03-62-tempered-halfline-transform-no-go.md`.
+
+## HP-03.62.70 — The `q=0` carrier audit
+
+The exceptional kernel in .69 is explicitly solvable. On `v>0`, `q=0`
+forces `f=Cv^(3/2)` distributionally; the inverse logarithmic change gives
+`rho(u)=2C exp(-u/2)`, which is not tempered unless `C=0`. Hence the
+exceptional branch is absent for tempered original-variable carriers under
+the .69 transform hypotheses. Non-tempered analytic functionals remain
+unclassified. Full calculation:
+`research/operators/HP03-62-q-zero-kernel-audit.md`.

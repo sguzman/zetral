@@ -147,13 +147,17 @@ to enter `H2` while preserving support. Exponential decay on one ray then
 violates the `H2` logarithmic-integral condition. Application to the theta
 family still assumes the dilation inversion and the distributional Fourier
 identity, and only handles `q != 0`; singular `q=0` carriers remain open.
-Next derive whether the theta map has a nontrivial `q=0` kernel in the
-distributional carrier class, then test transforms with singular boundary
-parts. General noncompact analytic functionals remain open. Full proofs:
+HP-03.62.70 classifies the `q=0` kernel as `rho(u)=2C exp(-u/2)`, which is
+not tempered unless zero; hence that branch is removed for tempered
+original-variable carriers under .69's transform assumptions. Next test
+transforms with singular boundary parts and non-tempered analytic-functional
+carriers, where the half-plane logarithmic argument may no longer apply.
+General noncompact analytic functionals remain open. Full proofs:
 `research/operators/HP03-62-mobius-boundary-carrier-no-go.md` and
 `research/operators/HP03-62-compact-distribution-boundary-no-go.md` and
 `research/operators/HP03-62-half-line-carrier-no-go.md` and
-`research/operators/HP03-62-tempered-halfline-transform-no-go.md`.
+`research/operators/HP03-62-tempered-halfline-transform-no-go.md` and
+`research/operators/HP03-62-q-zero-kernel-audit.md`.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

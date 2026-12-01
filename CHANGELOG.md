@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.70 zero-kernel audit
+
+Solved the exceptional differential kernel left by the half-line transform
+argument: `q=0` forces `f=Cv^(3/2)` and hence the original carrier
+`rho(u)=2C exp(-u/2)`, which is non-tempered unless zero. This removes the
+exception for tempered original-variable carriers, subject to the prior
+theta-transform hypotheses. Non-tempered analytic functionals remain open.
+Full note:
+`research/operators/HP03-62-q-zero-kernel-audit.md`.
+
 ## 2026-12-01 — HP-03.62.69 polynomial half-line transform obstruction
 
 Extended the one-sided exponential-decay obstruction to a class of

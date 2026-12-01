@@ -232,15 +232,20 @@ ray must vanish. Rational normalization corresponds to convolution with a
 one-sided exponential kernel, placing the transform in `L2` without losing
 support; the `H2` logarithmic-integral condition gives the contradiction.
 For the theta model this is conditional on the exact dilation/Möbius and
-distributional Fourier identities, and only excludes the branch `q != 0`.
-Singular `q=0` carriers remain unresolved. Manual proof; independent review
+distributional Fourier identities, and at this stage only excludes the branch
+`q != 0`. HP-03.62.70 solves the exceptional kernel on `v>0`: `q=0` forces
+`f=Cv^(3/2)`, corresponding to `rho(u)=2C exp(-u/2)`, which is not tempered
+unless `C=0`. Thus the exception is absent for tempered original-variable
+carriers when .69's transform and dilation hypotheses hold. Non-tempered
+analytic functionals remain open. Manual derivation; independent review
 pending. Full records:
 `research/operators/HP03-62-boundary-carrier-test.md` and
 `research/operators/HP03-62-gevrey-boundary-average-obstruction.md` and
 `research/operators/HP03-62-mobius-boundary-carrier-no-go.md` and
 `research/operators/HP03-62-compact-distribution-boundary-no-go.md` and
 `research/operators/HP03-62-half-line-carrier-no-go.md` and
-`research/operators/HP03-62-tempered-halfline-transform-no-go.md`.
+`research/operators/HP03-62-tempered-halfline-transform-no-go.md` and
+`research/operators/HP03-62-q-zero-kernel-audit.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
