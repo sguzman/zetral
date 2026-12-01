@@ -1767,3 +1767,12 @@ conjugate-cross pairing makes it Hermitian, yields pair signature `(1,1)`,
 and recovers the stated kernel and negative-index count. Proposition 6.7 is
 valid only with this explicit correction. Full audit:
 `research/operators/HP03-62-proposition-6-7-signature-audit.md`.
+
+HP-03.62.89 audits Theorem 6.5 under the corrected cross-pair form. The
+kernel Gram identity is exact; the accumulation and escaping non-Blaschke
+arguments give dense sampled kernels in the majorant Hilbert space. Finite
+Pick matrices then realize exactly the signature index (negative real
+weights plus one per nonreal pair). The diagonal-form typo in §6.3 remains
+a required source correction. Next audit the transfer inequality and its
+RH application. Full note:
+`research/operators/HP03-62-theorem-6-5-kernel-count-audit.md`.

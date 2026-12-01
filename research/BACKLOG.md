@@ -306,6 +306,15 @@ conditional on finitely many off-line zeros and explicitly uses the zero
 set in its ambient space. Full note:
 `research/operators/HP03-62-proposition-6-7-signature-audit.md`.
 
+HP-03.62.89 verifies Theorem 6.5 after correcting the signature form.
+Next audit Theorem 6.6's transfer inequality and the hypotheses of the
+RH application: confirm pointwise convergence suffices through finite Pick
+matrices, and distinguish the unconditional abstract theorem from the
+conditional arithmetic input and its zero-dependent approximants. Then
+pivot to a different campaign rather than extending this conditional chain
+indefinitely. Full note:
+`research/operators/HP03-62-theorem-6-5-kernel-count-audit.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

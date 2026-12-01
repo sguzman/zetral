@@ -2663,3 +2663,14 @@ signature `(1,1)`, matches the subsequent Cauchy-kernel Gram formula, and
 recovers exactly `kappa(a)` negative squares. The theorem needs this
 correction to be valid. Full audit:
 `research/operators/HP03-62-proposition-6-7-signature-audit.md`.
+
+## HP-03.62.89 — Theorem 6.5 kernel-count audit
+
+Under the corrected cross-pair form, the regularized Cauchy transform's
+Pick kernel is exactly the Gram kernel of `k_z(t)=(z-t)^-1`. The
+accumulation-point identity theorem and the escaping non-Blaschke argument
+both prove sampled-kernel density in the majorant Hilbert space. This makes
+finite Pick matrices recover the full negative index: negative real
+weights plus one per nonreal pair. The printed diagonal pairing must be
+corrected. Full audit:
+`research/operators/HP03-62-theorem-6-5-kernel-count-audit.md`.

@@ -99,6 +99,12 @@ diagonal weighted form by the conjugate-cross pairing used by its kernel
 calculation. The printed form is not generally Hermitian. Full audit:
 `research/operators/HP03-62-proposition-6-7-signature-audit.md`.
 
+## 2026-12-01 — HP-03.62.89 sampled-kernel count audit
+
+Under the corrected cross-pair form, the kernel Gram identity, completeness
+argument, and finite Pick-matrix negative-square count check out. Full
+audit: `research/operators/HP03-62-theorem-6-5-kernel-count-audit.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as
