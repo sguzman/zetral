@@ -78,10 +78,10 @@ feature vector.
 - The construction is rank one. Its scalar Gram family cannot contain two
   nonzero orthogonal root images, so it is not a counterexample to the
   Hilbert–Pólya pair-symmetry obstruction.
-- The example does not define a continuous functional on the theta test
-  space, a closable form, or a regularization-independent pairing. Such
-  additional structure would be necessary before using it as an operator
-  candidate.
+- The example does define a tempered distribution, as proved in
+  HP-03.62.56, so its pairing with Schwartz functions and the theta test
+  space is canonical. It still provides no Hilbert norm, closable form, or
+  higher-rank orthogonal root images.
 - For higher-rank Hilbert features, conditional vector convergence and
   pairwise orthogonality remain open. The next meaningful gate is to impose a
   canonical summability/topology and test whether it restores the moment

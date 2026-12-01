@@ -1918,3 +1918,12 @@ oscillatory root integrals. A saturated feature with coefficient above `pi`
 fails Bochner integrability, while a rank-one phase-oscillatory example has
 finite improper values but cannot give pair orthogonality. Full note:
 `research/operators/HP03-62-supercritical-oscillatory-feature-integral.md`.
+
+## 2026-12-01 — HP-03.62.56 tempered-distribution root-moment dichotomy
+
+Extended the finite-moment obstruction to Hilbert-valued tempered
+distributions using Schwartz convergence `alpha*u_alpha -> -i w` and the
+distributional root ODE. The all-moments-zero branch is divisor-supported by
+HP-03.62.30. Also corrected HP-03.62.55: its fast-phase scalar example is
+tempered and has canonical test-function pairings, though not Bochner root
+integrals. Full proof: `research/operators/HP03-62-tempered-distribution-root-moment-dichotomy.md`.

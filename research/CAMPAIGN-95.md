@@ -2224,3 +2224,16 @@ divergent absolute norm. Its rank-one Gram family cannot make root images
 orthogonal. This is a regularization/topology obstruction, not an operator
 candidate. Full calculation:
 `research/operators/HP03-62-supercritical-oscillatory-feature-integral.md`.
+
+## HP-03.62.56 — Distributional root-moment dichotomy
+
+Fourier division at a real Xi root shows `alpha*u_alpha -> -i w` in Schwartz
+topology. Pairing this limit and the exact root ODE against any
+Hilbert-valued tempered distribution proves the finite-first-nonzero-moment
+orthogonality obstruction; if all distributional moments vanish, HP-03.62.30
+gives Fourier support on the real Xi divisor. One integration by parts also
+shows the HP-03.62.55 fast-phase scalar feature is tempered, correcting its
+earlier characterization as lacking a canonical test-space functional. It
+escapes Bochner integrability only. Non-tempered continuous functionals and
+operator domains remain open. Full derivation:
+`research/operators/HP03-62-tempered-distribution-root-moment-dichotomy.md`.

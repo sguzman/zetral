@@ -131,6 +131,14 @@ through much faster phase oscillation. It is rank one and supplies no
 orthogonality or operator. The next gate is a canonical topology for higher-
 rank conditional pairings. Full note:
 `research/operators/HP03-62-supercritical-oscillatory-feature-integral.md`.
+HP-03.62.56 corrects and strengthens that example: one integration by parts
+shows the fast-phase feature defines a tempered distribution and hence has a
+canonical Schwartz/theta-test pairing. For every Hilbert-valued tempered
+distribution, either the first nonzero distributional theta moment forces
+nonorthogonal high-root images, or all moments zero forces weak Fourier
+support on the Xi divisor. The fast-phase example therefore escapes Bochner
+integrability but not the distributional dichotomy. Full proof:
+`research/operators/HP03-62-tempered-distribution-root-moment-dichotomy.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor
