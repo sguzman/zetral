@@ -199,6 +199,14 @@ from those corrected definitions; do not accept the preprint's global
 off-line correspondence as verified until then. Audit:
 `research/operators/HP03-62-pontryagin-space-foundation-audit.md`.
 
+HP-03.62.76 confirms the core compression formula conditionally on the
+corrected Pontryagin pairing and an isometric sampling embedding:
+`j_a^{[*]}D^{-1}j_aD_a=I` on `C_c^infinity`. The sampling bound, closed-range
+extension, and compact-operator convergence are not established by this
+calculation. Next independently audit the bandlimited sampling inequalities
+and the extension to the Weil form domain. Full note:
+`research/operators/HP03-62-corrected-compression-identity.md`.
+
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
 metric fails the opposite-zero Gram test in HP-03.28. HP-03.29 proves that

@@ -290,6 +290,15 @@ construction or Suzuki's separate RH-conditional Hilbert result. Next
 reconstruct the sampling/compression argument from the corrected form and
 audit its analytic hypotheses. Full note:
 `research/operators/HP03-62-pontryagin-space-foundation-audit.md`.
+
+HP-03.62.76 reconstructed the compression identity under the corrected
+Hermitian pairing: assuming the local sampling map is an isometric embedding,
+Fourier differentiation gives `DSu=S(iu')` and therefore
+`j_a^{[*]}D^{-1}j_aD_a u=u` on the compactly supported core. This is a
+conditional algebraic checkpoint only; the sampling estimates, full-domain
+extension and Riesz/Kato convergence remain unaudited. Next verify the
+sampling bounds and continuation from the core. Full note:
+`research/operators/HP03-62-corrected-compression-identity.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

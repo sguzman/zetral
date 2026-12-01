@@ -2501,3 +2501,15 @@ definition/formula error, not a no-go for the intended construction. The
 global theorems are not established from the printed definitions until
 corrected or independently reconstructed. Full audit:
 `research/operators/HP03-62-pontryagin-space-foundation-audit.md`.
+
+## HP-03.62.76 — Conditional compression identity
+
+Under the corrected linear coordinate swap `J0 x(zeta)=x(bar-zeta)` and
+assuming the local Weil sampling map extends to an isometric embedding into
+the corresponding global Pontryagin space, Fourier differentiation gives
+`j_a^{[*]}D^{-1}j_aD_a u=u` exactly on the smooth compactly supported core.
+This checks the algebraic heart of the compression route, conditional on
+the sampling/form-domain hypotheses. It does not verify those hypotheses or
+Kato convergence, and the limit space remains zero-defined in the
+finite-off-line-zero argument. Full derivation:
+`research/operators/HP03-62-corrected-compression-identity.md`.

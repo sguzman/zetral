@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.76 corrected compression identity
+
+Under a corrected linear coordinate-swap symmetry and an assumed isometric
+sampling embedding, Fourier differentiation yields the local inverse-
+compression identity exactly on the smooth compact core. This verifies
+only the algebraic step; sampling/domain and global convergence hypotheses
+remain open. Full derivation:
+`research/operators/HP03-62-corrected-compression-identity.md`.
+
 ## 2026-12-01 — HP-03.62.75 global Pontryagin-space definition audit
 
 The recent preprint's global sequence-space `J` is conjugate-linear as
