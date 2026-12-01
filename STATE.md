@@ -1820,3 +1820,14 @@ critical-line zeros, no fixed finite-rank positive separable augmentation
 orthogonalizes the full family. Infinite-rank coherent constructions and
 operator correspondence remain open. Full proof:
 `research/operators/HP03-62-finite-rank-augmentation-bound.md`.
+
+HP-03.62.94 tested the genuinely variable infinite-rank feature
+`Psi(x)(t)=exp(i t x^2)` on `L2([-1,1],dt/2)`, giving the real positive
+kernel `w(x)w(y)sinc(x^2-y^2)`. Its derivatives have polynomial growth and
+its zeroth theta moment is nonzero because `M_0(0)=integral w>0` and `M_0`
+is continuous. The root-ODE limit then forces nonzero cross-Grams for all
+sufficiently high distinct positive roots. This rejects one chirp candidate
+within the already established moment class, not the general infinite-rank
+case. Next target features beyond polynomial growth and test the flat-moment
+branch with explicit topology and root-image existence. Full note:
+`research/operators/HP03-62-chirp-kernel-moment-falsification.md`.

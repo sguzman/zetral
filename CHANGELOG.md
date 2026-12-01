@@ -2244,3 +2244,10 @@ rank one is limited to two roots by the earlier cyclic argument. No fixed
 finite rank handles the infinite family. Infinite-rank constructions and
 operator correspondence remain open. Full proof:
 `research/operators/HP03-62-finite-rank-augmentation-bound.md`.
+## 2026-12-01 — HP-03.62.94 quadratic-chirp kernel falsification
+
+Tested the infinite-rank positive kernel `w(x)w(y)sinc(x^2-y^2)`. Its
+nonzero zeroth theta moment forces high positive-root cross-Grams to remain
+nonzero by the established root-ODE limit. The result falsifies this
+candidate, not general variable kernels. Full application:
+`research/operators/HP03-62-chirp-kernel-moment-falsification.md`.

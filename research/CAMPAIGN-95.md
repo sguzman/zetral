@@ -2722,3 +2722,15 @@ limited to two by the cyclic-product obstruction. Thus no fixed finite-rank
 addition handles the infinite positive-root family. Infinite-rank,
 zero-independent kernels and operator properties remain open. Full note:
 `research/operators/HP03-62-finite-rank-augmentation-bound.md`.
+
+## HP-03.62.94 — Quadratic-chirp kernel falsification
+
+The infinite-rank positive kernel `w(x)w(y)sinc(x^2-y^2)` has a
+zero-independent feature map with polynomially growing derivatives. Its
+zeroth theta moment is nonzero, so HP-03.62.29 gives a positive scaled
+cross-Gram limit along high positive roots. This explicitly rejects the
+quadratic-chirp candidate and confirms that leaving the translation-invariant
+class is not enough. Full application:
+`research/operators/HP03-62-chirp-kernel-moment-falsification.md`.
+Next move beyond polynomial-growth features and test the flat-moment branch
+under a topology that still defines root images.
