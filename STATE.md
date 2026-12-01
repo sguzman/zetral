@@ -104,6 +104,13 @@ bounded real lens dictated by the growth/decay gap, so the tempered global
 Fourier-support argument does not transfer. This is an analytic extension,
 not a synthesis or operator result. Full record:
 `research/operators/HP03-62-subcritical-double-exponential-feature-boundary.md`.
+HP-03.62.52 translates the same obstruction directly to smooth positive
+kernels whose diagonal mixed derivatives satisfy one common envelope
+`C_k exp(2c exp(2|x|))`, `c<pi`. The finite-moment branch again excludes
+orthogonality; the flat branch has only bounded-lens convolution information
+for genuine double-exponential growth. This is a kernel-level corollary, not
+an operator construction. Full record:
+`research/operators/HP03-62-subcritical-kernel-growth-dichotomy.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

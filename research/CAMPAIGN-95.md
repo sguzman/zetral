@@ -2181,3 +2181,14 @@ growth/decay gap; this does not give global Xi-divisor support. The open gate
 is whether root-ODE constraints extend local vanishing, or whether a
 non-tempered flat feature can retain faithful root images. No operator claim.
 Full note: `research/operators/HP03-62-subcritical-double-exponential-feature-boundary.md`.
+
+## HP-03.62.52 — Kernel-level subcritical growth criterion
+
+If a smooth positive kernel has diagonal mixed derivatives bounded by
+`C_k exp(2c exp(2|x|))` with a single `c<pi`, its canonical RKHS feature map
+lies in the HP-03.62.51 growth class. Therefore a first nonzero theta moment
+precludes distinct high-root orthogonality; all moments zero gives only local
+convolution vanishing for genuinely double-exponential growth. This makes
+the obstruction directly checkable from the kernel and adds no operator
+construction. Full note:
+`research/operators/HP03-62-subcritical-kernel-growth-dichotomy.md`.

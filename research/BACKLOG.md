@@ -54,6 +54,11 @@ only local convolution vanishing, leaving global divisor support open. Next
 test whether root-ODE constraints extend the local identity or admit a
 faithful non-tempered flat feature. Detailed note:
 `research/operators/HP03-62-subcritical-double-exponential-feature-boundary.md`.
+HP-03.62.52 expresses that obstruction directly through diagonal mixed
+derivative bounds for smooth positive kernels. It preserves the same open
+flat branch and does not imply an operator. Next priority remains to test
+whether root-ODE constraints force global divisor structure in the
+non-tempered case.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback

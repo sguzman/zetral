@@ -1884,3 +1884,11 @@ convolution only on a bounded real lens, identifying why global divisor
 support does not follow in this non-tempered class. This is conditional
 analysis, not a Hilbert–Pólya construction. Full note:
 `research/operators/HP03-62-subcritical-double-exponential-feature-boundary.md`.
+
+## 2026-12-01 — HP-03.62.52 kernel-level subcritical growth criterion
+
+Translated the HP-03.62.51 feature-growth obstruction into a direct condition
+on diagonal mixed derivatives of smooth positive kernels. The finite-moment
+branch still forbids root orthogonality; the flat branch remains locally,
+not globally, classified at genuine double-exponential growth. Full note:
+`research/operators/HP03-62-subcritical-kernel-growth-dichotomy.md`.
