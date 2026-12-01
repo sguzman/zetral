@@ -105,6 +105,11 @@ exact-excess-two frame in the codimension-two subspace. Burnol's deletion
 completeness result is qualitative and does not supply the required uniform
 frame bounds. This is a precise necessary test, not a Riesz decision. Full
 derivation: `research/operators/HP03-62-projected-evaluator-frame-criterion.md`.
+HP-03.62.8 sharpens it: for any allowed pair deletion, the projected frame
+condition is equivalent to the remaining complete-minimal evaluator family
+being a Riesz basis. Burnol establishes completeness/minimality only; the
+uniform bounds remain unproved. The active target is now an explicit
+two-deletion Riesz-basis test, alongside the other HP-03.62 routes.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

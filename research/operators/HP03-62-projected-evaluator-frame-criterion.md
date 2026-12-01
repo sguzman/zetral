@@ -65,6 +65,40 @@ the bound above is quantitative and uniform over all finite coefficient
 sequences (equivalently all `f in K`). No bound follows merely from deleting
 two vectors while retaining completeness and minimality.
 
+## Exact finite-deletion reformulation
+
+Fix an allowed pair of indices `J` (for simple zeros, any two distinct
+indices) and let `E=ell^2(I without J)`, embedded in `ell^2(I)` by zero extension.
+Under the exact-excess-two frame condition above, the full projected family
+is a frame **if and only if** the system with the two members in `J` deleted
+is a Riesz basis of `K`.
+
+For the forward implication, let `Q` be the full frame synthesis operator.
+Then `Q` is onto and `N=ker(Q)` has dimension two. The system after deleting
+`J` is complete and minimal by Burnol's Theorem 3.2. Completeness says
+`Q(E)` is dense in `K`; minimality says `Q|_E` is injective, since any
+nonzero `ell^2` kernel vector would express one of its nonzero-coordinate
+members as a norm limit of the others. Thus `E intersect N={0}`. Since `N` is
+finite-dimensional, its angle with the closed subspace `E` is positive:
+`dist(x,N)>=delta ||x||` for `x in E`, for some `delta>0`. The quotient map
+induced by the surjection `Q` is bounded below on `ell^2/N`, so `Q|_E` is
+bounded below. Its range is therefore closed; combined with density, it is
+onto. Hence `Q|_E` is a bounded isomorphism and the deleted family is a
+Riesz basis.
+
+Conversely, if the deleted family is a Riesz basis, its synthesis map
+`Q|_E:E->K` is a bounded isomorphism. Adding the two omitted vectors gives
+a frame: the basis already supplies a lower frame bound, and adding finitely
+many vectors preserves an upper bound. The full synthesis kernel has
+dimension exactly two, since each choice of the two omitted coefficients
+has a unique cancelling coefficient vector in `E`.
+
+Accordingly, the projected-frame falsification route can be pursued by
+proving that one allowed two-deletion system is not a Riesz basis. Burnol's
+theorem establishes only completeness and minimality of those deleted
+systems, so this reformulation does not decide the question; it sharpens the
+target to uniform Riesz inequalities for a single explicit system.
+
 The next analytic task is to estimate the normalized projected-evaluation
 operator on `K_1` using its reproducing kernel and the two residue directions
 describing `K_1^perp`. One possible falsification route is to construct unit
@@ -80,6 +114,15 @@ critical-line test functions do not suffice.
   dual evaluators), Proposition 2.2 (evaluation representers/projections),
   and Proposition 4.5 (codimension two):
   https://arxiv.org/abs/math/0203120.
+- Baranov, Belov, and Borichev, *Hereditary completeness for systems of
+  exponentials and reproducing kernels*, arXiv:1112.5551v2, Theorem 1.4,
+  proves at-most-one-dimensional mixed defects for exact reproducing-kernel
+  systems in de Branges spaces with bounded phase derivative:
+  https://arxiv.org/abs/1112.5551. Burnol's `K_1` is a de Branges Sonine
+  space, but boundedness of its phase derivative has not been established
+  here. Even if that hypothesis applies, the theorem gives an upper bound on
+  mixed defects, not Riesz bounds or hereditary completeness, so it does not
+  decide the present basis question.
 - HP-03.62.4 gives the equivalent-Sonine metric iff Riesz-basis reduction;
   HP-03.39 records the codimension-two quotient and residue coordinates.
 

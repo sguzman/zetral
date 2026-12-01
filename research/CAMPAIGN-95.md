@@ -1681,12 +1681,21 @@ The implication is proved directly from bounded invertible synthesis and
 orthogonal projection; it gives a concrete analytic falsification test, not
 a Riesz decision. Record and limits:
 `research/operators/HP03-62-projected-evaluator-frame-criterion.md`.
+Using Burnol's complete-minimal result after an allowed pair deletion, this
+frame condition is equivalent to the deleted projected evaluator system
+being a Riesz basis. The forward implication restricts the full surjective
+frame synthesis map to the deleted-coordinate complement; completeness and
+minimality make this restriction dense and injective, hence a bounded
+isomorphism because the full kernel is finite-dimensional. Conversely, a
+Riesz basis plus two added vectors is a frame. The deleted system's Riesz
+bounds remain unknown.
 
 **Next precise question.** First establish or disprove the Riesz-basis
-property of the normalized Burnol quotient family. First estimate or violate
-the exact-excess-two frame bounds for its projected evaluators in
-`widehat{K_1}`; the primal/dual norm-product and mixed-system tests remain
-independent falsification routes. If the Riesz property fails, all uniformly
+property of the normalized Burnol quotient family. The projected-frame route
+now reduces to proving or disproving that one allowed pair-deleted evaluator
+system is a Riesz basis in `widehat{K_1}`; seek uniform Riesz bounds or a
+sequence violating one. The primal/dual norm-product and mixed-system tests
+remain independent falsification routes. If the Riesz property fails, all uniformly
 equivalent Sonine metrics are excluded. Independently continue
 testing theta-defined unbounded feature maps outside the square-integrable
 class: what conditions on `Phi` make
