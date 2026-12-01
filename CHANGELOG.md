@@ -2460,3 +2460,14 @@ therefore translation-invariant, so non-invariant continuous forms cannot
 evade the existing quotient classification on that full core. Proper domains,
 different operators and discontinuous embeddings remain open. Full note:
 `research/operators/HP03-62-selfadjoint-translation-form-invariance.md`.
+
+## 2026-12-02 — HP-03.62.117 Generalized spectral-measure transfer audited
+
+Checked positive-definite Fourier-hyperfunction and ultradistribution
+Bochner–Schwartz results against the actual `T_theta` topology. Their analytic
+or factorial-derivative assumptions do not follow here, so they cannot be
+transferred automatically. Ordinary Bochner still gives finite spectral
+measures for strongly continuous unitary translation orbits; exact Xi-zero
+support depends on root-span completeness. Compact-core continuity returns
+the problem to the tempered theorem. Full audit:
+`research/operators/HP03-62-nontempered-bochner-scope-audit.md`.

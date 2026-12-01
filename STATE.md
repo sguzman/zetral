@@ -2057,3 +2057,17 @@ and complete exact spectral correspondence. Combining .95–.96, the full-core
 route remains conditional on RH, simplicity, and zero-set synthesis. Full
 conditional lemma:
 `research/operators/HP03-62-selfadjoint-translation-form-invariance.md`.
+
+HP-03.62.117 audits generalized Bochner–Schwartz theorems for the proper
+domain escape. Fourier-hyperfunction theorems require analytic, exponentially
+decaying tests; ultradistribution theorems require derivative-sequence
+factorial bounds. `T_theta` contains arbitrary compactly supported smooth
+tests and its strong dual includes continuous functionals of growth
+`exp(exp(|x|))`, so these theorems do not transfer automatically. Any
+strongly continuous unitary translation domain still gives finite positive
+Bochner measures per vector, but Xi-zero support follows only with exact
+root-span completeness. If its form is continuous on the compact-test core,
+classical Bochner–Schwartz forces a tempered measure; a non-tempered escape
+must lose that compact-core continuity or omit the core. Full literature and
+hypothesis audit:
+`research/operators/HP03-62-nontempered-bochner-scope-audit.md`.

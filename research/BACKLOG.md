@@ -15,14 +15,16 @@ manual and awaits independent contour review. The separate candidate
 saddle approaches the critical line and may require zeta lower-bound input.
 HP-03.62.116 closes the full-core non-invariant-form loophole: if a continuous
 embedding makes `i*partial_Q` self-adjoint on the full smooth quotient core,
-unitary evolution forces translation invariance, so .96 applies. The next
-operator investigation is the proper-domain escape: determine whether a
-translation-invariant dense domain carrying all simple root classes can
-support a self-adjoint closure without extending its form continuously to
-`T_theta`; alternatively test a genuinely different zero-independent
-operator. Require an explicit domain, adjoint, density, closability and exact
-spectrum. Non-tempered forms remain a separate candidate class and must not
-be conflated with continuous forms classified by Bochner–Schwartz.
+unitary evolution forces translation invariance, so .96 applies. HP-03.62.117
+shows the known generalized Bochner–Schwartz theorems do not automatically
+cover the proper-domain topology. Next formulate a zero-independent proper
+translation domain and test its compact-test restriction: if continuous,
+Bochner–Schwartz reduces it to the tempered classification; if discontinuous
+or omitting compact tests, identify a valid positive spectral representation
+and prove Xi-zero support from a complete root span. Require an explicit
+domain, dense image, self-adjoint closure, no residual spectrum and a
+zero-independent definition. A domain spanned by listed Xi roots is not an
+acceptable construction.
 
 ### Current execution priority — XCV / HP-03.62
 

@@ -3009,3 +3009,19 @@ then leaves RH, simple zeros and zero-set synthesis as the gates to a faithful
 model. Smaller domains, other operators and discontinuous embeddings remain
 outside the lemma. Full proof and scope:
 `research/operators/HP03-62-selfadjoint-translation-form-invariance.md`.
+
+## HP-03.62.117 — Generalized Bochner–Schwartz scope audit
+
+The existing Fourier-hyperfunction Bochner–Schwartz theorem assumes
+analytic test functions with exponential spatial weights; ultradistribution
+versions assume factorial derivative bounds from a specified sequence.
+Neither hypothesis follows from `T_theta`, whose stages contain all
+`C_c^infinity` and whose dual admits sub-double-exponential growth
+functionals. Thus those theorems do not automatically classify a proper
+non-tempered Hilbert domain. Strongly continuous translations still give
+finite positive spectral measures for each Hilbert vector by ordinary
+Bochner, but Xi-zero support requires complete root-span correspondence. If
+the form is continuous on the compact-test core, ordinary
+Bochner–Schwartz applies and forces tempered spectral measure. Full prior-art
+and topology audit:
+`research/operators/HP03-62-nontempered-bochner-scope-audit.md`.
