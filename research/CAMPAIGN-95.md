@@ -2015,6 +2015,15 @@ division estimate or a counterexample with the required transform growth.
 Do not infer the strong-dual result for faster-growth features from
 compact-open synthesis.
 
+**Compact-measure quotient class (HP-03.62.41).** If the entire quotient
+`L_phi/L_w` is the bilateral Laplace transform of a finite compactly
+supported measure `mu`, then `phi=w*mu`. Compact-supported translates of
+`w` form a continuous `T_a`-valued map for a common sufficiently weak step,
+so its integral is in the translate closure. This settles a concrete
+sufficient subclass, not all entire quotients allowed by zero-jet
+vanishing. Full estimates:
+`research/operators/HP03-62-compact-measure-quotient-synthesis.md`.
+
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.
 Keep the sign-split mixed-completeness route open in parallel; its joint

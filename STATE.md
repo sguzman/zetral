@@ -105,6 +105,15 @@ smooth to continuous exponential-growth features. General sub-double-
 exponential features remain open. Full proof and scope audit:
 `research/operators/HP03-62-exponential-growth-strong-synthesis.md`.
 
+HP-03.62.41 identifies a concrete division class in the predual problem:
+when `L_phi/L_w` is the bilateral Laplace transform of a finite compactly
+supported measure, `phi=w*mu` and belongs to the translate closure in
+`T_theta`. The key topology check is continuity of `t -> w(.-t)` into one
+common weighted Frechet step over compact t-support. General zero-jet
+quotients need not have this representation; the full division problem stays
+open. Full criterion:
+`research/operators/HP03-62-compact-measure-quotient-synthesis.md`.
+
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),
 `experiments/hp03-58-h-integral.c` certified a unique simple positive

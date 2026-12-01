@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-01 — HP-03.62.41 compact-measure quotient synthesis
+
+Established a sufficient subcase of the predual division criterion: if
+`L_phi/L_w` is the bilateral Laplace transform of a finite compactly
+supported measure, then `phi` is the corresponding average of translates
+of `w` and lies in their `T_theta`-closure. The translate map is continuous
+into one common weighted Frechet step over compact support. General
+zero-jet quotients remain unresolved. Full proof:
+`research/operators/HP03-62-compact-measure-quotient-synthesis.md`.
+
 ## 2026-12-01 — HP-03.62.40 strong synthesis for exponential-growth features
 
 Transferred Platonov's synthesis theorem from its smooth exponential-growth
