@@ -1,7 +1,8 @@
 # HP-03.62.35 — Strictness audit for the theta-weighted limit
 
 Date: 2026-12-01. Status: verified obstruction to a direct strict-LF
-completeness argument; completeness of the candidate limit remains open.
+completeness argument. HP-03.62.38 later proves the candidate limit complete
+by the Fréchet–Montel `(wQ)` criterion.
 
 ## Question
 
@@ -17,7 +18,8 @@ completeness theorem for strict inductive limits of Frechet spaces?
 No. For every `0<a<b`, the topology on `T_b` is strictly finer than the
 topology induced on `T_b` by `T_a`. This is an obstruction to that particular
 completeness argument, not a proof that `T_theta` is incomplete. HP-03.62.36
-proves completeness of the strong dual by a different standard theorem.
+proves completeness of the strong dual; HP-03.62.38 later supplies the
+separate argument for `T_theta` itself.
 
 ## Proof of strictness failure
 
@@ -51,15 +53,13 @@ Frechet spaces cannot be applied to this defining spectrum. This does not
 establish incompleteness: non-strict inductive limits can have completeness
 properties for additional reasons, and no Cauchy filter or sequence showing
 failure of completeness has been constructed here. The strong dual is
-complete by HP-03.62.36.
+complete by HP-03.62.36, and the test-space limit is complete by HP-03.62.38.
 
 This result preserves the HP-03.62.34 estimates: theta translates still lie
 locally in a step, translations still act continuously between levels, and
 sub-double-exponential features still define continuous functionals. It
-only sharpens the next gate: resolve completeness of the test-space limit
-itself, construct a different complete translation-stable test space, or
-exhibit an actual incompleteness obstruction. Spectral synthesis, Hilbert
-positivity and operator correspondence remain open.
+only leaves spectral synthesis, Hilbert positivity and operator
+correspondence open.
 
 ## Verification and references
 

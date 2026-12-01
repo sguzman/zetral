@@ -1943,8 +1943,8 @@ compact-open synthesis cannot be applied to it. Full proof:
 **Next precise question.** Determine whether the complete strong dual of the
 weighted test space admits a spectral-synthesis theorem applicable to its
 theta-convolution kernel, or find a concrete non-synthesizable theta-null
-solution. Keep test-space completeness as a separate open issue. Then test
-surviving features against the root-image Hilbert norm and pair orthogonality.
+solution. The test-space limit is now proved complete by HP-03.62.38. Then
+test surviving features against the root-image Hilbert norm and pair orthogonality.
 Keep faithfulness, density, closability and exact spectral correspondence as
 required operator criteria; continue the independent Burnol
 mixed-completeness and Sonine Riesz-basis routes.
@@ -1956,9 +1956,10 @@ mixed-completeness and Sonine Riesz-basis routes.
 and pairing with translated `w` is analytic in the source strip. This is a
 candidate dual framework where theta convolution is continuous into the
 holomorphic functions and has a closed invariant nullspace. HP-03.62.36
-proves this strong dual complete by bornological duality; HP-03.62.35 shows
-the test-space limit is non-strict, and does not settle its own completeness.
-Spectral synthesis in the dual remains unproved. Full estimates:
+proves this strong dual complete by bornological duality. HP-03.62.35 shows
+the test-space limit is non-strict; HP-03.62.38 proves it complete by the
+Frechet-Montel `(wQ)` criterion. Spectral synthesis in the dual remains
+unproved. Full estimates:
 `research/operators/HP03-62-double-exponential-test-space.md`.
 
 **Topology and literature audits (HP-03.62.35–.37).** The weighted stages
@@ -1974,6 +1975,16 @@ spectral synthesis fails. Notes:
 `research/operators/HP03-62-weighted-limit-strictness-audit.md`,
 `research/operators/HP03-62-strong-dual-completeness.md`, and
 `research/operators/HP03-62-free-growth-synthesis-obstruction.md`.
+
+**Test-space completeness (HP-03.62.38).** Each weighted Frechet step is
+Montel: bounded sets have uniformly vanishing weighted-derivative tails by
+the first-order weighted derivative equation, and Arzela-Ascoli gives
+compactness on bounded intervals. A localized Taylor interpolation estimate
+then verifies Vogt's `(wQ)` condition with fixed lower-stage seminorm index
+zero. The standard criterion for inductive limits of Frechet-Montel spaces
+proves `T_theta` complete despite the non-strict inclusions. This closes the
+topological-completeness gate only; synthesis remains open. Full proof:
+`research/operators/HP03-62-weighted-limit-completeness.md`.
 
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.

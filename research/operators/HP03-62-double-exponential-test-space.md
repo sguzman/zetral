@@ -78,9 +78,10 @@ theta-convolution nullspace inside this dual framework.
 
 - The test steps are complete Frechet spaces and the stated estimates prove
   translation maps between levels and continuity of each feature pairing.
-- Completeness of the chosen inductive limit `T_theta` itself has not been
-  established. HP-03.62.36 establishes completeness of its strong dual from
-  bornologicity; this does not provide spectral synthesis.
+- Completeness of the chosen inductive limit `T_theta` itself is established
+  in HP-03.62.38 by the Fréchet–Montel `(wQ)` criterion. HP-03.62.36
+  separately establishes completeness of its strong dual from bornologicity.
+  Neither completeness result provides spectral synthesis.
 - Platonov's exponential-growth synthesis theorem does not cover this dual
   automatically. His free-growth theorem requires an ambient space
   containing all smooth functions, while `T_theta'` does not: functions with

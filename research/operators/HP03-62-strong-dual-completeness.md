@@ -1,7 +1,8 @@
 # HP-03.62.36 — Completeness of the weighted space's strong dual
 
-Date: 2026-12-01. Status: proved by standard locally convex-space theorems;
-the test-space inductive limit itself is not shown complete.
+Date: 2026-12-01. Status: proved by standard locally convex-space theorems.
+HP-03.62.38 later establishes completeness of the test-space inductive limit
+itself by a separate criterion.
 
 ## Question
 
@@ -28,7 +29,8 @@ injective; its continuous seminorms separate points.
 The strong-dual ambient space in HP-03.62.34 is complete after all, so its
 completeness is no longer a gate. The non-strictness result still prevents
 using the standard strict-LF theorem to conclude that `T_theta` itself is
-complete. More importantly, completeness does not supply a spectral-synthesis
+complete; HP-03.62.38 instead proves completeness using `(wQ)`. More
+importantly, completeness does not supply a spectral-synthesis
 theorem: Platonov's free-growth result requires an ambient space containing
 all smooth functions, which this weighted dual does not. Synthesis of the
 theta-nullspace in the dual remains unproved. No Hilbert norm, positive

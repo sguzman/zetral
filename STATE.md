@@ -54,9 +54,12 @@ and their inductive-limit dual contains every `log|Psi|=o(exp(2|x|))`
 feature with analytic theta convolution. This is only a candidate framework:
 the strong-dual convolution map is continuous with closed invariant kernel,
 and HP-03.62.36 proves the strong dual complete by bornologicity.
+HP-03.62.38 now proves the test-space limit complete by verifying Vogt's
+`(wQ)` criterion for its Frechet-Montel stages.
 HP-03.62.35 proves the inductive spectrum is non-strict, so the standard
-strict-LF completeness theorem does not apply. Completeness of the test limit
-itself and spectral synthesis remain open. Full note:
+strict-LF completeness theorem does not apply, but completeness follows from
+the non-strict Frechet-Montel criterion. Spectral synthesis remains open. Full
+note:
 `research/operators/HP03-62-double-exponential-test-space.md`.
 HP-03.62.37 audits Platonov's free-growth theorem and rules out a direct
 transfer: a smooth function growing as `exp(exp(3x))` on the positive tail
@@ -72,15 +75,15 @@ incompleteness. Full audit:
 `research/operators/HP03-62-weighted-limit-strictness-audit.md`.
 `research/operators/HP03-62-strong-dual-completeness.md` records the dual
 completeness argument.
+`research/operators/HP03-62-weighted-limit-completeness.md` records the
+`(wQ)` proof for the test-space limit.
 Full notes:
 `research/operators/HP03-62-higher-feature-moment-obstruction.md`,
 `research/operators/HP03-62-tempered-flat-moment-classification.md`,
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`,
 and `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
-Next investigate a synthesis theorem directly applicable to this complete
-strong dual, or find a concrete non-synthesizable theta-null solution; keep
-completeness of the test-space limit as a separate functional-analytic gate.
-Then test surviving features against root-image norms and orthogonality. No
+Next establish or rule out spectral synthesis in the complete strong dual,
+then test surviving features against root-image norms and orthogonality. No
 Lean proof, external review or operator construction is claimed.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned

@@ -94,6 +94,16 @@ the theorem's `C^infinity` inclusion hypothesis fails. This rules out that
 direct application only; spectral synthesis remains open. Full note:
 `research/operators/HP03-62-free-growth-synthesis-obstruction.md`.
 
+## 2026-12-01 — HP-03.62.38 weighted test-space completeness
+
+Proved the weighted test steps are Frechet–Montel using uniform weighted-tail
+decay for bounded sets. A localized Taylor interpolation estimate verifies
+Vogt's `(wQ)` condition for the non-strict defining spectrum; the
+Frechet–Montel LF completeness theorem therefore proves the test-space limit
+complete. This resolves a framework gate but gives no spectral synthesis or
+operator correspondence. Full proof:
+`research/operators/HP03-62-weighted-limit-completeness.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its
