@@ -2203,3 +2203,13 @@ result for canonical RKHS features. When all moments vanish, root images are
 superalgebraically small, but the complex shift lens has no interior and
 there is no global divisor-support conclusion. Detailed proof and tail audit:
 `research/operators/HP03-62-critical-double-exponential-moment-boundary.md`.
+
+## HP-03.62.54 — Critical shift-domain falsification
+
+The feature `Phi(x)=exp(pi exp(2x)-x^2)` on the positive tail (smoothly
+continued as 1 on the negative tail) lies in every stated critical derivative
+envelope with beta>9/2. Its moments are finite and M_0>0, but its shifted
+theta convolution converges for real shifts t<=0 and diverges for t>0.
+Thus the critical growth bound alone gives no two-sided analytic shift
+neighborhood. This is not a flat-moment or operator counterexample. Full
+calculation: `research/operators/HP03-62-critical-shift-domain-test.md`.

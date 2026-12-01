@@ -118,6 +118,11 @@ factor). The flat branch still yields only superalgebraically small root
 images; the complex convolution lens collapses at this coefficient. A direct
 diagonal-kernel derivative criterion is included. Full audit:
 `research/operators/HP03-62-critical-double-exponential-moment-boundary.md`.
+HP-03.62.54 gives an explicit smooth critical-growth feature with finite root
+moments but no two-sided real shift neighborhood for its theta convolution.
+Its zeroth moment is positive, so this falsifies automatic endpoint
+analyticity only; it is not a flat-moment counterexample. Full calculation:
+`research/operators/HP03-62-critical-shift-domain-test.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

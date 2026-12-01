@@ -1902,3 +1902,11 @@ positive kernels. Flat moments still imply only superalgebraic decay of root
 images because the complex convolution lens has no interior at the endpoint.
 Full tail and boundary audit:
 `research/operators/HP03-62-critical-double-exponential-moment-boundary.md`.
+
+## 2026-12-01 — HP-03.62.54 critical shift-domain falsification
+
+Constructed a smooth critical-growth feature with finite root moments whose
+theta convolution has a one-sided real convergence domain at zero. Its
+zeroth moment is positive, so this blocks an automatic analyticity extension
+but does not address the flat-moment branch. Full calculation:
+`research/operators/HP03-62-critical-shift-domain-test.md`.

@@ -66,6 +66,12 @@ has no convolution analyticity at this endpoint. Next investigate the
 critical flat-moment class or the supercritical regime, without assuming a
 zero-dependent sampling model. Full note:
 `research/operators/HP03-62-critical-double-exponential-moment-boundary.md`.
+HP-03.62.54 explicitly shows that the critical envelope can have finite root
+moments while its convolution has no two-sided real shift neighborhood. The
+example has M_0>0, so it does not resolve the flat branch. Continue with the
+existence/classification of critical flat features or stronger operator-side
+constraints. Full negative test:
+`research/operators/HP03-62-critical-shift-domain-test.md`.
 
 HP-03.26 transfers Burnol's complete zeta-quotient system to the theta-pencil
 root chains in the zero-independent completion `H_comp`. HP-03.27's pullback
