@@ -55,6 +55,20 @@ finite-valued form on the root family. The interval `6<beta<=8` at
 space, while the common limit `k` is not, and HP-03.62.22 does not decide
 orthogonality there.
 
+There is an additional constraint in this remaining band. HP-03.62.22 gives
+the pointwise limit `alpha h_alpha(r)->-i k(r)` along positive real Xi roots.
+Since `integral m_(4 pi,beta)|k|^2=+infinity` for `beta<=8`, Fatou's lemma
+implies
+
+    liminf_(alpha -> infinity through positive Xi roots)
+       ||alpha h_alpha||_(L2(m_(4 pi,beta)dr))^2 = +infinity.
+
+In particular, for `6<beta<=8` the individual images have finite norm by the
+tail classification above, but their norms after multiplication by the root
+parameter diverge. This does not imply that distinct images have nonzero
+inner product; mass can escape to the moving tail, so the adjacent-pair
+orthogonality question remains open.
+
 ## Derivation
 
 Write `Q(x)=pi exp(2x)-9x/2`; the theta expansion and its differentiated

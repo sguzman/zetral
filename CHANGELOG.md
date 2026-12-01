@@ -120,6 +120,8 @@ pi`, or at equality when `beta>6`. This identifies weights where the
 candidate Gram form is not finite on root vectors and isolates the unresolved
 critical interval `6<beta<=8`; it does not settle pair orthogonality. Full
 derivation: `research/operators/HP03-62-supercritical-root-image-tail.md`.
+In that remaining band, the pointwise high-root limit and Fatou's lemma also
+force the scaled root-image norms to diverge; orthogonality remains undecided.
 
 ## 2026-11-30 — HP-03.35 compact gamma map
 

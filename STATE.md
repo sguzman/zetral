@@ -204,6 +204,11 @@ finite Gram vectors, while `lambda=4 pi, 6<beta<=8` is the remaining
 integrable-image but nonintegrable-limit gap. This is a fixed-root tail
 calculation, not an orthogonality no-go; independent review remains pending.
 Full derivation: `research/operators/HP03-62-supercritical-root-image-tail.md`.
+In the critical band `lambda=4 pi, 6<beta<=8`, the pointwise scaled-root
+limit from HP-03.62.22 and Fatou's lemma also force
+`||alpha h_alpha||_(L2(m dr))->infinity`, despite each fixed-root image being
+finite. This does not exclude pair orthogonality because mass can escape to
+the moving tail.
 HP-03.62.3 adds a necessary condition for unbounded forms: under RH and
 simple zeros, every sequence of other-root combinations converging to a root
 in `H_comp` must have form norm tending to infinity, if the form is closable,

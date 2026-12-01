@@ -1837,6 +1837,9 @@ above-threshold model as a finite-valued `L2(m dr)` Gram form when
 `6<beta<=8`, where root images are finite but the common limit is not. This
 does not determine pair orthogonality. Full derivation:
 `research/operators/HP03-62-supercritical-root-image-tail.md`.
+In the remaining critical band `6<beta<=8`, HP-03.62.22's pointwise limit
+and Fatou's lemma further imply `||alpha h_alpha||_(L2(m dr))->infinity`.
+This divergence is compatible with orthogonality and does not close the band.
 
 **Next precise question.** For model weights above the common-limit threshold
 (`lambda>4 pi`, or `lambda=4 pi, beta<=8`), determine whether exact pair
