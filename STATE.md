@@ -155,11 +155,22 @@ functionals or solve the predual closure criterion. HP-03.62.59 independently
 unpacks the compact-local theta series and inversion bounds: on each compact
 strip subset, one stage coefficient can be chosen below the uniform positive
 tail coefficient, yielding Frechet-valued holomorphy. There is no single
-stage over the whole unbounded strip. The next task is to construct or
-exclude non-divisor continuous functionals in the translate annihilator.
-Full records:
+stage over the whole unbounded strip. Full records:
 `research/operators/HP03-62-inductive-dual-moment-dichotomy.md`.
 `research/operators/HP03-62-LF-strip-holomorphy-audit.md`.
+HP-03.62.60 rules out a direct compact-open analytic-topology transfer:
+oscillatory translated compact bumps have Laplace transforms tending to zero
+locally uniformly on C, while a continuous T_theta seminorm stays constant.
+Thus existing H(C) or bounded-domain synthesis needs extra uniform weighted
+tail control to prove the predual criterion. This is a topology obstruction,
+not failure of synthesis. HP-03.62.61 derives necessary bounds for each
+T_a transform: logarithmic order-one growth in the real direction and rapid
+decay on the imaginary axis. This suggests an anisotropic weighted-entire
+space but gives no converse characterization or Xi-quotient control. Next
+derive the induced transform seminorms and seek Xi lower bounds on division
+contours. Full notes:
+`research/operators/HP03-62-compact-open-topology-obstruction.md`.
+`research/operators/HP03-62-Laplace-image-growth.md`.
 HP-03.62.39 sharpens the next gate: because `T_theta` is Montel and
 reflexive, strong-dual synthesis is equivalent to the explicit predual
 criterion that vanishing of the bilateral Laplace transform on the Xi divisor

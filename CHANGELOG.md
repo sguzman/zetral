@@ -1953,3 +1953,20 @@ holomorphy into one weighted Frechet step on each compact subset of the
 strip. The step may depend on the compact set; no uniform stage over the
 unbounded strip is claimed. Full audit:
 `research/operators/HP03-62-LF-strip-holomorphy-audit.md`.
+
+## 2026-12-01 — HP-03.62.60 compact-open topology obstruction
+
+Constructed exact oscillatory compact bumps whose Laplace transforms vanish
+locally uniformly while a continuous `T_theta` seminorm stays positive.
+Compact-open spectral synthesis therefore requires additional weighted-tail
+control before it can prove the predual criterion. This does not refute
+synthesis. Full note:
+`research/operators/HP03-62-compact-open-topology-obstruction.md`.
+
+## 2026-12-01 — HP-03.62.61 Laplace-image growth bounds
+
+Derived an incomplete-gamma upper bound for each Frechet-step Laplace
+transform and rapid decay on the imaginary axis. The resulting anisotropic
+growth envelope is necessary only and does not control the Xi quotient.
+Full derivation:
+`research/operators/HP03-62-Laplace-image-growth.md`.

@@ -2276,3 +2276,29 @@ holomorphic on the full connected strip. There is no common stage asserted
 for the entire unbounded strip, and no divisor synthesis conclusion. Full
 estimate audit:
 `research/operators/HP03-62-LF-strip-holomorphy-audit.md`.
+
+## HP-03.62.60 — Compact-open topology obstruction
+
+An explicit sequence of high-frequency compactly supported bumps has
+bilateral Laplace transforms converging to zero locally uniformly on C,
+while the continuous LF seminorm `sup exp(|x|)|phi(x)|` remains a fixed
+positive constant. Therefore compact-open analytic synthesis alone cannot
+prove the `T_theta` predual closure criterion. Yulmukhametov's theorem on
+weighted analytic spaces of bounded convex domains and classical `H(C)`
+synthesis are relevant prior art, but neither transfers without weighted
+tail control and an explicit transformed-operator identification. This is
+not a counterexample to synthesis. Full construction and literature scope:
+`research/operators/HP03-62-compact-open-topology-obstruction.md`.
+
+## HP-03.62.61 — Necessary growth of Laplace transforms
+
+For `phi in T_a`, the exact incomplete-gamma integral bound gives
+`|L_phi(lambda)| <= p_(a,0)(phi)[a^(-r/2)Gamma(r/2)/2+E_1(a)/2]`,
+`r=|Re lambda|`. Thus the real-direction logarithmic growth rate is at
+most `(r/2)log(r/(2ae))+O(log r)`; integration by parts gives rapid decay
+on the imaginary axis. These necessary bounds identify an anisotropic
+entire-function setting for future division estimates, but do not
+characterize the transform image or control `L_phi/Xi`. Next derive the
+induced transform seminorms and examine usable Xi lower-bound contours. Full
+proof:
+`research/operators/HP03-62-Laplace-image-growth.md`.
