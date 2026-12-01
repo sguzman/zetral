@@ -104,3 +104,7 @@ Retain three companion candidates: [P18-A prime-shift rigidity](18-prime-shift-r
 ## P20 disposition
 
 Retain [P20 certified compressed arithmetic moments and boundary singularity corrections](20-certified-arithmetic-moments/paper.tex) as one methods paper. [Editorial audit](20-certified-arithmetic-moments/AUDIT.md) covers all nine principal entries M41.1–M43.3. Historical fixed-trial interval results are not full spectral positivity certificates; replay of the five numerical programs and independent rounding validation remain pending. M40.3 shared heat-matrix-specific estimates require coverage reconciliation. Editorial checkpoint: 20/22 clusters dispositioned; P21 and P22 remain; P16 separately gated.
+
+## P21 disposition
+
+Retain [P21 smoothed prime endpoint discrepancies and phase orbits](21-paired-packet-oscillation/paper.tex). [Editorial audit](21-paired-packet-oscillation/AUDIT.md) covers seven principal entries M79.1, M80.1–3, M81.1, M82.1 and M89.1. The active-coordinate orbit criterion repairs the unconstrained-coordinate wording in B1-16. M80.1 and M89.1 overlap P08-B; M90.1 is already reconstructed there. Campaign 78 belongs to P05/P07, not P21. RH conditionality, unproved ordinate independence and absence of full-space coercivity retained. Editorial checkpoint 21/22 clusters dispositioned; P22 remains and P16 is separately gated.
