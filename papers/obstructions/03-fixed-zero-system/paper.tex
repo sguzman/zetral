@@ -10,7 +10,7 @@
 \newcommand{\norm}[1]{\lVert #1\rVert}
 \title{A Fixed Discrete Zero-System Countermodel to Geometric Spectral Growth Bounds}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.1 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.2 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -487,6 +487,128 @@ projection prerequisites in Campaign 34. A limited
 literature search is not a priority determination.
 No RH implication, independent review, formal verification
 or external submission is claimed.
+\section{An earlier abstract regularization obstruction}
+Campaign XXIV gives a separate, simpler obstruction to
+using norm estimates and a vanishing logarithmic metric
+to infer matching ordinary spectral rates. Unlike the
+fixed zero system above, its diagonal example is not
+a paired sampling form. The actual-form conditional
+comparison and joint Gram limit are developed in the
+companion P17 manuscript.
+
+In the actual form setting write $q_a=q_{\rm sel}+q_{\rm rem}$,
+where $q_{\rm sel}$ is the ordinary finite-rank form of
+all selected pairs above deviation $b$, with operator
+$O_a$. Let $L$ be the logarithmic Fourier energy with
+weight $w(t)=1+\log(2+|t|)$. Import the remainder bound
+$|q_{\rm rem}(f,f)|\le K_aL(f)$,
+$K_a=Ca e^{2ba}$ for $a\ge1$, and the ordinary negative
+spectral subspace log-squared estimate from Campaign XV.
+Let $N_j$ be the $j$th ordinary negative depth, padded
+by zero, and $X_j$ the first $j$ ordinary negative
+eigenvectors' span when $N_j>0$.
+For a threshold $H\ge0$, remove the ordinary selected
+operator's negative eigenspace $Y$ of depths strictly
+greater than $H$, with dimension $r_a(H)$.
+The intersection $X_j\cap Y^\perp$ has dimension at least
+$j-r_a(H)$. On it, $q_a\le-N_j\|\cdot\|^2$ and
+$q_{\rm sel}\ge-H\|\cdot\|^2$.
+Consequently every unit vector in that intersection has
+\[
+L(f)\ge (N_j-H)/K_a
+\]
+when $N_j>H$. Choosing $H=n_j(O_a)$, the $j$th
+selected negative depth padded by zero, leaves a
+nonzero intersection. If $M_j$ is the maximum log
+energy on the ordinary unit sphere of $X_j$, then
+\[
+N_j\le n_j(O_a)+K_aM_j.
+\]
+This is also immediate if $N_j\le n_j(O_a)$.
+If the selected model has scale $e^{2da}$, $d>b$,
+a sufficient condition for an ordinary matching upper
+prefactor is $M_j=o(e^{2(d-b)a}/a)$, or the existence
+of a unit vector with that bound in the intersection.
+The regularized lower prefactor from P17 then gives
+matching ordinary prefactors. This is conditional;
+the required log-energy control is not established.
+
+If instead the excess $N_j-n_j(O_a)$ is at least
+$c e^{2da}$ along a sequence, the intersection
+contains unit vectors of log energy at least
+$E_a=c e^{2(d-b)a}/(Ca)$.
+Use the imported bound
+$\int w^2|\F f|^2dt/(2\pi)\le C_1e^{2a}$ on
+ordinary unit negative spectral vectors.
+For large $a$, put $R_a=\exp(E_a/4)$.
+On $|t|\le R_a$ the weight is at most $E_a/2$.
+The log energy outside the cutoff is at least
+$E_a/2$, so Cauchy--Schwarz with the Fourier
+probability measure gives
+\[
+\int_{|t|>R_a}|\F f(t)|^2\frac{dt}{2\pi}
+\ge\frac{E_a^2}{4C_1e^{2a}},\qquad
+\log\log R_a=2(d-b)a-\log a+O(1).
+\]
+This is a necessary escape condition even at
+prefactor precision; it does not exclude such escape.
+It concerns the entire threshold intersection,
+not necessarily an individual eigenvector.
+The argument also applies to either reflection sector.
+
+\paragraph{A diagonal example.}
+On $\ell^2(\mathbb N)$ use the common form domain of
+$L(c)=\sum_{n\ge1}n|c_n|^2$, compactly included in
+$\ell^2$. For $a\ge1$ let $h=\lceil e^a\rceil\ge3$,
+and let $P_n$ denote the projection onto coordinate $n$.
+Define
+\[
+O_a=e^{a/2}(-P_1+P_2),\qquad
+R_a=L-(h+e^{3a/4})P_h,\qquad q_a=O_a+R_a
+\]
+as forms. The selected depths have scale $e^{a/2}$
+on fixed coordinates. The perturbation of $L$ is
+bounded in ordinary norm by $3e^a$.
+The remainder satisfies the stronger bound
+$|R_a(c,c)|\le L(c)$ because its moving coefficient
+is $-e^{3a/4}$ of magnitude at most $h$.
+The second moment of the diagonal weight on the
+ordinary unit negative subspace is at most $h^2$,
+which is $O(e^{2a})$.
+Yet the ordinary bottom depth is $e^{3a/4}$ for large
+$a$, rather than the selected scale $e^{a/2}$.
+
+In the metric $\|\cdot\|_2^2+\epsilon L$, the two
+negative magnitudes are
+\[
+\frac{e^{a/2}-1}{1+\epsilon},\qquad
+\frac{e^{3a/4}}{1+\epsilon h}.
+\]
+Take $\epsilon=e^{-\kappa a}$, $0<\kappa<1/4$,
+corresponding to $d=1/4$ and $b=1/8$ in the
+sufficient remainder condition of P17.
+The second magnitude is bounded above by
+$e^{(\kappa-1/4)a}$, tending to zero.
+Thus the selected leading prefactor survives the
+joint regularized limit, while the ordinary leading
+exponent remains strictly larger. At fixed $a$
+both magnitudes converge to the ordinary ones as
+$\epsilon\downarrow0$.
+This elementary example has the permitted norm and
+second-moment bounds, even stronger remainder control,
+and the expected fixed-window and selected Gram limits.
+It demonstrates insufficiency of those abstract bounds,
+not the existence of an anomalous arithmetic state.
+No Euler product, paired zero measure, or actual
+zeta-zero configuration is claimed for this example.
+
+The threshold argument and diagonal example reconstruct
+M24.3--4 from VMR03--04. The shared M24.1--2 results
+are retained in P17, and the fractional population
+estimates M33.1--3 in P15. This avoids counting
+the same results as independent papers. This draft
+is AI-assisted under human direction.
+
 \begin{thebibliography}{9}
 \bibitem{Suzuki} M. Suzuki, \emph{Weil's quadratic form via the
 screw function}, arXiv:2606.09096 (2026).
