@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Prime-shift boundary cancellation and rigidity at the largest ordinary spectral scale}
 \author{Zetral Research Project}
-\date{Candidate draft 0.1}
+\date{Candidate draft 0.2}
 \begin{document}
 \maketitle
 We use the localized ordinary Weil form of Suzuki
@@ -231,10 +231,249 @@ Deep states are therefore endpoint-tight but weakly
 null in those coordinates. This necessary geometry
 does not exclude frequency escape.
 
+\section{Weighted edge deficit and saturation intensity}
+With $g_L,g_R$ the two endpoint profiles, put
+$v_L=g_L/h$, $v_R=g_R/h$, $h(t)=e^{-t/2}$.
+Define the positive symmetric segment measure by
+\[
+\int F\,d\Gamma_a=\sum_n e^{-2a}\Lambda(n)
+\int_{0<t<a,\ 0<r_n-t<a} F(t,r_n-t)\,dt .
+\]
+The coefficient follows exactly from multiplying the
+normalized prime weight by $h(t)h(r_n-t)$.
+Both marginals are $h(t)^2\ell_a(t)\,dt$, where
+$\ell_a(t)=[\psi(X)-\psi(Xe^{-a})]/X$,
+$X=e^{2a-t}$, almost everywhere. Endpoint ambiguities
+occur only on a null set. PNT and Chebyshev give
+$\|\ell_a-1\|_\infty\le\delta_a+Ce^{-a}$ in essential
+supremum. The nonnegative edge energy
+$\mathcal E_a(f)=\int |v_L(t)-v_R(s)|^2\,d\Gamma_a$
+therefore satisfies exactly
+\[
+\mathcal E_a(f)=\int_0^a\ell_a(t)(|g_L|^2+|g_R|^2)\,dt
+-2\Re\langle K_ag_R,g_L\rangle.
+\]
+For unit vectors, the same-half block estimate gives
+$\mathcal E_a(f)=1-e^{-a}\langle P_af,f\rangle+o(1)$,
+uniformly in the vector.
+
+For a fixed bounded continuous observable $\phi$,
+the transition integral at endpoint $s$ is
+\[
+B_a\phi(s)=X^{-1}\sum_{Xe^{-a}<n<X}
+\Lambda(n)\phi(\log(X/n)),\qquad X=e^{2a-s}.
+\]
+It converges uniformly in essential supremum over
+$0<s<a$ to $\int_0^\infty\phi(t)e^{-t}dt$.
+Indeed the cumulative mass up to fixed $T$ tends
+uniformly to $1-e^{-T}$ by PNT since $Xe^{-T}\to\infty$
+uniformly. Compact step approximation and the uniform
+Chebyshev tail bound $Ce^{-T}$ finish the argument.
+This is not total-variation convergence of the atomic
+transition distributions.
+Writing $m_L=\|g_L\|^2$, $m_R=\|g_R\|^2$,
+weighted Cauchy--Schwarz on the difference of squared
+moduli gives for unit vectors
+\[
+\left|\int\phi|g_L|^2-m_R\int_0^\infty\phi(t)e^{-t}dt\right|
+\le\|\phi\|_\infty\sqrt{2(1+o(1))\mathcal E_a(f)}
++o_\phi(1).
+\]
+The same holds with the endpoints reversed, uniformly
+for each fixed observable.
+
+On the deep spectral subspace at depth $ce^a$,
+the weak-null endpoint estimate and the rank-two
+norm limit of the pole give $e^{-a}\|H_af\|=o(1)$
+uniformly on unit vectors. Since $\alpha-w$ is bounded,
+\[
+\mathcal E_a(f)+e^{-a}L(f)
+=1+e^{-a}q_a(f,f)+o(1)\le1-c+o(1).
+\]
+The cross norm also gives
+$2(1+o(1))\sqrt{m_Lm_R}\ge c-o(1)$, hence
+$|m_L-m_R|\le\sqrt{1-c^2+o(1)}$ for $0<c\le1$.
+
+More generally suppose arbitrary unit form trials
+satisfy $-e^{-a}q_a(f_a,f_a)\to1$ along expanding
+windows. The residual norm limit and lower bound on
+$\alpha$ force $e^{-a}\langle R_af_a,f_a\rangle\to1$
+and $e^{-a}L(f_a)\to0$.
+The bounded self-adjoint norm estimate then implies
+$\|(e^{-a}R_a-I)f_a\|\to0$. The strong-null residual
+limit in boundary coordinates implies weak-null
+profiles, so the compact pole limit is negligible and
+$\mathcal E_a(f_a)\to0$.
+The transfer estimate with $\phi=1$ and then arbitrary
+bounded continuous $\phi$ proves
+\[
+|g_L(t)|^2dt,\ |g_R(t)|^2dt
+\ \rightharpoonup\ \tfrac12 e^{-t}dt .
+\]
+This is a universal conditional intensity profile,
+not strong convergence of wavefunctions. The log
+budget gives vanishing Fourier mass above
+$\exp(\epsilon e^a)$ for each fixed $\epsilon>0$.
+
+\section{Local coherence of prime phases}
+Assume the preceding hypothetical saturation sequence.
+Fix a nonzero smooth real cutoff $\chi$ supported
+in $(2.3,2.7)$ and set $w_a=\chi v_R$, zero extended.
+Then $\|w_a\|^2\to\frac12\int|\chi|^2>0$ by intensity
+convergence. For $0<\ell\le1/10$ let $J=[4,4+\ell]$,
+$M_{a,J}=e^{-2a}\sum_{r_n\in J}\Lambda(n)$ and
+$\pi_{a,J}$ the normalized atomic measure on these
+reflection parameters when the mass is positive.
+For $r,r'\in J$, compare $v_R(s+r'-r)$ with $v_R(s)$
+through the common left coordinate $t=r-s$.
+All relevant points lie in the physical endpoint
+intervals for large $a$, since the cutoff and its
+translate lie in $(2,3)$. Expanding the cutoff
+difference and integrating the two edge errors gives
+\[
+\iint\|w_a(\cdot+r'-r)-w_a\|^2\,d\pi(r)d\pi(r')
+\le C_\chi(\mathcal E_a/M_{a,J}+\ell^2).
+\]
+The first bound follows by averaging the corresponding
+subintegrals of the edge energy; the cutoff error
+uses its Lipschitz constant and the bounded local
+norm of $v_R$. Plancherel gives
+\[
+\int (1-|\Phi_{a,J}(\omega)|^2)|F_{w_a}(\omega)|^2
+\frac{d\omega}{2\pi}
+\le C_\chi(\mathcal E_a/M_{a,J}+\ell^2),
+\quad \Phi_{a,J}(\omega)=\int e^{i\omega r}d\pi(r).
+\]
+Take $\ell_a=\max(\mathcal E_a^{1/3},\eta_a^{1/4},1/a)$.
+It tends to zero, and uniform PNT at the two endpoints
+gives $M_{a,J_a}=e^{-4}(1-e^{-\ell_a})+
+O(\delta_a+ae^{-2a})\asymp\ell_a$.
+Thus the coherence deficit integral tends to zero.
+
+The approximate residual eigenvector identity and
+the band-restricted residual bound extend low-band
+escape to these form trials: for
+$R=\eta_a^{-1/2}$, $\|F_RE_af_a\|\to0$.
+Translation, reflection and multiplication by the
+fixed smooth compact cutoff $\chi(s)e^{s/2}$ transfer
+this to $w_a$ on the band of radius $R/2$ by Young's
+inequality and the vanishing Fourier $L^1$ tail of
+the multiplier. The Lipschitz multiplier bound gives
+$L(w_a)=o(e^a)$. Markov with
+$\xi_a=\sqrt{e^{-a}L(w_a)}+1/a$ shows that Fourier
+mass with $\log(2+|\omega|)>\xi_ae^a$ tends to zero.
+The intervening band therefore contains a fixed
+positive amount of mass. The deficit integral selects
+frequencies $\omega_a$ in this band satisfying
+\[
+|\Phi_{a,J_a}(\omega_a)|\to1,\qquad
+|\omega_a|\ell_a\to\infty,\qquad
+\log(2+|\omega_a|)=o(e^a).
+\]
+In particular the coherence is not the trivial
+small-frequency behavior of a shrinking interval.
+
+Set $X=e^{2a-4}$. The corresponding normalized
+prime polynomial is
+\[
+Q_{X,\ell}(\omega)=
+\frac{\sum_{Xe^{-\ell}\le p\le X}\log p\,(X/p)^{i\omega}}
+{\sum_{Xe^{-\ell}\le p\le X}\log p}.
+\]
+Its magnitude also tends to one at the selected
+frequencies: proper prime powers have total log
+weight $O(\sqrt X)$, negligible against $X\ell_a$
+by the lower bound on $\ell_a$. The mean squared
+distance of the phases from their common mean unit
+phase is $2(1-|Q|)$, so an asymptotically full weighted
+fraction of primes aligns. Their log weights are
+asymptotically equal, giving the fraction statement
+also without weights. This is a necessary condition
+for saturation, with $\log|\omega_a|=o(\sqrt X)$.
+No existence of such frequencies apart from the
+hypothetical trials is proved.
+
+\section{Limit of elementary moment bounds}
+Normalize the prime weights in $Q$ to $w_p$, let
+$V=\sum w_p^2\asymp1/N$, where
+$N\asymp X\ell/\log X$ is the interval's prime count.
+The centered derivative obeys $|Q'|\le\ell$;
+a peak of magnitude $1-\epsilon$ persists above
+$1-2\epsilon$ on a time interval of radius
+$\epsilon/\ell$. By unique factorization the coefficients
+of the $m$th power have squared sum at most $m!V^m$:
+the squared multinomial coefficient is bounded
+by $m!$ times that coefficient.
+Integrating diagonal terms and bounding the off-diagonal
+integrals using $|\log(n/k)|\ge|n-k|/X^m$ and
+the harmonic sum yields on any interval of length $2T$
+\[
+\int |Q(t)|^{2m}dt\le
+[2T+4X^m(1+m\log X)]m!V^m.
+\]
+After Markov at threshold $1-2\epsilon$, the
+off-diagonal term in this upper estimate alone is
+$4(1+m\log X)m!(XV)^m/(1-2\epsilon)^{2m}$.
+Since $XV\gtrsim\log X/\ell$, it exceeds the persistent
+peak width $2\epsilon/\ell$ for large $X$ and every
+integer $m\ge1$, $0<\epsilon<1/4$.
+Thus this particular bound cannot exclude even
+one peak in an interval containing that peak's
+neighborhood. This is not a lower bound on actual
+moments or a general impossibility of large-value methods.
+
+\section{A commensurable quadrature countermodel}
+For comparison replace prime shifts by an explicitly
+synthetic, window-dependent lattice of spacing
+$b_a=e^{-a}$:
+\[
+\widetilde P_a=\sum_{k\ge1,\ kb_a\le2a}
+b_ae^{kb_a/2}(T_{kb_a}+T_{-kb_a}).
+\]
+Its unweighted summatory analogue
+$\widetilde\psi_a(X)=\sum_{kb_a\le\log X,\ k\ge1}
+b_ae^{kb_a}$ obeys
+$|\widetilde\psi_a(X)/X-1|\le C(b_a+1/X)$
+by exponential Riemann sums.
+The cross weighted row ratio is at most
+$b_a/(1-e^{-b_a})=1+O(b_a)$ by the geometric sum.
+The same-half blocks vanish after scaling, and
+Riemann convergence on fixed profiles gives the
+same strong rank-two limit and limiting norm one.
+Keeping the exact pole, the preceding upper
+defect estimate therefore gives
+$\limsup e^{-a}\|\widetilde P_a-H_a\|\le1$.
+
+But modulation at $\omega_a=2\pi/b_a$ commutes
+exactly with every lattice shift.
+For fixed smooth compact half-line unit $g$, place
+$(g,g)/\sqrt2$ at the endpoints and modulate.
+The normalized prime expectation tends to
+$|\langle g,h\rangle|^2$ unchanged by modulation.
+The modulated profiles are weakly null, so the
+normalized pole expectation vanishes.
+The archimedean cost is $O_g(1+\log(2+\omega_a))
+=O_g(a)=o(e^a)$ by the logarithmic Fourier weight
+bound for a modulated fixed envelope.
+The resulting compact-resolvent model has normalized
+negative bottom liminf at least $|\langle g,h\rangle|^2$.
+Approximate $h$ by such unit $g$ after the window limit
+to conclude
+\[
+\lim_{a\to\infty}e^{-a}\widetilde N(a)=1.
+\]
+This countermodel preserves excellent untwisted
+summatory control, strong boundary cancellation and
+cheap logarithmic modulation, but not the actual
+prime locations or a fixed zero system. It demonstrates
+the insufficiency of those untwisted assumptions,
+not saturation of the zeta Weil operator.
+
 \section{Scope}
-Campaign XXV is integrated. Weighted saturation rigidity
-from Campaign XXVI and the zero-side constraints from
-Campaign XXVIII remain to be incorporated here.
+Campaigns XXV--XXVI are integrated. Zero-side constraints
+from Campaign XXVIII remain to be incorporated here.
+The lattice countermodel overlaps P03 and is not an
+independent fixed-zero-system construction.
 The phase variational characterization and spectral
 excision/decoupling will be separate companion drafts
 in cluster P18. No actual deep state, RH proof,
