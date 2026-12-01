@@ -1940,13 +1940,14 @@ convolution nullspace is therefore dense but proper
 compact-open synthesis cannot be applied to it. Full proof:
 `research/operators/HP03-62-compact-open-nullspace-not-closed.md`.
 
-**Next precise question.** Determine whether a complete translation-
-invariant weighted topology can cover faster-than-exponential features,
-make theta convolution continuous, and satisfy a spectral-synthesis theorem.
-Then test whether any surviving feature can satisfy the root-image Hilbert
-norm and pair orthogonality. Keep faithfulness, density, closability and
-exact spectral correspondence as required operator criteria; continue the
-independent Burnol mixed-completeness and Sonine Riesz-basis routes.
+**Next precise question.** Determine whether the complete strong dual of the
+weighted test space admits a spectral-synthesis theorem applicable to its
+theta-convolution kernel, or find a concrete non-synthesizable theta-null
+solution. Keep test-space completeness as a separate open issue. Then test
+surviving features against the root-image Hilbert norm and pair orthogonality.
+Keep faithfulness, density, closability and exact spectral correspondence as
+required operator criteria; continue the independent Burnol
+mixed-completeness and Sonine Riesz-basis routes.
 
 **Framework progress (HP-03.62.34).** The weighted test steps
 `T_a={phi: sup exp(a exp(2|x|))|phi^(k)|<infinity for every k}` contain
@@ -1954,9 +1955,25 @@ independent Burnol mixed-completeness and Sonine Riesz-basis routes.
 `log|Psi|=o(exp(2|x|))` acts continuously on the inductive-limit test space,
 and pairing with translated `w` is analytic in the source strip. This is a
 candidate dual framework where theta convolution is continuous into the
-holomorphic functions and has a closed invariant nullspace. Completeness of
-the dual ambient space and a spectral-synthesis theorem remain unproved. Full estimates:
+holomorphic functions and has a closed invariant nullspace. HP-03.62.36
+proves this strong dual complete by bornological duality; HP-03.62.35 shows
+the test-space limit is non-strict, and does not settle its own completeness.
+Spectral synthesis in the dual remains unproved. Full estimates:
 `research/operators/HP03-62-double-exponential-test-space.md`.
+
+**Topology and literature audits (HP-03.62.35–.37).** The weighted stages
+are not strict: translated bumps converge in the weaker induced topology
+while their stronger-stage seminorms diverge. The strong dual is nevertheless
+complete, since the Hausdorff locally convex inductive limit of Frechet
+spaces is bornological and the strong dual of a bornological space is
+complete. Platonov's free-growth Theorem 4.1 cannot be transferred directly:
+its ambient space must contain all `C^infinity(R)`, while a smooth function
+with positive-tail growth `exp(exp(3x))` has no continuous extension to any
+weighted step. This is only a hypothesis mismatch, not evidence that
+spectral synthesis fails. Notes:
+`research/operators/HP03-62-weighted-limit-strictness-audit.md`,
+`research/operators/HP03-62-strong-dual-completeness.md`, and
+`research/operators/HP03-62-free-growth-synthesis-obstruction.md`.
 
 Also retain the Burnol mixed-completeness
 and Sonine Riesz-basis routes as distinct parallel questions.

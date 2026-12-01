@@ -58,6 +58,12 @@ HP-03.62.35 proves the inductive spectrum is non-strict, so the standard
 strict-LF completeness theorem does not apply. Completeness of the test limit
 itself and spectral synthesis remain open. Full note:
 `research/operators/HP03-62-double-exponential-test-space.md`.
+HP-03.62.37 audits Platonov's free-growth theorem and rules out a direct
+transfer: a smooth function growing as `exp(exp(3x))` on the positive tail
+defines a distribution on compact tests but has no continuous extension to
+any weighted step. This is a theorem-scope obstruction, not a failure of
+synthesis. Full note:
+`research/operators/HP03-62-free-growth-synthesis-obstruction.md`.
 HP-03.62.35 shows the defining Frechet-stage inclusions are not strict: an
 explicit shrinking translated-bump sequence tends to zero in the weaker
 induced topology but not in the stronger stage topology. Thus the standard
@@ -71,12 +77,11 @@ Full notes:
 `research/operators/HP03-62-tempered-flat-moment-classification.md`,
 `research/operators/HP03-62-sub-double-exponential-flat-moment-rigidity.md`,
 and `research/operators/HP03-62-exponential-growth-spectral-synthesis.md`.
-Next resolve completeness of the test-space limit itself using a criterion
-applicable to this non-strict spectrum, or construct a different complete
-translation-invariant weighted space. Then establish or rule out spectral
-synthesis in the complete strong dual, and test surviving features against
-root-image norms and orthogonality. No Lean proof, external review or
-operator construction is claimed.
+Next investigate a synthesis theorem directly applicable to this complete
+strong dual, or find a concrete non-synthesizable theta-null solution; keep
+completeness of the test-space limit as a separate functional-analytic gate.
+Then test surviving features against root-image norms and orthogonality. No
+Lean proof, external review or operator construction is claimed.
 
 HP-03.58 is locally complete at its bounded test scope. In the pinned
 `nix develop .#hp03` shell (GCC 14.3.0, FLINT 3.2.1 / Arb),

@@ -85,6 +85,15 @@ removes strong-dual completeness as a gate. The test-space limit itself and
 spectral synthesis remain unresolved. Full derivation:
 `research/operators/HP03-62-strong-dual-completeness.md`.
 
+## 2026-12-01 — HP-03.62.37 free-growth synthesis theorem scope
+
+Audited Platonov's free-growth theorem against the weighted strong dual. An
+explicit smooth function with `exp(exp(3x))` growth defines a distribution on
+compact tests but cannot extend continuously to any weighted test step, so
+the theorem's `C^infinity` inclusion hypothesis fails. This rules out that
+direct application only; spectral synthesis remains open. Full note:
+`research/operators/HP03-62-free-growth-synthesis-obstruction.md`.
+
 ## 2026-11-30 — HP-03.62.10–12 phase criteria and theorem-transfer audit
 
 Derived the logarithmic growth of Burnol's Sonine de Branges phase from its

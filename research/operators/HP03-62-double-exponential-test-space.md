@@ -85,6 +85,9 @@ theta-convolution nullspace inside this dual framework.
   automatically. His free-growth theorem requires an ambient space
   containing all smooth functions, while `T_theta'` does not: functions with
   growth faster than `exp(a exp(2|x|))` fail to pair with its test functions.
+  HP-03.62.37 makes this obstruction explicit with a smooth function equal to
+  `exp(exp(3x))` on the positive tail and a bounded test sequence in every
+  fixed step.
 - It remains open whether the theta-nullspace in a completed, translation-
   invariant version of this dual is synthesized by the Xi-zero exponential
   monomials, or whether a non-divisor solution survives.
