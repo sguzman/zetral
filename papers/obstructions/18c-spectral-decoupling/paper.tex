@@ -3,7 +3,7 @@
 \usepackage{amsmath,amssymb}
 \title{Parity transfer and finite-mode decoupling of ordinary localized Weil spectra}
 \author{Zetral Research Project}
-\date{Candidate draft 0.2}
+\date{Candidate draft 0.3}
 \begin{document}
 \maketitle
 Use the localized closed Weil form and compact smooth
@@ -513,9 +513,284 @@ the residual rate by the tail threshold, and does
 not add actual same-window eigenvalue magnitudes
 or equal-scale oscillating prefactors.
 
+\section{Near-isometric same-window form splitting}
+Let $O_a=C_a^*D_a C_a$ be the exact finite selected
+ordinary operator, $S_a=\operatorname{ran} C_a^*$,
+$K_a=\ker C_a$, so the ordinary space is their
+orthogonal sum. For an empty selected set the
+comparison is immediate. Write $G_a=C_aC_a^*$.
+The minimum-norm right inverse is
+$W_a^0=C_a^*G_a^{-1}$, with
+$W_a^0 C_a=\Pi_{S_a}$. The positive limiting
+Cauchy Gram gives uniform bounds on these maps.
+For any fixed $0<\epsilon<1/4$, approximate the
+limiting exponential columns by fixed compact
+smooth profiles with arbitrarily small half-line
+$L^2$ error. Their physical synthesis $E_a^s$
+approximates $C_a^*$ in ordinary norm uniformly
+for large $a$, by the finite number of columns
+and exponential tails. Since $C_a E_a^s$ is
+then a small perturbation of $G_a$, the inverse
+identity gives
+\[
+W_a^\epsilon=E_a^s(C_aE_a^s)^{-1},\qquad
+\|(W_a^\epsilon-W_a^0)C_a\|\le\epsilon .
+\]
+Choose the profile accuracy before the window limit.
+Reflection averaging preserves both bounds and
+the right-inverse identity. Constants of the smooth
+mixed estimate may depend on $\epsilon$.
+
+On the ordinary orthogonal sum define
+$J_a(x+k)=W_a^\epsilon C_ax+k$.
+Then $C_aJ_a=C_a$, $\|J_a-I\|\le\epsilon$,
+and $(1-\epsilon)\|v\|\le\|J_av\|\le
+(1+\epsilon)\|v\|$. The map is invertible by
+the Neumann series. It maps the reference domain
+$S_a\oplus(V_a\cap K_a)$ bijectively to $V_a$:
+its finite component is smooth, and every form
+vector decomposes by the smooth right inverse.
+The exact evaluation columns themselves need not
+belong to the compact smooth core.
+
+Define the reference closed form
+$p_a(x+k)=\langle O_ax,x\rangle+q_{\rm rem}(k)$.
+Its operator is $P_a=O_a|_{S_a}\oplus A_{K,a}$,
+where $A_{K,a}$ represents the closed restricted
+remainder form, not an operator-domain restriction.
+Because $C_aJ_a=C_a$, the finite selected form
+is exactly preserved. The only errors are the
+smooth dual remainder block and its mixed terms.
+The earlier mixed estimate gives
+\[
+|q_a(J_av)-p_a(v)|\le D_{a,\epsilon}\|v\|^2,
+\qquad D_{a,\epsilon}=C_{F,\epsilon}L_a.
+\]
+Here $L_a=1+e^{ba}\sqrt{I_a(b)}$, of order at most
+$e^{2ba}$ for $b>0$ and $1+\sqrt a$ at $b=0$.
+No error proportional to the largest selected
+eigenvalue or unknown deep residual depth occurs.
+Polarization gives a bounded Hermitian difference
+operator with norm at most $D_{a,\epsilon}$.
+Adding $t\|J_av\|^2$ and comparing shifted
+negative indices yields
+\[
+n_p(a,(1+\epsilon)^2t+D)\le n_{\rm full}(a,t)
+\le n_p(a,(1-\epsilon)^2t-D)
+\]
+when the latter threshold is nonnegative, with
+$D=D_{a,\epsilon}$. Mapping actual negative
+subspaces in both directions also gives, for
+every zero-padded negative depth,
+\[
+\frac{(N_{p,j}-D)_+}{(1+\epsilon)^2}
+\le N_{{\rm full},j}\le
+\frac{N_{p,j}+D}{(1-\epsilon)^2}.
+\]
+There is no gap requirement at a selected rate.
+
+\section{Uniform ordered-union depth comparison}
+The projection $T_a=I-W_a^\epsilon C_a$ maps
+the original form domain onto its selected
+evaluation kernel without support enlargement,
+with $\|T_a\|\le1+\epsilon$ by comparison to
+the orthogonal projection. Expanding the
+remainder form and using the smooth mixed bound
+gives
+$|q_{\rm rem}(T_af)-q_{\rm rem}(f)|\le D\|f\|^2$,
+enlarging $D$ by a fixed constant if needed.
+If a negative residual spectral subspace has
+depth greater than $D$, its image is strictly
+negative, hence the projection is injective on
+that subspace. Consequently
+\[
+\frac{(N_{{\rm rem},j}-D)_+}{(1+\epsilon)^2}
+\le N_{{\rm ker},j}\le N_{{\rm rem},j}.
+\]
+This imposes all evaluations at the same window
+without sacrificing deep negative dimension.
+
+Let $U_j$ be the ordered union of the positive
+negative magnitudes of $O_a$ and the unrestricted
+remainder, counting multiplicity and padding
+with zeros. Let $V_j$ be the analogous union
+with the kernel remainder. The latter is exactly
+the negative spectrum of $P_a$ in depth notation.
+Applying the monotone scalar lower bound to each
+entry before ordering yields
+$(U_j-D)_+/(1+\epsilon)^2\le V_j\le U_j$.
+Combining with the preceding full comparison,
+\[
+\frac{[(U_j-D)_+/(1+\epsilon)^2-D]_+}
+{(1+\epsilon)^2}
+\le N_{{\rm full},j}\le
+\frac{U_j+D}{(1-\epsilon)^2}.
+\]
+In particular $|N_{{\rm full},j}-U_j|
+\le C\epsilon U_j+CD$ with absolute $C$.
+For any positive tested scale $t_a$ with
+$t_a/L_a\to\infty$, divide by $t_a+U_j$
+and take the window limit at fixed $\epsilon$,
+then decrease $\epsilon$:
+\[
+\sup_{j\ge1}\frac{|N_{{\rm full},j}(a)-U_j(a)|}
+{t_a+U_j(a)}\longrightarrow0 .
+\]
+No uniform control of smooth-profile constants
+as $\epsilon\downarrow0$ is needed.
+This holds even for varying indices. For
+$U_j\ge c t_a$ with fixed $c>0$ it gives relative
+equality, while $U_j=o(t_a)$ is equivalent to
+$N_{{\rm full},j}=o(t_a)$.
+At a selected scale $e^{2da}$ with $d>b$, the
+actual finite-group depths and unrestricted
+residual depths are retained in the union,
+including equal-scale anomalies. If the residual
+top depth is $o(e^{2da})$, the selected Cauchy
+prefactors transfer without the auxiliary
+uniform weighted-density assumption.
+No such residual bound is proved here.
+All comparisons restrict to either parity.
+
+\section{Scaled resolvents and spectral observables}
+On the same ordinary Hilbert space put
+$P_{{\rm rem},a}=0|_{S_a}\oplus A_{K,a}$.
+Let $A_a$ and $A_{{\rm rem},a}$ represent the
+full and unrestricted residual forms.
+For the fixed near-identity coordinate map $J=J_a$,
+the full transformed form differs from $p_a$
+by the bounded Hermitian operator $E_a$ with
+$\|E_a\|\le D_{a,\epsilon}$.
+The identical difference holds between the
+transformed remainder and the reference
+remainder form because the selected term is
+preserved exactly.
+For any fixed nonreal $z$, form representation
+and bijectivity of the coordinate map give
+\[
+(A_a/t_a-z)^{-1}
+=J[P_a/t_a+E_a/t_a-zJ^*J]^{-1}J^* .
+\]
+Indeed the bracket operator represents the
+transformed form, and its domain consists of
+vectors whose images under $J$ belong to
+$\operatorname{Dom} A_a$. Its inverse is
+$J^{-1}(A_a/t_a-z)^{-1}(J^*)^{-1}$, with norm
+bounded by $(1-\epsilon)^{-2}/|\Im z|$.
+The bracket is a bounded perturbation of
+$P_a/t_a-z$ on its operator domain.
+The resolvent identity and
+$\|J^*J-I\|\le3\epsilon$ therefore give
+\[
+\|(A_a/t_a-z)^{-1}-(P_a/t_a-z)^{-1}\|
+\le C_z(\epsilon+D_{a,\epsilon}/t_a).
+\]
+The same proof compares $A_{{\rm rem},a}$ with
+$P_{{\rm rem},a}$. For $t_a/L_a\to\infty$ both
+differences tend to zero by taking limits in
+the same order as above. The comparisons are
+on the same physical Hilbert space for each
+window, not convergence to a single fixed
+operator on a common space.
+
+Uniform approximation by polynomials in
+$(x-i)^{-1}$ and $(x+i)^{-1}$ extends the
+resolvent comparison to every $f\in C_0(\mathbb R)$:
+these functions generate a dense subalgebra by
+Stone--Weierstrass on the one-point
+compactification, subtracting the value at infinity.
+For fixed polynomials telescope the bounded
+operator products and use the resolvent norm
+bounds; then approximate uniformly.
+If also $f(0)=0$, the reference direct sums
+give exact additivity. Thus
+\[
+\|f(A_a/t_a)-f(O_a/t_a)-f(A_{{\rm rem},a}/t_a)\|
+\longrightarrow0.
+\]
+This does not extend automatically to unbounded
+half-line projection indicators.
+
+\section{Gapped band projections and deep residual separation}
+Fix a compact negative band $I=[-M,-c]$,
+$0<c<M$, and a sequence of windows on which
+both endpoints have uniform positive spectral
+distance from $O_a/t_a$ and $A_{{\rm rem},a}/t_a$.
+Continuous bump functions supported within the
+gaps, equal to one on smaller neighborhoods,
+transfer these gaps to $P_{{\rm rem},a}/t_a$
+by the functional-calculus comparison, and
+then to $P_a/t_a$ and the full operator.
+Indeed a spectral point in the smaller
+neighborhood would force the bump norm to
+be one, contradicting its vanishing limit.
+Choose a fixed compact continuous function
+equal to the band indicator off these common
+gaps, transitioning inside them and vanishing
+at zero. Its calculus is exactly the band
+projection on the relevant spectra for large
+windows. Writing $Q_{\rm full},Q_F,Q_{\rm rem}$
+for the three ordinary band projections, we get
+\[
+\|Q_{\rm full}-Q_F-Q_{\rm rem}\|\to0,\qquad
+\|Q_FQ_{\rm rem}\|\to0.
+\]
+The latter follows because the remainder
+projection is norm-close to the kernel
+projection, orthogonal to $S_a$.
+The full projection is norm-close to the exact
+orthogonal sum of the selected and kernel
+projections. Projections at norm distance
+less than one have equal ranks, by injectivity
+of each restriction to the other's range.
+These bands have finite ranks by compact
+resolvent or finite rank of the selected term.
+Consequently for sufficiently large windows
+of this sequence,
+\[
+\operatorname{rank}Q_{\rm full}
+=\operatorname{rank}Q_F+\operatorname{rank}Q_{\rm rem}.
+\]
+If the residual band is empty, the full
+projection approaches the selected projection
+even with deeper residual modes elsewhere.
+Overlapping selected and residual bands give
+only a combined-band assertion, not a canonical
+assignment of individual eigenvectors.
+Without endpoint gaps sharp projections are
+not controlled by the continuous calculus.
+
+There is a distinct gap-free result for the
+entire deep residual subspace. Let $Q_{\rm deep}$
+project onto remainder depths at least $ct_a$,
+$c>0$. The smooth dual range lies in the
+remainder operator domain by the ordinary
+mixed-form bound against all form vectors, with
+$\|A_{{\rm rem},a}W_a^\epsilon\|\le C_{F,\epsilon}L_a$.
+The inverse on the deep negative spectral
+subspace bounds
+$\|Q_{\rm deep}W_a^\epsilon\|\le
+C_{F,\epsilon}L_a/(ct_a)$.
+Approximate $\Pi_{S_a}=W_a^0C_a$ by
+$W_a^\epsilon C_a$ to obtain
+\[
+\|Q_{\rm deep}\Pi_{S_a}\|
+\le\epsilon+C_{F,\epsilon}L_a/(ct_a)\to0
+\]
+in the successive window and accuracy limits.
+This separates the entire deep residual
+subspace from the finite evaluation space,
+uniformly in its dimension, with no band
+gap. It is not a gap-free projection
+decomposition of the full unbounded band.
+The equivariant construction gives the same
+statements in either parity.
+
 \section{Scope}
-Campaigns XXX--XXXI are integrated. Same-window
-decoupling (Campaign XXXII) remains to be incorporated. The interpolated filter depends
+Campaigns XXX--XXXII are integrated. Same-window
+ordered-union comparison applies above the mixed scale;
+sharp compact-band projections require endpoint gaps.
+The residual rate bound remains unresolved. The interpolated filter depends
 on hypothetical exact fast-node locations; it is
 not an arithmetic-only procedure for unknown zeros.
 No same-window relative pairing at smaller scales,
