@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-02 — HP-95.30 source normal equation and split core
+
+Expressed the co-Poisson projection through a weighted Fourier-source normal
+equation and translated the quotient symmetry defect into source variables.
+Proved the defect vanishes on the algebraic sum of the generator domains in
+the co-Poisson space and its orthogonal complement; graph density of that
+sum would suffice for symmetry and is weaker than projection-domain
+invariance. The graph-density question and actual defect remain unresolved.
+No numerical work, Lean proof, independent human review, novelty or RH
+claim. Full note:
+`research/operators/HP95-30-source-normal-equation-and-split-core.md`.
+
 ## 2026-12-02 — HP-95.29 explicit scale-density bound
 
 Bounded the positive lower logarithmic density of scales failing essential

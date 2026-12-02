@@ -13,14 +13,20 @@ HP-95.20 reduces symmetry to
 a relatively dense set of small logarithmic scales, with a symbolic lower
 density bound; the remaining question is whether the defect itself can be
 shown nonzero for each fixed `a`, or whether symmetry can hold at exceptional
-scales. Develop an explicit projection or dual normal-equation formula on a
-dense core and test it against domain vectors. Expected information gain is
-high: a nonzero pair refutes this quotient route at that scale before any
-deficiency analysis. Prerequisites: HP-95.12, .14, .18, .20, and Burnol's
-co-Poisson source theorem. Acceptance: a rigorous nonzero defect for a
-specified scale and domain pair, or a proof it vanishes on a graph core with
-all projection/domain assumptions justified. Numerical experiments may
-identify candidates but do not establish the defect.
+scales. HP-95.30 gives the exact weighted source normal equation for the
+projection and proves the defect vanishes on the split domain
+`(Dom A_0 intersect P_a)+(Dom A_0 intersect Y_a)`. The new question is
+whether this split domain is graph-dense in `Dom A_0 intersect L_a`; if so,
+continuity of the defect proves symmetry. This is weaker than projection
+domain invariance and does not assume `Y_a` invariant. Otherwise use the
+normal equation to identify a nonzero defect. Expected information gain is
+high: a nonzero pair refutes the quotient route at that scale before
+deficiency analysis; a graph-core proof establishes symmetry and unlocks
+deficiency tests. Prerequisites: HP-95.12, .14, .18, .20, .30 and Burnol's
+co-Poisson source theorem. Acceptance: rigorous graph-density proof with
+full domains, a graph-continuous annihilator separating the split core, or a
+rigorous nonzero defect for a specified scale and domain pair. Numerical
+experiments may identify candidates but do not establish the defect.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series

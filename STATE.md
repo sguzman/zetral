@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.30 (2026-12-02)
+
+Rewrote the projection onto Burnol's co-Poisson space as a weighted
+Fourier-source normal equation and expressed the HP-95.20 symmetry defect
+using its unique source solution. This is exact but does not evaluate the
+defect. Also proved a weaker sufficient symmetry criterion: the algebraic
+sum `(Dom(A_0) intersect P_a)+(Dom(A_0) intersect Y_a)` need only be
+graph-dense in `Dom(A_0) intersect L_a`; no domain invariance of `Y_a` is
+assumed, since cross terms vanish by symmetry and `A_0`-invariance of `P_a`.
+Full derivation:
+`research/operators/HP95-30-source-normal-equation-and-split-core.md`. Manual
+Hilbert-space/source-space calculation; no numeric work, Lean or independent
+human review. No symmetry or RH conclusion. Next prove/disprove the graph
+density, or use the normal equation to produce a nonzero defect.
+
 ## Latest research checkpoint — HP-95.29 (2026-12-02)
 
 Sharpened HP-95.28's positive lower logarithmic density to the explicit

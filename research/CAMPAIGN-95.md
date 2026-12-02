@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.30 — Source normal equation and split graph core (2026-12-02)
+
+Represented the projection of `f in L_a` onto `P_a` by the unique weighted
+source solution `q_a(h_F,k)=<F_f,U_a k>`, with
+`U_a h=zeta(1/2+i tau) Fh`. This yields a weak distributional normal equation
+on the log-support interval and an exact source formula for the symmetry
+defect. It does not yet compute the defect. The defect vanishes on the split
+domain `(Dom A_0 intersect P_a)+(Dom A_0 intersect Y_a)` without assuming
+that `Y_a` is invariant: cross terms transfer by symmetry to the invariant
+co-Poisson component. Graph-density of this split domain in the full
+generator domain would imply symmetry, and is weaker than projection-domain
+invariance. Full derivation:
+`research/operators/HP95-30-source-normal-equation-and-split-core.md`.
+
+Manual normal-equation and graph-continuity calculation; no Lean, numeric
+computation, independent human review or novelty claim. Next prove or refute
+the graph-density criterion, or calculate a nonzero source-equation defect.
+
 ## HP-95.29 — Explicit density bound (2026-12-02)
 
 Expanded the leading `3x3` determinant into at most 48 exponential terms.
