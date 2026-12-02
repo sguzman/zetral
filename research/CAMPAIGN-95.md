@@ -3434,3 +3434,15 @@ this parameter geometry. This does not derive the summability or analytic
 continuation hypotheses from strong-dual convergence and does not cover the
 negative-ordinate family or higher jets. Full proof and exact gap:
 `research/operators/HP03-62-infinite-point-mass-monodromy.md`.
+
+## HP-03.62.145 — Damped average family is unbounded in `T_theta`
+
+The completed inductive limit is regular, so every bounded subset must lie
+in a single weighted step. For a positive compact seed, the tail of the
+damped average has decay coefficient at most `epsilon exp(-2R)`; as epsilon
+tends to zero, the family leaves every fixed step and is unbounded. Although
+strong convergence of partial functionals implies equicontinuity by
+Banach–Steinhaus on this barrelled inductive limit, that does not give
+uniform convergence over the unbounded family. Thus the direct interchange
+remains unjustified, while separate coefficient estimates are still open.
+Full audit: `research/operators/HP03-62-damped-family-unboundedness.md`.

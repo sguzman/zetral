@@ -32,7 +32,7 @@ then every \(c_{jk}=0\).
 ## Proof
 
 The incomplete-gamma expansion (DLMF 8.7.3) writes, locally uniformly for
-\(q\notin2\mathbb Z_{>0}\),
+\(q\notin2\mathbb Z_{\ge0}\),
 
 \[
  F_\epsilon(q)=P_\epsilon(q)+B_\epsilon(q),\quad

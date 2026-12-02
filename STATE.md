@@ -25,7 +25,7 @@ on (M), parameter existence and the PNT inputs; no uniformity in the varying
 prime is shown, and Theorems A–C remain unaudited. Full note:
 `research/discovery/2026-11-30-ext-lrh-parameter-interpolation-audit.md`.
 
-## Current execution checkpoint — XCV / HP-03.62 (updated 2026-12-01)
+## Current execution checkpoint — XCV / HP-03.62 (updated 2026-12-02)
 
 HP-03.62.29 closes the finite-order moment-cancellation route for regular
 Hilbert-valued features. Iterating the root ODE shows that if the first
@@ -662,6 +662,18 @@ Full note: `research/operators/HP03-62-closable-form-blowup.md`.
 Records: `research/operators/HP03-60-moment-asymptotic-insufficiency.md`,
 `research/operators/HP03-61-zero-sequence-boundary-decay.md`,
 `research/CAMPAIGN-95.md`, and `research/BACKLOG.md`.
+
+The current variable-order branch adds a damped Laplace average and its exact
+incomplete-Gamma transform (.141), identifies the unproved normal-convergence
+gate for infinite monodromy (.142), and proves finite-support jet uniqueness
+away from even-integer parameters (.143). Under RH-side positive-ordinate
+geometry, the point-evaluation case extends to an infinite family when the
+branch weights satisfy an explicit `exp(-5 pi t/4)`-scale summability
+condition (.144). The damping path itself is unbounded in `T_theta`; strong
+convergence gives equicontinuity but not uniform passage on that family
+(.145). None of these results derives the infinite-series bound from strong
+convergence, handles both ordinate signs together, or constructs an operator.
+Latest notes are appended below and detailed in `research/CAMPAIGN-95.md`.
 
 ## Current investigation checkpoint — XCV / HP-03 (updated 2026-11-30)
 
@@ -2446,3 +2458,16 @@ continuation remain additional assumptions, not consequences yet derived
 from strong convergence in `T_theta'`. The negative-ordinate family and
 higher jets are not covered. Full criterion:
 `research/operators/HP03-62-infinite-point-mass-monodromy.md`.
+
+## HP-03.62.145 — Damped test-vector family is unbounded (2026-12-02)
+
+HP-03.62.38's completeness plus the standard sequentially-complete
+inductive-limit regularity theorem imply bounded subsets of `T_theta` lie
+in one `T_a` stage. For a nonnegative compact seed positive near its right
+support edge, `Psi_(s,epsilon)` fails to lie in any fixed `T_a` once
+`epsilon` is small enough; hence the damping path is unbounded. Strong
+convergence gives equicontinuity by Banach–Steinhaus because the inductive
+limit is barrelled, but this supplies no uniform convergence on that
+unbounded path. This blocks the automatic zero-damping interchange only;
+independent weighted estimates remain possible. Full proof and citations:
+`research/operators/HP03-62-damped-family-unboundedness.md`.

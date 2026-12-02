@@ -11,7 +11,7 @@ HP-03.62.141 isolate the Laplace poles without assuming (LS)?
 
 ## Exact expansion
 
-For `q` away from `2,4,6,...` and `epsilon>0`, the lower-incomplete-gamma
+For `q` outside `{0,2,4,...}` and `epsilon>0`, the lower-incomplete-gamma
 series gives
 
     F_epsilon(q)
@@ -20,11 +20,14 @@ series gives
             (-1)^(m+1) epsilon^m/[m! (m-q/2)]
         + (1/2) epsilon^(q/2) Gamma(-q/2).
 
-The integer-power series is entire in `epsilon`; at `q=2m` its apparent
-pole cancels the corresponding Gamma singularity, and the combined formula
-extends by continuity. For each fixed finite jet, differentiating in `q`
-preserves the decomposition into a single-valued integer-power part and a
-branch part involving `epsilon^(q/2)` and powers of `log(epsilon)`.
+The integer-power series is entire in `epsilon`. At `q=2m` for `m>=1`, the
+term with series index `m` cancels the Gamma singularity; at `q=0`, the
+`1/q` term cancels it. The combined formula extends by continuity at these
+nonnegative even integers, although its two parts do not. Away from these
+exceptional parameters, each finite q-jet differentiates into a single-valued
+integer-power part and a branch part involving `epsilon^(q/2)` and powers of
+`log(epsilon)`. At an exceptional parameter, differentiate the combined
+holomorphic extension; the separated pieces are not individually finite.
 
 Under one counterclockwise circuit around `epsilon=0`, the undifferentiated
 branch factor is multiplied by `exp(pi*i*q)`. Differentiated jets transform

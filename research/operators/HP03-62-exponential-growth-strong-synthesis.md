@@ -117,3 +117,9 @@ includes it among the function spaces covered by the theorem. The theta
 kernel and transform normalization are as in Hedenmalm, *Spectral
 interpretation of Riemann zeta zeros*, arXiv:2606.17494v1, Eqs.
 (1.2.2)–(1.2.3).
+
+The regularity implication used above is the standard theorem that a
+sequentially complete inductive limit of Fréchet spaces is regular; see
+Kučera, “Regularity of Conservative Inductive Limits,” *International
+Journal of Mathematics and Mathematical Sciences* 22 (1999), 705–707,
+[doi:10.1155/S0161171299227056](https://doi.org/10.1155/S0161171299227056).

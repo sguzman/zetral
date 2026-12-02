@@ -27,6 +27,13 @@ positive ordinates fit this geometry; strong-dual convergence has not been
 shown to imply the conditions. Full proof:
 `research/operators/HP03-62-infinite-point-mass-monodromy.md`.
 
+## 2026-12-02 — HP-03.62.145 damping path is unbounded
+
+Regularity of the completed test-space limit shows the damped averages are
+not bounded as damping tends to zero. Strong-convergence equicontinuity
+therefore cannot justify uniform passage along this family. Full proof:
+`research/operators/HP03-62-damped-family-unboundedness.md`.
+
 ## 2026-12-02 — HP-03.62.141 theta-compatible Laplace regularization
 
 Added a double-exponentially damped translate average that lies in `T_theta`

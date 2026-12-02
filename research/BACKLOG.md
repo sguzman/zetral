@@ -75,12 +75,57 @@ finite result to an infinite strong-dual series is justified. Details:
 
 **Infinite point-mass monodromy criterion (2026-12-02):** On one vertical
 half-line `q_j=a+i t_j`, `t_j>0`, summability of branch weights after
-multiplication by `exp(-pi t_j)` plus termwise continuation gives an infinite uniqueness theorem by moments
-of a finite measure on `[0,1]`. Next quantify whether the actual weighted
-test-space strong topology gives these bounds; otherwise seek a strong-dual
-counterexample. Under RH, positive ordinates fit this geometry, but the
-negative side, higher jets, and the full dual remain open. Details:
+multiplication by `exp(-pi t_j)` plus termwise continuation gives an infinite
+uniqueness theorem by moments of a finite measure on `[0,1]`. Next quantify
+whether the actual weighted test-space strong topology gives these bounds;
+otherwise seek a strong-dual counterexample. Under RH, positive ordinates fit
+this geometry, but the negative side, higher jets, and the full dual remain
+open. Details:
 `research/operators/HP03-62-infinite-point-mass-monodromy.md`.
+
+**Strong-topology bridge audit (2026-12-02):** The damped test-vector path is
+unbounded in the regular inductive limit, so Banach–Steinhaus equicontinuity
+cannot make strong convergence uniform as damping tends to zero. Next
+investigate a different analytic route: differentiate the incomplete-Gamma
+identity to obtain a Laplace transform of the one-sided Fourier distribution
+`sum_j alpha_j exp(-i t_j x/2)`, then seek a one-sided spectral uniqueness
+theorem under distributional growth assumptions. Prerequisites: justify
+termwise Laplace transformation from the strong-dual expansion and specify
+the exact boundary-value class. Acceptance: either prove zero coefficients
+under explicit assumptions implied by a stated topology bound, or construct
+a counterexample satisfying the candidate assumptions. Details:
+`research/operators/HP03-62-damped-family-unboundedness.md` and the next
+campaign note when opened.
+
+**Damped-family topology audit (2026-12-02):** Strong convergence implies
+equicontinuity on `T_theta`, but the damped Laplace averages form an
+unbounded family because their double-exponential tail parameter tends to
+zero and the completed inductive limit is regular. Do not use
+Banach–Steinhaus to exchange the zero-damping limit. Next seek a quantitative
+coefficient estimate on this path or pursue another analytic route; the
+topological obstruction does not rule out such estimates. Details:
+`research/operators/HP03-62-damped-family-unboundedness.md`.
+
+**HP-03.62.146 candidate — one-sided Laplace/Fourier uniqueness:** Since
+\(F_\epsilon(q)=\tfrac12\int_1^\infty u^{-q/2-1}e^{-\epsilon u}\,du\),
+\(\partial_\epsilon F_\epsilon(q)=-\tfrac12\int_1^\infty
+u^{-q/2}e^{-\epsilon u}\,du\). For `q=a+i t_j`, the differentiated
+identity is a Laplace transform in `epsilon` of a one-sided Fourier
+distribution in `log u`. Hypothesis: uniqueness may extend from finite
+measures to a distribution with polynomial or explicitly weighted growth,
+then one-sided Fourier support plus vanishing on a half-line may force it to
+vanish. Prerequisites: justify termwise differentiation/transform from a
+stated strong-topology bound; establish Laplace injectivity for the exact
+distribution class; prove the boundary uniqueness theorem and recover atom
+coefficients. Design: derive the transform identity, audit the endpoint at
+`u=1`, search for nonzero one-sided-spectrum distributions vanishing on
+`x>0`, and attempt a counterexample under the weakest plausible growth
+condition. Expected information gain: either a route beyond absolute branch
+summability or a precise barrier showing the strong-dual assumptions are
+insufficient. Acceptance: a theorem with assumptions traced to `T_theta'`
+strong convergence, or a counterexample meeting those assumptions; verify
+the transform constants and boundary hypotheses independently. This is
+exploratory, not an accepted theorem.
 
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
