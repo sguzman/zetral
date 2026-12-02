@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-95.45 (2026-12-02)
+
+Used the classical bound `|zeta(1/2+it)|<<epsilon |t|^(1/6+epsilon)` to
+show the weighted source norm is continuous on `H^s(R)` for every `s>1/6`.
+Compression and mollification in `H^s` then show every such source supported
+in the interval closure is q-approximable by `C_c^infinity(I)`, including
+some rough non-BV sources. This is a regularity subclass result only; it
+does not show that the full weighted domain has a q-dense intersection with
+these Sobolev spaces. No computation or RH conclusion. Next test whether
+the full domain admits such a dense subspace or contains non-Sobolev
+obstructions. Full proof:
+`research/operators/HP95-45-subcritical-sobolev-source-core.md`.
+
 ## Latest research checkpoint — HP-95.44 (2026-12-02)
 
 Proved canonical boundary truncations converge for every compactly supported

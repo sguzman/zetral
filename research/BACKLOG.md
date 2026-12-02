@@ -64,6 +64,13 @@ to the weighted source core:**
   the q-closure of smooth interior sources. The unresolved step is q-density
   of BV in all admissible sources (or a non-BV counterexample). Full proof:
   `research/operators/HP95-44-BV-boundary-layer-density.md`.
+- **Sobolev regularity core (HP-95.45):** For any `s>1/6`, the classical
+  critical-line growth bound gives `q_a(h)<=C||h||_(H^s)^2`; compression
+  and mollification make `C_c^infinity(I)` dense among `H^s` sources
+  supported in the closed interval. This covers rougher examples than BV
+  but may still be a q-nondense subspace of `D_a`. Next test that inclusion
+  or construct admissible sources outside all `H^s`, `s>1/6`. Full proof:
+  `research/operators/HP95-45-subcritical-sobolev-source-core.md`.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's

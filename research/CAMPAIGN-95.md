@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.45 — Subcritical Sobolev source core (2026-12-02)
+
+The classical critical-line estimate `|zeta|<<epsilon |t|^(1/6+epsilon)`
+implies `q(h)<=C||h||_(H^s)^2` for every `s>1/6`. Inward compression and
+mollification in `H^s` show that every `H^s` source supported in the closed
+interval is q-approximable by smooth sources supported strictly inside.
+This includes a class beyond BV but does not establish that the class is
+q-dense in the full admissible domain. Full proof:
+`research/operators/HP95-45-subcritical-sobolev-source-core.md`.
+
+Classical growth bound plus Sobolev approximation; source cited in note.
+No Lean/numeric verification, independent human review, novelty claim or RH
+result. Next test q-density of this Sobolev class in all of `D_a`.
+
 ## HP-95.44 — BV boundary-layer decay (2026-12-02)
 
 For every compactly supported bounded-variation source, the canonical
