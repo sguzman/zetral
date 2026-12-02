@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.24 (2026-12-02)
+
+Combined Burnol's orthogonal evaluator projection `Y^a_rho=Z^a_rho+U^a_rho`
+with `dim(L_a/K_a)=2`. The zero-evaluator Gram kernel in `L_a` therefore
+equals the de Branges Sonine evaluator kernel in `K_a` plus an explicit
+rank-at-most-two correction. This gives a concrete route to test the
+orthogonality required by HP-95.23. The argument-order/normalization bridge
+from Burnol's bilinear kernel remains to be written out; no off-diagonal
+entry has been proved nonzero. Full note:
+`research/operators/HP95-24-rank_two_gram_decomposition.md`.
+Direct deduction from Burnol 2002/2004; no Lean/numerics, independent human
+review, novelty claim or RH result. Next fix the kernel normalization and
+compute the two-dimensional correction.
+
 ## Latest research checkpoint — HP-95.23 (2026-12-02)
 
 Derived a necessary falsification test for the essential-self-adjointness

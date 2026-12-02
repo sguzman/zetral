@@ -3173,3 +3173,14 @@ Gram calculation but no entries. The test remains open. No Gram entry or RH
 result obtained. Manual deduction/source audit; no Lean, numerics or
 independent review. Full note:
 `research/operators/HP95-23-evaluator-orthogonality-test.md`.
+## 2026-12-02 — HP-95.24 Rank-two evaluator Gram decomposition
+
+Used Burnol's projection of the `L_a` zero evaluators onto the codimension-two
+Sonine space `K_a` to express their Gram matrix as the de Branges Sonine
+kernel plus a rank-at-most-two correction. This gives a concrete analytic
+falsification route for the essential-self-adjointness orthogonality
+condition. The Hermitian normalization and finite-dimensional correction
+remain uncomputed; no RH or nonorthogonality result. Direct deduction from
+Burnol's 2002/2004 results, without Lean/numerical or independent human
+verification. Full note:
+`research/operators/HP95-24-rank_two_gram_decomposition.md`.

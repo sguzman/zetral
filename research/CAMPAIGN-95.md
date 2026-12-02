@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.24 — Rank-two correction to the Sonine evaluator Gram kernel (2026-12-02)
+
+Burnol's `Z^a_rho` evaluator in `K_a` is the orthogonal projection of the
+`Y^a_rho` evaluator in `L_a`, and `dim(L_a/K_a)=2`. Thus the Gram kernel
+for the quotient's zero-evaluator vectors equals the explicit de Branges
+Sonine kernel plus a rank-at-most-two correction from `L_a orthogonal-complement
+K_a`. Burnol 2002 supplies the Sonine structure function and evaluator
+kernel. Exact formula, source mapping and caveats:
+`research/operators/HP95-24-rank_two_gram_decomposition.md`.
+
+The rank-two identity is a direct orthogonal-projection deduction. Kernel
+normalization/conjugation and the two-dimensional correction remain to be
+computed; no nonorthogonality result or RH claim. Next do those calculations,
+then test the rank-two cancellation condition from HP-95.23.
+
 ## HP-95.23 — Evaluator Gram orthogonality test (2026-12-02)
 
 If the quotient operator is essentially self-adjoint, HP-95.22 forces RH

@@ -7,6 +7,12 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.24 reduces the evaluator Gram matrix to the de Branges Sonine kernel
+plus rank at most two, using Burnol's projection relation and
+`dim(L_a/K_a)=2`. Fix the kernel normalization/conjugation, compute the
+rank-two correction, and test whether it can cancel all off-diagonal
+Sonine-kernel entries. See
+`research/operators/HP95-24-rank_two_gram_decomposition.md`.
 HP-95.23 supplies an independent falsification test for essential
 self-adjointness: distinct evaluator Riesz vectors would have to be
 orthogonal in the quotient. Burnol proves minimality/completeness, not this
