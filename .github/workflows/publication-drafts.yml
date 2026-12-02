@@ -37,6 +37,40 @@ jobs:
           if (BigInt(result.trace[1]) >= 0n) throw new Error('P06 benchmark no longer certifies a strict negative trace');
           console.log(JSON.stringify({ denominator: result.denominator, trace: result.trace, status: 'verified' }));
           NODE
+      - name: Replay five pinned P20 arithmetic moment benchmarks
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/p20-replay"
+          export REPLAY_DIR="$RUNNER_TEMP/p20-replay"
+          export PIN=c304f72329654027a41faa273eb9b8fa0474941d
+          python3 - <<'PY'
+          import os, pathlib, subprocess, json, re
+          directory = pathlib.Path(os.environ["REPLAY_DIR"])
+          pin = os.environ["PIN"]
+          cases = [
+              ("cme03-pole-free-moments.js", "CME03-executed-arithmetic-moment-benchmark.md", 0),
+              ("cme03-periodic-moments.js", "CME03-executed-arithmetic-moment-benchmark.md", 1),
+              ("bfa02-accelerated-first-moment.js", "BFA02-explicit-accelerated-first-moment.md", 0),
+              ("bfa03-lifted-second-moments.js", "BFA03-singularity-lift-second-moment.md", 0),
+              ("bsl03-two-cell-parity-moments.js", "BSL03-executed-two-parity-residual-benchmark.md", 0),
+          ]
+          for program, note, index in cases:
+              src = subprocess.check_output(["git", "show", f"{pin}:experiments/{program}"])
+              target = directory / program
+              target.write_bytes(src)
+              expected_note = subprocess.check_output(["git", "show", f"{pin}:research/positivity/{note}"], text=True)
+              expected = json.loads(re.findall(r"```json\s*([\s\S]*?)```", expected_note)[index])
+              actual = json.loads(subprocess.check_output(["node", str(target)], text=True))
+              (directory / (program + ".json")).write_text(json.dumps(actual, indent=2) + "\n")
+              assert actual == expected, f"{program}: exact historical output mismatch"
+              print(f"{program}: exact historical JSON reproduced", flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: publication-p20-replay
+          path: ${{ runner.temp }}/p20-replay/*.json
       - name: Build manuscript PDFs
         shell: bash
         run: |
