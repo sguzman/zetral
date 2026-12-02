@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.41 — Uniform modulation-band lower bound (2026-12-02)
+
+Extended HP-95.40 from each fixed source profile to families with explicit
+Sobolev control at modulation scale `X`. The mean-square formula gives a
+uniform lower bound on `|u|<=X/2`; Plancherel bounds the omitted transform
+mass by `(2/X)^(2m)||phi^(m)||^2`. This gives average `Q_0` lower bound
+`(log X-C)(||phi||^2-(2/X)^(2m)||phi^(m)||^2)` and the corresponding
+`Q_1` bound with factor `X^2/4`. It does not establish arbitrary-source
+density or boundary coupling. Full derivation:
+`research/operators/HP95-41-uniform-modulation-band-bound.md`.
+
+Manual analytic derivation; no finite verification, Lean proof, independent
+human review, novelty claim, or RH conclusion. Next test whether the actual
+zeta-weighted source norm controls this Sobolev scale; alternatively try
+sources whose Fourier mass escapes the central band.
+
 ## HP-95.35 — Simple-zero weighted benchmark (2026-12-02)
 
 For the source multiplier `m(tau)=tau-gamma`, proved that the weighted

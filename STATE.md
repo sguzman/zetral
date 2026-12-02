@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.41 (2026-12-02)
+
+Strengthened HP-95.40 to a uniform modulation-average lower bound for
+Sobolev-controlled source families. The global zeta mean-square formula is
+uniform for shifts `|u|<=X/2`; discarding the complementary frequencies and
+bounding their Fourier mass by `(2/X)^(2m)||phi^(m)||^2` gives a rigorous
+lower estimate for both the source norm and its first-moment form. It is
+uniform in families with `||phi^(m)||<=kappa X^m||phi||`, `2*kappa<1`.
+It does not cover arbitrary weighted sources, establish HP-95.32 density,
+or settle HP-95.34 boundary coupling. No numerical calculation or RH
+conclusion. Next test whether the zeta-weighted source norm controls this
+Sobolev scale, or construct a tail-concentrated obstruction. Full proof:
+`research/operators/HP95-41-uniform-modulation-band-bound.md`.
+
 ## Latest research checkpoint — HP-95.40 (2026-12-02)
 
 Derived an averaged high-frequency profile law for the actual zeta weight.

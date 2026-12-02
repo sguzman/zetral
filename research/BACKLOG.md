@@ -6,6 +6,43 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95 next investigation — connect Sobolev-controlled modulation bounds
+to the weighted source core:**
+
+- **Question / hypothesis:** Does the actual zeta-weighted source norm
+  `q_a(h)=integral |zeta(1/2+i tau)|^2 |hhat(tau)|^2 d tau` control enough
+  Sobolev regularity to approximate every admissible source by the
+  scale-controlled families in HP-95.41? Alternatively, can one construct
+  admissible sources whose transform mass escapes the central modulation
+  band while retaining bounded `q_a`-norm?
+- **Evidence / limitations:** HP-95.40 proves fixed-profile averaged
+  asymptotics. HP-95.41 gives a uniform lower bound when
+  `||h^(m)||<=kappa X^m||h||`, `2*kappa<1`, but the derivative term can
+  dominate for unrestricted sources. HP-95.32 identifies weighted-source
+  density as necessary for the split graph core; HP-95.34 shows that this
+  density alone does not settle boundary coupling.
+- **Expected information gain:** A transfer theorem would establish a
+  nontrivial uniform subfamily estimate toward the source-density gate; a
+  counterexample would show why modulation averaging cannot control that
+  gate without extra frequency localization.
+- **Design / falsification:** Derive inequalities comparing `q_a` to
+  derivative norms on compact frequency bands, accounting for neighborhoods
+  of zeta zeros. Try compactly supported oscillatory sources with carrier
+  frequencies tending faster than the averaging scale and check whether the
+  proposed comparison fails. Use exact analytic estimates; numerics only
+  select candidates.
+- **Dependencies:** HP-95.32, .34, .36–.41; Burnol's weighted source
+  representation; the Fourier-tail inequality in HP-95.41.
+- **Acceptance:** A full weighted-norm density proof, a graph-continuous
+  separator, or a rigorously verified obstruction to the proposed transfer,
+  with domains and topology explicit. A band-restricted estimate alone does
+  not pass the gate.
+- **Verification:** Independently rederive any source norm comparison;
+  state constants and zero-neighborhood losses; preserve a counterexample
+  even if it refutes only the transfer route. Do not infer the full graph
+  core without the separate boundary-coupling analysis.
+- **Current checkpoint:** HP-95.41, `research/operators/HP95-41-uniform-modulation-band-bound.md`.
+
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's
 RH theorem, with independent checker/build records. Zetral has not reproduced
