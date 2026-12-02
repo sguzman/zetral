@@ -6,6 +6,17 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**Priority change from external RH proof:** as of the 2026-12-02 source check,
+the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's
+RH theorem, with independent checker/build records. Zetral has not reproduced
+those checks. This changes the value of hypothetical off-line-zero detection
+as a route to RH but does not produce a Hilbert–Pólya operator. Preserve QIR
+and BPF as conditional mathematical records; re-evaluate QIR04 rather than
+claiming an off-line zero. Prioritize a concrete self-adjoint operator and
+the missing spectral correspondence, plus structural study of the now
+community-certified proof. Source audit:
+`research/literature/2026-12-rh-lean-verification-and-zetral-impact.md`.
+
 **Next active investigation — fixed-scale quotient symmetry defect:**
 HP-95.20 reduces symmetry to
 `<P f,A_0 g>-<A_0 f,P g>=0` for every `f,g` in the natural domain, with
@@ -60,6 +71,15 @@ Therefore zeros alone do not explain the zeta-weighted core issue. Next
 compare the actual symbol `|zeta(1/2+i tau)|^2` with polynomial Sobolev
 weights and isolate where zeros/growth defeat the benchmark. See
 `research/operators/HP95-35-simple-zero-weight-model.md`.
+HP-95.36 proves a sufficient smooth-core criterion under two-sided scale
+moderation of the Fourier weight. It fails directly for the zeta weight at
+its critical-line zeros; a positive regularizing floor changes the norm.
+Next investigate a zero-compatible local criterion (including the effect of
+clusters and multiplicities) or return to a concrete Burnol boundary
+functional/symmetry defect. Acceptance remains a full weighted-norm density
+proof or a continuous separator; the conditional moderation theorem alone
+does not pass HP-95.32. See
+`research/operators/HP95-36-scale-moderate-weight-core.md`.
 Precise hypothesis: `D_a^(1)` is dense in `D_a` under `q_a`. Expected
 information gain is high because this is necessary for the split graph-core
 route; prerequisites are a uniform bandwise lower bound for the zeta-weighted

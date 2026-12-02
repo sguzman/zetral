@@ -1,5 +1,37 @@
 # Research state
 
+## External mathematical development — RH Lean proof (checked 2026-12-02)
+
+The Lean FRO and Mathlib Initiative jointly certified on 2026-11-21 that
+Levent Alpöge's Lean library proves Mathlib's exact Riemann Hypothesis
+statement. Andrew Sutherland's verification pages record builds, axiom
+audits, statement comparison, and several independent checker replays; a
+shorter version was reported verified by 2026-11-27. Zetral has not rebuilt
+or independently audited these archives. Record this as a community-
+certified formal RH proof, while keeping proof exposition and mathematical
+understanding as separate issues. It provides no Hilbert–Pólya operator or
+spectral correspondence. Preserve existing conditional off-line-zero
+results, but prioritize the operator-construction mission and study of the
+proof's structural ideas. Full source audit and links:
+`research/literature/2026-12-rh-lean-verification-and-zetral-impact.md`.
+
+## Latest research checkpoint — HP-95.36 (2026-12-02)
+
+Proved a sufficient weighted Fourier core theorem: compactly supported
+smooth sources are dense in a supported weighted-L2 Fourier space if its
+weight is two-sided moderate under dilations near one. Proof: inward
+compression is strongly continuous in the weighted norm, then interior
+mollification preserves support and converges. The criterion fails for
+`|zeta(1/2+i tau)|^2` at any critical-line zero, since dilation moves a
+neighborhood of a zero to a region where the weight is nonzero. Adding a
+positive floor changes the norm and is not justified. Thus this isolates
+why the direct core argument does not transfer, but gives no zeta source
+density, Burnol graph-core, self-adjointness, or RH conclusion. No Lean,
+numerics, independent human review, or novelty claim. Full note:
+`research/operators/HP95-36-scale-moderate-weight-core.md`. Next investigate
+a zero-compatible local weight condition or seek a Burnol-specific
+separator/defect; preserve HP-95.34's boundary-coupling caveat.
+
 ## Latest research checkpoint — HP-95.35 (2026-12-02)
 
 Solved a benchmark version of the source-density gate for the polynomial
