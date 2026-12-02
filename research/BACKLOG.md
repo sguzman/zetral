@@ -71,6 +71,59 @@ This result is manual and conditional, with human review and Lean
 formalization outstanding. Full proof:
 `research/operators/HP03-62-closed-core-automatic-continuity.md`.
 
+**HP-03.62.131 result / next gate:** One compact seed nonvanishing at every
+real Xi zero suffices, on a dense translation-invariant compact-test
+subdomain with dense Hilbert image, for the closable filter argument to
+force `Xi(A)=0`, every real zero to occur, and all real zeros to be simple
+if the closure is injective. Such seeds are residual in each fixed-support
+test space, but this does not establish density of their translate orbit in
+`Q` or give an explicit zero-independent seed. Next test the minimal
+candidate core `span{tau_t phi}`: characterize its density in `Q` exactly
+and determine whether the criterion is a new theorem or the same unresolved
+weighted zero-set synthesis problem. Full result:
+`research/operators/HP03-62-one-vector-core-spectrum.md`.
+
+**HP-03.62.132 — Single-orbit density in `T_theta` (active):**
+- **Question / hypothesis:** For a compact test `phi` with Fourier transform
+  nonzero at every real Xi zero, is `span{tau_t phi}` dense in
+  `Q=T_theta/closure(span{tau_t w})`? Equivalently, can every continuous
+  functional on `T_theta` annihilating both translate families be shown to
+  vanish?
+- **Evidence / prerequisites:** HP-03.62.131 shows such a seed would make a
+  small-core intertwiner spectrally complete if the core is dense and the
+  operator gates hold. Quotient topology and Hahn–Banach give the exact
+  annihilator criterion. For restrictions of tempered distributions, zero
+  separation eliminates annihilators; the weighted dual also
+  contains non-tempered functionals, so this does not settle density.
+- **Expected information gain:** Either obtain a genuinely smaller dense
+  core for a proper-domain construction, or identify the precise
+  non-tempered obstruction that blocks it.
+- **Design / falsification:** Characterize `E'` annihilators by the two
+  translate-convolution equations. Attempt a weighted Fourier/Laplace
+  division argument for the non-tempered class; seek an explicit nonzero
+  annihilator if division fails. Do not infer full density from the
+  tempered subcase.
+- **Dependencies:** HP-03.62.34/.39 weighted-space dual, HP-03.62.96
+  quotient synthesis criterion, and HP-03.62.131 one-vector filter theorem.
+- **Acceptance:** Prove the full `E'` annihilator is zero under an explicit
+  seed condition, or construct a nonzero annihilator disproving the
+  proposed density criterion. A restatement of Hahn–Banach or a tempered
+  only result does not close the question.
+- **Verification:** Audit topological dual identifications, Fourier
+  multiplier conventions and growth hypotheses; compare any invoked
+  synthesis theorem with the exact `T_theta` topology. Human review/Lean
+  formalization required before treating a long proof as verified.
+- **Current result:** The exact dual criterion and tempered subcase are in
+  `research/operators/HP03-62-single-orbit-core-density-criterion.md`;
+  the full non-tempered problem remains open.
+- **Literature scope:** Pilipović–Prangoski–Vindas (arXiv:1507.08331,
+  Theorem 5.8) provide convolution criteria in quasianalytic
+  Gelfand–Shilov duals, including Fourier hyperfunctions as a special case;
+  Langenbruch (2007, DOI 10.1524/anly.2007.27.2-3.227) gives an exponential
+  solution expansion under surjectivity on Fourier hyperfunctions. Neither
+  the required space identification nor surjectivity is verified for
+  `T_theta`; details and limits are in the note.
+
 **HP-03.62.127:** The power-weight family `h_p=w^p`, `p>0`, retains the
 polynomial-containing injective entire transform but fails the same
 translate-invariance test for every p, with an analytic separator limit

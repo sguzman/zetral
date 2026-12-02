@@ -3248,3 +3248,31 @@ HP-03.62.96's synthesis gates apply. Smaller cores and other topologies
 remain open. Manual deduction; independent human review and Lean proof are
 outstanding. No Hilbert–Pólya construction is obtained. Full proof:
 `research/operators/HP03-62-closed-core-automatic-continuity.md`.
+
+## HP-03.62.131 — One compact seed forces the real Xi spectrum
+
+Extended the .120 transfer and .126 filters from the full compact-test core
+to any dense translation-invariant `D subset pi(C_c^infinity)` that contains
+one test `phi` with `widehat(phi)(a)!=0` at every real Xi zero. The average
+transfer applies to each compact representative in `D`, so dense image and
+closability give `Xi(A)=0`. Filtering the single seed puts each real zero
+into the spectrum; the first-jet argument forces simplicity under
+injectivity of the closed map. A Baire argument gives a dense `G_delta` of
+such seeds in each fixed-support test space, but does not select one
+independently of the divisor or show its translate orbit is dense in `Q`.
+The result provides no multiplicity bound beyond nonzero eigenspace. Manual
+deduction; no candidate map, human review, or Lean proof. Full details:
+`research/operators/HP03-62-one-vector-core-spectrum.md`.
+
+## HP-03.62.132 — Density of a single orbit is a weighted synthesis gate
+
+For `M_phi=span{tau_t phi}`, density of `pi(M_phi)` in `Q` is equivalent by
+quotient topology and Hahn–Banach to the absence of a nonzero continuous
+functional on `T_theta` annihilating both `w` and `phi` translate families.
+The Fourier multiplier argument rules out tempered annihilators when
+`widehat(phi)` is nonzero on the real Xi divisor, but it does not cover the
+full weighted dual, which contains non-tempered functionals. Therefore the
+one-vector smaller-core route reduces to the existing unresolved weighted
+zero-set synthesis problem. This establishes an exact criterion and a
+scope limit, not density or an operator. Full note:
+`research/operators/HP03-62-single-orbit-core-density-criterion.md`.

@@ -2256,3 +2256,34 @@ This is a conditional manual functional-analytic theorem, not an operator
 construction; smaller cores are not covered, and independent human review
 and Lean formalization remain open. Full proof and audit:
 `research/operators/HP03-62-closed-core-automatic-continuity.md`.
+
+## HP-03.62.131 — One compact seed suffices for real-zero occurrence (2026-12-01)
+
+Reduced the compact-test core requirement for spectral completeness. Let a
+dense translation-invariant domain `D subset pi(C_c^infinity)` carry a
+closable intertwiner with dense Hilbert image and injective closure. If `D`
+contains one compact test `phi` whose Fourier transform is nonzero at every
+real Xi zero, then the theta average transfers on each compact test in `D`,
+forcing `Xi(A)=0`. Applying the existing multiple-primitive filter to the
+single seed shows every real Xi zero occurs; the translated first-jet
+argument again forces simplicity. Baire's theorem shows such seeds form a
+dense `G_delta` in each fixed-support test space, relative to the Xi zero
+set, but this does not provide a zero-independent chosen seed or prove the
+seed's translate orbit is dense in `Q`. No multiplicity lower bound beyond
+one follows from a single seed. Manual deduction, not a construction;
+independent review and Lean formalization remain open. Full note:
+`research/operators/HP03-62-one-vector-core-spectrum.md`.
+
+## HP-03.62.132 — Single-orbit density criterion (2026-12-01)
+
+For a compact test `phi`, its translate orbit is dense in `Q` exactly when
+there is no nonzero continuous functional on `T_theta` annihilating both
+the theta translates and the translates of `phi`. Among annihilators that
+are restrictions of tempered distributions,
+`widehat(phi)(a)!=0` at every real Xi zero forces vanishing by the Fourier
+multiplier equations. This does not settle full density: the continuous
+dual of `T_theta` includes non-tempered functionals, and their simultaneous
+annihilator problem remains open. A one-seed intertwiner is therefore
+reduced to a concrete weighted synthesis question, not constructed. Full
+criterion and scope audit:
+`research/operators/HP03-62-single-orbit-core-density-criterion.md`.
