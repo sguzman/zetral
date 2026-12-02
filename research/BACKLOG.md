@@ -6,19 +6,19 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — noncompact weighted synthesis for T_theta:**
-Compact-measure-algebra synthesis results and the finite-interval
-Abuzyarova–Fazullin theorem are nearby, but neither directly handles the
-global double-exponential `T_theta` topology. Determine whether a noncompact
-weighted convolution algebra can contain `w`, act continuously on the
-regularized class `G_s`, and provide synthesis in a topology strong enough
-for `T_theta'`. Prerequisites: exact strong dual of the `T_theta` inductive
-limit; continuity of translations and convolution in the candidate algebra;
-closedness and derivative invariance of the nullspace; and a precise
-comparison of compact-open, algebra, and strong-dual topologies. Information
-gain: a valid theorem transfer or a specific failed axiom. The compact-kernel
-spectral route is ruled out by .173; the finite-interval scope audit remains
-at `research/operators/HP03-62-weak-synthesis-literature-scope.md`.
+**Next active investigation — direct weighted C-infinity strong-dual model:**
+The weighted ultradifferentiable-dual literature supplies convolution-average
+and strong-topology results, but its fixed derivative-sequence hypotheses do
+not model the independent `p_(a,j)` seminorms of `T_theta`. Determine whether
+those results admit a direct extension to the weighted C-infinity LF limit,
+or whether a specific axiom fails. First derive the bounded sets and strong
+dual seminorms directly from the regular LF structure, then test the
+convolution-average map on the theta nullspace. Acceptance requires a proved
+topology-compatible dual characterization plus an applicable synthesis
+theorem, or a precise failed axiom. No transfer follows from matching spatial
+weights alone. The compact-kernel route is ruled out by .173, the ordinary
+Beurling route by .175, and the ultradifferentiable scope audit is in
+`research/operators/HP03-62-weighted-ultradifferentiable-prior-art-scope.md`.
 
 HP-03.62.173 proves a compactly supported convolution system cannot carry
 all Xi-divisor modes: any compact kernel transform vanishing on the full Xi

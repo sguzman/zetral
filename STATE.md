@@ -1,5 +1,17 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.176 (2026-12-02)
+
+Audited nearby weighted ultradifferentiable dual theory. Its spatial weight
+systems can match `exp(a exp(2|x|))`, and its cited theorems characterize
+dual membership by convolution averages and compare strong-dual topologies.
+But its fixed derivative sequence does not model the independent
+`p_(a,j)` seminorms of `T_theta`; the cited results also are not synthesis
+theorems. No direct transfer is justified. Next test a direct weighted
+`C^infinity` LF/strong-dual convolution-average formulation. Manual literature
+and hypothesis audit; no Lean/numerics/human review. Full note:
+`research/operators/HP03-62-weighted-ultradifferentiable-prior-art-scope.md`.
+
 ## Latest research checkpoint — HP-03.62.175 (2026-12-02)
 
 Audited the standard Beurling-algebra route: every locally bounded

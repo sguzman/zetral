@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.176 weighted ultradifferentiable prior-art scope
+
+Audited weighted ultradifferentiable dual results with convolution-average
+characterizations and strong-dual topology theorems. Their spatial weights
+fit the theta tail, but the fixed derivative-sequence structure does not
+model `T_theta`'s independent derivative seminorms, and the results are not
+spectral-synthesis theorems. No direct transfer is established. Manual
+literature and hypothesis audit; no Lean, numerical, or independent human
+verification. Full note:
+`research/operators/HP03-62-weighted-ultradifferentiable-prior-art-scope.md`.
+
 ## 2026-12-02 — HP-03.62.175 Beurling algebra growth scope
 
 Showed every locally bounded submultiplicative weight on the real line is at
