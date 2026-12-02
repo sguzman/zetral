@@ -42,6 +42,18 @@ HP-95.33 re-audited HP-95.29's `Delta^2/(256 S^2)` density constant; the
 determinant expansion and level-set bound check out, but no zero tuple or
 effective scale was evaluated. See
 `research/operators/HP95-33-independent-audit-density-constant.md`.
+HP-95.34 gives a self-adjoint interval example where both invariant domain
+pieces are dense but the split sum misses an interface trace and is not a
+graph core. Thus source-density alone cannot close HP-95.30. The live target
+is now a Burnol-specific boundary functional/estimate or a concrete defect;
+do not treat the abstract example as evidence about `P_a`. See
+`research/operators/HP95-34-boundary-coupling-counterexample.md`.
+Experimental design: test whether the source normal equation has an endpoint
+trace obstruction in graph norm; try smooth interior source approximants
+against endpoint-supported admissible sources, and derive the exact defect
+pairing. Prerequisites remain HP-95.30–32. A smooth-core density result alone
+is not sufficient unless it yields approximation of every `f in D_L`; an
+abstract separator is not accepted without realization in the Burnol space.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series

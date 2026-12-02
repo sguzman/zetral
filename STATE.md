@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.34 (2026-12-02)
+
+Constructed an interval-derivative counterexample to the inference that
+density/invariance of both domain pieces implies graph density of their
+split sum. The self-adjoint periodic derivative on `L2(-1,1)` preserves the
+domain intersections with the two half-interval subspaces; both intersections
+are dense, but the split sum has zero trace at the interface and is not a
+graph core. The quotient derivative has a nonzero endpoint boundary form.
+This shows HP-95.32's necessary source-density gate cannot suffice by itself;
+it is not evidence about Burnol's actual quotient. Full note:
+`research/operators/HP95-34-boundary-coupling-counterexample.md`. Direct
+elementary operator proof; no Lean, numerics, independent human review,
+novelty claim, or RH conclusion. Next locate or rule out a Burnol-specific
+graph boundary coupling, or calculate the actual fixed-scale defect.
+
 ## Latest research checkpoint — HP-95.33 (2026-12-02)
 
 Independently re-derived HP-95.29's explicit lower-density constant. The

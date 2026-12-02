@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.34 — Boundary-coupling counterexample (2026-12-02)
+
+Gave an explicit self-adjoint periodic derivative on an interval for which
+both complementary domain intersections are dense and invariant, yet their
+split sum is not graph-dense: the continuous interface trace vanishes on the
+split sum but not on the full domain. The quotient derivative's symmetry
+defect is the same endpoint boundary form. Thus HP-95.32's source-density
+gate is necessary but cannot alone settle HP-95.30. This abstract example
+does not establish a boundary trace or defect for Burnol's `P_a`.
+Full note: `research/operators/HP95-34-boundary-coupling-counterexample.md`.
+
+Direct `H1` trace and integration-by-parts proof; no Lean/numerics,
+independent human review, novelty claim, or RH conclusion. Next investigate
+whether the actual source normal equation admits an analogous boundary
+functional; otherwise evaluate a nonzero defect directly.
+
 ## HP-95.33 — Audit of the explicit density constant (2026-12-02)
 
 Re-derived the determinant coefficient bound and the level-set argument in
