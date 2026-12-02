@@ -2795,3 +2795,13 @@ growth bound, so the conditional strict-indicator theorem survives. The
 saturated case and full weighted synthesis remain open. Manual verification
 only; no Lean proof or independent human review. Full audit:
 `research/operators/HP03-62-subcritical-quotient-audit.md`.
+
+## 2026-12-02 — HP-03.62.163 Infinite-rank entire-kernel smoothing
+
+Constructed a continuous infinite-rank entire-kernel operator that preserves
+the Xi-zero constraint and maps the full theta test space into the real-
+translate closure with strict quotient indicator. Its compact-carrier
+formula does not converge to the identity, so it is not a synthesis proof.
+The active backlog now requires an approximate-identity family or a scoped
+no-go theorem, rather than accepting a single smoothing map. Full derivation:
+`research/operators/HP03-62-compact-carrier-entire-kernel.md`.

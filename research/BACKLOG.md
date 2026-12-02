@@ -6,33 +6,28 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — infinite-rank zero-preserving regularizers:**
-Rank-one maps are classified in .159: preserving the Xi-zero subspace `N`
-and translate closure `S` gives zero quotient action unless the range
-already supplies a nonsynthesized witness. Test a genuinely infinite-rank
-Fourier-side integral operator
-`A F(lambda)=int K(lambda,mu)F(mu)dmu` against the compatible horizontal-line
-topology in .111. First question: what row-jet conditions on `K(rho,mu)` for
-each Xi zero `rho` are necessary and sufficient for `A(N) subset N`, and can
-they coexist with `A(S) subset S` and strict improvement of the saturated
-quotient indicator? Prerequisites: the .111 seminorm bounds and .63's
-strict/saturated indicator split. Design: derive row-jet conditions
-distributionally; test separable and smooth compact kernels; then falsify
-candidates on `w` and `Q=exp(i*pi*lambda/4)G(lambda)`. Expected information
-gain: an infinite-rank mechanism beyond scalar convolution or a structural
-zero-preservation obstruction. Acceptance: a bounded operator on some `T_a`
-with all three properties, or a no-go theorem for a precisely stated
-kernel class. Verification: independent transform, domain and all-line
-norm audit; no numerical fit or novelty claim.
+**Next active investigation — approximate identity on the zero-jet space:**
+HP-03.62.163 constructs a continuous infinite-rank entire-kernel operator
+whose range lies in `S`; it preserves `N` and `S` and gives strict quotient
+indicator, but does not approximate the identity. These properties alone
+are therefore insufficient. Seek a family `A_epsilon` with stated domains,
+`A_epsilon(N) subset S`, and `A_epsilon phi -> phi` in the actual
+`T_theta` topology for every `phi in N`, or prove a no-go for a specified
+kernel/carrier class. Prerequisites: quotient factorization in .160,
+Fourier-image estimates in .111, strict-indicator synthesis in .63, and
+boundary-carrier exclusions .66-.70. First test whether division by `L_w`
+followed by analytic regularization is continuous on `N`; attempt
+counterexamples from saturated boundary carriers and control all
+horizontal-line seminorms. Acceptance requires a topology-valid strong
+limit (which would prove synthesis) or an explicit obstruction; a single
+smoothing map into `S` is not enough. Record operator domains and every step
+loss; no numerical fit or novelty claim. Full construction:
+`research/operators/HP03-62-compact-carrier-entire-kernel.md`.
 
-Completed necessary condition .160: for jointly entire integral kernels
-whose rows define tempered functionals, preservation of `N` forces
-`K(lambda,mu)=L_w(lambda)H(lambda,mu)`. Next characterize which such factored
-kernels preserve `S` on every translate generator and whether a bounded
-approximate-identity family can converge to the identity on `N`; first test
-separable kernels (expected quotient-trivial by .159), then a genuinely
-nonseparable candidate. Full derivation:
-`research/operators/HP03-62-integral-kernel-zero-row-conditions.md`.
+Completed necessary condition .160: jointly entire kernels preserving `N`
+factor through `L_w` in the output variable. The .163 construction gives one
+infinite-rank example mapping all inputs into `S`; no approximate-identity
+family or synthesis result follows.
 
 **HP-03.62.160 integral-kernel zero-row condition (2026-12-02):** A smooth
 entire Fourier-side kernel mapping the full zero-jet subspace into itself

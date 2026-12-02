@@ -1,5 +1,17 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.163 (2026-12-02)
+
+Constructed the entire kernel `K_a(lambda,mu)=L_w(lambda)h_a(lambda-mu)/(2*pi)`,
+where `h_a` is the bilateral Laplace transform of a nonzero smooth carrier
+supported inside `(-pi/4,pi/4)`. Fourier inversion gives
+`A_a L_phi=L_w L_(a*phi)`: this is continuous from `T_theta` to itself,
+infinite rank, and its range lies in the real-translate closure with strict
+quotient indicator. This meets preservation and smoothing properties for one
+operator but is not an approximate identity; it does not prove synthesis or
+give an HP operator. Manual derivation, no Lean check or human review. Full
+note: `research/operators/HP03-62-compact-carrier-entire-kernel.md`.
+
 ## Latest research checkpoint — HP-03.62.162 (2026-12-02)
 
 Lead-audited the critical chirp saddle at `q=2/epsilon` in the scaled

@@ -3688,3 +3688,17 @@ the conjugate pair gives an aligned nonzero sequence. Together with the
 separate uniform higher-mode bound, this supports .155. Manual audit without
 interval constants or human review. Full note:
 `research/operators/HP03-62-critical-frequency-saddle-audit.md`.
+
+## HP-03.62.163 — Entire compact-carrier smoothing kernel
+
+For nonzero `a in C_c^infinity((-c,c))`, `c<pi/4`, the jointly entire kernel
+`K_a(lambda,mu)=L_w(lambda)h_a(lambda-mu)/(2*pi)`, with
+`h_a(z)=integral a(s)e^(sz)ds`, acts by
+`A_a L_phi=L_w L_(a*phi)`. Weighted translation estimates give continuity
+on `T_theta`; the range is an infinite-dimensional compact superposition of
+real translates, hence lies in `S`, preserves `N` and `S`, and has strict
+quotient indicator. This is a valid one-step infinite-rank smoothing map,
+but it is not an approximate identity and does not imply synthesis. Exact
+Fourier inversion and step-loss estimate are recorded in
+`research/operators/HP03-62-compact-carrier-entire-kernel.md`. Manual proof;
+no Lean or independent human review.
