@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.19 (2026-12-02)
+
+With quotient-domain density established in HP-95.18, promoted the zero-jet
+calculation to a genuine adjoint theorem: each evaluator Riesz vector lies
+in `Dom(T^*)` with eigenvalue `i(conjugate(rho)-1/2)`, and derivatives at
+multiplicity `m_rho` form a length-`m_rho` generalized chain. This is an
+adjoint point-spectrum correspondence, not a self-adjoint HP operator:
+symmetry/closedness and evaluator inclusion in any self-adjoint extension
+remain open. Full signs and scope:
+`research/operators/HP95-19-zero-evaluators-in-quotient-adjoint.md`.
+Manual derivation from HP-95.12/.18 and Burnol's evaluator theorem; no
+Lean/numerics, independent human review or novelty claim. Next compute the
+projected-domain defect form and analyze symmetry/deficiency indices.
+
 ## Latest research checkpoint — HP-95.18 (2026-12-02)
 
 Proved `Dom(A_0) intersect L_a` is dense in `L_a`: approximate using

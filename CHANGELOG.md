@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.19 quotient adjoint zero spectrum
+
+Combined dense quotient-domain construction with the Mellin zero-jet action
+to prove evaluator Riesz vectors lie in the quotient adjoint domain, with
+eigenvalues `i(conjugate(rho)-1/2)` and generalized chains at multiple
+zeros. This is not self-adjoint spectral correspondence; RH and simplicity
+do not follow without symmetry/self-adjointness and domain inclusion.
+Manual derivation; no Lean/numerical or independent human verification.
+Full note: `research/operators/HP95-19-zero-evaluators-in-quotient-adjoint.md`.
+
 ## 2026-12-02 — HP-95.18 dense generator domain in `L_a`
 
 Used Burnol's strict scale filtration and small-dilation orbit smoothing to

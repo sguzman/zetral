@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.19 — Zero evaluators in the quotient adjoint (2026-12-02)
+
+HP-95.18 proves the quotient operator domain dense. Therefore the Mellin
+zero-jet identities from HP-95.12 place the quotient Riesz evaluator vectors
+in `Dom(T^*)`: eigenvalues are `i(conjugate(rho)-1/2)`, and multiplicity
+jets form generalized chains with coefficient `ik`. This is a genuine
+adjoint point-spectrum correspondence. It yields no RH implication unless
+the quotient is self-adjoint or a self-adjoint realization is proved to
+contain these vectors in its domain. Symmetry, closedness, extension,
+evaluator inclusion and spectral completeness are still open. Full note:
+`research/operators/HP95-19-zero-evaluators-in-quotient-adjoint.md`.
+
+Signs checked with the linear-first Hilbert inner product; no Lean/numerics,
+independent human review or novelty claim. Next compute the actual defect
+form and investigate a zero-independent self-adjoint realization.
+
 ## HP-95.18 — Density of the generator domain in `L_a` (2026-12-02)
 
 Burnol's strict filtration `L_a=closure(union_{b>a}L_b)` plus dilation

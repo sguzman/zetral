@@ -7,6 +7,12 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.19 makes the zero-evaluator identities genuine point-spectrum data for
+the adjoint of the densely defined quotient operator: eigenvalue
+`i(conjugate(rho)-1/2)` and generalized chains at multiple zeros. This is
+not yet a self-adjoint spectral correspondence; symmetry, closedness and
+evaluator inclusion in any self-adjoint extension remain open. See
+`research/operators/HP95-19-zero-evaluators-in-quotient-adjoint.md`.
 HP-95.18 proves `Dom(A_0) intersect L_a` dense in `L_a` using Burnol's
 strict filtration and dilation-orbit smoothing. Therefore the quotient
 generator domain in `L_a/P_a` is dense as well as well-defined. Symmetry and
@@ -20,7 +26,8 @@ about the Burnol operator. See
 `research/operators/HP95-17-invariant-subspace-quotient-symmetry.md`.
 Next operator check: derive the quotient defect form on the now-dense
 projected domain and test whether projection onto `P_a^perp` preserves the
-generator domain; the latter would imply the quotient symmetry identity.
+generator domain; then analyze deficiency indices and evaluator-domain
+inclusion. Keep the separate weighted core equality open.
 HP-95.16 proves fixed nonzero Schwartz convolution is unbounded in the
 ambient zeta-weighted `L2` norm, because the weight vanishes at critical-line
 zeros. Thus generic weighted-Young bounds cannot justify source cutoffs.
