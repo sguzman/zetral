@@ -36,6 +36,10 @@ to height `T` is `O(T)`. By the Riemann–von Mangoldt formula,
 `N_Xi(T)` is not `O(T)`. Therefore the function-field mechanism in which one
 discrete translation step encodes a finite set of Frobenius phases cannot
 have the Riemann Xi divisor as its exact set of spectral frequencies.
+For an explicit modern error term for the nontrivial-zeta-zero counting
+formula, see Hasanalizade–Shen–Wong (2021), arXiv:2107.06506. The Xi count
+uses the standard correspondence with nontrivial zeta zeros, with
+multiplicity.
 
 This is a scope obstruction to transferring that *periodic finite-phase*
 mechanism. It does not rule out a nonperiodic unitary translation group,
