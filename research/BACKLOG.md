@@ -32,6 +32,12 @@ source solution `h_F`, equivalently `tau*zeta_c*hhat_F in L2`. The precise
 missing ingredient is control of this first moment in the graph norm, or a
 separator for its domain. See
 `research/operators/HP95-31-graph-domain-source-criterion.md`.
+HP-95.32 proves the necessary gate `P_a intersect D_L` dense in `P_a`,
+equivalently source density of `{h in D_a:tau*zeta_c*hhat in L2}` in the
+weighted norm. This remains unproved; Burnol's co-Poisson-space theorem does
+not supply it. Resolve this gate first, while retaining direct defect
+evaluation as an independent route. See
+`research/operators/HP95-32-necessary-source-density-gate.md`.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series

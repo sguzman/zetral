@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.32 (2026-12-02)
+
+Proved a necessary condition for HP-95.30's split graph-density criterion:
+`P_a intersect D_L` must be dense in `P_a`. Indeed `D_L` is dense in
+`L_a` by HP-95.18, the orthogonal projection `B` is continuous from the
+graph space `D_L` to `L_a`, and `B(D_L)` is dense in `P_a`. In source
+coordinates this requires density of
+`{h in D_a : tau*zeta_c*hhat in L2}` in the weighted source norm. Burnol's
+co-Poisson characterization and the smooth-source intertwining do not
+establish that density. This is only a necessary gate, not a refutation or
+proof of graph density. Manual functional-analysis argument and targeted
+primary-source check; no Lean, numerics, independent human review or novelty
+claim. Full note: `research/operators/HP95-32-necessary-source-density-gate.md`.
+Next attack this weighted source-density question or compute a nonzero
+HP-95.30 defect directly.
+
 ## Latest research checkpoint — HP-95.31 (2026-12-02)
 
 Reformulated the HP-95.30 split domain exactly as the vectors `f` in

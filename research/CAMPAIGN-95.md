@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.32 — Necessary source-density gate (2026-12-02)
+
+Showed that graph-density of the split domain implies density of
+`P_a intersect D_L` in `P_a`, because `D_L` is dense in `L_a` and the
+orthogonal projection is continuous from the graph norm to `L_a`. In source
+coordinates, this requires density of
+`D_a^(1)={h in D_a : tau*zeta_c*hhat in L2}` in the weighted norm. Burnol's
+co-Poisson theorem and the smooth-image generator calculation do not settle
+this gate; the direct source density remains open. This is necessary, not
+sufficient, for graph density. Full note:
+`research/operators/HP95-32-necessary-source-density-gate.md`.
+
+Manual functional-analysis proof; targeted check of Burnol 2004 Definition 4
+and Theorem 3.1. No Lean, numerical computation, independent human review or
+novelty claim. Next attempt source-density (2) or evaluate the actual
+HP-95.30 defect.
+
 ## HP-95.31 — Graph-domain source criterion (2026-12-02)
 
 Identified the split domain in HP-95.30 exactly as
