@@ -38,7 +38,7 @@ that equation improves the scale rate for divisor modes and finite mode
 combinations; a counterexample must itself be theta-null. See
 `research/operators/HP03-62-regularization-scale-growth.md`.
 
-**Next active investigation — fixed-scale quotient symmetry defect:**
+**Parallel operator route — fixed-scale quotient symmetry defect:**
 HP-95.20 reduces symmetry to
 `<P f,A_0 g>-<A_0 f,P g>=0` for every `f,g` in the natural domain, with
 `P` the projection onto the co-Poisson subspace. HP-95.28–29 already exclude
@@ -124,7 +124,7 @@ first require proving the zeta weight meets the stated doubling assumptions;
 that has not been established. Do not count this paper as resolving the
 current gate.
 
-**Next active investigation — close the co-Poisson quotient operator gate:**
+**Parallel operator route — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series
 with explicit tails for every nontrivial zero. Combine these with the
 explicit `E_a` kernel and the HP-95.25 residue Gram matrix; seek a rigorous
