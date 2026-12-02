@@ -36,3 +36,8 @@ Remaining approved scope:
 4. Final P16 integrity disposition and readiness report, preserving independent-review and author/venue gates.
 
 No new main-branch intake, external submission or merge.
+
+
+## Final baseline closure — 2026-12-02
+
+The pinned editorial campaign is complete within scope: 95/95 campaign screenings, 235 routed editorial entries, 22/22 cluster dispositions, 24 canonical manuscripts and 171 compiled pages. All cluster-level reconciliation is complete with documented exclusions; this is not an exhaustive proof audit. Final source a36f70b2aa664dcc9e9fef9f12986aed8d583d9a and PDF commit 694d1f9ab84ef58ce83dd075c6652b0c6b091454; publication run 46801223952 and research run 46801223801 passed. Eight selective Lean targets and six numerical replay programs passed; final P15 and P20 visual repairs confirmed. See [final acceptance report](ACCEPTANCE.md) for exact verification evidence and remaining independent-review boundaries. P19 is the expanded [Pole Restoration and Moment-Based Spectral Tests for Localized Weil Operators](19-finite-moment-obstruction/paper.tex), with shared M40.3 in P20. P16 remains gated audit-only; P09 and P22 audit-only. No additional baseline work, external submission or merge is authorized. This closure supersedes previous pending execution notes; future research and independent review require separate authorization.
