@@ -1,5 +1,17 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.184 (2026-12-02)
+
+Generalized HP-03.62.183 to polynomially weighted zero measures
+`(1+gamma^2)^(d/2) mu` for every integer `d>=0`. Each defines a continuous
+theta-null functional on the weighted test space. Dyadic zero-count estimates
+give an upper profile `epsilon^(-(d+k+1)) log(2/epsilon)` for the kth
+derivative; positivity at the origin gives a matching order-zero lower
+bound. These examples have arbitrarily high polynomial scale growth, yet
+improve the generic fixed-step exponent by two powers on this family.
+RH-conditional; no full nullspace bound or synthesis theorem. Full proof:
+`research/operators/HP03-62-polynomial-zero-measure-mollifier-rates.md`.
+
 ## Latest research checkpoint — HP-03.62.183 (2026-12-02)
 
 Constructed under RH a nonzero theta-null functional by summing Fourier

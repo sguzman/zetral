@@ -58,10 +58,15 @@ a uniform bound for absolutely rapidly summable real-divisor modes;
 HP-03.62.183 constructs a full zero-measure theta-null functional outside
 that class with mollifier growth `epsilon^(-1) log(1/epsilon)`. Determine
 whether any theta-null functional reaches the generic upper exponent or prove
-a null-specific bound in terms of intrinsic dual order. See
+a null-specific bound in terms of intrinsic dual order. HP-03.62.184 gives
+an arbitrary polynomial hierarchy with matching order-zero scale growth and
+two powers of improvement over the generic step bound. Next compare spectral
+growth degree against intrinsic dual seminorm order, or construct a faster
+theta-null example. See
 `research/operators/HP03-62-regularization-scale-growth.md` and
 `research/operators/HP03-62-divisor-mode-mollifier-bound.md` and
-`research/operators/HP03-62-zero-measure-null-mollifier-growth.md`.
+`research/operators/HP03-62-zero-measure-null-mollifier-growth.md` and
+`research/operators/HP03-62-polynomial-zero-measure-mollifier-rates.md`.
 
 **Parallel operator route — fixed-scale quotient symmetry defect:**
 HP-95.20 reduces symmetry to
