@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.35 (2026-12-02)
+
+Solved a benchmark version of the source-density gate for the polynomial
+multiplier `m(tau)=tau-gamma`, which has one simple real zero. The weighted
+source norm is exactly a gauge-transformed Dirichlet `H1_0` norm; the
+first-moment class is `H2_0`, and `C_c^infty(I)` is dense in the former.
+Thus an isolated simple weight zero alone does not obstruct source density.
+This model does not control the zeta multiplier's growth or infinite zero
+set and says nothing about Burnol's graph density. Direct Fourier/Sobolev
+proof; no Lean, numerics, independent human review or RH conclusion. Full
+note: `research/operators/HP95-35-simple-zero-weight-model.md`. Next identify
+which non-polynomial zeta features prevent transferring this core argument,
+or evaluate the actual defect.
+
 ## Latest research checkpoint — HP-95.34 (2026-12-02)
 
 Constructed an interval-derivative counterexample to the inference that

@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.35 — Simple-zero weighted benchmark (2026-12-02)
+
+For the source multiplier `m(tau)=tau-gamma`, proved that the weighted
+source norm is gauge-equivalent to `H1_0(I)`, while the analogous
+first-moment domain is `H2_0(I)`. Since `C_c^infty(I)` is dense in
+`H1_0(I)`, the source-density gate holds despite the multiplier's simple
+zero. This rules out the simplistic explanation that any real zero of the
+weight forces nondensity. It does not transfer to zeta's growth and
+infinitely many zeros, or establish Burnol graph density. Full proof:
+`research/operators/HP95-35-simple-zero-weight-model.md`.
+
+Direct Plancherel/Sobolev argument; no Lean/numerics, independent human
+review, novelty claim or RH conclusion. Next isolate the zeta-specific
+obstacle to a polynomial-symbol core theorem, or compute a fixed-scale
+symmetry defect.
+
 ## HP-95.34 — Boundary-coupling counterexample (2026-12-02)
 
 Gave an explicit self-adjoint periodic derivative on an interval for which

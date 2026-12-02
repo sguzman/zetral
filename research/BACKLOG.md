@@ -54,6 +54,12 @@ against endpoint-supported admissible sources, and derive the exact defect
 pairing. Prerequisites remain HP-95.30–32. A smooth-core density result alone
 is not sufficient unless it yields approximation of every `f in D_L`; an
 abstract separator is not accepted without realization in the Burnol space.
+HP-95.35 verifies a polynomial simple-zero benchmark: the source norm is
+gauge-equivalent to `H1_0`, and the first-moment domain is dense `H2_0`.
+Therefore zeros alone do not explain the zeta-weighted core issue. Next
+compare the actual symbol `|zeta(1/2+i tau)|^2` with polynomial Sobolev
+weights and isolate where zeros/growth defeat the benchmark. See
+`research/operators/HP95-35-simple-zero-weight-model.md`.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series
