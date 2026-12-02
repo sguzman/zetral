@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.05 (2026-12-02)
+
+Literature audit found key prior art: Connes–Consani, arXiv:2006.13771v1,
+use the scaling action compressed by the Sonin projection to define a
+positive trace functional and prove an archimedean/local Weil-positivity
+inequality (Theorem 1, Corollary 2). This is distinct from restricting the
+scaling generator, and it does not identify the trace's GNS spectral measure
+with the Xi zero divisor or establish the all-prime semilocal theorem. The
+next direction is to compute/audit that GNS measure and isolate the missing
+semilocal terms. HP-95.04's infinitesimal generator-domain density question
+remains parallel. Full audit:
+`research/operators/HP95-05-scaling-compression-trace-prior-art.md`.
+
+Manual primary-source review; no Lean, numerical, or independent human
+verification. No RH or Hilbert–Pólya result.
+
 ## Latest research checkpoint — HP-95.04 (2026-12-02)
 
 Corrected and sharpened the Sonin compression analysis. While finite
@@ -13,19 +29,21 @@ correspondence remain unproved. Manual domain argument; no Lean, numerical,
 or independent human verification. Full note:
 `research/operators/HP95-04-sonin-generator-domain-invariance.md`.
 
-Next: prove or disprove density of `Dom(A) intersect S_lambda` in the
-Sonin Hilbert space; only then analyze deficiency indices/extensions.
+Next: as a parallel operator question, prove or disprove density of
+`Dom(A) intersect S_lambda` in the Sonin Hilbert space; only then analyze
+deficiency indices/extensions.
 
 ## Latest research checkpoint — HP-95.03 (2026-12-02)
 
 Derived exact dilation covariance for the CCM Sonin space: under
 `T_a f(x)=a^(1/2)f(ax)`, the physical and Fourier zero gaps change from
-`(lambda,lambda)` to `(lambda/a,a lambda)`. Thus the full scaling generator
-does not simply restrict to a fixed-window Sonin space; a compression needs
-its own domain/self-adjointness analysis and a separate intertwining to the
-Hadamard quotient. The paper supplies positive Sonin/de Branges Hilbert
-spaces but no such intertwining. Exact calculation and primary-source audit;
-no Lean, numerical, or independent human review. Full note:
+`(lambda,lambda)` to `(lambda/a,a lambda)`, so the finite group does not
+preserve a fixed window. HP-95.04 separately proves that the infinitesimal
+generator preserves its domain intersection with that window symmetrically;
+density and self-adjointness remain open. The paper supplies positive
+Sonin/de Branges Hilbert spaces but no intertwining to the Hadamard quotient.
+Exact calculation and primary-source audit; no Lean, numerical, or
+independent human review. Full note:
 `research/operators/HP95-03-sonin-dilation-window-covariance.md`.
 
 Next: analyze the orthogonal compression to a fixed Sonin space or a

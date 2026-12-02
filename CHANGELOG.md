@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.05 Sonin-compressed scaling trace prior art
+
+Audited Connes–Consani's archimedean Weil-positivity paper. It already uses
+the Sonin-compressed scaling action to define a positive trace functional
+and proves a local Weil comparison. This is distinct from a generator
+restriction and does not identify the trace's GNS spectrum with the Xi
+divisor or establish the all-prime semilocal theorem. Re-ranked the next
+question to the GNS measure and missing finite-place terms. Manual source
+audit; no Lean, numerical, or independent human review. Full note:
+`research/operators/HP95-05-scaling-compression-trace-prior-art.md`.
+
 ## 2026-12-02 — HP-95.04 infinitesimal Sonin-domain invariance
 
 Refined the fixed-window compression route: despite finite dilation changing

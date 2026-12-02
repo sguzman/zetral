@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.05 — Sonin-compressed scaling trace prior-art audit (2026-12-02)
+
+Connes–Consani, arXiv:2006.13771v1, already construct a positive trace from
+the scaling action compressed by the Sonin projection and prove a local
+archimedean Weil-positivity comparison. Their theorem is not the same as a
+self-adjoint generator restricted to Sonin space; they explicitly note that
+the full scaling action does not restrict. The trace inequality and its
+zero-sum comparison do not identify a GNS spectral measure with the Xi
+divisor or prove the all-prime semilocal result. This is important prior art,
+not a novelty claim. Full audit:
+`research/operators/HP95-05-scaling-compression-trace-prior-art.md`.
+
+Next: identify the GNS measure/operator of the Sonin-compressed trace,
+compare it with the explicit Xi divisor, and isolate terms needed in the
+finite-place semilocal formula. Keep HP-95.04 generator-domain density as a
+separate parallel question.
+
 ## HP-95.04 — Infinitesimal generator domain invariance (2026-12-02)
 
 Refined HP-95.03: finite dilations change the two Sonin windows, but the
@@ -21,11 +38,11 @@ deficiency indices or construct a self-adjoint realization if warranted.
 For the unitary dilation `T_a f(x)=a^(1/2)f(ax)`, the Fourier transform is
 `a^(-1/2) Ff(xi/a)`. Hence the Sonin conditions with physical and Fourier
 gaps both `lambda` are sent to gaps `lambda/a` and `a lambda`, respectively.
-The fixed-window Sonin space is not a direct invariant domain for the full
-scaling group by this covariance; a compression requires a fresh domain and
-self-adjointness proof. The source's positive Sonin/de Branges spaces are
-not intertwined in the paper with its Hadamard quotient zero-spectrum
-operator. Full calculation and scope:
+Thus the finite group does not preserve a fixed-window Sonin space. HP-95.04
+separately shows that the infinitesimal generator preserves its natural
+domain intersection symmetrically; density and self-adjointness remain open.
+The source's positive Sonin/de Branges spaces are not intertwined in the
+paper with its Hadamard quotient zero-spectrum operator. Full calculation:
 `research/operators/HP95-03-sonin-dilation-window-covariance.md`.
 
 Next: analyze the orthogonal compression to a fixed Sonin space or controlled

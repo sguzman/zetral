@@ -6,19 +6,21 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — density and closure of the Sonin generator:**
-HP-95.02 established that the exact quotient-spectrum theorem is in the
-Hadamard ring, not a positive Hilbert space. HP-95.03 shows dilation changes
-the Sonin physical/Fourier gaps to `lambda/a` and `a lambda`; but HP-95.04
-shows the infinitesimal generator preserves `Dom(A) intersect S_lambda` and
-is symmetric on it. First prove or disprove density of this domain
-intersection. If dense, analyze deficiency indices and self-adjoint
-extensions; if not, identify the exact failure. Neither domain invariance
-nor a self-adjoint extension suffices without an explicit zero-correspondence
-theorem. Full notes:
+**Next active investigation — GNS spectrum of Sonin-compressed scaling trace:**
+HP-95.05 found Connes–Consani prior art: the scaling action compressed by
+the Sonin projection defines a positive trace functional and yields a local
+archimedean Weil-positivity comparison. Determine its GNS measure/operator
+and compare it with the Xi zero divisor; isolate the additional finite-place
+terms needed for the full semilocal explicit formula. Acceptance requires an
+exact spectral-measure/zero-divisor correspondence, or a rigorous
+obstruction/correction term. Do not infer the correspondence from
+positivity. In parallel, HP-95.04 shows the infinitesimal generator
+preserves `Dom(A) intersect S_lambda` symmetrically; density and
+self-adjointness remain open. Full notes:
 `research/operators/HP95-02-semilocal-prolate-quotient-audit.md` and
 `research/operators/HP95-03-sonin-dilation-window-covariance.md` and
-`research/operators/HP95-04-sonin-generator-domain-invariance.md`.
+`research/operators/HP95-04-sonin-generator-domain-invariance.md` and
+`research/operators/HP95-05-scaling-compression-trace-prior-art.md`.
 
 **Parallel active gate — CCM least-eigenvector approximation:**
 HP-95.01 gives a sufficient gate: along a cofinal sequence of finite
