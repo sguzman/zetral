@@ -3394,3 +3394,29 @@ outside `T_theta`, so dual continuity does not pass to `epsilon=0`; the
 regularization creates a new variable-order uniqueness route but does not
 yet close it. Full construction and limits:
 `research/operators/HP03-62-damped-laplace-regularization.md`.
+
+## HP-03.62.142 — Incomplete-gamma monodromy audit
+
+The exact finite-term expansion splits the damped transform into a
+single-valued integer-power series and branch terms
+`epsilon^(q/2)Gamma(-q/2)`. Monodromy around zero multiplies each branch by
+`exp(pi*i*q)`; q-derivatives transform triangularly. This could isolate
+divisor terms only if the infinite branch expansion converges normally near
+epsilon zero. Strong convergence supplies local uniformity away from zero,
+not this boundary control. Thus this route restates the remaining gate in a
+potentially useful form but does not prove uniqueness. Full derivation and
+limits: `research/operators/HP03-62-incomplete-gamma-branch-audit.md`.
+
+## HP-03.62.143 — Finite jet uniqueness from separated monodromy
+
+For any finite set of distinct parameters avoiding `2Z`, an identity for
+every positive damping parameter continues to all integer monodromy sheets.
+Vandermonde/Jordan independence first separates distinct multipliers; within
+one multiplier class, the Gamma recurrence turns the branch terms into
+distinct integer powers of epsilon and separates the jets there. Thus the
+finite-support identity has only zero coefficients, without (LS). Even
+integer parameters and infinite divisor sums remain outside this result; no
+infinite-series passage follows. Inputs are standard NIST DLMF identities
+(§5.5 and §8.7) and elementary finite-dimensional exponential-polynomial
+independence. Full proof:
+`research/operators/HP03-62-finite-monodromy-separation.md`.

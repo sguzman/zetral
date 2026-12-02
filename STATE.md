@@ -2406,3 +2406,27 @@ test vector for each fixed epsilon. The epsilon-zero test is outside
 opens an incomplete-gamma regularization route; uniqueness or a
 counterexample remains to be found. Full note:
 `research/operators/HP03-62-damped-laplace-regularization.md`.
+
+## HP-03.62.142 — Incomplete-gamma branch audit (2026-12-02)
+
+Derived the finite-term incomplete-gamma expansion into an integer-power
+part and a branch term `epsilon^(q/2)Gamma(-q/2)`. Monodromy gives multiplier
+`exp(pi*i*q)`; finite q-jets transform triangularly. For an infinite
+strong-dual series, convergence is only known locally away from
+epsilon=0, so normal convergence of branch terms and coefficientwise
+monodromy are unproved. The damping route has not removed the variable-order
+summability gap. Next derive boundary normal convergence from strong
+convergence plus theta-nullity, or attempt a counterexample. Full note:
+`research/operators/HP03-62-incomplete-gamma-branch-audit.md`.
+
+## HP-03.62.143 — Finite separated-support monodromy uniqueness (2026-12-02)
+
+Repeated continuation around damping zero converts any finite jet identity
+into an exponential polynomial in the loop count. Vandermonde/Jordan
+independence separates distinct multipliers; within one multiplier class,
+the Gamma recurrence yields distinct integer powers of epsilon, separating
+the jets. Thus every coefficient vanishes for finite support whose
+parameters avoid `2Z`, with no (LS) assumption. Even-integer parameters and
+infinite divisor sums are untreated. Standard inputs: NIST DLMF §5.5.1
+and §8.7.3, plus exponential-polynomial independence. Full proof:
+`research/operators/HP03-62-finite-monodromy-separation.md`.

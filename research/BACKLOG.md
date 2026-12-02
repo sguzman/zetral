@@ -54,6 +54,25 @@ coefficient uniqueness or a genuine cancellation counterexample. Do not
 pass to epsilon zero through dual continuity without a separate bound.
 Details: `research/operators/HP03-62-damped-laplace-regularization.md`.
 
+**HP-03.62 incomplete-gamma audit (2026-12-02):** Finite jets split into
+single-valued integer powers and divisor branch powers with monodromy
+`exp(pi*i*q)`. The exact unresolved step is normal convergence near zero of
+the infinite branch sum, including unbounded q-derivatives and logarithmic
+factors. Try deriving this from strong convergence and theta-nullity, or
+falsify it with a strong-dual example. No interchange at epsilon zero is
+currently justified. Details:
+`research/operators/HP03-62-incomplete-gamma-branch-audit.md`.
+
+**Finite monodromy separation (2026-12-02):** Finite divisor-jet sums with
+parameters outside `2Z` are coefficientwise unique from their all-epsilon
+regularized identity. Repeated continuation separates distinct multipliers;
+the Gamma recurrence and distinct integer epsilon powers resolve collisions
+within a multiplier class. Next treat the even-integer/logarithmic case and,
+as the main gate, determine whether any normal-convergence/strong-dual
+argument extends this to infinite divisor series. No extrapolation from this
+finite result to an infinite strong-dual series is justified. Details:
+`research/operators/HP03-62-finite-monodromy-separation.md`.
+
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
 replayed it. This removes the real-zero gate from the theta-translate quotient

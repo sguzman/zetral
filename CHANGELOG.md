@@ -1,5 +1,21 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.142 incomplete-gamma branch audit
+
+Derived the finite-jet integer/branch decomposition and its monodromy
+multiplier. Infinite coefficientwise continuation remains blocked by
+unproved normal convergence near zero, so the regularization has not yet
+removed the variable-order gap. Full audit:
+`research/operators/HP03-62-incomplete-gamma-branch-audit.md`.
+
+## 2026-12-02 — HP-03.62.143 finite separated-support uniqueness
+
+Repeated monodromy separates multiplier classes; the Gamma recurrence then
+separates jets within each class by distinct integer powers of epsilon.
+Finite-support identities vanish for parameters outside `2Z`; the even
+integer and infinite-support cases remain open.
+Full derivation: `research/operators/HP03-62-finite-monodromy-separation.md`.
+
 ## 2026-12-02 — HP-03.62.141 theta-compatible Laplace regularization
 
 Added a double-exponentially damped translate average that lies in `T_theta`
