@@ -1,6 +1,19 @@
 # Research state
 
-## Latest research checkpoint — HP-03.62.153 (2026-12-02)
+## Latest research checkpoint — HP-03.62.154 (2026-12-02)
+
+Extended the signed smoothing test to
+`k_(epsilon,q)(y)=exp(-cosh(2y/epsilon))*cos(exp(q*y))` for
+`1/epsilon<q<2/epsilon`. Contour shifting gives strict Fourier decay; on
+input `w`, the phase produces a complex saddle displacement `O(P/R)` and
+extra damping `P^2/R=o(R)`, while the leading order-`R` action survives.
+Along phase-aligned points the convolution remains outside every theta
+step. This excludes only this growing-frequency family; `q=2/epsilon`,
+faster phases and general synthesis remain open. Manual saddle analysis,
+pending independent remainder review; no Lean check. Full note:
+`research/operators/HP03-62-growing-frequency-smoothing-obstruction.md`.
+
+## Previous checkpoint — HP-03.62.153 (2026-12-02)
 
 Extended the indicator-smoothing test to a signed analytic kernel
 `exp(-cosh(2x/epsilon))*cos(omega*x)`, whose Fourier transform still has

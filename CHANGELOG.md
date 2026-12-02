@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.154 growing-frequency smoothing obstruction
+
+Analyzed `exp(-cosh(2x/epsilon))*cos(exp(q*x))` for
+`1/epsilon<q<2/epsilon`. Its Fourier transform retains exponential decay by
+contour shifting, but convolution with `w` has a complex saddle shifted by
+`O(P/R)` from the real envelope saddle. The oscillation adds a subleading
+decay `P^2/R=o(R)`; along phase-aligned points the leading order-`R`
+contribution remains nonzero, too slow for every theta step. This excludes
+one growing-frequency family; uniform saddle error review remains pending.
+Full note:
+`research/operators/HP03-62-growing-frequency-smoothing-obstruction.md`.
+
 ## 2026-12-02 — HP-03.62.153 fixed-frequency signed smoothing obstruction
 
 Tested a sign-changing analytic kernel

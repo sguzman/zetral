@@ -3567,3 +3567,19 @@ the theta space even on this synthesized null vector. This is a manual
 Laplace asymptotic; independent remainder review remains outstanding. It
 does not rule out faster tail-dependent phases or nonlinear smoothing. Full
 note: `research/operators/HP03-62-oscillatory-indicator-smoothing-obstruction.md`.
+
+## HP-03.62.154 — Growing-frequency analytic smoothing obstruction
+
+For `k_(epsilon,q)(y)=exp(-cosh(2y/epsilon))*cos(exp(q*y))` with
+`1/epsilon<q<2/epsilon`, contour shifting still gives exponential Fourier
+decay because the kernel envelope has double-exponential coefficient
+`exp(2y/epsilon)` while the complex phase grows as `exp(qy)`. On input `w`,
+the envelope saddle has scale `R=exp(2x/(1+epsilon))`; the phase parameter
+is `P~R^(q*epsilon/2)`. The complex saddle moves by `O(P/R)` and contributes
+additional damping of order `P^2/R=o(R)`, leaving the leading order-`R`
+decay intact. Phase alignment yields a nonzero sequence, so the convolution
+misses every theta test step. This rejects the stated open parameter range
+only; the critical frequency `q=2/epsilon` and faster oscillations remain
+open. Manual steepest-descent calculation; independent remainder review
+pending. Full note:
+`research/operators/HP03-62-growing-frequency-smoothing-obstruction.md`.

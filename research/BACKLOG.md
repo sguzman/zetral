@@ -6,6 +6,19 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-03.62.154 growing-frequency smoothing (2026-12-02):** For
+`exp(-cosh(2x/epsilon))*cos(exp(q*x))` with
+`1/epsilon<q<2/epsilon`, the multiplier retains exponential Fourier decay,
+but the complex saddle correction is only `o(R)` relative to the leading
+real action `D R`; a phase-aligned sequence therefore remains outside every
+theta step on input `w`. Independent saddle remainder review is outstanding.
+Next investigate the critical scale `q=2/epsilon`, where oscillation and
+envelope actions have the same order, and test whether Fourier decay survives
+on both contour shifts. Acceptance: full complex-saddle/Stokes analysis,
+all-theta-mode comparison and exact weighted-tail conclusion, or an actual
+kernel/input pair meeting both strict indicator and `T_theta` membership.
+Full note: `research/operators/HP03-62-growing-frequency-smoothing-obstruction.md`.
+
 **HP-03.62.153 fixed-frequency signed smoothing (2026-12-02):** The
 oscillatory kernel `exp(-cosh(2x/epsilon))*cos(omega*x)` retains exponential
 Fourier decay, but a Laplace saddle on input `w` is nonzero along
