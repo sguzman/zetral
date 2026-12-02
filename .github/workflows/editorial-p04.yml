@@ -1,0 +1,36 @@
+name: P04 editorial PDF
+on:
+  push:
+    branches: ['editorial/p04-release']
+    paths: ['papers/obstructions/04-shift-heat-inequivalence/**', '.github/workflows/editorial-p04.yml']
+permissions:
+  contents: read
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install TeX and PDF tools
+        run: sudo apt-get update && sudo apt-get install -y texlive-latex-extra poppler-utils
+      - name: Build and inspect
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd papers/obstructions/04-shift-heat-inequivalence
+          export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct -- paper.tex)"
+          mkdir -p "$RUNNER_TEMP/p04"
+          pdflatex -output-directory="$RUNNER_TEMP/p04" -interaction=nonstopmode -halt-on-error paper.tex
+          pdflatex -output-directory="$RUNNER_TEMP/p04" -interaction=nonstopmode -halt-on-error paper.tex
+          cd "$RUNNER_TEMP/p04"
+          if grep -E 'undefined references|Citation .* undefined|Reference .* undefined|Overfull .box' paper.log; then exit 1; fi
+          sha256sum paper.pdf | tee SHA256SUMS
+          pdfinfo paper.pdf | tee pdfinfo.txt
+          pdftotext paper.pdf paper.txt
+          pdftoppm -r 100 -png paper.pdf page
+          printf '%s\n' "$GITHUB_SHA" > source-commit.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p04-editorial-build
+          path: ${{ runner.temp }}/p04/
+          if-no-files-found: error

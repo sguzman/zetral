@@ -5,8 +5,8 @@
 \newtheorem{theorem}{Theorem}
 \newtheorem{corollary}[theorem]{Corollary}
 \title{Shift and Heat Deformations of the Riemann Xi Function: Restricted Inequivalence Results}
-\author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
+\author{Salvador Guzman}
+\date{December 2, 2026\\Preparation draft 0.4 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -207,7 +207,7 @@ Under RH these are the corresponding normalized
 Herglotz quotients for positive parameters: the shift
 uses the imported canonical-system framework;
 the heat family uses real-rootedness for $t\ge0$
-under RH (see \cite{RodgersTao}) and the even entire product of order at most
+under RH (see \cite{Polymath,RodgersTao}) and the even entire product of order at most
 one. For the following meromorphic expansions the
 Herglotz property is not needed.
 Off the zeros of $F$, quotient expansion gives
@@ -230,7 +230,7 @@ Under RH the paired Hadamard product and the
 classical existence of simple critical-line zeros \cite{Conrey}
 give a simple real zero $r$.
 Factor $F(z)=(z-r)G(z)$ with $G(r)\ne0$.
-The logarithmic second derivative at $r$ is
+The logarithmic second derivative of $G$ at $r$ is
 $-\sum_{\rho\ne r}m_\rho/(r-\rho)^2<0$,
 where the sum is over the other distinct real
 zero coordinates and converges absolutely.
@@ -292,8 +292,7 @@ general operator intertwiners or other representations.
 A positive mixture, even if it existed, would not by itself prove
 preservation of real-rootedness. The elementary moment inequality is
 classical; whether the particular comparison is already in the
-literature remains to be established. No novelty or publication claim
-is made. The accompanying Lean file targets the algebraic contradiction
+literature remains to be established. No priority or novelty claim is made. The accompanying Lean file targets the algebraic contradiction
 in the alternative moment proof only. Neither the stronger
 Cauchy--Schwarz argument nor the measure and Fourier steps are
 formalized.
@@ -304,9 +303,16 @@ The common endpoint and canonical-system limits are assigned to P07.
 The local heat Taylor estimates, simple-zero input, and Weyl
 normalizations require independent review. The new sections have
 not been formally verified.
-It is AI-assisted research under human direction. Independent
-mathematical review, literature comparison, and authorship decisions
-remain outstanding.
+This work was developed with substantial AI assistance in mathematical
+exploration, drafting, implementation and verification support, under human
+direction. The author is responsible for the content. Automated checks and
+AI-assisted review are not independent mathematical review or peer review.
+Independent review and a comprehensive novelty assessment remain outstanding.
+
+\paragraph{License.} The original manuscript text is intended for release
+under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0},
+subject to final artifact approval and third-party rights. The underlying
+software and formal source retain their applicable licenses.
 
 \begin{thebibliography}{9}
 \bibitem{Suzuki} M. Suzuki, \emph{A canonical system of differential
