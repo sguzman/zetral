@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.171 compact-support nullspace obstruction
+
+Fourier transformation shows a compactly supported distribution annihilating
+every theta translate must vanish: its entire Fourier–Laplace transform is
+annihilated by the nonzero entire Xi multiplier on the real axis. This rules
+out exact compact-support null pieces in the .170 approximation strategy;
+noncompact tails are essential. Manual argument, no Lean, computation, or
+independent human review. Full note:
+`research/operators/HP03-62-compact-nullspace-triviality.md`.
+
 ## 2026-12-02 — HP-03.62.170 strong density of compact-support duals
 
 Proved that smooth spatial cutoffs approximate every `T_theta'` functional

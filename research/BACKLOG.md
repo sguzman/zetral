@@ -22,15 +22,20 @@ topology, spectrum identity, residual interval and completeness-radius
 hypotheses before transferring anything. Full audit:
 `research/operators/HP03-62-weak-synthesis-literature-scope.md`.
 
+HP-03.62.171 proves the exact theta-nullspace contains no nonzero
+compactly-supported distribution, since `Xi * S_hat=0` on the real axis and
+`S_hat` is entire. Thus the .170 strong cutoff approximation cannot be
+corrected to nonzero compact null pieces. Next seek decompositions or
+correction operators that retain necessary noncompact tails, and quantify
+their global translate residuals in the strong-dual topology. Acceptance
+requires an exact tail-controlled decomposition theorem or a rigorous
+obstruction to such correction. Full no-go:
+`research/operators/HP03-62-compact-nullspace-triviality.md`.
+
 HP-03.62.170 proves compactly supported distributions are strongly dense in
 `T_theta'`, with double-exponential cutoff error; a null functional's cutoff
-residual vanishes uniformly on compact translate-parameter sets, but is not
-known to vanish globally. Next test exact correction of these compact pieces
-to the theta nullspace: seek a bounded right inverse or spectral division
-operator with quantified strong-dual error, and attempt a counterexample from
-the moving-translate tail. Acceptance requires either exact compactly
-supported null approximants converging strongly, or a rigorous obstruction
-to that correction route. Details:
+residual vanishes uniformly on compact translate-parameter sets, but not
+globally in general. Full estimate:
 `research/operators/HP03-62-compact-support-dual-density.md`.
 
 HP-03.62.169 sharpens .168: the mollified solutions obey uniform global

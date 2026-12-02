@@ -1,5 +1,16 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.171 (2026-12-02)
+
+Proved the exact theta-convolution nullspace intersects compactly supported
+distributions only at zero: Fourier transformation gives
+`Xi(xi) S_hat(xi)=0`; compact support makes `S_hat` entire, and nonzero `Xi`
+forces `S_hat=0`. Thus the .170 cutoff approximation cannot be corrected to
+nonzero compactly supported exact null pieces. Any local-support synthesis
+argument must control noncompact tails essentially. Manual Fourier argument;
+no Lean/numerics/human review. Full note:
+`research/operators/HP03-62-compact-nullspace-triviality.md`.
+
 ## Latest research checkpoint — HP-03.62.170 (2026-12-02)
 
 Smooth cutoffs approximate every `T_theta'` functional strongly by compactly
