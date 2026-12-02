@@ -42,6 +42,9 @@ diagonals are therefore consistent: one is the coefficient in a column
 system, while the other is the matrix on the right in the row-oriented
 fundamental-matrix identity. Treating both displayed matrices as the same
 left-acting coefficient would incorrectly swap the component equations.
+Equivalently, the two column Hamiltonians are related by the constant
+symplectic coordinate rotation `H_row=J H_col J^(-1)`; the row calculation
+above makes explicit how this relation appears in Suzuki's `U` convention.
 
 This also matches the source's integral equation
 
