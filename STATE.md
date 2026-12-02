@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.03 (2026-12-02)
+
+Derived exact dilation covariance for the CCM Sonin space: under
+`T_a f(x)=a^(1/2)f(ax)`, the physical and Fourier zero gaps change from
+`(lambda,lambda)` to `(lambda/a,a lambda)`. Thus the full scaling generator
+does not simply restrict to a fixed-window Sonin space; a compression needs
+its own domain/self-adjointness analysis and a separate intertwining to the
+Hadamard quotient. The paper supplies positive Sonin/de Branges Hilbert
+spaces but no such intertwining. Exact calculation and primary-source audit;
+no Lean, numerical, or independent human review. Full note:
+`research/operators/HP95-03-sonin-dilation-window-covariance.md`.
+
+Next: analyze the orthogonal compression to a fixed Sonin space or a
+controlled varying-window family; establish domains, self-adjointness, and
+zero correspondence, or a precise compression obstruction.
+
 ## Latest research checkpoint — HP-95.02 (2026-12-02)
 
 Audited the CCM semilocal prolate quotient-spectrum theorem. It identifies

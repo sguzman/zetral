@@ -6,17 +6,18 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — Sonin/de Branges Hilbert realization:**
-HP-95.02 audited the exact semilocal quotient-spectrum theorem: the zero set
-is the spectrum of multiplication in a quotient of the Hadamard ring, not a
-positive Hilbert space. Test whether the source's Sonin/de Branges Hilbert
-spaces admit a zero-independent compression or quotient operator rigorously
-intertwined with that quotient. Acceptance requires explicit Hilbert spaces,
-positive norm, dense domain, self-adjointness, and an intertwining preserving
-the spectrum; otherwise record the precise failed condition. Do not count a
-zero-defined norm/domain or the Hadamard quotient theorem itself as a
-Hilbert–Pólya construction. Full audit:
-`research/operators/HP95-02-semilocal-prolate-quotient-audit.md`.
+**Next active investigation — compress the scaling generator to Sonin space:**
+HP-95.02 established that the exact quotient-spectrum theorem is in the
+Hadamard ring, not a positive Hilbert space. HP-95.03 shows dilation changes
+the Sonin physical/Fourier gaps to `lambda/a` and `a lambda`; fixed-window
+invariance is not automatic, and the source supplies no intertwining to the
+Hadamard quotient. Analyze the orthogonal compression on a fixed Sonin space
+or a controlled varying-window family. Acceptance requires a closed dense
+domain, self-adjointness or an exact domain/boundary-form obstruction, plus
+an explicit zero-correspondence theorem. Non-invariance alone is not a
+no-go. Full notes:
+`research/operators/HP95-02-semilocal-prolate-quotient-audit.md` and
+`research/operators/HP95-03-sonin-dilation-window-covariance.md`.
 
 **Parallel active gate — CCM least-eigenvector approximation:**
 HP-95.01 gives a sufficient gate: along a cofinal sequence of finite

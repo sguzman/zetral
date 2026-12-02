@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.03 — Sonin dilation covariance (2026-12-02)
+
+For the unitary dilation `T_a f(x)=a^(1/2)f(ax)`, the Fourier transform is
+`a^(-1/2) Ff(xi/a)`. Hence the Sonin conditions with physical and Fourier
+gaps both `lambda` are sent to gaps `lambda/a` and `a lambda`, respectively.
+The fixed-window Sonin space is not a direct invariant domain for the full
+scaling group by this covariance; a compression requires a fresh domain and
+self-adjointness proof. The source's positive Sonin/de Branges spaces are
+not intertwined in the paper with its Hadamard quotient zero-spectrum
+operator. Full calculation and scope:
+`research/operators/HP95-03-sonin-dilation-window-covariance.md`.
+
+Next: analyze the orthogonal compression to a fixed Sonin space or controlled
+varying-window family. Require a closed dense domain, self-adjointness or an
+exact obstruction, and an explicit zero-correspondence theorem.
+
 ## HP-95.02 — Semilocal quotient-spectrum audit (2026-12-02)
 
 Audited Connes–Consani–Moscovici, *Zeta zeros and prolate wave operators*,

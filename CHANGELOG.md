@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.03 Sonin dilation covariance
+
+For the standard unitary dilation, the Sonin physical-space gap scales as
+`lambda/a` and the Fourier gap as `a lambda`. The fixed-window Sonin Hilbert
+space is therefore not automatically invariant under the scaling group.
+Positive de Branges structure does not itself supply a self-adjoint
+compression or an intertwining to the Hadamard quotient. Next: analyze
+compressed domains and zero correspondence. Manual calculation and source
+audit; no Lean, numerical, or independent human verification. Full note:
+`research/operators/HP95-03-sonin-dilation-window-covariance.md`.
+
 ## 2026-12-02 — HP-95.02 semilocal prolate quotient-spectrum audit
 
 Audited the CCM Proposition 3.4: the exact zero-spectrum statement is for
