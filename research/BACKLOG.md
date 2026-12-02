@@ -123,16 +123,18 @@ weighted zero-set synthesis problem. Full result:
   general non-tempered annihilators. HP-03.62.134 eliminates finite
   exponential-polynomial/Fourier-jet sums under that stronger seed
   condition, including finite Jordan chains, but not infinite sums or their
-  dual limits. See
-  `research/operators/HP03-62-complex-zero-orbit-obstruction.md` and
-  `research/operators/HP03-62-finite-exponential-annihilator-classification.md`.
+  dual limits. HP-03.62.135 further proves that ordered strong-dual limits
+  of real-divisor jets with uniformly bounded order must be tempered; the
+  unknown-multiplicity/unbounded-order case is left open. See
+  `research/operators/HP03-62-complex-zero-orbit-obstruction.md`,
+  `research/operators/HP03-62-finite-exponential-annihilator-classification.md`,
+  and `research/operators/HP03-62-strong-limits-of-real-divisor-jets.md`.
 - **Next experiment:** Under the strengthened all-complex-zero seed
-  condition, investigate whether infinite exponential-polynomial sums
-  converge in the relevant strong dual and preserve the convolution
-  equations, or derive a weighted division/synthesis theorem for the entire
-  dual. Also seek a genuine non-tempered common annihilator. Keep the
-  acceptance criterion unchanged: resolve all of `T_theta'`, not only
-  finite jets or tempered distributions.
+  condition, investigate unbounded-order jet sums and their strong-dual
+  convergence, then complex-divisor sums and possible conditional
+  cancellation. In parallel, seek a weighted division/synthesis theorem
+  for the full dual or a genuine non-tempered common annihilator. Keep the
+  acceptance criterion unchanged: resolve all of `T_theta'`.
 - **Literature scope:** Pilipović–Prangoski–Vindas (arXiv:1507.08331,
   Theorem 5.8) provide convolution criteria in quasianalytic
   Gelfand–Shilov duals, including Fourier hyperfunctions as a special case;

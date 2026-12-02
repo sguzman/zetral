@@ -3306,3 +3306,16 @@ sums, dual-topology limits, or general non-tempered functionals. Manual
 algebraic deduction; no numerical verification, Lean proof, operator, RH
 consequence or novelty claim. Full note:
 `research/operators/HP03-62-finite-exponential-annihilator-classification.md`.
+
+## HP-03.62.135 — Strong limits of bounded-order real divisor jets
+
+For ordered partial sums of real Xi-zero Fourier jets with one uniform
+finite order bound, strong convergence in `T_theta'_beta` forces the
+coefficient vectors to have polynomial growth. The Riemann–von Mangoldt
+count then identifies the limit with a tempered distribution. Thus this
+class of infinite sums cannot supply a new non-tempered common annihilator
+for a seed nonzero on the real divisor. Unbounded jet orders, off-real
+zeros, conditional sums and general functionals are not covered. Manual
+proof, no Lean, numerical or external human verification, no operator/RH
+conclusion or novelty claim. Full note:
+`research/operators/HP03-62-strong-limits-of-real-divisor-jets.md`.

@@ -2316,3 +2316,16 @@ possibilities. Infinite sums and general non-tempered dual functionals
 remain open, so the single-orbit density criterion is unresolved. Manual
 algebraic proof; no numerical or Lean verification. Full note:
 `research/operators/HP03-62-finite-exponential-annihilator-classification.md`.
+
+## HP-03.62.135 — Strong limits of bounded-order real divisor jets are tempered (2026-12-01)
+
+For an ordered series of Fourier-jet functionals supported on real Xi zeros
+with a uniform finite bound on jet order, strong convergence in
+`T_theta'_beta` forces polynomial growth of the coefficient vectors. The
+Riemann–von Mangoldt zero count then makes the limit a tempered
+distribution. Hence, under the existing all-real-zero seed condition,
+such a strong limit cannot be a nonzero common annihilator. This excludes
+one infinite-sum route to non-tempered obstructions; unbounded jet orders,
+complex zeros, conditional sums and general dual functionals remain open.
+Manual proof; no Lean or external human review. Full note:
+`research/operators/HP03-62-strong-limits-of-real-divisor-jets.md`.
