@@ -38,6 +38,10 @@ weighted norm. This remains unproved; Burnol's co-Poisson-space theorem does
 not supply it. Resolve this gate first, while retaining direct defect
 evaluation as an independent route. See
 `research/operators/HP95-32-necessary-source-density-gate.md`.
+HP-95.33 re-audited HP-95.29's `Delta^2/(256 S^2)` density constant; the
+determinant expansion and level-set bound check out, but no zero tuple or
+effective scale was evaluated. See
+`research/operators/HP95-33-independent-audit-density-constant.md`.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series

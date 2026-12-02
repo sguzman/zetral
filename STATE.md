@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.33 (2026-12-02)
+
+Independently re-derived HP-95.29's explicit lower-density constant. The
+ungrouped determinant expansion has absolute coefficient sum exactly `8 P S`
+(grouping collisions can only reduce it); its unique minimum frequency has
+coefficient magnitude `P Delta`; Cesaro orthogonality gives mean square at
+least `P^2 Delta^2`; and the level-set estimate yields `m/(4B^2)`, hence
+`Delta^2/(256 S^2)`. No error was found in this algebra. This was a scoped
+lead proof audit, not independent human or formal verification; no numerical
+zero tuple, effective scale, RH result, or all-scale operator obstruction.
+Full audit: `research/operators/HP95-33-independent-audit-density-constant.md`.
+Next resume the HP-95.32 source-density gate or compute the actual fixed-scale
+symmetry defect.
+
 ## Latest research checkpoint — HP-95.32 (2026-12-02)
 
 Proved a necessary condition for HP-95.30's split graph-density criterion:

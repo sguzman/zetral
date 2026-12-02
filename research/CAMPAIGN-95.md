@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.33 — Audit of the explicit density constant (2026-12-02)
+
+Re-derived the determinant coefficient bound and the level-set argument in
+HP-95.29. The ungrouped coefficient `l1` sum is `8 P S`, the unique extreme
+frequency coefficient has magnitude `P Delta`, and the Cesaro mean-square
+plus threshold estimate gives `m/(4B^2) >= Delta^2/(256 S^2)`. Frequency
+collisions only lower the grouped `l1` upper bound. No algebraic error was
+found. Scoped lead audit only: it does not recheck HP-95.28's analytic error,
+evaluate a zero tuple or threshold, or establish an all-scale obstruction.
+Full note: `research/operators/HP95-33-independent-audit-density-constant.md`.
+
+No Lean, numerical evaluation, independent human review, or RH result. Resume
+the unresolved source-density/symmetry-defect investigation.
+
 ## HP-95.32 — Necessary source-density gate (2026-12-02)
 
 Showed that graph-density of the split domain implies density of
