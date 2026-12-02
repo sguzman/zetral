@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.169 global weighted Gevrey reduction
+
+Derived uniform-in-position and derivative-order Gevrey bounds for the
+strong-dual mollifications from .168. They define a global weighted Gevrey
+class stable under translations and differentiation and continuously
+embedded in `T_theta'`. This sharpens the smooth-null reduction but does not
+bridge the finite-interval synthesis theorem or prove synthesis. Manual
+proof, with no Lean, numerical, or independent human verification. Full note:
+`research/operators/HP03-62-global-weighted-Gevrey-reduction.md`.
+
 ## 2026-12-02 — HP-03.62.162 critical-saddle audit
 
 Re-derived the critical `q=2/epsilon` first-mode saddle after scaling

@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.169 (2026-12-02)
+
+Sharpened the .168 strong-dual mollification reduction: for every compact
+Gevrey-s mollifier, each resulting smooth null solution has uniform-in-
+position and derivative-order bounds `C_a H_a^m (m!)^s exp(a exp(2|x|))`
+for every `a>0`. These functions form a translation- and
+differentiation-invariant global weighted Gevrey class continuously embedded
+in `T_theta'`. The finite-interval weak-synthesis theorem still does not
+transfer: no global tail-weighted theorem preserving the exact strong-dual
+topology and convolution equation has been established. Manual proof; no
+Lean/numerics/human review. Full note:
+`research/operators/HP03-62-global-weighted-Gevrey-reduction.md`.
+
 ## Latest research checkpoint — HP-03.62.168 (2026-12-02)
 
 Compact mollification of any `Psi in T_theta'` converges strongly in the
