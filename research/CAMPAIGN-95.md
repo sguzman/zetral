@@ -3602,3 +3602,89 @@ the saddle error bounds have not been independently reviewed; no Lean proof,
 numerical check, or human review is claimed. Continue with an independent
 contour/remainder audit before treating this as established. Full draft:
 `research/operators/HP03-62-critical-frequency-smoothing-obstruction.md`.
+
+## HP-03.62.156 — Supercritical frequency has no symmetric Fourier strip
+
+For `k_(epsilon,q)(x)=exp(-cosh(2x/epsilon))*cos(exp(q*x))` with
+`q>2/epsilon`, symmetric exponential decay of its Fourier transform would
+give a bounded holomorphic extension to a strip by Fourier inversion. The
+kernel is entire but grows without bound on every sufficiently small
+nonzero horizontal line: the phase contributes `exp(|sin(qh)|exp(qx))`,
+which dominates the envelope `exp(-cos(2h/epsilon)exp(2x/epsilon)/2)`.
+Contradiction. This is an exact no-go for symmetric exponential Fourier
+decay in this supercritical family; it does not rule out one-sided decay or
+other kernels. Full note:
+`research/operators/HP03-62-supercritical-frequency-no-strip.md`.
+
+## HP-03.62.157 — Subcritical chirp real-saddle obstruction
+
+For `0<q<=1/epsilon`, the signed analytic kernel retains strict Fourier
+decay, but convolution with `w` has a phase-aligned sequence on which the
+first theta mode retains the real saddle scale `exp(-D_epsilon R)`. At the
+boundary `q=1/epsilon`, the phase varies at Gaussian width and its limiting
+Gaussian Fourier factor is explicitly positive. The higher theta modes are
+bounded on the real contour by their larger envelope actions. Thus this
+class does not supply the desired smoothing for any of these parameters.
+The saddle localization, Gaussian remainder and discarded tails remain
+manual and need independent review; no synthesis counterexample results.
+Full note:
+`research/operators/HP03-62-subcritical-chirp-real-saddle.md`.
+
+## HP-03.62.158 — Growing-frequency saddle audit
+
+The intermediate range `1/epsilon<q<2/epsilon` has a nearby complex saddle
+with displacement `i*q*P/(H*R)+O((P/R)^2)`. Its additional real damping is
+`q^2*P^2/(2*H*R)+o(P^2/R)`, which is subleading relative to `D*R`; the
+phase is eventually increasing and admits an aligned sequence. A uniform
+real-axis absolute bound controls all higher theta modes with a strict
+leading-action gap. The audit identifies the contour and tail estimates but
+does not provide fully quantified remainder constants, Lean formalization,
+or human review. Full note:
+`research/operators/HP03-62-growing-frequency-independent-audit.md`.
+
+## HP-03.62.159 — Rank-one regularizer dichotomy
+
+For a continuous rank-one operator `R(phi)=a*ell(phi)` on `T_theta`, suppose
+`R` preserves both the Xi-zero subspace `N` and the translate closure `S`.
+If its induced map on `N/S` is nonzero, then `a in N\S` and
+`ell in S^perp`; the range vector is already a nonsynthesized zero-jet
+element, and the functional is a Hahn–Banach separator of `S`. If the range
+lies in `S` or the functional vanishes on `N`, the quotient action is zero.
+Thus rank-one smoothing is circular as a route to synthesis. This does not
+exclude infinite-rank or approximate-identity families. Full note:
+`research/operators/HP03-62-rank-one-regularizer-dichotomy.md`.
+
+## HP-03.62.160 — Integral-kernel zero-row condition
+
+Consider a jointly entire Fourier-side kernel `K(lambda,mu)` acting by
+integration against compatible imaginary-axis transform data. If the
+operator maps the full Xi-zero subspace `N` into itself, testing on
+`L_w*L_g` for every compactly supported smooth `g` shows that each output
+row and its required derivatives annihilate `L_w(i*tau)` times every
+Schwartz-dense Fourier test. Thus those rows vanish identically on the
+divisor and `K=L_w(lambda)H(lambda,mu)`. This is a necessary structural
+condition only. Translate-closure preservation and all-line continuity
+remain open. Full note:
+`research/operators/HP03-62-integral-kernel-zero-row-conditions.md`.
+
+## HP-03.62.161 — Independent subcritical-saddle audit
+
+The substitution `s=exp(2y/epsilon)` turns the first mode into a real
+Laplace integral with phase `s^alpha`, `alpha=q*epsilon/2`. Below
+`alpha=1/2`, a phase-aligned sequence makes the cosine `1+o(1)` across the
+Gaussian window. At `alpha=1/2`, the limiting normalized Gaussian integral
+is strictly positive. A real-axis action bound controls all higher modes.
+This is an alternate manual derivation, not human or Lean verification.
+Full note:
+`research/operators/HP03-62-subcritical-chirp-independent-audit.md`.
+
+## HP-03.62.162 — Independent critical-saddle audit
+
+In the same exponential coordinate, the critical first-mode integral has
+complex action `pi*u^(-epsilon)+(1/2-i)u`. Rotating to
+`arg(u)=arg(1/2-i)/(1+epsilon)` aligns both terms and leaves a unique
+nondegenerate radial minimum. Endpoint arcs are negligible since `S/R->∞`;
+the conjugate pair gives an aligned nonzero sequence. Together with the
+separate uniform higher-mode bound, this supports .155. Manual audit without
+interval constants or human review. Full note:
+`research/operators/HP03-62-critical-frequency-saddle-audit.md`.

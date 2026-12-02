@@ -1,9 +1,11 @@
 # HP-03.62.155 — Critical-frequency smoothing still misses `T_theta`
 
-Date: 2026-12-02. Status: the endpoint `q=2/epsilon` is resolved for the
-analytic signed kernel below: it has exponential Fourier decay, but its
-convolution with `w` fails every theta step. This remains a scoped
-regularizer falsification, not a synthesis counterexample.
+Date: 2026-12-02. Status: provisional manual asymptotic, with separate lead
+audits of the rotated first-mode saddle and real-contour higher-mode bound in
+`HP03-62-critical-frequency-saddle-audit.md` and
+`HP03-62-critical-frequency-independent-audit.md`. This gives a scoped
+regularizer obstruction for the stated kernel, not a synthesis
+counterexample.
 
 ## Question
 
@@ -106,10 +108,11 @@ Their sum therefore has an oscillatory cosine with phase
 `R`, there is a sequence `R_j -> infinity` on which the real part stays
 bounded below by a positive fraction of the saddle magnitude.
 
-The `n`th theta mode replaces `pi` by `pi*n^2`, so its leading action
-constant is multiplied by `n^(2/(1+epsilon))`. Thus every `n>=2` mode has
-a strictly larger real action than `n=1`; the series remainder cannot
-cancel the first-mode contribution. Consequently, along a phase-aligned
+The higher-mode comparison does not rely on exchanging a fixed-mode saddle
+asymptotic with the infinite sum. Instead, on the real contour use
+`|cos(s)|<=1`, `exp(-1/(2s))<=1`, and the real Laplace minimum for every
+`n>=2`; the resulting strict action gap over the complex first-mode action
+is proved in the companion audit. Consequently, along a phase-aligned
 sequence `x_j`,
 
     log |Psi(x_j)| = -Re(K_epsilon,beta) exp(2x_j/(1+epsilon))
@@ -131,9 +134,9 @@ kernel and despite the input `w` lying in the theta-translate span.
   the input is `w`, which is already in that closure, while the smoothed
   output is outside the test space.
 - The contour rotation and leading saddle are direct applications of the
-  standard complex Laplace method. Uniform summation of the full theta-mode
-  remainder is estimated from the increasing action constants; an
-  independent contour review is still desirable.
+  standard complex Laplace method. The two companion notes audit the saddle,
+  endpoint deformation, and all higher modes. Fully quantified remainder
+  constants remain absent; neither Lean nor human review has been done.
 - Manual derivation only; no Lean proof, numerical computation, independent
   human review, or novelty claim.
 

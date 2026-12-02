@@ -6,33 +6,108 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**Next active investigation — infinite-rank zero-preserving regularizers:**
+Rank-one maps are classified in .159: preserving the Xi-zero subspace `N`
+and translate closure `S` gives zero quotient action unless the range
+already supplies a nonsynthesized witness. Test a genuinely infinite-rank
+Fourier-side integral operator
+`A F(lambda)=int K(lambda,mu)F(mu)dmu` against the compatible horizontal-line
+topology in .111. First question: what row-jet conditions on `K(rho,mu)` for
+each Xi zero `rho` are necessary and sufficient for `A(N) subset N`, and can
+they coexist with `A(S) subset S` and strict improvement of the saturated
+quotient indicator? Prerequisites: the .111 seminorm bounds and .63's
+strict/saturated indicator split. Design: derive row-jet conditions
+distributionally; test separable and smooth compact kernels; then falsify
+candidates on `w` and `Q=exp(i*pi*lambda/4)G(lambda)`. Expected information
+gain: an infinite-rank mechanism beyond scalar convolution or a structural
+zero-preservation obstruction. Acceptance: a bounded operator on some `T_a`
+with all three properties, or a no-go theorem for a precisely stated
+kernel class. Verification: independent transform, domain and all-line
+norm audit; no numerical fit or novelty claim.
+
+Completed necessary condition .160: for jointly entire integral kernels
+whose rows define tempered functionals, preservation of `N` forces
+`K(lambda,mu)=L_w(lambda)H(lambda,mu)`. Next characterize which such factored
+kernels preserve `S` on every translate generator and whether a bounded
+approximate-identity family can converge to the identity on `N`; first test
+separable kernels (expected quotient-trivial by .159), then a genuinely
+nonseparable candidate. Full derivation:
+`research/operators/HP03-62-integral-kernel-zero-row-conditions.md`.
+
+**HP-03.62.160 integral-kernel zero-row condition (2026-12-02):** A smooth
+entire Fourier-side kernel mapping the full zero-jet subspace into itself
+must have output rows vanishing on the full Xi divisor, hence factor through
+`L_w(lambda)`. This is necessary only; translate closure and topology bounds
+remain open. Full note:
+`research/operators/HP03-62-integral-kernel-zero-row-conditions.md`.
+
+**HP-03.62.161 subcritical-saddle audit (2026-12-02):** Re-derived the
+`0<q<=1/epsilon` Gaussian limits in the exponential coordinate; the
+boundary factor is strictly positive. Global discarded-tail constants and
+human review remain open. Full note:
+`research/operators/HP03-62-subcritical-chirp-independent-audit.md`.
+
+**HP-03.62.162 critical-saddle audit (2026-12-02):** Re-derived the
+`q=2/epsilon` rotated saddle and endpoint arcs; combined with the real-axis
+mode gap, it supports the scoped obstruction. Fully quantified errors and
+human review remain open. Full note:
+`research/operators/HP03-62-critical-frequency-saddle-audit.md`.
+
+**HP-03.62.159 rank-one regularizer (2026-12-02):** A continuous rank-one
+operator preserving both `N` and `S` has zero action on `N/S`, unless its
+range is itself a nonsynthesized zero-jet witness separated by a functional
+annihilating `S`. This closes only the rank-one shortcut. Full proof:
+`research/operators/HP03-62-rank-one-regularizer-dichotomy.md`.
+
+**HP-03.62.158 growing-frequency audit (2026-12-02):** The saddle expansion
+for `1/epsilon<q<2/epsilon` has a subleading `P^2/R` damping and an eventual
+phase-aligned sequence; a uniform real-contour action bound controls the
+infinite higher-mode sum. This is a manual lead audit without quantified
+constants. Full audit:
+`research/operators/HP03-62-growing-frequency-independent-audit.md`.
+
+**HP-03.62.157 subcritical chirp (2026-12-02):** For
+`exp(-cosh(2x/epsilon))*cos(exp(q*x))`, `0<q<=1/epsilon`, contour shifting
+gives strict Fourier decay, while a real saddle and phase alignment retain
+the unsmoothed `exp(-D R)` tail, including the Gaussian-frequency boundary
+`q=1/epsilon`. An alternate-coordinate lead audit confirms Gaussian scaling
+and the positive boundary factor; fully quantified global tail constants and
+human review remain open. Full notes:
+`research/operators/HP03-62-subcritical-chirp-real-saddle.md`;
+`research/operators/HP03-62-subcritical-chirp-independent-audit.md`.
+
+**HP-03.62.156 supercritical chirp (2026-12-02):** For
+`exp(-cosh(2x/epsilon))*cos(exp(q*x))` with `q>2/epsilon`, symmetric
+exponential Fourier decay would imply a bounded strip extension, contradicted
+by explicit entire-function growth there. This closes the supercritical
+part of this regularizer family only. The next active direction is the
+infinite-rank zero-preserving regularizer investigation specified above. Full
+proof:
+`research/operators/HP03-62-supercritical-frequency-no-strip.md`.
+
 **HP-03.62.155 critical-frequency smoothing (provisional, 2026-12-02):**
 The endpoint kernel `exp(-cosh(2x/epsilon))*cos(exp(2x/epsilon))` has strict
 Fourier decay on a narrow strip; its convolution with `w` is predicted by a
-rotated first-mode saddle to miss every `T_a`. The first-mode calculation is
-written, but the uniform theta-mode remainder and saddle error estimates
-need independent review. Next action: audit the contour deformation,
-phase-aligned sequence, and uniform mode sum; correct or downgrade the claim
-if any gap remains. Acceptance: a rigorous asymptotic with explicit error
-and mode domination, or a documented counterexample to the proposed
-asymptotic. Only after that audit, close this smoothing family by analyzing
-`q>2/epsilon`; exponential Fourier decay there would imply bounded strip
-holomorphy, which the phase/envelope growth may contradict. This is a
-regularizer test only, not the full synthesis criterion. Full draft:
-`research/operators/HP03-62-critical-frequency-smoothing-obstruction.md`.
+rotated first-mode saddle to miss every `T_a`. The all-higher-mode comparison
+is independently audited by a real-contour absolute bound with a strict
+action gap. A separate lead audit checks the first-mode saddle and endpoint
+deformation; fully quantified constants and human review remain open. Next
+move to the infinite-rank zero-preserving operator route. This is a
+regularizer test only, not the full synthesis criterion. Full notes:
+`research/operators/HP03-62-critical-frequency-smoothing-obstruction.md`;
+`research/operators/HP03-62-critical-frequency-independent-audit.md`;
+`research/operators/HP03-62-critical-frequency-saddle-audit.md`.
 
 **HP-03.62.154 growing-frequency smoothing (2026-12-02):** For
 `exp(-cosh(2x/epsilon))*cos(exp(q*x))` with
 `1/epsilon<q<2/epsilon`, the multiplier retains exponential Fourier decay,
 but the complex saddle correction is only `o(R)` relative to the leading
 real action `D R`; a phase-aligned sequence therefore remains outside every
-theta step on input `w`. Independent saddle remainder review is outstanding.
-Next investigate the critical scale `q=2/epsilon`, where oscillation and
-envelope actions have the same order, and test whether Fourier decay survives
-on both contour shifts. Acceptance: full complex-saddle/Stokes analysis,
-all-theta-mode comparison and exact weighted-tail conclusion, or an actual
-kernel/input pair meeting both strict indicator and `T_theta` membership.
-Full note: `research/operators/HP03-62-growing-frequency-smoothing-obstruction.md`.
+theta step on input `w`. A lead audit checks the local saddle/remainder
+structure and uniform higher-mode action gap; fully quantified constants and
+external review remain open. This parameter range is now treated alongside
+the subcritical, critical and supercritical chirps. Full note:
+`research/operators/HP03-62-growing-frequency-smoothing-obstruction.md`.
 
 **HP-03.62.153 fixed-frequency signed smoothing (2026-12-02):** The
 oscillatory kernel `exp(-cosh(2x/epsilon))*cos(omega*x)` retains exponential

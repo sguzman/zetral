@@ -1,16 +1,74 @@
 # Research state
 
-## Latest research checkpoint — HP-03.62.155 (2026-12-02)
+## Latest research checkpoint — HP-03.62.162 (2026-12-02)
 
-Drafted the critical-frequency test
-`k_epsilon(y)=exp(-cosh(2y/epsilon))*cos(exp(2y/epsilon))`. A narrow-strip
-contour shift gives exponential Fourier decay. The first theta mode reduces
-to a generalized Laplace integral; rotation to the saddle ray predicts a
-nonzero conjugate-saddle sequence with decay `exp(-c exp(2x/(1+epsilon)))`,
-outside every theta test step. This is a scoped obstruction to this
-convolution regularizer, not a synthesis counterexample or HP operator.
-Manual derivation only: full theta-mode remainder and contour estimates
-still need independent review; no Lean or numerical verification. Full note:
+Lead-audited the critical chirp saddle at `q=2/epsilon` in the scaled
+variable `s=exp(2y/epsilon)`. The rotated ray has a unique nondegenerate
+radial minimum; endpoint arcs are exponentially small because `S/R->infty`,
+and the conjugate pair has a phase-aligned nonzero sequence. Combined with
+the separate all-higher-mode real-axis bound, this supports the .155 tail
+obstruction. Manual derivation only, without interval bounds or human review.
+Full audit:
+`research/operators/HP03-62-critical-frequency-saddle-audit.md`.
+
+## Previous checkpoint — HP-03.62.161 (2026-12-02)
+
+Re-derived the subcritical real-saddle result in `s=exp(2y/epsilon)`. For
+`alpha=q*epsilon/2<1/2`, phase alignment makes the chirp constant on the
+Gaussian width; at `alpha=1/2` the limiting Gaussian Fourier factor is
+`exp(-lambda^2/(2*phi''(u0)))>0`. Real action scaling controls all higher
+modes. Manual check without full global constants or human review. Full
+audit: `research/operators/HP03-62-subcritical-chirp-independent-audit.md`.
+
+## Previous checkpoint — HP-03.62.160 (2026-12-02)
+
+For a jointly entire Fourier-side integral kernel preserving the Xi-zero
+subspace, testing on transforms `L_w L_g` with compact smooth `g` forces
+every output row to vanish on the full Xi divisor. Thus `K(lambda,mu)` must
+factor as `L_w(lambda)H(lambda,mu)`. This is necessary for zero preservation,
+not sufficient for translate-closure preservation or boundedness. Manual
+distribution/Fourier argument, no Lean or human review. Full note:
+`research/operators/HP03-62-integral-kernel-zero-row-conditions.md`.
+
+## Previous checkpoint — HP-03.62.158 (2026-12-02)
+
+Audited the intermediate chirp regime `1/epsilon<q<2/epsilon`. The local
+complex saddle has displacement `i*q*P/(H*R)+O((P/R)^2)`, adds damping
+`q^2*P^2/(2*H*R)+o(P^2/R)=o(R)`, and its phase crosses infinitely many
+aligned values. A real-contour absolute bound proves uniform suppression of
+all higher theta modes. Manual lead audit; fully quantified constants, Lean
+formalization and human review remain absent. Full note:
+`research/operators/HP03-62-growing-frequency-independent-audit.md`.
+
+## Previous checkpoint — HP-03.62.157 (2026-12-02)
+
+For `k_(epsilon,q)(y)=exp(-cosh(2y/epsilon))*cos(exp(q*y))`,
+`0<q<=1/epsilon`, strict Fourier decay follows from a narrow strip shift,
+but a real Laplace saddle and phase-aligned sequence preserve the
+`exp(-D R)` convolution tail, including the Gaussian-width boundary
+`q=1/epsilon`. The real-contour higher-mode bound gives a strict action gap.
+This is a scoped regularizer obstruction only. Manual asymptotic; saddle
+localization and discarded-tail estimates need independent audit; no Lean,
+numerical, or human review. Full note:
+`research/operators/HP03-62-subcritical-chirp-real-saddle.md`.
+
+## Previous checkpoint — HP-03.62.156 (2026-12-02)
+
+For `q>2/epsilon`, symmetric exponential Fourier decay is impossible:
+Fourier inversion would yield a bounded strip extension, contradicted by
+growth of the entire kernel on every sufficiently small nonzero horizontal
+line. This does not exclude asymmetric decay or other regularizers. Exact
+manual proof, no Lean or numerical check. Full note:
+`research/operators/HP03-62-supercritical-frequency-no-strip.md`.
+
+## Previous checkpoint — HP-03.62.155 (2026-12-02)
+
+The critical-frequency kernel retains exponential Fourier decay, while a
+rotated first-mode saddle predicts convolution with `w` outside every theta
+test step. The higher-mode comparison is independently audited by a
+real-contour absolute bound and strict action gap; the first-mode saddle and
+contour-tail estimates remain manual. This is a scoped regularizer
+obstruction, not a synthesis counterexample or HP operator. Full derivation:
 `research/operators/HP03-62-critical-frequency-smoothing-obstruction.md`.
 
 ## Previous checkpoint — HP-03.62.154 (2026-12-02)

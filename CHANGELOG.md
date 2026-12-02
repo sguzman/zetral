@@ -1,17 +1,83 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.162 critical-saddle audit
+
+Re-derived the critical `q=2/epsilon` first-mode saddle after scaling
+`s=exp(2y/epsilon)`. The rotated ray has a nondegenerate radial minimum,
+the finite endpoint is exponentially negligible, and the conjugate saddles
+produce a phase-aligned sequence. Combined with the real-axis higher-mode
+bound, this supports the scoped .155 obstruction. Manual audit only. Full
+note: `research/operators/HP03-62-critical-frequency-saddle-audit.md`.
+
+## 2026-12-02 — HP-03.62.161 subcritical-saddle audit
+
+Independently re-derived the `0<q<=1/epsilon` phase alignment in the
+exponential coordinate. Below Gaussian width the phase is asymptotically
+constant; at the boundary its Gaussian transform is strictly positive.
+Higher modes retain a strict real action gap. Manual audit, with global tail
+constants and human review still open. Full note:
+`research/operators/HP03-62-subcritical-chirp-independent-audit.md`.
+
+## 2026-12-02 — HP-03.62.160 integral-kernel zero-row condition
+
+For an entire Fourier-side integral kernel preserving the Xi-zero subspace,
+tested it on transforms `L_w L_g` with compactly supported smooth `g` and
+derived that every output row must vanish on the full Xi divisor. Hence the
+kernel factors as `L_w(lambda) H(lambda,mu)`. This is necessary for
+zero-preservation but does not settle translate-closure preservation or
+boundedness. Full note:
+`research/operators/HP03-62-integral-kernel-zero-row-conditions.md`.
+
+## 2026-12-02 — HP-03.62.159 rank-one regularizer dichotomy
+
+Showed that a continuous rank-one map preserving both the Xi-zero subspace
+and the translate closure has zero induced action on their quotient unless
+its range vector is already a nonsynthesized zero-jet witness. This rules
+out rank-one smoothing as an independent shortcut; infinite-rank operators
+remain open. Full note:
+`research/operators/HP03-62-rank-one-regularizer-dichotomy.md`.
+
+## 2026-12-02 — HP-03.62.158 growing-frequency saddle audit
+
+Audited the intermediate chirp regime `1/epsilon<q<2/epsilon`: the complex
+saddle displacement and subleading damping are consistent, and an absolute
+real-contour bound controls the full higher-mode sum with a strict action
+gap. This remains a manual saddle audit without quantified constants, Lean
+formalization, or human review. Full audit:
+`research/operators/HP03-62-growing-frequency-independent-audit.md`.
+
+## 2026-12-02 — HP-03.62.157 real-saddle chirp obstruction
+
+Extended the signed analytic smoothing test to `0<q<=1/epsilon`. A real
+Laplace saddle and phase-aligned sequence retain the slow `exp(-D R)` tail,
+including the boundary where the phase varies at Gaussian width. A real
+absolute-value estimate controls all higher theta modes. This is scoped to
+the stated kernel and input, with local saddle and tail remainders still
+awaiting independent audit. Full note:
+`research/operators/HP03-62-subcritical-chirp-real-saddle.md`.
+
+## 2026-12-02 — HP-03.62.156 supercritical Fourier-strip obstruction
+
+Proved that `exp(-cosh(2x/epsilon))*cos(exp(q*x))` cannot have symmetric
+exponential Fourier decay when `q>2/epsilon`: such decay would give a bounded
+holomorphic strip extension, while the explicit entire kernel is unbounded
+on every sufficiently small nonzero horizontal line. This closes only the
+supercritical part of this kernel family. Full note:
+`research/operators/HP03-62-supercritical-frequency-no-strip.md`.
+
 ## 2026-12-02 — HP-03.62.155 provisional critical-frequency analysis
 
 Analyzed the endpoint kernel `exp(-cosh(2x/epsilon))*cos(exp(2x/epsilon))`.
-The draft predicts that it retains exponential Fourier decay on a sufficiently narrow strip, but
+It retains exponential Fourier decay on a sufficiently narrow strip, but
 after `s=exp(2y/epsilon)` its first theta mode is a generalized Laplace
 integral with a nondegenerate rotated saddle. The conjugate saddle pair is
 nonzero along a sequence and decays only like `exp(-c exp(2x/(1+epsilon)))`,
 so the convolution lies in no theta step. The critical frequency therefore
 does not salvage the universal smoothing route. Manual contour/Laplace
-derivation; the full mode remainder and saddle errors remain unreviewed.
-Full note:
+derivation; a separate real-contour audit proves the higher-mode action gap,
+while first-mode saddle and contour errors remain manual. Full notes:
 `research/operators/HP03-62-critical-frequency-smoothing-obstruction.md`.
+`research/operators/HP03-62-critical-frequency-independent-audit.md`.
 
 ## 2026-12-02 — HP-03.62.154 growing-frequency smoothing obstruction
 

@@ -1,8 +1,9 @@
 # HP-03.62.154 — Growing-frequency analytic smoothing still misses `T_theta`
 
-Date: 2026-12-02. Status: a scale-dependent signed kernel is excluded on
-the theta generator for the parameter range `1/epsilon < q < 2/epsilon`;
-the critical and faster-frequency ranges remain open.
+Date: 2026-12-02. Status: the scale-dependent signed kernel is excluded on
+the theta generator for `1/epsilon < q < 2/epsilon`. A separate lead audit
+checks the saddle correction and all-mode comparison; fully quantified
+remainder constants and human review remain absent.
 
 ## Question
 
@@ -93,13 +94,17 @@ phase is `P+o(P)` and has derivative asymptotic to
 
     log |Psi(x_n)| = -D*R_n + o(R_n).
 
-The rest of the real contour has an absolute action gap of order `R` away
-from the unique envelope minimum; the negative tail and the region
-`y >= x` have faster actions. Higher theta modes replace `pi` by
-`pi*n^2`, giving a strictly larger minimum action, so they cannot cancel
-the first-mode contribution. These are the standard steepest-descent
-remainder conditions for this parameter range; the uniform complex-saddle
-error and phase monotonicity should receive independent review.
+The real contour is shifted by `O(P/R)` through the nearby complex saddle.
+Because `P/R->0`, both positive envelope terms retain positive real part
+on the deformation. In the positive tail the envelope grows as
+`exp(2y/epsilon)`, faster than the contour phase growth
+`O((P/R)*exp(q*y))` since `q<2/epsilon`; the negative tail is controlled
+by `exp(2*(x-y))`. The omitted negative exponential in `cosh(2y/epsilon)`
+and the theta coefficient correction are `O(R^(-1))` at the saddle. The
+lead audit in `HP03-62-growing-frequency-independent-audit.md` checks the
+local saddle remainder and uses a uniform real-contour action bound for
+every higher theta mode, rather than interchanging fixed-mode asymptotics
+with the infinite sum.
 
 Because `exp(2x_n)=R_n^(1+epsilon)`, for every `a>0`,
 
@@ -112,14 +117,15 @@ theta-translate span.
 ## Scope and next gate
 
 - This falsifies one growing-frequency signed regularizer for
-  `1/epsilon<q<2/epsilon`; it does not settle `q=2/epsilon`, `q>2/epsilon`,
-  several-carrier cancellation, or non-translation-invariant smoothing.
+  `1/epsilon<q<2/epsilon`; separate notes treat `q<=1/epsilon` and the
+  critical and supercritical cases. It does not settle several-carrier
+  cancellation or non-translation-invariant smoothing.
 - The Fourier-decay range ends at `q<2/epsilon` because beyond that the
   oscillatory factor can dominate the complex-shift decay of the kernel.
 - It gives no nonsynthesized zero-jet vector and does not refute full
   spectral synthesis.
-- The saddle expansion is manual and uses no numerical evidence. It is not
-  Lean checked, independently human reviewed, or claimed novel.
+- The saddle expansion and contour bounds are manual. The lead audit is not
+  Lean checked or independently human reviewed, and no novelty is claimed.
 
 Literature: Hedenmalm, *Spectral interpretation of Riemann zeta zeros*,
 [arXiv:2606.17494](https://arxiv.org/abs/2606.17494), Eq. (1.2.3);
