@@ -24,11 +24,16 @@ is compatible with Zetral's `B3-10` local-to-global scalar sampling model;
 the paper's local spectral weights converge to analytic zero multiplicity,
 while the scalar operator still has one eigendirection per distinct zero.
 HP-03.62.180 derives the candidate unitary by matching the Herglotz measure
-and factoring the de Branges kernel. Now independently verify its canonical
-spectral-transform normalization, endpoint/boundary condition, full operator
-domain, and transported inverse-compression identity. Acceptance: the
-intertwining identity on a core plus closed-operator/domain equality, or a
-precise obstruction. Matching zeros or kernel weights alone do not pass.
+and factoring the de Branges kernel. HP-03.62.181 gives a nested-space
+density argument for onto-ness and resolves the Herglotz/`pi` normalization;
+it records Suzuki's warning that fixed finite-interval maps are proper
+subspaces. Suzuki Propositions 5.4–5.5 and 7.2 identify the local transform,
+phase-`pi` endpoint parameter and global Weyl limit. The closed domain is
+the coordinate-multiplier domain, and B3-10's inverse-compression identity
+transports by conjugation. This closes the source-level conditional
+synthesis. It is not a zero-free operator, Lean proof, novelty claim, or
+independent human review. Full record:
+`research/operators/HP03-62-explicit-weil-canonical-unitary.md`.
 Source records: `research/operators/HP03-62-explicit-local-hamiltonian-audit.md`
 and `research/operators/HP03-62-explicit-weil-canonical-unitary.md`.
 
@@ -48,10 +53,15 @@ not just a growth estimate. Full derivation:
 HP-03.62.178 sharpens this with a fixed-step estimate of order
 `epsilon^(-(N_A+k+1))`; point-supported derivatives show the power is sharp
 on the full dual. This does not address the theta-nullspace. Do not seek a
-uniform pointwise bound without using the null equation. Next test whether
-that equation improves the scale rate for divisor modes and finite mode
-combinations; a counterexample must itself be theta-null. See
-`research/operators/HP03-62-regularization-scale-growth.md`.
+uniform pointwise bound without using the null equation. HP-03.62.182 proves
+a uniform bound for absolutely rapidly summable real-divisor modes;
+HP-03.62.183 constructs a full zero-measure theta-null functional outside
+that class with mollifier growth `epsilon^(-1) log(1/epsilon)`. Determine
+whether any theta-null functional reaches the generic upper exponent or prove
+a null-specific bound in terms of intrinsic dual order. See
+`research/operators/HP03-62-regularization-scale-growth.md` and
+`research/operators/HP03-62-divisor-mode-mollifier-bound.md` and
+`research/operators/HP03-62-zero-measure-null-mollifier-growth.md`.
 
 **Parallel operator route — fixed-scale quotient symmetry defect:**
 HP-95.20 reduces symmetry to

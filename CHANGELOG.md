@@ -1,5 +1,24 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.181–183 operator audit and theta-null rates
+
+Closed the source-level conditional identification of Suzuki's local-Weil
+half-line canonical system with Zetral's global scalar Weil operator. Matched
+the Herglotz measure and `1/sqrt(pi)` conventions, used the nested local-space
+chain and global sampling density to justify the onto transform, and checked
+the phase-`pi` boundary parameter and transported domain/compression. This
+remains RH-conditional and based on cited theorems, not a zero-independent
+construction or independent human/Lean verification. Then proved uniform
+mollifier derivative bounds for theta-null functionals given by absolutely
+rapidly summable real Xi-divisor modes with all polynomial coefficient
+moments. Then under RH constructed the full zero-measure theta-null functional
+and proved its mollifier averages grow at least as `epsilon^(-1) log(1/epsilon)`.
+This disproves uniform scale boundedness for the full nullspace but does not
+attain the generic upper exponent or establish spectral synthesis. Full
+records: `research/operators/HP03-62-explicit-weil-canonical-unitary.md`,
+`research/operators/HP03-62-divisor-mode-mollifier-bound.md`, and
+`research/operators/HP03-62-zero-measure-null-mollifier-growth.md`.
+
 ## 2026-12-02 — HP-95.30 source normal equation and split core
 
 Expressed the co-Poisson projection through a weighted Fourier-source normal

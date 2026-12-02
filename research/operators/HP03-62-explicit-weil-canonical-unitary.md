@@ -1,7 +1,8 @@
 # HP-03.62.180 — Canonical-system and global Weil operators are unitarily equivalent
 
 Date: 2026-12-02. Status: conditional exact unitary synthesis from cited
-results; manual derivation, not independent review or formal verification.
+results and a nested-space range argument; manual derivation, not independent
+review or formal verification.
 
 ## Question
 
@@ -67,12 +68,46 @@ be B3-09's unitary Cauchy-transform map. The composition
 
     U = M_F C_mu S : H_W -> H(E)
 
-is an explicit unitary in the de Branges model. The local preprint identifies
-the Weyl function of its half-line system with `q` under RH and proves the
-system is limit point at infinity. The canonical-system spectral transform
-`F_H` is therefore unitary onto its scalar spectral space. Its spectral
-measure is the Herglotz measure of `q`. With the representation
-`q(z)=integral (t-z)^(-1) d mu(t)`, B3-09 computes it exactly as `mu`.
+is an explicit unitary in the de Branges model. Suzuki's Proposition 7.2
+identifies the half-line Weyl function with `q` under RH; Proposition 4.2
+supplies limit point at infinity. The Herglotz representation convention in
+that paper is
+
+    q(z)=c+dz+integral ((t-z)^(-1)-t/(1+t^2)) d nu(t).
+
+B3-09's symmetric paired product gives `c=d=0` and exactly `nu=mu`. Thus the
+half-line spectral measure is `mu`, with no extra `pi` factor. The
+`1/sqrt(pi)` in `C_mu` belongs only to the Cauchy-RKHS feature convention
+`K_q=(q(z)-conjugate(q(w)))/(pi(z-conjugate(w)))`; it does not rescale the
+spectral measure or canonical-system spectral transform.
+
+Onto-ness needs more than knowing that finite-interval transforms are
+isometries into `L^2(mu)`. Suzuki's Proposition 7.1 and §7.1 show that
+`mu_xi` is nonorthogonal for every fixed finite interval, so its
+finite-interval image is a proper closed subspace. Instead use the
+compatible *chain* of local spaces. On each interval `[0,L_a]`, the
+canonical Weyl transform is unitary onto the de Branges space with kernel
+`J_a` (Suzuki §§4.2, 5.2). These are the local Weil spaces and embeddings
+used in B3-10. On their common test-function core, Suzuki's local transform
+is the Fourier transform `u -> uhat`; restriction to the zero support is
+exactly B3-10's sampling map. Their union is dense in the global Weil
+completion by its definition, while `L_a` tends to infinity (`L_a >= 2a`).
+B3-10's global sampling map is onto `L^2(mu)`. Therefore the compatible
+canonical transforms extend from this dense union to an isometry with dense
+range in `L^2(mu)`, hence a unitary `F_H`. This chain argument, not a fixed
+finite-interval map, justifies the range claim.
+
+The endpoint convention also matches: Suzuki Proposition 5.5 identifies
+phase `pi` with right-end parameter `r=0`, whose finite-interval Weyl
+quotient is `U_12/U_22`; Proposition 7.2 identifies the limiting global
+extension as the Weyl function `q`. These are precisely the local phase-`pi`
+operators and global Weyl choice used in B3-10. The spectral theorem then
+identifies both operators with multiplication by `t` on the same `L^2(mu)`.
+Its domain is exactly `{g: integral t^2 |g(t)|^2 d mu(t)<infinity}`. Since
+B3-10's compression is an equality of bounded inverses on the local
+phase-`pi` space, conjugating by the unitary gives the same identity in the
+half-line model, with local embedding transported as `F_H^(-1) S j_a`.
+
 Consequently
 
     U_H = F_H^(-1) S : H_W -> K(H)
@@ -140,12 +175,36 @@ The source and formula checks completed in this batch are:
 2. Verify `S` is onto `L^2(mu)` and that `C_mu` has dense range at every
    support point, including multiple zeros.
 3. Verify that the whole-half-line system is limit point and has Weyl
-   function `q`; Suzuki's Proposition 7.2 supplies this under RH.
-4. Check the canonical spectral transform and B3-10 compression with the
-   full unitary composition; do not infer either from spectrum alone.
+   function `q`; Suzuki's Propositions 4.2 and 7.2 supply this under RH.
+4. Establish onto-ness by the compatible local chain and global density
+   argument above. Fixed finite-interval maps are not onto `L^2(mu)`.
+5. Transport B3-10's compression with the full unitary composition; do not
+   infer it from matching spectra alone.
 
-The remaining work is a proof-level audit of the canonical spectral
-transform normalization and the domain/intertwining formula in steps 2 and
-4. No numerical calculation is needed. If the transform is only an isometry
-onto a proper subspace under the source's endpoint convention, the result
-would reduce to a partial embedding, not unitary equivalence.
+This completes the source-level compatibility and endpoint check for this
+conditional synthesis. It is not an independent reconstruction of the
+canonical transform, a Lean proof, or a human-reviewed proof. No numerical
+calculation is needed. The result remains conditional on RH and the cited
+local/global Weil theorems.
+
+## Source audit addendum (2026-12-02)
+
+Suzuki, arXiv:2611.33001v1, §§4.2–4.3 defines the Weyl-function Herglotz
+measure with kernel `(t-z)^(-1)-t/(1+t^2)` and states that the half-line
+canonical-system spectral measure is the spectral measure of its Weyl
+function. Proposition 4.2 gives limit point for trace-normalized half-line
+systems; Proposition 7.2 identifies `Q_xi` as the Weyl function under RH.
+Its §7.1 explicitly warns that `mu_xi` is nonorthogonal on every fixed
+finite local space, so a finite-interval isometry is not onto. The onto
+argument above instead uses the half-line chain and B3-10 global density.
+This corrects the earlier shorthand that limit point alone had established
+surjectivity. Suzuki Proposition 5.5 also fixes phase `pi` as parameter
+`r=0`; Proposition 7.2 identifies the half-line limit as `Q_xi`, settling
+the boundary convention in the cited model. The full composition is a
+source-checked conditional result, not an independent proof.
+
+Primary source: Suzuki, *The Local Weil Explicit Formula and Related
+Structures*, arXiv:2611.33001v1, §§4.2–4.3, Propositions 5.2, 5.4–5.5,
+§§7.1–7.2,
+https://arxiv.org/abs/2611.33001. Global density and sampling normalization:
+`research/operators/B3-10-arithmetic-compression-transport.md`.

@@ -1,5 +1,48 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.183 (2026-12-02)
+
+Constructed under RH a nonzero theta-null functional by summing Fourier
+evaluations over the full zero measure with weights `m_gamma`. It is
+continuous on each test step by `sum m_gamma/gamma^2<infinity`, but lies
+outside HP-03.62.182's rapidly summable coefficient class. A compactly
+supported positive-definite mollifier has nonnegative Fourier multiplier;
+Riemann–von Mangoldt then gives a lower bound of order
+`epsilon^(-1) log(1/epsilon)` at the origin. Thus generic point-supported
+counterexamples are not the only source of scale blowup: the exact
+theta-nullspace itself has unbounded averages. This does not attain the
+generic upper exponent or establish full synthesis. Full proof:
+`research/operators/HP03-62-zero-measure-null-mollifier-growth.md`.
+
+## Latest research checkpoint — HP-03.62.182 (2026-12-02)
+
+Proved an epsilon-uniform weighted derivative bound for theta-null
+functionals represented by absolutely summable real Xi-divisor modes with
+all polynomial coefficient moments finite. Their mollifier is the Fourier
+series multiplied termwise by the bounded factor `M(epsilon*gamma)`; it
+converges uniformly with every fixed derivative as epsilon tends to zero.
+This contrasts with HP-03.62.178's sharp generic blowup, whose point-supported
+derivatives are not generally theta-null. The result does not classify the
+full nullspace or prove synthesis. Full derivation:
+`research/operators/HP03-62-divisor-mode-mollifier-bound.md`.
+
+## Latest research checkpoint — HP-03.62.181 (2026-12-02)
+
+Audited the onto/normalization step in HP-03.62.180. Suzuki's half-line Weyl
+function has Herglotz measure exactly `mu=sum m_gamma delta_gamma`; the
+`1/sqrt(pi)` belongs only to the Cauchy-RKHS feature convention. Fixed finite
+local transforms are not onto `L^2(mu)` (Suzuki §7.1), so limit point or
+finite-interval isometry alone is insufficient. The half-line range is
+instead justified conditionally by compatibility of the nested canonical
+Weyl transforms with the local Weil spaces, density of their union in the
+global Weil completion, and B3-10's onto global sampling map. This supports
+the full unitary and domain transport under RH. Suzuki Proposition 5.5 fixes
+phase `pi` as endpoint parameter `r=0`, and Proposition 7.2 identifies the
+half-line Weyl limit, so the cited endpoint convention matches B3-10. This
+closes the source-level audit, not an independent proof or Lean verification.
+No numerical verification, human review, or novelty claim. Full audit:
+`research/operators/HP03-62-explicit-weil-canonical-unitary.md`.
+
 ## Latest research checkpoint — HP-03.62.180 (2026-12-02)
 
 Composed the local Weil canonical-system Weyl function with Zetral's global
