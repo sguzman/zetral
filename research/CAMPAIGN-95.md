@@ -3370,3 +3370,14 @@ uniqueness then forces all coefficients to vanish for a seed nonzero on the
 Xi divisor. Strong convergence alone has not been shown to imply (LS); this
 does not close the general unbounded-order problem. Full proof and exact
 condition: `research/operators/HP03-62-variable-order-laplace-uniqueness.md`.
+
+## HP-03.62.140 — Laplace averaging is not continuous through `T_theta`
+
+For any nonzero compact seed, its causal exponential translate average has a
+nonzero exponential tail for generic real Laplace parameter `s>0`; this
+function belongs to no double-exponential test step `T_a`. Therefore strong
+convergence in `T_theta'` cannot be paired with that average by continuity,
+so the weighted summability hypothesis (LS) in .139 does not follow from
+that naive interchange. This is a topology obstruction to one proof route,
+not a counterexample to (LS) or to synthesis. Full calculation:
+`research/operators/HP03-62-laplace-average-outside-test-space.md`.

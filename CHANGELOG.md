@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.140 Laplace-topology obstruction
+
+The causal Laplace average of a compact seed has only exponential decay and
+is outside `T_theta`, so strong-dual convergence cannot justify that
+translate-orbit integral by continuity. This blocks one route to deriving
+the variable-order summability condition, not the condition itself. Full
+calculation: `research/operators/HP03-62-laplace-average-outside-test-space.md`.
+
 ## 2026-12-02 — HP-03.62.139 variable-order pole uniqueness
 
 Extended Laplace-pole uniqueness to unbounded finite jet orders under a

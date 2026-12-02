@@ -2382,3 +2382,14 @@ not been shown to imply (LS); the general unbounded-order and full-dual
 cases remain open. Conditional manual proof; no RH assumption, operator,
 Lean proof, or independent human review. Full note:
 `research/operators/HP03-62-variable-order-laplace-uniqueness.md`.
+
+## HP-03.62.140 — Laplace average falls outside `T_theta` (2026-12-02)
+
+For nonzero compact `phi`, the causal average
+`Psi_s(x)=integral_0^infinity exp(-st)phi(x-t)dt` has tail
+`C_s exp(-sx)` for generic real `s>0`, with `C_s!=0`. The weighted seminorm
+`exp(a exp(2x))|Psi_s(x)|` diverges for every `a>0`, so `Psi_s` is not in
+`T_theta`. Strong-dual convergence therefore cannot justify the scalar
+Laplace transform by continuity on this averaged test vector. This blocks
+one automatic derivation of (LS), not the condition itself. Exact
+calculation: `research/operators/HP03-62-laplace-average-outside-test-space.md`.

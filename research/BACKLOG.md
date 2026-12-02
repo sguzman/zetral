@@ -36,6 +36,15 @@ strong-dual convergence and theta-nullity—or exhibit a counterexample.
 General `T_theta'` functionals remain the acceptance target. Full criterion:
 `research/operators/HP03-62-variable-order-laplace-uniqueness.md`.
 
+**HP-03.62 Laplace-topology audit (2026-12-02):** The causal Laplace
+average of a nonzero compact seed has an exponential tail and lies outside
+every `T_a`. Strong-dual convergence therefore cannot be passed through
+that integral by continuity. The (LS) condition remains a valid sufficient
+gate; derive it using bounded-set estimates or a topology-compatible
+regularization, or find a counterexample. Do not infer its failure from this
+topology obstruction. Details:
+`research/operators/HP03-62-laplace-average-outside-test-space.md`.
+
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
 replayed it. This removes the real-zero gate from the theta-translate quotient
