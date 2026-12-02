@@ -2329,3 +2329,18 @@ one infinite-sum route to non-tempered obstructions; unbounded jet orders,
 complex zeros, conditional sums and general dual functionals remain open.
 Manual proof; no Lean or external human review. Full note:
 `research/operators/HP03-62-strong-limits-of-real-divisor-jets.md`.
+
+## HP-03.62.136 — Strong-convergent complex divisor jet series are excluded
+
+Extended the ordered-series argument to the full complex Xi divisor without
+assuming RH. For uniformly bounded jet order, strong convergence forces
+polynomial coefficient growth using modulated compact tests uniform over
+the fixed strip containing all Xi zeros. Pairing the series with a compact
+seed gives an exponential series whose Laplace transform is meromorphic,
+with isolated poles at the Xi zeros. If the seed transform is nonzero at
+every divisor point and the translate pairing vanishes, pole uniqueness
+forces all coefficients to vanish. Thus ordered strongly convergent
+bounded-order jet series cannot be non-tempered common annihilators.
+Unbounded orders and general dual functionals remain open. Manual proof;
+no RH assumption, Lean, numerical verification, or operator construction.
+Full note: `research/operators/HP03-62-complex-divisor-series-uniqueness.md`.

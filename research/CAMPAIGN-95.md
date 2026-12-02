@@ -3319,3 +3319,19 @@ zeros, conditional sums and general functionals are not covered. Manual
 proof, no Lean, numerical or external human verification, no operator/RH
 conclusion or novelty claim. Full note:
 `research/operators/HP03-62-strong-limits-of-real-divisor-jets.md`.
+
+## HP-03.62.136 — Strongly convergent complex-divisor jet series
+
+For ordered strong-dual partial sums of Fourier jets at complex Xi zeros
+with uniformly bounded order, coefficient vectors are polynomially bounded
+by modulated compact-test probes. If the limit annihilates translates of a
+compact seed whose transform is nonzero at all complex Xi zeros, the
+translate pairing is an exponential series. Its Laplace transform extends
+meromorphically with poles at the divisor points; vanishing on real
+translations forces all principal parts, hence all jet coefficients, to
+vanish. This is unconditional with respect to RH, but covers only ordered
+strongly convergent series of uniformly bounded jet order. General dual
+functionals and unbounded-order sums remain open. Manual proof, no external
+human/Lean review, numerical evidence, operator construction or novelty
+claim. Full note:
+`research/operators/HP03-62-complex-divisor-series-uniqueness.md`.

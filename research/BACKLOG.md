@@ -130,11 +130,12 @@ weighted zero-set synthesis problem. Full result:
   `research/operators/HP03-62-finite-exponential-annihilator-classification.md`,
   and `research/operators/HP03-62-strong-limits-of-real-divisor-jets.md`.
 - **Next experiment:** Under the strengthened all-complex-zero seed
-  condition, investigate unbounded-order jet sums and their strong-dual
-  convergence, then complex-divisor sums and possible conditional
-  cancellation. In parallel, seek a weighted division/synthesis theorem
-  for the full dual or a genuine non-tempered common annihilator. Keep the
-  acceptance criterion unchanged: resolve all of `T_theta'`.
+  condition, HP-03.62.136 rules out ordered strong limits of complex-divisor
+  jets with uniformly bounded order by Laplace-pole uniqueness. Next
+  investigate unbounded-order jet sums and strong-dual convergence, plus
+  non-series functionals in the full dual. Seek a weighted division/
+  synthesis theorem or a genuine common annihilator. The acceptance gate
+  remains the entire `T_theta'`, not a restricted series class.
 - **Literature scope:** Pilipović–Prangoski–Vindas (arXiv:1507.08331,
   Theorem 5.8) provide convolution criteria in quasianalytic
   Gelfand–Shilov duals, including Fourier hyperfunctions as a special case;
