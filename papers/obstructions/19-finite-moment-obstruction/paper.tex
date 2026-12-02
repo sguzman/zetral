@@ -7,7 +7,7 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \title{Pole Restoration and Moment-Based Spectral Tests for Localized Weil Operators}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.4 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.5 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -731,6 +731,162 @@ not a new general trace theorem.
 No heat curve, arithmetic certificate or
 independent proof verification is claimed.
 
+\section{Analytic pole vectors on the supported Sobolev scale}
+Let $E$ denote zero extension, $Q$ multiplication
+by $1_I$ on the full line, and $X_s$ the subspace of
+$H^s(\mathbb R)$ supported on $\overline I$, using
+the full-line Bessel norm. Fix $s_0=1/4$.
+The classical Shamir--Strichartz half-space
+indicator multiplier theorem gives boundedness of
+$Q$ on $H^{s_0}$ by composing two translated and
+reflected half-line multipliers. Interpolation
+on the full-line Bessel scale with $L^2$ gives
+a common bound $M\ge1$ for $0\le s\le s_0$,
+independent of the interval. Restriction to the
+supported subspaces occurs only after interpolation;
+no interpolation theorem for those subspaces
+is needed.
+
+For $s>0$, supported vectors lie in the logarithmic
+form domain by inward dilation and smooth
+mollification, converging in $H^s$ and hence
+in the weaker log norm. The full-line multiplier
+$\alpha(D)$ sends such vectors to $L^2$,
+and the form representation identifies the
+operator action with $Q\alpha(D)E$.
+For $0<\delta\le s\le s_0$ the logarithmic
+symbol estimate yields
+\[
+\|Q\alpha(D)v\|_{H^{s-\delta}}
+\le MC_\alpha(1+\delta^{-1})\|v\|_{H^s}.
+\]
+Indeed $|\alpha(\omega)|\le C_\alpha
+(1+\log\sqrt{1+\omega^2})$, and
+$\sup_{y\ge0}ye^{-\delta y}=1/(e\delta)$.
+The constant $C_\alpha$ in this estimate may
+be chosen independently of the heat-integral
+constant in the earlier gap estimate.
+Each supported compressed shift has $H^s$
+norm at most $M$; summing the finitely many
+prime shifts bounds the prime perturbation.
+The pole vectors have bounded-variation zero
+extensions with $O(|\omega|^{-1})$ Fourier
+tails, so they are in $X_{s_0}$. Their rank-one
+operators are bounded on every $X_s$ uniformly
+in this index range at fixed window.
+
+For $B=T$ or its restored parity restriction
+we therefore have a fixed-window constant
+$C_a\ge1$ such that
+\[
+\|EBf\|_{H^{s-\delta}}\le
+(C_a/\delta)\|Ef\|_{H^s}.
+\]
+For $v\in X_{s_0}$ use $n$ successive losses
+$\delta=s_0/n$. Every input index is strictly
+positive, so all iterates are in the required
+operator domains. Consequently
+\[
+\|B^n v\|_2\le (C_an/s_0)^n\|v\|_{H^{s_0}}
+\le K_a^n n!\|v\|_{H^{s_0}},
+\qquad K_a=eC_a/s_0 .
+\]
+The last inequality is $n!\ge(n/e)^n$.
+Here and below a supported vector is identified
+with its restriction to the interval.
+Spectral Cauchy--Schwarz gives for the measure
+$\mu_v$ of $B$ at $v$,
+\[
+\int|\lambda|^n\,d\mu_v(\lambda)
+\le\|v\|_2\|v\|_{H^{s_0}}K_a^n n!.
+\]
+Tonelli then gives a finite absolute exponential
+moment at every radius $r<1/K_a$.
+Spectral calculus and local dominated differentiation
+give norm holomorphy of $e^{-zB}v$ for
+$\Re z>-1/(2K_a)$ and scalar holomorphy of
+$\langle e^{-zB}v,v\rangle$ for
+$\Re z>-1/K_a$. The scalar derivatives at zero
+are the signed moments. These are analytic-vector
+statements, not operator-norm analyticity of the
+heat semigroup at zero. No uniform radius as
+$a\to\infty$ or numerical multiplier norm is
+established. The imported indicator multiplier
+theorem is classical \cite{Indicator}.
+
+\section{Convergent relative heat germ and inverse moment recurrence}
+In one parity sector take $B=T+\sigma u\otimes u$,
+$\sigma=2$ or $-2$, and put
+$m_j=\langle T^j u,u\rangle$ and
+$g(t)=\langle e^{-tT}u,u\rangle$.
+The preceding analytic-vector estimate gives
+$g(t)=\sum_{j\ge0}(-1)^jm_jt^j/j!$ near zero.
+For positive time the bounded-perturbation
+Dyson expansion of the relative heat operator
+converges in trace norm after removing its
+zeroth term: the $k$th term is bounded by
+$|\sigma|^k\|u\|^{2k}e^{t\max(0,-\inf\sigma(T))}
+t^k/k!$.
+Its trace integrand on the simplex of $k+1$
+time lengths $s_0,\ldots,s_k$ is
+$(-\sigma)^kg(s_0+s_k)\prod_{j=1}^{k-1}g(s_j)$.
+Here cyclicity uses only bounded factors and
+finite-rank products. Integrating the split of
+$s_0+s_k$ gives a factor equal to that combined
+length. The remaining $k$ time variables are
+symmetric and sum to $t$, so averaging this
+factor over them gives $t/k$. Thus exactly
+\[
+F(t)=\sum_{k\ge1}(-\sigma)^k\frac{t}{k}
+g^{*k}(t),
+\]
+where convolution is along the real segment for
+positive $t$. On a closed disk inside the scalar
+analyticity radius, let $G$ bound $|g|$.
+Complex straight-segment simplex integration gives
+$|g^{*k}(t)|\le G^k|t|^{k-1}/(k-1)!$.
+The series is therefore locally normally convergent
+and supplies a genuinely convergent scalar
+relative heat germ at zero, even though the
+negative-time heat operator need not be bounded.
+
+Writing $F(t)=\sum_{n\ge1}f_nt^n$, convolution
+of the divided monomials $t^j/j!$ gives the
+divided monomial of degree $\sum j_i+k-1$,
+by the elementary beta integral. Hence
+\[
+f_n=\frac{(-1)^n}{(n-1)!}
+\sum_{k=1}^n\frac{\sigma^k}{k}
+\sum_{j_1+\cdots+j_k=n-k}\prod_{i=1}^k m_{j_i}.
+\]
+With $b_n=(-1)^n(n-1)!f_n$, the inverse is
+\[
+m_{n-1}=\frac1{\sigma}\left[
+b_n-\sum_{k=2}^n\frac{\sigma^k}{k}
+\sum_{j_1+\cdots+j_k=n-k}\prod_{i=1}^k m_{j_i}
+\right].
+\]
+Only previously recovered moments occur on
+the right. In particular
+\[
+\begin{aligned}
+f_1&=-\sigma m_0,\\
+f_2&=\sigma m_1+\sigma^2m_0^2/2,\\
+f_3&=-\bigl(\sigma m_2+\sigma^2m_0m_1+
+\sigma^3m_0^3/3\bigr)/2.
+\end{aligned}
+\]
+The second coefficient agrees with the preceding
+relative trace computation. One must retain
+parity-resolved coefficients; their sum does not
+give this separate triangular inverse.
+The full germ determines the positive-time heat
+curve by analytic uniqueness on the right
+half-plane and hence the meromorphic scalar
+capacity. This is exact uniqueness, not stable
+recovery from finite approximate data, nor
+recovery of uncoupled eigenvalues.
+
 \section{Exterior moment bounds}
 Let $\mu$ be a finite positive measure on $[\ell,\infty)$ with
 $\int e^{r(t-\ell)}\,d\mu(t)<\infty$ for some $r>0$.
@@ -776,6 +932,43 @@ $\int x/(x+d)\,d\nu$. Consequently
    :=\frac{M_0-L_n^{(x)}}{d}\leq\frac{M_0}{d}.
 \]
 The upper bounds decrease to $C(d)$.
+For the pole-free operator one may take the certified
+analytic lower bound $\ell=\alpha_0-2\sum_{s_n<L}c_n$.
+The shifted spectral moments of $X=T-\ell I$ at $u$
+are obtained from $m_j$ by the binomial identity.
+If $v=p(X)u$, the positive resolvent completion
+of squares gives the additional residual enclosure
+\[
+\begin{split}
+C(d)-\{2\Re\langle u,v\rangle
+-\langle(T-z)v,v\rangle\}
+&=\langle (T-z)^{-1}r,r\rangle\\
+&\le\|r\|^2/d,\qquad r=u-(T-z)v .
+\end{split}
+\]
+For degree at most $n$, all scalar quantities
+are available from moments through degree $2n+2$.
+The estimate uses a certified distance $d>0$,
+not an estimated Ritz gap. For $n=0$ the two
+moment bounds are
+\[
+\frac{M_0^2}{M_1+dM_0}\le C(d)\le
+\frac1d\left(M_0-\frac{M_1^2}{M_2+dM_1}\right),
+\]
+for nonzero measure, with the second fraction
+interpreted as zero when $M_1=0$.
+If a separate positive lower bound $\ell>0$
+is certified for $T_o$, then at $z=0$ the
+strict odd positivity condition is $2C(\ell)<1$.
+Thus $2U_n<1$ certifies positivity and $2L_n>1$
+certifies a negative direction. Every fixed
+strict sign is eventually certified by sufficiently
+many exact moments under this separation hypothesis.
+The crude arithmetic lower bound is usually
+negative at large windows and does not provide
+that separation. The even-sector test with a
+negative unperturbed eigenvalue is an interior
+resolvent problem, not covered by these bounds.
 The lower and upper bounds use moments through degrees
 $2n+1$ and $2n+2$, respectively. This is a variational
 version of the classical exterior Stieltjes moment
@@ -942,5 +1135,10 @@ function, arXiv:2606.09096v4.
 \bibitem{Related} Weil propagation research notes, Proposition M
 and Section 2.6, historical unreviewed source cited in AJP01--04,
 \url{https://zeta.teal-sea.com/read/hunts/weil_propagation/theory/RESULTS.html}.
+\bibitem{Indicator} Pointwise multiplication by the characteristic
+function of the half-space on anisotropic vector-valued function
+spaces, historical source lead in APM01 for the classical
+Shamir--Strichartz scalar indicator multiplier theorem,
+\url{https://www.sciencedirect.com/science/article/abs/pii/S0019357722000209}.
 \end{thebibliography}
 \end{document}
