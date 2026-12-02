@@ -12,7 +12,7 @@ operator but is not an approximate identity; it does not prove synthesis or
 give an HP operator. Manual derivation, no Lean check or human review. Full
 note: `research/operators/HP03-62-compact-carrier-entire-kernel.md`.
 
-## Latest research checkpoint — HP-03.62.162 (2026-12-02)
+## Previous research checkpoint — HP-03.62.162 (2026-12-02)
 
 Lead-audited the critical chirp saddle at `q=2/epsilon` in the scaled
 variable `s=exp(2y/epsilon)`. The rotated ray has a unique nondegenerate

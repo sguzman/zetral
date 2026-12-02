@@ -22,6 +22,16 @@ sesquilinear structure open. Its `H_finite` is defined as the finite span of
 functions indexed by the zeros themselves; consequently that space is
 zero-dependent as currently formulated.
 
+Literature refresh (2026-12-02): arXiv lists Connes–Consani–Moscovici,
+*Zeta Spectral Triples*, as v1 from 2025-11-27; its abstract describes
+rank-one self-adjoint perturbations, numerical spectral convergence, and a
+determinant limit whose proof would establish RH. A newer 2026-10 arXiv item
+on zeta spectral statistics and physical applications is numerical and does
+not present an operator realization. This was an abstract-level screen, not
+a full source audit or novelty assessment:
+https://arxiv.org/abs/2511.22755
+https://arxiv.org/abs/2610.04571.
+
 The proposed `L_phi` is gauge-conjugate to dilation differentiation. In
 logarithmic coordinate `x=log t`, put `D=-i d/dx` and
 `phi(x)=phi_00(e^x)`. Then `L=e^(-phi) D e^(phi)`. The natural weight
