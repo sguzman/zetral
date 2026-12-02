@@ -1,5 +1,16 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.173 (2026-12-02)
+
+Used Paley–Wiener–Schwartz and Jensen to show no nonzero compact-support
+convolution kernel can annihilate every Xi-divisor exponential: its transform
+has only `O(r)` zeros, while the Xi divisor has `(r/pi)log r+O(r)` zeros in
+the disk. The compact-measure-algebra version of Schwartz synthesis therefore
+cannot model the full theta spectrum. Next test noncompact weighted
+convolution algebras against the exact `T_theta` topology. Manual argument;
+no Lean/numerics/human review. Full note:
+`research/operators/HP03-62-no-compact-kernel-model.md`.
+
 ## Latest research checkpoint — HP-03.62.172 (2026-12-02)
 
 Falsified direct Platonov-theorem transfer to the full .169 global weighted

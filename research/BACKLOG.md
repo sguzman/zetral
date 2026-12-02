@@ -6,21 +6,32 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — dual local-support structure for T_theta:**
-The 2024 Abuzyarova–Fazullin weak-synthesis theorem gives a residual-interval
-decomposition in non-quasianalytic `Omega`-ultradifferentiable spaces on a
-finite interval, but no topology-preserving transfer to the global
-double-exponential `T_theta` space is known. Determine whether its strong
-dual has an analogous local-support decomposition compatible with the
-global tail weights, then identify or rule out the associated spectral
-radius criterion for the Xi-nullspace. Prerequisites: exact strong dual of
-the `T_theta` inductive limit; closedness and derivative invariance of `N`;
-separation of local compactly supported functionals from tail-sensitive
-functionals. Information gain: a valid synthesis theorem via an established
-framework, or a structural obstruction. Falsify by checking the exact
-topology, spectrum identity, residual interval and completeness-radius
-hypotheses before transferring anything. Full audit:
-`research/operators/HP03-62-weak-synthesis-literature-scope.md`.
+**Next active investigation — noncompact weighted synthesis for T_theta:**
+Compact-measure-algebra synthesis results and the finite-interval
+Abuzyarova–Fazullin theorem are nearby, but neither directly handles the
+global double-exponential `T_theta` topology. Determine whether a noncompact
+weighted convolution algebra can contain `w`, act continuously on the
+regularized class `G_s`, and provide synthesis in a topology strong enough
+for `T_theta'`. Prerequisites: exact strong dual of the `T_theta` inductive
+limit; continuity of translations and convolution in the candidate algebra;
+closedness and derivative invariance of the nullspace; and a precise
+comparison of compact-open, algebra, and strong-dual topologies. Information
+gain: a valid theorem transfer or a specific failed axiom. The compact-kernel
+spectral route is ruled out by .173; the finite-interval scope audit remains
+at `research/operators/HP03-62-weak-synthesis-literature-scope.md`.
+
+HP-03.62.173 proves a compactly supported convolution system cannot carry
+all Xi-divisor modes: any compact kernel transform vanishing on the full Xi
+divisor would have `O(r)` zeros by Paley–Wiener/Jensen, versus Xi's
+`(r/pi)log r+O(r)`. Thus the compact-measure-algebra form of Schwartz's
+theorem cannot encode this equation. Focus the active search on noncompact
+weighted convolution algebras, testing (i) whether `w` belongs, (ii) whether
+the algebra acts continuously on `G_s`, (iii) whether the nullspace remains
+closed and translation invariant, and (iv) whether the theorem controls
+strong-dual rather than compact-open convergence. Acceptance requires all
+four hypotheses plus an applicable synthesis result, or one explicit
+failed axiom. Full no-go:
+`research/operators/HP03-62-no-compact-kernel-model.md`.
 
 HP-03.62.171 proves the exact theta-nullspace contains no nonzero
 compactly-supported distribution, since `Xi * S_hat=0` on the real axis and

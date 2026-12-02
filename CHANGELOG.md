@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.173 compact convolution models miss the Xi divisor
+
+Paley–Wiener growth plus Jensen's formula bounds zeros of any compact-kernel
+transform by `O(r)`, while the full Xi divisor has `(r/pi)log r+O(r)` zeros
+in a disk. Therefore no nonzero compactly supported convolution kernel, or
+system of them, has all divisor exponentials in its solution space. This
+blocks a direct transfer from compact-measure-algebra synthesis frameworks;
+noncompact weighted algebras remain open. Manual argument, no Lean,
+numerical, or independent human verification. Full note:
+`research/operators/HP03-62-no-compact-kernel-model.md`.
+
 ## 2026-12-02 — HP-03.62.172 weighted Gevrey class exceeds tempered growth
 
 Showed `exp(exp(x))` satisfies the global weighted Gevrey-2 bounds from .169
