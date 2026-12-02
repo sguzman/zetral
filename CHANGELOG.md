@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.172 weighted Gevrey class exceeds tempered growth
+
+Showed `exp(exp(x))` satisfies the global weighted Gevrey-2 bounds from .169
+but does not define a tempered distribution. Thus Platonov's
+tempered/exponential-growth theorem cannot be applied to the full ambient
+class. The example is not theta-null; whether the null equation imposes
+stronger growth remains open. Manual estimate, no Lean, numerical, or
+independent human verification. Full note:
+`research/operators/HP03-62-weighted-Gevrey-not-tempered.md`.
+
 ## 2026-12-02 — HP-03.62.171 compact-support nullspace obstruction
 
 Fourier transformation shows a compactly supported distribution annihilating

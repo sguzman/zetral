@@ -1,5 +1,15 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.172 (2026-12-02)
+
+Falsified direct Platonov-theorem transfer to the full .169 global weighted
+Gevrey class: `f(x)=exp(exp(x))` belongs to `G_2` by explicit derivative
+bounds but is not tempered. This function is not claimed theta-null. The
+remaining analytic gate is whether theta-nullness itself forces tempered or
+exponential growth, or permits a non-tempered null solution. Manual estimate;
+no Lean/numerics/human review. Full note:
+`research/operators/HP03-62-weighted-Gevrey-not-tempered.md`.
+
 ## Latest research checkpoint — HP-03.62.171 (2026-12-02)
 
 Proved the exact theta-convolution nullspace intersects compactly supported

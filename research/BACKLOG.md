@@ -32,6 +32,16 @@ requires an exact tail-controlled decomposition theorem or a rigorous
 obstruction to such correction. Full no-go:
 `research/operators/HP03-62-compact-nullspace-triviality.md`.
 
+HP-03.62.172 rules out a direct use of Platonov's theorem on the entire
+global weighted Gevrey class: `exp(exp(x))` is in `G_2` but not in `S'`.
+This is an ambient-class obstruction only, not a theta-null example. Highest
+priority next question: under the exact null equation, does `G_s` regularity
+force temperedness or exponential growth? Attempt both a transform-side
+proof and a counterexample via tail-sensitive functionals. Acceptance requires
+an explicit null-specific growth theorem or a rigorously verified
+non-tempered null solution. Full note:
+`research/operators/HP03-62-weighted-Gevrey-not-tempered.md`.
+
 HP-03.62.170 proves compactly supported distributions are strongly dense in
 `T_theta'`, with double-exponential cutoff error; a null functional's cutoff
 residual vanishes uniformly on compact translate-parameter sets, but not
