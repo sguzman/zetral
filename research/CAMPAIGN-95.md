@@ -2,6 +2,47 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.28 — Small-window scale obstruction (2026-12-02)
+
+Derived `E_a(w)=g(w)a^(-i tau)+O_tau(a)`, `w=1/2+i tau`, directly from
+Burnol's Fredholm equations, with explicit uniform bounds on the
+finite-window resolvents and exterior cosine-transform Mellin tail. For
+fixed disjoint triples of positive ordinates, the leading cross-minor is a
+nonzero exponential polynomial: its unique extreme-frequency coefficient
+is a nonzero Cauchy determinant. Consequently the exact cross-minor is
+nonzero on a relatively dense, positive-lower-density set of logarithmic
+scales. If RH fails or a
+zero is multiple, essential self-adjointness is already impossible at every
+scale; if RH holds with simple zeros, the cross-minor argument excludes a
+relatively dense set. The lower-density constant is explicitly
+`m/(4B^2)` in terms of the grouped leading frequencies. Thus the bad-scale
+set has positive lower density unconditionally, though no effective scale
+or numerical constant is identified and isolated scales may remain. Full derivation:
+`research/operators/HP95-28-small-window-cross-minor.md`.
+
+Manual proof from Burnol's 2002 structure-function formula plus HP-95.22–27;
+second internal derivation check, no Lean/numerics or independent human
+review. No novelty claim or RH result. Next independently audit the density
+bound and investigate a fixed-scale obstruction through the actual quotient
+symmetry defect.
+
+## HP-95.27 — Cross-minor obstruction (2026-12-02)
+
+Under essential self-adjointness, any two disjoint triples of distinct zeta
+zeros must give a zero 3-by-3 cross-minor of the Sonine evaluator kernel.
+The rank-two residue correction factors through `C^2`, so it cannot cancel
+a cross-block with rank three. A rigorously nonzero minor would refute
+essential self-adjointness of this quotient candidate. No minor has been
+evaluated; this is a necessary finite-dimensional test, not an RH result.
+Full proof and limits: `research/operators/HP95-27-cross-minor-obstruction.md`.
+
+Manual rank argument from HP-95.23/.24; no Lean, numerical computation,
+independent review or novelty claim. Next produce rigorous enclosures for one
+cross-minor or derive analytic nonvanishing from the de Branges kernel. Under
+the conditional RH premise, the kernel entries reduce to the real expression
+`2 Im(E_a(rho_i)E_a(sigma_j))/(gamma_i+delta_j)` for positive ordinates;
+this helps interval evaluation but does not establish nonvanishing.
+
 ## HP-95.26 — Mellin value vectors via Fredholm series (2026-12-02)
 
 Applied the cosine/Mellin functional equation to the explicit projected

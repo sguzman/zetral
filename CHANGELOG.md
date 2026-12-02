@@ -1,5 +1,29 @@
 # Research history
 
+## 2026-12-02 — HP-95.28 small-window scale obstruction
+
+Derived a first-order small-window expansion of Burnol's structure function
+with an `O(a)` Mellin correction. The leading cross-minor on six distinct
+positive zero ordinates is a nonzero exponential polynomial, whose extreme
+frequency coefficient is an explicit nonzero Cauchy determinant. Almost
+periodic recurrence and Cesaro mean square make the exact minor nonzero on
+a relatively dense set of logarithmic scales with positive lower density;
+otherwise RH failure or multiplicity excludes every scale already. No
+effective bad scale, isolated-scale exclusion, RH result, novelty claim,
+numerical calculation, Lean proof or independent human review is supplied.
+Full note:
+`research/operators/HP95-28-small-window-cross-minor.md`.
+
+## 2026-12-02 — HP-95.27 cross-minor obstruction
+
+Reduced the rank-two cancellation requirement to a finite test: under
+essential self-adjointness, every 3-by-3 Sonine-kernel cross-minor on
+disjoint triples of zeta zeros must vanish. A certified nonzero minor would
+refute essential self-adjointness of this quotient candidate. No minor has
+yet been evaluated or shown nonzero. Manual rank factorization, no Lean or
+numerical computation, independent review or novelty claim. Full note:
+`research/operators/HP95-27-cross-minor-obstruction.md`.
+
 ## 2026-12-02 — HP-95.21 conditional Fourier extension of quotient
 
 Derived a quotient Fourier involution anticommuting with the Euler action.

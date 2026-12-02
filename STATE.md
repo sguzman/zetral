@@ -1,6 +1,48 @@
 # Research state
 
-## Latest research checkpoint — HP-95.26 (2026-12-02)
+## Latest research checkpoint — HP-95.28 (2026-12-02)
+
+Proved that the co-Poisson quotient candidate fails essential
+self-adjointness on a relatively dense set of logarithmic scales with
+positive lower density as `a->0`. If RH fails or a zero is multiple,
+HP-95.22 already rules out essential self-adjointness at every scale. If RH
+holds with simple zeros, Burnol's finite-interval equations give
+`E_a(w)=g(w)a^(-i tau)+O_tau(a)`, where `w=1/2+i tau` and
+`g(w)=pi^(-w/2)Gamma(w/2)`. For any two
+disjoint triples of positive zero ordinates, the leading 3-by-3 cross-minor
+is a nonzero exponential polynomial, with nonzero extreme-frequency
+coefficient given by a Cauchy determinant. Almost-periodic recurrence keeps
+the leading determinant bounded away from zero on a relatively dense set;
+the exact minor differs by `O(a)`, so HP-95.27 excludes essential
+self-adjointness on that set. The lower-density bound is `m/(4B^2)` in
+terms of grouped coefficients of the leading exponential polynomial; it is
+positive but not numerically evaluated. Full estimates:
+`research/operators/HP95-28-small-window-cross-minor.md`. Manual analytic
+derivation with an independent internal check of resolvent/tail estimates
+and determinant algebra; no numerical zero data, Lean or independent human
+review. No RH result or novelty claim. Isolated scales remain open. Next
+independently audit the density bound and seek a fixed-scale symmetry-defect
+obstruction.
+
+## Previous checkpoint — HP-95.27 (2026-12-02)
+
+Derived a finite-dimensional obstruction to essential self-adjointness of
+the current co-Poisson quotient candidate: for any disjoint triples of
+distinct zeta zeros, the corresponding 3-by-3 cross-minor of Burnol's
+Sonine evaluator kernel must vanish, since the rank-two residue correction
+must cancel the off-diagonal quotient Gram matrix. A single rigorously
+nonzero minor would refute essential self-adjointness of this candidate.
+No minor is yet evaluated or proved nonzero; no conclusion about RH or other
+operators follows. Full note:
+`research/operators/HP95-27-cross-minor-obstruction.md`. Manual linear-
+algebra deduction from HP-95.23/.24; no Lean, numerical test, independent
+human review, novelty claim or RH result. Under the conditional RH premise,
+the kernel entry has the real form `2 Im(E_a(rho)E_a(sigma))/(gamma+delta)`
+for positive ordinates. The pinned local shell is available (GCC 14.3,
+FLINT 3.2.1); no HP-95 kernel computation has been run. Next seek a certified
+expression for one minor or prove an analytic nonvanishing theorem.
+
+## Previous checkpoint — HP-95.26 (2026-12-02)
 
 Derived exact Mellin formulas for both residue-evaluator values `m(rho)`
 for every nontrivial zero, using the projected representatives from
