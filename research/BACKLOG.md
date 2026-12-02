@@ -17,6 +17,20 @@ the missing spectral correspondence, plus structural study of the now
 community-certified proof. Source audit:
 `research/literature/2026-12-rh-lean-verification-and-zetral-impact.md`.
 
+**Current HP-03.62 investigation — strong-dual synthesis:** HP-03.62.177
+proved that `T_theta` is a regular compact inductive limit of weighted
+Fréchet steps, identified the strong-dual topology as the projective family
+of stepwise strong topologies, and bounded each fixed convolution average
+by every sub-double-exponential weight. A fixed kernel is non-injective,
+with an explicit exponential functional in its kernel. Continue with the
+full approximate-identity family: seek scale-uniform bounds sufficient for
+theta-null synthesis, or construct a nonzero smooth null solution. Preserve
+the HP-03.62.168 strong convergence result and the .176 warning that
+fixed-sequence ultradifferentiable theorems do not transfer. Acceptance is
+an exact strong-dual synthesis theorem or a counterexample in that topology,
+not just a growth estimate. Full derivation:
+`research/operators/HP03-62-strong-dual-convolution-averages.md`.
+
 **Next active investigation — fixed-scale quotient symmetry defect:**
 HP-95.20 reduces symmetry to
 `<P f,A_0 g>-<A_0 f,P g>=0` for every `f,g` in the natural domain, with

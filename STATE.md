@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.177 (2026-12-02)
+
+Derived the exact strong-dual topology of `T_theta'` from its compactly
+linked weighted Fréchet steps, and proved every fixed compact convolution
+average has separate-derivative sub-double-exponential growth. A fixed
+kernel cannot encode an arbitrary functional: its entire Laplace transform
+has a complex zero, producing a nonzero exponential functional whose
+average vanishes identically. The full approximate-identity family still
+converges strongly as established in .168; this result does not classify
+theta-null functionals or prove spectral synthesis. Next develop a
+scale-uniform criterion for that full family, or find a nonzero smooth
+theta-null function. Full proof:
+`research/operators/HP03-62-strong-dual-convolution-averages.md`.
+
 ## External mathematical development — RH Lean proof (checked 2026-12-02)
 
 The Lean FRO and Mathlib Initiative jointly certified on 2026-11-21 that
