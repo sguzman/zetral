@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.21 — Conditional Fourier extension of the quotient (2026-12-02)
+
+Burnol's Mellin functional equation and the zeta functional equation make
+the Fourier involution preserve `L_a` and `P_a`; it induces a unitary `J`
+on the quotient and anticommutes with the Euler action. If (and only as a
+conditional premise) the quotient defect vanishes, the graph closure is
+closed symmetric, `J` exchanges its two deficiency spaces, and von Neumann
+theory supplies a self-adjoint extension with parameter `J|N_+`. This does
+not resolve the actual defect or establish evaluator-domain inclusion,
+discreteness, or a zero-spectrum identity. Full note:
+`research/operators/HP95-21-fourier-symmetry-of-quotient.md`.
+
+Manual check using Burnol Proposition 2.2 and standard extension theory; no
+Lean/numerics, independent human review or novelty claim. Next resolve the
+HP-95.20 defect form before promoting this extension candidate.
+
 ## HP-95.20 — Quotient closability and symmetry defect (2026-12-02)
 
 The evaluator Riesz vectors from HP-95.19 span the quotient densely and lie

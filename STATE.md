@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.21 (2026-12-02)
+
+The quotient inherits the Fourier involution `J` because Burnol's Mellin
+functional equation maps each zero jet at `rho` to the corresponding jet
+at `1-rho`; the dilation generator anticommutes with it. Thus `J T J=-T`
+and the same holds for the graph closure. Conditional on the unresolved
+symmetry defect vanishing, `J` maps the two deficiency spaces unitarily,
+giving equal indices and a von Neumann self-adjoint extension with parameter
+`J|N_+`. The condition is unresolved, and the extension has no established
+zero-spectrum link. Full construction and caveats:
+`research/operators/HP95-21-fourier-symmetry-of-quotient.md`.
+Primary source relation checked; operator and extension calculation
+manual. No Lean/numerics, independent human review, novelty claim or RH
+implication. Next: resolve HP-95.20's actual defect form.
+
 ## Latest research checkpoint — HP-95.20 (2026-12-02)
 
 Since the quotient is dense (HP-95.18) and its evaluator vectors lie in

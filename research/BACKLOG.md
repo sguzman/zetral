@@ -7,6 +7,12 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.21 establishes a Fourier involution `J` on the quotient with
+`J T J=-T`. If the unresolved symmetry defect vanishes, `J` exchanges the
+deficiency spaces of the graph closure, so the indices are equal and a
+self-adjoint extension exists with von Neumann parameter `J|N_+`. This is
+conditional; no zero-spectrum identity follows. See
+`research/operators/HP95-21-fourier-symmetry-of-quotient.md`.
 HP-95.20 proves the dense quotient operator is closable because its adjoint
 domain contains the dense span of evaluator Riesz vectors. The graph closure
 retains their adjoint data. Its symmetry defect is exactly
@@ -31,8 +37,9 @@ checked by the projected-domain defect form. This is not evidence either way
 about the Burnol operator. See
 `research/operators/HP95-17-invariant-subspace-quotient-symmetry.md`.
 Next operator check: evaluate the defect form for Burnol's `P_a` or prove
-projection-domain invariance; then analyze deficiency indices and
-evaluator-domain inclusion. Keep the separate weighted core equality open.
+projection-domain invariance. Only then assess evaluator-domain inclusion
+and spectrum of the conditional extension. Keep the separate weighted core
+equality open.
 HP-95.16 proves fixed nonzero Schwartz convolution is unbounded in the
 ambient zeta-weighted `L2` norm, because the weight vanishes at critical-line
 zeros. Thus generic weighted-Young bounds cannot justify source cutoffs.

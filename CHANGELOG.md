@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.21 conditional Fourier extension of quotient
+
+Derived a quotient Fourier involution anticommuting with the Euler action.
+Conditional on quotient symmetry, it exchanges deficiency spaces and gives
+equal indices plus a von Neumann self-adjoint extension parameterized by
+Fourier. Symmetry, zero-evaluator inclusion and spectral correspondence
+remain open. Manual primary-source/operator check; no Lean/numerics or
+independent human verification. Full note:
+`research/operators/HP95-21-fourier-symmetry-of-quotient.md`.
+
 ## 2026-12-02 — HP-95.20 quotient closability and defect form
 
 The dense span of evaluator Riesz vectors lies in the quotient adjoint
