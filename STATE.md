@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.07 (2026-12-02)
+
+Applied the source's superexponential prolate-eigenvalue bound to the
+Sonin-trace correction series. Since each scaling matrix coefficient has
+modulus at most one, the coefficients
+`lambda(n)/sqrt(1-lambda(n)^2)` are absolutely summable; the series therefore
+converges uniformly. Strong continuity of dilations makes `epsilon` bounded
+and continuous in the multiplicative variable. This gives a tempered Fourier
+distribution, but not an L1 log-scale correction or an absolutely continuous
+GNS measure. Full estimate:
+`research/operators/HP95-07-prolate-correction-boundedness.md`.
+
+Manual estimate based on the primary source; no Lean, numerical, or
+independent human review. Next seek summable tail/derivative bounds for
+`epsilon`.
+
 ## Latest research checkpoint — HP-95.06 (2026-12-02)
 
 Reduced the Connes–Consani Sonin-compressed trace to its positive GNS spectral
@@ -15,7 +31,8 @@ The GNS/Bochner step is a standard functional-analytic inference from the
 source's positive-definite trace; the trace identity and comparison are
 primary-source results. No Lean, numerical, or independent human review.
 Next: control the correction transform and determine whether finite-place
-terms produce an exact zero-divisor correspondence.
+terms produce an exact zero-divisor correspondence. HP-95.07 now establishes
+bounded continuity of the correction, but not its log-scale L1 decay.
 
 ## Latest research checkpoint — HP-95.05 (2026-12-02)
 

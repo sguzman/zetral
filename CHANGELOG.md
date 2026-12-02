@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-02 — HP-95.07 bounded prolate correction
+
+Used the source's superexponential eigenvalue bound and unitarity of dilation
+to prove absolute uniform convergence of the Sonin correction series. Thus
+`epsilon` is bounded and continuous, and its Mellin transform is tempered;
+log-scale integrability and absolute continuity of the GNS measure remain
+open. Manual estimate; no Lean, numerical, or independent human review.
+Full note: `research/operators/HP95-07-prolate-correction-boundedness.md`.
+
 ## 2026-12-02 — HP-95.06 GNS spectrum of the Sonin-compressed trace
 
 Reduced the positive Sonin-compressed trace to its GNS spectral measure.

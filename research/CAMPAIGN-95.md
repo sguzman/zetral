@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.07 — Prolate correction boundedness (2026-12-02)
+
+The correction series in Connes–Consani Theorem 7 has terms bounded by
+`|lambda(n)|/sqrt(1-lambda(n)^2)` since the scaling representation is unitary.
+Their published eigenvalue bound makes these coefficients absolutely
+summable. The series converges uniformly; its matrix coefficients are
+continuous, so `epsilon` is bounded and continuous. Its log-scale Fourier
+transform is tempered, but the bound does not prove L1 decay or an absolutely
+continuous GNS measure. Full argument:
+`research/operators/HP95-07-prolate-correction-boundedness.md`.
+
+Next: seek uniform summable tail/derivative estimates or a rigorous
+obstruction to deriving log-scale L1 decay from known PSWF bounds.
+
 ## HP-95.06 — GNS spectral measure of the Sonin trace (2026-12-02)
 
 Connes–Consani Theorem 7 gives the positive-definite trace
@@ -31,8 +45,9 @@ not a novelty claim. Full audit:
 
 Next: identify the GNS measure/operator of the Sonin-compressed trace,
 compare it with the explicit Xi divisor, and isolate terms needed in the
-finite-place semilocal formula. Keep HP-95.04 generator-domain density as a
-separate parallel question.
+finite-place semilocal formula. HP-95.07 establishes bounded continuity of
+the prolate correction, but not log-scale L1 decay. Keep HP-95.04
+generator-domain density as a separate parallel question.
 
 ## HP-95.04 — Infinitesimal generator domain invariance (2026-12-02)
 
