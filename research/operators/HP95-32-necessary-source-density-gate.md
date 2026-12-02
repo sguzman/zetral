@@ -11,8 +11,13 @@ Let `H=L_a`, `P=P_a`, `B:H -> P` be the orthogonal projection,
     D_split={f in D : Bf in D}
 
 as in HP-95.31. By HP-95.18, `D` is dense in `H`. Since `B` is bounded on
-`H`, `B(D)` is dense in `B(H)=P`. Also `B(D_split) subset P intersect D`.
-The map `B:D_graph -> H` is continuous, since
+`H`, `B(D)` is dense in `B(H)=P`. In fact,
+
+    B(D_split)=P intersect D,
+
+because `B(D_split) subset P intersect D`, while for any `p in P intersect
+D`, `Bp=p`, so `p in D_split` and `p=Bp`. The map `B:D_graph -> H` is
+continuous, since
 `||Bf||_H <= ||f||_H <= ||f||_graph`. Therefore, if `D_split` is graph-dense
 in `D`, then `B(D_split)` is dense in `B(D)`, and hence in `P`. In
 particular,
