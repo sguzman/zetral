@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.26 (2026-12-02)
+
+Derived exact Mellin formulas for both residue-evaluator values `m(rho)`
+for every nontrivial zero, using the projected representatives from
+HP-95.25. Compact Fredholm vectors are analytic on `[0,a]`; their cosine
+transforms have `O(1/t)` tails, so all Mellin terms converge absolutely in
+`0<Re(s)<1`. The operator series also converge after Mellin evaluation,
+with explicit geometric error bounds despite Mellin evaluation not being
+bounded on arbitrary `L2(0,a)`. This fills the finite-dimensional data gate
+in HP-95.24 analytically, but does not evaluate a zero pair or prove
+nonorthogonality. Full note:
+`research/operators/HP95-26-zero-mellin-vector-series.md`.
+Manual analytic/block-operator proof from Burnol 2002/2004; no Lean,
+numerics, independent human review, novelty claim or RH result. Next combine
+these series with `E_a` and test rank-two cancellation.
+
 ## Latest research checkpoint — HP-95.25 (2026-12-02)
 
 Derived an exact Fredholm formula for the 2x2 residue-evaluator Gram matrix
@@ -15,8 +31,8 @@ vectors `m(rho)` and the off-diagonal evaluator Gram entries remain
 unknown. Full derivation:
 `research/operators/HP95-25-residue-gram-fredholm-formula.md`.
 Manual block-operator proof from Burnol 2002/2004; no Lean/numerics,
-independent human review, novelty claim or RH result. Next derive `m(rho)`
-from the projected-vector formulas and test rank-two cancellation.
+independent human review, novelty claim or RH result. The Mellin values
+`m(rho)` are now expressed by convergent series in HP-95.26.
 
 ## Latest research checkpoint — HP-95.24 (2026-12-02)
 

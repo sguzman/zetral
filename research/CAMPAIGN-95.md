@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.26 — Mellin value vectors via Fredholm series (2026-12-02)
+
+Applied the cosine/Mellin functional equation to the explicit projected
+residue vectors in HP-95.25. This gives closed formulas for `m_0(rho)` and
+`m_1(rho)` throughout the full critical strip, with every term an absolutely
+convergent Mellin integral. Although Mellin evaluation is unbounded on
+arbitrary `L2(0,a)` for `Re(s)>=1/2`, the cosine compression smooths once;
+the Fredholm series therefore converge after evaluation with geometric
+tails. The formulas are exact but no zero-pair value or nonzero Gram entry
+is obtained. Full derivation:
+`research/operators/HP95-26-zero-mellin-vector-series.md`.
+
+Manual Mellin/block-operator calculation from Burnol 2002/2004; no Lean,
+numerics, independent human review, novelty claim or RH result. Next combine
+with the explicit `E_a` formula and seek a rigorous off-diagonal sign.
+
 ## HP-95.25 — Fredholm formula for the residue Gram matrix (2026-12-02)
 
 Identified the residue-evaluator Riesz vectors with `a^(-1/2)` times the
@@ -15,8 +31,9 @@ zero-evaluator Gram entry has been computed. Full proof:
 `research/operators/HP95-25-residue-gram-fredholm-formula.md`.
 
 Manual block-operator derivation using Burnol 2002/2004; no Lean/numerics,
-independent human review, novelty claim or RH result. Next compute
-`m(rho)` from the projected representatives and test rank-two cancellation.
+independent human review, novelty claim or RH result. HP-95.26 now gives
+`m(rho)` by convergent Mellin/Fredholm series; use it in the orthogonality
+test next.
 
 ## HP-95.24 — Rank-two correction to the Sonine evaluator Gram kernel (2026-12-02)
 

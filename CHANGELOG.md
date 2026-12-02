@@ -3196,3 +3196,14 @@ finite matrix and value vectors remain unevaluated; no RH or
 nonorthogonality result. Direct deduction from Burnol's 2002/2004 results,
 without Lean/numerical or independent human verification. Full note:
 `research/operators/HP95-24-rank_two_gram_decomposition.md`.
+## 2026-12-02 — HP-95.26 Mellin value vectors from Fredholm series
+
+Derived exact formulas for the residue-evaluator Mellin values `m_0(rho)`
+and `m_1(rho)` for every nontrivial zero. The projected vectors are smooth
+on the finite interval, and their cosine transforms have `O(1/t)` tails,
+so Mellin integrals converge across `0<Re(s)<1`. Applying one smoothing
+cosine compression makes the Fredholm expansions converge after Mellin
+evaluation with explicit geometric errors. No numerical value or
+nonorthogonality result. Manual proof from Burnol 2002/2004; no Lean or
+independent human review. Full note:
+`research/operators/HP95-26-zero-mellin-vector-series.md`.
