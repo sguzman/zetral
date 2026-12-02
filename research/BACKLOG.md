@@ -73,6 +73,15 @@ a full weighted-norm density proof or a nonzero continuous separator, with
 all constants, assumptions, and endpoint terms stated. Numerical plots alone
 do not pass the gate. Any affirmative implication to split graph density
 must separately control the boundary coupling from HP-95.34.
+Recent adjacent literature checked: Zhai–Wang–Wang, “Necessary Density
+Conditions for Sampling and Interpolation of Certain Entire Functions with
+Doubling Weights,” *Axioms* 14 (2025), 584,
+https://doi.org/10.3390/axioms14080584. Its theorems concern necessary
+sampling/interpolation densities under a doubling-weight hypothesis, not
+source-core density. Applying its weighted Paley-Wiener norm tools here would
+first require proving the zeta weight meets the stated doubling assumptions;
+that has not been established. Do not count this paper as resolving the
+current gate.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series
