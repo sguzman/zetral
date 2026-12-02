@@ -1,5 +1,15 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.170 (2026-12-02)
+
+Smooth cutoffs approximate every `T_theta'` functional strongly by compactly
+supported distributions, with a bounded-set error `O(exp(-c exp(2R)))`.
+For a theta-null functional, the cutoff residual tends uniformly to zero on
+compact translate-parameter sets. It need not vanish for all translates,
+so this does not give exact nullspace synthesis. Manual proof; no
+Lean/numerics/human review. Full note:
+`research/operators/HP03-62-compact-support-dual-density.md`.
+
 ## Latest research checkpoint — HP-03.62.169 (2026-12-02)
 
 Sharpened the .168 strong-dual mollification reduction: for every compact

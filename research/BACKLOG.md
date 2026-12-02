@@ -22,6 +22,17 @@ topology, spectrum identity, residual interval and completeness-radius
 hypotheses before transferring anything. Full audit:
 `research/operators/HP03-62-weak-synthesis-literature-scope.md`.
 
+HP-03.62.170 proves compactly supported distributions are strongly dense in
+`T_theta'`, with double-exponential cutoff error; a null functional's cutoff
+residual vanishes uniformly on compact translate-parameter sets, but is not
+known to vanish globally. Next test exact correction of these compact pieces
+to the theta nullspace: seek a bounded right inverse or spectral division
+operator with quantified strong-dual error, and attempt a counterexample from
+the moving-translate tail. Acceptance requires either exact compactly
+supported null approximants converging strongly, or a rigorous obstruction
+to that correction route. Details:
+`research/operators/HP03-62-compact-support-dual-density.md`.
+
 HP-03.62.169 sharpens .168: the mollified solutions obey uniform global
 Gevrey-s derivative bounds with every arbitrarily small spatial weight
 `exp(a exp(2|x|))`, and the resulting translation/differentiation-invariant

@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.170 strong density of compact-support duals
+
+Proved that smooth spatial cutoffs approximate every `T_theta'` functional
+strongly, with double-exponential error on bounded test sets. For a null
+functional this gives a locally uniform approximate null equation, but the
+cutoff functionals need not remain exact nulls. Exact correction and global
+translate control remain open. Manual proof, no Lean, numerical, or
+independent human verification. Full note:
+`research/operators/HP03-62-compact-support-dual-density.md`.
+
 ## 2026-12-02 — HP-03.62.169 global weighted Gevrey reduction
 
 Derived uniform-in-position and derivative-order Gevrey bounds for the
