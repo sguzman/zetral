@@ -746,7 +746,10 @@ The classical total count alone gives $\theta=1$.
 The negative-square deficit for this bin is
 $D_I=\frac12\sum_{d\in I}m_z|F_f(u+id)-F_f(u-id)|^2$.
 The fundamental theorem of calculus bounds it by
-$2\sum_k W_k(I)\sup_{u\in[k,k+1],|v|\le b}|F_f'(u+iv)|^2$.
+\[
+D_I\le 2\sum_k W_k(I)
+\sup_{\substack{u\in[k,k+1]\\ |v|\le b}}|F_f'(u+iv)|^2.
+\]
 Use the disk estimate and enlarged rectangles from
 the earlier weighted estimate, now with $w^\theta$.
 The cutoff multiplier Fourier $L^1$ estimate with
