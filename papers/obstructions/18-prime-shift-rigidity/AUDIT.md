@@ -18,3 +18,9 @@ Sources: PBC01–04, WPR01–04, TPH01–04, CZG01–04, HPS01–04, PPE01–04,
 
 ## Verification
 Latest branch head before audit was P18-C source 8eeb396; current PDF generation for the three drafts is not confirmed. All source sections and scope were read back. No new Lean proofs, independent analytic review, novelty verification or actual arithmetic spectral computation. Final review must compare primary paired-form conventions, classical PNT/zero-free/density inputs and related operator/Hardy/large-values literature; historical source checks are not fresh verification. Selective Lean targets or documented exclusions remain required. No RH proof or actual off-line zero claimed.
+
+## Final reconciliation amendment — December 1, 2026
+
+M33.1–3 now reside in P15 v0.5 at f9bb10473b49f068f0811fe65ddd9301c773e9a0, with fractional-log density envelopes, indexed rates and carrier-local necessity. P03 additionally records the arithmetic strip sweep and synthetic countermodels from M34.2–4 at e31e231c6421c408209a77c87a8388ca7c8f0475. Count shared entries once. The earlier pending M33 disposition is superseded.
+
+Current PDF correspondence and independent review remain unverified. No new Lean or numerical execution claimed.
