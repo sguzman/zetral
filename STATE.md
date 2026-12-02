@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.06 (2026-12-02)
+
+Reduced the Connes–Consani Sonin-compressed trace to its positive GNS spectral
+measure. Their Theorem 7 gives the exact trace as the archimedean Weil
+distribution plus a prolate correction `epsilon`; in Mellin variables its
+Fourier-side distribution is `2 theta' + F_Mellin(epsilon)`. Positivity
+supplies a positive measure, but absolute continuity is unproved. Corollary
+2 compares its quadratic form to a zeta-zero sum by a local inequality, not
+an equality of spectral measures. Full reduction:
+`research/operators/HP95-06-sonin-trace-gns-spectrum.md`.
+
+The GNS/Bochner step is a standard functional-analytic inference from the
+source's positive-definite trace; the trace identity and comparison are
+primary-source results. No Lean, numerical, or independent human review.
+Next: control the correction transform and determine whether finite-place
+terms produce an exact zero-divisor correspondence.
+
 ## Latest research checkpoint — HP-95.05 (2026-12-02)
 
 Literature audit found key prior art: Connes–Consani, arXiv:2006.13771v1,

@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.06 — GNS spectral measure of the Sonin trace (2026-12-02)
+
+Connes–Consani Theorem 7 gives the positive-definite trace
+`tau_S(f)=Tr(vartheta(f)S)=W_infinity(f)+integral f(rho^-1)epsilon(rho)d*rho`.
+GNS/Bochner theory therefore yields a positive spectral measure on the
+Mellin dual `R`; distributionally its Fourier side is
+`2 theta'(t)+F_Mellin(epsilon)(t)`. The source's Corollary 2 compares this
+quadratic form with a zero sum only by a local inequality and a finite
+correction. It does not identify the GNS measure with the Xi divisor or
+complete the semilocal all-prime step. Full reduction:
+`research/operators/HP95-06-sonin-trace-gns-spectrum.md`.
+
+Next: control the correction transform and test whether semilocal terms
+yield exact zero-divisor correspondence. Absolute continuity is not assumed.
+
 ## HP-95.05 — Sonin-compressed scaling trace prior-art audit (2026-12-02)
 
 Connes–Consani, arXiv:2006.13771v1, already construct a positive trace from

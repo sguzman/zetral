@@ -9,18 +9,20 @@ analytic theorems and from any RH implication.
 **Next active investigation — GNS spectrum of Sonin-compressed scaling trace:**
 HP-95.05 found Connes–Consani prior art: the scaling action compressed by
 the Sonin projection defines a positive trace functional and yields a local
-archimedean Weil-positivity comparison. Determine its GNS measure/operator
-and compare it with the Xi zero divisor; isolate the additional finite-place
-terms needed for the full semilocal explicit formula. Acceptance requires an
-exact spectral-measure/zero-divisor correspondence, or a rigorous
-obstruction/correction term. Do not infer the correspondence from
-positivity. In parallel, HP-95.04 shows the infinitesimal generator
-preserves `Dom(A) intersect S_lambda` symmetrically; density and
-self-adjointness remain open. Full notes:
+archimedean Weil-positivity comparison. HP-95.06 identifies its GNS measure
+distributionally as the Fourier/Mellin transform of the Weil distribution
+plus the explicit prolate correction `epsilon`; the zero sum is only an
+inequality, not equality of measures. Control the correction transform and
+incorporate finite-place terms. Acceptance requires exact
+spectral-measure/zero-divisor correspondence or a rigorous obstruction.
+Do not infer correspondence from positivity. In parallel, HP-95.04 shows
+the infinitesimal generator preserves `Dom(A) intersect S_lambda`
+symmetrically; density and self-adjointness remain open. Full notes:
 `research/operators/HP95-02-semilocal-prolate-quotient-audit.md` and
 `research/operators/HP95-03-sonin-dilation-window-covariance.md` and
 `research/operators/HP95-04-sonin-generator-domain-invariance.md` and
-`research/operators/HP95-05-scaling-compression-trace-prior-art.md`.
+`research/operators/HP95-05-scaling-compression-trace-prior-art.md` and
+`research/operators/HP95-06-sonin-trace-gns-spectrum.md`.
 
 **Parallel active gate — CCM least-eigenvector approximation:**
 HP-95.01 gives a sufficient gate: along a cofinal sequence of finite

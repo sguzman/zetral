@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.06 GNS spectrum of the Sonin-compressed trace
+
+Reduced the positive Sonin-compressed trace to its GNS spectral measure.
+The primary source expresses it as the archimedean Weil distribution plus
+an explicit prolate correction; the zero-sum comparison is only an
+inequality on a restricted support window. The GNS measure is positive, but
+its equality with the Xi divisor and the semilocal all-prime extension are
+unproved. Distributional reduction; no Lean, numerical, or independent
+human verification. Full note:
+`research/operators/HP95-06-sonin-trace-gns-spectrum.md`.
+
 ## 2026-12-02 — HP-95.05 Sonin-compressed scaling trace prior art
 
 Audited Connes–Consani's archimedean Weil-positivity paper. It already uses
