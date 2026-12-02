@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.14 (2026-12-02)
+
+Characterized the full co-Poisson image: `P_a=T_a(D_a)`, where `D_a` is
+the space of log-source functions supported in `(log a,log(1/a))` whose
+Fourier transforms become `L2` after multiplication by `zeta(1/2+it)`.
+This follows from Burnol 2004's source `L2` necessity and `L_a` property,
+plus Burnol 2007 Theorem 3.23 after the unitary inversion
+`f(x)=g(1/x)/x`. Thus smooth-image density is exactly the weighted Fourier
+core equality (2) in the full note:
+`research/operators/HP95-14-admissible-copoisson-domain.md`.
+Primary passages were inspected directly; proof and transform normalization
+checked manually. No Lean/numerics, independent human review or novelty
+claim. The weighted core equality is still open; next prove it or find a
+nonzero separator, and separately audit symmetry of the quotient operator.
+
 ## Latest research checkpoint — HP-95.13 (2026-12-02)
 
 Reduced density of smooth co-Poisson images to an exact zeta-weighted

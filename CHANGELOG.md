@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.14 exact co-Poisson source domain
+
+Combined Burnol's admissible-source `L2` result with the distributional
+Mellin-Plancherel theorem after the unitary inversion relating modified
+Poisson and co-Poisson sums. This characterizes `P_a` as the zeta-weighted
+Fourier image of sources supported on the log interval and isolates smooth
+density as a weighted core problem. That core result and quotient symmetry
+remain open. Manual derivation from inspected primary passages; no
+Lean/numerical or independent human verification, no novelty claim. Full
+note: `research/operators/HP95-14-admissible-copoisson-domain.md`.
+
 ## 2026-12-02 — HP-95.13 weighted Mellin density gate
 
 Derived the exact zeta-weighted Fourier norm for smooth co-Poisson images and

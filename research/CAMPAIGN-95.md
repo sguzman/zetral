@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.14 — Exact admissible co-Poisson source domain (2026-12-02)
+
+Burnol's 2004 source shows admissible co-Poisson sources in `L_a` are
+supported on `[a,1/a]` and lie in `L2`; Burnol 2007 Theorem 3.23 gives the
+distributional Mellin-Plancherel formula for `L2` inputs. Applying the
+unitary inversion `g(t) -> g(1/t)/t` transfers that theorem to the
+co-Poisson map used here. Therefore `P_a` is exactly the image of the
+log-supported source domain whose Fourier transform times zeta lies in
+`L2`, with output norm (1) in the full note. Smooth-image density is now
+equivalent to a precise weighted Fourier core equality. The derivation does
+not settle that equality or the quotient operator's symmetry. Primary source
+passages were inspected; manual proof, no Lean/numerics, independent human
+review or novelty claim. Full note:
+`research/operators/HP95-14-admissible-copoisson-domain.md`.
+
 ## HP-95.13 — Weighted Mellin formulation of co-Poisson density (2026-12-02)
 
 In logarithmic coordinates the smooth co-Poisson image norm is exactly the

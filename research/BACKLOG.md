@@ -7,7 +7,14 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
-HP-95.13 reduces smooth-image density to the exact range-norm problem
+HP-95.14 characterizes the full range: `P_a=T_a(D_a)`, with
+`D_a={h in L2(I): zeta(1/2+it)Fh(t) in L2}` and exact output norm
+`(2 pi)^-1 integral |zeta|^2 |Fh|^2`. This is derived from Burnol 2004
+Definition 4/§2 and Burnol 2007 Theorem 3.23 using the unitary inversion
+`g(t)->g(1/t)/t`. Consequently the density question is exactly whether
+`C_c^infty(I)` is dense in `D_a` under that weighted norm. The target stays
+open; see `research/operators/HP95-14-admissible-copoisson-domain.md`.
+HP-95.13 first reduced smooth-image density to the exact range-norm problem
 `||C_a g||_2^2=(2 pi)^-1 integral |zeta(1/2+it)|^2 |F h_g(t)|^2 dt` on
 the log interval `I=(log a,log(1/a))`. Burnol's `P_a=Y_a^perp` proves
 closedness, not density of smooth-source images. Plain source approximation
@@ -31,11 +38,10 @@ realization with the evaluator representers in the self-adjoint domain and
 the Mellin action on that domain, or a rigorous obstruction. This target may
 also force simplicity; any extra spectrum must be excluded separately. No CI
 or large numerical run is needed.
-Next bounded substep: audit Burnol 2007's square-integrability/domain results,
-prove the boundary Mellin identity for every admissible source, and then
-attack weighted inward approximation or the annihilator equation. Independently
-check whether the quotient operator is symmetric; invariant subspace alone
-does not imply reducing subspace.
+Next bounded substep: attack weighted inward approximation or the
+dual-annihilator equation on this exact domain. Independently check whether
+the quotient operator is symmetric; invariant subspace alone does not imply
+reducing subspace.
 
 **Closed investigation — density and Fourier extension of the Sonin generator:**
 HP-95.10 supplies an explicit Hilbert-dense family in
