@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-95.42 (2026-12-02)
+
+Falsified the proposed transfer from HP-95.41 through Sobolev coercivity.
+For every positive integer `m`, modulating a fixed compactly supported
+source gives a sequence with zeta-weighted norm `O(log T)` (selected from
+HP-95.40's average) but `m`th derivative norm of order `T^m`. Thus the
+weighted norm plus ordinary `L2` cannot control any fixed positive-order
+Sobolev norm. This refutes one proof route only: it does not settle density
+of the first-moment source domain, whose modulated examples remain in that
+domain. No numerical computation or RH conclusion. Next attempt weighted
+approximation directly or find an annihilating continuous functional. Full
+proof: `research/operators/HP95-42-no-sobolev-coercivity-of-zeta-source-norm.md`.
+
 ## Latest research checkpoint — HP-95.41 (2026-12-02)
 
 Strengthened HP-95.40 to a uniform modulation-average lower bound for

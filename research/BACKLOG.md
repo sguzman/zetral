@@ -42,6 +42,14 @@ to the weighted source core:**
   even if it refutes only the transfer route. Do not infer the full graph
   core without the separate boundary-coupling analysis.
 - **Current checkpoint:** HP-95.41, `research/operators/HP95-41-uniform-modulation-band-bound.md`.
+- **Falsification / route closure (HP-95.42):** No estimate of the form
+  `||h^(m)||^2 <= C q_a(h)+C||h||^2` can hold on supported smooth sources:
+  fixed-profile modulations have weighted norm `O(log T)` along a selected
+  sequence but derivative norm `Omega(T^m)`. This blocks Sobolev coercivity
+  as the transfer mechanism for HP-95.41, not the density claim itself.
+  Next try weighted approximation directly or construct a continuous
+  annihilator. Full argument:
+  `research/operators/HP95-42-no-sobolev-coercivity-of-zeta-source-norm.md`.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's

@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.42 — Failure of Sobolev coercivity (2026-12-02)
+
+Modulating a fixed supported source gives a sequence with zeta-weighted
+source norm `O(log T)` but every fixed positive-order derivative norm of
+order `T^m`. Therefore the weighted norm plus `L2` cannot dominate a fixed
+Sobolev norm; the proposed route to transfer HP-95.41 is impossible.
+This is not a nondensity result: the examples themselves remain in the
+first-moment domain. Full proof:
+`research/operators/HP95-42-no-sobolev-coercivity-of-zeta-source-norm.md`.
+
+Manual consequence of HP-95.40 with an elementary modulation calculation;
+no numeric/Lean result, novelty claim or RH conclusion. Next seek weighted
+approximation directly or a continuous annihilator.
+
 ## HP-95.41 — Uniform modulation-band lower bound (2026-12-02)
 
 Extended HP-95.40 from each fixed source profile to families with explicit
