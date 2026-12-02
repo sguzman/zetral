@@ -56,3 +56,23 @@ The general finite moment problem, its Nevanlinna/Weyl parameterizations, moment
 These sources make it inappropriate to claim a new general theorem about finite moment transform ranges. This audit did not establish whether the precise real-gap, fixed-atom-count, positive exponential-moment compensation lemma appears verbatim in prior literature. Its likely publication role is a self-contained pedagogical counterexample or a short appendix to the larger rank-one spectral-testing discussion, not a standalone novelty claim. The project-specific use is to warn that interior rank-one secular factors cannot be certified from a finite moment list without an independently certified gap/separation or further structural information.
 
 The displayed proof is elementary and internally reconstructed; classical overlap has been identified but not exhaustively prioritized. The external sources above were located by targeted search excerpts; full theorem-by-theorem comparison remains pending. No RH claim, actual zeta spectral conclusion, independent human review, or external submission.
+
+
+## Expanded manuscript disposition — December 1, 2026
+
+The earlier narrow finite-moment note has been expanded in place to **Pole Restoration and Moment-Based Spectral Tests for Localized Weil Operators**, draft 0.6. The original compensation proof and selective Lean target remain. Pinned research baseline c304f72329654027a41faa273eb9b8fa0474941d; the full AJP01–04, PTI01–04, RHI01–04, APM01–04 and MVI01–04 source notes were reopened during integration.
+
+| Intake | Canonical disposition | Source revision |
+|---|---|---|
+| M36.1–4 | Pole-free ground state, singular rank-one inertia, gap/alignment and finite-dimensional obstruction | 42fd338a4d8435296458ee95dfb556779e66b43b |
+| M37.1–3 | Finite tower inverse, reference-weighted graph, noncommutation and zero complementary graph gap | 692c190e56fca5a3a7511a7ac7d8f6340ef70981 |
+| M38.1–3 | Absolute heat threshold, relative heat coefficient/prime thresholds and rank-one spectral shift | 87e18c752f10e9a1019eb7bc081d04ea96cb9444 |
+| M39.1–4 | Analytic pole vectors, scalar heat germ and inverse recurrence, exterior enclosures and interior obstruction | f63bd3b49a70442ab1076fada78fb005ecaea07c |
+| M40.1–2 | Scalar/block moment inertia and finite arithmetic seed visibility | c202f3e9b620324c1840a871964f01c96616dc57 |
+| M40.3 | Companion P20 heat-matrix depth bounds and Laguerre approximation, cross-referenced in P19 | a3ee223e5ad745e08ca24e37bed659720bcc3cd9 |
+
+There are 17 entries in this group, including the shared M40.3 entry counted once in P20. This is editorial representation, not independent mathematical acceptance.
+
+Review boundaries: the pole-free positivity mechanism and regular rank-one capacity overlap the unreviewed Weil propagation project identified in AJP01–04. The individual geometric covariance inverse, rank-one congruence, spectral-shift identities, indicator multipliers, Krylov density and moment methods are classical. The interval boundary corrections, arithmetic coefficient applications and visibility results require theorem-level comparison before originality claims. The weighted atomic graph lacks a complementary gap even when its kernel is one-dimensional; the recurrent sequences do not control the restored operator. The heat coefficient is an invariant of the pair, not the zeta ordinates alone. The stronger Duhamel estimate with the actual common lower spectral bound is used. Scalar analytic germs do not imply operator-norm analyticity at zero, and scalar moment data omit unchanged invisible multiplicities. The finite seed visibility result imports CPC04's exact support-constrained periodic representation; neither a practical seed count nor a finite absence stopping degree is proved.
+
+Existing Proof.lean covers finite compensation algebra only. Full operator-domain, positivity-improvement, moment-density and spectral-shift formalization is disproportionate to the current editorial baseline; independent analytic proof review is needed. No new Lean result, numerical heat computation or independent prior-art review is claimed. Source readback passed at each listed integration revision. Revised PDF compilation and rendering require separate verification. No submission or RH proof.
