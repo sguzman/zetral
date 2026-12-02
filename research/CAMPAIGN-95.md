@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.17 — Quotient symmetry domain audit (2026-12-02)
+
+Showed by a concrete self-adjoint example that an invariant closed subspace
+does not guarantee a symmetric quotient operator. For `-i d/dx` on the full
+line and `M=L2(0,infinity)`, domain invariance holds, but the quotient
+operator on `L2(-infinity,0)` has domain `H1(-infinity,0)` and nonzero trace
+boundary form. Therefore HP-95.12 establishes well-definedness of the
+Burnol quotient action, not symmetry. This does not imply the Burnol
+quotient itself is nonsymmetric. Full audit:
+`research/operators/HP95-17-invariant-subspace-quotient-symmetry.md`.
+For `P_a`, domain preservation by the projection onto `P_a^perp` is a
+sufficient condition for the formal quotient symmetry identity; quotient
+domain density must also be established separately.
+
+Manual trace/domain calculation; no Lean/numerics, independent human review
+or novelty claim. Next compute the actual defect form for `P_a` with the
+projected domain and evaluator span.
+
 ## HP-95.16 — Ambient weighted-convolution obstruction (2026-12-02)
 
 At a critical-line zero of multiplicity `m`, `w(t)=|zeta(1/2+it)|^2`

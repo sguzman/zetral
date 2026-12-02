@@ -7,6 +7,15 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.17 gives a self-adjoint half-line example where an invariant subspace
+has a nonsymmetric quotient generator. Thus HP-95.12's invariance only
+ensures the Burnol quotient action is well-defined; its symmetry must be
+checked by the projected-domain defect form. This is not evidence either way
+about the Burnol operator. See
+`research/operators/HP95-17-invariant-subspace-quotient-symmetry.md`.
+Next operator check: establish density of the projected generator domain and
+test whether the projection onto `P_a^perp` preserves it; the latter would
+imply the quotient symmetry identity.
 HP-95.16 proves fixed nonzero Schwartz convolution is unbounded in the
 ambient zeta-weighted `L2` norm, because the weight vanishes at critical-line
 zeros. Thus generic weighted-Young bounds cannot justify source cutoffs.
@@ -51,10 +60,10 @@ realization with the evaluator representers in the self-adjoint domain and
 the Mellin action on that domain, or a rigorous obstruction. This target may
 also force simplicity; any extra spectrum must be excluded separately. No CI
 or large numerical run is needed.
-Next bounded substep: seek cutoff estimates specific to the fixed-interval
-Paley-Wiener range or solve the dual-annihilator equation to find an
-obstruction. Independently check whether the quotient operator is symmetric;
-invariant subspace alone does not imply reducing subspace.
+Next bounded substep: derive the actual projected-domain defect form for
+`P_a` and seek cutoff estimates specific to the fixed-interval Paley-Wiener
+range or solve the dual-annihilator equation. Do not infer reducing-subspace
+or self-adjointness properties from invariance alone.
 
 **Closed investigation — density and Fourier extension of the Sonin generator:**
 HP-95.10 supplies an explicit Hilbert-dense family in

@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.17 (2026-12-02)
+
+Falsified the inference “ambient domain invariance implies quotient
+symmetry” with `A=-i d/dx` on `L2(R)` and invariant `M=L2(0,infinity)`:
+the induced densely defined quotient operator is `-i d/dx` on
+`H1(-infinity,0)`, which has a nonzero boundary form and is not symmetric.
+Thus HP-95.12's invariance makes the Burnol quotient action well-defined but
+does not prove symmetry. This generic counterexample says nothing either way
+about the actual Burnol quotient. Full calculation:
+`research/operators/HP95-17-invariant-subspace-quotient-symmetry.md`.
+It also gives a sufficient domain-reduction test: the orthogonal projection
+onto `P_a^perp` must preserve the generator domain, which is not established;
+quotient-domain density is separate. Direct operator-domain calculation;
+no Lean/numerics, independent human review or novelty claim. Next derive the
+actual `P_a` quotient defect form.
+
 ## Latest research checkpoint — HP-95.16 (2026-12-02)
 
 Proved fixed nonzero Schwartz convolution is unbounded on the ambient

@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.17 quotient symmetry audit
+
+Used the half-line derivative generator to show domain invariance of a
+closed subspace of a self-adjoint operator need not make the induced
+quotient operator symmetric; the quotient has a nonzero trace boundary
+form. This audits a logical gap to check in HP-95.12, but does not decide
+symmetry of the Burnol quotient. The projection-domain reduction condition
+is a sufficient test; quotient-domain density remains separate. Direct
+calculation; no formal/numerical or independent human verification. Full note:
+`research/operators/HP95-17-invariant-subspace-quotient-symmetry.md`.
+
 ## 2026-12-02 — HP-95.16 ambient weighted-convolution obstruction
 
 Showed any fixed nonzero Schwartz convolution is unbounded on
