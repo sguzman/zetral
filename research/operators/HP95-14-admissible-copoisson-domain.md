@@ -52,8 +52,8 @@ distribution is `C_g(t)=D_f(1/t)/t`; changing variables `x=1/t` identifies
 the right Mellin transform of `C_g` with the left Mellin transform of
 `D_f`. Theorem 3.23 proves
 
-    Mellin(D_g)(1/2+i tau)
-      = zeta(1/2+i tau) Mellin(g)(1/2+i tau)
+    right-Mellin(C_g)(1/2+i tau)
+      = zeta(1/2+i tau) right-Mellin(g)(1/2+i tau)
 
 in the distributional sense. For compactly supported `g`, the left Mellin
 transform of `f` is the right Mellin transform of `g`, which is the ordinary
@@ -77,8 +77,9 @@ transform is also constant on `(0,a)`, so it belongs to `L_a`. Definition
 
 This closes the concern in HP-95.13 that the admissible boundary Mellin
 identity might need a new proof: Burnol's Theorem 3.23, after this inversion,
-supplies it at the distribution level for all `L2` sources. The target question is now a
-precise weighted support problem. Let `w(tau)=|zeta(1/2+i tau)|^2`. The
+supplies it at the distribution level for all `L2` sources. The target
+question is now a precise weighted support problem. Let
+`w(tau)=|zeta(1/2+i tau)|^2`. The
 desired statement is
 
     closure_{L2(w d tau)} {Fh : h in C_c^infty(I)}
