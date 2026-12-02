@@ -159,6 +159,15 @@ small-value preprint is for typical heights on a positively shifted line,
 not the unshifted weight. Keep HP-95.34's boundary condition as a separate
 gate. Full audit:
 `research/operators/HP95-38-short-interval-moment-scale-audit.md`.
+HP-95.39 sharpens the independent quotient-operator falsification route:
+essential self-adjointness would force every `3 x 3` cross-kernel minor of
+`K_Ea` on disjoint triples of distinct zeta zeros to vanish, because the
+unknown residue correction has rank at most two. This avoids first
+evaluating the residue matrix and value vectors. Next seek one rigorously
+nonzero such minor through the explicit Fredholm structure function; a
+floating-point determinant is diagnostic only. Passing all such tests would
+remain necessary but insufficient. See
+`research/operators/HP95-39-rank_two_kernel_minor_test.md`.
 Precise hypothesis: `D_a^(1)` is dense in `D_a` under `q_a`. Expected
 information gain is high because this is necessary for the split graph-core
 route; prerequisites are a uniform lower estimate for the zeta-weighted norm

@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.39 Rank-two kernel minor test
+
+From the quotient essential-self-adjointness criterion and the exact
+rank-two residue correction to the Sonine kernel, derived that every
+3-by-3 cross-kernel minor on two disjoint triples of distinct zeta zeros
+must vanish. A certified nonzero minor would refute this quotient candidate
+without separately evaluating the residue Gram matrix or Mellin vectors.
+No minor has been evaluated; the condition is necessary only. Linear
+algebraic deduction, no Lean or numerical verification, no novelty claim.
+See `research/operators/HP95-39-rank_two_kernel_minor_test.md`.
+
 ## 2026-12-02 — HP-95.38 Short-interval moment scale audit
 
 Checked the classical unconditional lower bound for critical-line zeta

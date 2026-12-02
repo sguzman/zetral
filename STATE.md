@@ -1,5 +1,17 @@
 # Research state
 
+## Latest research checkpoint — HP-95.39 (2026-12-02)
+
+Derived a correction-free falsification condition for the Burnol quotient
+operator. If it were essentially self-adjoint, the rank-two residue term
+in the evaluator Gram formula would force every cross-kernel `3 x 3`
+minor of the Sonine kernel on two disjoint triples of distinct zeta zeros
+to vanish. A rigorous nonzero minor would refute this quotient candidate;
+none has been evaluated. This does not test other operators or prove RH.
+Next seek an analytic estimate or rigorous enclosure for one such minor
+using Burnol's Fredholm formula. Full derivation:
+`research/operators/HP95-39-rank_two_kernel_minor_test.md`.
+
 ## Latest research checkpoint — HP-95.38 (2026-12-02)
 
 Audited whether the classical critical-line short-interval moment lower
