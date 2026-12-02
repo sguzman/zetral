@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.155 provisional critical-frequency analysis
+
+Analyzed the endpoint kernel `exp(-cosh(2x/epsilon))*cos(exp(2x/epsilon))`.
+The draft predicts that it retains exponential Fourier decay on a sufficiently narrow strip, but
+after `s=exp(2y/epsilon)` its first theta mode is a generalized Laplace
+integral with a nondegenerate rotated saddle. The conjugate saddle pair is
+nonzero along a sequence and decays only like `exp(-c exp(2x/(1+epsilon)))`,
+so the convolution lies in no theta step. The critical frequency therefore
+does not salvage the universal smoothing route. Manual contour/Laplace
+derivation; the full mode remainder and saddle errors remain unreviewed.
+Full note:
+`research/operators/HP03-62-critical-frequency-smoothing-obstruction.md`.
+
 ## 2026-12-02 — HP-03.62.154 growing-frequency smoothing obstruction
 
 Analyzed `exp(-cosh(2x/epsilon))*cos(exp(q*x))` for

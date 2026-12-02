@@ -3583,3 +3583,22 @@ only; the critical frequency `q=2/epsilon` and faster oscillations remain
 open. Manual steepest-descent calculation; independent remainder review
 pending. Full note:
 `research/operators/HP03-62-growing-frequency-smoothing-obstruction.md`.
+
+## HP-03.62.155 — Critical-frequency smoothing obstruction (provisional)
+
+For `k_epsilon(y)=exp(-cosh(2y/epsilon))*cos(exp(2y/epsilon))`, `0<epsilon<1`,
+a sufficiently narrow contour shift gives strict exponential Fourier decay.
+On input `w`, the first positive-tail theta mode becomes a generalized
+Laplace integral with `beta=1/2-i`. Rotating to the saddle ray predicts a
+nondegenerate complex saddle; its conjugate pairs yield a nonzero
+phase-aligned sequence with logarithmic size
+`-Re(K) exp(2x/(1+epsilon))+O(x)`. Since this is slower than the defining
+`exp(-a exp(2x))` tails, the convolution misses every theta step. The
+proposed mode comparison uses the increasing action `n^(2/(1+epsilon))`.
+
+This is a manually derived, scoped obstruction for this kernel and input,
+not a synthesis counterexample. The full theta-mode remainder estimate and
+the saddle error bounds have not been independently reviewed; no Lean proof,
+numerical check, or human review is claimed. Continue with an independent
+contour/remainder audit before treating this as established. Full draft:
+`research/operators/HP03-62-critical-frequency-smoothing-obstruction.md`.

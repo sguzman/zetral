@@ -1,6 +1,19 @@
 # Research state
 
-## Latest research checkpoint — HP-03.62.154 (2026-12-02)
+## Latest research checkpoint — HP-03.62.155 (2026-12-02)
+
+Drafted the critical-frequency test
+`k_epsilon(y)=exp(-cosh(2y/epsilon))*cos(exp(2y/epsilon))`. A narrow-strip
+contour shift gives exponential Fourier decay. The first theta mode reduces
+to a generalized Laplace integral; rotation to the saddle ray predicts a
+nonzero conjugate-saddle sequence with decay `exp(-c exp(2x/(1+epsilon)))`,
+outside every theta test step. This is a scoped obstruction to this
+convolution regularizer, not a synthesis counterexample or HP operator.
+Manual derivation only: full theta-mode remainder and contour estimates
+still need independent review; no Lean or numerical verification. Full note:
+`research/operators/HP03-62-critical-frequency-smoothing-obstruction.md`.
+
+## Previous checkpoint — HP-03.62.154 (2026-12-02)
 
 Extended the signed smoothing test to
 `k_(epsilon,q)(y)=exp(-cosh(2y/epsilon))*cos(exp(q*y))` for

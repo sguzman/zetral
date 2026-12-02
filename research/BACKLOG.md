@@ -6,6 +6,21 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-03.62.155 critical-frequency smoothing (provisional, 2026-12-02):**
+The endpoint kernel `exp(-cosh(2x/epsilon))*cos(exp(2x/epsilon))` has strict
+Fourier decay on a narrow strip; its convolution with `w` is predicted by a
+rotated first-mode saddle to miss every `T_a`. The first-mode calculation is
+written, but the uniform theta-mode remainder and saddle error estimates
+need independent review. Next action: audit the contour deformation,
+phase-aligned sequence, and uniform mode sum; correct or downgrade the claim
+if any gap remains. Acceptance: a rigorous asymptotic with explicit error
+and mode domination, or a documented counterexample to the proposed
+asymptotic. Only after that audit, close this smoothing family by analyzing
+`q>2/epsilon`; exponential Fourier decay there would imply bounded strip
+holomorphy, which the phase/envelope growth may contradict. This is a
+regularizer test only, not the full synthesis criterion. Full draft:
+`research/operators/HP03-62-critical-frequency-smoothing-obstruction.md`.
+
 **HP-03.62.154 growing-frequency smoothing (2026-12-02):** For
 `exp(-cosh(2x/epsilon))*cos(exp(q*x))` with
 `1/epsilon<q<2/epsilon`, the multiplier retains exponential Fourier decay,
