@@ -148,15 +148,27 @@ high-frequency obstruction/estimate or derive a Burnol-realized boundary
 functional. Do not infer density for `|zeta|^2` from this finite-symbol
 model, and retain the separate HP-95.34 boundary-coupling requirement. See
 `research/operators/HP95-37-polynomial-multiplier-core.md`.
+HP-95.38 checks the proposed use of classical critical-line moments: the
+unconditional Balasubramanian–Ramachandra lower bound cited by Ivić applies
+only for interval radii `H >= C log log T`. It does not yield the proposed
+unit-band lower bound or the needed inequality with `|hhat|^2` inserted.
+The next acceptance target must be a lower bound retaining the actual
+supported-source transform, with zero neighborhoods and tails controlled,
+or a continuous separator in the Burnol space. A 2026 RH-conditional
+small-value preprint is for typical heights on a positively shifted line,
+not the unshifted weight. Keep HP-95.34's boundary condition as a separate
+gate. Full audit:
+`research/operators/HP95-38-short-interval-moment-scale-audit.md`.
 Precise hypothesis: `D_a^(1)` is dense in `D_a` under `q_a`. Expected
 information gain is high because this is necessary for the split graph-core
-route; prerequisites are a uniform bandwise lower bound for the zeta-weighted
-norm on fixed exponential-type Fourier transforms and a tail estimate
-compatible with inward source approximation. Experimental design: derive a
-frequency-band inequality on `[n,n+1]` using Bernstein bounds and known
-second-moment input, then check whether summing bands controls a dense
-smooth-interior approximation; explicitly account for critical-line zero
-neighborhoods rather than replacing the weight by its average. Acceptance is
+route; prerequisites are a uniform lower estimate for the zeta-weighted norm
+on fixed exponential-type Fourier transforms and a tail estimate compatible
+with inward source approximation. The standard moment lower bound on
+`log log T`-scale intervals does not supply the needed unit-band or
+source-weighted inequality. Experimental design: derive a bound with the
+actual factor `|hhat|^2` on each frequency range using Bernstein control and
+explicit zero-neighborhood losses, then sum ranges with the source tail;
+do not replace the weight by its average. Acceptance is
 a full weighted-norm density proof or a nonzero continuous separator, with
 all constants, assumptions, and endpoint terms stated. Numerical plots alone
 do not pass the gate. Any affirmative implication to split graph density

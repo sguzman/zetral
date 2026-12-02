@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-02 — HP-95.38 Short-interval moment scale audit
+
+Checked the classical unconditional lower bound for critical-line zeta
+moments against the HP-95 unit-band strategy. The bound quoted by Ivić from
+Balasubramanian–Ramachandra requires interval radius at least
+`C log log T`; it cannot by itself give unit-band positivity or insert an
+arbitrary source factor `|hhat|^2`. This invalidates that proposed input,
+not the density conjecture. Also screened the Oct. 2026 Bui–Florea–Heycock
+preprint: it is RH-conditional and treats typical heights on a positively
+shifted line, not the unshifted weight. See
+`research/operators/HP95-38-short-interval-moment-scale-audit.md`.
+
 ## 2026-12-02 — HP-95.37 Finite polynomial multiplier core
 
 Generalized the simple-zero comparison to every nonzero finite-degree

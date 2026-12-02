@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.38 (2026-12-02)
+
+Audited whether the classical critical-line short-interval moment lower
+bound can supply the unit-frequency-band estimate in the zeta source-core
+campaign. Ivić's account of Balasubramanian–Ramachandra gives unconditional
+zeta-square mass only on intervals with radius at least `C log log T`.
+That does not imply a lower bound on each unit band or control the same
+integral weighted by every supported source transform. This blocks that
+specific proof shortcut, not the density claim. A recent RH-conditional
+small-value result applies to typical heights on a positively shifted line,
+so it does not settle the unshifted weight. Next seek a source-transform-
+weighted Paley–Wiener inequality or a realized separator. Full audit:
+`research/operators/HP95-38-short-interval-moment-scale-audit.md`.
+
 ## Latest research checkpoint — HP-95.37 (2026-12-02)
 
 Extended the HP-95.35 simple-zero benchmark to every finite-degree
