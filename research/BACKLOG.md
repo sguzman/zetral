@@ -33,6 +33,16 @@ four hypotheses plus an applicable synthesis result, or one explicit
 failed axiom. Full no-go:
 `research/operators/HP03-62-no-compact-kernel-model.md`.
 
+HP-03.62.174 falsifies convolution-module stability of the full `G_s` class:
+`exp(exp(x))` belongs to `G_2`, but `w*exp(exp(.))` has a fixed positive
+double-exponential growth coefficient. Thus the candidate ambient class
+fails the action test. Next extract from the actual mollification
+construction .168 quantitative restrictions on the constants `C_a,H_a`
+that could define a smaller convolution-stable class, and test whether all
+null mollifications lie in it. Do not infer this from `G_s` membership alone.
+Full obstruction:
+`research/operators/HP03-62-weighted-Gevrey-convolution-no-go.md`.
+
 HP-03.62.171 proves the exact theta-nullspace contains no nonzero
 compactly-supported distribution, since `Xi * S_hat=0` on the real axis and
 `S_hat` is entire. Thus the .170 strong cutoff approximation cannot be

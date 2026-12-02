@@ -1,5 +1,15 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.174 (2026-12-02)
+
+Tested convolution-module stability of the .169 global Gevrey class. For
+`f(x)=exp(exp(x)) in G_2`, the pointwise convolution exists but the positive
+theta saddle gives `log(w*f)(x) >= exp(2x)/(4*pi)-O(x)`. Thus `w*f` is outside
+every `G_s`; the full regularized ambient class is not a module for `w`.
+This is not a theta-null example. Manual estimate; no Lean/numerics/human
+review. Full note:
+`research/operators/HP03-62-weighted-Gevrey-convolution-no-go.md`.
+
 ## Latest research checkpoint — HP-03.62.173 (2026-12-02)
 
 Used Paley–Wiener–Schwartz and Jensen to show no nonzero compact-support

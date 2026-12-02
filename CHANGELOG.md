@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.174 weighted Gevrey convolution obstruction
+
+For `f(x)=exp(exp(x))` in the global weighted Gevrey class, a positive
+theta-tail saddle yields `log(w*f)(x) >= exp(2x)/(4*pi)-O(x)`. Hence
+convolution by `w` leaves the full ambient class. This function is not
+theta-null, so the result only rules out that ambient-module transfer.
+Manual estimate, no Lean, numerical, or independent human verification.
+Full note: `research/operators/HP03-62-weighted-Gevrey-convolution-no-go.md`.
+
 ## 2026-12-02 — HP-03.62.173 compact convolution models miss the Xi divisor
 
 Paley–Wiener growth plus Jensen's formula bounds zeros of any compact-kernel
