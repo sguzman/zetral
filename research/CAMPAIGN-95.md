@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.18 — Density of the generator domain in `L_a` (2026-12-02)
+
+Burnol's strict filtration `L_a=closure(union_{b>a}L_b)` plus dilation
+covariance yields `closure(Dom(A_0) intersect L_a)=L_a`: approximate by a
+strictly larger-window vector and average over a small dilation interval,
+which keeps both physical and cosine-transform constant windows above `a`
+and smooths the orbit into the generator domain. Consequently the induced
+Euler action on `L_a/P_a` is densely defined, in addition to being
+well-defined. This does not prove quotient symmetry or closedness. Full
+proof: `research/operators/HP95-18-density-of-generator-domain-in-La.md`.
+
+Manual functional-analysis proof using Burnol's stated filtration; no
+Lean/numerics, independent human review or novelty claim. Next derive the
+actual projected-domain defect form.
+
 ## HP-95.17 — Quotient symmetry domain audit (2026-12-02)
 
 Showed by a concrete self-adjoint example that an invariant closed subspace

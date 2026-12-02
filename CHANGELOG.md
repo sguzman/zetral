@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-02 — HP-95.18 dense generator domain in `L_a`
+
+Used Burnol's strict scale filtration and small-dilation orbit smoothing to
+prove the natural Euler-generator domain is dense in `L_a`. This also proves
+the induced quotient action on `L_a/P_a` is densely defined, though symmetry
+and closedness remain open. Manual proof from the primary-source filtration;
+no Lean/numerics or independent human review. Full note:
+`research/operators/HP95-18-density-of-generator-domain-in-La.md`.
+
 ## 2026-12-02 — HP-95.17 quotient symmetry audit
 
 Used the half-line derivative generator to show domain invariance of a

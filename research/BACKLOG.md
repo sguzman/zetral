@@ -7,15 +7,20 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.18 proves `Dom(A_0) intersect L_a` dense in `L_a` using Burnol's
+strict filtration and dilation-orbit smoothing. Therefore the quotient
+generator domain in `L_a/P_a` is dense as well as well-defined. Symmetry and
+closedness remain open. See
+`research/operators/HP95-18-density-of-generator-domain-in-La.md`.
 HP-95.17 gives a self-adjoint half-line example where an invariant subspace
 has a nonsymmetric quotient generator. Thus HP-95.12's invariance only
 ensures the Burnol quotient action is well-defined; its symmetry must be
 checked by the projected-domain defect form. This is not evidence either way
 about the Burnol operator. See
 `research/operators/HP95-17-invariant-subspace-quotient-symmetry.md`.
-Next operator check: establish density of the projected generator domain and
-test whether the projection onto `P_a^perp` preserves it; the latter would
-imply the quotient symmetry identity.
+Next operator check: derive the quotient defect form on the now-dense
+projected domain and test whether projection onto `P_a^perp` preserves the
+generator domain; the latter would imply the quotient symmetry identity.
 HP-95.16 proves fixed nonzero Schwartz convolution is unbounded in the
 ambient zeta-weighted `L2` norm, because the weight vanishes at critical-line
 zeros. Thus generic weighted-Young bounds cannot justify source cutoffs.

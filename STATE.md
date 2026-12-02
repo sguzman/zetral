@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.18 (2026-12-02)
+
+Proved `Dom(A_0) intersect L_a` is dense in `L_a`: approximate using
+Burnol's strict filtration `L_a=closure(union_{b>a}L_b)`, then average
+small dilation translates of an `L_b` vector so both constant windows stay
+above `a`; smooth averaging puts the result in the generator domain.
+Therefore the induced action on `L_a/P_a` is densely defined, in addition
+to being well-defined by HP-95.12. Its symmetry and closedness remain
+unproved. Full proof:
+`research/operators/HP95-18-density-of-generator-domain-in-La.md`.
+Manual derivation from Burnol's primary-source filtration; no Lean/numerics,
+independent human review or novelty claim. Next compute the projected-domain
+defect form for the quotient operator.
+
 ## Latest research checkpoint — HP-95.17 (2026-12-02)
 
 Falsified the inference “ambient domain invariance implies quotient
