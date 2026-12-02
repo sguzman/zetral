@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.153 fixed-frequency signed smoothing obstruction
+
+Tested a sign-changing analytic kernel
+`exp(-cosh(2x/epsilon))*cos(omega*x)`. It has exponential Fourier decay, but
+convolution with the single theta translate `w` has a unique positive
+Laplace saddle along a sequence where the oscillatory phase equals one.
+Its decay is `exp(-D exp(2x/(1+epsilon)))` up to subexponential factors,
+slower than every required `exp(-a exp(2x))` theta tail. This rejects
+fixed-frequency sign oscillation as a cure for the universal smoothing
+obstruction; faster tail-dependent phases remain open. Manual asymptotic,
+independent review pending. Full note:
+`research/operators/HP03-62-oscillatory-indicator-smoothing-obstruction.md`.
+
 ## 2026-12-02 — HP-03.62.152 Fourier-indicator smoothing obstruction
 
 An analytic positive approximate identity with exponential Fourier decay can

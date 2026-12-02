@@ -6,6 +6,18 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-03.62.153 fixed-frequency signed smoothing (2026-12-02):** The
+oscillatory kernel `exp(-cosh(2x/epsilon))*cos(omega*x)` retains exponential
+Fourier decay, but a Laplace saddle on input `w` is nonzero along
+phase-aligned points and misses every `T_a`. This rejects fixed-frequency
+sign oscillation only; the saddle remainder still needs independent review.
+Next test tail-dependent oscillation `cos(omega(x))` with increasing local
+frequency or multiple separated carriers, and determine whether the
+frequency decay can remain strict while the weighted inverse tail reaches a
+theta step. Require a full saddle/Stokes analysis and exact seminorm bounds;
+otherwise pivot to nontranslation-invariant methods. Full note:
+`research/operators/HP03-62-oscillatory-indicator-smoothing-obstruction.md`.
+
 **HP-03.62.152 smoothing disposition (2026-12-02):** Positive noncompact
 analytic convolution can lower the quotient's Fourier indicator but need not
 preserve `T_theta`; an explicit synthesized zero-jet vector is sent outside

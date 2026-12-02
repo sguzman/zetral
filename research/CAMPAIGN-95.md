@@ -3551,3 +3551,19 @@ convolution approximate-identity argument; signed cancellation or
 function-dependent smoothing remains open. No synthesis counterexample is
 produced. Manual proof, no independent human or Lean review. Full note:
 `research/operators/HP03-62-noncompact-indicator-smoothing-obstruction.md`.
+
+## HP-03.62.153 — Fixed-frequency signed smoothing obstruction
+
+Tested the oscillatory kernel
+`k_(epsilon,omega)(y)=exp(-cosh(2y/epsilon))*cos(omega*y)`. Contour shifting
+shows its Fourier transform has negative exponential indicator. On the input
+`w` itself, the convolution has a unique Laplace saddle at
+`y_*(x)=epsilon*x/(1+epsilon)+O(1)` with action
+`D exp(2x/(1+epsilon))`. Along a sequence where `omega*y_*=2*pi*n`, the
+cosine is constant to leading order across the shrinking saddle window, so
+the leading term is nonzero. This tail is slower than every theta test
+weight `exp(-a exp(2x))`; thus fixed-frequency sign changes do not preserve
+the theta space even on this synthesized null vector. This is a manual
+Laplace asymptotic; independent remainder review remains outstanding. It
+does not rule out faster tail-dependent phases or nonlinear smoothing. Full
+note: `research/operators/HP03-62-oscillatory-indicator-smoothing-obstruction.md`.

@@ -1,6 +1,19 @@
 # Research state
 
-## Latest research checkpoint — HP-03.62.152 (2026-12-02)
+## Latest research checkpoint — HP-03.62.153 (2026-12-02)
+
+Extended the indicator-smoothing test to a signed analytic kernel
+`exp(-cosh(2x/epsilon))*cos(omega*x)`, whose Fourier transform still has
+strictly negative vertical indicator. Convolution with the theta translate
+`w` has a unique Laplace saddle at `y_*=epsilon*x/(1+epsilon)+O(1)`; along
+phase-aligned `x_n`, its leading contribution is nonzero and decays only as
+`exp(-D exp(2x_n/(1+epsilon)))`, outside every theta step. This falsifies
+fixed-frequency oscillatory cancellation for that kernel, not faster
+tail-dependent phases or general synthesis. Manual asymptotic, pending
+independent remainder review and no Lean check. Full note:
+`research/operators/HP03-62-oscillatory-indicator-smoothing-obstruction.md`.
+
+## Previous checkpoint — HP-03.62.152 (2026-12-02)
 
 Tested analytic convolution smoothing to move saturated zero-jet quotients
 into the strict-indicator synthesis range. The positive kernel
