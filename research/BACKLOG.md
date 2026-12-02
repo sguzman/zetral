@@ -7,6 +7,12 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.23 supplies an independent falsification test for essential
+self-adjointness: distinct evaluator Riesz vectors would have to be
+orthogonal in the quotient. Burnol proves minimality/completeness, not this
+orthogonality. Derive an exact Gram formula or prove a nonzero off-diagonal
+entry; do not substitute numerical samples. See
+`research/operators/HP95-23-evaluator-orthogonality-test.md`.
 HP-95.22 sharpens the target: essential self-adjointness would automatically
 include the dense evaluator vectors in the unique self-adjoint closure and
 force RH and simplicity. It does not establish the premise. The immediate

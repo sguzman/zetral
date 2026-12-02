@@ -3160,3 +3160,13 @@ separate extension-domain inclusion premise. The quotient symmetry defect
 and essential self-adjointness remain unproved. Manual derivation; no Lean,
 numerics, independent human review or novelty claim. Full note:
 `research/operators/HP95-22-essential-self-adjointness-criterion.md`.
+## 2026-12-02 — HP-95.23 Evaluator Gram orthogonality test
+
+Derived a necessary condition for essential self-adjointness of the
+co-Poisson quotient operator: after RH and simplicity follow conditionally,
+distinct zero-evaluator vectors must be orthogonal in the quotient. A
+nonzero exact off-diagonal Gram entry would falsify this candidate.
+Inspected Burnol's primary theorem: minimality/completeness does not establish
+orthogonality, so the test remains open. No Gram entry or RH result obtained.
+Manual deduction/source audit; no Lean, numerics or independent review. Full
+note: `research/operators/HP95-23-evaluator-orthogonality-test.md`.

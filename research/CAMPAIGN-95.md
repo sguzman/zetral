@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.23 — Evaluator Gram orthogonality test (2026-12-02)
+
+If the quotient operator is essentially self-adjoint, HP-95.22 forces RH
+and simple zeros; self-adjointness then requires distinct zero-evaluator
+Riesz vectors to be pairwise orthogonal in the quotient norm. A nonzero
+off-diagonal Gram entry would falsify essential self-adjointness of this
+candidate. Burnol's completeness/minimality theorem does not settle
+orthogonality, and no Gram entry has been computed. Full scope and next
+calculation:
+`research/operators/HP95-23-evaluator-orthogonality-test.md`.
+
+Manual deduction plus direct primary-source inspection; no Lean/numerics,
+independent human review or novelty claim. Next derive or bound the
+zero-evaluator Gram kernel.
+
 ## HP-95.22 — Essential self-adjointness criterion (2026-12-02)
 
 The adjoint zero-evaluator eigenvectors and generalized chains from

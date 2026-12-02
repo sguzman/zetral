@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.23 (2026-12-02)
+
+Derived a necessary falsification test for the essential-self-adjointness
+route: conditional on HP-95.22, distinct zeta-zero evaluator Riesz vectors
+must be orthogonal in the quotient norm. A single exact nonzero off-diagonal
+Gram entry would rule out essential self-adjointness of this quotient
+candidate. Burnol's minimality/completeness theorem does not imply
+orthogonality, and no Gram entry is yet known; the candidate is neither
+proved nor refuted. Full note:
+`research/operators/HP95-23-evaluator-orthogonality-test.md`.
+Manual deduction and primary-source scope audit; no Lean/numerics,
+independent human review or novelty claim. Next derive the evaluator Gram
+kernel and attempt exact nonvanishing.
+
 ## Latest research checkpoint — HP-95.22 (2026-12-02)
 
 Derived a sharper conditional Hilbert–Pólya gate from the adjoint
