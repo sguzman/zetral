@@ -16,3 +16,9 @@ Pinned baseline c304f72329654027a41faa273eb9b8fa0474941d. Retain one candidate m
 Compare primary paired-form normalization, Hardy Paley–Wiener input and related spectral/inverse literature independently. Classical Prony and interval methods are not novelty claims. No new Lean proof or actual arithmetic computation; selective formalization or explicit exclusion required at final audit. P06 is the distinct stronger Sobolev trace route. No RH proof or actual off-line zero discovery.
 
 Latest PDF generation not confirmed: branch head was source f3cc202; attempted workflow collection URL rejected by connector. No claim of CI failure or success. Confirm current PDF source correspondence and visual quality in final verification.
+
+## Final reconciliation amendment — December 1, 2026
+
+M24.1–2 now integrated in P17 v0.4 (7453bd6d07da91945b4b73993fcacbc09c42b2b6): fixed-window metric convergence, joint boundary Gram estimates and conditional moving regularization prefactors. M24.3–4 are represented in P03 at ea7d4e6cb01d03ab2f2bf075a096c4a79ab2dc6b. The two sufficient regularization conditions need not be compatible; ordinary upper prefactors remain open.
+
+Current PDF correspondence and independent review remain unverified. No new Lean or numerical execution claimed.
