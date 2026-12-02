@@ -17,7 +17,7 @@ the missing spectral correspondence, plus structural study of the now
 community-certified proof. Source audit:
 `research/literature/2026-12-rh-lean-verification-and-zetral-impact.md`.
 
-**Active operator audit — explicit local Weil Hamiltonian and global unitary:**
+**Completed conditional operator synthesis — explicit local Weil Hamiltonian and global unitary:**
 Suzuki's 2026-11-25 preprint arXiv:2611.33001v1 recovers the local canonical
 Hamiltonian from the reproducing kernel of the local Weil RKHS. The formula
 is compatible with Zetral's `B3-10` local-to-global scalar sampling model;
