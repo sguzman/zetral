@@ -3335,3 +3335,16 @@ functionals and unbounded-order sums remain open. Manual proof, no external
 human/Lean review, numerical evidence, operator construction or novelty
 claim. Full note:
 `research/operators/HP03-62-complex-divisor-series-uniqueness.md`.
+
+## HP-03.62.137 — Function-field periodicity is not a direct Riemann model
+
+Audited Suzuki's October 2026 function-field spectral theory as nearby
+operator-theoretic prior art. Its exact global differentiation/Frobenius
+correspondence depends on a finite set of zero phases repeated periodically;
+the resulting divisor has `O(T)` counting growth. Riemann Xi has
+`N_Xi(T) ~ (T/(2*pi))*log T`, so that finite-period mechanism cannot transfer
+with Xi's exact divisor as spectrum. This does not obstruct nonperiodic
+translation groups or the separate local Weil-form approximation route. The
+comparison identifies what a number-field analogue would need to replace,
+but supplies no new operator or synthesis result. Full source scope and
+limits: `research/operators/HP03-62-function-field-periodicity-obstruction.md`.

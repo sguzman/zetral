@@ -2344,3 +2344,15 @@ bounded-order jet series cannot be non-tempered common annihilators.
 Unbounded orders and general dual functionals remain open. Manual proof;
 no RH assumption, Lean, numerical verification, or operator construction.
 Full note: `research/operators/HP03-62-complex-divisor-series-uniqueness.md`.
+
+## HP-03.62.137 — Function-field Frobenius model comparison (2026-12-02)
+
+Inspected Suzuki's October 2026 function-field spectral theory. Its exact
+global differentiation operator and Frobenius translation rely on a finite
+set of zero phases repeated periodically, giving `O(T)` zero counting. The
+Riemann Xi divisor instead has `N_Xi(T)~(T/(2*pi))*log T`; hence this finite-
+period mechanism cannot transfer with the exact Xi divisor as spectrum.
+This does not constrain nonperiodic groups, other spaces, or the separate
+local Weil-form approximation. It is a literature-based scope obstruction,
+not an operator construction. Full comparison and source locations:
+`research/operators/HP03-62-function-field-periodicity-obstruction.md`.

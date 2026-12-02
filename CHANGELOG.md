@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.137 function-field operator comparison
+
+Reviewed Suzuki's recent function-field spectral theory and isolated a
+transfer limit: its exact Frobenius translation uses a finite periodic set
+of zero phases (`O(T)` counting), unlike the Riemann Xi divisor (`T log T`).
+This rules out a direct finite-period transplant, not nonperiodic
+Hilbert–Pólya operators or the separate local Weil-form route. Full note:
+`research/operators/HP03-62-function-field-periodicity-obstruction.md`.
+
 ## 2026-12-01 — HP-03.62.76 corrected compression identity
 
 Under a corrected linear coordinate-swap symmetry and an assumed isometric

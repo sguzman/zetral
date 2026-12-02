@@ -6,6 +6,16 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**Recent operator literature check (2026-12-02):** Suzuki's function-field
+spectral theory (arXiv:2610.41115v1) supplies an exact differentiation /
+Frobenius model at a finite endpoint, but its zero divisor is periodic with
+finitely many phases and therefore has `O(T)` counting. This cannot transfer
+directly to Riemann Xi's `T log T` divisor. Record as prior art and a scope
+limit, not a new Riemann construction. A future direction is to test whether
+nonperiodic sampling can replace finite-phase surjectivity without building
+the zero set into the operator. Details:
+`research/operators/HP03-62-function-field-periodicity-obstruction.md`.
+
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
 replayed it. This removes the real-zero gate from the theta-translate quotient
