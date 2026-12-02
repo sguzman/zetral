@@ -1,5 +1,44 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.180 (2026-12-02)
+
+Composed the local Weil canonical-system Weyl function with Zetral's global
+Weil sampling model. Under RH, Suzuki's half-line system has Weyl function
+`q=i xi'/xi(1/2-iz)` and is limit point. B3-09 computes the same Herglotz
+measure as `mu=sum m_gamma delta_gamma`; B3-10's sampling map is unitary to
+`L^2(mu)`. The canonical spectral transform therefore gives a unitary
+candidate from the global Weil space to the local-kernel canonical-system
+Hilbert space, carrying the full multiplication operator and weighted
+domain. The kernel identity `K_E=F K_q F*` independently gives the matching
+de Branges RKHS map. The spectrum is the set of distinct ordinates with
+simple operator eigenspaces; analytic multiplicity remains in the atom
+weights. Consequently B3-10's local inverse-compression identity transports
+to the canonical-system model. This is a conditional synthesis of cited
+results, not a zero-independent proof or a novelty claim. The operator
+normalization and endpoint transform composition still need an independent
+source/domain audit before accepting the unitary as fully verified. Full
+derivation: `research/operators/HP03-62-explicit-weil-canonical-unitary.md`.
+
+## Latest research checkpoint — HP-03.62.179 (2026-12-02)
+
+Audited Lagarias's classical de Branges candidate and Suzuki's Nov. 25, 2026
+preprint on the local Weil explicit formula. Lagarias's `E=Xi+i Xi'` is prior
+art: under RH, the scalar multiplication extension has the distinct Xi
+ordinates as simple spectrum even when Xi has multiple zeros; multiplicity
+is not geometric. Suzuki's new Theorem 6.2 gives an explicit local
+Hamiltonian from the existing Weil reproducing kernel,
+`gamma(a)=J_a(i,0) * d_a J_a(i,0) / J_a(i,i)`, on every interval where the
+local form is strictly positive. Under RH this chain extends to all positive
+scales, and local norming weights recover analytic zero multiplicities.
+Cross-check with B3-09/B3-10 confirms the same `L^2(Gamma,m)` scalar model;
+it does not establish multiplicity fibers or a new zero-independent
+construction. This is a source-level audit, not an independent proof of
+Suzuki's theorem or a Lean replay. Next audit the kernel differentiation
+against Zetral's local evaluation kernels and determine whether the
+half-line Hamiltonian is unitarily identifiable with the global Weil
+operator, including domains and multiplicity. Full record:
+`research/operators/HP03-62-explicit-local-hamiltonian-audit.md`.
+
 ## Latest research checkpoint — HP-03.62.178 (2026-12-02)
 
 Quantified the mollifier-scale growth of regularizations of an arbitrary

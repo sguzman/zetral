@@ -17,6 +17,21 @@ the missing spectral correspondence, plus structural study of the now
 community-certified proof. Source audit:
 `research/literature/2026-12-rh-lean-verification-and-zetral-impact.md`.
 
+**Active operator audit — explicit local Weil Hamiltonian and global unitary:**
+Suzuki's 2026-11-25 preprint arXiv:2611.33001v1 recovers the local canonical
+Hamiltonian from the reproducing kernel of the local Weil RKHS. The formula
+is compatible with Zetral's `B3-10` local-to-global scalar sampling model;
+the paper's local spectral weights converge to analytic zero multiplicity,
+while the scalar operator still has one eigendirection per distinct zero.
+HP-03.62.180 derives the candidate unitary by matching the Herglotz measure
+and factoring the de Branges kernel. Now independently verify its canonical
+spectral-transform normalization, endpoint/boundary condition, full operator
+domain, and transported inverse-compression identity. Acceptance: the
+intertwining identity on a core plus closed-operator/domain equality, or a
+precise obstruction. Matching zeros or kernel weights alone do not pass.
+Source records: `research/operators/HP03-62-explicit-local-hamiltonian-audit.md`
+and `research/operators/HP03-62-explicit-weil-canonical-unitary.md`.
+
 **Current HP-03.62 investigation — strong-dual synthesis:** HP-03.62.177
 proved that `T_theta` is a regular compact inductive limit of weighted
 Fréchet steps, identified the strong-dual topology as the projective family
