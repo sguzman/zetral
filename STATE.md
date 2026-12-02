@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.16 (2026-12-02)
+
+Proved fixed nonzero Schwartz convolution is unbounded on the ambient
+weighted space `L2(|zeta(1/2+it)|^2 dt)`: concentrate an input near any
+critical-line zero of multiplicity `m>=1`, where the input norm is
+`Theta(epsilon^m)` but the convolved output away from the zero is
+`Omega(epsilon^(1/2))`. This rules out a generic weighted-Young cutoff
+argument. It does not refute density on the constrained fixed-interval
+Paley-Wiener range. Full proof and scope:
+`research/operators/HP95-16-weighted-convolution-unboundedness.md`.
+Uses Hardy's classical theorem; elementary estimate, no computation/Lean,
+independent human review or novelty claim. Next derive a bound specific to
+the interval-supported Paley-Wiener subspace or return to the dual equation.
+
 ## Latest research checkpoint — HP-95.15 (2026-12-02)
 
 Proved smooth co-Poisson images are dense among admissible sources whose

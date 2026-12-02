@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.16 — Ambient weighted-convolution obstruction (2026-12-02)
+
+At a critical-line zero of multiplicity `m`, `w(t)=|zeta(1/2+it)|^2`
+vanishes to order `2m`. Narrow `L2` packets centered at that zero have
+weighted norm `Theta(epsilon^m)`; any fixed nonzero Schwartz convolution
+produces size `Omega(epsilon^(1/2))` on a region where the weight is
+positive. Hence convolution is unbounded on ambient `L2(w dt)`, ruling out
+generic weighted-Young estimates for source cutoffs. The test packets are
+not shown to be in the fixed-interval Paley-Wiener range, so this is not a
+density obstruction. Proof and scope:
+`research/operators/HP95-16-weighted-convolution-unboundedness.md`.
+
+The estimate is elementary given Hardy's critical-line zero theorem; no
+computation/Lean, independent human review or novelty claim. Next seek a
+cutoff estimate exploiting fixed interval support, or analyze the HP-95.15
+dual equation directly.
+
 ## HP-95.15 — Interior core and endpoint boundary layer (2026-12-02)
 
 For each admissible source supported strictly inside the log interval,

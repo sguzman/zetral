@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.16 ambient weighted-convolution obstruction
+
+Showed any fixed nonzero Schwartz convolution is unbounded on
+`L2(|zeta(1/2+it)|^2 dt)` by concentrating near a critical-line zero. This
+rules out generic weighted-Young estimates for the cutoff route but is not
+a counterexample on the constrained Paley-Wiener subspace. Elementary proof
+using Hardy's classical zero theorem; no computational/formal or independent
+human verification, no novelty claim. Full note:
+`research/operators/HP95-16-weighted-convolution-unboundedness.md`.
+
 ## 2026-12-02 — HP-95.15 interior co-Poisson core
 
 Proved compactly supported mollification is dense in the zeta-weighted
