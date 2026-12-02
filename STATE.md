@@ -1,6 +1,20 @@
 # Research state
 
-## Latest research checkpoint — HP-95.28 (2026-12-02)
+## Latest research checkpoint — HP-95.29 (2026-12-02)
+
+Sharpened HP-95.28's positive lower logarithmic density to the explicit
+ordinate-only lower bound `Delta^2/(256 S^2)`, where `Delta` is the Cauchy
+determinant of `1/(gamma_i+delta_j)` on two disjoint triples of positive
+zero ordinates and `S` is the sum over six permutations of the corresponding
+three-denominator products. The Gamma factors cancel. Grouping coincident
+frequencies cannot remove the unique extreme-frequency coefficient, and a
+triangle bound controls the sum of coefficient magnitudes. Exact derivation:
+`research/operators/HP95-29-explicit-log-density-bound.md`. Manual
+coefficient audit; no numerical zero values, effective scale, Lean or
+independent human review. No novelty or RH claim. Next resolve the actual
+fixed-scale symmetry defect from HP-95.20.
+
+## Previous checkpoint — HP-95.28 (2026-12-02)
 
 Proved that the co-Poisson quotient candidate fails essential
 self-adjointness on a relatively dense set of logarithmic scales with

@@ -6,21 +6,21 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — strengthen the HP-95 small-scale obstruction:**
-HP-95.28 proves non-essential-self-adjointness on a relatively dense set of
-logarithmic scales with positive lower density. Under RH with
-simple zeros, a leading cross-minor is a nonzero exponential polynomial;
-Cesaro mean square gives lower density at least `m/(4B^2)` in terms of its
-grouped coefficients, while almost-periodic recurrence gives relative
-density. Otherwise HP-95.22 excludes every scale. Next independently audit
-that bound and seek a fixed-scale obstruction from HP-95.20's actual
-symmetry defect, which could remove the scale and zero-tuple dependencies.
-Expected information gain is high: a nonzero defect for every `a` would
-close this quotient route, while a refined scale distribution would
-quantify its limitation. Dependencies: Burnol's Fredholm formula and
-HP-95.20/.27/.28. Acceptance: independent derivation of the density bound
-or an exact nonzero defect on a specified domain pair; record remaining
-assumptions. No finite numerical sample substitutes for proof.
+**Next active investigation — fixed-scale quotient symmetry defect:**
+HP-95.20 reduces symmetry to
+`<P f,A_0 g>-<A_0 f,P g>=0` for every `f,g` in the natural domain, with
+`P` the projection onto the co-Poisson subspace. HP-95.28–29 already exclude
+a relatively dense set of small logarithmic scales, with a symbolic lower
+density bound; the remaining question is whether the defect itself can be
+shown nonzero for each fixed `a`, or whether symmetry can hold at exceptional
+scales. Develop an explicit projection or dual normal-equation formula on a
+dense core and test it against domain vectors. Expected information gain is
+high: a nonzero pair refutes this quotient route at that scale before any
+deficiency analysis. Prerequisites: HP-95.12, .14, .18, .20, and Burnol's
+co-Poisson source theorem. Acceptance: a rigorous nonzero defect for a
+specified scale and domain pair, or a proof it vanishes on a graph core with
+all projection/domain assumptions justified. Numerical experiments may
+identify candidates but do not establish the defect.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series

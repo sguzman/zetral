@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.29 explicit scale-density bound
+
+Bounded the positive lower logarithmic density of scales failing essential
+self-adjointness by `Delta^2/(256 S^2)`, with `Delta` the Cauchy determinant
+from two triples of distinct positive zero ordinates and `S` the sum of six
+permutation denominator products. The Gamma factors cancel. The bound is
+positive but symbolic; no numerical zero list, effective scale, RH result,
+Lean proof, independent human review or novelty claim is supplied. Full note:
+`research/operators/HP95-29-explicit-log-density-bound.md`.
+
 ## 2026-12-02 — HP-95.28 small-window scale obstruction
 
 Derived a first-order small-window expansion of Burnol's structure function

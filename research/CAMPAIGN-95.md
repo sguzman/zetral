@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.29 — Explicit density bound (2026-12-02)
+
+Expanded the leading `3x3` determinant into at most 48 exponential terms.
+For two disjoint positive zero triples, let `Delta=|det(1/(gamma_i+delta_j))|`
+and `S=sum_pi product_i (gamma_i+delta_pi(i))^(-1)`. The unique extreme
+frequency coefficient has magnitude `P Delta`, while the grouped coefficient
+`l1` norm is at most `8 P S`; the Cesaro mean-square coefficient sum is at
+least `P^2 Delta^2`. Hence HP-95.28's bad-scale lower density is explicitly
+at least `Delta^2/(256 S^2)>0`, independent of the Gamma factors. This is
+symbolic and may be very small; no numerical zeros or effective scale are
+provided. Full derivation:
+`research/operators/HP95-29-explicit-log-density-bound.md`.
+
+Manual expansion/triangle-bound audit; no Lean, numerical computation,
+independent human review or novelty claim. Next attack the fixed-scale
+symmetry defect in HP-95.20.
+
 ## HP-95.28 — Small-window scale obstruction (2026-12-02)
 
 Derived `E_a(w)=g(w)a^(-i tau)+O_tau(a)`, `w=1/2+i tau`, directly from
