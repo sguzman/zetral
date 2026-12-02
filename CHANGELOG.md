@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-02 — HP-95.04 infinitesimal Sonin-domain invariance
+
+Refined the fixed-window compression route: despite finite dilation changing
+the Sonin gaps, the infinitesimal self-adjoint scaling generator preserves
+its natural domain intersection with the Sonin space and is symmetric there.
+Density, self-adjointness, and zero correspondence remain open. Manual
+distributional argument; no Lean, numerical, or independent human review.
+Full note: `research/operators/HP95-04-sonin-generator-domain-invariance.md`.
+
 ## 2026-12-02 — HP-95.03 Sonin dilation covariance
 
 For the standard unitary dilation, the Sonin physical-space gap scales as

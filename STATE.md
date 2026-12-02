@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.04 (2026-12-02)
+
+Corrected and sharpened the Sonin compression analysis. While finite
+dilations move the two zero gaps to `lambda/a` and `a lambda`, the
+self-adjoint infinitesimal generator `A=-i(x d/dx+1/2)` preserves
+`Dom(A) intersect S_lambda`: the distributional differential expression
+vanishes on the physical zero interval, and Fourier conjugation gives the
+same result on the Fourier zero interval. Its restriction is symmetric.
+Density of this domain, self-adjointness/extensions, and any zeta
+correspondence remain unproved. Manual domain argument; no Lean, numerical,
+or independent human verification. Full note:
+`research/operators/HP95-04-sonin-generator-domain-invariance.md`.
+
+Next: prove or disprove density of `Dom(A) intersect S_lambda` in the
+Sonin Hilbert space; only then analyze deficiency indices/extensions.
+
 ## Latest research checkpoint — HP-95.03 (2026-12-02)
 
 Derived exact dilation covariance for the CCM Sonin space: under

@@ -43,21 +43,20 @@ different scales:
     physical gap: lambda/a;    Fourier gap: a lambda.
 
 This is exact covariance of the defining zero regions, not invariance of the
-fixed-`lambda` Sonin space. In particular, the full scaling group cannot be
-restricted to `S_lambda` merely from its definition. A projected/compressed
-generator would require a new operator analysis: specify its domain, prove
-symmetry and self-adjointness (or quantify deficiency indices), and establish
-its relation to the Hadamard quotient. The source's Hilbertian
-inter-isomorphisms do not supply those steps.
+fixed-`lambda` Sonin space under the full dilation group. A later operator-
+domain calculation refines the generator conclusion: although the group
+does not restrict, its infinitesimal generator does preserve
+`Dom(A) intersect S_lambda` and is symmetric there; density and
+self-adjointness remain open. See
+`research/operators/HP95-04-sonin-generator-domain-invariance.md`.
 
 ## Scope and falsification
 
 - The covariance identity follows directly by change of variables in the
   Fourier transform and holds for every `L^2` function; it does not rely on
   zeta-zero data.
-- This does not prove that `S_lambda` is not invariant for every possible
-  special vector, nor does it rule out a self-adjoint compression, a direct
-  integral operator, or a limit over varying windows.
+- This does not rule out a self-adjoint generator restriction/extension, a
+  direct integral operator, or a limit over varying windows.
 - The closure of the subspace in the Hadamard quotient and the Hilbert
   structure of a Sonin space are distinct objects in the cited theorem. The
   paper provides no map intertwining them with the required spectral

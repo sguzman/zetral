@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.04 — Infinitesimal generator domain invariance (2026-12-02)
+
+Refined HP-95.03: finite dilations change the two Sonin windows, but the
+generator `A=-i(x d/dx+1/2)` maps `Dom(A) intersect S_lambda` into
+`S_lambda`. This follows distributionally from the physical zero interval
+and the Fourier-conjugation identity `F A F^(-1)=-A`. Thus the restriction is
+symmetric on its natural domain. Its domain's density, self-adjointness or
+extensions, and the Hadamard-quotient zero correspondence remain open. This
+is not a construction of an RH operator. Full derivation:
+`research/operators/HP95-04-sonin-generator-domain-invariance.md`.
+
+Next: prove or disprove density of the domain intersection, then calculate
+deficiency indices or construct a self-adjoint realization if warranted.
+
 ## HP-95.03 — Sonin dilation covariance (2026-12-02)
 
 For the unitary dilation `T_a f(x)=a^(1/2)f(ax)`, the Fourier transform is

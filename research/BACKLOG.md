@@ -6,18 +6,19 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — compress the scaling generator to Sonin space:**
+**Next active investigation — density and closure of the Sonin generator:**
 HP-95.02 established that the exact quotient-spectrum theorem is in the
 Hadamard ring, not a positive Hilbert space. HP-95.03 shows dilation changes
-the Sonin physical/Fourier gaps to `lambda/a` and `a lambda`; fixed-window
-invariance is not automatic, and the source supplies no intertwining to the
-Hadamard quotient. Analyze the orthogonal compression on a fixed Sonin space
-or a controlled varying-window family. Acceptance requires a closed dense
-domain, self-adjointness or an exact domain/boundary-form obstruction, plus
-an explicit zero-correspondence theorem. Non-invariance alone is not a
-no-go. Full notes:
+the Sonin physical/Fourier gaps to `lambda/a` and `a lambda`; but HP-95.04
+shows the infinitesimal generator preserves `Dom(A) intersect S_lambda` and
+is symmetric on it. First prove or disprove density of this domain
+intersection. If dense, analyze deficiency indices and self-adjoint
+extensions; if not, identify the exact failure. Neither domain invariance
+nor a self-adjoint extension suffices without an explicit zero-correspondence
+theorem. Full notes:
 `research/operators/HP95-02-semilocal-prolate-quotient-audit.md` and
-`research/operators/HP95-03-sonin-dilation-window-covariance.md`.
+`research/operators/HP95-03-sonin-dilation-window-covariance.md` and
+`research/operators/HP95-04-sonin-generator-domain-invariance.md`.
 
 **Parallel active gate — CCM least-eigenvector approximation:**
 HP-95.01 gives a sufficient gate: along a cofinal sequence of finite
