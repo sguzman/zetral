@@ -1,5 +1,24 @@
 # Research state
 
+## Latest research checkpoint — HP-95.09 (2026-12-02)
+
+Used HP-95.08's `L^1` log-scale correction bound to rule out literal equality
+between the archimedean Sonin-trace GNS measure and the zeta zero-counting
+measure. The GNS measure is absolutely continuous, nonzero, and has continuous
+density `2 theta' + Fourier[epsilon(exp(.))]`; its density has a logarithmic
+tail because the correction transform tends to zero. The zero-counting
+measure is nonzero and pure point (under RH, its ordinates lie on the real
+Mellin dual), so the measures cannot coincide. This only blocks the direct
+GNS-measure identification; it is not a no-go for other operators or
+intertwiners. Full note: `research/operators/HP95-09-gns-measure-is-not-zero-divisor.md`.
+
+No Lean or numerical work. This deduction inherits HP-95.08's reliance on a
+published PSWF derivative-energy bound, whose proof still needs independent
+audit. Close the direct-equality subquestion. Next investigate density of
+`Dom(A) intersect S_lambda` for the symmetric Sonin-generator restriction
+from HP-95.04; acceptance requires a density proof with a concrete core or a
+nonzero annihilator/obstruction, with exact Hilbert-space domains stated.
+
 ## Latest research checkpoint — HP-95.08 (2026-12-02)
 
 Derived a global log-scale tail for the Connes–Consani Sonin-trace correction.

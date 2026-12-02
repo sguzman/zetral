@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.09 GNS measure-class obstruction
+
+Using HP-95.08's log-scale integrability result, showed the archimedean
+Sonin-trace GNS measure is nonzero and absolutely continuous, whereas the
+zeta zero-counting measure is nonzero pure point. Their literal equality is
+impossible. This rules out only that direct identification, not a different
+operator or spectral correspondence. No Lean/numerical work; conclusion
+inherits the cited PSWF derivative-energy estimate. Full note:
+`research/operators/HP95-09-gns-measure-is-not-zero-divisor.md`.
+
 ## 2026-12-02 — HP-95.08 Sonin correction log-integrability
 
 Derived an exponentially decaying log-scale bound for the archimedean

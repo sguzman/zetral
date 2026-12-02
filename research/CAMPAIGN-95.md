@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.09 — GNS measure-class obstruction (2026-12-02)
+
+HP-95.08 makes the Sonin correction integrable in log scale, so the
+archimedean trace GNS measure is a nonzero absolutely continuous measure
+with continuous density. Stirling/digamma asymptotics give a logarithmically
+growing archimedean density tail, while the correction transform vanishes at
+infinity. The zeta zero-counting measure is nonzero pure point; assuming RH,
+it lives on the same real ordinate axis. Thus the trace's GNS measure itself
+cannot equal the zero divisor. Close only this direct-identification route;
+other operator, determinant or intertwining correspondences are unaffected.
+Full argument: `research/operators/HP95-09-gns-measure-is-not-zero-divisor.md`.
+
+The measure-class deduction is elementary from HP-95.08 and the classical
+zero-counting law. It inherits the unreviewed source derivative-energy lemma;
+no Lean/numerical or human verification. Next prove or disprove density of
+`Dom(A) intersect S_lambda` from HP-95.04, before asking about extensions or
+spectra.
+
 ## HP-95.08 — Log-scale integrability of the Sonin correction (2026-12-02)
 
 Using the dilation coefficient formula, an integration-by-parts `1/u` tail

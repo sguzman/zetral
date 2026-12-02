@@ -6,34 +6,44 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — GNS spectrum of Sonin-compressed scaling trace:**
-HP-95.05 found Connes–Consani prior art: the scaling action compressed by
-the Sonin projection defines a positive trace functional and yields a local
-archimedean Weil-positivity comparison. HP-95.06 identifies its GNS measure
-distributionally as the Fourier/Mellin transform of the Weil distribution
-plus the explicit prolate correction `epsilon`; the zero sum is only an
-inequality, not equality of measures. Control the correction transform and
-incorporate finite-place terms. Acceptance requires exact
-spectral-measure/zero-divisor correspondence or a rigorous obstruction.
-HP-95.08 derives `|epsilon(exp(x))| <= C |x| exp(-|x|/2)` using an
-integration-by-parts Fourier tail and the published derivative-energy
-concentration bound for PSWFs, with explicit conversion to the
-Connes–Consani compact-vector normalization. Thus the GNS measure has a
-continuous density. The derivative theorem's proof still needs an
-independent audit; exact comparison of this density with the Xi zero divisor
-and inclusion of finite-place terms remain open. Next independently check
-the derivative-energy theorem and its normalization, then derive the
-explicit-formula side in the same convention and test equality term by term.
-Do not infer correspondence from positivity. In parallel, HP-95.04 shows
-the infinitesimal generator preserves `Dom(A) intersect S_lambda`
-symmetrically; density and self-adjointness remain open. Full notes:
-`research/operators/HP95-02-semilocal-prolate-quotient-audit.md` and
-`research/operators/HP95-03-sonin-dilation-window-covariance.md` and
-`research/operators/HP95-04-sonin-generator-domain-invariance.md` and
-`research/operators/HP95-05-scaling-compression-trace-prior-art.md` and
-`research/operators/HP95-06-sonin-trace-gns-spectrum.md` and
-`research/operators/HP95-07-prolate-correction-boundedness.md`.
-`research/operators/HP95-08-sonin-correction-log-integrability.md`.
+**Next active investigation — density of the Sonin-generator domain:**
+HP-95.04 proves that the self-adjoint dilation generator preserves
+`Dom(A) intersect S_lambda` symmetrically, but does not prove this domain is
+dense in the Sonin Hilbert space. HP-95.09 now rules out identifying the
+positive GNS measure of the Sonin-compressed trace directly with the zeta
+zero-counting measure: HP-95.08 gives a nonzero absolutely continuous GNS
+measure, whereas the zero divisor is pure point. This closes only the direct
+measure-equality route. Precise question: is
+`closure_{L2}(Dom(A) intersect S_lambda)=S_lambda` for fixed `lambda>0`?
+Prerequisites are the exact Sonin Hilbert space and the generator domain in
+HP-95.04. Expected information gain is high: density is necessary before
+standard self-adjoint extension analysis of this restriction. Try both a
+strict-window approximation plus compactly supported log-scale smoothing,
+and a dual-annihilator characterization; explicitly test whether the union
+of stricter Sonin spaces is dense, rather than assuming it. Accept either a
+proof with a specified dense graph core or a nonzero vector in the orthogonal
+complement / a precise obstruction. Independently check the scaling/Fourier
+normalizations; Lean is optional after the functional-analytic statement is
+stable. No CI or large numerical run is needed.
+
+**Closed subquestion — GNS measure of Sonin trace:**
+HP-95.05–08 audited the Connes–Consani compressed trace, derived its GNS
+measure and an `L^1` log-scale correction bound, and upgraded the measure to
+a continuous density. HP-95.09 then proved that this nonzero absolutely
+continuous measure cannot equal the pure-point zero-counting measure. The
+direct GNS-equality target is closed by obstruction; the measure's relation
+to a different operator, determinant or finite-place construction is not
+settled. The cited PSWF derivative-energy theorem still needs independent
+proof audit. Full notes:
+
+- `research/operators/HP95-02-semilocal-prolate-quotient-audit.md`
+- `research/operators/HP95-03-sonin-dilation-window-covariance.md`
+- `research/operators/HP95-04-sonin-generator-domain-invariance.md`
+- `research/operators/HP95-05-scaling-compression-trace-prior-art.md`
+- `research/operators/HP95-06-sonin-trace-gns-spectrum.md`
+- `research/operators/HP95-07-prolate-correction-boundedness.md`
+- `research/operators/HP95-08-sonin-correction-log-integrability.md`
+- `research/operators/HP95-09-gns-measure-is-not-zero-divisor.md`
 
 **Parallel active gate — CCM least-eigenvector approximation:**
 HP-95.01 gives a sufficient gate: along a cofinal sequence of finite
