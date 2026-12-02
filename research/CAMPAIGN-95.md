@@ -3292,3 +3292,17 @@ obstructions. No nonreal Xi zero is asserted and the full non-tempered
 annihilator question stays open. No RH evidence or operator construction.
 Detailed proof:
 `research/operators/HP03-62-complex-zero-orbit-obstruction.md`.
+
+## HP-03.62.134 — Finite exponential-polynomial annihilator classification
+
+For a finite sum of Fourier-jet evaluations at complex points, annihilation
+of theta translates forces every point into the Xi divisor and truncates
+the jet order below the divisor multiplicity. A seed nonzero at every
+complex Xi zero then eliminates all such finite sums from the common
+annihilator of the theta and seed translates. The proof uses linear
+independence of exponential polynomials and a highest-power coefficient
+argument. It covers finite Jordan chains, but not infinite exponential
+sums, dual-topology limits, or general non-tempered functionals. Manual
+algebraic deduction; no numerical verification, Lean proof, operator, RH
+consequence or novelty claim. Full note:
+`research/operators/HP03-62-finite-exponential-annihilator-classification.md`.

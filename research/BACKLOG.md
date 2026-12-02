@@ -120,13 +120,19 @@ weighted zero-set synthesis problem. Full result:
   a continuous exponential evaluation is a common annihilator whenever
   `widehat(phi)` vanishes at that zero. Avoiding every complex Xi zero is
   generically possible on fixed-support test spaces, but does not eliminate
-  general non-tempered annihilators. See
-  `research/operators/HP03-62-complex-zero-orbit-obstruction.md`.
+  general non-tempered annihilators. HP-03.62.134 eliminates finite
+  exponential-polynomial/Fourier-jet sums under that stronger seed
+  condition, including finite Jordan chains, but not infinite sums or their
+  dual limits. See
+  `research/operators/HP03-62-complex-zero-orbit-obstruction.md` and
+  `research/operators/HP03-62-finite-exponential-annihilator-classification.md`.
 - **Next experiment:** Under the strengthened all-complex-zero seed
-  condition, either derive a weighted division/synthesis theorem for the
-  entire dual or search for a non-tempered common annihilator. Keep the
+  condition, investigate whether infinite exponential-polynomial sums
+  converge in the relevant strong dual and preserve the convolution
+  equations, or derive a weighted division/synthesis theorem for the entire
+  dual. Also seek a genuine non-tempered common annihilator. Keep the
   acceptance criterion unchanged: resolve all of `T_theta'`, not only
-  exponential evaluations or tempered distributions.
+  finite jets or tempered distributions.
 - **Literature scope:** Pilipović–Prangoski–Vindas (arXiv:1507.08331,
   Theorem 5.8) provide convolution criteria in quasianalytic
   Gelfand–Shilov duals, including Fourier hyperfunctions as a special case;

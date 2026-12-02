@@ -2302,3 +2302,17 @@ zero; this removes all point-evaluation obstructions but does not settle
 the non-tempered dual. Conditional obstruction only; no off-real zero is
 asserted, no RH evidence or operator construction follows. Full derivation:
 `research/operators/HP03-62-complex-zero-orbit-obstruction.md`.
+
+## HP-03.62.134 — Finite exponential-polynomial annihilators are excluded (2026-12-01)
+
+For a continuous functional that is a finite sum of Fourier-jet evaluations
+at complex points, annihilation of all theta translates forces its support
+to lie at Xi zeros and its derivative orders to be below the corresponding
+zero multiplicities. If a compact seed has nonzero transform at every
+complex Xi zero, annihilation of its translates then forces every jet
+coefficient to vanish. This removes finite exponential-polynomial modes,
+including finite Jordan chains, from the remaining common-annihilator
+possibilities. Infinite sums and general non-tempered dual functionals
+remain open, so the single-orbit density criterion is unresolved. Manual
+algebraic proof; no numerical or Lean verification. Full note:
+`research/operators/HP03-62-finite-exponential-annihilator-classification.md`.
