@@ -2,6 +2,28 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.12 — Euler generator on the co-Poisson subspace (2026-12-02)
+
+Burnol's co-Poisson map `C_a` intertwines the Euler generator exactly:
+`(t d/dt+1/2) C_a g = C_a((t d/dt+1/2)g)` for smooth sources supported in
+`(a,1/a)`. The endpoint constant is accounted for, and the uncompleted
+right-Mellin formula `C_a(g)_hat(s)=zeta(s)g_hat(s)` shows preservation of
+every zeta zero jet. More
+generally, the natural generator domain intersected with `L_a` preserves
+`L_a` and its co-Poisson subspace `P_a=Y_a^perp`. On the quotient
+`L_a/P_a`, zero evaluators have formal dual eigenvalues
+`-i(rho-1/2)`, with derivative-evaluator Jordan chains at multiple zeros.
+A self-adjoint realization containing these evaluators in its domain and
+retaining the Mellin action would force RH and simplicity. Density, closure,
+self-adjointness and this domain inclusion remain open. Full calculation and
+limitations:
+`research/operators/HP95-12-euler-generator-on-copoisson-space.md`.
+
+This is a direct consequence of Burnol's co-Poisson Mellin identity and
+standard dilation calculus; no novelty claim, Lean/numerical verification or
+independent human review. Next prove or disprove graph density of smooth
+co-Poisson images and characterize the quotient adjoint domain.
+
 ## HP-95.11 — Fourier-selected extension and Burnol prior art (2026-12-02)
 
 The Fourier involution gives a canonical unitary parameter `F|N_+` between

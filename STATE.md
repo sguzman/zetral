@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.12 (2026-12-02)
+
+Derived the exact intertwining of Burnol's co-Poisson sum with the Euler
+generator `t d/dt+1/2`; its Mellin action multiplies by `s-1/2` and preserves
+all zeta zero jets. The natural generator domain preserves `L_a` and
+`P_a=Y_a^perp`. On `L_a/P_a`, zero evaluators have formal dual eigenvalues
+`-i(rho-1/2)`; a self-adjoint quotient realization containing the evaluators
+in its domain and retaining this action would imply RH and simplicity. This is
+conditional, not an operator theorem: density/graph closure, self-adjointness,
+and evaluator-domain control remain open.
+Full note: `research/operators/HP95-12-euler-generator-on-copoisson-space.md`.
+Manual calculation from Burnol's source; no Lean/numerics/independent human
+review or novelty claim. Next: prove/disprove density of the smooth
+co-Poisson image and characterize the quotient adjoint domain.
+
 ## Latest research checkpoint — HP-95.11 (2026-12-02)
 
 Selected the Fourier map between the two deficiency spaces as a unitary von

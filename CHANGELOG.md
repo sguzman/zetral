@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.12 Euler generator on co-Poisson space
+
+Derived an exact intertwining between Burnol's co-Poisson summation map and
+the Euler dilation generator. The induced Mellin multiplier preserves all
+zeta zero jets and gives a conditional RH and simplicity criterion on
+`L_a/P_a`; dense-domain closure, evaluator-domain inclusion and spectral
+completeness are still missing. Direct source-derived calculation; no
+Lean/numerics, independent human verification or novelty claim. Full note:
+`research/operators/HP95-12-euler-generator-on-copoisson-space.md`.
+
 ## 2026-12-02 — HP-95.11 Fourier-selected extension and Burnol operator audit
 
 Used the Fourier involution to choose a concrete von Neumann extension

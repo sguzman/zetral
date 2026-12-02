@@ -6,23 +6,25 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — descend Burnol's Fourier/Sonine operator to a
-zeta quotient:** HP-95.11 records a Fourier-selected self-adjoint extension
-of the dilation restriction and audits Burnol's prior Dirac/Schrödinger
-systems. Burnol's operators have discrete spectra for Sonine structure
-functions whose zeros satisfy RH and have the same leading density as zeta;
-the exact zero divisor is not identified. Precise question: does the
-Fourier/Sonine differential action preserve the co-Poisson subspace or
-quotient associated with zeta, with a positive Hilbert norm and a well-defined
-self-adjoint domain? Expected information gain is high because invariance
-could transfer existing Fourier/Sonine spectral machinery, while failure
-would close a tempting operator bridge. First write the exact quotient map
-and compute its commutator with the differential action on a dense test core;
-test boundary terms and support/window constraints. Attempt explicit
-counterexamples to invariance before constructing a quotient operator.
-Acceptance: a proven invariant domain and closed/self-adjoint induced
-operator, or an explicit obstruction. A zeta spectral correspondence remains
-a separate required theorem. No CI or large numerical run is needed.
+**Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.12 proves exact Euler-generator intertwining on smooth co-Poisson
+images and invariance of the full generator domain in `P_a=Y_a^perp`.
+Evaluators descend to the quotient `L_a/P_a` with formal dual eigenvalues
+`-i(rho-1/2)`; derivative evaluators form nontrivial Jordan chains at any
+multiple zero. A self-adjoint realization containing these representers in
+its domain and retaining the Mellin action would imply both RH and
+simplicity. Precise question:
+are smooth co-Poisson images dense (preferably graph-dense) in `P_a`, and can
+the quotient adjoint/domain be characterized? Expected information gain is
+very high: success would turn the formal Mellin eigenvalues into a genuine
+operator route; a domain obstruction would identify the exact missing step.
+Try both direct source-space approximation under `C_a` and a dual-annihilator
+argument in the quotient norm; attempt to falsify density by constructing a
+nonzero continuous separator. Acceptance requires a dense closed operator
+realization with the evaluator representers in the self-adjoint domain and
+the Mellin action on that domain, or a rigorous obstruction. This target may
+also force simplicity; any extra spectrum must be excluded separately. No CI
+or large numerical run is needed.
 
 **Closed investigation — density and Fourier extension of the Sonin generator:**
 HP-95.10 supplies an explicit Hilbert-dense family in
@@ -34,6 +36,12 @@ chooses `F|N_+` as an explicit unitary extension parameter, but its spectral
 measure is unknown and no zeta correspondence follows. See
 `research/operators/HP95-10-sonin-generator-domain-density.md` and
 `research/operators/HP95-11-fourier-selected-extension-and-burnol-prior-art.md`.
+
+**Completed algebraic checkpoint — Fourier/Sonine route to the co-Poisson
+quotient:** HP-95.12 proves invariance and the exact Mellin action on the
+test-image domain. It does not supply density, graph closure, a self-adjoint
+quotient realization or a zero-spectrum theorem. Full note:
+`research/operators/HP95-12-euler-generator-on-copoisson-space.md`.
 
 **Closed subquestion — GNS measure of Sonin trace:**
 HP-95.05–08 audited the Connes–Consani compressed trace, derived its GNS
