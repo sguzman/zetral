@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-02 — HP-95.20 quotient closability and defect form
+
+The dense span of evaluator Riesz vectors lies in the quotient adjoint
+domain, proving that the quotient operator is closable. Its graph closure
+retains the adjoint zero data. Derived the exact symmetry defect form and a
+sufficient projection-domain invariance condition; actual symmetry remains
+open. Manual deduction; no Lean/numerical or independent human verification.
+Full note: `research/operators/HP95-20-closability-and-quotient-defect.md`.
+
 ## 2026-12-02 — HP-95.19 quotient adjoint zero spectrum
 
 Combined dense quotient-domain construction with the Mellin zero-jet action

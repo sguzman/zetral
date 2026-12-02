@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.20 (2026-12-02)
+
+Since the quotient is dense (HP-95.18) and its evaluator vectors lie in
+`Dom(T^*)` (HP-95.19), while their span is dense in the quotient, the
+adjoint domain is dense and the quotient operator is closable. Its graph
+closure is a natural closed realization and retains the evaluator adjoint
+data. Derived the exact symmetry defect
+`<P f,A_0 g>-<A_0 f,P g>`; symmetry is equivalent to its vanishing on the
+natural domain. Projection-domain invariance is sufficient but unproved.
+Full derivation:
+`research/operators/HP95-20-closability-and-quotient-defect.md`.
+Manual operator-theoretic deduction; no Lean/numerics, independent human
+review or novelty claim. Next evaluate the defect for Burnol's `P_a`.
+
 ## Latest research checkpoint — HP-95.19 (2026-12-02)
 
 With quotient-domain density established in HP-95.18, promoted the zero-jet

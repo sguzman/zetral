@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.20 — Quotient closability and symmetry defect (2026-12-02)
+
+The evaluator Riesz vectors from HP-95.19 span the quotient densely and lie
+in `Dom(T^*)`; thus the adjoint domain is dense and `T` is closable. Its
+graph closure is closed and retains those adjoint identities. The exact
+symmetry defect is
+`<P f,A_0 g>-<A_0 f,P g>` for the orthogonal projection onto `P_a`.
+Symmetry is equivalent to vanishing of this form; projection-domain
+invariance is a sufficient, unproved condition. Full argument:
+`research/operators/HP95-20-closability-and-quotient-defect.md`.
+
+Direct deduction from HP-95.12 and .17–.19; no Lean/numerics, independent
+human review or novelty claim. Next calculate the actual defect or establish
+projection-domain invariance.
+
 ## HP-95.19 — Zero evaluators in the quotient adjoint (2026-12-02)
 
 HP-95.18 proves the quotient operator domain dense. Therefore the Mellin

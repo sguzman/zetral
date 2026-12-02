@@ -7,6 +7,12 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.20 proves the dense quotient operator is closable because its adjoint
+domain contains the dense span of evaluator Riesz vectors. The graph closure
+retains their adjoint data. Its symmetry defect is exactly
+`<P f,A_0 g>-<A_0 f,P g>`; symmetry is equivalent to vanishing, and
+projection-domain invariance would suffice but is not known. See
+`research/operators/HP95-20-closability-and-quotient-defect.md`.
 HP-95.19 makes the zero-evaluator identities genuine point-spectrum data for
 the adjoint of the densely defined quotient operator: eigenvalue
 `i(conjugate(rho)-1/2)` and generalized chains at multiple zeros. This is
@@ -24,10 +30,9 @@ ensures the Burnol quotient action is well-defined; its symmetry must be
 checked by the projected-domain defect form. This is not evidence either way
 about the Burnol operator. See
 `research/operators/HP95-17-invariant-subspace-quotient-symmetry.md`.
-Next operator check: derive the quotient defect form on the now-dense
-projected domain and test whether projection onto `P_a^perp` preserves the
-generator domain; then analyze deficiency indices and evaluator-domain
-inclusion. Keep the separate weighted core equality open.
+Next operator check: evaluate the defect form for Burnol's `P_a` or prove
+projection-domain invariance; then analyze deficiency indices and
+evaluator-domain inclusion. Keep the separate weighted core equality open.
 HP-95.16 proves fixed nonzero Schwartz convolution is unbounded in the
 ambient zeta-weighted `L2` norm, because the weight vanishes at critical-line
 zeros. Thus generic weighted-Young bounds cannot justify source cutoffs.
