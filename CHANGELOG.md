@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.186 Canonical Hamiltonian convention audit
+
+Reconciled Suzuki's reciprocal diagonal formulas: the introduction uses a
+left-acting column system, while Theorem 6.2 uses a right-acting fundamental
+matrix. The second-row calculation gives the same component equations, so
+the suspected mismatch is not an error. This is a source-level algebra
+check, not independent theorem verification or an RH result. See
+`research/operators/HP03-62-canonical-hamiltonian-convention-audit.md`.
+
 ## 2026-12-02 — HP-95.40 Modulated source zeta-weight average
 
 For each fixed smooth source profile, averaged its zeta-weighted Fourier

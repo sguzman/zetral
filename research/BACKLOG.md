@@ -109,6 +109,11 @@ independent human review. Full record:
 `research/operators/HP03-62-explicit-weil-canonical-unitary.md`.
 Source records: `research/operators/HP03-62-explicit-local-hamiltonian-audit.md`
 and `research/operators/HP03-62-explicit-weil-canonical-unitary.md`.
+HP-03.62.186 independently reconciles the paper's left-column and
+right-fundamental-matrix Hamiltonian conventions; the suspected reciprocal
+swap is not an error. This clears that audit item only and does not upgrade
+the conditional synthesis to independent theorem verification. Full check:
+`research/operators/HP03-62-canonical-hamiltonian-convention-audit.md`.
 
 **Current HP-03.62 investigation — strong-dual synthesis:** HP-03.62.177
 proved that `T_theta` is a regular compact inductive limit of weighted

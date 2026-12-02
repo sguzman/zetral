@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.186 (2026-12-02)
+
+Resolved the suspected reciprocal Hamiltonian mismatch in the Suzuki source.
+Equation (1.5) is a left-acting column system with diagonal
+`diag(gamma,gamma^(-1))`; Theorem 6.2 is the right-acting matrix equation
+with `H=diag(gamma^(-1),gamma)`. Substituting its second row `(-B,A)` gives
+exactly `A'=-z gamma^(-1)B`, `B'=z gamma A`. The formulas are consistent
+under the stated row/column convention, so no correction to the candidate
+Hamiltonian is warranted. This is a source-level algebra audit only; it does
+not independently verify the global unitary or prove RH. Next resume the
+HP-95 weighted source-density/graph-core gate. Full calculation:
+`research/operators/HP03-62-canonical-hamiltonian-convention-audit.md`.
+
 ## Latest research checkpoint — HP-95.46 (2026-12-02)
 
 Baire category plus HP-95.40 and HP-95.43 shows that for every `s>0`,

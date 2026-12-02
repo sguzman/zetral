@@ -2,6 +2,16 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-03.62.186 — Canonical Hamiltonian convention audit (2026-12-02)
+
+Resolved the apparent reciprocal mismatch between Suzuki's introduction
+equation (1.5) and Theorem 6.2. The former is a left-acting column system;
+the latter is a right-acting fundamental-matrix equation. Its second-row
+equation reproduces the same `A',B'` system exactly. No candidate correction
+is needed. This is a convention audit, not independent verification of the
+source theorem or the global unitary. Full calculation:
+`research/operators/HP03-62-canonical-hamiltonian-convention-audit.md`.
+
 ## HP-95.46 — Baire-generic source roughness (2026-12-02)
 
 For each `s>0`, the positive-order Sobolev sources form a meager subset of
