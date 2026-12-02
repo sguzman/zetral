@@ -22,6 +22,15 @@ topology, spectrum identity, residual interval and completeness-radius
 hypotheses before transferring anything. Full audit:
 `research/operators/HP03-62-weak-synthesis-literature-scope.md`.
 
+HP-03.62.168 proves that compact Gevrey mollification preserves the full
+theta-convolution nullspace and converges strongly in `T_theta'`, reducing
+the remaining dual synthesis question to smooth sub-double-exponential
+solutions. Next determine whether those regularized solutions admit a
+tail-weighted global `Omega`-UDF structure to which weak synthesis applies,
+or prove an obstruction. Do not infer closure from local Gevrey convergence;
+the global convolution equation and strong-dual topology must be preserved.
+Full proof: `research/operators/HP03-62-strong-dual-mollification-reduction.md`.
+
 **Secondary operator investigation — approximate identity on the zero-jet space:**
 HP-03.62.163 constructs a continuous infinite-rank entire-kernel operator
 whose range lies in `S`; it preserves `N` and `S` and gives strict quotient

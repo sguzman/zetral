@@ -3762,3 +3762,14 @@ also distinct from the `k log k` Fourier-image topology. The next question is
 whether the strong dual of `T_theta` admits a tail-compatible local-support
 decomposition. Full audit:
 `research/operators/HP03-62-weak-synthesis-literature-scope.md`.
+## HP-03.62.168 — Strong-dual Gevrey regularization reduction (2026-12-02)
+
+For every continuous strong-dual functional, compact approximate-identity
+mollifications converge strongly, by uniform translation continuity on
+bounded sets using regularity of the LF test space. Nullspace elements
+remain nullspace elements; mollifications are smooth with sub-double-
+exponential growth. This reduces arbitrary-dual synthesis to the smooth
+super-exponential-growth class but does not classify it. The local
+ultradifferentiable theorem still lacks a global topology-preserving
+transfer. Full proof:
+`research/operators/HP03-62-strong-dual-mollification-reduction.md`.

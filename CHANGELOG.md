@@ -2843,3 +2843,11 @@ Both are relevant adjacent frameworks, but neither transfers without a
 topology-preserving bridge. The next question is a tail-compatible
 local-support description of the strong dual. See
 `research/operators/HP03-62-weak-synthesis-literature-scope.md`.
+## 2026-12-02 — HP-03.62.168 Strong-dual mollification
+
+Compact mollification preserves the theta-convolution kernel and converges
+strongly in `T_theta'` for arbitrary continuous dual functionals. This
+reduces the unclassified dual kernel to its smooth sub-double-exponential
+part; synthesis for that class remains open. Manual topological argument,
+not a Lean result or a synthesis proof. See
+`research/operators/HP03-62-strong-dual-mollification-reduction.md`.

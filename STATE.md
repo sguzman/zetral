@@ -1,5 +1,17 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.168 (2026-12-02)
+
+Compact mollification of any `Psi in T_theta'` converges strongly in the
+strong-dual topology: bounded sets of the regular LF limit lie in a single
+step, where translations are uniformly continuous with one-step loss. If
+`Psi` annihilates all real translates of `w`, its mollifications are smooth,
+sub-double-exponential, and remain in that nullspace. Thus the remaining
+strong-dual synthesis question reduces to smooth super-exponential-growth
+solutions; the divisor-mode approximation is still unresolved. Manual proof,
+no Lean/numerics/human review. Full note:
+`research/operators/HP03-62-strong-dual-mollification-reduction.md`.
+
 ## Latest research checkpoint — HP-03.62.166 (2026-12-02)
 
 Audited the .165 asymmetric point-carrier against HP-03.62.111: along
