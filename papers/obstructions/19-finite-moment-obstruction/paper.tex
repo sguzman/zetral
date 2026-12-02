@@ -7,7 +7,7 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \title{Pole Restoration and Moment-Based Spectral Tests for Localized Weil Operators}
 \author{Zetral research project}
-\date{November 29, 2026\\Working draft 0.3 --- not independently reviewed}
+\date{November 29, 2026\\Working draft 0.4 --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -480,6 +480,255 @@ ingredients; the finite interval boundary
 correction and associated limitations are
 recorded here as candidate applications.
 No joint pole capacity, numerical run or
+independent proof verification is claimed.
+
+\section{Relative heat traces below the absolute trace threshold}
+Fix a nonzero window, and retain the pole-free
+operator $T=A_\alpha-P_a$ and restored operator
+$A=T+H$, where $H=2c\otimes c-2s\otimes s$.
+They are semibounded with compact resolvent
+and common operator domain. Define
+\[
+F_a(t)=\operatorname{tr}(e^{-tA}-e^{-tT}),
+\qquad t>0.
+\]
+Neither absolute trace need be finite.
+
+For either operator $B=A$ or $T$, its ordinary
+form is the compressed archimedean multiplier
+plus a bounded perturbation $V$. For a unit
+eigenvector $f_j$ of eigenvalue $\lambda_j$,
+Jensen's inequality for the convex exponential gives
+\[
+e^{-t\lambda_j}\le e^{t\|V\|}
+\int_{\mathbb R}e^{-t\alpha(\omega)}
+|\widehat f_j(\omega)|^2\,\frac{d\omega}{2\pi}.
+\]
+Summing by Tonelli and Parseval in the eigenbasis
+uses $\sum_j|\widehat f_j(\omega)|^2=L$.
+Since $\alpha(\omega)=\log(2+|\omega|)+O(1)$,
+the heat operator is trace class for $t>1$.
+Conversely, use the first $n$ Dirichlet Laplacian
+eigenvectors as a trial subspace. Their unit vectors
+have zero-extended derivative norm at most $n\pi/L$.
+The upper symbol bound
+$\alpha(\omega)\le C+\frac12\log(1+\omega^2)$
+and concavity of the logarithm give the minmax
+bound $\lambda_n\le\log n+C_a$. Thus the absolute
+trace diverges for every $0<t\le1$. No Weyl law
+or asymptotic coefficient at the threshold is used.
+
+Duhamel's identity gives
+\[
+e^{-tA}-e^{-tT}=-\int_0^t e^{-(t-r)A}
+H e^{-rT}\,dr.
+\]
+It follows by differentiation on the common domain
+and bounded extension. Expanding $H$ into its two
+rank-one terms makes the integrand trace-norm
+continuous on the closed interval by strong
+semigroup continuity. In particular, with
+$b_*=\min(\inf\sigma(A),\inf\sigma(T))$,
+\[
+\|e^{-tA}-e^{-tT}\|_1\le t\|H\|_1e^{-tb_*}.
+\]
+Thus the relative trace exists for every $t>0$,
+including the absolute divergence regime. It is
+the trace of the difference, not a difference of
+two infinite traces.
+
+The pole vectors have bounded-variation zero
+extensions with Fourier transforms
+$O_a(\min(1,|\omega|^{-1}))$. Multiplying by
+$\alpha$ still gives an $L^2$ transform, and
+these vectors belong to the supported log-form
+domain. The representation theorem then places
+them in the domain of $A_\alpha$, with action
+given by the compressed multiplier. Bounded
+perturbations give $c,s\in\operatorname{Dom}A
+=\operatorname{Dom}T$. For either such vector $u$,
+$e^{-vB}u=u-vBu+o(v)$ strongly at zero,
+uniformly with remainder $o(t)$ for $0\le v\le t$.
+Inserting these expansions in the finite-rank
+Duhamel trace and integrating yields
+\[
+F_a(t)=-t\operatorname{tr}H+
+\frac{t^2}{2}\bigl(2\operatorname{tr}(TH)
++\operatorname{tr}(H^2)\bigr)+o(t^2).
+\]
+The products involving $T$ are bounded finite-rank
+operators by domain inclusion. No unbounded cyclic
+trace interchange or higher convergent heat power
+series is assumed.
+
+\section{Prime-power thresholds in the relative heat coefficient}
+Write $L=2a$ and denote the second coefficient by
+$B(L)$, so $F_a(t)=-2Lt+B(L)t^2+o(t^2)$.
+The identity $\operatorname{tr}H=2L$ follows
+from the squared norms of $c,s$.
+For a compressed shift $T_u$, direct integration
+of the finite-rank kernel gives
+\[
+\operatorname{tr}(T_uH)=
+2\cosh(u/2)(L-|u|)_+ .
+\]
+The prime operator uses both shift signs, hence
+\[
+\operatorname{tr}(P_aH)=
+2\sum_{n\ge2}\Lambda(n)(1+1/n)(L-\log n)_+ .
+\]
+Also $\frac12\operatorname{tr}(H^2)=
+4\sinh^2(L/2)+L^2$.
+Using the digamma jump representation separately
+on the two pole vectors gives
+\[
+G(L):=\operatorname{tr}(A_\alpha H)
+=2L\alpha_0+4\int_0^\infty k(u)
+[L-\cosh(u/2)(L-u)_+]\,du .
+\]
+Each original difference energy is finite; the
+combined bracket is $O_L(u)$ at zero and the
+integrand is integrable at infinity. Consequently
+\[
+\begin{split}
+B(L)={}&G(L)+4\sinh^2(L/2)+L^2\\
+&-2\sum_{n\ge2}\Lambda(n)(1+1/n)(L-\log n)_+ .
+\end{split}
+\]
+On compact positive $L$ intervals differentiation
+under the integral is justified by local domination:
+the first derivative bracket near zero is
+$1-\cosh(u/2)=O(u^2)$ and the original bracket
+is continuous at the moving boundary. In particular
+$G''(L)=-4k(L)\cosh(L/2)$, and $G$ is smooth.
+Distributional differentiation gives
+\[
+\begin{split}
+B''={}&[2\cosh L+2-4k(L)\cosh(L/2)]\,dL\\
+&-2\sum_{n\ge2}\Lambda(n)(1+1/n)\delta_{\log n}.
+\end{split}
+\]
+Thus the one-sided derivative jumps at prime-power
+thresholds recover exactly the von Mangoldt weights:
+$B'(\log n+)-B'(\log n-)=-2\Lambda(n)(1+1/n)$.
+For half-width $a$ the jumps in the first derivative
+double and occur at $a=(\log n)/2$.
+
+In the two reflection sectors the corresponding
+rank-one pole parts, extended by zero on the other
+sector, are $H_e=2c\otimes c$ and $H_o=-2s\otimes s$.
+For $0\le u<L$ their shift traces are respectively
+\[
+(L-u)\cosh(u/2)\ \pm\ 2\sinh((L-u)/2),
+\]
+and vanish for $u\ge L$. This follows directly
+from the hyperbolic product-to-sum identities.
+The archimedean and pole-square terms are smooth
+in positive $L$: for the former, the difference
+of the shift trace at zero and at $u$ vanishes
+to order $u$, as do its first two $L$ derivatives
+locally away from the moving endpoint. Differentiating
+the finite prime terms therefore gives respective
+derivative jumps
+\[
+-2\frac{\Lambda(n)}{\sqrt n}
+[\cosh(\log n/2)\ \pm\ 1].
+\]
+Both signs yield negative jumps at every prime
+power, and their sum is the full jump above.
+Their difference recovers $-4\Lambda(n)/\sqrt n$.
+This is an exact invariant of the operator pair
+across windows, not a reconstruction from zeta
+ordinates alone. The arithmetic operator is
+already part of the input.
+
+\section{Relative spectral shift and rank-one capacity}
+In one parity sector write $B=T+\sigma u\otimes u$
+with $\sigma=2,u=c$ or $\sigma=-2,u=s$,
+and put $F(t)=\operatorname{tr}(e^{-tB}-e^{-tT})$.
+Let $N_T,N_B$ count eigenvalues at or below a real
+threshold with multiplicities. Rank-one minmax
+interlacing gives $\xi=N_T-N_B$ taking values
+$0,1$ in the even sector and $0,-1$ in the odd,
+and vanishing below the common lower bound.
+For $t>1$, integration by parts against the
+counting measures gives
+\[
+F(t)=-t\int_{\mathbb R}e^{-t\lambda}\xi(\lambda)
+\,d\lambda.
+\]
+The formula extends to every $t>0$ by holomorphy.
+Indeed for complex $z$ with $\Re z>0$ the difference
+equals the bounded-perturbation Duhamel expression
+\[
+-z\int_0^1 e^{-(1-r)zB}
+\sigma(u\otimes u)e^{-rzT}\,dr.
+\]
+The equality follows by bounded-operator analytic
+continuation from positive real $z$. On compact
+subsets of the right half-plane the integrand is
+uniformly trace-norm bounded; for $0<r<1$ it is
+trace-norm holomorphic by strong holomorphy on the
+rank-one vectors. The endpoints do not affect the
+integral. Dominated integration gives trace-norm
+holomorphy, and the bounded counting difference
+gives a holomorphic Laplace expression on the
+same region. The identity theorem proves the claim.
+
+Hence $F_e(t)<0$ and $F_o(t)>0$ for every $t>0$:
+the fixed sign of $\xi$ gives weak inequalities,
+while $F(t)/t\to-\sigma\|u\|^2\ne0$ excludes
+identically vanishing $\xi$. By monotone convergence
+after shifting the lower spectral bound, the total
+spectral-shift mass is
+$\int|\xi(\lambda)|\,d\lambda=|\sigma|\|u\|^2$.
+The full relative heat curve determines $\xi$
+almost everywhere by Laplace uniqueness. Explicitly,
+for the difference of two candidates multiply by
+$e^{-\lambda}$ to obtain a finite signed measure
+and push forward by $x=e^{-(\lambda-b_*)}$.
+The vanishing Laplace values at positive integers
+give all polynomial moments zero, so polynomial
+density on $[0,1]$ gives the zero measure.
+Right continuity then determines the step-function
+difference everywhere. Common eigenvalues may
+cancel; their individual multiplicities are
+not recovered.
+
+For real $z$ below both spectra, the sharper
+Duhamel bound above gives absolute trace-norm
+Laplace integrability and
+\[
+\int_0^\infty e^{tz}F(t)\,dt
+=\operatorname{tr}[(B-z)^{-1}-(T-z)^{-1}].
+\]
+Writing $m(z)=\langle(T-z)^{-1}u,u\rangle$
+and $d(z)=1+\sigma m(z)$, the rank-one resolvent
+identity gives the trace $-d'(z)/d(z)$.
+The scalar $d(z)>0$ there by positivity of the
+conjugated rank-one form, and $d(z)\to1$ as
+$z\to-\infty$. Integrating from $-\infty$ yields
+\[
+\log d(z)=-\int_0^\infty e^{tz}F(t)\,\frac{dt}{t}.
+\]
+The $O(t)$ bound at zero and the exponential
+Duhamel bound justify the integration. Thus the
+full heat curve determines the scalar pole
+capacity below both spectra, then its meromorphic
+continuation by analytic uniqueness. At regular
+thresholds this recovers the secular factor;
+at singular thresholds the earlier kernel analysis
+is still needed. In particular, the fixed relative
+heat signs do not imply positivity of the restored
+operator.
+
+These sections reconstruct M38.1--3 from
+RHI01--04, incorporating the sharper Laplace
+integrability estimate explicitly noted in the
+audit. The rank-one trace and determinant
+machinery is classical spectral-shift theory,
+not a new general trace theorem.
+No heat curve, arithmetic certificate or
 independent proof verification is claimed.
 
 \section{Exterior moment bounds}
