@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.44 — BV boundary-layer decay (2026-12-02)
+
+For every compactly supported bounded-variation source, the canonical
+boundary-layer error has weighted squared norm
+`O_I((||h||_infinity+TV(h))^2 delta log(2/delta))`. The proof splits at
+frequency `1/delta`: the low band uses the `L1` mass of the layer, and
+dyadic high bands use its `1/|tau|` Fourier decay and the global zeta
+mean-square bound. Hence BV sources, including endpoint-jump functions,
+are q-approximable by strict-interior sources and then by smooth sources.
+This does not show BV is q-dense in all of `D_a`. Full proof:
+`research/operators/HP95-44-BV-boundary-layer-density.md`.
+
+Manual dyadic estimate and diagonal approximation; no numerical/Lean check,
+independent human review, novelty claim or RH conclusion. Next prove or
+refute q-density of BV in the full admissible space.
+
 ## HP-95.43 — Order-zero weighted source coercivity (2026-12-02)
 
 The HP-95.14 isometry from the weighted source space onto closed `P_a`

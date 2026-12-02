@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-95.44 (2026-12-02)
+
+Proved canonical boundary truncations converge for every compactly supported
+BV source: the weighted squared error is
+`O_I((||h||_infinity+TV(h))^2 delta log(2/delta))`. This uses the global
+zeta mean-square upper bound and the BV Fourier estimate
+`|Ff(tau)|<=min(||f||_1,TV(f)/|tau|)`. Thus all BV sources, including
+endpoint-jump examples, lie in the weighted closure of `C_c^infinity(I)`.
+This is a subclass result only; BV density in the full weighted domain and
+the HP-95.32 gate remain open. No computation or RH conclusion. Next extend
+from BV to all admissible sources or find a non-BV obstruction. Full proof:
+`research/operators/HP95-44-BV-boundary-layer-density.md`.
+
 ## Latest research checkpoint — HP-95.43 (2026-12-02)
 
 Applied the closed graph theorem to the exact HP-95.14 source isometry onto

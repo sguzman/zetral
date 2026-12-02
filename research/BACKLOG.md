@@ -57,6 +57,13 @@ to the weighted source core:**
   density result. Next seek an effective lower bound or boundary trace from
   this embedding. Full proof:
   `research/operators/HP95-43-closed-graph-source-lower-bound.md`.
+- **Partial boundary-core theorem (HP-95.44):** For every supported BV
+  source, the boundary truncation error satisfies
+  `||h-h_delta||_(q_a)^2 <= C (||h||_infinity+TV(h))^2
+  delta log(2/delta)`. Thus BV sources, including endpoint jumps, are in
+  the q-closure of smooth interior sources. The unresolved step is q-density
+  of BV in all admissible sources (or a non-BV counterexample). Full proof:
+  `research/operators/HP95-44-BV-boundary-layer-density.md`.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's
