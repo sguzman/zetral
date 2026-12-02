@@ -60,6 +60,19 @@ Therefore zeros alone do not explain the zeta-weighted core issue. Next
 compare the actual symbol `|zeta(1/2+i tau)|^2` with polynomial Sobolev
 weights and isolate where zeros/growth defeat the benchmark. See
 `research/operators/HP95-35-simple-zero-weight-model.md`.
+Precise hypothesis: `D_a^(1)` is dense in `D_a` under `q_a`. Expected
+information gain is high because this is necessary for the split graph-core
+route; prerequisites are a uniform bandwise lower bound for the zeta-weighted
+norm on fixed exponential-type Fourier transforms and a tail estimate
+compatible with inward source approximation. Experimental design: derive a
+frequency-band inequality on `[n,n+1]` using Bernstein bounds and known
+second-moment input, then check whether summing bands controls a dense
+smooth-interior approximation; explicitly account for critical-line zero
+neighborhoods rather than replacing the weight by its average. Acceptance is
+a full weighted-norm density proof or a nonzero continuous separator, with
+all constants, assumptions, and endpoint terms stated. Numerical plots alone
+do not pass the gate. Any affirmative implication to split graph density
+must separately control the boundary coupling from HP-95.34.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series
