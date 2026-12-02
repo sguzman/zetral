@@ -168,6 +168,14 @@ nonzero such minor through the explicit Fredholm structure function; a
 floating-point determinant is diagnostic only. Passing all such tests would
 remain necessary but insufficient. See
 `research/operators/HP95-39-rank_two_kernel_minor_test.md`.
+HP-95.40 derives the averaged modulation profile for each fixed smooth
+source: the zeta-weighted norm grows on average like `log X`, and its
+first-moment form like `(7/3)X^2 log X`. This supplies a source-specific
+asymptotic benchmark but is not uniform over the supported-source space and
+does not pass the HP-95.32 density gate. Use it to calibrate any proposed
+uniform estimate, then seek the actual source-weighted lower bound or a
+continuous separator. See
+`research/operators/HP95-40-modulated-source-zeta-average.md`.
 Precise hypothesis: `D_a^(1)` is dense in `D_a` under `q_a`. Expected
 information gain is high because this is necessary for the split graph-core
 route; prerequisites are a uniform lower estimate for the zeta-weighted norm

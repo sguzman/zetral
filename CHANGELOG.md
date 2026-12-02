@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.40 Modulated source zeta-weight average
+
+For each fixed smooth source profile, averaged its zeta-weighted Fourier
+norm over modulations `T in [X,2X]`. The global zeta mean-square formula
+gives leading term `log X * ||phi||_2^2`; inserting the first-moment factor
+`tau^2` gives `(7/3)X^2 log X * ||phi||_2^2`. Schwartz tails and partial
+summation control the proof. This is not uniform over source profiles and
+does not prove density. No RH assumption, Lean, numerical work or novelty
+claim. See `research/operators/HP95-40-modulated-source-zeta-average.md`.
+
 ## 2026-12-02 — HP-95.39 Rank-two kernel minor test
 
 From the quotient essential-self-adjointness criterion and the exact

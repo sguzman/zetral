@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.40 (2026-12-02)
+
+Derived an averaged high-frequency profile law for the actual zeta weight.
+For each fixed smooth supported source `phi`, the modulation average of
+`integral |zeta|^2 |phihat(tau-T)|^2` on `T in [X,2X]` is
+`(log X+O_phi(1))*||phi||^2`; inserting `tau^2` gives
+`((7/3)X^2 log X+O_phi(X^2))*||phi||^2`. The proof uses the classical
+global mean-square formula, partial summation, Schwartz tails and
+Plancherel. This is pointwise in the fixed profile only after averaging;
+it supplies no uniform source lower bound or density result. Next seek a
+uniform source-transform-weighted estimate or a continuous separator.
+Full derivation:
+`research/operators/HP95-40-modulated-source-zeta-average.md`.
+
 ## Latest research checkpoint — HP-95.39 (2026-12-02)
 
 Derived a correction-free falsification condition for the Burnol quotient
