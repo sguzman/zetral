@@ -72,6 +72,28 @@ In Burnol's notation the kernel is
       = (E_a(z_1)E_a(z_2)-E_a(1-z_1)E_a(1-z_2))
         / (z_1+z_2-1).
 
+Burnol's explicit structure function (Theorem 8) is
+
+    E_a(w) = pi^(-w/2) Gamma(w/2) * (
+        a^(1/2-w)
+        + sqrt(a)/2 * integral_a^infinity
+            (psi_+^a(t)-psi_-^a(t)) t^(-w) dt ),
+
+where `psi_+^a` and `psi_-^a` are the unique even entire solutions of
+
+    psi_+^a(x) + F_+(psi_+^a 1_(0,a))(x) = 2 cos(2 pi a x),
+    psi_-^a(x) - F_+(psi_-^a 1_(0,a))(x) = 2 cos(2 pi a x).
+
+Equivalently, their restrictions to `(0,a)` solve the Fredholm equations
+`(I+mathscrF_a)psi_+^a=2 cos(2 pi a .)` and
+`(I-mathscrF_a)psi_-^a=2 cos(2 pi a .)`, where `mathscrF_a`
+is the even finite cosine-transform operator
+`Pi_a F_+ Pi_a` and `Pi_a` projects onto functions supported in `(0,a)`.
+Burnol states absolute convergence of the
+integral for `Re(w)>0` and identifies the resulting `B(E_a)` isometrically
+with the completed Mellin transforms of `K_a`. This makes `K_Ea` explicit
+in terms of two norm-convergent finite-interval Fredholm resolvents.
+
 This fixes the argument order and conjugation. Burnol's kernel normalization
 matches the inherited `L^2(dt)` norm via the Mellin isometry and the line
 measure `|ds|/(2 pi)`.

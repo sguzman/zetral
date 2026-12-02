@@ -1,5 +1,23 @@
 # Research state
 
+## Latest research checkpoint — HP-95.25 (2026-12-02)
+
+Derived an exact Fredholm formula for the 2x2 residue-evaluator Gram matrix
+in HP-95.24. The residue Riesz vectors are projections of the normalized
+constant window and its cosine transform onto `L_a`. Writing `C` for the
+mean-zero finite cosine-transform compression and `r` for the projected
+cosine window gives
+`G=a^(-1)[[1-alpha,-(d+kappa)],[-(d+kappa),1-alpha]]`, where
+`d=Si(2 pi a^2)/(pi a)`, `alpha=<r,(I-C^2)^(-1)r>`, and
+`kappa=<r,C(I-C^2)^(-1)r>`. Both resolvent terms have norm-convergent
+series and explicit geometric tails because `||C||<1`. The Mellin value
+vectors `m(rho)` and the off-diagonal evaluator Gram entries remain
+unknown. Full derivation:
+`research/operators/HP95-25-residue-gram-fredholm-formula.md`.
+Manual block-operator proof from Burnol 2002/2004; no Lean/numerics,
+independent human review, novelty claim or RH result. Next derive `m(rho)`
+from the projected-vector formulas and test rank-two cancellation.
+
 ## Latest research checkpoint — HP-95.24 (2026-12-02)
 
 Combined Burnol's orthogonal evaluator projection with `dim(L_a/K_a)=2`.
@@ -12,7 +30,8 @@ vectors remain unevaluated; no off-diagonal entry has been proved nonzero.
 Full note:
 `research/operators/HP95-24-rank_two_gram_decomposition.md`.
 Direct deduction from Burnol 2002/2004; no Lean/numerics, independent human
-review, novelty claim or RH result. Next evaluate `E_a`, `G`, and `m(rho)`.
+review, novelty claim or RH result. The matrix `G` is now reduced to a
+compact Fredholm series in HP-95.25; next evaluate `E_a` and `m(rho)`.
 
 ## Latest research checkpoint — HP-95.23 (2026-12-02)
 

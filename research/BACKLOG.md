@@ -7,11 +7,16 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.25 reduces the finite correction matrix to a mean-zero cosine
+Fredholm series with explicit geometric tails. Derive the Mellin value
+vectors `m(rho)` from the projected residue representatives, then combine
+them with the explicit Sonine kernel from HP-95.24. See
+`research/operators/HP95-25-residue-gram-fredholm-formula.md`.
 HP-95.24 gives the exact identity
 `G_La(rho,sigma)=K_Ea(rho,sigma)+overline(m(rho))^T G^(-1)m(sigma)`, where
-`G` is the residue-evaluator Gram matrix. Evaluate `E_a`, `G`, and `m(rho)`,
-then test whether this rank-two term can cancel all off-diagonal
-Sonine-kernel entries. See
+`G` is now represented by the convergent operator series. Evaluate `E_a`
+and `m(rho)`, then test whether this rank-two term can cancel all
+off-diagonal Sonine-kernel entries. See
 `research/operators/HP95-24-rank_two_gram_decomposition.md`.
 HP-95.23 supplies an independent falsification test for essential
 self-adjointness: distinct evaluator Riesz vectors would have to be

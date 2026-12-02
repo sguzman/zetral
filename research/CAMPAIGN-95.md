@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.25 — Fredholm formula for the residue Gram matrix (2026-12-02)
+
+Identified the residue-evaluator Riesz vectors with `a^(-1/2)` times the
+projections of the normalized constant window and its cosine transform
+onto `L_a`. Burnol's mean-zero-subspace description gives an explicit
+projection using the inverse block operator `[[I,C],[C,I]]`. The resulting
+2x2 Gram matrix has equal diagonal entries and one off-diagonal scalar,
+expressed by convergent series in `C` with explicit geometric tail bounds.
+The elementary term is `Si(2 pi a^2)/(pi a)`. No numerical value or
+zero-evaluator Gram entry has been computed. Full proof:
+`research/operators/HP95-25-residue-gram-fredholm-formula.md`.
+
+Manual block-operator derivation using Burnol 2002/2004; no Lean/numerics,
+independent human review, novelty claim or RH result. Next compute
+`m(rho)` from the projected representatives and test rank-two cancellation.
+
 ## HP-95.24 — Rank-two correction to the Sonine evaluator Gram kernel (2026-12-02)
 
 Burnol's `Z^a_rho` evaluator in `K_a` is the orthogonal projection of the
@@ -14,9 +30,10 @@ no nonorthogonality result follows yet. Full derivation and sources:
 `research/operators/HP95-24-rank_two_gram_decomposition.md`.
 
 The rank-two identity and kernel translation are direct deductions from the
-orthogonal projection and Burnol's source conventions. Compute `E_a`, `G`,
-and `m(rho)` next, then test the rank-two cancellation condition from
-HP-95.23. No nonorthogonality result or RH claim.
+orthogonal projection and Burnol's source conventions. `G` is reduced to a
+compact Fredholm series in HP-95.25. Compute `E_a` and `m(rho)` next, then
+test the rank-two cancellation condition from HP-95.23. No nonorthogonality
+result or RH claim.
 
 ## HP-95.23 — Evaluator Gram orthogonality test (2026-12-02)
 

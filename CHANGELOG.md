@@ -3173,6 +3173,18 @@ Gram calculation but no entries. The test remains open. No Gram entry or RH
 result obtained. Manual deduction/source audit; no Lean, numerics or
 independent review. Full note:
 `research/operators/HP95-23-evaluator-orthogonality-test.md`.
+## 2026-12-02 — HP-95.25 Fredholm residue Gram formula
+
+Expressed the residue-evaluator Riesz vectors as projections of the
+normalized constant window and its cosine transform onto `L_a`. Burnol's
+mean-zero-subspace representation reduces the projection to a compact
+block-Fredholm inverse. Derived the 2x2 Gram matrix, the sine-integral term
+`Si(2 pi a^2)/(pi a)`, and convergent operator series with geometric tail
+bounds. The Mellin value vectors and off-diagonal evaluator Gram entries
+remain unknown. Manual proof from Burnol 2002/2004; no Lean, numerics,
+independent human review or novelty claim. Full note:
+`research/operators/HP95-25-residue-gram-fredholm-formula.md`.
+
 ## 2026-12-02 — HP-95.24 Rank-two evaluator Gram decomposition
 
 Used Burnol's projection of the `L_a` zero evaluators onto the codimension-two
