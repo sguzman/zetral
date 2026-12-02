@@ -2488,3 +2488,13 @@ triangular polynomial recovery. Variable unbounded orders remain open. Full
 proofs:
 `research/operators/HP03-62-one-sided-laplace-distribution-uniqueness.md`.
 `research/operators/HP03-62-one-sided-laplace-bounded-jets.md`.
+HP-03.62.148 removes the sign restriction for real ordinates: the resulting
+exponential-polynomial sum is a finite polynomial in `t` with bounded
+almost-periodic coefficients. Vanishing for all positive `t` forces the
+top coefficient to tend to zero, hence vanish identically; descending in
+degree recovers every jet at both signs. Non-real divisor points and
+unbounded orders remain open. Full proof:
+`research/operators/HP03-62-two-sided-almost-periodic-jet-uniqueness.md`.
+These cutoff and almost-periodic arguments are alternate proof checks, not
+a wider result than HP-03.62.136, which already treats the fixed-order
+complex divisor through direct Laplace transformation.

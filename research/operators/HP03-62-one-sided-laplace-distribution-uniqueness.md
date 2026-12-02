@@ -1,9 +1,10 @@
 # HP-03.62.146 — One-sided Laplace uniqueness for tempered point series
 
-Date: 2026-12-02. Status: conditional uniqueness theorem for ordered,
+Date: 2026-12-02. Status: independent alternative proof for ordered,
 one-sided point-evaluation series on real Xi ordinates. Strong convergence
-itself supplies the polynomial coefficient bound in this class; arbitrary
-functionals, off-axis spectra, and higher jets remain open.
+itself supplies the polynomial coefficient bound. HP-03.62.136 already
+covers the broader fixed-order complex-divisor class by direct Laplace
+transform; this route does not enlarge that theorem's scope.
 
 ## Question
 

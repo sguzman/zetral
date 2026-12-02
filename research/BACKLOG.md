@@ -134,10 +134,11 @@ and the `O(T log T)` zero count then make the one-sided exponential series
 tempered. Compact translate-time cutoffs, Laplace injectivity and
 distributional boundary uniqueness force all coefficients at seed-nonzero
 ordinates to vanish. This removes .144's weighted branch summability for
-this one-sided real point-series class; applying it to the full divisor is
-RH-conditional. HP-03.62.147 extends it to every fixed finite jet order;
-unbounded orders and coupled two-sided/off-axis modes remain open. Next test
-the two-sided boundary uniqueness problem without assuming realness. Full
+this one-sided real point-series class. HP-03.62.147 extends it to every
+fixed finite jet order; the alternate cutoff proof does not widen .136,
+which already handles fixed-order complex ordinates. HP-03.62.148
+independently checks the two-sided real case via almost periodicity. Next
+test the unbounded-order complex case without per-term theta-nullity. Full
 proof: `research/operators/HP03-62-one-sided-laplace-distribution-uniqueness.md`.
 
 **HP-03.62.147 result (2026-12-02):** The compact cutoff/Laplace proof
@@ -145,11 +146,23 @@ extends to ordered strong limits of jets with one common finite order bound
 on positive real Xi ordinates. The .135 coefficient estimate yields a
 tempered exponential-polynomial distribution; boundary uniqueness kills it,
 and a triangular polynomial argument recovers every jet when the seed
-transform is nonzero. This is RH-conditional as a full-divisor result and
-does not cover unbounded jet orders or coupled signs/off-axis points. Next
-test whether the simple-zero localization route in .138 combines with the
-cutoff identity, and investigate coupled signs/off-axis points. Full proof:
+transform is nonzero. This is an alternate proof of a narrower case than
+.136; its bounded-order hypothesis does not cover the variable-order complex
+series of .138. Next independently audit the .136 pole argument and test
+whether .138's simple-zero localization can be combined with the cutoff
+identity. Full proof:
 `research/operators/HP03-62-one-sided-laplace-bounded-jets.md`.
+
+**HP-03.62.148 result (2026-12-02):** Extends .147 to both signs of the
+real Xi ordinates. The cutoff identity yields a finite polynomial in
+translate time with bounded almost-periodic coefficients. Vanishing on the
+positive half-line forces the leading almost-periodic coefficient to tend
+to zero, which implies it is zero; descending and extracting Fourier
+coefficients recovers every jet. This is an alternate proof of a narrower
+case than .136. Next investigate unbounded-order off-axis modes and the gap
+between per-term theta-nullity and a general common annihilator. The full
+divisor is not reduced to real parameters unless RH holds. Full proof:
+`research/operators/HP03-62-two-sided-almost-periodic-jet-uniqueness.md`.
 
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not

@@ -36,24 +36,32 @@ therefore cannot justify uniform passage along this family. Full proof:
 
 ## 2026-12-02 — HP-03.62.146 one-sided Laplace uniqueness
 
-Smooth compact translate-time cutoffs avoid the endpoint issue and make
+As an alternative proof, smooth compact translate-time cutoffs avoid the endpoint issue and make
 strong-dual convergence locally uniform in positive damping. For ordered
 point series on positive real Xi ordinates, strong convergence itself gives
 polynomial coefficient growth; seed decay and the zero count then make the
 one-sided Fourier series tempered. Differentiation, compact-support Laplace
 injectivity and boundary uniqueness force coefficients to vanish where the
-seed transform is nonzero. The full-divisor interpretation is RH-conditional;
-higher jets and coupled spectra remain open. Full theorem and limits:
+seed transform is nonzero. This is narrower than HP-03.62.136, which already
+treats fixed-order complex-divisor series. Full theorem and limits:
 `research/operators/HP03-62-one-sided-laplace-distribution-uniqueness.md`.
 
 ## 2026-12-02 — HP-03.62.147 bounded-order jet extension
 
-Extended the one-sided cutoff/Laplace argument from point masses to jets of
-any fixed finite order at each positive real Xi ordinate. The existing
-strong-limit coefficient bound and a triangular polynomial recovery handle
-the jets. The full-divisor interpretation remains RH-conditional; unbounded
-orders and coupled off-axis/two-sided spectra are not covered. Full proof:
+Extended the cutoff/Laplace proof to bounded-order jets at positive real
+ordinates. The existing strong-limit coefficient bound and triangular
+polynomial recovery handle the jets. This is an alternate proof of a
+narrower case than HP-03.62.136. Full proof:
 `research/operators/HP03-62-one-sided-laplace-bounded-jets.md`.
+
+## 2026-12-02 — HP-03.62.148 two-sided real-spectrum uniqueness
+
+Gave an independent almost-periodic proof for both signs of the real Xi
+ordinates. This is narrower than HP-03.62.136, which already covers complex
+ordinates, but it independently checks the real-spectrum case through
+almost-periodic recurrence. It establishes no operator or RH result. Full
+proof:
+`research/operators/HP03-62-two-sided-almost-periodic-jet-uniqueness.md`.
 
 ## 2026-12-02 — HP-03.62.141 theta-compatible Laplace regularization
 

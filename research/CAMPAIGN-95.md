@@ -3449,7 +3449,8 @@ Full audit: `research/operators/HP03-62-damped-family-unboundedness.md`.
 
 ## HP-03.62.146 — One-sided Laplace uniqueness for tempered point series
 
-For ordered point-evaluation strong limits on positive real Xi ordinates,
+As an alternative proof for ordered point-evaluation strong limits on
+positive real Xi ordinates,
 the coefficient bound in HP-03.62.135 applies: strong convergence makes
 increments tend strongly to zero, and modulated compact bumps show their
 coefficients grow at most polynomially. The compact seed's Fourier transform
@@ -3459,8 +3460,8 @@ local uniformity in positive damping. Differentiation, compact-support
 Laplace injectivity and distributional boundary uniqueness force all
 coefficients to vanish wherever the seed transform is nonzero. This avoids
 the weighted absolute branch-sum condition in .144 for this ordered
-point-series class. Its full-divisor interpretation is RH-conditional;
-higher jets and coupled off-axis/two-sided series remain open. Full proof:
+point-series class. This does not widen HP-03.62.136, whose direct Laplace
+proof already treats the fixed-order complex divisor. Full proof:
 `research/operators/HP03-62-one-sided-laplace-distribution-uniqueness.md`.
 
 ## HP-03.62.147 — One-sided Laplace uniqueness for bounded-order jets
@@ -3475,3 +3476,16 @@ seed transform is nonzero. This remains one-sided and real-support
 (RH-conditional for the full divisor); unbounded orders, off-axis terms and
 coupled signs remain unresolved. Full proof:
 `research/operators/HP03-62-one-sided-laplace-bounded-jets.md`.
+
+## HP-03.62.148 — Two-sided real-spectrum uniqueness by almost periodicity
+
+Removed the one-sided-sign restriction in .147 for ordered finite-order jet
+series supported on real Xi ordinates. The cutoff Laplace identity forces a
+polynomially weighted sum of absolutely convergent trigonometric series to
+vanish for positive translate time. Its highest almost-periodic coefficient
+must tend to zero at infinity and therefore vanishes identically; descending
+in polynomial degree and extracting Fourier coefficients gives every jet
+coefficient zero wherever the seed transform is nonzero. This still assumes
+real spectral parameters, so it is an alternate proof of a narrower case
+than HP-03.62.136 and does not prove RH. Full proof:
+`research/operators/HP03-62-two-sided-almost-periodic-jet-uniqueness.md`.

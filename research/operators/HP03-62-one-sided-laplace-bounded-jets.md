@@ -1,9 +1,9 @@
 # HP-03.62.147 — One-sided Laplace uniqueness for bounded-order jets
 
-Date: 2026-12-02. Status: conditional one-sided theorem for an ordered
-strongly convergent series with a uniform finite jet-order bound. It does
-not handle the full complex divisor, unbounded orders, or arbitrary dual
-functionals.
+Date: 2026-12-02. Status: alternative cutoff/Laplace proof for an ordered
+strongly convergent series with a uniform finite jet-order bound on positive
+real ordinates. HP-03.62.136 already proves a broader complex-divisor result;
+this note records an independent route, not stronger coverage.
 
 ## Question
 
@@ -23,10 +23,10 @@ Suppose `Lambda_N` converges strongly in `T_theta'` to `Lambda`, and
 `phi in C_c^infinity(R)` and `phi_hat(gamma_j) != 0` for the ordinates of
 interest. Then all `c_(j,k)=0` for those ordinates.
 
-This is one-sided in the spectral parameter: all `gamma_j` are positive
-real. Interpreting it as a series over the full Xi divisor is conditional
-on RH and on the uniform jet-order hypothesis. The theorem makes no claim
-about zero multiplicities.
+This proof route is one-sided in the spectral parameter: all `gamma_j` are
+positive real. HP-03.62.136 covers the full complex divisor under the same
+finite-order/strong-series structure. Neither note proves RH or resolves
+arbitrary dual functionals.
 
 ## Proof
 
@@ -85,10 +85,8 @@ Laplace Transform,” *Mathematica Scandinavica* 120 (2017), 225–248, DOI
 ## Limits
 
 The fixed finite `K` is essential to the existing coefficient bound and to
-the finite polynomial `P_j`. The proof does not cover variable unbounded
-orders, non-real ordinates, simultaneous positive and negative spectra, or
-strong limits not presented by ordered finite jets. The seed must be
-nonzero at each coefficient to be recovered. This is a conditional
-annihilator theorem, not a synthesis theorem or a zero-independent
-Hilbert–Pólya operator. It has not been formalized in Lean or independently
-reviewed by a human.
+the finite polynomial `P_j`. The alternate route does not cover variable
+unbounded orders or arbitrary functionals. The seed must be nonzero at each
+coefficient to be recovered. This supplies no additional operator or full
+synthesis result, Lean formalization, numerical evidence, novelty claim, or
+independent human review.
