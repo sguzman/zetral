@@ -6,7 +6,23 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — approximate identity on the zero-jet space:**
+**Next active investigation — dual local-support structure for T_theta:**
+The 2024 Abuzyarova–Fazullin weak-synthesis theorem gives a residual-interval
+decomposition in non-quasianalytic `Omega`-ultradifferentiable spaces on a
+finite interval, but no topology-preserving transfer to the global
+double-exponential `T_theta` space is known. Determine whether its strong
+dual has an analogous local-support decomposition compatible with the
+global tail weights, then identify or rule out the associated spectral
+radius criterion for the Xi-nullspace. Prerequisites: exact strong dual of
+the `T_theta` inductive limit; closedness and derivative invariance of `N`;
+separation of local compactly supported functionals from tail-sensitive
+functionals. Information gain: a valid synthesis theorem via an established
+framework, or a structural obstruction. Falsify by checking the exact
+topology, spectrum identity, residual interval and completeness-radius
+hypotheses before transferring anything. Full audit:
+`research/operators/HP03-62-weak-synthesis-literature-scope.md`.
+
+**Secondary operator investigation — approximate identity on the zero-jet space:**
 HP-03.62.163 constructs a continuous infinite-rank entire-kernel operator
 whose range lies in `S`; it preserves `N` and `S` and gives strict quotient
 indicator, but does not approximate the identity. Investigate whether a
@@ -48,7 +64,7 @@ the `T_theta` envelope. It is outside every `T_a`; it is not a synthesis
 counterexample. Full note:
 `research/operators/HP03-62-one-sided-schwartz-analytic-carrier.md`.
 
-**Next operator investigation — approximate identity on the zero-jet space:**
+**Queued operator investigation — approximate identity on the zero-jet space:**
 HP-03.62.163 constructs a continuous infinite-rank entire-kernel operator
 whose range lies in `S`; it preserves `N` and `S` and gives strict quotient
 indicator, but does not approximate the identity. These properties alone

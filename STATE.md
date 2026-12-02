@@ -11,6 +11,18 @@ candidate is outside every `T_a`, not a synthesis counterexample. Manual
 derivation, without Lean, computation, or human review. Full note:
 `research/operators/HP03-62-one-sided-carrier-horizontal-obstruction.md`.
 
+## Literature checkpoint — HP-03.62.167 (2026-12-02)
+
+Audited the 2024 Abuzyarova–Fazullin weak-spectral-synthesis theorem for
+non-quasianalytic `Omega`-ultradifferentiable classes on finite intervals.
+Its residual-interval/completeness-radius criterion is relevant prior art,
+but `T_theta` has a different global double-exponential topology and no
+identified interval-space realization; the theorem cannot be applied
+directly. Odinokov's compact-distribution exponential-type theorem has a
+separate growth-class mismatch. Next seek a dual local-support decomposition
+that preserves `T_theta` tail weights. Full scope audit:
+`research/operators/HP03-62-weak-synthesis-literature-scope.md`.
+
 ## Previous research checkpoint — HP-03.62.165 (2026-12-02)
 
 Constructed a point-carried compact analytic functional with transform

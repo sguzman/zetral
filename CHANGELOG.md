@@ -2835,3 +2835,11 @@ or numerical verification. See
 `research/operators/HP03-62-one-sided-carrier-horizontal-obstruction.md`.
 Next: investigate topology-valid approximate identities on the zero-jet
 space.
+## 2026-12-02 — HP-03.62.167 Weak-synthesis literature scope
+
+Audited the 2024 Abuzyarova–Fazullin weak-synthesis theorem and Odinokov's
+exponential-type synthesis theorem against the global `T_theta` topology.
+Both are relevant adjacent frameworks, but neither transfers without a
+topology-preserving bridge. The next question is a tail-compatible
+local-support description of the strong dual. See
+`research/operators/HP03-62-weak-synthesis-literature-scope.md`.

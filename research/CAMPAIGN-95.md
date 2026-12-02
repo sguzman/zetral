@@ -3751,3 +3751,14 @@ Full note:
 `research/operators/HP03-62-one-sided-carrier-horizontal-obstruction.md`.
 Next direction: test topology-valid approximate identities on the zero-jet
 space, beginning with diagonal multipliers and compact-carrier regularizers.
+## HP-03.62.167 — Weak-synthesis literature scope audit (2026-12-02)
+
+The 2024 Abuzyarova–Fazullin theorem on non-quasianalytic
+`Omega`-ultradifferentiable spaces is nearby but not directly transferable:
+it assumes a fixed finite interval, its `Omega` topology, a residual interval,
+and a spectral identity/completeness-radius condition. No such structure has
+been derived for global `T_theta`; Odinokov's exponential-type setting is
+also distinct from the `k log k` Fourier-image topology. The next question is
+whether the strong dual of `T_theta` admits a tail-compatible local-support
+decomposition. Full audit:
+`research/operators/HP03-62-weak-synthesis-literature-scope.md`.
