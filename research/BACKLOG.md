@@ -115,7 +115,18 @@ weighted zero-set synthesis problem. Full result:
   formalization required before treating a long proof as verified.
 - **Current result:** The exact dual criterion and tempered subcase are in
   `research/operators/HP03-62-single-orbit-core-density-criterion.md`;
-  the full non-tempered problem remains open.
+  the full non-tempered problem remains open. HP-03.62.133 shows that if an
+  off-real Xi zero exists, real-zero nonvanishing alone cannot imply density:
+  a continuous exponential evaluation is a common annihilator whenever
+  `widehat(phi)` vanishes at that zero. Avoiding every complex Xi zero is
+  generically possible on fixed-support test spaces, but does not eliminate
+  general non-tempered annihilators. See
+  `research/operators/HP03-62-complex-zero-orbit-obstruction.md`.
+- **Next experiment:** Under the strengthened all-complex-zero seed
+  condition, either derive a weighted division/synthesis theorem for the
+  entire dual or search for a non-tempered common annihilator. Keep the
+  acceptance criterion unchanged: resolve all of `T_theta'`, not only
+  exponential evaluations or tempered distributions.
 - **Literature scope:** Pilipović–Prangoski–Vindas (arXiv:1507.08331,
   Theorem 5.8) provide convolution criteria in quasianalytic
   Gelfand–Shilov duals, including Fourier hyperfunctions as a special case;

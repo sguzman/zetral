@@ -2287,3 +2287,18 @@ annihilator problem remains open. A one-seed intertwiner is therefore
 reduced to a concrete weighted synthesis question, not constructed. Full
 criterion and scope audit:
 `research/operators/HP03-62-single-orbit-core-density-criterion.md`.
+
+## HP-03.62.133 — Complex Xi zeros add an exponential-annihilator gate (2026-12-01)
+
+Conditionally on any nonreal Xi zero `z0`, point evaluation of the bilateral
+Fourier transform at `z0` defines a nonzero continuous functional on
+`T_theta`. If a compact seed `phi` also has `widehat(phi)(z0)=0`, this
+functional annihilates both translate families and its orbit is not dense
+in `Q`. A differential multiplier constructs such a seed while preserving
+nonvanishing at every real Xi zero, so the .131/.132 real-divisor condition
+alone is insufficient whenever RH fails. Conversely, Baire's theorem gives
+a residual set of fixed-support compact seeds avoiding every complex Xi
+zero; this removes all point-evaluation obstructions but does not settle
+the non-tempered dual. Conditional obstruction only; no off-real zero is
+asserted, no RH evidence or operator construction follows. Full derivation:
+`research/operators/HP03-62-complex-zero-orbit-obstruction.md`.

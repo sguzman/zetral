@@ -3276,3 +3276,19 @@ one-vector smaller-core route reduces to the existing unresolved weighted
 zero-set synthesis problem. This establishes an exact criterion and a
 scope limit, not density or an operator. Full note:
 `research/operators/HP03-62-single-orbit-core-density-criterion.md`.
+
+## HP-03.62.133 — Complex-zero exponential annihilators
+
+If Xi has a nonreal zero `z0`, Fourier evaluation at `z0` is continuous on
+`T_theta` because the double-exponential test decay dominates every fixed
+exponential. It annihilates all theta translates. A compact seed obtained
+from `phi=g'-i z0 g` has a Fourier zero at `z0` but can remain nonzero at
+every real Xi zero, so the real-zero seed condition is not enough for orbit
+density in this conditional case. With real tests, a second-order real
+differential multiplier gives the conjugate-symmetric version. Baire's
+theorem also shows that fixed-support seeds avoiding the entire complex Xi
+divisor are residual; this only removes exponential point-evaluation
+obstructions. No nonreal Xi zero is asserted and the full non-tempered
+annihilator question stays open. No RH evidence or operator construction.
+Detailed proof:
+`research/operators/HP03-62-complex-zero-orbit-obstruction.md`.
