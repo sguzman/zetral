@@ -7,12 +7,14 @@ route: conditional on HP-95.22, distinct zeta-zero evaluator Riesz vectors
 must be orthogonal in the quotient norm. A single exact nonzero off-diagonal
 Gram entry would rule out essential self-adjointness of this quotient
 candidate. Burnol's minimality/completeness theorem does not imply
-orthogonality, and no Gram entry is yet known; the candidate is neither
-proved nor refuted. Full note:
+orthogonality. Proposition 4.1 gives a Mellin Hardy-intersection model for
+`L_a`, which frames the Gram calculation, but supplies no kernel formula or
+entries. No Gram entry is known; the candidate is neither proved nor
+refuted. Full note:
 `research/operators/HP95-23-evaluator-orthogonality-test.md`.
-Manual deduction and primary-source scope audit; no Lean/numerics,
+Manual deduction and direct primary-source audit; no Lean/numerics,
 independent human review or novelty claim. Next derive the evaluator Gram
-kernel and attempt exact nonvanishing.
+kernel in the intersection model and attempt exact nonvanishing.
 
 ## Latest research checkpoint — HP-95.22 (2026-12-02)
 

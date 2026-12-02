@@ -3167,6 +3167,9 @@ co-Poisson quotient operator: after RH and simplicity follow conditionally,
 distinct zero-evaluator vectors must be orthogonal in the quotient. A
 nonzero exact off-diagonal Gram entry would falsify this candidate.
 Inspected Burnol's primary theorem: minimality/completeness does not establish
-orthogonality, so the test remains open. No Gram entry or RH result obtained.
-Manual deduction/source audit; no Lean, numerics or independent review. Full
-note: `research/operators/HP95-23-evaluator-orthogonality-test.md`.
+orthogonality. Proposition 4.1 characterizes the Mellin image of `L_a` as
+an intersection of reflected Hardy-type spaces, giving a framework for the
+Gram calculation but no entries. The test remains open. No Gram entry or RH
+result obtained. Manual deduction/source audit; no Lean, numerics or
+independent review. Full note:
+`research/operators/HP95-23-evaluator-orthogonality-test.md`.

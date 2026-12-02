@@ -9,13 +9,15 @@ and simple zeros; self-adjointness then requires distinct zero-evaluator
 Riesz vectors to be pairwise orthogonal in the quotient norm. A nonzero
 off-diagonal Gram entry would falsify essential self-adjointness of this
 candidate. Burnol's completeness/minimality theorem does not settle
-orthogonality, and no Gram entry has been computed. Full scope and next
-calculation:
+orthogonality. Proposition 4.1 characterizes the Mellin image of `L_a` as an
+intersection of two reflected Hardy-type spaces, giving a functional model
+for the Gram-kernel calculation but no entries. No Gram entry has been
+computed. Full scope and next calculation:
 `research/operators/HP95-23-evaluator-orthogonality-test.md`.
 
 Manual deduction plus direct primary-source inspection; no Lean/numerics,
 independent human review or novelty claim. Next derive or bound the
-zero-evaluator Gram kernel.
+zero-evaluator Gram kernel in the Hardy-intersection model.
 
 ## HP-95.22 — Essential self-adjointness criterion (2026-12-02)
 

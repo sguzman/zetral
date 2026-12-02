@@ -41,6 +41,17 @@ does not imply pairwise orthogonality. Nor does the source passage provide
 the quotient Gram entries needed for (1). Thus the theorem cannot be used
 as an immediate contradiction to the HP-95.22 criterion.
 
+The source's functional model is nevertheless explicit. Burnol Proposition
+4.1 identifies the Mellin image `cL_a` with functions `F` on the critical
+line for which both `F(s)` and its reflected cosine-transform image
+`chi(s)F(1-s)` belong to `(s/(s-1)) A^s H^2`, where `A=1/a`. The norm is
+the critical-line `L^2` norm under the Mellin isometry. Thus the desired
+Gram kernel is the reproducing kernel for point evaluation on this
+intersection space, restricted to the zero set and interpreted with the
+bilinear-to-Hermitian conjugation. Proposition 4.1 characterizes the space,
+but does not compute its reproducing kernel or any off-diagonal entries.
+This narrows the next analytic task without resolving it.
+
 One must also respect the quotient identification: its inner product is the
 `L_a` inner product of the evaluator vectors, since they lie in
 `Y_a=P_a^perp`. But evaluating a pairwise inner product requires an actual
@@ -49,10 +60,12 @@ minimality. No numerical Gram approximation is treated here as proof.
 
 Primary source: J.-F. Burnol, “Two complete and minimal systems associated
 with the zeros of the Riemann zeta function,” *J. Théor. Nombres Bordeaux*
-16 (2004), Definition 3 and Theorem 3.1, pp. 71–72. The source explicitly
-uses a bilinear pairing to make the evaluator family analytic in its zero
-parameter and states minimality/completeness properties; it does not assert
-that the zeta-zero evaluators are orthogonal.
+16 (2004), Proposition 2.2 and Definition 3/Theorem 3.1, pp. 71–72, and
+Proposition 4.1, pp. 73–74. The source explicitly uses a bilinear pairing
+to make the evaluator family analytic in its zero parameter, proves
+minimality/completeness properties, and characterizes `cL_a` by two Hardy
+conditions; it does not assert that the zeta-zero evaluators are orthogonal
+or compute their Gram matrix.
 <https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf>.
 
 ## Next calculation

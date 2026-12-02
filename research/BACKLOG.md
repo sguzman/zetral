@@ -10,8 +10,10 @@ analytic theorems and from any RH implication.
 HP-95.23 supplies an independent falsification test for essential
 self-adjointness: distinct evaluator Riesz vectors would have to be
 orthogonal in the quotient. Burnol proves minimality/completeness, not this
-orthogonality. Derive an exact Gram formula or prove a nonzero off-diagonal
-entry; do not substitute numerical samples. See
+orthogonality. Proposition 4.1 identifies `cL_a` with an intersection of
+two reflected Hardy-type spaces; derive the reproducing Gram kernel in this
+model or prove a nonzero off-diagonal entry. Do not substitute numerical
+samples. See
 `research/operators/HP95-23-evaluator-orthogonality-test.md`.
 HP-95.22 sharpens the target: essential self-adjointness would automatically
 include the dense evaluator vectors in the unique self-adjoint closure and
