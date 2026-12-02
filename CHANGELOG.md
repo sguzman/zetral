@@ -1,6 +1,6 @@
 # Research history
 
-## 2026-12-02 — HP-03.62.181–184 operator audit and theta-null rates
+## 2026-12-02 — HP-03.62.181–185 operator audit and theta-null rates
 
 Closed the source-level conditional identification of Suzuki's local-Weil
 half-line canonical system with Zetral's global scalar Weil operator. Matched
@@ -22,6 +22,11 @@ polynomially weighted divisor measures extend the scale lower bound to
 arbitrary polynomial orders, with a matching kth-derivative upper profile on
 this family; the full nullspace rate remains open:
 `research/operators/HP03-62-polynomial-zero-measure-mollifier-rates.md`.
+The spectral-mass version relates cumulative growth `T^rho(log T)^ell` to
+the mollifier rate and a sufficient finite derivative order. The next
+selected direction is the independent HP-95 zeta-weighted source-density
+gate:
+`research/operators/HP03-62-spectral-growth-dual-order.md`.
 
 ## 2026-12-02 — HP-95.30 source normal equation and split core
 

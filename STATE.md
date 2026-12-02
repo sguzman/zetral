@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.185 (2026-12-02)
+
+Related mollifier growth to spectral mass order for positive measures on the
+real Xi-zero set with `A(T) asymp T^rho (log T)^ell`. The associated
+theta-null functional is continuous using any step derivative order `N>rho`;
+its kth mollifier seminorm is `O(epsilon^(-(rho+k)) log(1/epsilon)^ell)`,
+with a matching zeroth-order lower bound for a positive-definite mollifier.
+This is a sufficient dual-order certificate, not necessity or a full
+nullspace classification. Polynomial weights in HP-03.62.184 are the case
+`rho=d+1, ell=1`. Next pivot to the independent HP-95 zeta-weighted
+source-density/graph-core gate. Full proof:
+`research/operators/HP03-62-spectral-growth-dual-order.md`.
+
 ## Latest research checkpoint — HP-03.62.184 (2026-12-02)
 
 Generalized HP-03.62.183 to polynomially weighted zero measures

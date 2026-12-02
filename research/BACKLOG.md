@@ -59,14 +59,22 @@ HP-03.62.183 constructs a full zero-measure theta-null functional outside
 that class with mollifier growth `epsilon^(-1) log(1/epsilon)`. Determine
 whether any theta-null functional reaches the generic upper exponent or prove
 a null-specific bound in terms of intrinsic dual order. HP-03.62.184 gives
-an arbitrary polynomial hierarchy with matching order-zero scale growth and
-two powers of improvement over the generic step bound. Next compare spectral
-growth degree against intrinsic dual seminorm order, or construct a faster
-theta-null example. See
+an arbitrary polynomial hierarchy with matching order-zero scale growth;
+HP-03.62.185 gives the general spectral-mass growth law and a sufficient
+derivative-order certificate. Neither classifies the full nullspace. See
 `research/operators/HP03-62-regularization-scale-growth.md` and
 `research/operators/HP03-62-divisor-mode-mollifier-bound.md` and
 `research/operators/HP03-62-zero-measure-null-mollifier-growth.md` and
 `research/operators/HP03-62-polynomial-zero-measure-mollifier-rates.md`.
+
+HP-03.62.185 proves the spectral-mass version: if `A(T) asymp
+T^rho(log T)^ell`, continuity has a sufficient derivative order `N>rho`,
+and the positive-mollifier zeroth norm has matching scale order
+`epsilon^-rho(log(1/epsilon))^ell`. This does not classify the full dual.
+Pivot next to the distinct HP-95 source-density/graph-core campaign; read
+HP-95.30–.36 and attack the actual zeta-weighted density gate, retaining the
+HP-95.34 boundary-coupling caveat. Full proof:
+`research/operators/HP03-62-spectral-growth-dual-order.md`.
 
 **Parallel operator route — fixed-scale quotient symmetry defect:**
 HP-95.20 reduces symmetry to
