@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.37 (2026-12-02)
+
+Extended the HP-95.35 simple-zero benchmark to every finite-degree
+polynomial Fourier multiplier, with arbitrary root locations and
+multiplicities. Polynomial asymptotics identify the weighted source space
+with `H_0^m(I)` and its first-moment subspace with `H_0^(m+1)(I)`; compact
+support rules out a kernel of the constant-coefficient ODE, giving
+coercivity of the weighted seminorm. Hence the first-moment class is dense.
+This shows finite polynomial root geometry alone is not the obstruction.
+It does not apply to the infinite zeta multiplier or resolve HP-95.34's
+boundary coupling. Next investigate a zeta-specific high-frequency source
+estimate or an actual Burnol boundary functional. Full proof:
+`research/operators/HP95-37-polynomial-multiplier-core.md`.
+
 ## Latest research checkpoint — HP-03.62.185 (2026-12-02)
 
 Related mollifier growth to spectral mass order for positive measures on the

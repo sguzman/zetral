@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-02 — HP-95.37 Finite polynomial multiplier core
+
+Generalized the simple-zero comparison to every nonzero finite-degree
+polynomial Fourier multiplier. The weighted source space is `H_0^m(I)`,
+the first-moment class is `H_0^(m+1)(I)`, and the weighted seminorm is
+coercive on supported sources because a compactly supported solution of the
+constant-coefficient homogeneous ODE must vanish. Thus arbitrary finite
+root multiplicities do not obstruct source density. This does not address
+the infinite zeta multiplier or Burnol boundary coupling. Direct
+Fourier/Sobolev argument; no Lean, numerics, human review or novelty claim.
+See `research/operators/HP95-37-polynomial-multiplier-core.md`.
+
 ## 2026-12-02 — HP-03.62.181–185 operator audit and theta-null rates
 
 Closed the source-level conditional identification of Suzuki's local-Weil

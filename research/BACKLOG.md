@@ -139,6 +139,15 @@ functional/symmetry defect. Acceptance remains a full weighted-norm density
 proof or a continuous separator; the conditional moderation theorem alone
 does not pass HP-95.32. See
 `research/operators/HP95-36-scale-moderate-weight-core.md`.
+HP-95.37 proves the first-moment density statement for every nonzero
+finite polynomial multiplier: the source norm is equivalent to `H_0^m(I)`
+and the first-moment class is `H_0^(m+1)(I)`, regardless of finite real root
+locations or multiplicities. Thus finite polynomial zero geometry alone
+does not obstruct the gate. Next isolate a genuinely zeta-specific
+high-frequency obstruction/estimate or derive a Burnol-realized boundary
+functional. Do not infer density for `|zeta|^2` from this finite-symbol
+model, and retain the separate HP-95.34 boundary-coupling requirement. See
+`research/operators/HP95-37-polynomial-multiplier-core.md`.
 Precise hypothesis: `D_a^(1)` is dense in `D_a` under `q_a`. Expected
 information gain is high because this is necessary for the split graph-core
 route; prerequisites are a uniform bandwise lower bound for the zeta-weighted
