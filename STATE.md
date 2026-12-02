@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-95.10 (2026-12-02)
+
+Proved that the natural dilation generator domain is dense in the even Sonin
+space: strict-window Sonin projections are strongly continuous in the window
+parameter, and compactly supported smoothing in dilation time produces
+vectors in `Dom(A) intersect S_lambda`. The symmetric restriction is closed;
+the Fourier transform exchanges its deficiency spaces, so abstract self-adjoint
+extensions exist. No extension has been identified or linked to zeta zeros.
+Manual functional analysis, no Lean/numerics/independent human review. Full
+proof: `research/operators/HP95-10-sonin-generator-domain-density.md`.
+Next: characterize deficiency spaces/extension parameters and seek a
+zero-independent spectral correspondence; graph-core status remains open.
+
 ## Latest research checkpoint — HP-95.09 (2026-12-02)
 
 Used HP-95.08's `L^1` log-scale correction bound to rule out literal equality

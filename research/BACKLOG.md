@@ -6,25 +6,31 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — density of the Sonin-generator domain:**
-HP-95.04 proves that the self-adjoint dilation generator preserves
-`Dom(A) intersect S_lambda` symmetrically, but does not prove this domain is
-dense in the Sonin Hilbert space. HP-95.09 now rules out identifying the
-positive GNS measure of the Sonin-compressed trace directly with the zeta
-zero-counting measure: HP-95.08 gives a nonzero absolutely continuous GNS
-measure, whereas the zero divisor is pure point. This closes only the direct
-measure-equality route. Precise question: is
-`closure_{L2}(Dom(A) intersect S_lambda)=S_lambda` for fixed `lambda>0`?
-Prerequisites are the exact Sonin Hilbert space and the generator domain in
-HP-95.04. Expected information gain is high: density is necessary before
-standard self-adjoint extension analysis of this restriction. Try both a
-strict-window approximation plus compactly supported log-scale smoothing,
-and a dual-annihilator characterization; explicitly test whether the union
-of stricter Sonin spaces is dense, rather than assuming it. Accept either a
-proof with a specified dense graph core or a nonzero vector in the orthogonal
-complement / a precise obstruction. Independently check the scaling/Fourier
-normalizations; Lean is optional after the functional-analytic statement is
-stable. No CI or large numerical run is needed.
+**Next active investigation — deficiency spaces of the Sonin generator:**
+HP-95.10 proves `closure_{L2}(Dom(A) intersect S_lambda)=S_lambda` using
+strict-window projection continuity and dilation-time smoothing. It also
+proves the restriction is closed symmetric with equal deficiency indices,
+so abstract self-adjoint extensions exist. Precise next question: can the
+deficiency spaces or a boundary parametrization be described concretely, and
+does any zero-independent extension have a rigorous discrete-spectrum or
+determinant correspondence to the Hadamard quotient? Expected information
+gain is high: it tests whether this genuine dense symmetric restriction can
+advance toward an operator model, while guarding against the generic but
+uninformative existence of extensions. First independently audit HP-95.10's
+window-scaling formulas and Burnol projection input, then derive an adjoint
+domain/deficiency characterization. Attempt to falsify claims of compact
+resolvent or discrete spectrum. Acceptance: explicit deficiency spaces or a
+sharp obstruction, with any spectral correspondence proved separately. A
+graph core for HP-95.10's dense smoothing family remains a parallel technical
+question. No CI or large numerical run is needed.
+
+**Closed investigation — density of the Sonin-generator domain:**
+HP-95.10 supplies an explicit Hilbert-dense family in
+`Dom(A) intersect S_lambda`; it does not claim a graph core for the
+restriction. The resulting closed symmetric operator has equal deficiency
+indices because the Fourier transform exchanges its deficiency spaces,
+yielding abstract self-adjoint extensions by von Neumann theory. No particular extension, spectral discreteness or zeta
+correspondence follows. See `research/operators/HP95-10-sonin-generator-domain-density.md`.
 
 **Closed subquestion — GNS measure of Sonin trace:**
 HP-95.05–08 audited the Connes–Consani compressed trace, derived its GNS

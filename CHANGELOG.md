@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.10 Sonin-generator domain density
+
+Proved Hilbert-space density of the natural dilation-generator domain inside
+the fixed Sonin space, using continuous dependence of the Sonin projections on
+the window and smoothing along dilations from a strict-window approximation.
+The closed symmetric restriction has equal deficiency indices and therefore
+abstract self-adjoint extensions. No extension has a zeta spectral
+correspondence; the explicit dense family is not yet shown to be a graph core.
+Manual proof, no Lean/numerical or independent human verification. Full note:
+`research/operators/HP95-10-sonin-generator-domain-density.md`.
+
 ## 2026-12-02 — HP-95.09 GNS measure-class obstruction
 
 Using HP-95.08's log-scale integrability result, showed the archimedean

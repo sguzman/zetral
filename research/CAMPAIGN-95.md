@@ -2,6 +2,25 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.10 — Sonin-generator domain density (2026-12-02)
+
+Proved `Dom(A) intersect S_lambda` dense in the even Sonin space. Burnol's
+fixed-window projection/Fredholm decomposition, parameterized by the window
+through a norm-continuous finite Fourier kernel, makes the Sonin projections
+strongly continuous. Projecting to a slightly larger zero window and
+convolving over a small interval of dilation parameters then gives domain
+vectors in the original Sonin space converging in `L2`. Fourier conjugation
+interchanges the deficiency spaces of the resulting closed symmetric
+restriction, so their indices are equal and abstract self-adjoint extensions
+exist. This does not identify an extension or its spectrum with zeta zeros.
+Full proof: `research/operators/HP95-10-sonin-generator-domain-density.md`.
+
+The continuity and smoothing arguments were manually checked; no Lean or
+numerical verification and no independent human review. Burnol's cited
+projection structure is prior art; no novelty claim is made for it. Next:
+characterize the deficiency spaces or extension parameters and test for a
+zero-independent spectral correspondence. A graph core remains open.
+
 ## HP-95.09 — GNS measure-class obstruction (2026-12-02)
 
 HP-95.08 makes the Sonin correction integrable in log scale, so the
@@ -16,9 +35,8 @@ Full argument: `research/operators/HP95-09-gns-measure-is-not-zero-divisor.md`.
 
 The measure-class deduction is elementary from HP-95.08 and the classical
 zero-counting law. It inherits the unreviewed source derivative-energy lemma;
-no Lean/numerical or human verification. Next prove or disprove density of
-`Dom(A) intersect S_lambda` from HP-95.04, before asking about extensions or
-spectra.
+no Lean/numerical or human verification. The next operator question is now
+recorded in HP-95.10.
 
 ## HP-95.08 — Log-scale integrability of the Sonin correction (2026-12-02)
 
