@@ -3381,3 +3381,16 @@ so the weighted summability hypothesis (LS) in .139 does not follow from
 that naive interchange. This is a topology obstruction to one proof route,
 not a counterexample to (LS) or to synthesis. Full calculation:
 `research/operators/HP03-62-laplace-average-outside-test-space.md`.
+
+## HP-03.62.141 — Damped Laplace regularization inside `T_theta`
+
+Multiplying the causal translate average by `exp(-epsilon exp(2t))` makes
+it a Bochner-integrable test vector in some `T_a` for every fixed
+`epsilon>0`, while its Fourier transform is the explicit incomplete-gamma
+factor `(1/2)epsilon^(q/2)Gamma(-q/2,epsilon)`. A seed-translate
+annihilator therefore kills this regularized average exactly, and the
+factor tends pointwise to `1/q` for `Re(q)>0`. The limit test vector is
+outside `T_theta`, so dual continuity does not pass to `epsilon=0`; the
+regularization creates a new variable-order uniqueness route but does not
+yet close it. Full construction and limits:
+`research/operators/HP03-62-damped-laplace-regularization.md`.

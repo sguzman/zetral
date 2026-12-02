@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.141 theta-compatible Laplace regularization
+
+Added a double-exponentially damped translate average that lies in `T_theta`
+for each positive damping parameter and has an explicit incomplete-gamma
+transform. Its zero-damping limit remains outside the test space, so the
+uniqueness passage is open. Full calculation:
+`research/operators/HP03-62-damped-laplace-regularization.md`.
+
 ## 2026-12-02 — HP-03.62.140 Laplace-topology obstruction
 
 The causal Laplace average of a compact seed has only exponential decay and

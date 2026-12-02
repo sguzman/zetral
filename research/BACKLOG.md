@@ -45,6 +45,15 @@ regularization, or find a counterexample. Do not infer its failure from this
 topology obstruction. Details:
 `research/operators/HP03-62-laplace-average-outside-test-space.md`.
 
+**HP-03.62 damped Laplace route (2026-12-02):** The extra
+`exp(-epsilon exp(2t))` factor yields valid test vectors and an explicit
+incomplete-gamma transform. For each epsilon, common annihilators give an
+exact zero identity; the limiting undamped vector is outside `T_theta`.
+Next analyze the epsilon expansion for variable-order jets, seeking either
+coefficient uniqueness or a genuine cancellation counterexample. Do not
+pass to epsilon zero through dual continuity without a separate bound.
+Details: `research/operators/HP03-62-damped-laplace-regularization.md`.
+
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
 replayed it. This removes the real-zero gate from the theta-translate quotient

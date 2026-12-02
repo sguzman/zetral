@@ -2393,3 +2393,16 @@ For nonzero compact `phi`, the causal average
 Laplace transform by continuity on this averaged test vector. This blocks
 one automatic derivation of (LS), not the condition itself. Exact
 calculation: `research/operators/HP03-62-laplace-average-outside-test-space.md`.
+
+## HP-03.62.141 — Damped Laplace regularization (2026-12-02)
+
+For compact seed `phi`, the average with weight
+`exp(-st-epsilon exp(2t))` belongs to a theta step `T_a` whenever
+`a<epsilon exp(-2R)`, where `[-R,R]` supports `phi`. Its transform is
+`widehat(phi)(z)*(1/2)epsilon^((s+iz)/2)Gamma(-(s+iz)/2,epsilon)` and the
+factor tends to `1/(s+iz)` for `Re(s+iz)>0`. A common annihilator kills this
+test vector for each fixed epsilon. The epsilon-zero test is outside
+`T_theta`, so the limit cannot be passed by strong-dual continuity. This
+opens an incomplete-gamma regularization route; uniqueness or a
+counterexample remains to be found. Full note:
+`research/operators/HP03-62-damped-laplace-regularization.md`.
