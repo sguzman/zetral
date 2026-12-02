@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.175 Beurling algebra growth scope
+
+Showed every locally bounded submultiplicative weight on the real line is at
+most exponential, with regular weights subexponential. The theta kernel
+belongs to these weighted L1 algebras, but their natural function modules
+exclude the .172 super-exponential example. This closes the standard
+single-weight Beurling route beyond .40's exponential-growth result. Manual
+estimate and literature audit; no Lean, numerical, or independent human
+verification. Full note:
+`research/operators/HP03-62-beurling-weight-growth-scope.md`.
+
 ## 2026-12-02 — HP-03.62.174 weighted Gevrey convolution obstruction
 
 For `f(x)=exp(exp(x))` in the global weighted Gevrey class, a positive

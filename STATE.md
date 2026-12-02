@@ -1,5 +1,17 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.175 (2026-12-02)
+
+Audited the standard Beurling-algebra route: every locally bounded
+submultiplicative weight on `R` is at most exponential, and a regular one is
+subexponential. The theta kernel belongs to each weighted L1 algebra, but
+its natural dual growth module excludes `exp(exp(x)) in G_2`. Thus this
+framework adds nothing beyond the already synthesized exponential-growth
+subclass .40. Broader progress needs a nonmoderate weight scale and a theorem
+in the strong-dual topology. Manual estimate/literature scope audit; no
+Lean/numerics/human review. Full note:
+`research/operators/HP03-62-beurling-weight-growth-scope.md`.
+
 ## Latest research checkpoint — HP-03.62.174 (2026-12-02)
 
 Tested convolution-module stability of the .169 global Gevrey class. For

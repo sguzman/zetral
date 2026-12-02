@@ -43,6 +43,17 @@ null mollifications lie in it. Do not infer this from `G_s` membership alone.
 Full obstruction:
 `research/operators/HP03-62-weighted-Gevrey-convolution-no-go.md`.
 
+HP-03.62.175 closes the ordinary Beurling-weight branch: a locally bounded
+submultiplicative weight on `R` grows at most exponentially, and regular
+weights grow subexponentially. Although `w` lies in these weighted L1
+algebras, their natural function modules do not include the super-exponential
+regularized class. This framework is already covered on the exponential
+subclass by .40. Next investigate genuinely nonmoderate weight matrices or
+scale spaces, starting from the translation parameter loss
+`a -> a exp(2|t|)` in the `T_theta` seminorms; require a synthesis theorem and
+strong-dual topology transfer before acceptance. Full scope note:
+`research/operators/HP03-62-beurling-weight-growth-scope.md`.
+
 HP-03.62.171 proves the exact theta-nullspace contains no nonzero
 compactly-supported distribution, since `Xi * S_hat=0` on the real axis and
 `S_hat` is entire. Thus the .170 strong cutoff approximation cannot be
