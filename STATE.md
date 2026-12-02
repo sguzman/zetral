@@ -1,5 +1,25 @@
 # Research state
 
+## Latest research checkpoint — HP-95.08 (2026-12-02)
+
+Derived a global log-scale tail for the Connes–Consani Sonin-trace correction.
+The CC dilation coefficient reduces to an integral of a compact PSWF against
+its Fourier transform; integration by parts gives a `1/u` Fourier tail.
+Stroschein's published derivative-energy concentration theorem, after
+converting from full-line normalized prolates to CC's normalized compact
+vectors, yields only polynomial mode growth, which is summable against CC's
+superexponential finite-Fourier eigenvalue decay. Consequently
+`|epsilon(exp(x))| <= C |x| exp(-|x|/2)`, so the correction is in `L^1(dx)`.
+The GNS spectral distribution therefore has a continuous density. This does
+not identify it with the Xi zero divisor or produce an RH operator.
+Derivation: `research/operators/HP95-08-sonin-correction-log-integrability.md`.
+
+The source theorem's proof has not been independently reviewed or
+formalized; the normalization conversion and coefficient estimate were
+checked directly. No numerical or Lean work. Next audit the derivative-energy
+theorem proof/normalizations, broaden the literature check, and compare the
+continuous GNS density with the explicit-formula zero measure.
+
 ## Latest research checkpoint — HP-95.07 (2026-12-02)
 
 Applied the source's superexponential prolate-eigenvalue bound to the

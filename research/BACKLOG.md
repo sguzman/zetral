@@ -15,11 +15,15 @@ plus the explicit prolate correction `epsilon`; the zero sum is only an
 inequality, not equality of measures. Control the correction transform and
 incorporate finite-place terms. Acceptance requires exact
 spectral-measure/zero-divisor correspondence or a rigorous obstruction.
-HP-95.07 proves the correction `epsilon` is bounded continuous by summing
-the source's superexponentially decaying prolate coefficients, but does not
-prove log-scale L1 decay. Next seek uniform summable tail/derivative bounds
-for `epsilon`; then identify the GNS density if justified and compare it to
-the zero divisor.
+HP-95.08 derives `|epsilon(exp(x))| <= C |x| exp(-|x|/2)` using an
+integration-by-parts Fourier tail and the published derivative-energy
+concentration bound for PSWFs, with explicit conversion to the
+Connes–Consani compact-vector normalization. Thus the GNS measure has a
+continuous density. The derivative theorem's proof still needs an
+independent audit; exact comparison of this density with the Xi zero divisor
+and inclusion of finite-place terms remain open. Next independently check
+the derivative-energy theorem and its normalization, then derive the
+explicit-formula side in the same convention and test equality term by term.
 Do not infer correspondence from positivity. In parallel, HP-95.04 shows
 the infinitesimal generator preserves `Dom(A) intersect S_lambda`
 symmetrically; density and self-adjointness remain open. Full notes:
@@ -29,6 +33,7 @@ symmetrically; density and self-adjointness remain open. Full notes:
 `research/operators/HP95-05-scaling-compression-trace-prior-art.md` and
 `research/operators/HP95-06-sonin-trace-gns-spectrum.md` and
 `research/operators/HP95-07-prolate-correction-boundedness.md`.
+`research/operators/HP95-08-sonin-correction-log-integrability.md`.
 
 **Parallel active gate — CCM least-eigenvector approximation:**
 HP-95.01 gives a sufficient gate: along a cofinal sequence of finite

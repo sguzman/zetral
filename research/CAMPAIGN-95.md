@@ -2,6 +2,25 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.08 — Log-scale integrability of the Sonin correction (2026-12-02)
+
+Using the dilation coefficient formula, an integration-by-parts `1/u` tail
+for the Fourier transform of each compact prolate, and Stroschein's published
+derivative-energy concentration theorem with the full-line/compact
+normalization conversion, obtained polynomial-in-mode coefficient constants.
+These are summable against the superexponential CC eigenvalue bound. Hence
+`|epsilon(exp(x))| <= C |x| exp(-|x|/2)` and `epsilon(exp(.))` is in `L^1`.
+This upgrades the Sonin-trace GNS measure from a tempered distribution to an
+absolutely continuous measure with continuous density. It is not the Xi zero
+divisor and supplies no zero correspondence or Hilbert–Pólya operator.
+Full derivation: `research/operators/HP95-08-sonin-correction-log-integrability.md`.
+
+The integral formula and estimate are checked directly; the derivative-
+energy theorem itself is imported from a 2024 master's thesis and has not
+been independently reviewed or formalized. No numerical/Lean verification,
+human review, or novelty claim. Next audit the theorem proof and compare the
+continuous density with the explicit-formula zero measure.
+
 ## HP-95.07 — Prolate correction boundedness (2026-12-02)
 
 The correction series in Connes–Consani Theorem 7 has terms bounded by

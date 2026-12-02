@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-02 — HP-95.08 Sonin correction log-integrability
+
+Derived an exponentially decaying log-scale bound for the archimedean
+Sonin-trace correction using the compact-vector dilation formula, a Fourier
+integration-by-parts estimate, and the published PSWF derivative-energy
+concentration theorem with an explicit normalization conversion. This makes
+the correction `L^1` in log scale and upgrades the GNS measure to a continuous
+density. The density is not identified with the Xi zero divisor; the
+derivative theorem still needs independent proof audit. No Lean/numerical
+verification or novelty claim. Full note:
+`research/operators/HP95-08-sonin-correction-log-integrability.md`.
+
 ## 2026-12-02 — HP-95.07 bounded prolate correction
 
 Used the source's superexponential eigenvalue bound and unitarity of dilation
