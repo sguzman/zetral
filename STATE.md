@@ -2430,3 +2430,19 @@ parameters avoid `2Z`, with no (LS) assumption. Even-integer parameters and
 infinite divisor sums are untreated. Standard inputs: NIST DLMF §5.5.1
 and §8.7.3, plus exponential-polynomial independence. Full proof:
 `research/operators/HP03-62-finite-monodromy-separation.md`.
+
+## HP-03.62.144 — Infinite point-mass monodromy criterion (2026-12-02)
+
+For parameters `q_j=a+i t_j` with fixed real `a` and distinct `t_j>0`, an
+infinite zero-jet identity on all positive monodromy sheets is unique if
+the branch weights multiplied by `exp(-pi t_j)` are absolutely summable;
+Stirling makes this an `exp(-5 pi t_j/4)` coefficient weight up to a power.
+After removing the common phase, the branch identities are moments of a
+finite measure on `[0,1]`;
+dominated convergence removes the single-valued constant and polynomial
+density forces the measure to vanish. Under RH, positive ordinates have
+this parameter geometry. The weighted branch summability and termwise
+continuation remain additional assumptions, not consequences yet derived
+from strong convergence in `T_theta'`. The negative-ordinate family and
+higher jets are not covered. Full criterion:
+`research/operators/HP03-62-infinite-point-mass-monodromy.md`.

@@ -16,6 +16,17 @@ Finite-support identities vanish for parameters outside `2Z`; the even
 integer and infinite-support cases remain open.
 Full derivation: `research/operators/HP03-62-finite-monodromy-separation.md`.
 
+## 2026-12-02 — HP-03.62.144 infinite point-mass criterion
+
+Moment uniqueness on `[0,1]` extends monodromy uniqueness to an infinite
+point-evaluation series on one vertical half-line when branch coefficients
+weighted by `exp(-pi t_j)` are absolutely summable and continuation is
+termwise. Stirling makes this an explicit `exp(-5 pi t_j/4)` coefficient
+weight up to a power. Under RH, the
+positive ordinates fit this geometry; strong-dual convergence has not been
+shown to imply the conditions. Full proof:
+`research/operators/HP03-62-infinite-point-mass-monodromy.md`.
+
 ## 2026-12-02 — HP-03.62.141 theta-compatible Laplace regularization
 
 Added a double-exponentially damped translate average that lies in `T_theta`

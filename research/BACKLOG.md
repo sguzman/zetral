@@ -73,6 +73,15 @@ argument extends this to infinite divisor series. No extrapolation from this
 finite result to an infinite strong-dual series is justified. Details:
 `research/operators/HP03-62-finite-monodromy-separation.md`.
 
+**Infinite point-mass monodromy criterion (2026-12-02):** On one vertical
+half-line `q_j=a+i t_j`, `t_j>0`, summability of branch weights after
+multiplication by `exp(-pi t_j)` plus termwise continuation gives an infinite uniqueness theorem by moments
+of a finite measure on `[0,1]`. Next quantify whether the actual weighted
+test-space strong topology gives these bounds; otherwise seek a strong-dual
+counterexample. Under RH, positive ordinates fit this geometry, but the
+negative side, higher jets, and the full dual remain open. Details:
+`research/operators/HP03-62-infinite-point-mass-monodromy.md`.
+
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
 replayed it. This removes the real-zero gate from the theta-translate quotient

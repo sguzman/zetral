@@ -3420,3 +3420,17 @@ infinite-series passage follows. Inputs are standard NIST DLMF identities
 (§5.5 and §8.7) and elementary finite-dimensional exponential-polynomial
 independence. Full proof:
 `research/operators/HP03-62-finite-monodromy-separation.md`.
+
+## HP-03.62.144 — Infinite point-mass monodromy criterion
+
+For parameters `q_j=a+i t_j` on a fixed vertical half-line with `t_j>0`,
+an all-positive-sheet point-evaluation identity with branch weights
+absolutely summable after multiplication by `exp(-pi t_j)` becomes a moment
+identity for a finite measure on `[0,1]`. Stirling gives an explicit net
+weight `exp(-5 pi t_j/4)` times a fixed power of `t_j`.
+Dominated convergence removes the single-valued constant, and polynomial
+density forces every weight to vanish. Under RH, positive ordinates have
+this parameter geometry. This does not derive the summability or analytic
+continuation hypotheses from strong-dual convergence and does not cover the
+negative-ordinate family or higher jets. Full proof and exact gap:
+`research/operators/HP03-62-infinite-point-mass-monodromy.md`.
