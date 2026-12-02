@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.22 — Essential self-adjointness criterion (2026-12-02)
+
+The adjoint zero-evaluator eigenvectors and generalized chains from
+HP-95.19 imply a sharper conditional gate: if the dense quotient operator
+is essentially self-adjoint, its unique self-adjoint closure automatically
+contains every evaluator vector. Their adjoint eigenvalues then force every
+zeta zero onto the critical line, and the generalized chains force
+simplicity. Their dense span would be a complete eigenvector family. This
+does not prove essential self-adjointness or the unresolved symmetry defect;
+equal deficiency indices alone do not imply zero indices. Full argument:
+`research/operators/HP95-22-essential-self-adjointness-criterion.md`.
+
+Manual deduction from HP-95.19 and elementary self-adjoint operator theory;
+no Lean/numerics, independent human review or novelty claim. Next resolve
+the actual quotient defect, then test whether the symmetric operator has
+zero deficiency indices.
+
 ## HP-95.21 — Conditional Fourier extension of the quotient (2026-12-02)
 
 Burnol's Mellin functional equation and the zeta functional equation make

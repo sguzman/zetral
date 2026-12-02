@@ -7,6 +7,12 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.22 sharpens the target: essential self-adjointness would automatically
+include the dense evaluator vectors in the unique self-adjoint closure and
+force RH and simplicity. It does not establish the premise. The immediate
+gates are still the actual HP-95.20 defect, followed by vanishing of both
+deficiency spaces; HP-95.21's equality of indices is not enough. See
+`research/operators/HP95-22-essential-self-adjointness-criterion.md`.
 HP-95.21 establishes a Fourier involution `J` on the quotient with
 `J T J=-T`. If the unresolved symmetry defect vanishes, `J` exchanges the
 deficiency spaces of the graph closure, so the indices are equal and a

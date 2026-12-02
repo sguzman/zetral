@@ -3149,3 +3149,14 @@ reduces the unclassified dual kernel to its smooth sub-double-exponential
 part; synthesis for that class remains open. Manual topological argument,
 not a Lean result or a synthesis proof. See
 `research/operators/HP03-62-strong-dual-mollification-reduction.md`.
+## 2026-12-02 — HP-95.22 Essential self-adjointness criterion
+
+Derived that essential self-adjointness of the Burnol co-Poisson quotient
+operator would automatically include the dense adjoint zero evaluators in
+its self-adjoint closure. Their eigenvalues force RH, and their generalized
+chains rule out multiple zeros; their dense span would be a complete
+eigenvector family. This sharpens the conditional criterion by removing a
+separate extension-domain inclusion premise. The quotient symmetry defect
+and essential self-adjointness remain unproved. Manual derivation; no Lean,
+numerics, independent human review or novelty claim. Full note:
+`research/operators/HP95-22-essential-self-adjointness-criterion.md`.

@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.22 (2026-12-02)
+
+Derived a sharper conditional Hilbert–Pólya gate from the adjoint
+zero-evaluator theorem: essential self-adjointness of the quotient operator
+would automatically place all evaluator vectors in its unique self-adjoint
+closure, force every zero onto the critical line and force simplicity via
+the impossibility of generalized eigenvector chains for self-adjoint
+operators. Their dense span would be a complete eigenvector family. This
+does not establish essential self-adjointness; the actual symmetry defect
+and zero-deficiency question remain open. Equal deficiency indices alone
+are insufficient. Full note:
+`research/operators/HP95-22-essential-self-adjointness-criterion.md`.
+Manual operator-theoretic deduction; no Lean/numerics, independent human
+review or novelty claim. Next: calculate the actual quotient defect, then
+test the deficiency kernels.
+
 ## Latest research checkpoint — HP-95.21 (2026-12-02)
 
 The quotient inherits the Fourier involution `J` because Burnol's Mellin
