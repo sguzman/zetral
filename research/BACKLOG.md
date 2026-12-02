@@ -6,7 +6,21 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — approximate identity on the zero-jet space:**
+**Next active investigation — saturated analytic-functional carriers:**
+HP-03.62.164 shows that arbitrary compact analytic-functional carriers may
+have subexponential Fourier growth large enough to make the ordinary theta
+dilation series diverge. Determine whether the additional condition
+`L_w Q in T_theta` forces a summation-compatible bound, or derive a valid
+Abel/distributional theta identity for this class. Try to falsify both
+possibilities with point-carried canonical-product examples and test the
+exact inverse-Fourier seminorms. Acceptance: a rigorous boundary-carrier
+exclusion under hypotheses implied by `T_theta` membership, or a genuine
+counterexample `phi in N\S` in `T_theta` with saturated quotient. This is
+the main route to decide the endpoint left by .63.
+Full negative proof-transfer result:
+`research/operators/HP03-62-analytic-functional-dilation-divergence.md`.
+
+**Next operator investigation — approximate identity on the zero-jet space:**
 HP-03.62.163 constructs a continuous infinite-rank entire-kernel operator
 whose range lies in `S`; it preserves `N` and `S` and gives strict quotient
 indicator, but does not approximate the identity. These properties alone
@@ -28,6 +42,15 @@ Completed necessary condition .160: jointly entire kernels preserving `N`
 factor through `L_w` in the output variable. The .163 construction gives one
 infinite-rank example mapping all inputs into `S`; no approximate-identity
 family or synthesis result follows.
+
+**HP-03.62.164 — Analytic-functional carrier summation gap (2026-12-02):**
+The canonical product `product(1+z/m^p)`, `p>1`, is a zero-type Fourier-Borel
+transform but grows stretched-exponentially on the positive ray. Sampling it
+at `n^2 A` makes the ordinary theta-mode terms fail to tend to zero. This
+invalidates a direct distribution-to-analytic-functional proof transfer;
+the associated boundary product's membership in `T_theta` is unestablished.
+Full note:
+`research/operators/HP03-62-analytic-functional-dilation-divergence.md`.
 
 **HP-03.62.160 integral-kernel zero-row condition (2026-12-02):** A smooth
 entire Fourier-side kernel mapping the full zero-jet subspace into itself

@@ -1,6 +1,18 @@
 # Research state
 
-## Latest research checkpoint — HP-03.62.163 (2026-12-02)
+## Latest research checkpoint — HP-03.62.164 (2026-12-02)
+
+Falsified a naive extension of the smooth/tempered boundary-carrier
+Möbius-inversion proof to arbitrary compact analytic functionals. The
+zero-type canonical product `P_p(z)=product_(m>=1)(1+z/m^p)`, `p>1`, is a
+Fourier-Borel transform of a point-carried analytic functional but grows
+like `exp(c t^(1/p))` on the positive ray. Consequently the proposed
+`sum n^4 R(n^2 A)` theta-mode series has terms not tending to zero. This
+blocks termwise proof transfer only; it is not a `T_theta` counterexample.
+Manual entire-function estimate, no Lean or human review. Full note:
+`research/operators/HP03-62-analytic-functional-dilation-divergence.md`.
+
+## Previous research checkpoint — HP-03.62.163 (2026-12-02)
 
 Constructed the entire kernel `K_a(lambda,mu)=L_w(lambda)h_a(lambda-mu)/(2*pi)`,
 where `h_a` is the bilateral Laplace transform of a nonzero smooth carrier

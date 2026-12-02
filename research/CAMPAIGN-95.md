@@ -3712,3 +3712,16 @@ but it is not an approximate identity and does not imply synthesis. Exact
 Fourier inversion and step-loss estimate are recorded in
 `research/operators/HP03-62-compact-carrier-entire-kernel.md`. Manual proof;
 no Lean or independent human review.
+
+## HP-03.62.164 — Analytic-functional mode-series obstruction
+
+For any `p>1`, the canonical product `P_p(z)=product_(m>=1)(1+z/m^p)`
+has zero exponential type and is the Fourier-Borel transform of a compact
+analytic functional carried at a positive point after translation. Yet
+`|P_p(t)| >= 2^floor(t^(1/p))` for large positive `t`. Therefore the
+ordinary dilation series `sum n^4 R(n^2 A)` diverges for this carrier, so
+the compact-distribution Möbius inversion cannot be transferred to all
+compact analytic functionals from carrier compactness alone. This attacks
+only that proof step; no boundary theta product or `T_theta` counterexample
+is established. Full scope:
+`research/operators/HP03-62-analytic-functional-dilation-divergence.md`.

@@ -2805,3 +2805,13 @@ formula does not converge to the identity, so it is not a synthesis proof.
 The active backlog now requires an approximate-identity family or a scoped
 no-go theorem, rather than accepting a single smoothing map. Full derivation:
 `research/operators/HP03-62-compact-carrier-entire-kernel.md`.
+
+## 2026-12-02 — HP-03.62.164 Analytic-functional carrier summation gap
+
+An explicit zero-type canonical product gives a compact analytic functional
+whose Fourier transform grows like a stretched exponential on the positive
+ray. Its sampled dilation terms do not tend to zero, so the existing
+distributional theta-mode/Möbius argument cannot be transferred to arbitrary
+compact analytic functionals without an extra growth or summation theorem.
+This is a proof-transfer obstruction, not a `T_theta` counterexample. Full
+note: `research/operators/HP03-62-analytic-functional-dilation-divergence.md`.
