@@ -6,8 +6,22 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — saturated analytic-functional carriers:**
-HP-03.62.164 shows that arbitrary compact analytic-functional carriers may
+**Next active investigation — approximate identity on the zero-jet space:**
+HP-03.62.163 constructs a continuous infinite-rank entire-kernel operator
+whose range lies in `S`; it preserves `N` and `S` and gives strict quotient
+indicator, but does not approximate the identity. Investigate whether a
+family `A_epsilon` can converge strongly to identity on `N` in the actual
+`T_theta` topology while mapping `N` into `S`, or prove a no-go for an
+explicit kernel/carrier class. Start with diagonal Fourier multipliers and
+compact-carrier convolution regularizers; track step losses and test
+saturated carriers from .165-.166. Acceptance is a topology-valid strong
+limit or a rigorous class-specific obstruction; smoothing into `S` alone is
+insufficient. See the .163 note below.
+
+The saturated analytic-functional carrier investigation found that .165's
+one-sided Schwartz example has moving-line norms at least `exp(c*k^2)` by
+.166 and is outside `T_theta`. HP-03.62.164 shows that arbitrary compact
+analytic-functional carriers may
 have subexponential Fourier growth large enough to make the ordinary theta
 dilation series diverge. Determine whether the additional condition
 `L_w Q in T_theta` forces a summation-compatible bound, or derive a valid
@@ -19,6 +33,20 @@ counterexample `phi in N\S` in `T_theta` with saturated quotient. This is
 the main route to decide the endpoint left by .63.
 Full negative proof-transfer result:
 `research/operators/HP03-62-analytic-functional-dilation-divergence.md`.
+
+HP-03.62.166 audited the .165 carrier on moving horizontal Fourier lines.
+At height `k`, dyadic intervals with `log R~k` give norms at least
+`exp(c*k^2)`, violating the `T_theta` `exp(O(k log k))` bound. The candidate
+lies outside `T_theta`. Full note:
+`research/operators/HP03-62-one-sided-carrier-horizontal-obstruction.md`.
+
+HP-03.62.165 refines the test: one-sided Schwartz decay on a zero-free line
+does not force an analytic carrier to be tempered. The point-carried
+infinite-product example passes every fixed-line Schwartz check after the
+theta gamma factor, but .166 shows its moving horizontal-line norms exceed
+the `T_theta` envelope. It is outside every `T_a`; it is not a synthesis
+counterexample. Full note:
+`research/operators/HP03-62-one-sided-schwartz-analytic-carrier.md`.
 
 **Next operator investigation — approximate identity on the zero-jet space:**
 HP-03.62.163 constructs a continuous infinite-rank entire-kernel operator

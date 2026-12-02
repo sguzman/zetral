@@ -1,6 +1,31 @@
 # Research state
 
-## Latest research checkpoint — HP-03.62.164 (2026-12-02)
+## Latest research checkpoint — HP-03.62.166 (2026-12-02)
+
+Audited the .165 asymmetric point-carrier against HP-03.62.111: along
+dyadic-frequency intervals at heights `k`, the gamma factor and boundary
+multiplier leave growth `exp((k/2)log R)` while the product loses only
+`exp(-O(log^2 R))`. Choosing `log R~k` gives horizontal `L2` norms at least
+`exp(c*k^2)`, violating the required `exp(O(k log k))` envelope. The
+candidate is outside every `T_a`, not a synthesis counterexample. Manual
+derivation, without Lean, computation, or human review. Full note:
+`research/operators/HP03-62-one-sided-carrier-horizontal-obstruction.md`.
+
+## Previous research checkpoint — HP-03.62.165 (2026-12-02)
+
+Constructed a point-carried compact analytic functional with transform
+`E(z)=product sinc(sqrt(z)/2^k)`: it is Schwartz with all derivatives on one
+ray but grows at least `exp(sqrt(t)/2)/sqrt(t)` on the opposite ray. After
+rotating and shifting its carrier to `u_0-i*pi/4`, the boundary quotient has
+saturated vertical indicators and its theta-weighted product passes every
+fixed-line Schwartz check. This disproves the inference from one-sided
+Schwartz control to temperedness, but does not establish the uniform
+horizontal-line `k log k` bounds required for `T_theta`; no synthesis
+counterexample is claimed. Manual entire-function estimate; no Lean or human
+review. Full note:
+`research/operators/HP03-62-one-sided-schwartz-analytic-carrier.md`.
+
+## Previous research checkpoint — HP-03.62.164 (2026-12-02)
 
 Falsified a naive extension of the smooth/tempered boundary-carrier
 Möbius-inversion proof to arbitrary compact analytic functionals. The

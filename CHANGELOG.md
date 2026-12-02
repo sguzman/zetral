@@ -2815,3 +2815,23 @@ distributional theta-mode/Möbius argument cannot be transferred to arbitrary
 compact analytic functionals without an extra growth or summation theorem.
 This is a proof-transfer obstruction, not a `T_theta` counterexample. Full
 note: `research/operators/HP03-62-analytic-functional-dilation-divergence.md`.
+
+## 2026-12-02 — HP-03.62.165 One-sided Schwartz carrier
+
+Constructed a point-carried compact analytic functional with Schwartz decay
+on one Fourier ray and stretched-exponential growth on the other. Its
+boundary quotient passes fixed-line Schwartz checks after multiplication by
+the theta gamma factor, showing that these checks do not imply temperedness.
+The uniform horizontal-line test-space bounds and actual `T_theta`
+membership remain open. Full derivation:
+`research/operators/HP03-62-one-sided-schwartz-analytic-carrier.md`.
+## 2026-12-02 — HP-03.62.166 Horizontal-line obstruction
+
+The one-sided Schwartz carrier from .165 fails the horizontal Fourier-image
+envelope: moving-line norms grow at least `exp(c*k^2)` on dyadic frequency
+intervals, beyond the required `exp(O(k log k))`. The candidate is outside
+`T_theta`, so it is not a synthesis counterexample. Manual estimate; no Lean
+or numerical verification. See
+`research/operators/HP03-62-one-sided-carrier-horizontal-obstruction.md`.
+Next: investigate topology-valid approximate identities on the zero-jet
+space.

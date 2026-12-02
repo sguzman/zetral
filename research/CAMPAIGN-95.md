@@ -3725,3 +3725,29 @@ compact analytic functionals from carrier compactness alone. This attacks
 only that proof step; no boundary theta product or `T_theta` counterexample
 is established. Full scope:
 `research/operators/HP03-62-analytic-functional-dilation-divergence.md`.
+
+## HP-03.62.165 — One-sided Schwartz is not temperedness
+
+The product `E(z)=product_(k>=1) sinc(sqrt(z)/2^k)` is a zero-type
+Fourier-Borel transform of a point-carried analytic functional. Its positive
+ray and all fixed derivatives decay faster than every power, while on the
+negative ray it grows at least `exp(sqrt(t)/2)/sqrt(t)`. Shifting it to
+`G(lambda)=exp(u_0*lambda)E(-i*(lambda-2))` and multiplying by
+`exp(-i*pi*lambda/4)` gives a saturated boundary quotient; the product with
+`L_w` has Schwartz restrictions on every fixed vertical line. Thus the
+linewise Schwartz condition forced by `T_theta` on a zero-free line cannot
+alone justify the temperedness assumption in .68/.69. The uniform
+horizontal-line `k log k` bound and actual `T_theta` membership remain
+unverified. Full note:
+`research/operators/HP03-62-one-sided-schwartz-analytic-carrier.md`.
+## HP-03.62.166 — Horizontal-line rejection of the one-sided carrier (2026-12-02)
+
+The .165 candidate is not an element of `T_theta`: at height `k`, frequency
+intervals with `log R~k` give horizontal `L2` norms at least `exp(c*k^2)`.
+This exceeds the necessary `exp(O(k log k))` Fourier-image bound. This closes
+that candidate as an outside-space example, not as a synthesis counterexample.
+Manual derivation; no Lean, computation, or human review.
+Full note:
+`research/operators/HP03-62-one-sided-carrier-horizontal-obstruction.md`.
+Next direction: test topology-valid approximate identities on the zero-jet
+space, beginning with diagonal multipliers and compact-carrier regularizers.
