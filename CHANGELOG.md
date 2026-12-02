@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.01 CCM spectral-correspondence threshold
+
+Inspected the full *Zeta Spectral Triples* source and derived an explicit
+sufficient relative `L^2(du/u)` eigenvector-approximation rate that would
+transfer the prolate proxy's local-uniform Xi limit to the self-adjoint
+determinants. The required simple-even hypotheses and eigenvector estimate
+remain unproved. Conditional criterion only; no Lean, numerical, or
+independent human verification. Full note:
+`research/operators/HP95-01-ccm-eigenvector-to-zero-correspondence.md`.
+
 ## 2026-12-02 — HP-03.62.176 weighted ultradifferentiable prior-art scope
 
 Audited weighted ultradifferentiable dual results with convolution-average

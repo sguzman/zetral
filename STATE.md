@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.01 (2026-12-02)
+
+Audited the full CCM *Zeta Spectral Triples* source and derived a sufficient
+operator-to-Xi correspondence criterion. If the self-adjoint finite
+determinant eigenvectors, after scalar normalization, approximate the
+prolate proxy in `L^2(du/u)` with relative error `O(lambda^(-1/2))`, then
+Cauchy–Schwarz gives local uniform convergence of their transforms to Xi on
+each compact substrip `|Im z|<1/2`; Rouché and real spectra would force every
+Xi zero real. The source proves proxy-transform convergence, but its fixed-
+lambda determinant limit is only proposed; the eigenvector estimate and
+simple-even hypotheses also remain open. Thus this is conditional, not an
+operator proof or RH result. Manual derivation; no Lean/numerical/human
+verification. Full note:
+`research/operators/HP95-01-ccm-eigenvector-to-zero-correspondence.md`.
+
 ## Latest research checkpoint — HP-03.62.176 (2026-12-02)
 
 Audited nearby weighted ultradifferentiable dual theory. Its spatial weight

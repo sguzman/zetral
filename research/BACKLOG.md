@@ -6,19 +6,27 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — direct weighted C-infinity strong-dual model:**
-The weighted ultradifferentiable-dual literature supplies convolution-average
-and strong-topology results, but its fixed derivative-sequence hypotheses do
-not model the independent `p_(a,j)` seminorms of `T_theta`. Determine whether
-those results admit a direct extension to the weighted C-infinity LF limit,
-or whether a specific axiom fails. First derive the bounded sets and strong
-dual seminorms directly from the regular LF structure, then test the
-convolution-average map on the theta nullspace. Acceptance requires a proved
-topology-compatible dual characterization plus an applicable synthesis
-theorem, or a precise failed axiom. No transfer follows from matching spatial
-weights alone. The compact-kernel route is ruled out by .173, the ordinary
-Beurling route by .175, and the ultradifferentiable scope audit is in
-`research/operators/HP03-62-weighted-ultradifferentiable-prior-art-scope.md`.
+**Next active investigation — CCM least-eigenvector approximation:**
+HP-95.01 gives a sufficient gate: along a cofinal sequence of finite
+self-adjoint models, prove the simple-even least-eigenvalue assumptions and
+relative `L^2(du/u)` error `||xi_(lambda,N)-c k_lambda||/|c|=O(lambda^-1/2)`.
+This would imply local-uniform determinant convergence to Xi on compact
+subsets of `|Im z|<1/2`, hence the RH zero correspondence by Rouché. The
+source proves only that the prolate proxy transform tends to Xi; it does not
+prove the eigenvector estimate. First test the trace-form/prolate structure
+for a variational residual or spectral-gap bound, and attempt counterexamples
+to any proposed comparison. Acceptance requires the exact error estimate and
+simple-even hypotheses along one sequence, or a rigorous obstruction. Full
+criterion: `research/operators/HP95-01-ccm-eigenvector-to-zero-correspondence.md`.
+
+**Parallel analytic gate — predual Xi-zero-jet division/cyclicity:**
+HP-03.62.39 reduces strong-dual synthesis exactly to whether functions in
+`T_theta` whose bilateral Laplace transforms vanish on every Xi zero with
+full multiplicity lie in the `T_theta`-closure of real translates of `w`.
+The direct entire-image theorem transfer is blocked by .124, and the
+finite-interval weak-synthesis theorem does not match the global topology.
+Seek a division/approximation estimate or a continuous separator.
+Full criterion: `research/operators/HP03-62-strong-synthesis-predual-criterion.md`.
 
 HP-03.62.173 proves a compactly supported convolution system cannot carry
 all Xi-divisor modes: any compact kernel transform vanishing on the full Xi

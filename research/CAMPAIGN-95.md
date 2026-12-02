@@ -28,9 +28,21 @@ rank-one self-adjoint perturbations, numerical spectral convergence, and a
 determinant limit whose proof would establish RH. A newer 2026-10 arXiv item
 on zeta spectral statistics and physical applications is numerical and does
 not present an operator realization. This was an abstract-level screen, not
-a full source audit or novelty assessment:
+a full source audit or novelty assessment for the 2026-10 item:
 https://arxiv.org/abs/2511.22755
 https://arxiv.org/abs/2610.04571.
+
+Full CCM source inspection (2026-12-02), arXiv:2511.22755v1 §§5–8, now
+confirms the distinction: the finite-parameter determinant has real zeros
+only under simple-even least-eigenvalue hypotheses; the prolate proxy's
+Mellin transform converges locally uniformly to Xi. Section 7's fixed-window
+determinant limit and subsequent eigenvector approximation are proposed
+steps, not proved results. The approximation of the prolate proxy by the
+Weil-form least eigenvector is explicitly open. The conditional quantitative
+bridge and exact norm threshold are recorded in
+`research/operators/HP95-01-ccm-eigenvector-to-zero-correspondence.md`.
+This is a scoped source audit, not independent human review or a novelty
+assessment.
 
 The proposed `L_phi` is gauge-conjugate to dilation differentiation. In
 logarithmic coordinate `x=log t`, put `D=-i d/dx` and
