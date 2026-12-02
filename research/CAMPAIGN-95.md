@@ -3446,3 +3446,32 @@ Banach–Steinhaus on this barrelled inductive limit, that does not give
 uniform convergence over the unbounded family. Thus the direct interchange
 remains unjustified, while separate coefficient estimates are still open.
 Full audit: `research/operators/HP03-62-damped-family-unboundedness.md`.
+
+## HP-03.62.146 — One-sided Laplace uniqueness for tempered point series
+
+For ordered point-evaluation strong limits on positive real Xi ordinates,
+the coefficient bound in HP-03.62.135 applies: strong convergence makes
+increments tend strongly to zero, and modulated compact bumps show their
+coefficients grow at most polynomially. The compact seed's Fourier transform
+is Schwartz and the Xi zero count is `O(T log T)`, so the paired exponential
+series is tempered automatically. Compact translate-time cutoffs then give
+local uniformity in positive damping. Differentiation, compact-support
+Laplace injectivity and distributional boundary uniqueness force all
+coefficients to vanish wherever the seed transform is nonzero. This avoids
+the weighted absolute branch-sum condition in .144 for this ordered
+point-series class. Its full-divisor interpretation is RH-conditional;
+higher jets and coupled off-axis/two-sided series remain open. Full proof:
+`research/operators/HP03-62-one-sided-laplace-distribution-uniqueness.md`.
+
+## HP-03.62.147 — One-sided Laplace uniqueness for bounded-order jets
+
+Extended .146 to ordered strong limits with a fixed finite jet bound at each
+positive real Xi ordinate. HP-03.62.135 supplies polynomial coefficient
+growth; the seed's derivative transforms make the exponential-polynomial
+series tempered. Compact cutoff Laplace injectivity and one-sided boundary
+uniqueness force the polynomial at each frequency to vanish, and its
+triangular dependence on the jet coefficients recovers every jet when the
+seed transform is nonzero. This remains one-sided and real-support
+(RH-conditional for the full divisor); unbounded orders, off-axis terms and
+coupled signs remain unresolved. Full proof:
+`research/operators/HP03-62-one-sided-laplace-bounded-jets.md`.

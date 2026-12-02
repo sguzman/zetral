@@ -2471,3 +2471,20 @@ limit is barrelled, but this supplies no uniform convergence on that
 unbounded path. This blocks the automatic zero-damping interchange only;
 independent weighted estimates remain possible. Full proof and citations:
 `research/operators/HP03-62-damped-family-unboundedness.md`.
+
+HP-03.62.146 closes that temperedness gate for ordered point-evaluation
+series on positive real Xi ordinates: strong convergence makes the increments
+converge strongly to zero, and modulated compact bumps force polynomial
+coefficient growth. Schwartz decay of the seed transform and the
+Riemann–von Mangoldt count make the paired exponential series tempered.
+Compact translate-time cutoffs then yield local uniformity in positive
+damping; differentiation, compact-support Laplace injectivity and
+distributional boundary uniqueness force every coefficient at a seed-nonzero
+ordinate to vanish. This remains a one-sided, real-support result (hence
+RH-conditional as a model of the full divisor); coupled off-axis/two-sided
+spectra remain open. HP-03.62.147 extends the cutoff/Laplace argument to a
+uniform finite jet order, using the existing .135 coefficient bound and a
+triangular polynomial recovery. Variable unbounded orders remain open. Full
+proofs:
+`research/operators/HP03-62-one-sided-laplace-distribution-uniqueness.md`.
+`research/operators/HP03-62-one-sided-laplace-bounded-jets.md`.

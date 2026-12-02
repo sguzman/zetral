@@ -124,8 +124,32 @@ condition. Expected information gain: either a route beyond absolute branch
 summability or a precise barrier showing the strong-dual assumptions are
 insufficient. Acceptance: a theorem with assumptions traced to `T_theta'`
 strong convergence, or a counterexample meeting those assumptions; verify
-the transform constants and boundary hypotheses independently. This is
-exploratory, not an accepted theorem.
+the transform constants and boundary hypotheses independently. Initial
+proposal and completed bounded result are recorded below.
+
+**HP-03.62.146 result (2026-12-02):** For ordered point-evaluation strong
+limits on positive real Xi ordinates, strong convergence forces polynomial
+coefficient growth by the modulated-bump argument of .135. Seed Fourier decay
+and the `O(T log T)` zero count then make the one-sided exponential series
+tempered. Compact translate-time cutoffs, Laplace injectivity and
+distributional boundary uniqueness force all coefficients at seed-nonzero
+ordinates to vanish. This removes .144's weighted branch summability for
+this one-sided real point-series class; applying it to the full divisor is
+RH-conditional. HP-03.62.147 extends it to every fixed finite jet order;
+unbounded orders and coupled two-sided/off-axis modes remain open. Next test
+the two-sided boundary uniqueness problem without assuming realness. Full
+proof: `research/operators/HP03-62-one-sided-laplace-distribution-uniqueness.md`.
+
+**HP-03.62.147 result (2026-12-02):** The compact cutoff/Laplace proof
+extends to ordered strong limits of jets with one common finite order bound
+on positive real Xi ordinates. The .135 coefficient estimate yields a
+tempered exponential-polynomial distribution; boundary uniqueness kills it,
+and a triangular polynomial argument recovers every jet when the seed
+transform is nonzero. This is RH-conditional as a full-divisor result and
+does not cover unbounded jet orders or coupled signs/off-axis points. Next
+test whether the simple-zero localization route in .138 combines with the
+cutoff identity, and investigate coupled signs/off-axis points. Full proof:
+`research/operators/HP03-62-one-sided-laplace-bounded-jets.md`.
 
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
