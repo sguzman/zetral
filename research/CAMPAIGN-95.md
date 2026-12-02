@@ -2,6 +2,25 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.11 — Fourier-selected extension and Burnol prior art (2026-12-02)
+
+The Fourier involution gives a canonical unitary parameter `F|N_+` between
+the deficiency spaces of the closed symmetric Sonin-generator restriction.
+Von Neumann's formula therefore defines a concrete self-adjoint extension,
+whose spectrum is symmetric about zero; this symmetry alone supplies no
+spectral identification. Literature audit also found Burnol's distinct
+Fourier/Sonine Schrödinger systems from finite-Fourier Fredholm determinants.
+Their discrete spectra encode the zeros of Sonine structure functions with
+the same leading zero density as zeta, but no exact zeta-divisor identity is
+established. Full audit and formulas:
+`research/operators/HP95-11-fourier-selected-extension-and-burnol-prior-art.md`.
+
+The extension calculation is a standard von Neumann construction specialized
+to this Fourier symmetry. Burnol sources were inspected directly; no
+independent human review or Lean/numerical work. No novelty claim. Next test
+whether the Fourier/Sonine differential action descends to Burnol's
+zeta-related co-Poisson quotient, beginning with invariance and domains.
+
 ## HP-95.10 — Sonin-generator domain density (2026-12-02)
 
 Proved `Dom(A) intersect S_lambda` dense in the even Sonin space. Burnol's

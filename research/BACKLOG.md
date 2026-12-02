@@ -6,31 +6,34 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — deficiency spaces of the Sonin generator:**
-HP-95.10 proves `closure_{L2}(Dom(A) intersect S_lambda)=S_lambda` using
-strict-window projection continuity and dilation-time smoothing. It also
-proves the restriction is closed symmetric with equal deficiency indices,
-so abstract self-adjoint extensions exist. Precise next question: can the
-deficiency spaces or a boundary parametrization be described concretely, and
-does any zero-independent extension have a rigorous discrete-spectrum or
-determinant correspondence to the Hadamard quotient? Expected information
-gain is high: it tests whether this genuine dense symmetric restriction can
-advance toward an operator model, while guarding against the generic but
-uninformative existence of extensions. First independently audit HP-95.10's
-window-scaling formulas and Burnol projection input, then derive an adjoint
-domain/deficiency characterization. Attempt to falsify claims of compact
-resolvent or discrete spectrum. Acceptance: explicit deficiency spaces or a
-sharp obstruction, with any spectral correspondence proved separately. A
-graph core for HP-95.10's dense smoothing family remains a parallel technical
-question. No CI or large numerical run is needed.
+**Next active investigation — descend Burnol's Fourier/Sonine operator to a
+zeta quotient:** HP-95.11 records a Fourier-selected self-adjoint extension
+of the dilation restriction and audits Burnol's prior Dirac/Schrödinger
+systems. Burnol's operators have discrete spectra for Sonine structure
+functions whose zeros satisfy RH and have the same leading density as zeta;
+the exact zero divisor is not identified. Precise question: does the
+Fourier/Sonine differential action preserve the co-Poisson subspace or
+quotient associated with zeta, with a positive Hilbert norm and a well-defined
+self-adjoint domain? Expected information gain is high because invariance
+could transfer existing Fourier/Sonine spectral machinery, while failure
+would close a tempting operator bridge. First write the exact quotient map
+and compute its commutator with the differential action on a dense test core;
+test boundary terms and support/window constraints. Attempt explicit
+counterexamples to invariance before constructing a quotient operator.
+Acceptance: a proven invariant domain and closed/self-adjoint induced
+operator, or an explicit obstruction. A zeta spectral correspondence remains
+a separate required theorem. No CI or large numerical run is needed.
 
-**Closed investigation — density of the Sonin-generator domain:**
+**Closed investigation — density and Fourier extension of the Sonin generator:**
 HP-95.10 supplies an explicit Hilbert-dense family in
 `Dom(A) intersect S_lambda`; it does not claim a graph core for the
 restriction. The resulting closed symmetric operator has equal deficiency
 indices because the Fourier transform exchanges its deficiency spaces,
-yielding abstract self-adjoint extensions by von Neumann theory. No particular extension, spectral discreteness or zeta
-correspondence follows. See `research/operators/HP95-10-sonin-generator-domain-density.md`.
+yielding abstract self-adjoint extensions by von Neumann theory. HP-95.11
+chooses `F|N_+` as an explicit unitary extension parameter, but its spectral
+measure is unknown and no zeta correspondence follows. See
+`research/operators/HP95-10-sonin-generator-domain-density.md` and
+`research/operators/HP95-11-fourier-selected-extension-and-burnol-prior-art.md`.
 
 **Closed subquestion — GNS measure of Sonin trace:**
 HP-95.05–08 audited the Connes–Consani compressed trace, derived its GNS

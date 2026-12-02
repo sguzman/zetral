@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.11 Fourier-selected extension and Burnol operator audit
+
+Used the Fourier involution to choose a concrete von Neumann extension
+parameter for the Sonin-generator restriction; its spectrum is symmetric
+about zero, with no zeta correspondence established. A source audit located
+Burnol's existing finite-Fourier/Sonine Schrödinger systems and distinguished
+their discrete Sonine-structure-function spectra from the zeta zero divisor.
+No Lean/numerical or independent human verification, and no novelty claim.
+Full note: `research/operators/HP95-11-fourier-selected-extension-and-burnol-prior-art.md`.
+
 ## 2026-12-02 — HP-95.10 Sonin-generator domain density
 
 Proved Hilbert-space density of the natural dilation-generator domain inside

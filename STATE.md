@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.11 (2026-12-02)
+
+Selected the Fourier map between the two deficiency spaces as a unitary von
+Neumann parameter, yielding a concrete self-adjoint extension of the dense
+Sonin-generator restriction. The extension has spectrum symmetric under
+`lambda -> -lambda`; this is only the Fourier functional-equation symmetry,
+not a zeta correspondence. Literature audit found Burnol's existing
+finite-Fourier/Sonine Schrödinger operators: their discrete spectra encode
+zeros of Sonine structure functions with the same leading zero density as
+zeta, but exact divisor equality is not in the cited results. Full note:
+`research/operators/HP95-11-fourier-selected-extension-and-burnol-prior-art.md`.
+Manual operator calculation and direct source audit; no Lean/numerics or
+independent human review. Next test whether the Fourier/Sonine operator
+descends to the co-Poisson quotient, starting with domain invariance.
+
 ## Latest research checkpoint — HP-95.10 (2026-12-02)
 
 Proved that the natural dilation generator domain is dense in the even Sonin
