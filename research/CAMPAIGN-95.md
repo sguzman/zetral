@@ -3532,3 +3532,22 @@ multiplicity is erased by the C*-ideal, and a faithful map from
 Manual derivation using standard Pontryagin/Gelfand theory; no RH, Lean proof,
 independent human review, or novelty claim. Full note:
 `research/operators/HP03-62-group-Cstar-theta-quotient.md`.
+
+## HP-03.62.152 — Fourier-indicator smoothing obstruction
+
+Tested whether the strict-indicator theorem .63 can be extended by
+convolution with the positive analytic approximate identity
+`k_epsilon(x)=c_epsilon exp(-cosh(2x/epsilon))`. Its Fourier transform has
+strictly negative vertical indicator, but for
+`phi=w*eta`, with nonzero nonnegative compactly supported `eta`, the output
+`phi*k_epsilon` is outside every `T_a`. More generally, any nonnegative
+kernel with mass on arbitrarily distant positive shifts has this effect on
+that explicit zero-jet vector in the translate span: a fixed distant-shift
+interval lowers its double-exponential tail coefficient below every chosen
+test weight. Compactly supported smooth convolution preserves tails but its
+Fourier indicator is zero by the Paley–Wiener logarithmic-integral result
+.66, so it does not strictify a saturated quotient. This blocks a universal
+convolution approximate-identity argument; signed cancellation or
+function-dependent smoothing remains open. No synthesis counterexample is
+produced. Manual proof, no independent human or Lean review. Full note:
+`research/operators/HP03-62-noncompact-indicator-smoothing-obstruction.md`.
