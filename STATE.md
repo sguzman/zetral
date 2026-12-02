@@ -2,17 +2,17 @@
 
 ## Latest research checkpoint — HP-95.24 (2026-12-02)
 
-Combined Burnol's orthogonal evaluator projection `Y^a_rho=Z^a_rho+U^a_rho`
-with `dim(L_a/K_a)=2`. The zero-evaluator Gram kernel in `L_a` therefore
-equals the de Branges Sonine evaluator kernel in `K_a` plus an explicit
-rank-at-most-two correction. This gives a concrete route to test the
-orthogonality required by HP-95.23. The argument-order/normalization bridge
-from Burnol's bilinear kernel remains to be written out; no off-diagonal
-entry has been proved nonzero. Full note:
+Combined Burnol's orthogonal evaluator projection with `dim(L_a/K_a)=2`.
+The exact Gram identity is
+`G_La(rho,sigma)=K_Ea(rho,sigma)+overline(m(rho))^T G^(-1)m(sigma)`,
+where `K_Ea` is the explicit de Branges kernel and `G` is the 2x2 Gram
+matrix of residue evaluators at 0 and 1. The bilinear-to-Hermitian argument
+order and Mellin normalization are derived. The finite matrix and value
+vectors remain unevaluated; no off-diagonal entry has been proved nonzero.
+Full note:
 `research/operators/HP95-24-rank_two_gram_decomposition.md`.
 Direct deduction from Burnol 2002/2004; no Lean/numerics, independent human
-review, novelty claim or RH result. Next fix the kernel normalization and
-compute the two-dimensional correction.
+review, novelty claim or RH result. Next evaluate `E_a`, `G`, and `m(rho)`.
 
 ## Latest research checkpoint — HP-95.23 (2026-12-02)
 

@@ -7,10 +7,10 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
-HP-95.24 reduces the evaluator Gram matrix to the de Branges Sonine kernel
-plus rank at most two, using Burnol's projection relation and
-`dim(L_a/K_a)=2`. Fix the kernel normalization/conjugation, compute the
-rank-two correction, and test whether it can cancel all off-diagonal
+HP-95.24 gives the exact identity
+`G_La(rho,sigma)=K_Ea(rho,sigma)+overline(m(rho))^T G^(-1)m(sigma)`, where
+`G` is the residue-evaluator Gram matrix. Evaluate `E_a`, `G`, and `m(rho)`,
+then test whether this rank-two term can cancel all off-diagonal
 Sonine-kernel entries. See
 `research/operators/HP95-24-rank_two_gram_decomposition.md`.
 HP-95.23 supplies an independent falsification test for essential

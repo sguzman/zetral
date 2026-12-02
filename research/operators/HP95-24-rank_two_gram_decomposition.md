@@ -33,42 +33,61 @@ Hermitian convention,
         + <u_rho,u_sigma>_(V_a).                             (1)
 
 The second summand has rank at most two as a kernel in the pair
-`(rho,sigma)`. More explicitly, let `e_1,e_2` be any orthonormal basis of
-`V_a`. Since the evaluator functional is
-`ell_rho(f)=M(f)(rho)=<f,y_rho>`, projection onto `V_a` gives
+`(rho,sigma)`. More explicitly, let `b_0,b_1` be the Hermitian Riesz
+vectors of the residue functionals at `s=0` and `s=1`. Burnol's
+Proposition 4.5 identifies these as independent and gives
+`V_a=span{b_0,b_1}`. Define
 
-    u_rho = sum_(j=1)^2 overline{M(e_j)(rho)} e_j,
+    G_ij = <b_i,b_j>_(L_a),
+    m(rho)_j = M(b_j)(rho) = <b_j,y_rho>_(L_a), i,j in {0,1}.
 
-and hence
+Solving the two projection equations
+`<u_rho,b_j>=<y_rho,b_j>=overline{m(rho)_j}` gives the exact correction
 
-    <u_rho,u_sigma>
-      = sum_(j=1)^2 overline{M(e_j)(rho)} M(e_j)(sigma).       (2)
+    <u_rho,u_sigma>_(V_a)
+      = overline{m(rho)}^T G^(-1) m(sigma).                    (2)
 
-The formula is independent of the chosen orthonormal basis. It isolates
-the only correction between the zero-evaluator Gram matrix in `L_a` and
-the evaluator Gram matrix in `K_a`.
+The formula follows by writing `u_rho=sum_i c_i b_i`, for which the
+projection equations give `c_rho^T G=overline{m(rho)}^T`. It is independent
+of the chosen basis of `V_a` and isolates the only correction between the
+zero-evaluator Gram matrix in `L_a` and the evaluator Gram matrix in `K_a`.
 
 ## De Branges kernel for the infinite-dimensional term
 
 The completed Mellin transforms of `K_a` form Burnol's de Branges Sonine
 space `S_a`. Burnol's 2002 note gives its structure function `E_a` and the
-de Branges evaluator kernel in terms of `E_a` (his equation (1)); the
-parameters match `lambda=a` because both papers use the cosine transform
-with kernel `2 cos(2 pi t u)`. Consequently the first term of (1) is the
-Sonine de Branges kernel evaluated at the two zeros, with argument order
-and conjugation translated from Burnol's bilinear Mellin convention to the
-linear-first Hermitian convention used here.
+bilinear evaluator kernel (his equation (1)); the parameters match
+`lambda=a` because both papers use the cosine transform with kernel
+`2 cos(2 pi t u)`. Write `X_w` for Burnol's bilinear evaluator representer,
+so `[F,X_w]=F(w)`. Under our linear-first Hermitian convention the Riesz
+vector is `z_w=conjugate(X_w)`. The Sonine space has real structure, hence
+`X_(conjugate(w))=conjugate(X_w)`. Burnol's kernel `K(z_1,z_2)` is the
+evaluation of `X_(conjugate(z_1))` at `z_2`; therefore
 
-Thus the HP-95.23 Gram matrix has the form
+    <z_rho,z_sigma>_(K_a) = K_Ea(rho,sigma).
 
-    G_La(rho,sigma) = G_SoninE_a(rho,sigma) + R_2(rho,sigma),
-    rank(R_2) <= 2.                                           (3)
+In Burnol's notation the kernel is
 
-Equation (3) is an exact structural formula, not a claim that either term
-is evaluated here. In particular, orthogonality of the `L_a` evaluators
-would require the Sonine kernel's off-diagonal values on zeta zeros to be
-canceled by a rank-two kernel. Establishing that this is impossible, or
-showing a cancellation, is the next falsification/compatibility test.
+    K_Ea(z_1,z_2)
+      = (E_a(z_1)E_a(z_2)-E_a(1-z_1)E_a(1-z_2))
+        / (z_1+z_2-1).
+
+This fixes the argument order and conjugation. Burnol's kernel normalization
+matches the inherited `L^2(dt)` norm via the Mellin isometry and the line
+measure `|ds|/(2 pi)`.
+
+Combining (1) and (2) gives the exact HP-95.23 Gram identity
+
+    G_La(rho,sigma)
+      = K_Ea(rho,sigma)
+        + overline{m(rho)}^T G^(-1) m(sigma).                  (3)
+
+Here `K_Ea` is the explicit de Branges Sonine evaluator kernel; the second
+term has rank at most two. The structure function, Gram matrix, and value
+vectors are not evaluated here. Orthogonality of the `L_a` evaluators would
+require the Sonine kernel's off-diagonal values on zeta zeros to be canceled
+by this rank-two term. Establishing impossibility or actual cancellation is
+the next falsification/compatibility test.
 
 ## Verification and limits
 
@@ -79,12 +98,10 @@ sections 1, 2 and 5, especially equations (1) and Theorems 8–9. These
 sources establish the ingredients; the rank-two Gram decomposition (1)–(3)
 is a direct orthogonal-projection deduction.
 
-The normalization/conjugation bridge from the bilinear kernel as printed
-in Burnol 2002 to `G_SoninE_a` in (3) has not yet been written out. The
-finite-dimensional vectors `e_1,e_2` and their Mellin values have not been
-computed. No Gram entry, nonorthogonality result, Lean proof, numerical
-experiment, independent human review, novelty claim, or RH conclusion is
-supplied.
+The finite matrix `G` and value vectors `m(rho)` have not been evaluated,
+and no off-diagonal Gram entry or nonorthogonality result has been proved.
+No Lean proof, numerical experiment, independent human review, novelty
+claim, or RH conclusion is supplied.
 
 Primary sources:
 
@@ -97,9 +114,8 @@ Primary sources:
 
 ## Next investigation
 
-First fix all constants and conjugations in the `K_a` kernel using the
-Mellin isometry. Then calculate the rank-two term from the residue
-evaluators spanning `V_a`. Finally test whether the off-diagonal matrix of
-`G_SoninE_a` on the zeta zero set can have rank at most two. Any such
-impossibility must be proved analytically; finite Gram samples are only
-diagnostic evidence.
+Evaluate `E_a` from Burnol's explicit Sonine formula and compute the residue
+Gram matrix `G` and vectors `m(rho)` from their Mellin representatives.
+Then test whether the off-diagonal matrix of `K_Ea` on the zeta zero set can
+be canceled by the rank-two term in (3). Any impossibility must be proved
+analytically; finite Gram samples are only diagnostic evidence.
