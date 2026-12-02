@@ -30,6 +30,13 @@ fixed-sequence ultradifferentiable theorems do not transfer. Acceptance is
 an exact strong-dual synthesis theorem or a counterexample in that topology,
 not just a growth estimate. Full derivation:
 `research/operators/HP03-62-strong-dual-convolution-averages.md`.
+HP-03.62.178 sharpens this with a fixed-step estimate of order
+`epsilon^(-(N_A+k+1))`; point-supported derivatives show the power is sharp
+on the full dual. This does not address the theta-nullspace. Do not seek a
+uniform pointwise bound without using the null equation. Next test whether
+that equation improves the scale rate for divisor modes and finite mode
+combinations; a counterexample must itself be theta-null. See
+`research/operators/HP03-62-regularization-scale-growth.md`.
 
 **Next active investigation — fixed-scale quotient symmetry defect:**
 HP-95.20 reduces symmetry to

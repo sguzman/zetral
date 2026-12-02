@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-03.62.178 (2026-12-02)
+
+Quantified the mollifier-scale growth of regularizations of an arbitrary
+`T_theta'` functional. For every double-exponential target weight and fixed
+derivative order, the weighted sup norm is bounded by an explicit power
+`epsilon^(-(N_A+k+1))`, where `N_A` is the functional's finite order on one
+fixed test step. Point-supported derivatives attain this rate, so no
+scale-uniform pointwise bound holds on the full dual. They are not generally
+theta-null, so this is not a synthesis counterexample. Strong convergence
+from .168 remains valid in the strong-dual topology. Next test if the theta
+equation yields better bounds on its nullspace. Full note:
+`research/operators/HP03-62-regularization-scale-growth.md`.
+
 ## Latest research checkpoint — HP-03.62.177 (2026-12-02)
 
 Derived the exact strong-dual topology of `T_theta'` from its compactly
