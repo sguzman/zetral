@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.02 semilocal prolate quotient-spectrum audit
+
+Audited the CCM Proposition 3.4: the exact zero-spectrum statement is for
+multiplication in a quotient of the Hadamard ring of order-at-most-one entire
+functions. It supplies no positive Hilbert norm or self-adjointness. Any
+self-adjoint realization preserving that spectrum would imply RH. Next
+investigation: test whether the neighboring Sonin/de Branges Hilbert spaces
+provide a zero-independent operator and rigorous intertwining. Manual source
+audit; no Lean, numerical, or independent human verification. Full note:
+`research/operators/HP95-02-semilocal-prolate-quotient-audit.md`.
+
 ## 2026-12-02 — HP-95.01 CCM spectral-correspondence threshold
 
 Inspected the full *Zeta Spectral Triples* source and derived an explicit

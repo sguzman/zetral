@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.02 (2026-12-02)
+
+Audited the CCM semilocal prolate quotient-spectrum theorem. It identifies
+the zeta-zero parameters as the spectrum of multiplication by `s` in a
+quotient of the Hadamard ring of entire functions of order at most one; it
+does not provide a positive Hilbert norm or a self-adjoint operator. Any
+self-adjoint realization preserving that exact spectrum would imply RH.
+This separates an exact spectral encoding from a Hilbert–Pólya construction.
+Manual primary-source audit; no Lean, numerical, or independent human review.
+Full note: `research/operators/HP95-02-semilocal-prolate-quotient-audit.md`.
+
+Next: inspect the source's Sonin/de Branges Hilbert spaces for a
+zero-independent compression/quotient and a rigorous intertwining to the
+Hadamard quotient. Require explicit domains, positivity, and intertwining.
+
 ## Latest research checkpoint — HP-95.01 (2026-12-02)
 
 Audited the full CCM *Zeta Spectral Triples* source and derived a sufficient

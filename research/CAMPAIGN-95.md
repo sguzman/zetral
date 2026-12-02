@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.02 — Semilocal quotient-spectrum audit (2026-12-02)
+
+Audited Connes–Consani–Moscovici, *Zeta zeros and prolate wave operators*,
+arXiv:2310.18423v2, §3.6, Proposition 3.4. Its exact zero-spectrum theorem
+concerns multiplication by `s` on a quotient of the Hadamard topological
+ring of entire functions of order at most one. It is not a positive Hilbert
+space theorem. A self-adjoint realization preserving that spectrum would
+imply RH because self-adjoint spectra are real, but the quotient result does
+not construct the necessary positive norm, domain, or adjoint relation. This
+is a category distinction, not a defect in the stated theorem. Full audit:
+`research/operators/HP95-02-semilocal-prolate-quotient-audit.md`.
+
+Next: inspect the paper's Sonin/de Branges Hilbert spaces for a zero-independent
+compression or quotient operator and a rigorous intertwining to the
+Hadamard quotient. Require explicit spaces, domains, positivity, and
+intertwining; zero-defined norms or domains do not qualify. No RH result,
+operator construction, independent human review, or novelty claim is made.
+
 ## Precise question
 
 Can Hedenmalm's theta-based boundary-value pencil be realized as a genuine

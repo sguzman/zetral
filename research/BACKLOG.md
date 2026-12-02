@@ -6,7 +6,19 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**Next active investigation — CCM least-eigenvector approximation:**
+**Next active investigation — Sonin/de Branges Hilbert realization:**
+HP-95.02 audited the exact semilocal quotient-spectrum theorem: the zero set
+is the spectrum of multiplication in a quotient of the Hadamard ring, not a
+positive Hilbert space. Test whether the source's Sonin/de Branges Hilbert
+spaces admit a zero-independent compression or quotient operator rigorously
+intertwined with that quotient. Acceptance requires explicit Hilbert spaces,
+positive norm, dense domain, self-adjointness, and an intertwining preserving
+the spectrum; otherwise record the precise failed condition. Do not count a
+zero-defined norm/domain or the Hadamard quotient theorem itself as a
+Hilbert–Pólya construction. Full audit:
+`research/operators/HP95-02-semilocal-prolate-quotient-audit.md`.
+
+**Parallel active gate — CCM least-eigenvector approximation:**
 HP-95.01 gives a sufficient gate: along a cofinal sequence of finite
 self-adjoint models, prove the simple-even least-eigenvalue assumptions and
 relative `L^2(du/u)` error `||xi_(lambda,N)-c k_lambda||/|c|=O(lambda^-1/2)`.
