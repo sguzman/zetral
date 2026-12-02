@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.138 simple-divisor series reduction
+
+Under termwise theta-annihilation and simple Xi zeros, variable-order
+Fourier-jet terms reduce to point evaluations; the existing strong-series
+uniqueness theorem then eliminates a common seed annihilator. The general
+dual and non-termwise cancellation cases remain open. Full conditional
+result: `research/operators/HP03-62-simple-divisor-mode-series-reduction.md`.
+
 ## 2026-12-02 — HP-03.62.137 function-field operator comparison
 
 Reviewed Suzuki's recent function-field spectral theory and isolated a

@@ -3348,3 +3348,14 @@ translation groups or the separate local Weil-form approximation route. The
 comparison identifies what a number-field analogue would need to replace,
 but supplies no new operator or synthesis result. Full source scope and
 limits: `research/operators/HP03-62-function-field-periodicity-obstruction.md`.
+
+## HP-03.62.138 — Conditional reduction of unbounded-order mode series
+
+For an ordered strong-dual series whose individual terms each annihilate
+theta translates, simple Xi zeros force every term to be a point evaluation:
+the highest-power coefficient argument rules out any higher jet. HP-03.62.136
+then excludes the remaining order-zero series when the seed transform avoids
+every divisor point. Thus unbounded order is closed for this mode-by-mode
+theta-null class under simplicity. General dual functionals and series whose
+theta contributions cancel only after summation remain open. Full proof and
+assumptions: `research/operators/HP03-62-simple-divisor-mode-series-reduction.md`.

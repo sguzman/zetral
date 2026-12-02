@@ -16,6 +16,17 @@ nonperiodic sampling can replace finite-phase surjectivity without building
 the zero set into the operator. Details:
 `research/operators/HP03-62-function-field-periodicity-obstruction.md`.
 
+**HP-03.62 unbounded-order reduction (2026-12-02):** The simple-zero case
+eliminates variable jet order for ordered strong series when each summand
+individually annihilates theta translates; HP-03.62.136 then handles the
+point-evaluation series. This matches a natural mode-by-mode synthesis
+class, but it does not represent arbitrary elements of `T_theta'` and does
+not close the full density criterion. Next test whether the theta-null
+property can be localized termwise for a wider class of strong limits, or
+construct a counterexample to that localization. Keep arbitrary dual
+functionals as the main acceptance gate. Details:
+`research/operators/HP03-62-simple-divisor-mode-series-reduction.md`.
+
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
 replayed it. This removes the real-zero gate from the theta-translate quotient

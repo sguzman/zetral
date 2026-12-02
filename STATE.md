@@ -2356,3 +2356,16 @@ This does not constrain nonperiodic groups, other spaces, or the separate
 local Weil-form approximation. It is a literature-based scope obstruction,
 not an operator construction. Full comparison and source locations:
 `research/operators/HP03-62-function-field-periodicity-obstruction.md`.
+
+## HP-03.62.138 — Unbounded-order theta-null mode series reduced (2026-12-02)
+
+In an ordered series with one divisor point per term, if each term
+individually annihilates theta translates and every Xi zero is simple, the
+highest-power coefficient argument forces all positive-order jets to vanish
+term by term. HP-03.62.136 then rules out the remaining strongly convergent
+point-evaluation series for a seed nonzero at every divisor point. This
+closes unbounded jet order only for the mode-by-mode theta-null class.
+Arbitrary strong-dual functionals and expansions whose theta terms cancel
+only after summation remain open. Conditional manual proof; no Lean or
+independent human review. Full record:
+`research/operators/HP03-62-simple-divisor-mode-series-reduction.md`.
