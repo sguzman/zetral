@@ -15,3 +15,9 @@ All nine principal intake entries M41.1–3, M42.1–3, M43.1–3 are represente
 - Before publication: replay all five programs, compare exact integer outputs, audit interval series and endpoint inequalities, verify primary paired-form normalization and classical digamma remainder, compare logarithmic Laplacian FEM/quadrature prior art, and check PDF typesetting. No independent novelty finding or Lean verification. Selective formal arithmetic checks or explicit exclusions remain pending.
 
 This disposition does not incorporate the prospective next cell-complement campaign, which belongs to other intake entries. Current PDF generation is unconfirmed.
+
+## Final reconciliation amendment — December 1, 2026
+
+M40.3 is integrated in P20 v0.4 (a3ee223e5ad745e08ca24e37bed659720bcc3cd9), with finite-time depth enclosures and Laguerre moment error bounds under a coercive finite-rank splitting. P19 v0.6 (c202f3e9b620324c1840a871964f01c96616dc57) contains the supporting visibility result M40.1–2 and cross-references P20. No executed heat-matrix benchmark or new rounding verification. The earlier pending M40.3 disposition is superseded.
+
+Current PDF correspondence and independent review remain unverified. No new Lean or numerical execution claimed.
