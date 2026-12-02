@@ -2657,3 +2657,13 @@ exponential-growth and bounded-domain weighted results also do not transfer
 directly to `T_theta`. This is not a counterexample to synthesis; the next
 gate is an exact weighted-entire dual model or a separating functional. Full
 scope: `research/operators/HP03-62-weighted-entire-synthesis-transfer-audit.md`.
+
+## 2026-12-02 — HP-03.62.150 Strict-indicator synthesis proof audited
+
+Found and corrected a missing factor `i` in the conformal map used by
+HP-03.62.63's central-strip Phragmen–Lindelof step. Independent inversion
+shows the corrected domain has sector order zero under the stated global
+growth bound, so the conditional strict-indicator theorem survives. The
+saturated case and full weighted synthesis remain open. Manual verification
+only; no Lean proof or independent human review. Full audit:
+`research/operators/HP03-62-subcritical-quotient-audit.md`.

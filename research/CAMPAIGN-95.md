@@ -3500,3 +3500,19 @@ No error was found in the checked claims. This strengthens confidence in a
 mode-series result but does not cover arbitrary `T_theta'` functionals,
 prove seed-translate synthesis, or construct an operator. Full audit:
 `research/operators/HP03-62-complex-series-laplace-audit.md`.
+
+## HP-03.62.150 — Independent audit of strict-indicator quotient synthesis
+
+Audited the central upper-half-strip Phragmen–Lindelof argument in .63.
+The printed map `zeta=exp(pi*lambda/(2c))` was not conformal on the stated
+vertical half-strip and did not have the asserted image. The corrected map
+`zeta=exp(i*pi*lambda/(2c))` maps it biholomorphically to a right half-disk
+punctured at zero. After inversion, the global `log M(r,Q)=O(r log r)` bound
+becomes order zero in a sector of opening `pi`; classical sector
+Phragmen–Lindelof then supplies the missing interior bound. The outer
+quadrant estimates and Fourier–Borel carrier step are unchanged. The
+strict-indicator synthesis criterion therefore survives the correction,
+but the saturated boundary case, general `T_theta` synthesis and the
+operator problem remain open. Full manual audit and erratum:
+`research/operators/HP03-62-subcritical-quotient-audit.md` and
+`research/operators/HP03-62-subcritical-quotient-synthesis.md`.

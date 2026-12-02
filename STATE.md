@@ -1,5 +1,16 @@
 # Research state
 
+## Latest audit checkpoint — HP-03.62.150 (2026-12-02)
+
+Independently audited the central-strip Phragmen–Lindelof step in .63 and
+found its printed map `exp(pi*lambda/(2c))` was not conformal on the stated
+half-strip. Corrected it to `exp(i*pi*lambda/(2c))`; under the existing
+`log M(r,Q)=O(r log r)` bound, inversion gives sector order zero and restores
+the boundedness argument. The strict-indicator synthesis criterion survives
+this correction; the saturated-indicator case and full weighted synthesis
+remain open. Manual audit only, with no Lean or independent human review.
+Full record: `research/operators/HP03-62-subcritical-quotient-audit.md`.
+
 ## HP-03.48 / HP-03.49 candidate falsification (2026-11-30)
 
 Replayed the strengthened simple-root smoke and 131,072-panel `H(a)` Arb
@@ -190,6 +201,12 @@ The only possible unsynthesized branch left by this criterion saturates the
 critical indicator in at least one vertical direction; no such example is
 known. Full proof and limits:
 `research/operators/HP03-62-subcritical-quotient-synthesis.md`.
+HP-03.62.150 audited its central-strip Phragmen–Lindelof step and found a
+missing factor `i` in the conformal map. With the corrected map the image is
+a right half-disk punctured at zero; inversion and the existing
+`O(r log r)` growth give sector order zero, so the strict-indicator theorem
+survives. The saturated case and full `T_theta` synthesis remain open. Full
+audit: `research/operators/HP03-62-subcritical-quotient-audit.md`.
 HP-03.62.64 constructs an explicit saturated-indicator quotient model
 `Q_+=exp(-i*pi*lambda/4)G(lambda)` with `G` the transform of a nonzero smooth
 compactly supported real density. Its product with `L_w` has a Schwartz

@@ -4,6 +4,14 @@ Date: 2026-12-01. Status: conditional synthesis criterion proved for every
 zero-jet transform whose quotient has strict vertical exponential indicator
 below the theta strip boundary. The saturated boundary case remains open.
 
+**Erratum (2026-12-02):** In the central upper-half-strip paragraph below,
+the displayed conformal map omitted a factor `i`. The map as printed is not
+injective on that strip and does not have the stated image. Replace it by
+`zeta=exp(i*pi*lambda/(2*c))`; the corrected map and growth check are given
+in `HP03-62-subcritical-quotient-audit.md`. The conclusion survives this
+correction under the stated global growth bound, but the original mapping
+argument was invalid as written.
+
 ## Question
 
 If `phi` belongs to a theta-test step and its Laplace transform vanishes on
@@ -85,13 +93,14 @@ for any fixed `A>R_a`.
 For the central upper half-strip `|x|<c`, `t>0`, apply the same principle
 to `Q(lambda) exp(i*pi*lambda/4)`. This function is bounded on the two
 vertical edges by the preceding line estimate, and on the bottom segment
-by continuity and compactness. Under `zeta=exp(pi*lambda/(2c))`, the upper
-half-strip maps to the right half-plane outside a half-disk. The growth
-`log M(r,Q)=O(r log r)` becomes
-`log|Q|=O(log|zeta| loglog|zeta|)`, which is below every positive power of
-`|zeta|`; the half-plane Phragmen-Lindelof theorem makes the weighted
-function bounded there. The lower half-strip is identical with the
-conjugate exponential factor. Consequently
+by continuity and compactness. Under the corrected map
+`zeta=exp(i*pi*lambda/(2*c))`, the upper half-strip maps to a right
+half-disk punctured at zero. The growth `log M(r,Q)=O(r log r)` becomes
+`log|Q|=O(log(1/|zeta|) loglog(1/|zeta|))` near zero. After inversion this
+is order zero in a sector of opening `pi`, so the sector
+Phragmen-Lindelof theorem makes the weighted function bounded there. The
+lower half-strip is identical with the conjugate exponential factor.
+Consequently
 
     |Q(x+i*t)| <= C exp(A|x|+(pi/4)|t|)
 

@@ -27,6 +27,20 @@ construct a counterexample to that localization. Keep arbitrary dual
 functionals as the main acceptance gate. Details:
 `research/operators/HP03-62-simple-divisor-mode-series-reduction.md`.
 
+**HP-03.62.150 audit disposition (2026-12-02):** The strict vertical-
+indicator synthesis criterion .63 had an incorrect conformal map in its
+central half-strip argument. The corrected `exp(i*pi*lambda/(2c))` map and
+inversion yield sector order zero from the stated `O(r log r)` global growth,
+so the conditional theorem survives. The remaining quotient-side target is
+the saturated indicator case; this is distinct from and does not replace the
+full arbitrary-annihilator criterion in HP-03.62.132. Next prioritize a
+noncompact boundary-carrier route that is not covered by the existing
+compact, tempered, positive-flat, or finite reciprocal-phase exclusions.
+Acceptance requires either an actual zero-jet transform in a `T_a` whose
+inverse is proved outside the translate closure, or a theorem excluding a
+clearly specified broader carrier class. Full audit:
+`research/operators/HP03-62-subcritical-quotient-audit.md`.
+
 **HP-03.62 variable-order uniqueness (2026-12-02):** The seed-pole
 argument now covers arbitrarily varying finite jet orders when their
 seed-pairing polynomial coefficients satisfy (LS), an explicit weighted
