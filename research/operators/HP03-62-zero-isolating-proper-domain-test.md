@@ -47,6 +47,24 @@ is integrable. Fourier transformation of the differential equation gives
 `widehat{k_a}=K_a`; no boundary terms occur because of the two-sided tail
 decay.
 
+### Tail estimate cross-check
+
+For each fixed derivative order `r` and `c_0<pi`, the theta series and
+inversion give `|w^(r)(s)| <= C exp(-c_0 exp(2|s|))` outside a compact set;
+the polynomial factors in `exp(2|s|)` from differentiation are absorbed by
+the gap `pi-c_0`. For `t<0`, each primitive derivative of order below `m`
+is an integral over `s<=t` with a polynomial factor `(t-s)^d`. Put
+`s=t-u`, `u>=0`; then `exp(2|s|)=exp(2|t|)exp(2u)`. For `t>0`, use the
+vanishing moments to rewrite the same primitive as its tail over `s>=t`, and
+put `s=t+u`. In either case, the absolute integrand is bounded by a
+polynomial in `u` and `|t|` times
+`exp(-c_0 exp(2|t|)exp(2u)+C(|t|+u))`. Since `exp(2u)>=1+2u`, this
+integrates to `O(exp(-c exp(2|t|)))` for any `c<c_0`. Derivatives of order
+at least `m` reduce to derivatives of `e^(-iat)w(t)` and obey the same
+bound. As `c_0` can be chosen arbitrarily close to `pi`, the claimed bound
+holds for every `c<pi`. This also supplies the weighted-step convolution
+estimate after choosing `b exp(2R)<c<pi`.
+
 For `phi in C_c^infinity` with support in `[-R,R]`, choose `b,c` with
 `0<b<c<pi` and `b exp(2R)<c`. Then
 
@@ -110,16 +128,38 @@ whose filtered classes `q_a` are linearly independent. Their images under
 the injective `Jbar` are independent vectors in `E_A({a})H`, proving
 `dim E_A({a})H >= m`.
 
+There is also a necessary consistency check when `m>1`. The filtered class
+`q_a` lies in `Dom(Jbar)`, and this domain is translation invariant on
+`q_a`: approximate `q_a` by graph-convergent elements of `D_Q`, translate
+those elements, and use continuity of translations in `Q`, unitarity in
+`H`, and closedness of `Jbar`. Since `Jbar q_a` lies in the `a`-eigenspace,
+intertwining gives
+
+    Jbar(tau_s q_a - exp(-ias)q_a)=0.
+
+For `m>=2`, the first Fourier jet `ell_(a,1)` annihilates `S`, while
+`widehat{q_a}(a)=K_a(a)widehat{phi}(a)!=0`. Direct differentiation gives
+
+    ell_(a,1)(tau_s q_a-exp(-ias)q_a)
+      = -is exp(-ias)widehat{q_a}(a) != 0   (s!=0).
+
+Thus the source class in parentheses is nonzero, contradicting injectivity
+of `Jbar`. Consequently the three hypotheses themselves force every real
+Xi zero to be simple. The preceding `dim>=m` consequence remains a formal
+lower bound, but for `m>1` it is vacuous because the faithful intertwiner
+cannot exist.
+
 Combined with support containment, this proves
 
     spectrum(A)=Z_R(Xi),
 
-under the three hypotheses above, with analytic multiplicity bounded above
-by Hilbert eigenspace dimension. If one also invokes the externally
+under the three hypotheses above. In fact the translation/Jordan check
+forces simplicity; each eigenspace is therefore nonzero at a simple zero,
+but no upper bound on its Hilbert dimension is established. If one also invokes the externally
 certified RH statement recorded in HP-03.62.123, this is the complete set of
-Xi zero ordinates. The argument does not prove equality of eigenspace
-dimension with analytic multiplicity or algebraic multiplicity for the
-self-adjoint operator.
+Xi zero ordinates. This extends the Jordan-chain obstruction in
+HP-03.62.95 from an everywhere-defined continuous injection to a closable
+proper-domain map whose closed extension is faithful.
 
 ## Falsification and limits
 
@@ -134,10 +174,10 @@ self-adjoint operator.
   No zero-independent `J`, positive form, or self-adjoint realization has
   been built, so this is an acceptance criterion for a candidate, not a
   Hilbert–Pólya construction.
-- The tail estimate follows from the exact theta asymptotic and vanishing
-  moments, but independent review of differentiated remainder bounds is
-  outstanding. No Lean proof, numerical computation, or novelty claim is
-  made.
+- The tail estimate has a second manual derivation from differentiated theta
+  bounds and the exact vanishing moments. Independent human review and Lean
+  formalization remain outstanding. No numerical computation or novelty
+  claim is made.
 
 Inputs: HP-03.62.34 for the weighted steps, HP-03.62.119/.120 for the
 theta-average transfer, HP-03.49 for a certified real zero interval, and

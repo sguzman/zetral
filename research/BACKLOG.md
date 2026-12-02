@@ -47,11 +47,59 @@ faithfulness obstruction. Detailed record:
 multiple-primitive kernel for `Xi(z)/(z-a)^m` gives a source convolution
 that isolates the spectral projection at `a`. Under a dense closable
 translation intertwiner whose closed extension is injective, every real
-zero must occur and its eigenspace dimension is at least `m`. This is a
-conditional criterion, not a construction. The best next work is to pursue
-a zero-independent faithful intertwiner candidate and audit the differentiated
-theta-tail bounds; retain simplicity/synthesis as separate obligations.
+zero must occur and its eigenspace dimension is at least `m`. The same
+hypotheses also force simplicity by the .129 Jordan audit, so the non-simple
+case cannot occur in a faithful realization. This is a conditional
+criterion, not a construction. The best next work is to pursue a
+zero-independent faithful intertwiner candidate; the differentiated
+theta-tail bounds have a second manual derivation, though human review and
+formalization remain open. Retain simplicity and synthesis as separate
+obligations.
 Full result:
+`research/operators/HP03-62-zero-isolating-proper-domain-test.md`.
+
+**HP-03.62.130 result / next gate:** Closability on the entire compact-test
+quotient core forces continuity, by fixed-support closed graph plus the
+strict-LF final topology. The resulting Bochner–Schwartz form extends to
+`T_theta`; HP-03.62.120's `Xi(A)=0` transfer is needed before proving the
+extension kills noncompact theta translates and descends to the quotient.
+Thus this particular proper-domain escape collapses to the full continuous
+quotient/synthesis criterion. Pursue candidate constructions on a strictly
+smaller core or a qualitatively different source space; audit whether such
+a core can still transfer the theta average and preserve faithfulness.
+This result is manual and conditional, with human review and Lean
+formalization outstanding. Full proof:
+`research/operators/HP03-62-closed-core-automatic-continuity.md`.
+
+**HP-03.62.127:** The power-weight family `h_p=w^p`, `p>0`, retains the
+polynomial-containing injective entire transform but fails the same
+translate-invariance test for every p, with an analytic separator limit
+proportional to `Xi(a+2i)`. Next test the more general hypothesis
+`e^(-rho t)h'(t+y)/h(t+y) -> c e^(rho y)` under an integrable majorant; then
+resume the search for a zero-independent faithful proper-domain map. Record
+that the root input is one certified interval, not an extrapolated numerical
+pattern. Full note:
+`research/operators/HP03-62-power-weighted-Laplace-no-go.md`.
+
+**HP-03.62.128 disposition:** A general log-derivative asymptotic plus an
+integrable majorant forces noninvariance whenever `Xi(a+i*rho)` is nonzero.
+For `rho>1/2` this follows unconditionally from the functional equation and
+Euler product, so the obstruction covers a broad family of double-exponential
+weights. Stop iterating weights in this lane absent a qualitatively new
+operator correspondence. The active barrier is now the zero-independent
+faithful proper-domain intertwiner: pursue an explicit candidate and audit
+whether closed injectivity can coexist with quotient topology and translation
+intertwining. Full criterion:
+`research/operators/HP03-62-log-derivative-separator.md`.
+
+**HP-03.62.129 audit:** The proper-domain filter also extends the known
+Jordan-chain obstruction: if a zero has multiplicity at least two, the
+closed intertwiner's domain contains a filtered class whose translated
+Fourier jet is nontrivial, while its image must transform as a unitary
+eigenvector. Injectivity fails. Therefore any faithful proper-domain
+construction still requires simple zeros; this is not evidence that
+simplicity holds. Keep simplicity separate from the operator existence and
+synthesis questions. Audit:
 `research/operators/HP03-62-zero-isolating-proper-domain-test.md`.
 
 The noncompact boundary-smoothing subtrack excludes the Gaussian (.112),

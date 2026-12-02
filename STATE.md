@@ -2185,9 +2185,74 @@ If a dense translation intertwiner on the compact-test quotient is
 closable, transfers the theta average, and its closed extension is
 injective, the spectral theorem plus these filters forces every real Xi
 zero into `spec(A)` and forces eigenspace dimension at least analytic
-multiplicity. This completes the conditional spectral-set correspondence
-gate, not the construction: no candidate faithful intertwiner exists yet,
-and no upper bound on eigenspace dimension is proved. Full note:
+multiplicity. Cross-audit HP-03.62.129 shows the same hypotheses force all
+zeros to be simple, so the lower bound relevant to an existing candidate is
+nonzero eigenspace at each zero; no upper bound is proved. This completes
+the conditional spectral-set correspondence gate, not the construction: no
+candidate faithful intertwiner exists yet. Full note:
 `research/operators/HP03-62-zero-isolating-proper-domain-test.md`.
 Next direction: seek a zero-independent faithful closed intertwiner and
-independently audit the multiple-primitive tail estimate.
+continue searching for a candidate; a second manual derivation now checks
+the multiple-primitive tail and weighted convolution bounds. Independent
+human review and Lean formalization remain open.
+
+## HP-03.62.127 — Positive-power weight family excluded (2026-12-01)
+
+Generalized the weighted-Laplace obstruction from `w` to every positive
+power `h_p=w^p`, `p>0`. Each model still has an injective entire dual
+transform containing all polynomials, but its induced operator
+`d/dx-p*w'/w` fails to preserve the real-translate closure. At the certified
+real zero `a`, the scaled separator tends to
+`-2*pi*p*Xi(a+2i)`, nonzero by the functional equation and Euler-product
+region. This is an analytic family-level exclusion, not a theorem about all
+weights or a failure of synthesis; the division axiom remains unchecked.
+Full note: `research/operators/HP03-62-power-weighted-Laplace-no-go.md`.
+Next: classify the broader asymptotic-log-derivative condition, then pivot to
+constructing a zero-independent faithful proper-domain intertwiner.
+
+## HP-03.62.128 — General log-derivative separator (2026-12-01)
+
+Generalized the power-weight result: if a positive weight has
+`e^(-rho*t) h'(t+y)/h(t+y) -> c e^(rho*y)` with an integrable translated
+majorant, then the induced derivative fails to preserve the theta-translate
+closure whenever `Xi(a+i*rho) != 0` at a real Xi zero `a`. A global bound
+`|h'/h|<=C e^(rho|x|)` supplies the majorant. For `rho>1/2`, nonvanishing
+is unconditional by the functional equation and Euler product; `w^p` is
+the case `rho=2`. This is an analytic class criterion, not a universal
+weighted-model obstruction. Full note:
+`research/operators/HP03-62-log-derivative-separator.md`.
+Next pivot: stop varying weights within this failed synthesis route and seek
+a zero-independent faithful proper-domain intertwiner.
+
+## HP-03.62.129 — Closed proper-domain maps inherit the Jordan obstruction (2026-12-01)
+
+Audited HP-03.62.126 against the earlier quotient Jordan result HP-03.62.95.
+The filtered class lies in the domain of the closed extension; graph
+approximation and intertwining make that domain translation invariant on the
+class. At a multiple zero its image is an eigenvector, so the first Fourier
+jet detects a nonzero translated difference that the injective closed map
+would have to send to zero. Therefore a faithful closable proper-domain
+intertwiner also forces all real Xi zeros simple. This extends the previous
+continuous full-quotient obstruction to the proper-domain setting; it is
+conditional and does not prove simplicity of zeta zeros. Full derivation is
+included in `research/operators/HP03-62-zero-isolating-proper-domain-test.md`.
+
+## HP-03.62.130 — Compact-test closability forces full-domain continuity (2026-12-01)
+
+For a translation-intertwining map defined on the entire compact-test core
+`pi(C_c^infinity)` of `Q=T_theta/S`, closability makes every fixed-support
+restriction continuous by the Fréchet closed-graph theorem. Strict-LF
+continuity then yields a continuous positive translation-invariant form;
+Bochner–Schwartz and density extend its feature map to all of `T_theta`.
+The quotient step requires care: the extension is not assumed to kill
+noncompact translate generators merely because their classes vanish.
+Instead HP-03.62.120 first gives `Xi(A)=0` from the dense range, so the
+unitary spectral support and the Bochner measure lie on real Xi zeros;
+therefore the extended map kills each theta translate and factors through
+`Q`. Its graph is exactly the closure of the original map. Thus this
+compact-test proper-domain route is not genuinely partial-domain; an
+injective closure falls under HP-03.62.96's synthesis/faithfulness gates.
+This is a conditional manual functional-analytic theorem, not an operator
+construction; smaller cores are not covered, and independent human review
+and Lean formalization remain open. Full proof and audit:
+`research/operators/HP03-62-closed-core-automatic-continuity.md`.

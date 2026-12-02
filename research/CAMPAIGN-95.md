@@ -3177,9 +3177,74 @@ closure is injective, and which transfers the theta average by
 closability, must have every real Xi zero in its self-adjoint spectrum with
 eigenspace dimension at least the analytic multiplicity. Together with
 HP-03.62.119/.120 this gives exact spectral-set correspondence under the
-stated conditional gates, but no such map is constructed and no upper bound
-on eigenspace dimension is obtained. Full note:
+stated conditional gates, but no such map is constructed. Cross-audit
+HP-03.62.129 shows the same hypotheses force simplicity; no upper bound on
+eigenspace dimension is obtained. Full note:
 `research/operators/HP03-62-zero-isolating-proper-domain-test.md`.
+The multiple-primitive tail and weighted convolution bounds received a
+second manual estimate check from differentiated theta decay and moment
+cancellation; independent human review and Lean formalization remain open.
 Next attempt a zero-independent construction meeting the faithful closed-map
-gate, and separately audit whether the kernel tail estimate and jet argument
-survive an explicit differentiated-theta proof.
+gate.
+
+## HP-03.62.127 — Positive-power weights excluded analytically
+
+Extended HP-03.62.125 from `h=w` to the family `h_p=w^p`, for every `p>0`.
+The induced multiplier `d/dx-p*w'/w` fails to preserve the real-translate
+closure: at the certified real zero `a`, its separating Fourier value has
+scaled limit `-2*pi*p*Xi(a+2i)`, nonzero by the functional equation and
+Euler-product zero-free region. Every family member still repairs polynomial
+inclusion and gives an injective entire transform, so the obstruction is
+specifically the required invariant-subspace link. This uses the local
+certified root interval but no numerical extrapolation or RH. Full note:
+`research/operators/HP03-62-power-weighted-Laplace-no-go.md`.
+Next generalize to weights whose logarithmic derivative has a controlled
+double-exponential asymptotic, then return to the proper-domain construction
+gate.
+
+## HP-03.62.128 — General log-derivative separator
+
+Proved a conditional noninvariance criterion for any positive weight `h`
+whose logarithmic derivative satisfies
+`e^(-rho*t)h'(t+y)/h(t+y)->c e^(rho*y)` under an integrable majorant. The
+separator limit is `c Xi(a+i*rho)` at a certified real zero `a`. A global
+growth bound `|h'/h|<=C e^(rho|x|)` gives the majorant automatically; for
+`rho>1/2`, the Fourier factor is nonzero by the functional equation and
+Euler-product region. This contains the positive-power family and rules out
+a broader class of weighted-Laplace operator correspondences, not arbitrary
+weights or synthesis. Full note:
+`research/operators/HP03-62-log-derivative-separator.md`.
+The synthesis-weight route has now been tested at model, power-family and
+asymptotic-class levels. Pivot next to finding a zero-independent faithful
+proper-domain intertwiner or proving a new obstruction to its existence.
+
+## HP-03.62.129 — Proper-domain faithfulness still forces simplicity
+
+Cross-audited the zero-isolating filter against the prior Jordan obstruction
+HP-03.62.95. The filter places a nonzero class in the closed extension's
+domain and maps it into the eigenspace at `a`. Graph approximation extends
+intertwining to its translates. At multiplicity `m>=2`, the first Fourier
+jet of a translated difference is `-is e^(-ias)widehat q_a(a) != 0`, while
+the unitary image of that difference is zero. Injectivity is contradicted.
+Thus even a proper-domain faithful closed intertwiner forces simple zeros.
+This is a conditional extension, not a simplicity proof. The check is
+included in `research/operators/HP03-62-zero-isolating-proper-domain-test.md`.
+
+## HP-03.62.130 — Compact-test closability forces full-domain continuity
+
+For a translation-intertwining map defined on the whole compact-test core
+`pi(C_c^infinity)` of `Q=T_theta/S`, closed graph on each fixed-support
+Fréchet space and the strict-LF final topology make the map continuous on
+`C_c^infinity`. Its positive translation-invariant form has a
+Bochner–Schwartz measure and extends continuously to `T_theta`. The quotient
+factorization is not automatic: HP-03.62.120 first supplies `Xi(A)=0` by
+closability and dense range, which puts both the unitary spectral measure
+and the Bochner form measure on real Xi zeros. Since each theta translate
+has transform a phase times `Xi`, the extension kills the translate span
+and factors continuously through `Q`; the resulting graph is exactly the
+closure of the original map. Hence a faithful map on this entire compact
+core is necessarily an everywhere-defined continuous quotient map, and
+HP-03.62.96's synthesis gates apply. Smaller cores and other topologies
+remain open. Manual deduction; independent human review and Lean proof are
+outstanding. No Hilbert–Pólya construction is obtained. Full proof:
+`research/operators/HP03-62-closed-core-automatic-continuity.md`.
