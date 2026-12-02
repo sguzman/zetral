@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.43 — Order-zero weighted source coercivity (2026-12-02)
+
+The HP-95.14 isometry from the weighted source space onto closed `P_a`
+implies completeness in `q_a`. The inverse source map into `L2(I)` has
+closed graph, because simultaneous `q_a` and `L2` limits agree after
+Fourier transformation and zeta is nonzero almost everywhere. Hence
+`||h||_2<=C_a||h||_(q_a)` for a nonconstructive constant on each fixed
+interval. This does not control positive derivatives, smooth-core density
+or first-moment density. Full proof:
+`research/operators/HP95-43-closed-graph-source-lower-bound.md`.
+
+Direct closed-graph argument based on HP-95.14; no numerical/Lean
+verification, effective constant, independent human review, novelty claim,
+or RH result. Next investigate endpoint approximation and whether this
+embedding yields a boundary trace or an effective lower constant.
+
 ## HP-95.42 — Failure of Sobolev coercivity (2026-12-02)
 
 Modulating a fixed supported source gives a sequence with zeta-weighted

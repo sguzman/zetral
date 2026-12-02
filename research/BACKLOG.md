@@ -50,6 +50,13 @@ to the weighted source core:**
   Next try weighted approximation directly or construct a continuous
   annihilator. Full argument:
   `research/operators/HP95-42-no-sobolev-coercivity-of-zeta-source-norm.md`.
+- **Structural progress (HP-95.43):** The exact isometry onto closed `P_a`
+  makes the weighted source space complete; its inverse into `L2(I)` has
+  closed graph. Thus `||h||_2<=C_a||h||_(q_a)` for a nonconstructive
+  interval-dependent constant. This gives no derivative coercivity and no
+  density result. Next seek an effective lower bound or boundary trace from
+  this embedding. Full proof:
+  `research/operators/HP95-43-closed-graph-source-lower-bound.md`.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's

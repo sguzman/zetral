@@ -1,5 +1,17 @@
 # Research state
 
+## Latest research checkpoint — HP-95.43 (2026-12-02)
+
+Applied the closed graph theorem to the exact HP-95.14 source isometry onto
+the closed co-Poisson space. The inverse source map into `L2(I)` is closed,
+so on every fixed interval there is a nonconstructive constant `C_a` with
+`||h||_2<=C_a||h||_(q_a)`. This supplies order-zero coercivity, consistent
+with HP-95.42's failure of every positive-order Sobolev coercivity estimate.
+It does not establish weighted smooth-core or first-moment density; no
+effective constant, Lean check, or RH conclusion. Next use this embedding in
+the endpoint approximation problem and seek an effective bound. Full proof:
+`research/operators/HP95-43-closed-graph-source-lower-bound.md`.
+
 ## Latest research checkpoint — HP-95.42 (2026-12-02)
 
 Falsified the proposed transfer from HP-95.41 through Sobolev coercivity.
