@@ -2498,3 +2498,8 @@ unbounded orders remain open. Full proof:
 These cutoff and almost-periodic arguments are alternate proof checks, not
 a wider result than HP-03.62.136, which already treats the fixed-order
 complex divisor through direct Laplace transformation.
+HP-03.62.149 independently rederived .136's complex-strip coefficient,
+normal-convergence and pole-isolation steps; the checked claims are
+consistent. Arbitrary dual functionals and the full seed-translate synthesis
+criterion remain the real gap. Audit:
+`research/operators/HP03-62-complex-series-laplace-audit.md`.

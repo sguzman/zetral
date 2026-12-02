@@ -63,6 +63,14 @@ almost-periodic recurrence. It establishes no operator or RH result. Full
 proof:
 `research/operators/HP03-62-two-sided-almost-periodic-jet-uniqueness.md`.
 
+## 2026-12-02 — HP-03.62.149 independent complex-series audit
+
+Independently rederived the coefficient-growth, convergence and
+pole-isolation steps in HP-03.62.136. No error was found in the checked
+fixed-order ordered-series claims. The result does not cover arbitrary dual
+functionals or establish the full synthesis criterion. Audit:
+`research/operators/HP03-62-complex-series-laplace-audit.md`.
+
 ## 2026-12-02 — HP-03.62.141 theta-compatible Laplace regularization
 
 Added a double-exponentially damped translate average that lies in `T_theta`

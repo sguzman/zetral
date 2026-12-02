@@ -3489,3 +3489,14 @@ coefficient zero wherever the seed transform is nonzero. This still assumes
 real spectral parameters, so it is an alternate proof of a narrower case
 than HP-03.62.136 and does not prove RH. Full proof:
 `research/operators/HP03-62-two-sided-almost-periodic-jet-uniqueness.md`.
+
+## HP-03.62.149 — Independent audit of complex-divisor Laplace uniqueness
+
+Re-derived HP-03.62.136's uniform coefficient bound from strong convergence
+using finite moment tests across the Xi critical strip, then checked rapid
+decay, local uniform convergence, the half-plane Laplace identity, normal
+convergence off the pole set, connectedness and principal-part isolation.
+No error was found in the checked claims. This strengthens confidence in a
+mode-series result but does not cover arbitrary `T_theta'` functionals,
+prove seed-translate synthesis, or construct an operator. Full audit:
+`research/operators/HP03-62-complex-series-laplace-audit.md`.

@@ -164,6 +164,18 @@ between per-term theta-nullity and a general common annihilator. The full
 divisor is not reduced to real parameters unless RH holds. Full proof:
 `research/operators/HP03-62-two-sided-almost-periodic-jet-uniqueness.md`.
 
+**HP-03.62.149 audit (2026-12-02):** Independently checked .136's
+fixed-order complex-divisor series theorem: the strip-uniform moment tests
+give polynomial coefficient growth; compact-seed transforms then yield
+summable mode-polynomial coefficients; the Laplace series is normal off its
+discrete poles; isolated principal parts recover all coefficients. No error
+was found. The actual unresolved gate is representation/synthesis for
+arbitrary common annihilators in `T_theta'`, not uniqueness once an ordered
+bounded-order divisor-mode representation exists. Next develop or falsify a
+concrete route from a general annihilator to such a mode representation, or
+pivot to a zero-independent positive form/operator construction. Full audit:
+`research/operators/HP03-62-complex-series-laplace-audit.md`.
+
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
 replayed it. This removes the real-zero gate from the theta-translate quotient
