@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-02 — HP-03.62.139 variable-order pole uniqueness
+
+Extended Laplace-pole uniqueness to unbounded finite jet orders under a
+weighted absolute-summability condition that guarantees termwise Laplace
+transformation and normal convergence away from poles. Whether strong-dual
+convergence implies that condition remains open. Full theorem:
+`research/operators/HP03-62-variable-order-laplace-uniqueness.md`.
+
 ## 2026-12-02 — HP-03.62.138 simple-divisor series reduction
 
 Under termwise theta-annihilation and simple Xi zeros, variable-order

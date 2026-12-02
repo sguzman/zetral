@@ -2369,3 +2369,16 @@ Arbitrary strong-dual functionals and expansions whose theta terms cancel
 only after summation remain open. Conditional manual proof; no Lean or
 independent human review. Full record:
 `research/operators/HP03-62-simple-divisor-mode-series-reduction.md`.
+
+## HP-03.62.139 — Variable-order Laplace uniqueness (2026-12-02)
+
+For ordered strong-dual jet series with unbounded finite orders, imposed a
+weighted coefficient summability condition (LS) on the seed-pairing
+polynomials. It guarantees absolute Laplace convergence in a right
+half-plane and normal meromorphic convergence away from the divisor poles.
+Vanishing on all seed translates then forces every local principal part, and
+therefore every jet coefficient, to vanish. Strong convergence alone has
+not been shown to imply (LS); the general unbounded-order and full-dual
+cases remain open. Conditional manual proof; no RH assumption, operator,
+Lean proof, or independent human review. Full note:
+`research/operators/HP03-62-variable-order-laplace-uniqueness.md`.

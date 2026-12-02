@@ -3359,3 +3359,14 @@ every divisor point. Thus unbounded order is closed for this mode-by-mode
 theta-null class under simplicity. General dual functionals and series whose
 theta contributions cancel only after summation remain open. Full proof and
 assumptions: `research/operators/HP03-62-simple-divisor-mode-series-reduction.md`.
+
+## HP-03.62.139 — Variable-order Laplace-pole uniqueness under (LS)
+
+Extended the seed-translate pole argument to arbitrarily varying finite jet
+orders under the explicit weighted coefficient condition (LS), which
+simultaneously gives absolute Laplace convergence and normal convergence of
+the meromorphic series away from its discrete poles. Isolated-pole
+uniqueness then forces all coefficients to vanish for a seed nonzero on the
+Xi divisor. Strong convergence alone has not been shown to imply (LS); this
+does not close the general unbounded-order problem. Full proof and exact
+condition: `research/operators/HP03-62-variable-order-laplace-uniqueness.md`.

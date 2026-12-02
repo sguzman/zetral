@@ -27,6 +27,15 @@ construct a counterexample to that localization. Keep arbitrary dual
 functionals as the main acceptance gate. Details:
 `research/operators/HP03-62-simple-divisor-mode-series-reduction.md`.
 
+**HP-03.62 variable-order uniqueness (2026-12-02):** The seed-pole
+argument now covers arbitrarily varying finite jet orders when their
+seed-pairing polynomial coefficients satisfy (LS), an explicit weighted
+absolute-summability condition. The outstanding mathematical gate is to
+derive (LS), or a replacement ensuring meromorphic normal convergence, from
+strong-dual convergence and theta-nullity—or exhibit a counterexample.
+General `T_theta'` functionals remain the acceptance target. Full criterion:
+`research/operators/HP03-62-variable-order-laplace-uniqueness.md`.
+
 **Priority update (2026-12-01):** The Lean FRO / Mathlib Initiative has
 externally certified the RH statement and Alpöge's Lean proof; Zetral has not
 replayed it. This removes the real-zero gate from the theta-translate quotient
