@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.15 interior co-Poisson core
+
+Proved compactly supported mollification is dense in the zeta-weighted
+output norm for every admissible source supported strictly inside the log
+interval. The remaining gate is endpoint control: density of the union of
+strict-interior admissible sources, or a nonzero solution of the derived
+dual-annihilator equation. No full density result or counterexample is
+claimed. Manual proof; no Lean/numerics or independent human review. Full
+note: `research/operators/HP95-15-interior-core-and-boundary-layer.md`.
+
 ## 2026-12-02 — HP-95.14 exact co-Poisson source domain
 
 Combined Burnol's admissible-source `L2` result with the distributional

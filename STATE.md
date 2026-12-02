@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.15 (2026-12-02)
+
+Proved smooth co-Poisson images are dense among admissible sources whose
+log-support stays strictly inside the source interval: compactly supported
+mollification converges in the exact zeta-weighted Fourier norm by
+dominated convergence. The full density question is now equivalent to
+density of the union of strict-interior admissible source domains; a
+canonical endpoint truncation estimate is sufficient but may be stronger.
+Derived the exact dual-separator equation
+`F^{-1}(|zeta(1/2+it)|^2 Fh)=0` on the open log interval for an admissible
+nonzero source `h`. No endpoint estimate or separator is known. Full proof:
+`research/operators/HP95-15-interior-core-and-boundary-layer.md`.
+Manual proof from HP-95.14; no Lean/numerics, independent human review or
+novelty claim. Next attack the boundary-layer cutoff/commutator and the dual
+equation independently.
+
 ## Latest research checkpoint — HP-95.14 (2026-12-02)
 
 Characterized the full co-Poisson image: `P_a=T_a(D_a)`, where `D_a` is

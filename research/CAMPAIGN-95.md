@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.15 — Interior core and endpoint boundary layer (2026-12-02)
+
+For each admissible source supported strictly inside the log interval,
+compactly supported mollification converges in the zeta-weighted Fourier
+norm by dominated convergence. Thus the full core problem reduces exactly
+to density of the union of admissible strict-interior source domains; the
+simple endpoint truncation estimate is a sufficient condition, not known
+necessary. The dual annihilator is the distributional equation
+`F^{-1}(|zeta|^2 Fh)=0` on the source interval for an admissible nonzero
+`h`. Neither that equation nor the boundary-layer estimate has been
+resolved. Full proof and limitations:
+`research/operators/HP95-15-interior-core-and-boundary-layer.md`.
+
+Dominated-convergence argument manually checked. No Lean/numerics,
+independent human review or novelty claim. Next: seek a cutoff commutator
+estimate and analyze possible boundary-supported solutions of the dual
+equation.
+
 ## HP-95.14 — Exact admissible co-Poisson source domain (2026-12-02)
 
 Burnol's 2004 source shows admissible co-Poisson sources in `L_a` are

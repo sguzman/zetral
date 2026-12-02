@@ -7,6 +7,14 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
+HP-95.15 proves smooth-core density for admissible sources supported strictly
+inside the log interval, by support-preserving mollification and dominated
+convergence in the exact weighted norm. The full core question is equivalent
+to density of the union of strict-interior admissible source domains. A
+canonical endpoint truncation bound is sufficient but may be stronger.
+The dual separator equation is `F^{-1}(|zeta|^2 Fh)=0` on the interval for
+some nonzero admissible `h`; no separator is known. See
+`research/operators/HP95-15-interior-core-and-boundary-layer.md`.
 HP-95.14 characterizes the full range: `P_a=T_a(D_a)`, with
 `D_a={h in L2(I): zeta(1/2+it)Fh(t) in L2}` and exact output norm
 `(2 pi)^-1 integral |zeta|^2 |Fh|^2`. This is derived from Burnol 2004
@@ -38,10 +46,10 @@ realization with the evaluator representers in the self-adjoint domain and
 the Mellin action on that domain, or a rigorous obstruction. This target may
 also force simplicity; any extra spectrum must be excluded separately. No CI
 or large numerical run is needed.
-Next bounded substep: attack weighted inward approximation or the
-dual-annihilator equation on this exact domain. Independently check whether
-the quotient operator is symmetric; invariant subspace alone does not imply
-reducing subspace.
+Next bounded substep: prove density of the strict-interior admissible union
+using boundary-layer/cutoff estimates, or solve the dual-annihilator equation
+to find an obstruction. Independently check whether the quotient operator is
+symmetric; invariant subspace alone does not imply reducing subspace.
 
 **Closed investigation — density and Fourier extension of the Sonin generator:**
 HP-95.10 supplies an explicit Hilbert-dense family in
