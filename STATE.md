@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.46 (2026-12-02)
+
+Baire category plus HP-95.40 and HP-95.43 shows that for every `s>0`,
+`D_a intersect H^s` is meager in the weighted Hilbert source space; the
+union over all positive Sobolev orders is still meager. Modulated smooth
+sources have `q_a` norm `O(sqrt(log T))` along a selected sequence but
+`H^s` norm `Omega(T^s)`, ruling out continuous inclusion; bounded Sobolev
+balls are closed and nowhere dense by the closed-graph/L2 embedding.
+Therefore q-generic sources are outside every positive Sobolev class.
+Meager does not imply nondense, so the smooth-core question remains open.
+No computation or RH conclusion. Next attack q-density via the dual
+separator or an approximation mechanism for rough sources. Full proof:
+`research/operators/HP95-46-baire-generic-source-roughness.md`.
+
 ## Latest research checkpoint — HP-95.45 (2026-12-02)
 
 Used the classical bound `|zeta(1/2+it)|<<epsilon |t|^(1/6+epsilon)` to

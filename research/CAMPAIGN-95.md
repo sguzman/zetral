@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.46 — Baire-generic source roughness (2026-12-02)
+
+For each `s>0`, the positive-order Sobolev sources form a meager subset of
+`D_a(q_a)`; their union over all `s>0` remains meager. HP-95.40's
+modulation average rules out continuous inclusion into any `H^s`, and
+HP-95.43 supplies the `L2` embedding needed to show bounded `H^s` balls are
+closed in `D_a` and have empty interior. Thus q-generic sources are outside
+every positive Sobolev class. This does not imply those classes are
+q-nondense, so HP-95.45 does not resolve full density. Full proof:
+`research/operators/HP95-46-baire-generic-source-roughness.md`.
+
+Manual Baire/closed-graph argument; no numeric/Lean check, independent
+human review, novelty claim, or RH conclusion. Next test q-density through
+the HP-95.15 dual separator equation.
+
 ## HP-95.45 — Subcritical Sobolev source core (2026-12-02)
 
 The classical critical-line estimate `|zeta|<<epsilon |t|^(1/6+epsilon)`

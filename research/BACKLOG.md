@@ -71,6 +71,13 @@ to the weighted source core:**
   but may still be a q-nondense subspace of `D_a`. Next test that inclusion
   or construct admissible sources outside all `H^s`, `s>1/6`. Full proof:
   `research/operators/HP95-45-subcritical-sobolev-source-core.md`.
+- **Category limitation (HP-95.46):** For each `s>0`, `D_a intersect H^s`
+  is meager in the weighted Hilbert source space, and the union over all
+  positive Sobolev orders is meager. Hence q-generic sources are rougher
+  than every positive Sobolev order. This does not preclude density of the
+  Sobolev core; dense subspaces can be meager. Next investigate density of
+  the core by the HP-95.15 dual separator equation. Full proof:
+  `research/operators/HP95-46-baire-generic-source-roughness.md`.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's
