@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.31 (2026-12-02)
+
+Reformulated the HP-95.30 split domain exactly as the vectors `f` in
+`D=Dom(A_0) intersect L_a` whose co-Poisson projection `Bf` also lies in
+`D`. Via the weighted source normal equation, this is equivalent to the
+additional condition `tau*zeta(1/2+i*tau)*hhat_F(tau) in L2`, where `h_F`
+is the unique source solution for `f`. Thus the graph-core question asks
+whether this first-moment condition defines a graph-dense subdomain. This is
+an exact reformulation, not a density estimate: no symmetry or RH conclusion
+follows. Manual domain and closed-graph argument; no Lean, numerics,
+independent human review or novelty claim. Full note:
+`research/operators/HP95-31-graph-domain-source-criterion.md`. Next prove a
+graph-norm approximation estimate for these source solutions or find a
+continuous separator; if neither route advances, evaluate the HP-95.30
+defect directly.
+
 ## Latest research checkpoint — HP-95.30 (2026-12-02)
 
 Rewrote the projection onto Burnol's co-Poisson space as a weighted

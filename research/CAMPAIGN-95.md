@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.31 — Graph-domain source criterion (2026-12-02)
+
+Identified the split domain in HP-95.30 exactly as
+`{f in D_L : Bf in D_L}`, where `B` is the orthogonal projection onto
+`P_a`. The source normal-equation solution `h_F` then gives the equivalent
+condition `tau*zeta_c*hhat_F in L2`. This isolates the extra first-moment
+integrability needed for the graph-core argument. The associated operator
+from the graph space `D_L` to itself is closed, but closedness does not imply
+its domain is dense. No first-moment estimate or separating functional is
+known, so the graph-density question, symmetry defect, and RH remain open.
+Full note: `research/operators/HP95-31-graph-domain-source-criterion.md`.
+
+Manual domain and closed-graph calculation; no Lean, numerical computation,
+independent human review, or novelty claim. Next seek a graph-norm estimate or
+separator for the weighted source condition; otherwise compute a nonzero
+HP-95.30 defect.
+
 ## HP-95.30 — Source normal equation and split graph core (2026-12-02)
 
 Represented the projection of `f in L_a` onto `P_a` by the unique weighted

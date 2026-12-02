@@ -27,6 +27,11 @@ co-Poisson source theorem. Acceptance: rigorous graph-density proof with
 full domains, a graph-continuous annihilator separating the split core, or a
 rigorous nonzero defect for a specified scale and domain pair. Numerical
 experiments may identify candidates but do not establish the defect.
+HP-95.31 sharpens this task: `D_split={f in D_L:Bf in D_L}` and, for the
+source solution `h_F`, equivalently `tau*zeta_c*hhat_F in L2`. The precise
+missing ingredient is control of this first moment in the graph norm, or a
+separator for its domain. See
+`research/operators/HP95-31-graph-domain-source-criterion.md`.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
 HP-95.26 expresses `m(rho)` by absolutely convergent Mellin/Fredholm series
