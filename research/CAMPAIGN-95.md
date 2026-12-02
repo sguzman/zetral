@@ -2,6 +2,25 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.13 — Weighted Mellin formulation of co-Poisson density (2026-12-02)
+
+In logarithmic coordinates the smooth co-Poisson image norm is exactly the
+Fourier norm weighted by `|zeta(1/2+it)|^2`. This makes the open density gate
+an interval-supported weighted Fourier core problem. Burnol's theorem
+`P_a=Y_a^perp` establishes closedness of `P_a`, not density of smooth-source
+images. Ordinary source approximation and log-mollification do not prove
+range-norm convergence/support preservation; no counterexample or separator
+has been proved. Full derivation and scope:
+`research/operators/HP95-13-weighted-mellin-density-gate.md`.
+
+The Mellin-Plancherel normalization was independently derived. Primary-source
+definition and formula were checked; Burnol's 2007 square-integrability
+discussion remains to be audited theorem by theorem. No Lean/numerics,
+independent human verification or novelty claim. Next establish the full
+admissible boundary-Mellin domain, then prove weighted inward approximation
+or a dual-annihilator obstruction; separately test symmetry of the quotient
+operator.
+
 ## HP-95.12 — Euler generator on the co-Poisson subspace (2026-12-02)
 
 Burnol's co-Poisson map `C_a` intertwines the Euler generator exactly:

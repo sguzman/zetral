@@ -7,7 +7,13 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **Next active investigation — close the co-Poisson quotient operator gate:**
-HP-95.12 proves exact Euler-generator intertwining on smooth co-Poisson
+HP-95.13 reduces smooth-image density to the exact range-norm problem
+`||C_a g||_2^2=(2 pi)^-1 integral |zeta(1/2+it)|^2 |F h_g(t)|^2 dt` on
+the log interval `I=(log a,log(1/a))`. Burnol's `P_a=Y_a^perp` proves
+closedness, not density of smooth-source images. Plain source approximation
+and log-mollification fail to control the weighted norm or preserve support;
+this is a failed shortcut, not a density obstruction. HP-95.12 proves exact
+Euler-generator intertwining on smooth co-Poisson
 images and invariance of the full generator domain in `P_a=Y_a^perp`.
 Evaluators descend to the quotient `L_a/P_a` with formal dual eigenvalues
 `-i(rho-1/2)`; derivative evaluators form nontrivial Jordan chains at any
@@ -25,6 +31,11 @@ realization with the evaluator representers in the self-adjoint domain and
 the Mellin action on that domain, or a rigorous obstruction. This target may
 also force simplicity; any extra spectrum must be excluded separately. No CI
 or large numerical run is needed.
+Next bounded substep: audit Burnol 2007's square-integrability/domain results,
+prove the boundary Mellin identity for every admissible source, and then
+attack weighted inward approximation or the annihilator equation. Independently
+check whether the quotient operator is symmetric; invariant subspace alone
+does not imply reducing subspace.
 
 **Closed investigation — density and Fourier extension of the Sonin generator:**
 HP-95.10 supplies an explicit Hilbert-dense family in

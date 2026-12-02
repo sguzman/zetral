@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.13 (2026-12-02)
+
+Reduced density of smooth co-Poisson images to an exact zeta-weighted
+Fourier/Mellin range-norm problem: `||C_a g||_2^2=(2 pi)^-1 integral
+|zeta(1/2+it)|^2 |F h_g(t)|^2 dt`, with `h_g(x)=e^(x/2)g(e^x)`.
+Burnol's `P_a=Y_a^perp` result gives closedness, not density of this smooth
+image. Source-space approximation and log-mollification shortcuts fail to
+control the output norm or preserve support; no separator or density proof
+was obtained. Full reduction and limits:
+`research/operators/HP95-13-weighted-mellin-density-gate.md`.
+Primary-source definitions/formula and the Plancherel constant were checked;
+the 2007 square-integrability discussion is not yet audited theorem by
+theorem. No Lean/numerics, independent human review or novelty claim. Next:
+derive the admissible boundary-Mellin domain and prove weighted inward
+approximation or a dual-annihilator obstruction; also test quotient symmetry.
+
 ## Latest research checkpoint — HP-95.12 (2026-12-02)
 
 Derived the exact intertwining of Burnol's co-Poisson sum with the Euler

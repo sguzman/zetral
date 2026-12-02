@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.13 weighted Mellin density gate
+
+Derived the exact zeta-weighted Fourier norm for smooth co-Poisson images and
+recast density as a support-constrained weighted range-core problem. The
+existing completeness theorem gives closedness of `P_a`, not the desired
+density. Source-space approximation and log-smoothing do not close the
+weighted-norm/support gap; no density result or obstruction is claimed.
+Primary source checks plus independent Plancherel normalization; no
+Lean/numerics, independent human review or novelty claim. Full note:
+`research/operators/HP95-13-weighted-mellin-density-gate.md`.
+
 ## 2026-12-02 — HP-95.12 Euler generator on co-Poisson space
 
 Derived an exact intertwining between Burnol's co-Poisson summation map and
