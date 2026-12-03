@@ -8,6 +8,16 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — rough dual separators / full weighted source core:**
 
+- **HP-95.74 set-level Hilbert–Pólya model activated:** the certified RH
+  theorem discharges Suzuki's RH hypothesis. The global Weil completion has
+  an exactly transported self-adjoint operator with spectrum the distinct
+  zero ordinates, and finite arithmetic Weil forms give monotone local
+  spectral approximations. This is prior art, not a Zetral construction.
+  Multiplicity weights do not produce higher-dimensional eigenspaces, so the
+  full divisor correspondence is open. Next test a multiplicity-aware
+  arithmetic form without zero input. Details:
+  `research/operators/HP95-74-formal-RH-activates-weil-debranges-model.md`.
+
 - **HP-95.73 external status reprioritization:** the Lean FRO and Mathlib
   Initiative certified a Lean proof of Mathlib's RH statement on 2026-11-21;
   Liu posted a written proof account on 2026-11-27. The Lean archive was not

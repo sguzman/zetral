@@ -1,5 +1,24 @@
 # Research state
 
+## Latest research checkpoint — HP-95.74 (2026-12-02)
+
+Composed the certified Lean RH theorem with Suzuki's explicitly RH-
+conditional Weil/de Branges construction. The construction now applies as a
+self-adjoint spectral realization of the **distinct** zeta-zero ordinates;
+its domain is transported exactly to multiplication by `z` on `H(E)`, with
+`E=xi(1/2-iz)+xi'(1/2-iz)`. Suzuki's finite-interval operators are defined
+from localized arithmetic Weil forms and their eigenvalues converge
+monotonically to the distinct positive ordinates. This is established
+prior-art work, not a Zetral discovery or an independent audit of the Lean
+archive. Multiplicities are weights in the norm, not eigenvalue dimensions;
+the full divisor correspondence therefore remains open. Full source-level
+composition and limitations:
+`research/operators/HP95-74-formal-RH-activates-weil-debranges-model.md`.
+
+Next test whether an arithmetic quadratic-form construction can encode
+multiplicity as spectral multiplicity without inserting zero data; keep the
+Burnol quotient defect/core gate as a separate operator route.
+
 ## Latest research update — HP-95.73 (2026-12-02)
 
 Checked the major November 2026 external development: the Lean FRO and

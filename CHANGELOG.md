@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-02 — HP-95.74 certified RH activates a set-level HP model
+
+- Composed the Lean FRO/Mathlib-certified RH theorem with Suzuki's
+  RH-conditional Weil/de Branges operator and local spectral convergence
+  theorem. This gives an applicable self-adjoint model for the distinct zero
+  ordinates and arithmetic finite-interval approximants.
+- Recorded the exact operator/domain transport and the remaining
+  multiplicity gap: weights `m_gamma` do not create spectral multiplicity.
+  This is an application of prior art, not a new Zetral construction or a
+  proof audit of the Lean archive.
+- Full source-level record:
+  `research/operators/HP95-74-formal-RH-activates-weil-debranges-model.md`.
+
 ## 2026-12-02 — HP-95.73 external RH proof status recorded
 
 - Recorded the Lean FRO/Mathlib Initiative's certification of a Lean proof
