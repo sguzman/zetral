@@ -51,9 +51,34 @@ analytic theorems and from any RH implication.
   `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
   closes that transfer only. Full scope audit:
   `research/operators/HP95-47-antilocality-transfer-audit.md`.
-- **Current checkpoint:** HP-95.53,
-  `research/operators/HP95-53-growing-window-nyman-copoisson-bridge.md`.
-- **HP-95.53 follow-up — can the recent Hardy criterion transfer back to
+- **Current checkpoint:** HP-95.54,
+  `research/operators/HP95-54-pole-cancelled-hard-core-rh-criterion.md`.
+- **HP-95.54 follow-up — does the growing-window Hardy criterion help the
+  operator construction?** **Question:** Does the pole-cancelled equivalence
+  expose a useful symmetric/operator domain or intertwiner, or is it only a
+  restatement of Bagchi's criterion in source coordinates? **Hypothesis:**
+  the current result is exactly a repackaging; a spectral benefit requires
+  additional structure linking the source closure to a self-adjoint
+  generator. **Evidence:** HP-95.54 proves RH iff `1/s` lies in the Hardy
+  closure of `zeta(s)B_h(s)` for smooth compact positive-log sources with
+  `B_h(1)=0`. **Information gain:** an explicit symmetric operator and
+  spectral correspondence would connect the criterion to Hilbert–Pólya;
+  a rigorous no-transfer audit prevents overstating a classical
+  reformulation. **Design:** derive the source-side inner product and
+  multiplication/dilation action, check invariance of the pole-cancelled
+  family, and compare its adjoint/domain with HP-95.12 and HP-95.22. Attempt
+  to identify an actual self-adjoint operator with zero-evaluation
+  eigenvectors; falsify using off-line zero evaluations and boundary terms.
+  **Dependencies:** HP-95.12, .19, .22, .53, .54; Bagchi 2006; Manzur–
+  Quintero arXiv:2611.03924. **Acceptance:** a densely defined symmetric
+  operator with proved closure/deficiency or self-adjointness and a
+  two-way spectral correspondence, or a precise obstruction showing this
+  criterion supplies no additional operator structure. **Verification:**
+  keep the RH-equivalent closure theorem distinct from an operator
+  construction, audit the pole at `s=1`, and check every evaluation domain.
+  Full source criterion:
+  `research/operators/HP95-54-pole-cancelled-hard-core-rh-criterion.md`.
+- **Prior HP-95.53 question — can the recent Hardy criterion transfer back to
   a fixed window?** **Question:** Does a pole-cancelled subspace of
   `zeta(s) Mellin(b)` with compact logarithmic source support give a bounded
   intertwiner for Bagchi's `H^2(C_{1/2})` closure criterion, or is the
@@ -79,7 +104,7 @@ analytic theorems and from any RH implication.
   Mellin/Fourier signs and boundary norm, audit pole cancellation and
   endpoint traces, and compare independently with the primary paper. Full
   current calculation:
-  `research/operators/HP95-53-growing-window-nyman-copoisson-bridge.md`.
+-  `research/operators/HP95-53-growing-window-nyman-copoisson-bridge.md`.
 - **Prior current checkpoint:** HP-95.52,
   `research/operators/HP95-52-parity-reduced-separator-equations.md`.
 - **HP-95.49 restricted exclusion:** positivity rules out separators with

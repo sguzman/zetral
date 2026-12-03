@@ -2,6 +2,26 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.54 — Pole-cancelled Hardy source criterion (2026-12-02)
+
+For `h in C_c^infinity((0,infinity))`, set
+`B_h(s)=integral h(y)exp(-(s-1/2)y)dy` and impose `B_h(1)=0` to cancel
+zeta's pole. The products `zeta(s)B_h(s)` then lie in `H^2(Re(s)>1/2)`.
+Using HP-95.53's exact log-tail approximation, HP-95.44's BV-to-smooth
+weighted density and HP-95.43's continuity of the moment functional,
+every Bagchi generator `G_k` lies in the closure of this pole-cancelled
+source family. Conversely, every such product vanishes at any zeta zero
+to the right of the critical line, and Hardy point evaluation is bounded.
+Thus RH is equivalent to `1/s` belonging to the closure of these
+pole-cancelled growing-window co-Poisson images. This is a source-side
+repackaging of Bagchi's known criterion, not a novelty claim, fixed-window
+core theorem or Hilbert–Pólya operator. Full derivation:
+`research/operators/HP95-54-pole-cancelled-hard-core-rh-criterion.md`.
+
+Next determine whether this formulation contributes a useful operator
+domain model beyond the inherited Hardy criterion, and separately continue
+the fixed-window parity separator investigation.
+
 ## HP-95.53 — Growing-window Nyman–Beurling bridge (2026-12-02)
 
 The recent Manzur–Quintero Hardy-space paper prompted an exact comparison

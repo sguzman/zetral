@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.54 Pole-cancelled Hardy source criterion
+
+Recast Bagchi's RH equivalence in the growing-window co-Poisson source
+space: compact smooth log sources with one Mellin moment cancelled produce
+Hardy functions `zeta(s)B_h(s)`. Every Nyman–Beurling generator is
+approximable by these images; conversely bounded evaluation at any
+off-line zero obstructs `1/s` from their closure. This is inherited from
+Bagchi's criterion and gives no fixed-window or operator result. Full proof:
+`research/operators/HP95-54-pole-cancelled-hard-core-rh-criterion.md`.
+
 ## 2026-12-02 — HP-95.53 Growing-window Hardy/co-Poisson bridge
 
 Audited a recent Manzur–Quintero Hardy-space RH criterion against the

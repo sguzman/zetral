@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.54 (2026-12-02)
+
+Added an exact pole-cancelled Hardy formulation of RH using the growing
+co-Poisson source windows. For compact smooth positive-log sources define
+`B_h(s)=integral h(y)exp(-(s-1/2)y)dy`; imposing `B_h(1)=0` cancels zeta's
+pole and makes `zeta(s)B_h(s)` an `H^2(Re(s)>1/2)` function. Every Bagchi
+generator is approximated by such sources using the HP-95.53 exponential
+tail estimate, HP-95.44 BV density and HP-95.43 moment continuity. Conversely,
+all such images vanish at any zeta zero in the half-plane, so bounded
+evaluation shows that closure containing `1/s` forces RH. This is an exact
+repackaging of Bagchi's criterion, not a novelty claim, fixed-window result
+or operator construction. Full proof:
+`research/operators/HP95-54-pole-cancelled-hard-core-rh-criterion.md`.
+
+Next assess whether the equivalence yields an operator/domain benefit, then
+resume the fixed-window separator and spectral-correspondence gates.
+
 ## Latest research checkpoint — HP-95.53 (2026-12-02)
 
 Connected the Nyman–Beurling Hardy generators to Zetral's weighted
