@@ -1,5 +1,16 @@
 # Research state
 
+## Latest nonzero-projection witness criterion — HP-95.124 (2026-12-03)
+
+Since `P_a=Y_a^perp`, a single nonzero zero-jet evaluation of either
+`b_±` proves `r_±=P_(P_a)b_±` is nonzero and hence `alpha_±<1`. HP-95.26
+has convergent Fredholm formulas but no certified evaluation at a zero has
+been made. The reverse direction requires all zero jets to vanish. Details:
+`research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
+
+Find a rigorous, reproducible interval evaluation at one externally
+verified zero before attempting the full Gram matrix.
+
 ## Latest parity projection formulas — HP-95.123 (2026-12-03)
 
 Each parity projection of the two-dimensional residue channel into `K_a`

@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-03 — HP-95.124 Finite witness criterion for nonzero projection
+
+- Since the co-Poisson space is the orthogonal complement of the
+  zero-evaluator span, one nonzero zero-jet value of `b_±` proves its
+  projection into `P_a` is nonzero. Proving a zero projection requires all
+  zero jets to vanish.
+- HP-95.26 provides convergent formulas, but no certified value is yet
+  available. Next attempt one interval evaluation with an external zero
+  enclosure. Full criterion:
+  `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
+
 ## 2026-12-03 — HP-95.123 Parity-resolved projection formulas
 
 - Expressed each projection of the residue channel into `K_a` as

@@ -6,6 +6,25 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.124 finite witness criterion (2026-12-03):** By
+`P_a=Y_a^perp`, one nonzero zero-jet value of `b_±` proves its projection
+`r_±` is nonzero (`alpha_±<1`). Proving zero projection requires every
+zero jet to vanish. Details:
+`research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
+
+- **Question/hypothesis:** can one rigorously certify a nonzero value
+  `M^(k)(b_±;rho)` at a single externally verified zeta zero?
+- **Prerequisites/dependencies:** HP-95.26, .123-.124; an isolating
+  interval for a zero and rigorous Fredholm-series arithmetic with tails.
+- **Information gain/design:** interval-evaluate the HP-95.26 expression
+  at one zero; a result excluding zero settles `alpha_±<1` for that parity.
+  Use the zero only as an external comparison point, not as construction
+  data.
+- **Acceptance/verification:** reproducible interval enclosure including
+  zero-isolation and series-tail errors, with output excluding zero. A
+  floating-point approximation or finitely many near-zero values do not
+  prove projection vanishing or nonvanishing.
+
 **HP-95.123 parity projection formula (2026-12-03):** For
 `b_±=(b_1±b_0)/sqrt(2)` and `r_±=P_(P_a)b_±`,
 `P_K r_±=r_±-alpha_±b_±`, where
