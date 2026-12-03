@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.56 — Conditional no-extension result for the Hardy half-line generator (2026-12-02)
+
+Under RH, HP-95.54 gives `1/s` in the pole-cancelled image closure `K`.
+The closure is invariant under the right-shift semigroup
+`U_aF=exp(-a(s-1/2))F`. Shifting `1/s` produces tail exponentials whose
+differences span a dense set under the half-plane Mellin/Paley–Wiener
+isometry, so `K=H^2`. A smoothing and graph-Riemann-sum argument proves
+the smooth source images are a core for the semigroup generator. Thus the
+HP-95.55 symmetric operator closes to `-i d/dy` on `H^1_0(0,infinity)`,
+with deficiency indices `(1,0)`; no self-adjoint extension exists. This
+blocks only the one-sided Hardy candidate, conditionally on RH, and does
+not affect the Burnol quotient or other operators. Full proof:
+`research/operators/HP95-56-hardieuler-no-selfadjoint-extension-under-rh.md`.
+
+Next investigate two-sided/doubled Hardy or de Branges-type domains and
+require an explicit zero-evaluation correspondence.
+
 ## HP-95.55 — Hardy-source Euler deficiency audit (2026-12-02)
 
 On the closure of pole-cancelled images `zeta(s)B_h(s)`, source

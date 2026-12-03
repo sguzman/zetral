@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.56 (2026-12-02)
+
+Conditionally on RH, semigroup invariance and the membership `1/s in K`
+force the HP-95.54 pole-cancelled source closure to equal the full
+`H^2(Re(s)>1/2)`: shifts of `1/s` yield weighted interval indicators,
+dense under the Mellin/Paley–Wiener isometry. The smooth source family is
+a graph core for the shift generator by semigroup smoothing. Therefore the
+HP-95.55 operator closes to `-i d/dy` on `H^1_0(0,infinity)`, with
+deficiency indices `(1,0)` and no self-adjoint extension. This rules out
+this one-sided Hardy realization as the desired HP operator under RH; it
+says nothing against other constructions. Full proof:
+`research/operators/HP95-56-hardieuler-no-selfadjoint-extension-under-rh.md`.
+
+Next test a two-sided or de Branges-type realization and prove, rather than
+assume, any zero-evaluation spectral correspondence.
+
 ## Latest research checkpoint — HP-95.55 (2026-12-02)
 
 On the HP-95.54 pole-cancelled Hardy-source closure, the log derivative

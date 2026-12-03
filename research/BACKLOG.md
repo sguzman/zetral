@@ -51,30 +51,35 @@ analytic theorems and from any RH implication.
   `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
   closes that transfer only. Full scope audit:
   `research/operators/HP95-47-antilocality-transfer-audit.md`.
-- **Current checkpoint:** HP-95.55,
-  `research/operators/HP95-55-hardieuler-deficiency-obstruction.md`.
-- **HP-95.55 follow-up — classify the Hardy-source Euler extensions:**
-  **Question:** For the symmetric source derivative `S_0 Z_h=Z_(-ih')`
-  on `K=closure_H2{zeta B_h:B_h(1)=0}`, what is the negative deficiency
-  index, and can a self-adjoint extension retain a zeta-zero correspondence?
-  **Hypothesis:** the one-sided Hardy domain makes the two indices unequal,
-  but only `n_+>=1` is currently proved; equality remains possible.
-  **Evidence:** HP-95.55 identifies the operator with the HP-95.12 Euler
-  multiplier and constructs a nonzero `+i` adjoint eigenvector by
-  evaluation at `s=3/2`; it is not essentially self-adjoint. **Information
-  gain:** unequal indices exclude all self-adjoint extensions; equal
-  indices would require a concrete extension and spectral audit. **Design:**
-  characterize `K` in Paley–Wiener/source coordinates, compute both
-  deficiency kernels, and test the effect of doubling by the reflected
-  Hardy space. Attempt falsification using the full `H^2` half-line
-  derivative model, while not transferring its indices to `K` without a
-  reducing-subspace proof. **Dependencies:** HP-95.12, .19, .22, .54, .55;
-  half-plane Paley–Wiener theory. **Acceptance:** exact `n_+,n_-` or a
-  rigorous extension theorem/obstruction, plus an explicit statement of
-  whether zero-evaluation vectors belong to the extension domain.
-  **Verification:** check the adjoint convention and signs, density of the
-  core, pole cancellation under the derivative, and unitary identifications;
-  no spectral claim from the formal Mellin multiplier alone. Full work:
+- **Current checkpoint:** HP-95.56,
+  `research/operators/HP95-56-hardieuler-no-selfadjoint-extension-under-rh.md`.
+- **HP-95.56 follow-up — can a two-sided realization repair the defect
+  without losing zeta structure?** **Question:** Can one enlarge the
+  one-sided Hardy-source space so the derivative has equal deficiency
+  indices while preserving a proved map from zeta zero evaluators to
+  eigenvectors of a self-adjoint extension? **Hypothesis:** simple
+  reflection/doubling may restore self-adjointness but likely gives only
+  continuous Fourier spectrum unless extra arithmetic boundary coupling is
+  proved. **Evidence:** under RH, HP-95.56 identifies the one-sided
+  operator with `-i d/dy` on the half-line, indices `(1,0)`, hence no
+  self-adjoint extension. HP-95.12's Burnol quotient is a distinct domain
+  where zero-evaluator vectors live in the adjoint. **Information gain:**
+  a valid two-sided model with an explicit correspondence would advance
+  Hilbert–Pólya; a no-go result for naive doubling avoids conflating an
+  ambient Fourier operator with zeta spectrum. **Design:** define the
+  reflected source/image space, calculate its exact inner product and
+  adjoint boundary form, classify extensions, and test whether the
+  zero-jet evaluator vectors lie in the extension domain. Compare with
+  HP-95.12/.19/.22, Suzuki's local pencil, and de Branges spaces. Falsify
+  naive full-line multiplication by checking its spectral type and point
+  spectrum. **Dependencies:** HP-95.12, .19, .22, .54–.56; Paley–Wiener
+  and extension theory. **Acceptance:** explicit self-adjoint operator
+  plus two-way zero/spectrum correspondence, or a rigorous obstruction
+  for the reflected construction. **Verification:** exact Fourier and
+  boundary signs, deficiency indices, domain matching, and no inference
+  from formal Mellin multipliers. Full result:
+  `research/operators/HP95-56-hardieuler-no-selfadjoint-extension-under-rh.md`.
+- **Prior HP-95.55 checkpoint — one-sided deficiency obstruction:**
   `research/operators/HP95-55-hardieuler-deficiency-obstruction.md`.
 - **Prior HP-95.54 checkpoint — pole-cancelled growing-window criterion:**
   Bagchi's equivalence repackaged through the source model; full proof:

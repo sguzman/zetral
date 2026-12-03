@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.56 Conditional no-go for the one-sided Hardy generator
+
+Under RH, shift invariance and `1/s` membership force the pole-cancelled
+source closure to be all of `H^2`. A graph-core argument then identifies
+the symmetric Euler operator with the half-line derivative, whose
+deficiency indices are `(1,0)`. It has no self-adjoint extension under RH.
+This rules out only this one-sided realization; other operator routes
+remain open. Full proof:
+`research/operators/HP95-56-hardieuler-no-selfadjoint-extension-under-rh.md`.
+
 ## 2026-12-02 — HP-95.55 Hardy-source Euler deficiency obstruction
 
 Identified the log-source derivative on the pole-cancelled Hardy closure
