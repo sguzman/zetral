@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.77 — Endpoint density as an adjoint-core problem
+
+Rewrote the HP-95.76 graph weight as the modulus square of the complex
+Fourier multiplier `m(t)=(1+t^2)^(1/2)zeta(1/2+it)`. For the stronger
+maximal-source graph norm including `||G||_2`, interior smooth functions are
+a core exactly when the interior-test and maximal adjoint domains coincide.
+This is a sufficient route to the original weighted density question; failure
+in this stronger norm would not settle the weaker norm. The dual comparison
+is unevaluated. Burnol's original source class was checked to allow support
+on `[a,A]` with `g in L^2`. Full formulation and limitations:
+`research/operators/HP95-77-copoisson-endpoint-core-duality.md`.
+
+Next attempt the adjoint-domain comparison or an explicit separator. If this
+is not tractable, pivot to HP-95.20's exact quotient symmetry defect.
+
 ## HP-95.76 — Co-Poisson graph-core Mellin reduction
 
 The graph norm of the co-Poisson Euler image is exactly the weighted Fourier

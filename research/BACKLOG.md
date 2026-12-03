@@ -8,6 +8,28 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Active subgate — adjoint-domain comparison (HP-95.77).** **Question:**
+  for the maximal supported Fourier multiplier
+  `B G = F^{-1}(sqrt(1+t^2) zeta(1/2+it) F G)`, does the adjoint of its
+  restriction to `C_c^infinity(I)` have the same domain as the maximal
+  supported operator's adjoint? **Hypothesis:** equality may yield a core in
+  the stronger graph norm including `||G||_2`, which would imply HP-95.76's
+  weighted density. **Evidence:** the closed-multiplier model, interior-test
+  adjoint characterization and standard core criterion are derived in
+  `research/operators/HP95-77-copoisson-endpoint-core-duality.md`; no domain
+  equality or separator is known. **Information gain:** equality closes a
+  sufficient core route; strict inequality identifies a dual obstruction to
+  that stronger route, though it does not refute density in the weaker HP
+  norm. **Design:** characterize `D(B_0^*)` by the restriction of the
+  distribution `B^*y` to `I`, compare with `D(B^*)`, and test for endpoint-
+  sensitive graph functionals. **Dependencies:** HP-95.12, .20, .64, .68,
+  .76; Burnol's co-Poisson source model. **Acceptance:** prove equality or
+  construct a vector in `D(B_0^*)` but not `D(B^*)`; separately retain direct
+  weighted-norm density as the true HP-95.76 acceptance condition.
+  **Verification:** audit closedness, Fourier normalization, multiplier
+  adjoint and domain inclusions; a stronger-norm failure is not a weighted-
+  norm counterexample.
+
 - **Active subgate — co-Poisson weighted graph core (HP-95.76).**
   **Question:** are smooth sources supported strictly inside
   `I_a=(log(a),-log(a))` dense among all sources supported in its closure

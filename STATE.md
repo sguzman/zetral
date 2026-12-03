@@ -1,6 +1,26 @@
 # Research state
 
-## Latest research checkpoint — HP-95.76 (2026-12-03)
+## Latest research checkpoint — HP-95.77 (2026-12-03)
+
+Recast HP-95.76's zeta-weighted endpoint-density question as a closed
+Fourier-multiplier core problem using the complex symbol
+`m(t)=(1+t^2)^(1/2)zeta(1/2+it)`, with `|m|^2` equal to the graph weight.
+For the stronger standard graph norm that also controls the source `L^2`
+norm, proved the exact adjoint-domain criterion: interior smooth sources are
+a core iff the interior-test and maximal adjoint domains agree. This gives a
+sufficient route to HP-95.76 and isolates an endpoint-sensitive dual
+obstruction, but does not evaluate it; failure in the stronger norm would
+not disprove density in the requested weaker norm. Burnol's source definition
+was checked to allow closed endpoint support with an `L^2` generator. No
+density theorem, counterexample, computation, or Lean proof resulted. Details
+and sources: `research/operators/HP95-77-copoisson-endpoint-core-duality.md`.
+
+Next compare the two adjoint domains or construct a separating vector, while
+keeping the stronger-norm criterion distinct from the original weighted-norm
+question. If no tractable dual calculation emerges, pivot to the exact
+HP-95.20 quotient symmetry defect rather than extending numerical tests.
+
+## Previous research checkpoint — HP-95.76 (2026-12-03)
 
 Reduced the graph-domain question for Burnol's co-Poisson Euler operator to
 the exact Fourier norm with weight `(1+tau^2)|zeta(1/2+i tau)|^2` in

@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-03 — HP-95.77 Endpoint density as an adjoint-core problem
+
+- Recast the co-Poisson graph weight as the modulus square of the complex
+  Fourier multiplier `sqrt(1+t^2) zeta(1/2+it)` and derived an exact adjoint-
+  domain criterion for a sufficient stronger-norm core route.
+- Checked Burnol's source definition: co-Poisson generators in `L_a` are
+  supported on `[a,A]` and square-integrable.
+- The adjoint-domain comparison remains open; no density theorem,
+  counterexample, or conclusion about HP-95.20's quotient defect is claimed.
+  Full scope: `research/operators/HP95-77-copoisson-endpoint-core-duality.md`.
+
 ## 2026-12-03 — HP-95.76 Co-Poisson graph-core reduction
 
 - Derived the exact Mellin/Fourier graph norm for Burnol's co-Poisson
