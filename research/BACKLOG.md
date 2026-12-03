@@ -8,6 +8,44 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Selected next main campaign — Burnol quotient symmetry defect
+  (HP-95.20).** Pivot from the endpoint subcases to compute or falsify the
+  exact projection defect on the full declared domain. The complete question,
+  hypotheses, dependencies, acceptance criteria and verification checklist
+  are in the HP-95.20 item below. HP-95.76 remains open and is not treated as
+  solved by the smooth-source results.
+
+- **Completed almost-every-radius result — smooth trace theorem (HP-95.80).**
+  Plancherel in frequency and Ingham's fourth moment show that the fixed-
+  frequency zeta twist is `o(T log T)` along dyadic heights for almost every
+  radius. For almost every `L`, every smooth source on `[-L,L]` has finite
+  graph norm exactly when both endpoint values vanish; those zero-trace
+  sources are graph approximable by HP-95.78. The exceptional set is
+  non-effective, and this says nothing about rough sources or any prescribed
+  radius. Full proof:
+  `research/operators/HP95-80-almost-everywhere-endpoint-trace-core.md`.
+
+- **Remaining fixed-radius subcase — balanced endpoint trace (HP-95.79).** **Question:**
+  for a source smooth on `[-L,L]` with endpoint values `alpha,beta` and
+  `|alpha|=|beta|!=0`, does the zeta Euler graph norm diverge? **Hypothesis:**
+  finite norm may force both traces to vanish. **Evidence:** HP-95.79 proves
+  divergence when `|alpha|!=|beta|` by reducing the leading term to a
+  periodic-weighted second moment and using `|M_(2L)|<=M_0`; HP-95.80
+  settles the balanced case for almost every radius, leaving a possible
+  exceptional null set of fixed radii.
+  **Information gain:** a full trace theorem would identify boundary
+  conditions for smooth finite-norm sources, while a balanced finite-norm
+  example would expose a cancellation regime. **Design:** estimate
+  `integral_3^T |zeta(1/2+it)|^2 exp(2iLt) dt` at fixed `L`, including
+  rational-frequency resonances, or derive a lower bound directly for its
+  nonnegative periodic-weighted moment. **Dependencies:** HP-95.76, .78,
+  .79; Hardy–Littlewood's second moment and a critical-line upper bound.
+  **Acceptance:** settle every exceptional fixed radius, either by proving
+  divergence for all nonzero endpoint pairs or giving a rigorously finite
+  balanced example.
+  **Verification:** track the `O(T^(1/3)log^2 T)` boundary expansion error;
+  the global unweighted second moment alone does not settle the balanced case.
+
 - **Completed subcase — endpoint-vanishing smooth sources (HP-95.78).**
   Smooth sources on the closed interval that vanish at both endpoints lie in
   `H^(4/3)` after zero extension. The explicit `O(t^(1/6) log t)` critical-

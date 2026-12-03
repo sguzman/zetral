@@ -2,6 +2,36 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.80 — Almost-every-radius smooth trace theorem
+
+Plancherel in the fixed oscillation frequency and Ingham's fourth moment
+show that the zeta twisted second moment is `o(T log T)` along dyadic heights
+for almost every frequency. Combining this with the endpoint Fourier
+asymptotic proves that, for almost every interval radius, every smooth
+source with a nonzero endpoint value has infinite graph norm. HP-95.78 gives
+the converse for zero endpoint values and graph approximation. This is an
+almost-every-parameter result for smooth sources only; it does not settle the
+maximal weighted domain for any fixed radius. Full proof and sources:
+`research/operators/HP95-80-almost-everywhere-endpoint-trace-core.md`.
+
+Next pivot to the exact HP-95.20 quotient symmetry defect, retaining the
+fixed-radius HP-95.76 density question as unresolved.
+
+## HP-95.79 — Unequal endpoint magnitudes force infinite graph norm
+
+For a smooth source on `[-L,L]`, integration by parts gives leading Fourier
+boundary term `(alpha exp(iLt)-beta exp(-iLt))/(it)`. The global zeta
+second-moment asymptotic plus `|integral |zeta|^2 exp(2iLt)| <= integral
+|zeta|^2` proves the graph norm diverges whenever `|alpha| != |beta|`.
+Consequently, finite graph norm forces equal endpoint magnitudes for this
+smooth class. The balanced nonzero case needs a fixed-frequency twisted
+second-moment estimate and remains open; arbitrary maximal-domain sources
+need not have traces. Full proof:
+`research/operators/HP95-79-endpoint-trace-twisted-second-moment.md`.
+
+Next resolve the equal-magnitude case or pivot if the needed twisted moment
+is not accessible.
+
 ## HP-95.78 — Endpoint-vanishing smooth sources are graph approximable
 
 For every `G` smooth on the closed source interval and zero at both

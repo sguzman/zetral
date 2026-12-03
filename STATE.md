@@ -1,6 +1,43 @@
 # Research state
 
-## Latest research checkpoint — HP-95.78 (2026-12-03)
+## Latest research checkpoint — HP-95.80 (2026-12-03)
+
+Combined endpoint Fourier asymptotics with Plancherel in the fixed
+frequency and Ingham's fourth moment. Outside one Lebesgue-null set of
+interval radii `L`, the twisted moment
+`integral_3^T |zeta(1/2+it)|^2 exp(2iLt) dt` is `o(T log T)` along dyadic
+heights. Therefore every smooth source with any nonzero endpoint value has
+infinite co-Poisson Euler graph norm for almost every `L`; together with
+HP-95.78, smooth finite-norm sources are exactly the zero-endpoint class for
+almost every radius, and that class is graph-approximable. The exceptional
+set is non-effective, and this does not prove full maximal-domain density
+for any fixed radius. Full derivation:
+`research/operators/HP95-80-almost-everywhere-endpoint-trace-core.md`.
+
+Next pivot to the independent HP-95.20 quotient symmetry defect and its
+projection-domain compatibility. Keep HP-95.76 endpoint density open; the
+almost-every-parameter smooth-source result does not settle the fixed-
+parameter problem.
+
+## Previous research checkpoint — HP-95.79 (2026-12-03)
+
+For a source smooth on the closed log interval with endpoint values
+`alpha=G(-L)` and `beta=G(L)`, integration by parts reduces the leading
+graph integral to the zeta second moment weighted by
+`|alpha exp(iLt)-beta exp(-iLt)|^2`. The unconditional Hardy–Littlewood
+second-moment asymptotic and `|M_(2L)(T)|<=M_0(T)` show that unequal endpoint
+magnitudes force infinite graph norm. Thus finite graph norm for such a
+smooth source requires `|alpha|=|beta|`. HP-95.78 proves approximation when
+both values are zero. The balanced nonzero case and all rough maximal-domain
+sources remain unresolved; this is not full endpoint density. Full derivation
+and sources: `research/operators/HP95-79-endpoint-trace-twisted-second-moment.md`.
+
+Next investigate the balanced nonzero trace through its fixed-frequency
+twisted second moment. Separately, do not assume arbitrary finite-norm
+sources have classical traces; HP-95.77's adjoint comparison remains an
+alternative route. HP-95.76 is still open.
+
+## Previous research checkpoint — HP-95.78 (2026-12-03)
 
 Proved a concrete subcase of the HP-95.76 weighted-core question: every
 source smooth on the closed log interval and vanishing at both endpoints has

@@ -1,5 +1,27 @@
 # Research history
 
+## 2026-12-03 — HP-95.80 Almost-every-radius smooth trace theorem
+
+- Combined Plancherel in the oscillation frequency with Ingham's fourth
+  moment to prove the fixed-frequency zeta twist is `o(T log T)` along
+  dyadic heights for almost every frequency.
+- Consequently, for almost every log-interval radius, a smooth source has
+  finite Euler graph norm exactly when both endpoint values vanish; the
+  zero-trace sources are graph-approximable by HP-95.78. This is not a
+  fixed-radius result or a theorem for rough sources. Full derivation:
+  `research/operators/HP95-80-almost-everywhere-endpoint-trace-core.md`.
+
+## 2026-12-03 — HP-95.79 Unequal endpoint magnitudes are inadmissible
+
+- For a smooth closed-interval source, reduced the leading graph integral to
+  a zeta second moment with periodic factor
+  `|alpha exp(iLt)-beta exp(-iLt)|^2`. The Hardy–Littlewood second moment
+  and `|M_(2L)|<=M_0` prove divergence whenever the endpoint magnitudes
+  differ, so finite graph norm forces equal magnitudes in this smooth class.
+- The balanced nonzero case remains unresolved and needs a fixed-frequency
+  twisted-moment estimate; no full density claim follows. Full derivation:
+  `research/operators/HP95-79-endpoint-trace-twisted-second-moment.md`.
+
 ## 2026-12-03 — HP-95.78 Endpoint-vanishing sources are graph approximable
 
 - Proved every source smooth on the closed log interval and zero at both

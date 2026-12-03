@@ -63,8 +63,9 @@ to convergence in `q_G`.
 This proof uses no endpoint cutoff boundedness in the zeta-weighted space.
 The source endpoint conditions are essential to the stated Sobolev argument:
 if an endpoint value is nonzero, the zero extension has a jump and need not
-belong to `H^(4/3)`. No claim is made that such a source has infinite
-`q_G`; the present upper-bound argument simply does not cover it.
+belong to `H^(4/3)`. HP-95.79 separately proves infinite graph norm when the
+two endpoint values have unequal magnitudes. The balanced nonzero case is
+still unresolved.
 
 ## Verification and limits
 
