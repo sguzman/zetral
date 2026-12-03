@@ -1,6 +1,6 @@
 # November 2026 Lean RH proof: verification status and Zetral impact
 
-Date checked: 2026-12-02. This is an external-status audit, not an
+Date checked: 2026-12-03. This is an external-status audit, not an
 independent reproduction of the formal build or proof.
 
 ## What primary sources now report
@@ -64,3 +64,29 @@ correspondence, and explanatory analysis of the proof's structural ideas.
 
 No Zetral theorem, operator construction, Lean build, source download, or
 independent proof audit is claimed here. No novelty claim is made.
+
+## 2026-12-03 targeted exposition and transfer check
+
+M. O. Rubinstein's Waterloo index was rechecked. Its 27 November shortened
+proof outline says it states and sketches Theorems A, B, and C but does not
+prove them in the exposition. The longer working guide reduces RH to a main
+inequality and thirteen classical hypotheses, but says that it does not
+prove the main inequality outright. These are exposition boundaries, not
+gaps in the formally checked Lean proof.
+
+The parked `research/alpoge-integration` branch was fetched and inspected
+read-only at `9870584c`; it remains explicitly parked. Its transfer map
+correctly separates the arithmetic lattice determinant/covolume argument
+from Zetral's Fredholm/Sonine Gram formulas and demands an exact map,
+normalization, and domain-compatible identity before any transfer. This
+review found none. In particular, “Gram determinant” is not a mathematical
+intertwiner: no common Hilbert space, quadratic form identity, or limiting
+operator has been supplied. The proposed determinant and Weil-positivity
+campaigns remain unactivated. The active operator investigation and its
+backlog are unchanged apart from recording this literature context.
+
+Additional sources checked:
+
+- M. O. Rubinstein, [Alpöge/Claude proof index](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/), accessed 2026-12-03; includes the [shortened proof outline](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf) and longer working guide.
+- B. Liu, [On a complete written proof of the Riemann Hypothesis](https://arxiv.org/abs/2611.38136), submitted 2026-11-27; follows the shortened arrangement and presents a literature-based written account.
+- Parked branch [transfer map](https://github.com/sguzman/zetral/blob/research/alpoge-integration/research/alpoge/zetral-connections.md) and [proof architecture](https://github.com/sguzman/zetral/blob/research/alpoge-integration/research/alpoge/proof-architecture.md), head `9870584c` at inspection.

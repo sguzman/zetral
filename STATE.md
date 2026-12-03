@@ -1,5 +1,30 @@
 # Research state
 
+## HP-95.133 — Odd center jet is generalized, not a kernel mode (2026-12-03)
+
+The bounded first Mellin derivative at `1/2` is nonzero on the odd part of
+`K_a`, by a co-Poisson source with two vanishing endpoint moments. Its
+Riesz vector `y_1` satisfies `S_K^* y_1=i y_0`, where `y_0` is the known
+nonzero even center-evaluation vector. Thus this natural odd candidate is
+in the adjoint domain but not its kernel; the odd kernel remains open.
+Manual, conditional on HP-95.99's evaluator continuation and HP-95.12's
+multiplier identity. Full argument:
+`research/operators/HP95-133-odd-center-jet-is-generalized-adjoint-mode.md`.
+
+Next seek odd adjoint-kernel vectors outside the finite center-jet chain;
+test candidates against both parity sectors.
+
+## External RH status update — 2026-12-03
+
+The Lean FRO and Mathlib Initiative jointly certified Alpöge's formal RH
+proof on 2026-11-21; Zetral has not independently rebuilt or audited it.
+This changes the context of the mission: the Hilbert–Pólya target is now an
+independent spectral realization and correspondence, not the first proof
+of RH. The parked branch's arithmetic lattice Gram determinant has no
+identified exact map to HP-95's Fredholm/Sonine Gram objects, so its
+determinant suggestion remains parked. No campaigns were activated. Source
+review and limits: `research/literature/2026-12-rh-lean-verification-and-zetral-impact.md`.
+
 ## HP-95.132 — Independent estimate audit (2026-12-03)
 
 Direct kernel estimates confirm HP-95.131's weighted Mellin composition
@@ -34,9 +59,10 @@ The corrected `.#hp03` run was retried in this batch and again could not
 start because the Lix/Nix daemon socket is unavailable; no new numerical
 output was produced.
 
-Next audit the weighted Mellin functional estimates and selected phases
-independently, then determine whether either exceptional set contains
-`a=1/2`.
+HP-95.132 completed the weighted-functional and phase audit. The next
+scale-specific test is the corrected `a=1/2` interval evaluation when the
+local Nix daemon is available; meanwhile pursue the odd adjoint-kernel
+question beyond the generalized center-jet chain in HP-95.133.
 
 ## Latest Mellin-side parameter audit — HP-95.130 (2026-12-03)
 

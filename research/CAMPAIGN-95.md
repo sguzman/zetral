@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.133 — Odd center jet is not an adjoint-kernel obstruction
+
+The first Mellin derivative at the center is a bounded, nonzero odd
+functional on `K_a`, but differentiating the Euler-generator multiplier
+shows its Riesz vector satisfies `S_K^* y_1=i y_0`, where `y_0` is the
+known nonzero even center-evaluation mode. Thus it is a generalized
+adjoint mode, not an odd kernel vector. The nonzero restriction is witnessed
+by co-Poisson sources with their two local-constant moments set to zero.
+Manual argument conditional on the evaluator continuation and multiplier
+identity; full note:
+`research/operators/HP95-133-odd-center-jet-is-generalized-adjoint-mode.md`.
+
+The remaining odd `ker(S_K^*)` is not classified. Search beyond the finite
+center-jet chain and check the full adjoint condition in both parity sectors.
+
 ## HP-95.132 — Explicit audit bounds for the generic parity witnesses
 
 The `O_s(a^5)` weighted Mellin functional estimate and `O(a^9)` source

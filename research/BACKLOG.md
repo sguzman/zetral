@@ -28,6 +28,12 @@ evaluator is nonzero on `K0`, whereas `P_K(P1)` is orthogonal to `K0`; hence
 that adjoint mode cannot obstruct the projected derivative channel, at any
 `0<a<1`. Other even and odd modes remain open.
 
+**HP-95.133 center-jet disposition (2026-12-03):** The first Mellin
+derivative at `1/2` is a bounded nonzero odd functional on `K_a`, but its
+Riesz vector is a generalized adjoint vector satisfying `S_K^*y_1=i y_0`,
+not a kernel vector. The co-Poisson moment argument is recorded in
+`research/operators/HP95-133-odd-center-jet-is-generalized-adjoint-mode.md`.
+
 - **Question/hypothesis:** characterize the remaining `ker(S_K^*)`, with
   special attention to odd parity, and decide whether it intersects
   `P_K(P1)`.
@@ -45,6 +51,16 @@ The recorded Arb values used `-P0 q` rather than `P0 q`; they are retained
 as historical output only. Correct the run before asserting `alpha_±<1`.
 HP-95.86 still proves `alpha_±>0` at every scale. Details:
 `experiments/results/hp95-125-parity-projection-witness.txt`.
+
+**Literature context (2026-12-03; no campaign activated):** The Lean FRO and
+Mathlib Initiative have certified the external formal proof of RH. This
+does not supply a Hilbert–Pólya operator or spectral correspondence, so the
+operator mission remains meaningful while RH-first routes should be
+described as explanatory or spectral work. A read-only review of the parked
+Alpöge branch found its arithmetic Gram determinant concerns lattice
+divisibility/covolume; no exact bridge to Zetral's Fredholm determinant is
+known. Details and primary sources:
+`research/literature/2026-12-rh-lean-verification-and-zetral-impact.md`.
 
 - **Question/hypothesis:** determine whether either parity Riesz vector's
   nonzero `K_a` projection lies in `ker(S_K^*)` and obstructs the derivative

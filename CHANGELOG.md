@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-03 — HP-95.133 odd center-jet audit
+
+Showed the first Mellin derivative at the center is a nonzero odd
+functional on `K_a`, but its Riesz vector maps under `S_K^*` to `i` times
+the known even center mode. This is a generalized adjoint chain, not a new
+odd kernel obstruction. Manual and conditional; other odd kernel modes
+remain open. Details:
+`research/operators/HP95-133-odd-center-jet-is-generalized-adjoint-mode.md`.
+
 ## 2026-12-03 — HP-95.132 Explicit witness estimate audit
 
 Independently derived explicit kernel bounds for the weighted Mellin
