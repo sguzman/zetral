@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**New HP-95.106 result (2026-12-04):** Burnol's weighted Paley–Wiener
+theorems plus the zeta growth bound imply compact graph embedding for the
+co-Poisson generator restriction at every scale. The self-adjoint extension
+has compact resolvent exactly when its von Neumann boundary map is compact;
+for the parity extension this is `J_F(u)=u+Fu`. Infinite deficiency alone
+neither proves nor precludes compact resolvent. Exact deficiency size and
+compactness of `J_F` remain open. Details:
+`research/operators/HP95-106-compact-source-graph-embedding.md`.
+
 **New HP-95.105 result (2026-12-04):** At generic scales, the dense
 co-Poisson restriction has equal, nonzero deficiency indices, paired by
 cosine involution. This yields an abstract parity-coupled self-adjoint
@@ -14,24 +23,22 @@ is not the HP-95.20 quotient, and no discreteness or zero/eigenvalue map is
 shown. Next investigate explicit deficiency data and resolvent compactness.
 Details: `research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
 
-- **Generic extension spectral gate (HP-95.105 follow-up).**
-  **Hypothesis:** the parity-coupled extension may have compact resolvent
-  and a boundary description that can be compared with zero evaluators;
-  neither is established. **Prerequisites:** HP-95.90/.104/.105, the
-  weighted Mellin source model in HP-95.14/.76, and von Neumann extension
-  theory. **Information gain:** compact resolvent would yield discrete
-  spectrum and make a spectral comparison meaningful; a bounded graph
-  sequence with no norm-convergent subsequence would rule out this route.
-  **Design/falsification:** characterize the deficiency kernels in source
-  coordinates, then prove compact embedding of the extension graph domain
-  or construct an explicit Weyl-type escaping sequence. Compare any
-  resulting eigenvalue condition with Burnol's evaluator system only after
-  the domain calculation. **Dependencies:** HP-95.14, .76, .90, .104, .105.
-  **Acceptance:** a rigorous compact-resolvent proof or a verified sequence
-  disproving compactness, plus an explicit deficiency-space description.
-  **Verification:** audit the Mellin multiplier sign, closed extension
-  domain, and sequence bounds in both graph and Hilbert norms; distinguish
-  spectral symmetry from a zeta-zero correspondence.
+- **Selected next — parity boundary-map compactness (HP-95.106 follow-up).**
+  **Question:** is `J_F:N_+→P_a`, `u↦u+Fu`, compact at generic scales?
+  **Hypothesis:** compactness is possible despite infinite deficiency;
+  neither outcome is established. **Prerequisites:** HP-95.90/.104–.106,
+  the weighted Mellin source model in HP-95.14/.76, and von Neumann
+  extension theory. **Information gain:** this decides compact resolvent
+  for the parity extension because the base restriction has compact graph
+  embedding. **Design/falsification:** characterize deficiency vectors in
+  source coordinates; estimate the angle between `N_+` and `F N_+`, or find
+  a bounded sequence in `N_+` whose `u+Fu` images have no convergent
+  subsequence. Compare any eigenvalue condition with Burnol evaluators only
+  after proving domain membership. **Dependencies:** HP-95.14, .76, .90,
+  .104–.106. **Acceptance:** proof or disproof of compactness of `J_F`,
+  preferably with the deficiency dimension. **Verification:** check the
+  adjoint and extension domains and all estimates in the weighted source
+  norm; distinguish discrete symmetric spectrum from a zeta-zero map.
 
 **New HP-95.104 result (2026-12-04):** Burnol's published filtration
 theorem implies `closure(Dom(A_0) intersect P_a)=P_a` for all but at most

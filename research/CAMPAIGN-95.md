@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.106 — Compact graph embedding and boundary criterion
+
+Burnol's weighted Paley–Wiener results imply every source in the maximal
+co-Poisson generator domain has zero extension in `H^1(R)` and vanishing
+endpoint traces. A closed-graph estimate controls the source `H^1` norm by
+the operator graph norm. The zeta growth bound and Rellich compactness then
+show that the original restriction has compact graph embedding at every
+scale, as does its closure. For any von Neumann extension, compact
+resolvent is equivalent to compactness of the boundary embedding
+`J_U(u)=u+Uu`; finite deficiency is sufficient, while infinite deficiency
+alone decides nothing. For HP-95.105 the remaining test is `J_F`. No exact
+deficiency dimension, compact resolvent, or zeta-zero correspondence is
+established. Full proof and references:
+`research/operators/HP95-106-compact-source-graph-embedding.md`.
+
+Next characterize the deficiency space and prove or disprove compactness
+of `J_F`; continue the HP-95.20 quotient-domain defect separately.
+
 ## HP-95.105 — Parity-coupled self-adjoint extension at generic scales
 
 Combining HP-95.104's generic density result with HP-95.90's nonreal

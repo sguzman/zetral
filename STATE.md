@@ -1,5 +1,23 @@
 # Research state
 
+## Latest operator checkpoint — HP-95.106 (2026-12-04)
+
+Proved that every source in the maximal co-Poisson generator domain has a
+zero extension in `H^1(R)` and hence lies in `H^1_0((-log(1/a),log(1/a)))`.
+The proof uses Burnol's weighted Paley–Wiener theorems and a closed-graph
+bound from the weighted type norm to ordinary `L^2`. Together with the
+critical-line upper bound for zeta and Rellich compactness, this proves the
+graph embedding of the co-Poisson restriction into `P_a` is compact at
+every scale, and the same for its closure. For any von Neumann extension,
+compact resolvent is therefore equivalent to compactness of its boundary
+map `J_U(u)=u+Uu`; for the parity extension this is `J_F`. Infinite
+deficiency alone does not determine compactness. The exact deficiency size,
+compactness of `J_F`, and any zeta-zero spectral correspondence remain
+open. Details and sources: `research/operators/HP95-106-compact-source-graph-embedding.md`.
+
+Next determine whether `J_F` is compact or construct a bounded sequence
+showing failure; pursue the HP-95.20 quotient defect independently.
+
 ## Latest operator checkpoint — HP-95.105 (2026-12-04)
 
 For every generic parameter covered by HP-95.104, the dense symmetric
