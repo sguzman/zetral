@@ -6,6 +6,24 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.123 parity projection formula (2026-12-03):** For
+`b_±=(b_1±b_0)/sqrt(2)` and `r_±=P_(P_a)b_±`,
+`P_K r_±=r_±-alpha_±b_±`, where
+`alpha_±=||r_±||²/||b_±||²`. Zero projection is exactly `alpha_±=1`;
+otherwise adjoint-kernel membership is still required. Details:
+`research/operators/HP95-123-parity-projection-scalars.md`.
+
+- **Question/hypothesis:** evaluate the exact ratios and determine whether
+  either nonzero projected line lies in `ker(S_K^*)`.
+- **Prerequisites/dependencies:** HP-95.25, .87, .89, .120-.123; weighted
+  source-domain adjoint equation.
+- **Information gain/design:** use the norm-convergent Fredholm formula
+  for `||b_±||²` and evaluate `||r_±||²`; alternatively rule out
+  `b_± in P_a` via zero-evaluator data. Then solve the parity adjoint test.
+- **Acceptance/verification:** rigorous scalar bounds/equalities with tail
+  control, plus an exact adjoint-domain argument for nonzero projections.
+  Do not treat positivity of the Gram matrix as a value for either ratio.
+
 **HP-95.122 parity localization (2026-12-03):** The known center-evaluation
 mode is cosine-even, so it can obstruct only the even line of `P1`. The odd
 line remains open through zero projection or another odd adjoint-kernel

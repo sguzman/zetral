@@ -1,0 +1,75 @@
+# HP-95.123 — Scalar formulas for the parity projections into the Sonine space
+
+Date: 2026-12-03. Status: the two projections `P_K(P1_+)` and
+`P_K(P1_-)` each reduce to an explicit scalar multiple of a known parity
+Riesz vector minus a scalar multiple of the corresponding local-constant
+Riesz vector. Their vanishing is an exact one-scalar test in each parity.
+The scalar values, and membership in `ker(S_K^*)` when nonzero, remain open.
+
+## The Riesz geometry
+
+Work in `L=L_a`, let `K=K_a=ker Gamma` for the onto local-constant map
+`Gamma(f)=(c_f,c_(F_+f))`, and let `P=P_a`. As in HP-95.25/.87/.89, let
+`b_1,b_0` be the Riesz vectors of the two coordinates, and set
+
+    b_+=(b_1+b_0)/sqrt(2),   b_-=(b_1-b_0)/sqrt(2),
+    r_+=P b_+,               r_-=P b_-.
+
+Then `K^perp` inside `L` is `span{b_+,b_-}`. The vectors `b_+,b_-` are
+nonzero, orthogonal, and have opposite `F_+` parity. The vectors `r_+,r_-`
+are nonzero, orthogonal, and span the corresponding one-dimensional
+parity lines `P1_+,P1_-` by HP-95.89. Since `K` and `P1` are invariant
+under `F_+`, their orthogonal projections preserve these parity lines.
+
+## Projection formula and scalar test
+
+The projection onto `K` within `L` is the identity minus the projection
+onto `K^perp`. Opposite parity makes the latter projection diagonal on
+`r_+` and `r_-`. For each sign,
+
+    P_K r_± = r_± - alpha_± b_±,
+    alpha_± = ||r_±||^2 / ||b_±||^2,                  (1)
+
+because `<r_±,b_±>=<P b_±,b_±>=||r_±||^2` in the linear-first
+convention. Hence
+
+    0 < alpha_± <= 1,
+    ||P_K r_±||^2 = ||r_±||^2 (1-alpha_±).             (2)
+
+In particular `P_K r_±=0` exactly when `alpha_±=1`, equivalently
+`b_±` belongs to `P_a`. This is the parity-diagonal form of the
+eigenvalue-one obstruction in HP-95.120. If `alpha_±<1`, the projected
+residue line is nonzero and is spanned by the explicit vector in (1).
+
+Combining (1) with HP-95.121 gives the exact parity tests
+
+    p_± in (R A_0(D_K))^perp
+       iff P_K r_±=0 or P_K r_± is a nonzero vector in ker(S_K^*),
+
+for any nonzero generator `p_±` of `P1_±`. The zero case is completely
+separated from the adjoint-kernel case. HP-95.122 shows that the known
+center mode can address only the even test; the odd test requires a separate
+odd adjoint-kernel analysis.
+
+## What is still unknown
+
+HP-95.25 supplies a convergent Fredholm formula for the Gram matrix of
+`b_1,b_0`, so `||b_±||^2` has an exact norm-convergent representation.
+HP-95.89 gives `||r_±||^2=d±c`, but the Fredholm/projection quantities
+`d,c` have not been evaluated. Thus (1) does not yet decide whether either
+projection vanishes. Even when nonzero, it does not prove that the vector
+lies in `ker(S_K^*)`.
+
+## Verification and next step
+
+The formula is finite-dimensional orthogonal projection using the exact
+Riesz representation of `ker Gamma`; equations (1)–(2) are direct inner
+product calculations. This is a manual derivation from HP-95.25, .87,
+.89, .120-.122. No numerical evaluation, Lean proof, independent human
+review, derivative-range conclusion, self-adjointness, or spectral
+correspondence is claimed.
+
+Next evaluate `alpha_±` with the Fredholm series and rigorous tails, or
+prove `b_±` cannot belong to `P_a` by a Mellin zero-evaluator argument.
+Then test the nonzero vectors from (1) against the parity components of
+`ker(S_K^*)` using the weighted derivative-domain description.

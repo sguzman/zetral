@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.123 — Parity projection scalars (2026-12-03)
+
+The projected residue generators have exact formulas
+`P_Kr_±=r_±-alpha_±b_±`, where
+`alpha_±=||r_±||²/||b_±||²`. Vanishing is equivalent to the corresponding
+eigenvalue-one case in HP-95.120; values and adjoint-kernel membership are
+open. Details: `research/operators/HP95-123-parity-projection-scalars.md`.
+
+Evaluate both ratios from the Fredholm Gram data, then test the remaining
+nonzero parity vectors against `ker(S_K^*)`.
+
 ## HP-95.122 — Parity localization of the derivative obstruction (2026-12-03)
 
 The center Mellin evaluator at `1/2` is fixed by the cosine involution, so

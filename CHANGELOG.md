@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-03 — HP-95.123 Parity-resolved projection formulas
+
+- Expressed each projection of the residue channel into `K_a` as
+  `P_Kr_±=r_±-alpha_±b_±`, with an exact scalar ratio of projected to
+  ambient Riesz norms.
+- The zero-projection case is the parity-specific eigenvalue-one case of
+  HP-95.120. The ratios and nonzero adjoint-kernel tests remain open. Full
+  derivation: `research/operators/HP95-123-parity-projection-scalars.md`.
+
 ## 2026-12-03 — HP-95.122 Center adjoint obstruction is parity-localized
 
 - The center Mellin evaluator is fixed by the cosine involution, so its

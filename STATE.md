@@ -1,5 +1,17 @@
 # Research state
 
+## Latest parity projection formulas — HP-95.123 (2026-12-03)
+
+Each parity projection of the two-dimensional residue channel into `K_a`
+is `P_K r_±=r_±-alpha_±b_±`, with
+`alpha_±=||r_±||²/||b_±||² in (0,1]`. It vanishes exactly when
+`alpha_±=1`, the parity-specific eigenvalue-one case of HP-95.120. The
+scalars and nonzero projected-vector membership in `ker(S_K^*)` remain
+unknown. Details: `research/operators/HP95-123-parity-projection-scalars.md`.
+
+Evaluate the two Fredholm ratios and keep zero projection separate from
+adjoint-kernel membership.
+
 ## Latest parity localization — HP-95.122 (2026-12-03)
 
 The known center-evaluation vector in `ker(S_K^*)` is cosine-even. Thus its
