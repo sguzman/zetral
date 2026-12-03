@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.82 — Adjoint evaluator chains split across parity blocks
+
+The known zero-evaluator eigenvectors and generalized chains of the
+quotient adjoint split into coupled even/odd block-adjoint vectors under
+HP-95.81's cosine involution. In block notation `T*=[[0,A*],[B*,0]]`; for an
+adjoint eigenvector of eigenvalue `lambda`, its parity components satisfy
+`B* v_+=lambda v_-` and `A* v_-=lambda v_+`. The same split holds for
+generalized chains, including their domain conditions. This identifies the
+adjoint block data relevant to a future extension, but does not prove either
+symmetry inclusion or put evaluator vectors in `Dom(T)`. Full derivation:
+`research/operators/HP95-82-adjoint-evaluator-parity-blocks.md`.
+
+Next compute the actual defect on one even and one odd vector in the
+operator domain. Keep adjoint-domain evaluator data separate from those test
+vectors.
+
 ## HP-95.81 — Quotient symmetry reduces to the cross-parity block
 
 HP-95.21's cosine-transform involution `J` preserves the dense quotient

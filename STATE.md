@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.82 (2026-12-03)
+
+Applied the cosine parity involution to the known adjoint evaluator chains.
+The quotient adjoint has the off-diagonal block form `[[0,A*],[B*,0]]`; each
+evaluator eigenvector and generalized chain splits into coupled even/odd
+adjoint-block vectors. For nonzero eigenvalues both parity components are
+nonzero, and the corresponding block-adjoint compositions have eigenvalue
+`lambda^2` on those vectors. This is an exact adjoint-domain statement, not
+symmetry: evaluator vectors are still not known to lie in `Dom(T)`, and the
+cross-parity defect remains unevaluated. Details:
+`research/operators/HP95-82-adjoint-evaluator-parity-blocks.md`.
+
+Next seek an explicit pair in `Dom(A_0) intersect L_a` for the cross-block
+defect. Use the adjoint block identities only to specify extension-domain
+requirements; do not treat adjoint eigenvectors as operator-domain vectors.
+
 ## Latest research checkpoint — HP-95.81 (2026-12-03)
 
 Applied the cosine-transform involution from HP-95.21 to HP-95.20's exact

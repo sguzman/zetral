@@ -8,6 +8,13 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Completed structural follow-up — adjoint evaluator parity blocks
+  (HP-95.82).** The cosine involution splits every known adjoint evaluator
+  eigenvector/generalized chain into coupled vectors in the two block-adjoint
+  domains. This specifies extension-domain obligations but does not supply
+  the operator-domain inclusion needed for symmetry. Full derivation:
+  `research/operators/HP95-82-adjoint-evaluator-parity-blocks.md`.
+
 - **Completed structural reduction — quotient defect parity (HP-95.81).**
   The cosine involution `J` preserves the quotient domain and anticommutes
   with `T`, so the exact defect vanishes for same-parity pairs. In block

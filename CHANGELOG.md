@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-03 — HP-95.82 Adjoint evaluator chains split across parity blocks
+
+- Derived the block form of the quotient adjoint from the cosine involution.
+  Each known evaluator eigenvector and generalized chain has coupled even
+  and odd components in the respective block-adjoint domains; nonzero
+  eigenvalues induce the corresponding `lambda^2` composition identities.
+- This records the exact adjoint data needed by any extension, but does not
+  establish symmetry or operator-domain inclusion. Full derivation:
+  `research/operators/HP95-82-adjoint-evaluator-parity-blocks.md`.
+
 ## 2026-12-03 — HP-95.81 Quotient defect is cross-parity only
 
 - Used the quotient cosine involution and Euler anticommutation to show the
