@@ -6,6 +6,32 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.116 result (2026-12-03):** At generic scales, the `K0` symmetric
+restriction has deficiency indices `(n,n)` with `1<=n<=3`. The lower bound
+projects the co-Poisson restriction's index-one vector past the removed
+moment span; the upper bound follows from the three local exponential
+solutions for the constrained-test adjoint equation. Determine which
+coefficient triples are globally realizable and calculate the Green form.
+Details: `research/operators/HP95-116-generic-k0-deficiency-bound.md`.
+
+- **Question/hypothesis:** which of `c0,c+,c-` in HP-95.116's local
+  distribution equation are compatible with a global weighted source
+  `g=F^(-1)(w Fy)` and the two Sonine constraints? The local dimension-three
+  bound may be strict because of global range conditions.
+- **Prerequisites/dependencies:** HP-95.86, .104, .108, .109, .115, .116;
+  Burnol's weighted Paley-Wiener model and the exact source/adjoint pairing.
+- **Information gain/design:** an exact range characterization would pin
+  the deficiency index and determine the dimension of the boundary space
+  contributing to the `K0` Green form. Derive global transform constraints
+  on the three local ODE coefficients; seek an explicit independent family
+  of deficiency vectors as a countercheck against any upper-bound-only
+  inference.
+- **Acceptance/verification:** prove the exact index on every generic scale
+  (or identify a sharper scale condition); verify each proposed vector lies
+  in `K0`, satisfies the full adjoint identity on the actual weighted graph
+  domain, and is linearly independent. Then compare its Green form with the
+  HP-95.113 rank-two term. Do not infer quotient symmetry from the index.
+
 **HP-95.114 result (2026-12-03):** The domain
 `Dom(A_0) intersect K_a` is Hilbert-dense in `K_a` at every `0<a<1`.
 Correct two-moment subtraction from HP-95.86's fixed smooth co-Poisson

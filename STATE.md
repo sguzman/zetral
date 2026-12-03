@@ -1,5 +1,20 @@
 # Research state
 
+## Latest operator bound — HP-95.116 (2026-12-03)
+
+For generic scales from HP-95.104, the densely defined symmetric
+`S0=A_0|_(Dom(A_0) intersect K0)` has equal deficiency indices with
+`1 <= n_+=n_- <= 3`. The lower bound projects the one-dimensional `i`
+deficiency vector of the co-Poisson restriction; its local `e^(-x)` profile
+cannot lie in the two moment directions `e^(+/-x/2)`. The upper bound maps
+the constrained-test adjoint equation into the three-dimensional solution
+space spanned by `e^(-x),e^(x/2),e^(-x/2)`. Exact index and quotient-boundary
+cancellation remain unresolved. Details:
+`research/operators/HP95-116-generic-k0-deficiency-bound.md`.
+
+Next determine realizable source coefficients to sharpen the index bound,
+then compare the residual Green form with HP-95.113's rank-two term.
+
 ## Latest operator reduction — HP-95.115 (2026-12-03)
 
 At every generic scale where HP-95.104 gives density in `P_a`, the same
@@ -12,8 +27,9 @@ exactly the Green boundary form of `S0^*` on projected domain vectors. If
 essential self-adjointness nor a nonzero boundary value is established.
 Details: `research/operators/HP95-115-k0-residual-boundary-form.md`.
 
-Next determine the deficiency indices of `S0` or exhibit a nonzero residual
-on actual domain vectors, then compare it with HP-95.113's rank-two term.
+HP-95.116 bounds the indices by `(n,n)` with `1<=n<=3`. Next sharpen the
+index and compare the residual form on actual vectors with HP-95.113's
+rank-two term.
 
 ## Latest operator checkpoint — HP-95.114 (2026-12-03)
 
@@ -25,8 +41,8 @@ functionals are continuous. This is Hilbert-norm density, not graph-core
 density and not density in `K_a intersect P_a`. Details:
 `research/operators/HP95-114-sonine-domain-density.md`.
 
-HP-95.115 gives the generic `K0` restriction interpretation; its deficiency
-and graph-domain behavior remain open.
+HP-95.116 bounds its generic deficiency indices by `(n,n)` with `1<=n<=3`;
+the exact value and graph-domain behavior remain open.
 
 ## Latest operator audit — HP-95.113 (2026-12-03)
 

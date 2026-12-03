@@ -3857,3 +3857,12 @@ the HP-95.113 residual is its Green boundary form. Essential
 self-adjointness would kill that term, but the deficiency indices remain
 unknown. Full derivation:
 `research/operators/HP95-115-k0-residual-boundary-form.md`.
+
+## 2026-12-03 — HP-95.116 Generic `K0` deficiency bound
+
+For generic scales, bounded the deficiency indices of the doubly constrained
+Sonine/co-Poisson restriction by `1<=n_+=n_-<=3`. The lower bound is inherited
+by projecting the larger restriction's index-one vector; the upper bound
+uses the three-dimensional local ODE solution space for constrained tests.
+The exact index and quotient-boundary cancellation remain open. Full proof:
+`research/operators/HP95-116-generic-k0-deficiency-bound.md`.

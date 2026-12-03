@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.116 — Generic deficiency bound for `K0` (2026-12-03)
+
+At every generic scale covered by HP-95.104, the symmetric `K0` restriction
+has equal deficiency indices and `1 <= n_+=n_- <= 3`. A nonzero deficiency
+vector survives projection from the larger co-Poisson restriction because
+its local source profile `e^(-x)` is independent of the two moment profiles
+`e^(+/-x/2)`. Conversely, constrained smooth tests give a three-dimensional
+ODE solution space, and negative-Sobolev regularity plus HP-95.115 density
+makes the coefficient map injective. Exact indices and possible cancellation
+with HP-95.113's rank-two term remain open. Full derivation:
+`research/operators/HP95-116-generic-k0-deficiency-bound.md`.
+
+Next characterize which coefficient triples extend to global weighted
+source vectors; then evaluate the total quotient defect.
+
 ## HP-95.115 — Generic `K0` residual as an adjoint boundary form (2026-12-03)
 
 For parameters covered by HP-95.104, finite-dimensional correction gives
@@ -13,8 +28,8 @@ vectors. Essential self-adjointness of `S0` would force that residual to
 vanish; its indices and boundary form are not determined. Full derivation:
 `research/operators/HP95-115-k0-residual-boundary-form.md`.
 
-Next calculate the deficiency indices of `S0` or find an admissible nonzero
-boundary value, then check possible cancellation with the rank-two channel.
+HP-95.116 now bounds the indices by `(n,n)`, `1<=n<=3`. Next determine the
+exact index and check possible cancellation with the rank-two channel.
 
 ## HP-95.114 — Hilbert density of Sonine operator-domain vectors (2026-12-03)
 
