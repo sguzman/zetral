@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-03 — HP-95.122 Center adjoint obstruction is parity-localized
+
+- The center Mellin evaluator is fixed by the cosine involution, so its
+  known zero-adjoint mode lies in the even sector and can affect only the
+  even line of the two-dimensional residue channel.
+- The odd line remains unresolved through zero projection or a separate odd
+  adjoint-kernel mode. This narrows the question without deciding the
+  derivative range. Full derivation:
+  `research/operators/HP95-122-parity-localization-of-derivative-obstruction.md`.
+
 ## 2026-12-03 — HP-95.84 Rational-log twists force zero endpoint values
 
 - Applied the Balasubramanian–Conrey–Heath-Brown mean-square theorem to a

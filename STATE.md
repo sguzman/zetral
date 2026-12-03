@@ -1,5 +1,16 @@
 # Research state
 
+## Latest parity localization — HP-95.122 (2026-12-03)
+
+The known center-evaluation vector in `ker(S_K^*)` is cosine-even. Thus its
+contribution to HP-95.121's derivative-range obstruction can occur only in
+the one-dimensional even part of `P1`. The odd part remains open through
+either a zero projection (HP-95.120) or a different odd adjoint-kernel
+vector. Details: `research/operators/HP95-122-parity-localization-of-derivative-obstruction.md`.
+
+Next evaluate the even and odd projections separately and keep zero
+projection distinct from a nonzero adjoint-kernel obstruction.
+
 ## Latest derivative-channel criterion — HP-95.121 (2026-12-03)
 
 The orthogonal complement of `R A_0(D_K)` in `P1` is exactly

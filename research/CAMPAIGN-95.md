@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.122 — Parity localization of the derivative obstruction (2026-12-03)
+
+The center Mellin evaluator at `1/2` is fixed by the cosine involution, so
+its known adjoint-kernel obstruction can meet the projected residue channel
+only in `P1_+`. The odd line can still fail through a zero projection or an
+independent odd adjoint-kernel vector. Details:
+`research/operators/HP95-122-parity-localization-of-derivative-obstruction.md`.
+
+Compute the two parity projections or sharpen the parity components of
+`ker(S_K^*)`; do not infer nonzero projection or range surjectivity.
+
 ## HP-95.121 — Derivative-channel range criterion (2026-12-03)
 
 The orthogonal complement of `R A_0(D_K)` in `P1` is

@@ -6,6 +6,24 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.122 parity localization (2026-12-03):** The known center-evaluation
+mode is cosine-even, so it can obstruct only the even line of `P1`. The odd
+line remains open through zero projection or another odd adjoint-kernel
+vector. Details: `research/operators/HP95-122-parity-localization-of-derivative-obstruction.md`.
+
+- **Question/hypothesis:** determine the even/odd pieces of
+  `P_K(P1) intersect ker(S_K^*)`, separating zero projections from
+  nonzero adjoint modes.
+- **Prerequisites/dependencies:** HP-95.89, .120-.122; Burnol's completed
+  Mellin functional equation and invariant-domain relation
+  `F_+S_KF_+=-S_K`.
+- **Information gain/design:** compute each one-dimensional parity
+  projection using the weighted source model; independently characterize
+  the parity components of `ker(S_K^*)`.
+- **Acceptance/verification:** exact projection or adjoint-kernel argument
+  in each parity; verify the zero-projection case against HP-95.120. Do not
+  infer full range failure from the center mode alone.
+
 **HP-95.121 criterion (2026-12-03):** The orthogonal complement of
 `R A_0(D_K)` in `P1` consists exactly of `p` with `P_Kp in ker(S_K^*)`.
 The center evaluator `M(f)(1/2)` supplies a nonzero vector in this adjoint
