@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.134 finite center-jet chain
+
+Extended the first-derivative audit to every finite center Mellin-jet
+family. Co-Poisson moment constraints give independence, and the adjoint
+acts as a Jordan chain; only the central evaluation vector lies in the
+kernel within that finite span. Non-jet modes remain open. Manual,
+conditional derivation: `research/operators/HP95-134-center-jet-span-kernel.md`.
+
 ## 2026-12-03 — HP-95.133 odd center-jet audit
 
 Showed the first Mellin derivative at the center is a nonzero odd

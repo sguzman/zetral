@@ -28,11 +28,11 @@ evaluator is nonzero on `K0`, whereas `P_K(P1)` is orthogonal to `K0`; hence
 that adjoint mode cannot obstruct the projected derivative channel, at any
 `0<a<1`. Other even and odd modes remain open.
 
-**HP-95.133 center-jet disposition (2026-12-03):** The first Mellin
-derivative at `1/2` is a bounded nonzero odd functional on `K_a`, but its
-Riesz vector is a generalized adjoint vector satisfying `S_K^*y_1=i y_0`,
-not a kernel vector. The co-Poisson moment argument is recorded in
-`research/operators/HP95-133-odd-center-jet-is-generalized-adjoint-mode.md`.
+**HP-95.134 center-jet disposition (2026-12-03):** The full finite center
+Mellin-jet family is independent and forms an adjoint Jordan chain. Only
+`y_0` lies in the adjoint kernel within any finite jet span; the odd first
+derivative is generalized, not a kernel mode. Details:
+`research/operators/HP95-134-center-jet-span-kernel.md`.
 
 - **Question/hypothesis:** characterize the remaining `ker(S_K^*)`, with
   special attention to odd parity, and decide whether it intersects

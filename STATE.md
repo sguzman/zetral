@@ -1,5 +1,19 @@
 # Research state
 
+## HP-95.134 — Finite center-jet span in the adjoint kernel (2026-12-03)
+
+Every finite family of center Mellin jets is independent on `K_a`, witnessed
+by co-Poisson sources satisfying the two endpoint-moment constraints. The
+generator acts on their Riesz vectors as `S_K^*y_k=i k y_(k-1)`, with
+`S_K^*y_0=0`. Hence the only adjoint-kernel vector in any finite center-jet
+span is `y_0`; no finite odd center-jet combination is an odd kernel mode.
+Manual and conditional on the local evaluator-family and multiplier
+identities; non-jet modes remain open. Full argument:
+`research/operators/HP95-134-center-jet-span-kernel.md`.
+
+Next compare solutions of the full weighted source-domain adjoint equation
+with this finite center-jet span.
+
 ## HP-95.133 — Odd center jet is generalized, not a kernel mode (2026-12-03)
 
 The bounded first Mellin derivative at `1/2` is nonzero on the odd part of

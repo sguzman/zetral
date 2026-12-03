@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.134 — Center-jet span kernel classification
+
+For every finite order, co-Poisson sources with the two endpoint moments
+zero prove independence of the center Mellin jets on `K0`. The adjoint acts
+on their Riesz vectors by `S_K^* y_k=i k y_(k-1)`, so the only kernel vector
+in the finite center-jet span is `y_0`; in particular no finite odd jet
+combination is an odd kernel mode. This is manual and conditional on the
+bounded holomorphic evaluator family and the Mellin multiplier identity.
+Full note: `research/operators/HP95-134-center-jet-span-kernel.md`.
+
+Compare full weighted source-domain adjoint solutions with this span;
+other odd kernel modes remain open.
+
 ## HP-95.133 — Odd center jet is not an adjoint-kernel obstruction
 
 The first Mellin derivative at the center is a bounded, nonzero odd
