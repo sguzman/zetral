@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-03 — HP-95.84 Rational-log twists force zero endpoint values
+
+- Applied the Balasubramanian–Conrey–Heath-Brown mean-square theorem to a
+  two-term Dirichlet polynomial. Polarization gives the fixed twisted
+  second-moment coefficient `1/sqrt(pq)` for `omega=log(p/q)`.
+- Since this is strictly less than one for `p>q`, balanced endpoint
+  cancellation is impossible at `L=(1/2)log(p/q)`. This resolves the
+  countable rational-resonance family, not the dimension-zero exceptional
+  set as a whole. Full derivation:
+  `research/operators/HP95-84-rational-twist-endpoint-trace.md`.
+
 ## 2026-12-03 — HP-95.83 Endpoint exceptional radii have dimension zero
 
 - Strengthened the HP-95.80 almost-every-radius theorem: bad frequencies at

@@ -8,6 +8,14 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Completed fixed-radius subcase — rational log-frequency resonance
+  (HP-95.84).** Polarizing the classical two-term Dirichlet-polynomial mean
+  square gives twisted-moment coefficient `1/sqrt(pq)<1` when
+  `exp(2L)=p/q` in lowest terms. This proves divergence for every nonzero
+  endpoint pair at those radii. Remaining exceptional irrational frequencies
+  are not settled. Full derivation:
+  `research/operators/HP95-84-rational-twist-endpoint-trace.md`.
+
 - **Completed analytic refinement — endpoint exceptional-set dimension
   (HP-95.83).** The Plancherel and fourth-moment estimate in HP-95.80,
   combined with the frequency Lipschitz bound, shows the exceptional radius

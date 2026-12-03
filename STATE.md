@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.84 (2026-12-03)
+
+Applied the Balasubramanian–Conrey–Heath-Brown mean-square theorem for
+`zeta(s)` times a two-term Dirichlet polynomial. Polarization gives
+`M_log(p/q)(T)=(1/sqrt(pq)+o(1))T log T` for coprime `p>q`. Since this
+coefficient is strictly below one, the periodic endpoint weight has a
+strictly positive leading graph-norm coefficient for every nonzero endpoint
+pair at `L=(1/2)log(p/q)`. Thus at this countable resonant family, smooth
+finite-norm sources are exactly the zero-endpoint class and are
+approximable. This leaves possible exceptional irrational frequencies in
+the dimension-zero set of HP-95.83. Details:
+`research/operators/HP95-84-rational-twist-endpoint-trace.md`.
+
+Next continue the main HP-95.20 quotient symmetry investigation. Do not
+generalize the rational-frequency calculation to irrational frequencies
+without a separate twisted-moment estimate.
+
 ## Latest research checkpoint — HP-95.83 (2026-12-03)
 
 Refined HP-95.80's almost-every-radius statement: Plancherel plus the fourth

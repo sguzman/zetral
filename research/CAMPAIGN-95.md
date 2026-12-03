@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.84 — Rational-log resonances have strict endpoint coercivity
+
+For coprime `p>q`, the two-term Dirichlet-polynomial mean-square theorem,
+polarized in its coefficients, gives
+`M_log(p/q)(T)=(1/sqrt(pq)+o(1))T log T`. The coefficient is strictly less
+than one. Substitution into HP-95.79's endpoint Fourier asymptotic proves
+that every nonzero endpoint pair has infinite Euler graph norm at
+`L=(1/2)log(p/q)`; zero-endpoint sources are finite and graph-approximable by
+HP-95.78. This settles the rational `exp(2L)` resonances, not all fixed
+radii. Full derivation and prior-art source:
+`research/operators/HP95-84-rational-twist-endpoint-trace.md`.
+
+Next return to the quotient symmetry defect. The residual endpoint question
+is only on a dimension-zero exceptional set and does not displace the main
+operator investigation.
+
 ## HP-95.83 — Exceptional endpoint radii have dimension zero
 
 Sharpened HP-95.80's almost-every-frequency twisted-moment result. Its
