@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.57 (2026-12-02)
+
+Audited the naive two-sided source repair. Fourier transforms of
+`C_c^infinity(R)` are dense in `L2(R,|zeta|^2dt)` by an orthogonal
+complement argument; pole cancellation remains dense because a correction
+bump can be translated far left at fixed q norm while its Mellin moment
+grows like `exp(R/2)`. Multiplication by zeta then identifies the completed
+boundary image with all `L2(R)`. The natural self-adjoint frequency
+operator has spectrum `R`, purely absolutely continuous and no point
+spectrum, so it carries no zeta-zero eigenvalues. This rejects only the
+unconstrained two-sided completion. Full proof:
+`research/operators/HP95-57-two-sided-source-completion-is-ac-spectrum.md`.
+
+Next seek a boundary-coupled two-sided extension that remains a proper
+subspace and prove its zero/spectrum map; otherwise return to the finite
+Burnol quotient and fixed-window separator.
+
 ## Latest research checkpoint — HP-95.56 (2026-12-02)
 
 Conditionally on RH, semigroup invariance and the membership `1/s in K`

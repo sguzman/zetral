@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.57 — Naive two-sided completion has only continuous spectrum (2026-12-02)
+
+For arbitrary full-line compact sources, Fourier transforms are dense in
+`L2(R,|zeta|^2dt)` by a tempered-distribution orthogonal-complement
+argument. The pole-cancelled subspace remains dense: translate a fixed
+correction bump far left, which leaves q norm unchanged and multiplies its
+pole moment by `exp(R/2)`. Multiplication by zeta identifies the completion
+with ordinary `L2(R)`. The self-adjoint frequency operator has spectrum
+`R`, no point spectrum, and purely absolutely continuous spectral
+measures. Therefore unrestricted doubling restores self-adjointness only
+by losing the zeta-zero point spectrum. This does not rule out a
+boundary-coupled proper subspace or the Burnol quotient. Full proof:
+`research/operators/HP95-57-two-sided-source-completion-is-ac-spectrum.md`.
+
+Next construct or rule out a nontrivial two-sided boundary coupling with
+an exact zero-evaluation spectral correspondence.
+
 ## HP-95.56 — Conditional no-extension result for the Hardy half-line generator (2026-12-02)
 
 Under RH, HP-95.54 gives `1/s` in the pole-cancelled image closure `K`.

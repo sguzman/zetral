@@ -51,9 +51,33 @@ analytic theorems and from any RH implication.
   `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
   closes that transfer only. Full scope audit:
   `research/operators/HP95-47-antilocality-transfer-audit.md`.
-- **Current checkpoint:** HP-95.56,
-  `research/operators/HP95-56-hardieuler-no-selfadjoint-extension-under-rh.md`.
-- **HP-95.56 follow-up — can a two-sided realization repair the defect
+- **Current checkpoint:** HP-95.57,
+  `research/operators/HP95-57-two-sided-source-completion-is-ac-spectrum.md`.
+- **HP-95.57 follow-up — can a proper two-sided boundary coupling retain
+  zeta spectral data?** **Question:** Is there a closed two-sided source
+  subspace strictly between the one-sided Hardy image and unrestricted
+  `L2(R)` whose frequency generator has a self-adjoint realization with
+  zeta zero evaluators in its point spectrum? **Hypothesis:** unrestricted
+  completion gives only Lebesgue spectrum; any useful construction needs a
+  nontrivial arithmetic boundary coupling. **Evidence:** HP-95.57 proves
+  pole-cancelled full-line source images are dense in `L2(R)` and the
+  natural multiplier has no point spectrum. HP-95.56 proves the one-sided
+  Hardy operator has no SA extension under RH. **Information gain:** an
+  explicit middle domain and correspondence would produce a serious
+  Hilbert–Pólya candidate; a no-go result would localize the missing
+  structure to the boundary coupling. **Design:** characterize candidate
+  closed subspaces by support/Hardy projections, compute the boundary form
+  and extension parameter, and test zero-evaluator membership in each
+  domain. Compare with the Burnol quotient and de Branges/Clark spaces.
+  **Dependencies:** HP-95.12, .19, .22, .54–.57; source multiplier
+  `|zeta|^2`; self-adjoint extension theory. **Acceptance:** rigorous
+  self-adjointness and a two-way zero/spectrum theorem, or a proof that
+  proposed couplings reduce to either the one-sided no-extension case or
+  full-line continuous spectrum. **Verification:** exact dense-domain
+  identification, adjoint boundary form, point-spectrum calculation and
+  all zero-evaluator domains. Full audit:
+  `research/operators/HP95-57-two-sided-source-completion-is-ac-spectrum.md`.
+- **Prior HP-95.56 checkpoint — can a two-sided realization repair the defect
   without losing zeta structure?** **Question:** Can one enlarge the
   one-sided Hardy-source space so the derivative has equal deficiency
   indices while preserving a proved map from zeta zero evaluators to

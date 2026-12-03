@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.57 Naive two-sided completion has no zeta point spectrum
+
+Showed that arbitrary two-sided compact sources, even with the pole moment
+cancelled, are dense in the full weighted boundary space. The natural
+self-adjoint frequency multiplier therefore has spectrum `R` and purely
+absolutely continuous measures, with no eigenvalues. This rules out only
+unrestricted doubling; a boundary-coupled proper subspace remains open.
+Full proof:
+`research/operators/HP95-57-two-sided-source-completion-is-ac-spectrum.md`.
+
 ## 2026-12-02 — HP-95.56 Conditional no-go for the one-sided Hardy generator
 
 Under RH, shift invariance and `1/s` membership force the pole-cancelled
