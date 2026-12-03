@@ -60,6 +60,29 @@ analytic theorems and from any RH implication.
   control the distributional pairing, or construct a nonzero separator in the rough complementary
   domain. Full calculation:
   `research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
+- **HP-95.50 next test — strictness of the multiplier domain:** Determine
+  whether compact support and `zeta Fh in L2` imply `|zeta|^2 Fh in L2`.
+  This is a premise audit for HP-95.49's exact gap, not a density proof.
+  **Hypothesis:** the inclusion is strict, so there are supported sources
+  with finite second zeta-weighted moment and divergent fourth-weight moment.
+  **Information gain:** a counterexample certifies that the restricted
+  positivity exclusion leaves a real rough domain; an inclusion theorem
+  upgrades it to the full separator criterion and resolves the density
+  gate. **Design:** use lacunary modulations of a fixed smooth interior
+  packet; derive uniform weighted second- and fourth-moment bounds for the
+  packet family, choose coefficients with summable q contribution but
+  nonsummable stronger contribution, and prove cross terms are negligible
+  or controlled. Falsify the construction by checking whether available
+  short-interval moment estimates support the required lower bounds at the
+  packet widths. **Dependencies:** HP-95.40–.41, .45–.49; classical
+  second/fourth moment estimates for zeta. **Acceptance:** either an
+  explicit supported `h` with `q(h)<infinity` and
+  `integral |zeta|^4 |Fh|^2=infinity`, with all series and cross terms
+  controlled, or a proof of the inclusion for every supported `h` in the
+  stated domain. **Verification:** exact interval support, full weighted
+  norm estimates, and an independent rederivation of moment bounds;
+  average or finite-height evidence alone is insufficient. Keep the
+  separator problem open until HP-95.15's full criterion is settled.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's

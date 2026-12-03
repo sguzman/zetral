@@ -10,6 +10,11 @@ The stated source domain supplies only `zeta Fh in L2`; no inclusion into
 this stronger fourth-weight domain has been established. Thus the argument does not settle the full core
 question; arbitrary separators remain distributional. Full restricted
 result and exact gap: `research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
+Next investigate whether compact support plus `zeta Fh in L2` forces the
+stronger condition `|zeta|^2 Fh in L2`. Attempt a lacunary modulated-packet
+construction with finite q-norm and divergent fourth-weight norm; success
+would show the restricted exclusion is genuinely weaker than the full
+problem. If the construction fails, seek a theorem proving the inclusion.
 
 ## Latest research checkpoint — HP-95.48 (2026-12-02)
 
