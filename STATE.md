@@ -9,6 +9,9 @@ the zero sets cannot match under a fixed nonconstant affine spectral map.
 This applies known entire-function and zero-density results to the present
 characteristic; it is not a new general theorem. Details:
 `research/operators/HP95-112-zero-density-obstruction.md`.
+The same Jensen argument excludes any fixed-size determinant with entries
+of polynomially bounded finite exponential type, provided the determinant
+is not identically zero.
 
 Next pursue the independent quotient route: test the exact HP-95.20
 symmetry defect and whether evaluator vectors can belong to a self-adjoint

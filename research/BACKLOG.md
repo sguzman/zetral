@@ -11,7 +11,9 @@ analytic theorems and from any RH implication.
 distinct xi zero set. Suzuki 2023, Lemma 2.1, states this finite-type
 obstruction in a related setting. Applying it closes direct affine zero-set
 matching for this characteristic; it is not a novel general theorem.
-Nonlinear encodings and other operator characteristics remain open. Details:
+It also rules out nonzero fixed-size determinants with polynomially bounded
+finite-type entries. Infinite-channel, non-finite-type or nonlinear
+encodings remain open. Details:
 `research/operators/HP95-112-zero-density-obstruction.md`.
 
 **New HP-95.111 result (2026-12-04):** Extending the extension-domain

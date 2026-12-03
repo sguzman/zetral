@@ -11,9 +11,11 @@ radius `T`. Littlewood's theorem gives superlinear growth even for distinct
 xi zeros (as stated in Suzuki 2023, Lemma 2.1). Hence even the zero set of
 `Delta_a` cannot equal the xi zero set under a fixed nonconstant affine map.
 This applies a known obstruction to the present characteristic; it is not
-a novelty claim. Nonlinear encodings and other characteristics remain
-unexcluded. Full argument and scope limits:
+a novelty claim. Infinite-channel, non-finite-type, and nonlinear
+encodings remain unexcluded. Full argument and scope limits:
 `research/operators/HP95-112-zero-density-obstruction.md`.
+The same Jensen estimate applies to any fixed-size determinant whose
+entries have polynomially bounded finite exponential type.
 
 The direct affine zero-set-identification branch for `Delta_a` is closed. Next
 investigate the independent quotient symmetry defect HP-95.20 and its

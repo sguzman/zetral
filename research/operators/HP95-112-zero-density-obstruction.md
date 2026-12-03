@@ -47,6 +47,16 @@ full zero-evaluator system by that direct scalar characteristic.
 - This is an unconditional obstruction to equality of zero sets under a
   fixed nonconstant affine spectral map. It uses compact source support and
   Littlewood's theorem, not RH or a numerical zero list.
+- The same argument rules out a broader class of proposed characteristics.
+  If a fixed `d x d` matrix `M(z)` has entire entries satisfying
+  `|M_jk(z)| <= C(1+|z|)^m exp(tau |Im z|)` for common finite `C,m,tau`,
+  then its nonzero determinant satisfies
+  `|det M(z)| <= d! C^d (1+|z|)^(dm) exp(d tau |Im z|)`. Jensen again gives
+  only `O(R)` zeros. Thus no non-identically-zero fixed-size determinant in
+  this finite-type matrix class can have the xi zero set. This applies, for
+  example, when a finite-channel boundary determinant is built from a fixed
+  finite collection of compact-support Fourier transforms and polynomial
+  factors; the extra operator hypotheses must be checked in each use.
 - It does not exclude encoding through a non-linear map, an infinite-order
   or non-finite-type characteristic, a regularized determinant, or another
   operator realization. Such constructions need their own precise
