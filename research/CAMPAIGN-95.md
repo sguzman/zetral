@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.51 — Exterior Sobolev reduction for the dual separator (2026-12-02)
+
+For every `h in D_I` and every `s>1/6`, the output
+`F^(-1)(|zeta|^2 Fh)` belongs to `H^(-s)`: factor it as
+`conj(zeta)*(zeta Fh)` and apply the
+`|zeta(1/2+it)| << (1+|t|)^(1/6+epsilon)` growth bound. If it vanishes on
+`I`, its support splits into left/right half-line `H^(-1/4)` distributions;
+there can be no isolated delta derivatives at either endpoint. This yields
+a one-sided additive factorization equation with compact-support entire
+factor `Fh`, but leaves one-sided endpoint singularities and does not solve
+the equation. Burnol's cited `L1`-density theorem does not directly give the
+weighted source core. Full derivation and scoped literature audit:
+`research/operators/HP95-51-exterior-sobolev-separator-reduction.md`.
+
 ## HP-95.50 — Broadly averaged fourth-weight packet ratio (2026-12-02)
 
 For any fixed nonzero `phi in C_c^infinity(I)`, broad modulation averages

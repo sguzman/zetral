@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.51 (2026-12-02)
+
+For every admissible source `h`, the distributional dual output
+`F^(-1)[|zeta|^2 Fh]` lies in every `H^(-s)` for `s>1/6`, using `zeta Fh in L2`
+and the critical-line growth bound. A separator therefore splits into
+left- and right-supported `H^(-1/4)` pieces, with no isolated delta-derivative terms
+at the endpoints. This gives a one-sided additive factorization equation
+but does not solve it or permit pairing with the rough source. A targeted
+Burnol audit found no direct transfer from the cited `L1`-density theorem
+to this weighted core. Full reduction:
+`research/operators/HP95-51-exterior-sobolev-separator-reduction.md`.
+
+Next seek a zeta-specific factorization theorem for that one-sided equation,
+or construct an admissible compactly supported source realizing it; first
+test the support argument against the finite polynomial multiplier models.
+
 ## Latest research checkpoint — HP-95.50 (2026-12-02)
 
 Broad modulation averages plus the classical second and fourth moments show

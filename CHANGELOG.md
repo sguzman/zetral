@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.51 Sobolev support reduction for the separator
+
+Factored the dual output as `conj(zeta)*(zeta Fh)` and used the classical
+critical-line growth bound to place it in `H^(-s)` for each `s>1/6` for
+every admissible source. A separator therefore splits into exterior one-sided distributions
+with no isolated endpoint delta terms. This is a Wiener–Hopf-type reduction,
+not a proof of nonexistence or a construction. A scoped Burnol audit found no
+direct transfer from his `L1`-density theorem to the weighted source core.
+Full note: `research/operators/HP95-51-exterior-sobolev-separator-reduction.md`.
+
 ## 2026-12-02 — HP-95.50 Broad modulation ratio for fourth-weight packets
 
 Using the global second and fourth zeta moments, showed that every fixed
