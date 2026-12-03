@@ -1,5 +1,23 @@
 # Research state
 
+## Latest research checkpoint — HP-95.53 (2026-12-02)
+
+Connected the Nyman–Beurling Hardy generators to Zetral's weighted
+co-Poisson source map. Each `G_k` equals `zeta` times the Mellin transform
+of an explicit bounded source on `(0,1]`; after logarithmic coordinates the
+source lies on a positive half-line. Truncating it to `[0,L]` has exact
+weighted squared error `(1-1/k)^2 exp(-L) C_zeta`, with `C_zeta<infinity`
+from the classical second moment. Thus finite combinations of the Hardy
+generators are approximable by weighted image spaces as the log window
+grows. Bagchi's criterion gives a one-way RH-conditional inclusion for the
+union of growing windows, not any fixed-window core result. Full derivation
+and recent-literature audit:
+`research/operators/HP95-53-growing-window-nyman-copoisson-bridge.md`.
+
+Next test for a pole-cancellation-compatible converse or a bounded
+intertwiner to the HP-95.52 parity separator. Keep the fixed-window source
+core and the spectral-correspondence question open.
+
 ## Latest research checkpoint — HP-95.52 (2026-12-02)
 
 Because `I=(-L,L)` and `m=|zeta|^2` is real even, every nonzero complex

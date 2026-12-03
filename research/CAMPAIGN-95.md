@@ -2,6 +2,28 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.53 — Growing-window Nyman–Beurling bridge (2026-12-02)
+
+The recent Manzur–Quintero Hardy-space paper prompted an exact comparison
+with Zetral's weighted source map. For `G_k=zeta(s)(k^(-s)-k^(-1))/s`,
+the factor before zeta is the Mellin transform of
+`b_k=(1-1/k)1_(0,1/k)-(1/k)1_(1/k,1)`. Its log-coordinate source is
+supported on a positive half-line. Truncating at `L>log k` gives the exact
+weighted squared error `(1-1/k)^2 exp(-L) C_zeta`, where
+`C_zeta=integral |zeta(1/2+it)|^2/(1/4+t^2) dt` is finite by the second
+moment bound. Hence each Hardy generator is a limit of co-Poisson weighted
+images as the interval grows; under RH, Bagchi's theorem places `1/s` in
+the closure of the union of these growing-window image spaces. This is
+one-way and does not solve any fixed interval's core or separator problem.
+No converse, pole-cancelled Hardy subspace equivalence, computation, Lean
+check, novelty claim or spectral correspondence has been established. Full
+derivation and scope audit:
+`research/operators/HP95-53-growing-window-nyman-copoisson-bridge.md`.
+
+Next investigate whether a converse holds under a pole-cancellation
+constraint and whether a bounded map transfers this result to a fixed
+window. A growing-window-only result cannot pass the current core gate.
+
 ## HP-95.52 — Parity reduction to half-interval equations (2026-12-02)
 
 Since the log interval is symmetric and `m=|zeta|^2` is real even, any

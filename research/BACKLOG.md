@@ -51,7 +51,36 @@ analytic theorems and from any RH implication.
   `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
   closes that transfer only. Full scope audit:
   `research/operators/HP95-47-antilocality-transfer-audit.md`.
-- **Current checkpoint:** HP-95.52,
+- **Current checkpoint:** HP-95.53,
+  `research/operators/HP95-53-growing-window-nyman-copoisson-bridge.md`.
+- **HP-95.53 follow-up — can the recent Hardy criterion transfer back to
+  a fixed window?** **Question:** Does a pole-cancelled subspace of
+  `zeta(s) Mellin(b)` with compact logarithmic source support give a bounded
+  intertwiner for Bagchi's `H^2(C_{1/2})` closure criterion, or is the
+  growing-window limit essential? **Hypothesis:** the truncation identity
+  gives only a growing-window inclusion; no fixed-window equivalence follows
+  without a new uniform estimate. **Evidence:** for each `G_k`, an explicit
+  log-half-line source truncation has q-error squared
+  `(1-1/k)^2 exp(-L) C_zeta`. Finite combinations therefore enter the
+  closure of the union of image spaces, while the pole at `s=1` prevents
+  treating arbitrary weighted images as Hardy functions. **Information
+  gain:** a two-way theorem would connect an existing RH criterion to the
+  co-Poisson source model; a counterexample or norm obstruction would
+  prevent a false transfer. **Design:** impose the exact Mellin moment
+  cancellation at `s=1`, derive boundary/Hardy norms under the Mellin
+  transform, and test whether constants are uniform in the window. Compare
+  the zero-evaluation lower bound in Manzur–Quintero arXiv:2611.03924 with
+  HP-95.52's distributional separator, without assuming evaluations are
+  bounded on `D_I`. **Dependencies:** HP-95.14, .15, .52, .53; Bagchi's
+  criterion and the new preprint's Proposition 3.4/Theorem 3.5. **Acceptance:**
+  an explicit bounded map with both directions and all pole/domain
+  hypotheses, or a rigorous norm/support obstruction; no one-way
+  growing-window approximation as a substitute. **Verification:** rederive
+  Mellin/Fourier signs and boundary norm, audit pole cancellation and
+  endpoint traces, and compare independently with the primary paper. Full
+  current calculation:
+  `research/operators/HP95-53-growing-window-nyman-copoisson-bridge.md`.
+- **Prior current checkpoint:** HP-95.52,
   `research/operators/HP95-52-parity-reduced-separator-equations.md`.
 - **HP-95.49 restricted exclusion:** positivity rules out separators with
   `|zeta|^2 Fh in L2`; this requires the fourth-weight integral, and no

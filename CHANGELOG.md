@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.53 Growing-window Hardy/co-Poisson bridge
+
+Audited a recent Manzur–Quintero Hardy-space RH criterion against the
+weighted co-Poisson source model. Derived an explicit Mellin factor source
+for each Nyman–Beurling generator and an exact truncation error decaying as
+`exp(-L)` in squared weighted norm. This embeds finite spans into the
+closure of the union of growing-window image spaces; under RH, Bagchi's
+criterion gives the corresponding one-way target inclusion. It gives no
+fixed-window source-core result or converse. Full derivation:
+`research/operators/HP95-53-growing-window-nyman-copoisson-bridge.md`.
+
 ## 2026-12-02 — HP-95.52 Parity-reduced separator equations
 
 Reduced any hypothetical separator to a real even or real odd source and
