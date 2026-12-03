@@ -1,10 +1,18 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-12-04. This is a prioritized queue, not a claim that any open
+Updated: 2026-12-03. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
+
+**HP-95.112 obstruction (2026-12-03):** Jensen gives `O_a(T)` zeros for
+`Delta_a`, while Littlewood's theorem gives superlinear growth for even the
+distinct xi zero set. Suzuki 2023, Lemma 2.1, states this finite-type
+obstruction in a related setting. Applying it closes direct affine zero-set
+matching for this characteristic; it is not a novel general theorem.
+Nonlinear encodings and other operator characteristics remain open. Details:
+`research/operators/HP95-112-zero-density-obstruction.md`.
 
 **New HP-95.111 result (2026-12-04):** Extending the extension-domain
 equation to complex parameters proves every zero of the entire scalar
@@ -65,22 +73,29 @@ is not the HP-95.20 quotient. HP-95.109 sharpens this to indices `(1,1)`
 and proves compact resolvent; a zeta-zero eigenvalue map remains open.
 Details: `research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
 
-- **Selected next — identify the real-rooted characteristic (HP-95.111
-  follow-up).** **Question:** can `ehat_±` be computed or related
-  rigorously to xi/Burnol evaluators so that zero sets and multiplicities
-  correspond? **Hypothesis:** no such identity has been established.
-  **Prerequisites:** HP-95.14, .19–.20, .88–.90, .104–.111, the weighted
-  Mellin source model, and von Neumann extension
-  theory. **Information gain:** a proven equivalence would connect the
-  extension's now-established discrete spectrum to zeta zeros; a mismatch
-  would expose the remaining obstruction. **Design/falsification:**
-  compute the two weighted reproducing vectors and cosine image in source
-  coordinates, then compare HP-95.110's equation (3) with evaluator
-  zeros without assuming critical-line zeros. **Dependencies:** HP-95.14,
-  .19–.20, .76, .88–.90, .104–.111. **Acceptance:** a two-way spectral correspondence with
-  multiplicity, or a rigorous obstruction. **Verification:** prove domain
-  membership and convergence of every evaluator expansion; compact
-  resolvent and sign symmetry alone do not count.
+- **Selected next — quotient symmetry and evaluator-domain gate (HP-95.20).**
+  **Question:** does the quotient defect
+  `delta(f,g)=<P_a f,A_0g>-<A_0f,P_a g>` vanish on a graph core, or can an
+  exact admissible pair make it nonzero; if it vanishes, can the closure's
+  self-adjoint domain contain the Burnol evaluator vectors from HP-95.19?
+  **Hypothesis:** unresolved; the finite-type extension characteristic
+  cannot carry the zeta zero set under a fixed affine spectral map, so the
+  quotient route is now the more direct path to the evaluator eigenvalue
+  formula.
+  **Prerequisites:** HP-95.12, .17–.20, .81, .87–.90 and the weighted
+  co-Poisson source model. **Information gain:** a nonzero defect rules out
+  this quotient action as a symmetric Hilbert–Pólya operator; vanishing on
+  a verified graph core advances the only existing route that already
+  places zero evaluators in an adjoint domain. **Design/falsification:**
+  use explicit even and odd elements of `Dom(A_0) intersect L_a`; compute
+  their projected residue coordinates and justify all source limits in the
+  graph norm. **Dependencies:** HP-95.12, .17–.20, .81, .87–.90.
+  **Acceptance:** an exact nonzero defect or a proof of vanishing on a
+  graph core; if symmetric, determine closure/deficiency and evaluator
+  domain inclusion. **Verification:** independently check the Mellin
+  signs, projections, operator-domain membership and graph convergence.
+  Do not treat evaluator vectors known only to lie in `Dom(T^*)` as test
+  vectors in `Dom(T)`.
 
 **New HP-95.104 result (2026-12-04):** Burnol's published filtration
 theorem implies `closure(Dom(A_0) intersect P_a)=P_a` for all but at most
@@ -119,7 +134,7 @@ HP-95.20. Full proof and a backlog for the exceptional set:
   representer-existence prerequisite, not the HP-95.20 defect. Audit:
   `research/operators/HP95-101-weighted-boundary-pick-audit.md`.
 
-- **Selected next — Burnol quotient symmetry defect (HP-95.20).** Determine
+- **HP-95.20 — Burnol quotient symmetry defect.** Determine
   whether the cross-parity defect vanishes on the declared quotient domain,
   or find one exact admissible pair with nonzero defect. HP-95.81 reduces
   symmetry to cross-parity; HP-95.87–.90 reduce the metric correction to a
@@ -342,8 +357,9 @@ HP-95.20. Full proof and a backlog for the exceptional set:
   Full proof:
   `research/operators/HP95-81-quotient-defect-parity-reduction.md`.
 
-- **Selected next main campaign — Burnol quotient symmetry defect
-  (HP-95.20).** Pivot from the endpoint subcases to compute or falsify the
+- **Earlier main-campaign selection — Burnol quotient symmetry defect
+  (HP-95.20; current selection is the quotient symmetry and evaluator-domain
+  gate above).** Pivot from the endpoint subcases to compute or falsify the
   exact projection defect, now reduced to cross-parity test pairs. The complete question,
   hypotheses, dependencies, acceptance criteria and verification checklist
   are in the HP-95.20 item below. HP-95.76 remains open and is not treated as

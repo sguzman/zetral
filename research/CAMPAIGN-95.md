@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.112 — Zero-density obstruction to direct divisor matching (2026-12-03)
+
+Because the source Riesz vectors in HP-95.110 have support in a fixed
+finite interval, their Fourier transforms and `Delta_a` have finite
+exponential type. Jensen's formula gives only `O_a(T)` zeros in a disk of
+radius `T`. Littlewood's theorem gives superlinear growth even for distinct
+xi zeros (as stated in Suzuki 2023, Lemma 2.1). Hence even the zero set of
+`Delta_a` cannot equal the xi zero set under a fixed nonconstant affine map.
+This applies a known obstruction to the present characteristic; it is not
+a novelty claim. Nonlinear encodings and other characteristics remain
+unexcluded. Full argument and scope limits:
+`research/operators/HP95-112-zero-density-obstruction.md`.
+
+The direct affine zero-set-identification branch for `Delta_a` is closed. Next
+investigate the independent quotient symmetry defect HP-95.20 and its
+evaluator-vector domain obstruction.
+
 ## HP-95.111 — Real-rootedness of the extension characteristic
 
 The boundary-coefficient equation in HP-95.110 extends to every complex
