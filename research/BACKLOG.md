@@ -28,9 +28,11 @@ analytic theorems and from any RH implication.
   HP-95.34 boundary gate remains separate.
 - **Design / falsification:** Analyze the distributional convolution
   `K*h`, where `K=F^(-1)[|zeta|^2]`, including endpoint-supported terms.
-  First identify its local singular structure and any endpoint terms.
-  Attempt counterexamples in nearby polynomial and simple-zero models, but
-  do not transfer those conclusions to zeta.
+  HP-95.48 derives the logarithmically renormalized dilation limit and shows
+  `K` is not a locally finite measure. Next determine whether the
+  renormalized remainder has local estimates sufficient for endpoint
+  pairings; attempt counterexamples in nearby polynomial and simple-zero
+  models, without transferring those conclusions to zeta.
 - **Dependencies:** HP-95.14, .15, .32, .34, .35, .37, .43–.46; Burnol's
   weighted source representation; a precise distribution pairing at the
   interval endpoints.
@@ -48,8 +50,8 @@ analytic theorems and from any RH implication.
   `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
   closes that transfer only. Full scope audit:
   `research/operators/HP95-47-antilocality-transfer-audit.md`.
-- **Current checkpoint:** HP-95.47,
-  `research/operators/HP95-47-antilocality-transfer-audit.md`.
+- **Current checkpoint:** HP-95.48,
+  `research/operators/HP95-48-zeta-kernel-scaling-law.md`.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's

@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.48 Zeta-kernel distributional scaling law
+
+Applied the classical zeta mean-square formula to the Fourier inverse of
+`|zeta(1/2+it)|^2`: after dilation and logarithmic renormalization, the
+kernel converges in tempered distributions to the inverse transform of
+`log(|t|/(2 pi))+2 gamma`. In particular it is not a locally finite
+measure. This gives a precise singular scaling law, not endpoint pairing or
+source-density control. See
+`research/operators/HP95-48-zeta-kernel-scaling-law.md`.
+
 ## 2026-12-02 — HP-95.47 Anti-locality transfer audit
 
 Checked a recent Lévy-operator unique-continuation theorem against the

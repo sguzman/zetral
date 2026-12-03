@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.48 (2026-12-02)
+
+Derived a renormalized distributional dilation law for the Fourier kernel
+`K=F^(-1)|zeta(1/2+i .)|^2` from the classical mean-square formula:
+`epsilon K(epsilon .)-log(1/epsilon)delta_0` converges weakly in `S'` to
+`F^(-1)[log(|tau|/(2 pi))+2 gamma]`. Thus K is not a locally finite
+measure; the HP-95 separator is a genuine distributional convolution
+equation. The result uses an unconditional sublinear mean-square error and
+does not determine the oscillatory remainder pointwise, pair K with every
+source-domain element at the endpoints, or prove density/antilocality/RH.
+Next test whether the renormalized remainder has local estimates strong
+enough for endpoint pairings. Full derivation:
+`research/operators/HP95-48-zeta-kernel-scaling-law.md`.
+
 ## Latest research checkpoint — HP-95.47 (2026-12-02)
 
 Audited whether recent anti-locality/unique-continuation results solve the

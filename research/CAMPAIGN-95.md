@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.48 — Zeta-kernel distributional scaling law (2026-12-02)
+
+For `K=F^(-1)|zeta(1/2+i .)|^2`, the classical second-moment formula gives
+`epsilon K(epsilon .)-log(1/epsilon)delta_0 ->
+F^(-1)[log(|tau|/(2 pi))+2 gamma]` in tempered distributions. Therefore K
+is not a locally finite Radon measure, and the dual separator is a genuine
+distributional convolution problem. This scaling limit does not give
+pointwise remainder control, endpoint pairings on all of `D_I`, or density.
+Full derivation:
+`research/operators/HP95-48-zeta-kernel-scaling-law.md`.
+
 ## HP-95.47 — Anti-locality transfer audit (2026-12-02)
 
 The direct use of global unique continuation for Lévy operators does not
