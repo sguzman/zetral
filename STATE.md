@@ -1,5 +1,20 @@
 # Research state
 
+## Latest operator checkpoint — HP-95.105 (2026-12-04)
+
+For every generic parameter covered by HP-95.104, the dense symmetric
+restriction `A_0|_(Dom(A_0) intersect P_a)` has equal, nonzero deficiency
+indices: the cosine involution gives a unitary bijection between upper and
+lower deficiency spaces, and HP-95.90 supplies nonzero vectors in each.
+This yields a parity-coupled self-adjoint extension abstractly, with
+`F S_F F=-S_F`. The deficiency spaces are not explicit, and no discreteness
+or zeta-zero spectral correspondence is proved. Details:
+`research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
+
+Next characterize the deficiency spaces and test resolvent compactness;
+continue HP-95.20 separately, since this extension does not resolve its
+quotient defect.
+
 ## Latest research checkpoint — HP-95.104 (2026-12-04)
 
 Transferred Burnol's co-Poisson filtration theorem to the active generator

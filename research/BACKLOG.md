@@ -6,6 +6,33 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**New HP-95.105 result (2026-12-04):** At generic scales, the dense
+co-Poisson restriction has equal, nonzero deficiency indices, paired by
+cosine involution. This yields an abstract parity-coupled self-adjoint
+extension of the restriction with sign-symmetric spectrum. The extension
+is not the HP-95.20 quotient, and no discreteness or zero/eigenvalue map is
+shown. Next investigate explicit deficiency data and resolvent compactness.
+Details: `research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
+
+- **Generic extension spectral gate (HP-95.105 follow-up).**
+  **Hypothesis:** the parity-coupled extension may have compact resolvent
+  and a boundary description that can be compared with zero evaluators;
+  neither is established. **Prerequisites:** HP-95.90/.104/.105, the
+  weighted Mellin source model in HP-95.14/.76, and von Neumann extension
+  theory. **Information gain:** compact resolvent would yield discrete
+  spectrum and make a spectral comparison meaningful; a bounded graph
+  sequence with no norm-convergent subsequence would rule out this route.
+  **Design/falsification:** characterize the deficiency kernels in source
+  coordinates, then prove compact embedding of the extension graph domain
+  or construct an explicit Weyl-type escaping sequence. Compare any
+  resulting eigenvalue condition with Burnol's evaluator system only after
+  the domain calculation. **Dependencies:** HP-95.14, .76, .90, .104, .105.
+  **Acceptance:** a rigorous compact-resolvent proof or a verified sequence
+  disproving compactness, plus an explicit deficiency-space description.
+  **Verification:** audit the Mellin multiplier sign, closed extension
+  domain, and sequence bounds in both graph and Hilbert norms; distinguish
+  spectral symmetry from a zeta-zero correspondence.
+
 **New HP-95.104 result (2026-12-04):** Burnol's published filtration
 theorem implies `closure(Dom(A_0) intersect P_a)=P_a` for all but at most
 countably many `a`, after a smooth two-moment correction. The exceptional
@@ -30,8 +57,9 @@ HP-95.20. Full proof and a backlog for the exceptional set:
   `Dom(A_0) intersect P_a` is dense in `P_a`, the entire two-dimensional
   boundary Riesz plane intersects that domain only at zero. The adjoint
   action plus local-constant identities force both coefficients to vanish.
-  This confirms the plane consists of boundary data, not admissible test
-  vectors. Density and quotient defect remain open.
+  HP-95.104 now verifies the density hypothesis for all but at most
+  countably many parameters, so this conclusion holds generically; the
+  exceptional parameters and quotient defect remain open.
   Details: `research/operators/HP95-102-boundary-riesz-vectors-excluded-from-generator-domain.md`.
 
 - **New bounded boundary-channel result (HP-95.101).** The evaluations at
@@ -46,8 +74,9 @@ HP-95.20. Full proof and a backlog for the exceptional set:
   whether the cross-parity defect vanishes on the declared quotient domain,
   or find one exact admissible pair with nonzero defect. HP-95.81 reduces
   symmetry to cross-parity; HP-95.87–.90 reduce the metric correction to a
-  two-dimensional boundary channel but leave its projected Gram matrix,
-  generator pairings and density gate unresolved. **Hypothesis:** the
+  two-dimensional boundary channel but leave its projected Gram matrix and
+  generator pairings unresolved. HP-95.104 closes the separate density gate
+  for generic parameters. **Hypothesis:** the
   co-Poisson projection has sufficient operator-domain compatibility; this
   is unproved. **Prerequisites:** HP-95.12, .17–.25, .81, .87–.90 and the
   Burnol co-Poisson source model. **Information gain:** a verified nonzero

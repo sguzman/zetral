@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.105 — Parity-coupled self-adjoint extension at generic scales
+
+Combining HP-95.104's generic density result with HP-95.90's nonreal
+adjoint eigenvectors proves the co-Poisson restriction has equal, nonzero
+deficiency indices outside an at-most-countable exceptional set. The
+cosine involution gives a unitary pairing of the deficiency spaces, hence
+a specified parity-coupled von Neumann extension with spectrum symmetric
+under sign. This is an extension of `A_0` on `P_a`, not the quotient
+operator in HP-95.20. No explicit deficiency basis, compact resolvent,
+discrete spectrum, or zeta-zero correspondence is known. Full derivation:
+`research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
+
+Next characterize the deficiency spaces and test resolvent compactness;
+continue the quotient defect campaign independently.
+
 ## HP-95.104 — Generic density of the co-Poisson generator domain
 
 Burnol's Theorem 6.14 gives `W_a=W'_a` outside an at-most-countable
