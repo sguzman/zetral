@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.131 — Generic parity projection nonvanishing (2026-12-03)
+
+Using HP-95.26's exact Fredholm Mellin formulas, for one fixed verified
+critical-line zero the two parity Mellin witnesses are real-analytic in the
+window parameter. Their small-window leading terms oscillate as
+`a^(-1/2) Re(c a^(-i gamma))` and `i a^(-1/2) Im(c a^(-i gamma))`, with
+errors `O(a^(9/2))`; phase-selected sequences show neither is identically
+zero. Their exceptional zero sets are therefore discrete. Together with
+HP-95.86, both parity projections into `K_a` are nonzero for an open dense,
+full-measure set of scales. The special scale `a=1/2` and all operator
+correspondences remain open. Full argument and assumptions:
+`research/operators/HP95-131-generic-parity-projection-nonvanishing.md`.
+
+Next independently audit the dilated-kernel Mellin bounds and phase
+sequences, then test whether either exceptional zero set contains `1/2`.
+
 ## HP-95.130 — Mellin-side scale family (2026-12-03)
 
 Burnol's Proposition 4.1 gives `widehat L_a=H_A intersect JH_A` with
@@ -13,8 +29,9 @@ fails. This does not prove discontinuity of the intersection, `Y_a`, or
 separate control. Exact derivation and scope limits:
 `research/operators/HP95-130-mellin-scale-family-and-hardype-projection.md`.
 
-Next study the eigenprojection at one of `P_(H_A)J P_(H_A)J P_(H_A)` on
-`H_A`, or compute `P_(P_a)` from HP-95.13's weighted Fourier range.
+HP-95.131 bypasses this projection-family issue for generic scales. Study
+the eigenspace-at-one compression or weighted Fourier model to classify
+the discrete exceptional set, especially at `a=1/2`.
 
 ## HP-95.129 — Small-window Fredholm compression (2026-12-03)
 

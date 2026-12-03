@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-03 — HP-95.131 Generic parity projection nonvanishing
+
+Used the exact HP-95.26 Fredholm formulas to show that, for one fixed
+verified critical-line zero, each parity Mellin witness is real-analytic in
+the window scale. Small-window asymptotics have phase-selected sequences
+with nonzero leading terms, so neither witness is identically zero; each
+exceptional set is discrete. Combined with HP-95.86, both parity projections
+into `K_a` are nonzero for an open dense, full-measure set of scales. This
+does not decide `a=1/2`, adjoint-kernel membership, or spectral
+correspondence. Manual derivation; no new computation. Full note:
+`research/operators/HP95-131-generic-parity-projection-nonvanishing.md`.
+
 ## 2026-12-03 — HP-95.130 Mellin-side parameter audit
 
 Checked Burnol's Proposition 4.1 directly: on the critical line,

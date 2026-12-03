@@ -68,22 +68,20 @@ the full projection onto `P_a=Y_a^perp`. Can a fixed-space representation
 of `Y_a` establish generic `alpha_±(a)<1`, or can direct small-window
 distance estimates do so?
 
-- **Prerequisites/dependencies:** HP-95.25, .89, .123-.125; a fixed-space
-  representation of `Y_a` and the zero-evaluator family; analytic-family
-  results for the associated closed-span projections.
-- **Information gain/design:** use HP-95.129's fixed-space Fredholm kernel
-  as a base, derive the dilated zero-evaluator family, then prove norm or
-  strong analytic dependence of its closed span; if that fails, estimate
-  `dist(beta_±(a),P_a)` directly with a rigorous small-window remainder.
-- **Acceptance/verification:** prove a valid analytic projection-family
-  theorem and an asymptotic with nonzero leading coefficient, or give a
-  counterexample to the required analyticity. Discrete-zero conclusions
-  require a scalar analytic function on a connected parameter domain that
-  is not identically zero; do not infer them from finite samples.
+- **Prerequisites/dependencies:** HP-95.25, .26, .86, .123-.131 and one
+  rigorously verified critical-line zero as an external witness.
+- **Information gain/design:** HP-95.131 bypasses projection-family
+  regularity for generic nonvanishing using the analytic Mellin witness.
+  Determine the exact exceptional set through direct bounds or evaluate its
+  membership at `a=1/2`; retain the corrected local Arb route.
+- **Acceptance/verification:** generic-scale nonvanishing is established
+  conditionally on the recorded critical-line zero. Remaining acceptance
+  is exact classification or rigorous exclusion of exceptional scales of
+  interest, especially `a=1/2`. Do not infer these from genericity.
 - **Falsification:** test the dilation formulas and parity against the
-  exact HP-95.25/.89 expressions, and check whether degenerating evaluator
-  spans invalidate norm-analytic projection dependence. HP-95.129 is only
-  an analytic ingredient result, not completion of this criterion.
+  exact HP-95.25/.89 expressions, and audit HP-95.131's Mellin functional
+  bounds, parity signs and small-window remainder. HP-95.129 alone does not
+  prove generic nonvanishing.
 
 HP-95.130 supplies a fixed critical-line representation
 `widehat L_a=H_A intersect JH_A` from Burnol Prop. 4.1. The constituent
@@ -92,6 +90,13 @@ naive norm-analytic factor argument. This does not settle regularity of the
 intersection or `Y_a`; the next exact test is its eigenspace-at-one
 compression, while `P_(Y_a)=P_(L_a)-P_(P_a)` identifies the two projections
 that actually need bounds.
+
+HP-95.131 bypasses projection-family regularity: for one verified critical-
+line zero, the explicit Mellin witness is analytic and not identically zero
+in each parity, so `alpha_±(a)<1` off a discrete exceptional set. This
+settles generic-scale nonvanishing, but not the half-scale value or the
+exceptional scales. The accepted task is now the exact exceptional-set
+audit and the corrected `a=1/2` interval computation.
 
 **HP-95.124 finite witness criterion (2026-12-03; numerical application on hold):** By
   `P_a=Y_a^perp`, the zero values for every jet characterize membership of

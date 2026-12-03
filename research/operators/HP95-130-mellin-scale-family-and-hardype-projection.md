@@ -58,13 +58,12 @@ for the compact residue compression and this Hardy shift calculation still
 do not prove real-analytic dependence of `alpha_±(a)` or generic
 nonvanishing.
 
-The next discriminating calculation is to express the intersection
-projection as the eigenspace at `1` of
-`Q_a=P_(H_A) J P_(H_A) J P_(H_A)` restricted to `H_A` and estimate its
-spectral gap away from `1`, or to use the co-Poisson weighted Fourier
-model in HP-95.13 to calculate `P_(P_a)` directly. Failure of a uniform gap
-would explain why simple analytic projection-family arguments are
-unavailable, but would not by itself disprove scalar analyticity.
+HP-95.131 now proves generic nonvanishing without analytic dependence of
+this intersection projection. The eigenspace-at-one compression
+`Q_a=P_(H_A) J P_(H_A) J P_(H_A)` restricted to `H_A`, or HP-95.13's
+weighted Fourier model for `P_(P_a)`, may help classify the discrete
+exceptional scales and decide `a=1/2`. Failure of a uniform gap would not
+by itself disprove scalar analyticity.
 
 ## Sources and verification level
 

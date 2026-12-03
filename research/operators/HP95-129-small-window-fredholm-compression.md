@@ -103,10 +103,8 @@ reviewed.
 
 ## Next step
 
-Find a fixed-space representation of the zero-evaluator span `Y_a` under
-dilation and determine whether its orthogonal projection is norm-analytic,
-only strongly analytic, or has additional compact regularity despite the
-full-space dilation obstruction. If norm analyticity fails because the span
-changes dimension/closure at a parameter, test the direct distance
-`dist(beta_±(a),P_a)` by a small-window test vector. Do not infer a generic
-nonvanishing set from analyticity of `C_a` alone.
+HP-95.131 obtains generic nonvanishing without requiring an analytic
+projection family. Further analysis of `Y_a` is now directed at classifying
+the discrete exceptional scales, especially `a=1/2`; the full-space
+dilation obstruction still applies. Do not infer projection regularity from
+analyticity of `C_a` alone.

@@ -1,5 +1,24 @@
 # Research state
 
+## Latest generic-scale result — HP-95.131 (2026-12-03)
+
+For one fixed verified critical-line zero `rho=1/2+i gamma`, HP-95.26's
+Mellin formulas give real-analytic parity witnesses `M(beta_±(a);rho)`.
+Their small-window leading terms are phase-oscillating with size
+`a^(-1/2)` and errors `O_rho(a^(9/2))`, so each witness is nontrivial.
+Each zero set is discrete. Therefore, outside the union of two discrete
+sets, `0<alpha_±(a)<1` and both `P_Kr_±` are nonzero. This is generic-scale
+only; `a=1/2` remains unresolved pending a corrected local Arb run. Full
+argument: `research/operators/HP95-131-generic-parity-projection-nonvanishing.md`.
+
+The corrected `.#hp03` run was retried in this batch and again could not
+start because the Lix/Nix daemon socket is unavailable; no new numerical
+output was produced.
+
+Next audit the weighted Mellin functional estimates and selected phases
+independently, then determine whether either exceptional set contains
+`a=1/2`.
+
 ## Latest Mellin-side parameter audit — HP-95.130 (2026-12-03)
 
 Burnol Prop. 4.1 represents `widehat L_a` as the intersection of two
@@ -11,8 +30,9 @@ intersection or the zero-evaluator projection. Since
 `P_(Y_a)=P_(L_a)-P_(P_a)`, both projections still need analysis. Details:
 `research/operators/HP95-130-mellin-scale-family-and-hardype-projection.md`.
 
-Next analyze the eigenspace-at-one projection of
-`P_(H_A)J P_(H_A)J P_(H_A)` or use HP-95.13's weighted Fourier model.
+HP-95.131 bypasses projection-family regularity for generic scales. Analyze
+the eigenspace-at-one projection or weighted Fourier model to classify the
+discrete exceptional set, especially `a=1/2`.
 
 ## Latest analytic-window result — HP-95.129 (2026-12-03)
 
