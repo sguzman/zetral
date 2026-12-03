@@ -11,12 +11,16 @@ is a completed Mellin transform from `K_1`: its bare transform is a partial
 fraction combination of `zeta(s)/(s-rho)`, and its residues at `0,1`
 vanish. Burnol's zero-set quotient theorem therefore forces `D_S/G_S` to
 be entire of finite exponential type. This strengthens the failed
-density-only argument but does not contradict the support inequality; the
-finite type may encode the support change. Full proof and source anchors:
+density-only argument but does not contradict the support inequality. If
+`lambda_D,mu_D` are the lower support endpoints of the section combination
+and its cosine transform, its quotient type is exactly
+`max(log(1/lambda_D),log(1/mu_D))`, bounded above by `log(1/a)` and below by
+`log(1/a(D))`. Full proof and source anchors:
 `research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
 
-Next compare the type required of `D_S/G_S` with the Cauchy-kernel formula
-and support scale, or certify a nonzero minor.
+Next determine whether finite combinations of kernel sections have exact
+support parameter `a(D)=a`, then compare types with the kernel formula; or
+certify a nonzero minor.
 
 ## HP-95.97 — Audit of a zero-density shortcut for the rank-two minor
 

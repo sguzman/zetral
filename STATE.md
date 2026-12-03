@@ -15,9 +15,11 @@ stronger necessary condition, not a contradiction; its type can encode the
 support change. Full derivation:
 `research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
 
-Next bound the required exponential type from the kernel-section formula
-and compare it with the exact support scale; otherwise seek a certified
-nonzero HP-95.39 minor.
+The quotient type is `max(log(1/lambda_D),log(1/mu_D))`, where the two
+terms are the lower support endpoints of the section combination and its
+cosine transform. It lies between `log(1/a(D))` and `log(1/a)`. Next
+determine whether finite kernel-section combinations have `a(D)=a`; if so
+the type is exactly `log(1/a)`. Otherwise seek a certified HP-95.39 minor.
 
 ## Latest research checkpoint — HP-95.97 (2026-12-03)
 

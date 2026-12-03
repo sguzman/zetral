@@ -13,18 +13,17 @@ analytic theorems and from any RH implication.
   and has exactly the zeta zeros outside `S`. Under essential
   self-adjointness a nonzero section combination `D_S` in `K_a` vanishes on
   those zeros, so Burnol Proposition 7.9 forces `D_S/G_S` to be entire of
-  finite exponential type. **Open hypothesis:** the exact `K_a` kernel
-  formula may require a type inconsistent with the support parameter
-  `a<1`. **Prerequisites:** HP-95.24/.39, Burnol 2004 Theorems 3.2, 3.3,
-  7.2, 7.8 and Proposition 7.9. **Information gain:** a type contradiction
-  would refute essential self-adjointness without computing a single minor;
-  a matching type would identify the precise support change the candidate
-  must realize. **Design:** derive the indicator/mean type of the quotient
-  from the two-variable Sonine kernel, track the gamma factor and residues,
-  and compare with the support endpoints; attempt to construct a model
-  finite-type factor as a counterexample. **Acceptance:** rigorous
-  incompatible type bounds or an exact compatible factorization; otherwise
-  pivot to an interval-certified minor. **Verification:** independently
+  finite exponential type, exactly
+  `max(log(1/lambda_D),log(1/mu_D))`. **Open hypothesis:** finite section
+  combinations may have exact support parameter `a(D)=a`, forcing type
+  `log(1/a)`. **Prerequisites:** HP-95.24/.39, Burnol 2004 Theorems 3.2,
+  3.3, 7.2, 7.8 and Proposition 7.9. **Information gain:** exact endpoint
+  support would fix the quotient type for comparison with the kernel
+  formula. **Design:** prove or falsify `a(D)=a` by tracking the source and
+  cosine-transform boundary jumps of a finite kernel-section combination;
+  then compare both mean types with the two-variable kernel formula.
+  **Acceptance:** rigorous endpoint support and the resulting quotient
+  type, or a certified nonzero HP-95.39 minor. **Verification:** independently
   audit membership in `K_1`, exact zero-set inclusion, and the hypotheses
   of Proposition 7.9. Full derivation:
   `research/operators/HP95-98-rank_two_minor-xi-quotient.md`.

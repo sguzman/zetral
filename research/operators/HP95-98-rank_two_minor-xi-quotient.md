@@ -72,6 +72,35 @@ type function, so there are only `O(T)` such zeros up to height `T`.
 This is stronger than the failed density-only argument in HP-95.97: it
 uses the actual cofinite zeta divisor and the correct quotient theorem.
 
+## Exact support bookkeeping for the quotient type
+
+Let `lambda_D` and `mu_D` be the lower support endpoints of the source for
+`D_S` and its cosine transform. Let `lambda_G,mu_G` be those for `G_S`.
+Since `G_S` belongs to `K_1`, both endpoints are at least `1`; and since
+`a(G_S)=sqrt(lambda_G mu_G)=1`, they are both exactly `1`.
+
+Burnol's mean-type formula for a right Mellin transform gives
+`h_+(D_S/G_S)=log(lambda_G/lambda_D)=log(1/lambda_D)`. Applying the
+functional equation to the quotient gives the opposite-half-plane mean
+type `h_-(D_S/G_S)=log(mu_G/mu_D)=log(1/mu_D)`. The quotient is of finite
+exponential type by Proposition 7.9; Krein's formula identifies that type
+with
+
+    tau_S = max(h_+,h_-).
+
+Therefore
+
+    log(1/a(D_S)) <= tau_S <= log(1/a),
+
+where `a(D_S)=sqrt(lambda_D mu_D)` and the upper bound follows from
+`D_S in K_a`, so `lambda_D,mu_D >= a`. The lower bound is the elementary
+maximum-at-least-average inequality. This is compatible with every
+`a(D_S) in [a,1]`; it is not a contradiction. If one proves the sharper
+boundary-support statement `a(D_S)=a`, then the quotient type is forced to
+be exactly `log(1/a)` and both half-plane mean types must equal that value.
+Whether finite combinations of these kernel sections have exact parameter
+`a` remains unproved here.
+
 ## Limits and next test
 
 The support inequality is compatible with `D_S in K_a` for `a<1`; it is
@@ -79,11 +108,11 @@ not a contradiction. The resulting factor `Theta_S` may carry the support
 change from scale `1` to scale `a`, and no bound on its type or indicator
 has been proved. The exact kernel-section span condition is still open.
 
-Next derive the indicator/mean type required of `Theta_S` from the exact
-Sonine support, then compare it with the Cauchy-kernel formula for `D_S`.
-Alternatively, a rigorous nonzero minor directly refutes essential
-self-adjointness of this quotient candidate. No such minor, RH proof, or
-operator construction is supplied here.
+Next prove or refute `a(D_S)=a` for finite combinations of kernel sections,
+then compare the resulting exact mean types with the Cauchy-kernel formula
+for `D_S`. Alternatively, a rigorous nonzero minor directly refutes
+essential self-adjointness of this quotient candidate. No such minor, RH
+proof, or operator construction is supplied here.
 
 ## Verification and prior art
 
@@ -96,6 +125,9 @@ operator construction is supplied here.
   `a(Z)`, and `a(g)=a(Z_g)` for each nonzero Sonine function.
 - Burnol 2004 Proposition 7.9: if `Z_g subset Z_f`, then `F/G` is entire
   of finite exponential type and `a(f)<=a(g)`.
+- Burnol 2004 §7's mean-type formula for supported Mellin transforms and
+  Krein's formula for the type of an entire function in two half-plane
+  Nevanlinna classes give the two endpoint identities above.
 - The rank-at-most-two step is HP-95.39. No computation, Lean proof,
   independent human review, or novelty claim is made.
 

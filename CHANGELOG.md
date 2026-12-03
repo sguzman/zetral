@@ -3744,7 +3744,9 @@ Burnol's `zeta(s)/(s-rho)` vectors; the completed residues at `0,1` vanish.
 Under essential self-adjointness the rank-two kernel condition gives a
 nonzero `K_a` section combination vanishing on the reference zero set.
 Burnol's Proposition 7.9 then forces their quotient to be entire of finite
-exponential type. This is stronger than a density comparison, but its type
-may encode the support change and no contradiction is established. Full
-derivation:
+exponential type. Burnol's mean-type formula identifies the exact type as
+`max(log(1/lambda_D),log(1/mu_D))`, where the endpoints belong to the section
+combination and its cosine transform; it lies between `log(1/a(D))` and
+`log(1/a)`. This constrains the support change but gives no contradiction.
+Full derivation:
 `research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
