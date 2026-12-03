@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-03 — HP-95.81 Quotient defect is cross-parity only
+
+- Used the quotient cosine involution and Euler anticommutation to show the
+  exact symmetry defect vanishes on same-parity pairs. Symmetry now reduces
+  to equality of the two even–odd adjoint blocks.
+- No cross-parity pairing or symmetry conclusion has been obtained. Full
+  reduction and domain caveat:
+  `research/operators/HP95-81-quotient-defect-parity-reduction.md`.
+
 ## 2026-12-03 — HP-95.80 Almost-every-radius smooth trace theorem
 
 - Combined Plancherel in the oscillation frequency with Ingham's fourth

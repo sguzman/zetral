@@ -74,7 +74,10 @@ proof or self-adjoint realization is supplied.
 
 ## Next investigation
 
-Determine whether (1) vanishes for Burnol's `P_a`, ideally by calculating
-`P_H f` or its zero-evaluator expansion on a dense core. In parallel test
-the sufficient domain-invariance condition (2). Do not assume convergence
-of evaluator expansions in the graph norm without proof.
+By HP-95.81, it is enough to test (1) on one even and one odd quotient
+class for the cosine involution. Determine whether this cross-parity block
+vanishes, ideally by calculating `P_H f` on explicit vectors in
+`Dom(A_0) intersect L_a`. In parallel test the sufficient domain-invariance
+condition (2). Evaluator vectors from HP-95.19 are only known to lie in
+`Dom(T^*)`, not `Dom(T)`; do not insert them as test vectors or assume
+evaluator expansions converge in graph norm without proof.

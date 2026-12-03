@@ -1,6 +1,21 @@
 # Research state
 
-## Latest research checkpoint — HP-95.80 (2026-12-03)
+## Latest research checkpoint — HP-95.81 (2026-12-03)
+
+Applied the cosine-transform involution from HP-95.21 to HP-95.20's exact
+quotient symmetry defect. Since `J` preserves the quotient domain and
+`JTJ=-T`, the defect vanishes identically for any pair of the same
+`J`-parity; the full symmetry question reduces to its even–odd cross block.
+The parity projections preserve the dense operator domain. No cross-parity
+entry has been evaluated, so symmetry remains open. Details:
+`research/operators/HP95-81-quotient-defect-parity-reduction.md`.
+
+Next calculate the cross-parity defect on an explicit pair in
+`Dom(A_0) intersect L_a`; do not substitute evaluator vectors that are only
+known to lie in `Dom(T^*)`. If the residue/Fredholm expansion is used, prove
+its graph convergence first.
+
+## Previous research checkpoint — HP-95.80 (2026-12-03)
 
 Combined endpoint Fourier asymptotics with Plancherel in the fixed
 frequency and Ingham's fourth moment. Outside one Lebesgue-null set of

@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.81 — Quotient symmetry reduces to the cross-parity block
+
+HP-95.21's cosine-transform involution `J` preserves the dense quotient
+domain and anticommutes with the induced Euler operator. The exact
+HP-95.20 symmetry defect therefore vanishes on same-parity pairs and is
+determined by its even–odd block. This is an exact algebraic reduction, not a
+symmetry proof or counterexample. Full derivation:
+`research/operators/HP95-81-quotient-defect-parity-reduction.md`.
+
+Next compute that block on explicit domain vectors, checking both domain
+membership and projection pairings. The evaluator vectors from HP-95.19 are
+currently known only in the adjoint domain and cannot be inserted as domain
+test vectors without an additional proof.
+
 ## HP-95.80 — Almost-every-radius smooth trace theorem
 
 Plancherel in the fixed oscillation frequency and Ingham's fourth moment

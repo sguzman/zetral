@@ -8,9 +8,16 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Completed structural reduction — quotient defect parity (HP-95.81).**
+  The cosine involution `J` preserves the quotient domain and anticommutes
+  with `T`, so the exact defect vanishes for same-parity pairs and only the
+  even–odd block can obstruct symmetry. This follows from HP-95.20/.21 and
+  does not evaluate that block. Full proof:
+  `research/operators/HP95-81-quotient-defect-parity-reduction.md`.
+
 - **Selected next main campaign — Burnol quotient symmetry defect
   (HP-95.20).** Pivot from the endpoint subcases to compute or falsify the
-  exact projection defect on the full declared domain. The complete question,
+  exact projection defect, now reduced to cross-parity test pairs. The complete question,
   hypotheses, dependencies, acceptance criteria and verification checklist
   are in the HP-95.20 item below. HP-95.76 remains open and is not treated as
   solved by the smooth-source results.
@@ -116,8 +123,9 @@ analytic theorems and from any RH implication.
   symmetric Hilbert–Pólya operator. **Design:** express the projection
   `P_a` in Burnol's Mellin/co-Poisson model, identify a graph core, and
   calculate the defect first on explicit dense test vectors; do not infer
-  graph convergence from Hilbert-norm density. Try to falsify symmetry via
-  the rank-two residue/Fredholm representation and exact Mellin pairings.
+  graph convergence from Hilbert-norm density. Use HP-95.81's parity split;
+  try to falsify symmetry via the rank-two residue/Fredholm representation
+  and exact Mellin pairings.
   **Dependencies:** HP-95.12, .17–.25 and Burnol's primary source; in
   particular the projected-domain issue in HP-95.20. **Acceptance:** a
   rigorous proof that the defect vanishes on the entire declared domain, or
