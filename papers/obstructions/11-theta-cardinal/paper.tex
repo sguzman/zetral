@@ -8,8 +8,8 @@
 \newcommand{\F}{\mathcal F}
 \newcommand{\norm}[1]{\lVert#1\rVert}
 \title{A theta-cardinal bound for spectral convergence\newline in Suzuki's localized Weil spaces}
-\author{Zetral Research Project}
-\date{25 November 2026 --- consolidated candidate proof, version 0.4}
+\author{Salvador Guzman}
+\date{December 3, 2026\\Editorial preprint --- not independently reviewed}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -209,6 +209,15 @@ The bound concerns the exact phase-$\pi$ differentiation extension, not the ordi
 The divided entire-function basis in Suzuki's earlier Weil-space work \cite{suzuki2025}, Fourier interpolation \cite{brs}, and squared-angle Ritz estimates \cite{ritz} are antecedents. Rapid-window estimates for the bottom of the Weil form, including Zhu \cite{zhu} and the reported bounds of Mori \cite{mori}, are close in technique but concern different spectral quantities. The spectral determinant construction of Connes--Consani--Moscovici \cite{ccm} and the numerical realization of Kim et al. \cite{kim} also differ from the specific exact phase-$\pi$ cutoff rate. The repository's targeted prior-art audit did not identify an equivalent theorem in the inspected material; incomplete full-text access and the absence of exhaustive citation-index review preclude any priority claim.
 
 Five scalar inequalities supporting the variational and reciprocal steps were kernel-checked with Lean 4.19.0 and pinned Mathlib in two CI runs. Their axiom reports contain only \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The geometric, analytic and operator-theoretic premises remain unformalized. This note was generated and internally reviewed with AI assistance under human research direction; independent mathematical review remains necessary before academic submission. The detailed proofs, audits, logs and data are at \url{https://github.com/sguzman/zetral}.
+\paragraph{AI assistance and license.}
+This manuscript was developed with substantial AI assistance in mathematical
+exploration, drafting, implementation and verification support under human
+direction. Salvador Guzman is responsible for the content. AI-assisted
+checks are not independent mathematical review or peer review.
+Original owner-controlled manuscript text is intended for release under
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/);
+third-party material and existing software retain their applicable licenses.
+
 \begin{thebibliography}{9}
 \small
 \setlength{\itemsep}{0pt}
