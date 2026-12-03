@@ -3901,3 +3901,12 @@ two-dimensional compression of the co-Poisson projection has eigenvalue
 one. The domain-density transfer is exact; the matrix remains unevaluated.
 This addresses one coordinate of the finite defect data only. Full note:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
+
+## 2026-12-03 — Targeted Hilbert–Pólya literature refresh
+
+Rechecked Hedenmalm's theta pencil and Shi's finite Prime–Weil matrix
+framework against their primary arXiv sources. Hedenmalm's pair criterion
+still requires an actual Hilbert realization; Shi's zero-side reconstruction
+uses ordinates as inputs and leaves the prime-to-zero transfer theorem open.
+Neither changes the current Campaign 95 bottleneck. Record:
+`research/discovery/2026-12-03-hilbert-polya-literature-refresh.md`.

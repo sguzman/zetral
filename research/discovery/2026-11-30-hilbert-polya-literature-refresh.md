@@ -25,7 +25,7 @@ Hedenmalm's `LD` pair and does not alter HP-03's non-core-domain priority.
 ## arXiv:2609.04908v1 — finite Prime–Weil matrices
 
 Shi's *Construction of Finite Hilbert–Pólya Matrices from Weil's Explicit
-Formula*, current v12 dated 2026-09-04, remains a finite reconstruction
+Formula*, current v12 dated 2026-09-07, remains a finite reconstruction
 route. Its dimension-matched zero-side interpolation takes the ordinates as
 inputs; the source identifies the prime-to-zero perturbation theorem with uniform
 compressed-metric control as the remaining transfer problem. This agrees
