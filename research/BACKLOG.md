@@ -8,6 +8,15 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Recent multiplicity-test prior art (HP-95.103).** A Dec. 2 version of
+  an AI-produced note gives a finite trace-defect criterion in Suzuki's
+  existing Weil-form compression model. Its main Schatten inequality and
+  fixed-moment limit were independently checked; its finite certificate
+  was not reproduced and its all-heights simplicity statement remains an
+  equivalence. The PDF's printed arXiv identifier is mismatched. This is
+  prior-art context, not a new Zetral operator. Audit:
+  `research/operators/HP95-103-suzuki-multiplicity-trace-test-literature-audit.md`.
+
 - **Conditional boundary-domain exclusion (HP-95.102).** If
   `Dom(A_0) intersect P_a` is dense in `P_a`, the entire two-dimensional
   boundary Riesz plane intersects that domain only at zero. The adjoint

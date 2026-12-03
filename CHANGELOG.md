@@ -3797,3 +3797,14 @@ of any domain vector in that plane must vanish. The plane is genuine adjoint
 boundary data, not a source of domain test vectors. Density and quotient
 symmetry remain unresolved. Full conditional proof:
 `research/operators/HP95-102-boundary-riesz-vectors-excluded-from-generator-domain.md`.
+
+## 2026-12-03 — HP-95.103 Literature refresh on Suzuki multiplicity tests
+
+Reviewed the Dec. 2 version of a finite arithmetic simplicity criterion
+based on Suzuki's Weil-form compression operator. Independently checked its
+central Schatten trace-defect inequality and limit mechanism. The reported
+certificate was not rerun; the theorem gives a criterion, not simplicity of
+all zeros. Recorded a mismatch between the arXiv identifier printed in the
+PDF and the unrelated paper it currently names. This is prior-art tracking,
+not a Zetral operator result. Full record:
+`research/operators/HP95-103-suzuki-multiplicity-trace-test-literature-audit.md`.

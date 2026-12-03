@@ -1,5 +1,19 @@
 # Research state
 
+## Latest literature audit — HP-95.103 (2026-12-03)
+
+Reviewed the 2 Dec version of a finite arithmetic simplicity test using
+Suzuki's existing Weil-form compression operator. Independently verified
+its central Schatten trace-defect inequality and the fixed-moment limit;
+the all-heights criterion remains an equivalence, and the reported finite
+certificate was not rerun. The PDF's printed arXiv identifier resolves to
+an unrelated paper. This adds relevant multiplicity prior art, not a new
+operator or Zetral result. Details:
+`research/operators/HP95-103-suzuki-multiplicity-trace-test-literature-audit.md`.
+
+The active mathematical result remains HP-95.102 below. Resume the
+cross-parity quotient-domain defect; no change to its acceptance criteria.
+
 ## Latest research checkpoint — HP-95.102 (2026-12-03)
 
 Conditionally on the unresolved density of `Dom(A_0) intersect P_a`, the

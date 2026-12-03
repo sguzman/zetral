@@ -33,3 +33,15 @@ The limiting ordinates are distinct, with no assumed simplicity. The proof uses 
 On 25 Nov searched combinations of 'Suzuki spectral convergence Weil quadratic form quantitative rate eigenvalues theta cardinal', 'phase pi rate doubly exponential', 'Weil positivity compact windows theta trial spaces', the exact identifier 2610.32704 with rate/bound, Fourier interpolation with zeta zeros, Ritz squared-angle estimates, and recent citing sources (including Hexagon). Used both broad and targeted web searches, direct pinned HTML and publisher pages, and targeted text searches. This was not a systematic MathSciNet or zbMATH citation-index audit. Several full texts were not inspected; no independent expert assessment. Sources already in prior campaign are retained, not overwritten.
 
 **Disposition:** no equivalent theorem for the exact same operator and fixed-index error identified in the inspected sections. Strong prior art exists for all component techniques and for doubly exponential bounds on other Weil-window quantities. The defensible contribution to investigate is specifically the use of divided-out theta cardinal witnesses to quantify Suzuki's fixed-index inverse-compression convergence, including arbitrary multiplicities. Novelty is unresolved, not confirmed. Do not submit or advertise a first result. For V06 add precise comparisons to Suzuki's 2025 basis, Zhu, Mori, Connes–Consani–Moscovici and Kim; cite Ritz as standard; distinguish known results from unreviewed leads. V03 may proceed without resolving novelty because mathematical correctness is separate.
+
+## Literature refresh — 2026-12-03
+
+Hexagon now lists version 2 of item 9 dated 2 Dec 2026. Its version note
+records corrections to Suzuki convergence direction, Alpöge–Furman source
+scope, explicit-formula locators, and the positivity of finite Gram
+matrices. The v2 PDF was inspected; its cover prints `arXiv:2611.00967v2`,
+which resolves to an unrelated CS paper, while the Hexagon record remains
+under `2611.00996`. This identifier mismatch should be corrected at source.
+The main trace-defect inequality was independently rederived in HP-95.103.
+The ball-arithmetic certificate and its code were not audited, so item 9's
+reported certificate remains unverified by Zetral.
