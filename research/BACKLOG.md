@@ -16,6 +16,15 @@ finite-type entries. Infinite-channel, non-finite-type or nonlinear
 encodings remain open. Details:
 `research/operators/HP95-112-zero-density-obstruction.md`.
 
+**HP-95.113 audit (2026-12-03):** HP-95.87's quotient metric correction
+is valid, but its full defect formula omitted
+`delta_0=<P_(K0)k,A_0l>-<A_0k,P_(K0)l>`. Invariance of `K0` on its domain
+intersection does not establish projection-domain invariance. An abstract
+periodic derivative example falsifies that inference; no Zetral defect pair
+is known. HP-95.89's Gram decomposition remains valid, but the two-scalar
+defect formula is only one component. Details:
+`research/operators/HP95-113-rank-two-defect-domain-audit.md`.
+
 **New HP-95.111 result (2026-12-04):** Extending the extension-domain
 equation to complex parameters proves every zero of the entire scalar
 characteristic `Delta_a` is real; its zero set is the simple discrete
@@ -139,18 +148,20 @@ HP-95.20. Full proof and a backlog for the exceptional set:
 - **HP-95.20 — Burnol quotient symmetry defect.** Determine
   whether the cross-parity defect vanishes on the declared quotient domain,
   or find one exact admissible pair with nonzero defect. HP-95.81 reduces
-  symmetry to cross-parity; HP-95.87–.90 reduce the metric correction to a
-  two-dimensional boundary channel but leave its projected Gram matrix and
-  generator pairings unresolved. HP-95.104 closes the separate density gate
+  symmetry to cross-parity; HP-95.113 shows HP-95.87–.90's two-dimensional
+  boundary channel is only part of the defect until its `K0` residual is
+  controlled. HP-95.104 closes the separate density gate
   for generic parameters. **Hypothesis:** the
   co-Poisson projection has sufficient operator-domain compatibility; this
   is unproved. **Prerequisites:** HP-95.12, .17–.25, .81, .87–.90 and the
   Burnol co-Poisson source model. **Information gain:** a verified nonzero
   defect rules out this quotient action as a symmetric Hilbert–Pólya
   operator; vanishing on a verified core advances the extension route.
-  **Design:** choose explicit smooth co-Poisson sources, compute their two
-  residue coordinates and the projected Riesz vectors, then evaluate the
-  cross-parity pairings with domain limits justified in the weighted norm.
+  **Design:** choose actual nonzero quotient classes using
+  `Dom(A_0) intersect K_a` representatives from HP-95.86; smooth
+  co-Poisson images lie in `P_a` and represent zero classes, so use them
+  only to adjust the two local constants. Evaluate the `K0` residual and
+  rank-two pairings with graph limits justified in the weighted norm.
   **Acceptance:** one nonzero exact defect on domain elements, or a proof
   that the defect vanishes on a graph core dense in the full declared
   domain. **Verification:** independently check the Mellin/Fourier signs,
@@ -275,9 +286,10 @@ HP-95.20. Full proof and a backlog for the exceptional set:
 
 - **Parity-diagonal boundary channel (HP-95.89).** Cosine symmetry forces
   the projected residue Gram matrix to `[[d,c],[c,d]]`, `c` real,
-  `d>|c|`, and splits the rank-two channel into even/odd lines. The defect
-  reduces to the exact two-scalar relation in (1). **Question:** do these
-  scalar pairings match on the full parity domains? **Design:** characterize
+  `d>|c|`, and splits the rank-two channel into even/odd lines. The full
+  defect also has the `K0` residual from HP-95.113. **Question:** does that
+  residual vanish or cancel against the boundary-channel terms on the full
+  parity domains? **Design:** characterize
   the parity Riesz vectors in the weighted source model, prove their
   adjoint-domain regularity or calculate the weak form directly, then test
   the relation analytically. **Acceptance:** prove the relation on the
@@ -289,7 +301,8 @@ HP-95.20. Full proof and a backlog for the exceptional set:
 - **Weighted boundary Pick matrix (HP-95.88).** The two residue channels are
   the bounded evaluations at `±i/2` on the zeta-weighted Paley–Wiener source
   space. **Question:** compute their 2x2 Riesz/Pick matrix and the generator
-  pairings needed in HP-95.87. **Hypothesis:** a weighted-support duality
+  pairings for the rank-two component in HP-95.87, while separately
+  controlling its `K0` residual. **Hypothesis:** a weighted-support duality
   formula may characterize the matrix, but zeros of the weight and source
   support are material. **Information gain:** exact matrix plus domain control
   decides the finite-rank defect; a failed bounded multiplier route identifies
@@ -303,11 +316,13 @@ HP-95.20. Full proof and a backlog for the exceptional set:
   positivity of the Pick matrix, and operator-domain membership. Full
   formulation: `research/operators/HP95-88-weighted-paley-wiener-boundary-kernel.md`.
 
-- **Selected operator subgate — rank-two quotient defect (HP-95.87).** The
-  quotient metric on the Sonine representatives differs from the intrinsic
-  metric by the projection onto the two-dimensional `P1`; the symmetry
-  defect is exactly `<Rk,R A_0l>-<R A_0k,Rl>`. Next compute `P1` and the
-  required pairings with domain control. Here `P1=span{P_P b_1,P_P b_0}`
+- **Selected operator subgate — quotient defect domain audit (HP-95.87/.113).**
+  The quotient metric on Sonine representatives differs from the intrinsic
+  metric by projection onto the two-dimensional `P1`, but the full symmetry
+  defect also includes `delta_0` on `K0`. First show the `K0` projection
+  reduces the restricted generator, prove `delta_0=0` directly, or find an
+  admissible nonzero cross-parity value. Only then compute `P1` and the
+  boundary pairings with domain control. Here `P1=span{P_P b_1,P_P b_0}`
   for the residue Riesz vectors, and its projector is given by their
   projected Gram inverse. Full derivation:
   `research/operators/HP95-87-finite-rank-quotient-defect.md`.

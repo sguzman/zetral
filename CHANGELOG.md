@@ -3808,3 +3808,34 @@ all zeros. Recorded a mismatch between the arXiv identifier printed in the
 PDF and the unrelated paper it currently names. This is prior-art tracking,
 not a Zetral operator result. Full record:
 `research/operators/HP95-103-suzuki-multiplicity-trace-test-literature-audit.md`.
+
+## 2026-12-03 — HP-95.104–.111 Generic co-Poisson extension spectrum
+
+Extended the generic-scale operator route: the co-Poisson generator domain is
+dense, its source graph embedding is compact, its restriction is closed with
+deficiency indices `(1,1)`, and the parity-coupled extension has compact
+resolvent and simple eigenspaces. Derived an entire scalar characteristic
+whose zeros are exactly the extension spectrum and proved all its zeros
+real. This candidate spectrum is not identified with zeta zeros. Detailed
+proofs and limitations are in the individual HP95-104 through HP95-111 notes.
+
+## 2026-12-03 — HP-95.112 Finite-type zero-density obstruction
+
+Applied Jensen's formula to show the compact-support characteristic has only
+`O(T)` zeros. Littlewood's distinct-zero theorem, stated in Suzuki 2023,
+implies the xi zero set grows faster than linearly, so no direct affine
+zero-set match is possible. The same bound excludes fixed-size finite-type
+characteristic determinants. This is an application of known results, not a
+novel general theorem. The current literature scan also recorded a 2026
+preprint's improved distinct-zero proportion, without relying on it:
+`research/operators/HP95-112-zero-density-obstruction.md`.
+
+## 2026-12-03 — HP-95.113 Corrected quotient-defect domain audit
+
+An audit found that HP-95.87's two-dimensional boundary term is not the full
+quotient symmetry defect: a residual on `K0=K_a intersect P_a` remains unless
+its projection is shown to reduce the generator. A periodic-derivative
+example falsifies the inference from domain-intersection invariance alone.
+This identifies a proof gap, not a nonzero Zetral defect; HP95-87/.89 and the
+backlog were corrected. Full derivation:
+`research/operators/HP95-113-rank-two-defect-domain-audit.md`.

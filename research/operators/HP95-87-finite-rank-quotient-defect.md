@@ -1,8 +1,8 @@
-# HP-95.87 — The quotient symmetry defect is a two-coordinate form on the Sonine core
+# HP-95.87 — Rank-two metric correction and residual domain term
 
-Date: 2026-12-03. Status: exact finite-rank formula derived. It reduces the
-Burnol quotient symmetry gate to two unknown projected coordinates, but does
-not show that the defect vanishes or is nonzero.
+Date: 2026-12-03. Status: the quotient metric has an exact rank-two
+correction, but the full defect also has a `K0` residual unless a further
+domain-reduction condition is proved. HP-95.113 records the audit.
 
 ## Setup and dimension-two decomposition
 
@@ -55,40 +55,50 @@ does not supply `B^*B` because it does not calculate the `P_a` projection.
 
 ## Exact defect formula
 
-Take `k,l in Dom(A_0) intersect K`. HP-95.12 gives `A_0 k,A_0 l in K`, and
-also invariance of `K0` under `A_0` on its intersected domain. The quotient
-action is represented by `[A_0 k]` and `[A_0 l]`. Apply (1) to each term of
-the defect. The ordinary `K` inner-product terms cancel because `A_0` is
-symmetric on its ambient domain. Since `R` annihilates `K0`, the exact
-remainder is
+Take `k,l in Dom(A_0) intersect K`. The quotient action is represented by
+`[A_0 k]` and `[A_0 l]`. The invariance of `K0` on its intersected domain
+does not show that the projections `k0=P_(K0)k` and `l0=P_(K0)l` lie in
+`Dom(A_0)`. Consequently it does not justify canceling all terms from the
+`K0` components. Apply HP-95.20's exact identity directly, using
+`P_P k=P_(K0)k+Rk`:
 
     delta(k,l)
-      = <Rk, R A_0 l>_H - <R A_0 k, Rl>_H.                 (2)
+      = delta_0(k,l) + <Rk, R A_0 l>_H - <R A_0 k, Rl>_H, (2a)
+
+    delta_0(k,l)
+      = <P_(K0)k,A_0l>_H - <A_0k,P_(K0)l>_H.              (2b)
+
+The last two terms of (2a) are the rank-two contribution; `delta_0` is a
+well-defined residual form. The full defect reduces to the rank-two term
+only if `delta_0` vanishes on the domain (for example, if the `K0`
+projection reduces `A_0` there). The existing invariance statement does not
+establish this. Full audit:
+`research/operators/HP95-113-rank-two-defect-domain-audit.md`.
 
 Choose any orthonormal basis `u_1,u_2` of `P1`. Then
 
-    delta(k,l) = sum_(j=1)^2 [
+    delta(k,l)-delta_0(k,l) = sum_(j=1)^2 [
         <k,u_j><u_j,A_0 l> - <A_0 k,u_j><u_j,l> ].         (3)
 
 The inner products with `A_0 k` and `A_0 l` are legitimate even if `u_j`
 does not lie in `Dom(A_0)`. Replacing them by expressions involving
 `A_0u_j` would require proving that domain membership; it is not assumed.
 
-Thus the defect of the actual quotient operator is carried by a
-two-dimensional projection channel. Same-parity cancellation from HP-95.81
-still applies; the unresolved part is the cross-parity component of (2).
+Thus a two-dimensional channel accounts for one component of the actual
+quotient defect. Same-parity cancellation for the *total* defect from
+HP-95.81 still applies; its cross-parity residual is unresolved.
 
 ## What this does and does not establish
 
-- It gives an exact finite-dimensional target for the symmetry calculation,
-  not merely the sufficient condition that `P` preserve the generator
-  domain.
+- It gives an exact finite-dimensional component of the symmetry
+  calculation and isolates the extra domain term that must be disposed of.
 - It does not give explicit orthonormal vectors `u_1,u_2`, compute their
   pairings with `A_0k`, or prove graph convergence of any evaluator expansion.
 - It does not infer symmetry from invariance of `K`, `P`, or the quotient
-  domain. A single nonzero value of (2) on two admissible cross-parity
-  vectors would disprove symmetry; vanishing on a convenient finite sample
-  would not prove it on the whole domain.
+  domain. A single nonzero value of the *full* defect (2a) on two admissible
+  cross-parity vectors would disprove symmetry; a nonzero `delta_0` alone
+  could be canceled by the rank-two term. Vanishing on a convenient finite
+  sample would not prove symmetry on the whole domain.
 - Self-adjoint extension and spectral correspondence gates remain
   downstream and untouched.
 
@@ -96,16 +106,16 @@ still applies; the unresolved part is the cross-parity component of (2).
 
 The orthogonal decompositions use the closedness of `K`, `P`, and `K0`, and
 the finite dimension follows from the onto residue map in HP-95.86. Formula
-(1) follows by projecting onto `P=K0 direct-sum P1`; formula (2) follows by
-polarizing the quotient metric and applying ambient symmetry of `A_0`.
-Formula (3) is the finite-rank expansion of (2). This is a manual operator
-calculation, not machine-checked or independently reviewed.
+(1) follows by projecting onto `P=K0 direct-sum P1`. The corrected defect
+formula follows directly from HP-95.20 and `P_P=P_(K0)+R`; (3) expands its
+rank-two component. The prior cancellation of the `K0` residual was not
+justified by invariance alone. This is a manual operator calculation, not
+machine-checked or independently reviewed.
 
 ## Next step
 
-Compute `r_j=P_P b_j` and `B^*B` from the Riesz representatives of the two
-local-constant functionals. Then determine whether these vectors, or their
-needed weak `A_0` pairings, admit a convergent Fredholm representation.
-If so, use that representation to search for one admissible cross-parity
-pair with a certified nonzero defect; otherwise identify precisely which
-domain/topology estimate blocks this route and pivot.
+First determine whether `P_(K0)` reduces `A_0` on
+`Dom(A_0) intersect K_a`, or evaluate `delta_0` directly on genuine
+cross-parity domain vectors. Only if it vanishes can the two-dimensional
+term alone decide symmetry. Then compute `r_j=P_P b_j`, `B^*B`, and the
+weak generator pairings with a convergent domain-valid method.

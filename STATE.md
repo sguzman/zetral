@@ -1,5 +1,22 @@
 # Research state
 
+## Latest operator audit — HP-95.113 (2026-12-03)
+
+An independent domain audit found that HP-95.87's rank-two term is only
+part of the quotient defect. The exact formula also contains
+`delta_0(k,l)=<P_(K0)k,A_0l>-<A_0k,P_(K0)l>`, where `K0=K_a intersect
+P_a`. Invariance of `K0` on its operator-domain intersection does not show
+that its orthogonal projection preserves the domain or that this residual
+vanishes. A periodic-derivative example falsifies that inference abstractly;
+it is not a Zetral counterexample. HP-95.89's Gram/parity decomposition
+survives, but its scalar defect expression is conditional on the residual.
+Details: `research/operators/HP95-113-rank-two-defect-domain-audit.md`.
+
+Next test whether the actual `K0` projection reduces the restricted
+generator or evaluate `delta_0` on an admissible cross-parity pair. No
+symmetry conclusion for the quotient operator is currently justified by
+the rank-two calculation alone.
+
 ## Latest operator checkpoint — HP-95.112 (2026-12-03)
 
 Jensen's formula gives only `O_a(T)` zeros for the HP-95.110
@@ -385,9 +402,9 @@ fixed-support zeta-weighted Fourier norm.
 Cosine symmetry swaps the two local-constant Riesz vectors and commutes with
 projection onto `P_a`. The projected Gram matrix is therefore
 `[[d,c],[c,d]]` with real `c` and `d>|c|`; its two-dimensional range splits
-into one even and one odd line. In this normalized basis the HP-95.87
-cross-parity defect is the two-scalar expression (1) in the detailed note.
-Those pairings remain unknown; no symmetry conclusion follows. Details:
+into one even and one odd line. The HP-95.87 two-scalar expression accounts
+only for the rank-two component; HP-95.113 identifies an additional
+`K0`-projection residual that must be handled. Details:
 `research/operators/HP95-89-parity-diagonal-boundary-channel.md`.
 
 Next compute the parity Riesz vectors/weak generator pairings in the
@@ -410,13 +427,13 @@ domain needed for its use in the defect form.
 ## Latest research checkpoint — HP-95.87 (2026-12-03)
 
 Using `L_a=K_a+P_a`, decompose along `K0=K_a intersect P_a`. The complement
-`P1=P_a orthogonal-complement K0` has dimension two, because the two local
-constant functionals map `P_a` onto `C^2`. On Sonine representatives the
-original quotient metric is `<k1,l1>-<Rk1,Rl1>`, with `R` projection onto
-`P1`. Ambient symmetry cancels the base terms, leaving the exact defect
-`delta(k,l)=<Rk,R A_0l>-<R A_0k,Rl>`. This is a finite-dimensional target,
-not a symmetry result; the needed vectors and pairings are unevaluated.
-Details: `research/operators/HP95-87-finite-rank-quotient-defect.md`.
+`P1=P_a orthogonal-complement K0` has dimension two. The original quotient
+metric is `<k1,l1>-<Rk1,Rl1>`, with `R` projection onto `P1`. HP-95.113
+corrects the defect formula: it is the rank-two term plus
+`delta_0(k,l)=<P_(K0)k,A_0l>-<A_0k,P_(K0)l>`. The vanishing of this residual
+does not follow from invariance on the intersected domain. Details:
+`research/operators/HP95-87-finite-rank-quotient-defect.md` and
+`research/operators/HP95-113-rank-two-defect-domain-audit.md`.
 
 Next compute `r_j=P_P b_j` and their Gram matrix, then seek graph-convergent
 Fredholm formulas for their `A_0` pairings. The ambient residue Gram matrix

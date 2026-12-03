@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.113 — Rank-two quotient defect domain audit (2026-12-03)
+
+The quotient metric decomposition in HP-95.87 is valid, but the full
+symmetry defect is not just its rank-two boundary term. Direct substitution
+in HP-95.20 gives an additional residual
+`delta_0(k,l)=<P_(K0)k,A_0l>-<A_0k,P_(K0)l>`, where
+`K0=K_a intersect P_a`. Invariance of `K0` on `Dom(A_0) intersect K0`
+does not imply its orthogonal projection preserves the domain or that this
+residual vanishes. An abstract periodic-derivative example falsifies that
+inference, but does not provide a Zetral defect pair. HP-95.89's parity
+Gram decomposition remains valid; its two-scalar defect formula must
+include `delta_0`. Full audit:
+`research/operators/HP95-113-rank-two-defect-domain-audit.md`.
+
+Next prove domain reduction/reduction of `P_(K0)` or evaluate the residual
+on an actual cross-parity operator-domain pair.
+
 ## HP-95.112 — Zero-density obstruction to direct divisor matching (2026-12-03)
 
 Because the source Riesz vectors in HP-95.110 have support in a fixed
@@ -383,15 +400,14 @@ use the adjoint boundary pair to inform the quotient domain calculation.
 
 The cosine involution swaps `r_1=P_P b_1` and `r_0=P_P b_0`, so their Gram
 matrix is `[[d,c],[c,d]]` with `c` real and `d>|c|`. The range splits into
-one even and one odd line. In normalized vectors `u_+,u_-`, the only
-remaining defect is
-`<k_+,u_+><u_+,A_0l_->-<A_0k_+,u_-><u_-,l_->`. The scalar pairing relation
-is unknown; the reduction is not a symmetry proof. Full derivation:
+one even and one odd line. The normalized two-scalar expression is only the
+rank-two component; HP-95.113 shows the full defect also contains the
+`K0` residual. Full derivation:
 `research/operators/HP95-89-parity-diagonal-boundary-channel.md`.
 
-Next evaluate the parity Riesz vectors and their weak generator pairings in
-the weighted source model, checking adjoint domains before integration by
-parts.
+Next determine whether the `K0` projection reduces the generator or evaluate
+its residual on actual cross-parity domain vectors. Then compute the parity
+Riesz pairings in the weighted source model, checking adjoint domains.
 
 ## HP-95.88 — Weighted source-space boundary Pick matrix
 
@@ -406,15 +422,14 @@ an evaluation; the multiplier-domain pairings also remain open. Full details:
 Next derive the weighted reproducing kernel or a decisive bound and prove
 the generator-domain statement needed for the defect calculation.
 
-## HP-95.87 — Exact rank-two metric correction for the quotient defect
+## HP-95.87 — Rank-two metric correction plus residual domain term
 
 Since `L_a=K_a+P_a` and `P_a/(P_a intersect K_a)` is two-dimensional, let
 `P1=P_a orthogonal-complement (P_a intersect K_a)` and `R=P_(P1)`. The
 original quotient inner product on Sonine representatives is
-`<k1,l1>-<Rk1,Rl1>`. For `k,l in Dom(A_0) intersect K_a`, ambient symmetry
-cancels the uncorrected term, giving
-`delta(k,l)=<Rk,R A_0l>-<R A_0k,Rl>`. This is the exact two-coordinate
-cross-parity target, not a proof or counterexample. Full derivation:
+`<k1,l1>-<Rk1,Rl1>`. HP-95.113 corrected the full defect to the rank-two
+term plus a residual on the `K0` projection; invariance of `K0` alone does
+not eliminate it. Full derivation:
 `research/operators/HP95-87-finite-rank-quotient-defect.md`.
 
 The space `P1` is spanned by the restrictions' Riesz vectors `r_j=P_P b_j`,
