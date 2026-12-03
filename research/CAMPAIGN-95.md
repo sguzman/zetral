@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.102 — Boundary Riesz vectors are not restriction-domain vectors
+
+Assuming the open density condition `closure(Dom(A_0) intersect P_a)=P_a`,
+the symmetric restriction's adjoint sends the two boundary Riesz vectors
+into `+i/2` times the other. If either vector were itself in the restriction
+domain, the local-constant differential identity would equate a negative
+imaginary multiple of its positive squared norm with a positive imaginary
+multiple of the other's. Each vector is therefore excluded from the domain
+separately. This confirms they are adjoint boundary data, but neither is a
+valid domain test vector; the quotient defect is still unresolved. Full
+conditional derivation:
+`research/operators/HP95-102-boundary-riesz-vectors-excluded-from-generator-domain.md`.
+
+Next characterize the restriction's graph boundary form and use actual
+domain vectors for the HP-95.20 cross-parity defect.
+
 ## HP-95.101 — Weighted boundary evaluations are bounded and independent
 
 The local constants of the co-Poisson source and its cosine transform are

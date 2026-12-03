@@ -3787,3 +3787,13 @@ and quotient symmetry defect unresolved. Also corrected the Burnol 2007
 reference in HP-95.14/.88: multiplier identity is Theorem 3.17, while
 Proposition 3.21 and Remark 3.23 address cosine reciprocity. Full audit:
 `research/operators/HP95-101-weighted-boundary-pick-audit.md`.
+
+## 2026-12-03 — HP-95.102 Conditional boundary-domain exclusion
+
+Using the boundary adjoint pair and the local-constant generator identities,
+proved that if the co-Poisson restriction domain is dense, neither boundary
+Riesz vector can itself lie in that domain: either inclusion would force a
+positive sum of squared norms to vanish. The vectors are genuine adjoint
+boundary data, not domain test vectors. This leaves density and the quotient
+symmetry defect unresolved. Full conditional proof:
+`research/operators/HP95-102-boundary-riesz-vectors-excluded-from-generator-domain.md`.

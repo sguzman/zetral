@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.102 (2026-12-03)
+
+Conditionally on the unresolved density of `Dom(A_0) intersect P_a`, neither
+boundary Riesz vector from HP-95.101 belongs to that restriction domain.
+Otherwise symmetry of the restriction plus its adjoint action forces a
+positive sum of their squared norms to vanish. They are genuine adjoint
+boundary data, so neither can serve as a domain test vector for the
+HP-95.20 defect. The density hypothesis and quotient symmetry remain open.
+Details: `research/operators/HP95-102-boundary-riesz-vectors-excluded-from-generator-domain.md`.
+
+Next characterize graph limits/boundary form for actual vectors in the
+restriction domain, and continue seeking genuine cross-parity quotient
+domain vectors for HP-95.20.
+
 ## Latest research checkpoint — HP-95.101 (2026-12-03)
 
 The two weighted source evaluations at `+/-i/2` are bounded on the full
