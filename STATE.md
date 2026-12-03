@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.85 (2026-12-03)
+
+Independently rederived HP-95.84 from BCHB's original Theorem 1, including
+the fixed-polynomial error and coefficient polarization. The rational-log
+twisted moment and strict endpoint coefficient are confirmed for the stated
+smooth-source class. A bounded recent-literature screen found no replacement
+zero-independent zeta operator: Shi's finite matrices use zero ordinates as
+inputs; Liu's operator pencil is not linked to zeta; Ono's Jensen–Pólya
+asymptotic gives an almost-all-degree criterion, not all-degree RH
+equivalence. The screen was abstract-level triage, not a full review. Details
+and sources:
+`research/operators/HP95-85-independent-audit-and-literature-refresh.md`.
+
+Next resume HP-95.20 and seek an explicit cross-parity pair in the declared
+operator domain for the quotient defect. Keep the Jensen–Pólya criterion as
+an alternative-criteria route if the operator calculation stalls.
+
 ## Latest research checkpoint — HP-95.84 (2026-12-03)
 
 Applied the Balasubramanian–Conrey–Heath-Brown mean-square theorem for

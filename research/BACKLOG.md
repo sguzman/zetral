@@ -8,6 +8,15 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Independent audit and literature refresh (HP-95.85).** BCHB's original
+  Theorem 1 independently confirms HP-95.84, including the error and
+  polarization. The bounded current-literature screen found finite matrices
+  that take zeros as input and other operator pencils without a zeta
+  correspondence. Full audit/triage:
+  `research/operators/HP95-85-independent-audit-and-literature-refresh.md`.
+  The screen is not exhaustive. Retain the Jensen–Pólya asymptotic as an
+  alternative-criteria lead, not as a Hilbert–Pólya construction.
+
 - **Completed fixed-radius subcase — rational log-frequency resonance
   (HP-95.84).** Polarizing the classical two-term Dirichlet-polynomial mean
   square gives twisted-moment coefficient `1/sqrt(pq)<1` when

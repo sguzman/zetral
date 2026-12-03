@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.85 — Independent rational-twist audit and literature refresh
+
+Recomputed HP-95.84 from BCHB's original Theorem 1. The fixed two-term
+coefficient sequences meet the theorem hypotheses; `(1,1)` and `(1,i)`
+separately recover the real and imaginary twisted-moment leading terms,
+including the `1/sqrt(pq)` normalization. The endpoint quadratic coefficient
+is strictly positive for each nonzero endpoint pair at `2L=log(p/q)`.
+This confirms only the smooth fixed-rational-radius statement. A bounded
+recent-literature screen found no replacement zero-independent zeta
+operator. Full audit and paper triage:
+`research/operators/HP95-85-independent-audit-and-literature-refresh.md`.
+
+Next resume HP-95.20 with an explicit cross-parity operator-domain test
+pair; keep the Jensen–Pólya route as a qualitative alternative.
+
 ## HP-95.84 — Rational-log resonances have strict endpoint coercivity
 
 For coprime `p>q`, the two-term Dirichlet-polynomial mean-square theorem,
