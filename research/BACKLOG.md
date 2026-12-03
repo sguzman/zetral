@@ -8,6 +8,18 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Landau-positive-series operator test (HP-95.93).** Positive Dirichlet
+  coefficients have a simple diagonal semigroup representation with
+  eigenvalues `log n`; for zeta this spectrum is not the zero ordinates, and
+  the matrix-coefficient identity holds only right of the convergence
+  boundary. **Finding:** coefficient positivity alone does not spectralize
+  the RH proof. **Next:** resume the explicit Burnol quotient defect and
+  weighted-core gates; only revisit proof-architecture translation if a
+  candidate operator or trace identity is specified. **Verification:** the
+  diagonal self-adjointness and matrix coefficient are exact; no analytic
+  continuation or zero/eigenvalue map follows. Full note:
+  `research/operators/HP95-93-landau-series-semigroup-test.md`.
+
 - **New external-proof architecture comparison (HP-95.92).** The Lean
   FRO/Mathlib Initiative publicly certifies Alpöge's formal RH proof, and an
   MIT verification page documents independent build/kernel/statement checks.

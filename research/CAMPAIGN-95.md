@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.93 — Landau positivity does not itself give zero spectrum
+
+For a positive-coefficient Dirichlet series, weighting the coefficients at
+any point right of convergence gives an exact diagonal self-adjoint
+semigroup realization with eigenvalues `log n`. Its matrix coefficient
+equals the Dirichlet series only in a right half-plane. For `zeta`, the
+nontrivial zeros lie beyond that semigroup representation and are not the
+spectrum of this operator. This falsifies the naive operator extraction
+from Landau positivity, not all possible Hilbert–Pólya approaches. Derivation
+and limitations: `research/operators/HP95-93-landau-series-semigroup-test.md`.
+
+Next return to the explicit Burnol quotient defect/domain and the distinct
+weighted-source core gate. Require any candidate to establish the actual
+zero/eigenvalue correspondence.
+
 ## HP-95.92 — RH proof landscape update; operator objective remains open
 
 The Lean FRO and Mathlib Initiative publicly certify Alpöge's formal RH

@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.93 (2026-12-03)
+
+Tested the natural spectralization of the new proof's Landau-positive
+Dirichlet-series step. Any positive-coefficient Dirichlet series convergent
+to the right of its abscissa is a matrix coefficient of a diagonal
+self-adjoint semigroup generator with eigenvalues `log n`. For zeta, this
+operator's spectrum is `{log n}`, and nontrivial zeros lie outside the
+semigroup half-plane; this construction does not yield a zero/eigenvalue
+correspondence. It is a precise failed extraction, not an impossibility
+result for other operators. Details:
+`research/operators/HP95-93-landau-series-semigroup-test.md`.
+
+Next resume the Burnol quotient defect and weighted-source density gates;
+require a genuine domain/spectral correspondence for any operator candidate.
+
 ## Latest research checkpoint — HP-95.92 (2026-12-03)
 
 Updated the literature status after reviewing the Lean FRO/Mathlib Initiative
