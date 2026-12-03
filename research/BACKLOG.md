@@ -8,6 +8,24 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **New external-proof architecture comparison (HP-95.92).** The Lean
+  FRO/Mathlib Initiative publicly certifies Alpöge's formal RH proof, and an
+  MIT verification page documents independent build/kernel/statement checks.
+  This is not Zetral's independent audit and does not present the operator
+  sought by the campaign. **Question:** does the readable proof's concrete
+  positivity/compression architecture yield a Hilbert–Pólya operator with a
+  proved spectral correspondence? **Information gain:** could reveal a new
+  operator path or establish that this celebrated proof does not address
+  the operator problem. **Design:** trace exact theorem dependencies and
+  definitions in the readable exposition and pinned Lean declarations;
+  distinguish quadratic forms, finite compressions and genuine operators.
+  **Acceptance:** produce a source-linked operator construction with domain
+  and spectrum proved, or a rigorous architectural obstruction to extracting
+  one from the identified route. **Verification:** no inference from
+  positivity to self-adjointness/spectrum; preserve the original proof's
+  version/hash and external-vs-Zetral verification provenance. Full status:
+  `research/operators/HP95-92-rh-proof-landscape-update.md`.
+
 - **Finite-symbol separator audit (HP-95.91).** Every bounded positive-a.e.
   multiplier rules out supported `L2` separators by direct positivity, so
   finite Dirichlet-symbol truncations cannot produce a separator. **Open

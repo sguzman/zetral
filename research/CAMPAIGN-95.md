@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.92 — RH proof landscape update; operator objective remains open
+
+The Lean FRO and Mathlib Initiative publicly certify Alpöge's formal RH
+proof, with detailed external kernel/build/statement checks documented by
+Andrew Sutherland at MIT. Zetral has not independently rebuilt or audited
+that proof. Its published architecture does not provide the Hilbert–Pólya
+operator, trace formula, or spectral correspondence sought by this campaign.
+The RH status changes the context, not the operator acceptance criteria.
+Sources, scope limits and the next structural comparison are in
+`research/operators/HP95-92-rh-proof-landscape-update.md`.
+
+Next map the readable proof's named positive forms and compressions to
+Zetral's candidate operator framework. Accept only an explicit domain and
+proved spectral correspondence, or a precise documented obstruction.
+
 ## HP-95.91 — Finite-symbol separator route fails for a precise reason
 
 For any bounded nonnegative multiplier positive a.e., no nonzero `L2`

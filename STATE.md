@@ -1,5 +1,23 @@
 # Research state
 
+## Latest research checkpoint — HP-95.92 (2026-12-03)
+
+Updated the literature status after reviewing the Lean FRO/Mathlib Initiative
+statement, Andrew Sutherland's MIT verification record, the community Lean
+repository, and its readable account. The Initiative publicly certifies
+Alpöge's formal RH proof; this is external evidence, not Zetral's independent
+rebuild or audit. The development does not present the Hilbert–Pólya
+operator, trace formula, or spectral correspondence sought here. Preserve
+the operator campaign, but compare the proof's actual dependency architecture
+with Zetral's positivity/operator portfolio before asserting a connection.
+Details and source links:
+`research/operators/HP95-92-rh-proof-landscape-update.md`.
+
+Next perform a bounded source-linked structural comparison of the proof's
+positive forms/compressions with Zetral's operator constructions; either
+derive a precise spectral route or document why the architecture supplies
+none. Keep HP-95.91's weighted-domain gap open and separate.
+
 ## Latest research checkpoint — HP-95.91 (2026-12-03)
 
 For every bounded nonnegative multiplier positive almost everywhere,
