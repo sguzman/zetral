@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.68 — A2 obstruction to ambient weighted cutoffs (2026-12-02)
+
+At any critical-line zero of multiplicity `m>=1`, the weight
+`|zeta(1/2+it)|^2` vanishes to order `2m`, so its reciprocal is not locally
+integrable and the weight is not `A_2`. By Hunt–Muckenhoupt–Wheeden, the
+ambient weighted Hilbert/Riesz projections are unbounded. Thus the standard
+ambient weighted-projection theorem cannot justify spatial half-line
+cutoffs. The fixed-type Paley–Wiener restriction may behave differently;
+this gives no core non-density result. Full proof, scope and next test:
+`research/operators/HP95-68-a2-cutoff-obstruction.md`.
+
 ## HP-95.67 — Roughness required of any dual separator (2026-12-02)
 
 Combining HP-95.45's q-density of supported `H^s` sources for every

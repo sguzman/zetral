@@ -8,6 +8,14 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — rough dual separators / full weighted source core:**
 
+- **HP-95.68 restricted projection test:** the critical-line zero factors
+  make `w=|zeta|^2` fail `A_2`, so the ambient weighted Hilbert/Riesz
+  projections are unbounded and the standard theorem cannot justify source
+  cutoffs. This does not settle the fixed-interval Paley–Wiener restriction.
+  Test restricted boundedness or build a fixed-interval norm-ratio sequence;
+  even unboundedness alone would not refute core density. Details:
+  `research/operators/HP95-68-a2-cutoff-obstruction.md`.
+
 - **HP-95.67 roughness constraint:** any nonzero dual separator must be
   outside every `H^s`, `s>1/6`, because that entire class is q-approximable
   by the interior smooth core. This is a corollary, not separator
@@ -96,8 +104,11 @@ analytic theorems and from any RH implication.
   boundary layers; HP-95.45 handles supported `H^s` sources for `s>1/6`,
   and HP-95.67 consequently excludes separators in every such class. Any
   nonzero separator must therefore be rougher than all `H^s`, `s>1/6`;
-  this does not prove one exists. HP-95.46 shows the union of all positive Sobolev subclasses is meager,
-  which does not rule out density. HP-95.37 proves the analogous
+  this does not prove one exists. HP-95.46 shows the union of all positive
+  Sobolev subclasses is meager, which does not rule out density. HP-95.68
+  shows the ambient weight is not `A_2`, so general weighted Riesz-projection
+  boundedness is unavailable; the fixed-support subspace restriction is
+  untested. HP-95.37 proves the analogous
   first-moment density for every finite polynomial multiplier, so finite
   root geometry alone is not the obstruction. HP-95.34 separately shows
   source density would not settle the boundary-coupling gate.

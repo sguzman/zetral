@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.68 Ambient A2 cutoff route fails
+
+Critical-line zeros force `1/|zeta(1/2+it)|^2` to be nonintegrable locally,
+so the weight is not in `A_2`. The Hunt–Muckenhoupt–Wheeden theorem then
+precludes bounded ambient weighted Hilbert/Riesz projections. This blocks
+the standard weighted-projection justification for spatial half-line
+cutoffs, but does not settle the projection on the fixed-interval
+Paley–Wiener subspace or imply failure of the smooth core. Full scope and
+next discriminating test:
+`research/operators/HP95-68-a2-cutoff-obstruction.md`.
+
 ## 2026-12-02 — HP-95.67 Sobolev separators excluded by the existing core
 
 Combined HP-95.45's positive-Sobolev q-density with the HP-95.15 dual

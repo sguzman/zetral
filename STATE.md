@@ -1,6 +1,22 @@
 # Research state
 
-## Latest research checkpoint — HP-95.67 (2026-12-02)
+## Latest research checkpoint — HP-95.68 (2026-12-02)
+
+The ambient weight `w(t)=|zeta(1/2+it)|^2` is not `A_2`: at any critical-
+line zero of multiplicity `m>=1`, it vanishes like `|t-gamma|^(2m)`, so
+`1/w` is not locally integrable. Hunt–Muckenhoupt–Wheeden therefore rules
+out boundedness of the ambient weighted Hilbert/Riesz projections, the
+Fourier-side operators for half-line source cutoffs. This blocks the
+standard ambient weighted-projection proof of endpoint truncation, but says
+nothing decisive about restriction to a fixed-type Paley–Wiener subspace or
+the smooth-core density question. Details and next test:
+`research/operators/HP95-68-a2-cutoff-obstruction.md`.
+
+Next determine whether the Riesz projection is bounded on the fixed-interval
+Paley–Wiener subspace, or construct a fixed-interval sequence witnessing
+unboundedness; do not infer failure of core density from ambient failure.
+
+## Previous research checkpoint — HP-95.67 (2026-12-02)
 
 The HP-95.15 dual-separator equation has no nonzero solution in any
 supported `H^s`, `s>1/6`: HP-95.45 approximates every such source by the
