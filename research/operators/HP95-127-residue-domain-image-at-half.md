@@ -37,32 +37,35 @@ exactly `alpha_+` and `alpha_-`.
 ## Strict exclusion of eigenvalue one
 
 The withdrawn HP-95.125 output had claimed a nonzero first-zero Mellin value
-for each parity at `a=1/2`. Since `P_a=Y_a^perp`, a corrected certified
-nonzero value would show `beta_± notin P_a`. For an
-orthogonal projection, `||P_P beta_±||=||beta_±||` holds exactly when
-`beta_± in P_a`; hence `alpha_±<1` for both signs at this scale. Combined
-with HP-95.86, both compression eigenvalues satisfy
+for each parity at `a=1/2`. A corrected certified nonzero value would show
+`beta_± notin P_a`. For an orthogonal projection,
+`||P_P beta_±||=||beta_±||` holds exactly when `beta_± in P_a`; hence it
+would imply `alpha_±<1` at this scale. HP-95.86 gives `alpha_±>0`, but the
+strict upper bounds are currently unverified, so the compression eigenvalues
+are only known to satisfy
 
     0 < alpha_± < 1.
 
-So `1` is absent from the spectrum of `C`. By HP-95.120,
+If both upper bounds are restored, `1` is absent from the spectrum of `C`.
+Then HP-95.120 gives
 
     R(D_K)=R(K_a)=P1,     dim P1=2.
 
-This is a qualitative exact conclusion; the current interval computation
-does not provide numerical enclosures for `alpha_±` themselves.
+This is a conditional qualitative conclusion; the historical interval
+computation is withdrawn and does not provide accepted enclosures.
 
 ## Scope and next step
 
-The residue coordinate is now known to be onto at `a=1/2`. This does not
-make the full derivative-channel map onto: HP-95.121 says its orthogonal
+The residue coordinate would be onto at `a=1/2` if the strict upper bounds
+were re-established. This would not make the full derivative-channel map
+onto: HP-95.121 says its orthogonal
 complement is determined by whether `P_K(P1)` meets `ker(S_K^*)`. The
-vectors `P_Kr_±` are nonzero by HP-95.123 and `alpha_±<1`, but their
-adjoint-kernel membership is unresolved. The separate quotient symmetry
+vectors `P_Kr_±` would be nonzero if `alpha_±<1`; that premise and their
+adjoint-kernel membership are unresolved. The separate quotient symmetry
 test still includes HP-95.113's `K0` residual and the Green boundary form.
 
-Verification is an exact Hilbert-space deduction from the cited repository
-lemmas plus the Arb enclosures in
-`experiments/results/hp95-125-parity-projection-witness.txt`. No Lean proof,
+The conditional Hilbert-space deduction is exact, but its numerical premise
+is not verified. Historical output is retained with its withdrawal notice
+in `experiments/results/hp95-125-parity-projection-witness.txt`. No Lean proof,
 independent human audit, self-adjoint operator, spectral correspondence,
 or RH conclusion is claimed.

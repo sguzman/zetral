@@ -18,7 +18,8 @@ Arb evaluation before asserting full image. Details:
 - **Prerequisites/dependencies:** HP-95.113, .118-.127; actual operator
   domain and weighted adjoint equations.
 - **Information gain/design:** exploit full surjectivity of `Rk` at
-  `a=1/2` to isolate the other image coordinates; retain the `K0` residual.
+  `a=1/2` if it is restored by a corrected certificate; meanwhile derive
+  the image criterion without assuming surjectivity and retain `K0`.
 - **Acceptance/verification:** characterize the actual data image and prove
   full defect vanishing or produce an admissible pair with nonzero defect.
 
@@ -59,18 +60,21 @@ HP-95.86 still proves `alpha_±>0` at every scale. Details:
   separate from quotient symmetry.
 
 **HP-95.126 parameter-dependent projection / small-window asymptotics
-(candidate, not yet active):** HP-95.86 proves `alpha_±(a)>0` for every
-scale, while HP-95.125 proves `alpha_±(1/2)<1`. Can analytic dependence of
-`alpha_±(a)` establish `alpha_±(a)<1` generically, making the `K_a`
-projection nonzero on a generic set, or can a small-window asymptotic do so?
+(active analytic subtask):** HP-95.86 proves `alpha_±(a)>0` for every
+scale. HP-95.125's proposed strict upper bound at `a=1/2` is withdrawn
+pending a corrected evaluator. HP-95.129 proves analytic dependence and a
+small-window asymptotic for the HP-95.25 compact compression, but not for
+the full projection onto `P_a=Y_a^perp`. Can a fixed-space representation
+of `Y_a` establish generic `alpha_±(a)<1`, or can direct small-window
+distance estimates do so?
 
 - **Prerequisites/dependencies:** HP-95.25, .89, .123-.125; a fixed-space
   representation of `Y_a` and the zero-evaluator family; analytic-family
   results for the associated closed-span projections.
-- **Information gain/design:** derive the dilated evaluator Gram operator
-  or Fredholm formula for `alpha_±`; prove analytic dependence (or identify
-  why it fails), then derive a small-window asymptotic with rigorous
-  remainder if needed.
+- **Information gain/design:** use HP-95.129's fixed-space Fredholm kernel
+  as a base, derive the dilated zero-evaluator family, then prove norm or
+  strong analytic dependence of its closed span; if that fails, estimate
+  `dist(beta_±(a),P_a)` directly with a rigorous small-window remainder.
 - **Acceptance/verification:** prove a valid analytic projection-family
   theorem and an asymptotic with nonzero leading coefficient, or give a
   counterexample to the required analyticity. Discrete-zero conclusions
@@ -78,7 +82,8 @@ projection nonzero on a generic set, or can a small-window asymptotic do so?
   is not identically zero; do not infer them from finite samples.
 - **Falsification:** test the dilation formulas and parity against the
   exact HP-95.25/.89 expressions, and check whether degenerating evaluator
-  spans invalidate norm-analytic projection dependence.
+  spans invalidate norm-analytic projection dependence. HP-95.129 is only
+  an analytic ingredient result, not completion of this criterion.
 
 **HP-95.124 finite witness criterion (2026-12-03; numerical application on hold):** By
   `P_a=Y_a^perp`, the zero values for every jet characterize membership of
@@ -109,15 +114,16 @@ constant Riesz vectors `beta_±=(beta_1±beta_0)/sqrt(2)` and
 `r_±=P_(P_a)beta_±`,
 `P_Kr_±=r_±-alpha_±beta_±`, where
 `alpha_±=||r_±||²/||beta_±||²`. Zero projection into `K_a` is exactly
-`alpha_±=1`; at `a=1/2` HP-95.127 proves `P_Kr_± != 0`. Details:
+`alpha_±=1`; nonzero at `a=1/2` is pending the corrected HP-95.125 run.
+Details:
 `research/operators/HP95-123-parity-projection-scalars.md`.
 
 - **Question/hypothesis:** evaluate the exact ratios and determine whether
   either nonzero projected line lies in `ker(S_K^*)`.
 - **Prerequisites/dependencies:** HP-95.25, .87, .89, .120-.123; weighted
   source-domain adjoint equation.
-- **Information gain/design:** compute exact ratios if useful, then solve
-  the parity adjoint test for the already nonzero `P_Kr_±` at `a=1/2`.
+- **Information gain/design:** first restore the strict upper bounds at
+  `a=1/2`; then solve the parity adjoint test for any nonzero `P_Kr_±`.
 - **Acceptance/verification:** rigorous scalar bounds/equalities with tail
   control, plus an exact adjoint-domain argument for nonzero projections.
   Do not treat positivity of the Gram matrix as a value for either ratio.
@@ -162,7 +168,8 @@ Details: `research/operators/HP95-121-derivative-channel-range.md`.
 **HP-95.120 criterion (2026-12-03):** The `Rk` coordinate of the actual
 Sonine operator domain fills `P1` iff the compression
 `P_(K_a^perp)P_(P_a)|_(K_a^perp)` has no eigenvalue one. HP-95.127 proves
-this at `a=1/2`; the general-scale matrix remains open. Details:
+this criterion, but its proposed `a=1/2` application is on hold pending a
+corrected HP-95.125 run; the image dimension remains open. Details:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 
 - **Question/hypothesis:** does this positive contraction have eigenvalue

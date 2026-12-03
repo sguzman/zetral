@@ -4,9 +4,10 @@ Date: 2026-12-03. Status: the first two coordinates of HP-95.118's domain
 data map, `Rk`, fill `P1` exactly if and only if
 `P1 intersect K_a^perp = {0}`. The equivalence uses HP-95.114's Hilbert
 density of `D_K=Dom(A_0) intersect K_a`. The compression has eigenvalue
-one exactly when this image fails to be all of `P1`. HP-95.127 proves the
-eigenvalue-one obstruction absent at `a=1/2`, so `R(D_K)=P1` there; the
-general-scale image dimension remains open.
+one exactly when this image fails to be all of `P1`. HP-95.127's proposed
+exclusion of eigenvalue one at `a=1/2` is on hold because its HP-95.125
+numerical premise was withdrawn after a source sign error. The image
+dimension there and at general scales remains open.
 
 ## Domain density transfers to the finite channel
 

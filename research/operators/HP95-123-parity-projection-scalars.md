@@ -61,9 +61,10 @@ HP-95.25 supplies a convergent Fredholm formula for the Gram matrix of its
 residue vectors `b_1=-beta_1,b_0=beta_0`; changing this one coordinate sign
 gives an exact norm-convergent representation for `||beta_±||^2`.
 HP-95.89 gives `||r_±||^2=d±c`, but the numerical values of the
-Fredholm/projection quantities `d,c` remain unevaluated. HP-95.125 proves
-`alpha_±<1` at `a=1/2`; together with `alpha_±>0` from HP-95.86, (2) shows
-both vectors `P_Kr_±` are nonzero at this scale. Whether either lies in
+Fredholm/projection quantities `d,c` remain unevaluated. HP-95.125's
+proposed `alpha_±<1` bounds at `a=1/2` are withdrawn pending a corrected
+evaluator run. Thus whether `P_Kr_±` is nonzero at this scale, and whether
+either vector lies in
 `ker(S_K^*)` remains open.
 
 ## Verification and next step
@@ -71,8 +72,8 @@ both vectors `P_Kr_±` are nonzero at this scale. Whether either lies in
 The formula is finite-dimensional orthogonal projection using the exact
 Riesz representation of `ker Gamma`; equations (1)–(2) are direct inner
 product calculations. This is a manual derivation from HP-95.25, .87,
-.89, .120-.122. HP-95.125 adds a rigorous interval upper bound on
-`alpha_±` at `a=1/2`, but no exact ratio values, Lean proof, independent
+.89, .120-.122. The historical HP-95.125 interval upper bound is withdrawn;
+no exact ratio values, Lean proof, independent
 human review, self-adjointness, or spectral correspondence are claimed.
 
 Burnol's notation matters for the open scalar test: Proposition 2.2 defines
@@ -88,7 +89,6 @@ See the primary statements in Burnol 2004, Proposition 2.2 and Theorem 3.1
 (pp. 71–72):
 <https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf>.
 
-Next test the nonzero vectors `P_Kr_±` at `a=1/2` against the parity
-components of `ker(S_K^*)` using the weighted derivative-domain
-description. Exact scalar values remain useful but are not needed to know
-these vectors are nonzero at this scale.
+First restore or refute the strict upper bound `alpha_±<1` at `a=1/2`;
+then test any nonzero vectors `P_Kr_±` against the parity components of
+`ker(S_K^*)` using the weighted derivative-domain description.

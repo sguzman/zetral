@@ -2,6 +2,27 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.129 — Small-window Fredholm compression (2026-12-03)
+
+Under unitary dilation to `(0,1)`, the HP-95.25 compact compression is an
+entire Hilbert-Schmidt operator family. Its first surviving small-window
+term is rank one, `C_a=-4 pi^2 a^5(v tensor v)+O(a^9)`, and the source
+vector has leading term `-(4/3) pi^2 a^5 v`. Thus the HP-95.25 Fredholm
+scalar has positive leading coefficient `(64/405) pi^4 a^10`. This is not
+the parity projection scalar `alpha_±` and does not prove its generic
+nonvanishing. Full bounds and the gap are documented in
+`research/operators/HP95-129-small-window-fredholm-compression.md`.
+
+The same full-space dilation conjugates `F` to `D_(a^(-2))F`, which has
+operator-norm distance `2` between distinct scales. Therefore norm
+analyticity of the compact compression alone does not give a norm-analytic
+family of full evaluator projections; additional compact structure in
+`Y_a` is still to be investigated.
+
+Next represent the zero-evaluator span `Y_a` on a fixed Hilbert space and
+test analytic dependence of its orthogonal projection; do not transfer
+analyticity of the compact compression to `P_a` without proof.
+
 ## HP-95.128 — Central adjoint mode misses the residue channel (2026-12-03)
 
 The center Mellin functional is nonzero on `K0=K_a intersect P_a`, by
@@ -39,8 +60,9 @@ locally isolated with FLINT/Arb; see
 `experiments/results/hp95-125-parity-projection-witness.txt`. Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
-The remaining test is whether these nonzero `K_a` vectors lie in
-`ker(S_K^*)`; do not infer quotient symmetry or spectral correspondence.
+After corrected HP-95.125 verification, test any resulting nonzero `K_a`
+vectors against `ker(S_K^*)`; do not infer quotient symmetry or spectral
+correspondence.
 
 ## HP-95.125 — First-zero parity scalar bounds (2026-12-03; withdrawn pending rerun)
 

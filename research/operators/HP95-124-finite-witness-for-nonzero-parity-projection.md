@@ -3,9 +3,9 @@
 Date: 2026-12-03. Status: the proposed finite-witness implication to
 nonzero projection was invalid, but HP-95.86 independently proves that
 both parity Riesz vectors have nonzero projections into `P_a` for every
-`0<a<1`. The Arb values at `a=1/2` provide a different conclusion:
-`alpha_±<1`, which together with the structural `alpha_±>0` proves the
-corresponding projections into `K_a` are also nonzero at this scale.
+`0<a<1`. The earlier Arb values were later withdrawn after the evaluator
+source audit found a Taylor sign error. The proposed `alpha_±<1` bound and
+the resulting nonzero projections into `K_a` at `a=1/2` remain pending.
 
 ## Correct orthogonal-complement logic
 
@@ -29,14 +29,15 @@ out `beta_± in Y_a` or prove `alpha_±>0`. However, HP-95.86 proves that
 the map `P_a -> C^2`, `f -> (c_f,c_(F_+f))`, is onto. Its two restricted
 functionals and every nonzero parity combination are therefore nonzero;
 their Riesz vectors are `P_(P_a)beta_±`. Hence `alpha_±>0` for all scales.
-At `a=1/2`, HP-95.125 supplies `alpha_±<1`, so `0<alpha_±<1`. In HP-95.123,
+The earlier HP-95.125 output proposed `alpha_±<1` at `a=1/2`, but that
+output is withdrawn pending a corrected run. In HP-95.123,
 `alpha_±=1` is equivalent to `P_(P_a)beta_±=beta_±`, hence to
 `beta_± in P_a`, which requires all zero-jet evaluations to vanish. The
 opposite endpoint `P_(P_a)beta_±=0` requires membership in the closed span
 `Y_a` and is not decided by checking individual evaluations; HP-95.86
 independently rules it out for these parity vectors at every scale.
 
-## Certified values retained as complementary evidence
+## Historical values withdrawn pending corrected run
 
 The C/Arb prototype is `experiments/hp95-124-fredholm-witness.c`. In the
 pinned `.#hp03` Nix shell with FLINT 3.2.1, 192-bit Arb, Taylor degree 16,
@@ -50,22 +51,22 @@ output are persisted in
 `experiments/results/hp95-125-parity-projection-witness.txt`; the external
 zero enclosure is in `experiments/results/hp95-124-first-zero-local.txt`.
 
-These enclosures exclude zero, so they establish `beta_± notin P_a` and
-`alpha_±<1` at `a=1/2`. HP-95.86 already establishes
-`P_(P_a)beta_± != 0`; together these facts give `0<alpha_±<1` and
-`P_K r_± != 0` at this scale by HP-95.123. A parity-symmetry check caught and corrected an
+An independent source audit found that `build_r` generated `-P0q` instead
+of `P0q`; the displayed enclosures are historical raw output only and do
+not establish `beta_± notin P_a` or `alpha_±<1`. The source sign was
+corrected, but a corrected run is pending because the local Nix daemon was
+unavailable. HP-95.86 still establishes
+`P_(P_a)beta_± != 0` for every scale. A parity-symmetry check caught and corrected an
 initial sign/label mismatch between HP-95.25 residue vectors and
 HP-95.123 local-constant Riesz vectors. A subsequent audit caught the
 separate reversed-complement inference; both corrections are retained.
 
 ## Next mathematical question
 
-Test the now-explicitly nonzero `P_K r_±` vectors against the even and odd
-components of `ker(S_K^*)`; this decides the derivative-channel range
-criterion but remains separate from the quotient Green-form symmetry
-question. The HP-95.125 first-zero values are useful because they rule out
-the endpoint `alpha_±=1` at this scale, not because HP-95.86's nonzero
-projection claim needed them.
+Rerun the corrected evaluator to determine whether `alpha_±<1` at
+`a=1/2`; only then test any resulting nonzero `P_K r_±` against the even
+and odd components of `ker(S_K^*)`. This remains separate from the quotient
+Green-form symmetry question.
 
 The all-scale nonvanishing of `P_(P_a)beta_±` is already a consequence of
 HP-95.86: its onto local-constant map on `P_a` makes each nonzero parity
@@ -74,6 +75,7 @@ Burnol 2004, Theorem 3.1; the
 Fredholm formulas are HP-95.26. Burnol distinguishes the `L_a` evaluators
 from their projections into `K_a` (Proposition 2.2 and Theorem 3.1, pp.
 71–72): <https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf>.
-This computation is rigorous interval evidence about the specified
-Mellin values, not a Lean theorem, independent human proof audit, operator
-construction, spectral correspondence, or RH result.
+The historical computation was rigorous interval arithmetic applied to an
+incorrectly signed source polynomial; it is not accepted as evidence for
+these projection bounds, a Lean theorem, independent human proof audit,
+operator construction, spectral correspondence, or RH result.

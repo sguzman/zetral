@@ -1,5 +1,25 @@
 # Research state
 
+## Latest analytic-window result — HP-95.129 (2026-12-03)
+
+Unitary dilation puts HP-95.25's compact compression on fixed `L2(0,1)`;
+its kernel is entire in `a` in Hilbert-Schmidt norm. As `a->0+`,
+`C_a=-4 pi^2 a^5(v tensor v)+O(a^9)` and its source vector is
+`-(4/3) pi^2 a^5 v+O(a^9)`, `v=u^2-1/3`. The corresponding HP-95.25
+Fredholm scalar is `(64/405) pi^4 a^10+O(a^14)`. This is not the parity
+projection `alpha_±`; generic nonvanishing of those remains open. Full
+derivation: `research/operators/HP95-129-small-window-fredholm-compression.md`.
+
+The full dilation conjugates the cosine transform to `D_(a^(-2))F`; distinct
+scales have operator-norm distance `2`. Hence compact-compression analyticity
+does not transfer by a simple norm-analytic conjugation to the full
+evaluator projection. Extra compact structure in `Y_a` remains possible.
+
+Next express the zero-evaluator span `Y_a` on a fixed Hilbert space and
+analyze the parameter dependence of its orthogonal projection. The corrected
+HP-95.125 computation remains pending; the `.#hp03` Nix daemon socket was
+unavailable on this attempt too.
+
 ## Latest adjoint-kernel intersection audit — HP-95.128 (2026-12-03)
 
 For every `0<a<1`, the center Mellin evaluator is nonzero on

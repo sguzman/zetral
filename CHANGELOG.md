@@ -1,5 +1,28 @@
 # Research history
 
+## 2026-12-03 — HP-95.129 Small-window Fredholm compression
+
+Derived an entire Hilbert-Schmidt fixed-space family for the HP-95.25
+compression after unitary dilation, with explicit rank-one leading term
+`C_a=-4 pi^2 a^5(v tensor v)+O(a^9)` and positive Fredholm scalar
+asymptotic `(64/405) pi^4 a^10+O(a^14)`. This scalar is distinct from the
+parity projection ratios `alpha_±`; generic nonvanishing of those remains
+open pending analysis of the zero-evaluator span `Y_a`. No computation was
+run. The full dilation conjugates `F` to `D_(a^(-2))F`, which is not
+operator-norm continuous across distinct scales (distance `2`); this blocks
+the naive norm-analytic conjugation argument but does not rule out extra
+compact structure in `Y_a`.
+
+## 2026-12-03 — HP-95.125 audit correction
+
+The recorded Arb output is withdrawn: source review found that the evaluator
+used `-P0 q` instead of `P0 q`. Its Taylor sign was corrected, but the local
+`.#hp03` shell could not start because the Nix daemon socket was unavailable.
+Therefore the claimed `alpha_±<1` bounds and HP-95.127 full residue-channel
+image at `a=1/2` are pending corrected verification. HP-95.86 and HP-95.128
+are unaffected. See `STATE.md` and the retained historical output's audit
+notice.
+
 ## 2026-12-03 — HP-95.128 Central adjoint mode excluded from projected channel
 
 For every `0<a<1`, selected a smooth co-Poisson source with vanishing
@@ -13,26 +36,20 @@ remain open. Proof:
 
 ## 2026-12-03 — HP-95.127 Full residue-coordinate image at half scale
 
-Combined HP-95.86's onto local-constant map on `P_a` with HP-95.125's
-certified first-zero parity values. These imply the two parity eigenvalues
-of HP-95.120's compression satisfy `0<alpha_±<1` at `a=1/2`; consequently
-the actual Sonine-domain map `R(D_K)` fills the full two-dimensional `P1`
-channel. This is qualitative exact surjectivity; the individual `alpha`
-values are not numerically enclosed. The derivative coordinate, `K0`
-Green residual, quotient symmetry and spectral correspondence remain open.
-Proof: `research/operators/HP95-127-residue-domain-image-at-half.md`.
+The proposed deduction combined HP-95.86 with HP-95.125, but HP-95.125's
+numerical premise was later withdrawn after an evaluator sign error was
+found. The claim `R(D_K)=P1` at `a=1/2` is therefore on hold pending a
+corrected run. The exact conditional compression argument is retained in
+`research/operators/HP95-127-residue-domain-image-at-half.md`.
 
 ## 2026-12-03 — HP-95.125 Certified parity Mellin values and projection audit
 
-Locally compiled and ran an Arb/FLINT evaluator in the pinned `.#hp03` Nix
-shell. At `a=1/2`, rigorous intervals with analytic source, kernel,
-Neumann and Mellin tails exclude zero for both parity Mellin evaluations
-at the first zeta zero. This proves both Riesz vectors are outside `P_a`
-and hence `alpha_±<1`. HP-95.86 independently proves `alpha_±>0` at every
-scale; thus `0<alpha_±<1` and the associated `K_a` projections are nonzero
-at `a=1/2`. A parity audit corrected the sign convention between HP-95.25
-residue vectors and HP-95.123 local-constant Riesz vectors. The projection
-audit rejected the direct finite-witness inference, while recognizing the
+An Arb/FLINT evaluator had produced rigorous intervals excluding zero for
+both parity Mellin evaluations. Those outputs were later withdrawn after
+an independent source audit found the Taylor sign error. A parity audit
+had also corrected the convention between HP-95.25 residue vectors and
+HP-95.123 local-constant Riesz vectors. The projection audit rejected the
+direct finite-witness inference, while recognizing the
 independent HP-95.86 proof of nonvanishing. Adjoint-kernel membership,
 quotient symmetry, Hilbert–Pólya spectral correspondence and RH remain
 unresolved. Evidence:
@@ -44,19 +61,19 @@ unresolved. Evidence:
   invalid: zero values for every jet characterize membership in `P_a`,
   while zero projection onto `P_a` means membership in the closed span
   `Y_a`. HP-95.86 independently proves that projection nonzero.
-- HP-95.26 parity values were later evaluated with rigorous tails and both
-  exclude zero; this proves `alpha_±<1`, complementing HP-95.86's strict
-  positivity to give `0<alpha_±<1` at `a=1/2`.
-  Evidence:
-  `experiments/results/hp95-124-first-zero-local.txt`. Full criterion:
+- The historical HP-95.26 parity values were later withdrawn after a source
+  sign error was found in the evaluator. The proposed `alpha_±<1` bounds
+  remain pending corrected verification; HP-95.86's strict positivity is
+  independent. Historical output:
+  `experiments/results/hp95-125-parity-projection-witness.txt`. Full criterion:
   `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
 ## 2026-12-03 — HP-95.123 Parity-resolved projection formulas
 
 - Expressed each projection of the residue channel into `K_a` as
   `P_Kr_±=r_±-alpha_±beta_±`, with an exact scalar ratio of projected to
-  ambient local-constant Riesz norms. HP-95.125/127 later give
-  `0<alpha_±<1` at `a=1/2`.
+  ambient local-constant Riesz norms. HP-95.125/127 proposed
+  `0<alpha_±<1` at `a=1/2`; this is pending a corrected evaluator run.
 - The zero-projection case is the parity-specific eigenvalue-one case of
   HP-95.120. The ratios and nonzero adjoint-kernel tests remain open. Full
   derivation: `research/operators/HP95-123-parity-projection-scalars.md`.
