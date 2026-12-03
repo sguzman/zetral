@@ -26,6 +26,30 @@ question. Details:
   projection norm bounds. Keep projection nonvanishing separate from
   adjoint-kernel membership and quotient symmetry.
 
+**HP-95.126 parameter-dependent projection / small-window asymptotics
+(candidate, not yet active):** Could the parity projection norm vary
+real-analytically with the window parameter after unitary dilation to a
+fixed Hilbert space, allowing a small-window asymptotic to prove generic
+nonvanishing? HP-95.125 establishes `alpha_±<1` at one scale, which can
+exclude the identity `alpha_±(a) == 1` if analyticity is established, but
+does not establish `alpha_±>0` or nonzero projection.
+
+- **Prerequisites/dependencies:** HP-95.25, .89, .123-.125; a fixed-space
+  representation of `Y_a` and the zero-evaluator family; analytic-family
+  results for the associated closed-span projections.
+- **Information gain/design:** derive the dilated evaluator Gram operator,
+  prove its range/closure varies analytically (or identify why it does
+  not), then compute the leading small-window asymptotic of
+  `||P_(P_a)beta_±||²` with a rigorous remainder.
+- **Acceptance/verification:** prove a valid analytic projection-family
+  theorem and an asymptotic with nonzero leading coefficient, or give a
+  counterexample to the required analyticity. Discrete-zero conclusions
+  require a scalar analytic function on a connected parameter domain that
+  is not identically zero; do not infer them from finite samples.
+- **Falsification:** test the dilation formulas and parity against the
+  exact HP-95.25/.89 expressions, and check whether degenerating evaluator
+  spans invalidate norm-analytic projection dependence.
+
 **HP-95.124 finite witness criterion (2026-12-03):** By
   `P_a=Y_a^perp`, the zero values for every jet characterize membership of
   `beta_±` in `P_a`; nonzero values only prove the vector is not in `P_a`.
