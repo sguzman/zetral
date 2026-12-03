@@ -1,5 +1,38 @@
 # Research state
 
+## Latest research checkpoint — HP-95.62 (2026-12-02)
+
+By the closed graph theorem and the existing continuous injective L2
+embeddings, the HP-95.61 maximal-domain gate `D_zeta(I) subset H_log(I)` is
+equivalent to the reverse inequality `r_log(h) <= C_I q_zeta(h)` on the full
+maximal q-domain. A bound on smooth tests alone cannot establish this
+without assuming the desired core. A bounded audit of Ivić 2009 and 2013
+found only smoothed/long-interval or error-term estimates, not the uniform
+unit-interval `|zeta|^2` mass bound; this is not an exhaustive literature
+claim. Both quantitative gates remain open. Full criterion and source audit:
+`research/operators/HP95-62-closed-graph-domain-gate.md`.
+
+Next attack the reverse inequality on the maximal domain directly; continue
+targeted searches for fixed-length local-mass results without treating a
+failed search as mathematical evidence.
+
+## Previous research checkpoint — HP-95.61 (2026-12-02)
+
+Derived a conditional two-gate criterion for the HP-95.15 weighted source
+core. If every `q_zeta`-admissible supported source belongs to the
+logarithmic Paley–Wiener domain, and unit-interval masses satisfy
+`integral_n^(n+1)|zeta(1/2+i t)|^2 dt <= C log(2+|n|)`, then a local
+Sobolev estimate plus bounded multiplication in the logarithmic Fourier
+norm gives `q_zeta <= C_I r_log`. Density of smooth interior functions in
+the log domain and HP-95.43's `q_zeta -> L2` embedding then transfer to the
+full `q_zeta` domain. Neither hypothesis is proved; global mean-square
+asymptotics do not establish the required uniform local bound. Full
+conditional proof and gates:
+`research/operators/HP95-61-local-mass-core-reduction.md`.
+
+Next audit known fixed-length zeta second-moment bounds and independently
+test the maximal-domain inclusion; retain the dual-separator route.
+
 ## Latest research checkpoint — HP-95.60 (2026-12-02)
 
 Audited whether Suzuki's RH-conditional local Weil-form core result closes

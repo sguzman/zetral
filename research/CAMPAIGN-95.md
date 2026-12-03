@@ -2,6 +2,37 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.62 — Closed-graph criterion and local-moment audit (2026-12-02)
+
+The maximal-domain inclusion from HP-95.61 is equivalent to the reverse
+inequality `r_log <= C q_zeta` on the full q-domain, by the closed graph
+theorem and the known continuous injective embeddings into L2. A smooth-test
+bound alone cannot be used without already knowing the core. A bounded
+primary-source audit of Ivić (2009, 2013) found estimates for smoothed
+quantities on long intervals and for zeta mean-square error terms, but not
+the required uniform unit-interval mass of `|zeta|^2`. This audit is not
+exhaustive and neither gate is resolved. Full proof and source ranges:
+`research/operators/HP95-62-closed-graph-domain-gate.md`.
+
+Next seek a direct reverse inequality or a rigorous supported
+counterexample; investigate more recent fixed-length mass literature.
+
+## HP-95.61 — Two-gate reduction for the weighted source core (2026-12-02)
+
+Proved a conditional reduction: if the maximal zeta-weighted source domain
+embeds into the logarithmic Paley–Wiener domain and the zeta weight has
+uniform unit-interval mass `O(log(2+|n|))`, then the zeta norm is bounded by
+the log norm on that domain. This follows from the unit-interval Sobolev
+inequality and boundedness of smooth compactly supported multiplication in
+the logarithmic Fourier norm. Suzuki's smooth core (under its RH setting),
+completeness of the HP-95.14 domain, and HP-95.43's L2 embedding then yield
+the desired core. Both analytic gates are open; no density result is
+claimed. Full proof:
+`research/operators/HP95-61-local-mass-core-reduction.md`.
+
+Next audit uniform fixed-length second-moment bounds and test the maximal
+domain inclusion independently. Keep the separator/endpoint approach open.
+
 ## HP-95.60 — Weil-form transfer audit (2026-12-02)
 
 Suzuki's local Weil form and HP-95.14's co-Poisson norm are different

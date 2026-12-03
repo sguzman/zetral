@@ -1,5 +1,25 @@
 # Research history
 
+## 2026-12-02 — HP-95.62 Closed-graph form of the domain gate
+
+By closed graph, maximal inclusion of the zeta form domain in the
+logarithmic Paley–Wiener domain is equivalent to a reverse norm bound on the
+whole maximal domain; estimates on smooth tests alone do not suffice. A
+bounded audit of Ivić 2009 and 2013 found related smoothed and long-interval
+results but not the needed uniform unit-interval zeta mass. Neither analytic
+gate is resolved. Full argument and source audit:
+`research/operators/HP95-62-closed-graph-domain-gate.md`.
+
+## 2026-12-02 — HP-95.61 Two-gate conditional core reduction
+
+Derived a rigorous sufficient reduction for the HP-95 weighted source
+core: maximal-domain inclusion in the logarithmic Paley–Wiener space plus
+uniform `O(log |n|)` zeta mass on every unit interval imply the required
+upper norm estimate; Suzuki's log-domain core and the existing L2 embedding
+then transfer density. Neither hypothesis is established, and global
+second moments do not supply the uniform interval bound. Full proof:
+`research/operators/HP95-61-local-mass-core-reduction.md`.
+
 ## 2026-12-02 — HP-95.60 Suzuki's core theorem does not directly transfer
 
 Compared HP-95.14's continuous `|zeta|^2` source norm with Suzuki's

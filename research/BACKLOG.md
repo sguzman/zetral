@@ -8,6 +8,22 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — resolve the weighted source core by duality:**
 
+- **HP-95.62 domain criterion:** the maximal-domain inclusion gate is
+  equivalent by closed graph to `r_log <= C q_zeta` on the entire maximal
+  q-domain; smooth-test estimates alone do not suffice. The inspected Ivić
+  2009/2013 short-interval results do not establish the uniform unit-mass
+  condition and do not settle it. Next seek a reverse-inequality proof or
+  supported counterexample and audit newer fixed-length results. Details:
+  `research/operators/HP95-62-closed-graph-domain-gate.md`.
+
+- **HP-95.61 reduction:** sufficient conditions are now separated into
+  (i) maximal-domain inclusion `D_zeta(I) subset H_log(I)` and (ii) uniform
+  unit-interval mass `integral_n^(n+1)|zeta|^2 = O(log(2+|n|))`. Together
+  with the logarithmic smooth core, these imply the q_zeta core. Neither
+  gate is proved. Audit fixed-length second moments and the reverse
+  Paley–Wiener embedding separately; details:
+  `research/operators/HP95-61-local-mass-core-reduction.md`.
+
 - **HP-95.60 transfer gate:** Compare the maximal supported domain of
   `q_zeta(h)=integral |zeta|^2 |Fh|^2` with Suzuki's logarithmic local Weil
   form domain. Acceptance needs equality of maximal domains and a norm
