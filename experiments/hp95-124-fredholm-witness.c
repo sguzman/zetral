@@ -69,6 +69,7 @@ static void build_r(arb_ptr r, slong K, const arb_t a, const arb_t pi,
     arb_mul_2exp_si(r + 1, sqrt_a, 1);
     arb_mul(r + 1, r + 1, ratio, prec);
     arb_div_ui(r + 1, r + 1, 6, prec); /* q's t^2 coefficient */
+    arb_neg(r + 1, r + 1);
     for (slong j = 2; j <= K; ++j) {
         arb_mul(r + j, r + j - 1, ratio, prec);
         arb_set_ui(den, (ulong) ((2 * j + 1) * (2 * j)));

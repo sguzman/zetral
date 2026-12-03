@@ -1,11 +1,12 @@
 # HP-95.127 — Full residue-coordinate image at `a=1/2`
 
-Date: 2026-12-03. Status: the actual domain coordinate
-`R(D_K)` equals the full two-dimensional channel `P1` at `a=1/2`, where
-`D_K=Dom(A_0) intersect K_a`. This follows exactly from HP-95.86,
-HP-95.120, HP-95.123 and the certified strict inequality
-`alpha_±<1` in HP-95.125. It does not resolve the derivative coordinate or
-the quotient Green form.
+Date: 2026-12-03. Status: ON HOLD pending corrected numerical verification.
+The claim that `R(D_K)=P1` at `a=1/2` would follow from HP-95.86,
+HP-95.120, HP-95.123 and strict inequality `alpha_±<1`. The HP-95.125
+evaluator was found to compute the opposite sign of its stated source
+polynomial; those enclosures are withdrawn pending a corrected run. Only
+`alpha_±>0` is currently established here. The derivative coordinate and
+quotient Green form remain unresolved.
 
 ## Compression eigenvalues are the parity scalars
 
@@ -35,8 +36,9 @@ exactly `alpha_+` and `alpha_-`.
 
 ## Strict exclusion of eigenvalue one
 
-HP-95.125 certifies a nonzero first-zero Mellin value for each parity at
-`a=1/2`. Since `P_a=Y_a^perp`, this shows `beta_± notin P_a`. For an
+The withdrawn HP-95.125 output had claimed a nonzero first-zero Mellin value
+for each parity at `a=1/2`. Since `P_a=Y_a^perp`, a corrected certified
+nonzero value would show `beta_± notin P_a`. For an
 orthogonal projection, `||P_P beta_±||=||beta_±||` holds exactly when
 `beta_± in P_a`; hence `alpha_±<1` for both signs at this scale. Combined
 with HP-95.86, both compression eigenvalues satisfy

@@ -6,11 +6,10 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.127 residue-channel domain image (2026-12-03):** At `a=1/2`,
-`R(D_K)=P1`; the actual Sonine operator domain fills the full
-two-dimensional residue channel. HP-95.86 gives `alpha_±>0`, while the
-HP-95.125 interval values give `alpha_±<1`, so the parity eigenvalues of
-HP-95.120's compression are strictly below one. Details:
+**HP-95.127 residue-channel domain image (ON HOLD, 2026-12-03):** The
+claimed `R(D_K)=P1` at `a=1/2` depends on HP-95.125, whose evaluator had a
+Taylor sign error. Only `alpha_±>0` is currently established; rerun corrected
+Arb evaluation before asserting full image. Details:
 `research/operators/HP95-127-residue-domain-image-at-half.md`.
 
 - **Question/hypothesis:** determine the image of the remaining `R A_0k`
@@ -40,11 +39,10 @@ that adjoint mode cannot obstruct the projected derivative channel, at any
   components or a rigorous nonzero intersection witness, with domain
   regularity and completeness justified.
 
-**HP-95.125 parity Mellin values (2026-12-03):** At `a=1/2`, rigorous Arb
-evaluation at the first zeta zero gives nonzero even and odd Mellin values.
-This proves `alpha_±<1`. HP-95.86 independently proves
-`alpha_±>0` for every scale, so `0<alpha_±<1` at `a=1/2` and the
-corresponding `K_a` projections are nonzero. Details:
+**HP-95.125 parity Mellin values (WITHDRAWN pending rerun, 2026-12-03):**
+The recorded Arb values used `-P0 q` rather than `P0 q`; they are retained
+as historical output only. Correct the run before asserting `alpha_±<1`.
+HP-95.86 still proves `alpha_±>0` at every scale. Details:
 `experiments/results/hp95-125-parity-projection-witness.txt`.
 
 - **Question/hypothesis:** determine whether either parity Riesz vector's
@@ -52,7 +50,8 @@ corresponding `K_a` projections are nonzero. Details:
   channel.
 - **Prerequisites/dependencies:** HP-95.86, .121-.125; weighted
   source-domain adjoint equation and parity decomposition.
-- **Information gain/design:** use `0<alpha_±<1` at `a=1/2` to obtain the
+- **Information gain/design:** after a corrected rerun establishes
+  `0<alpha_±<1` at `a=1/2`, obtain the
   explicit nonzero `P_Kr_±`. HP-95.128 eliminates the known center mode;
   characterize any remaining even modes and solve the odd adjoint equation.
 - **Acceptance/verification:** exact adjoint-domain argument or rigorous
@@ -81,9 +80,9 @@ projection nonzero on a generic set, or can a small-window asymptotic do so?
   exact HP-95.25/.89 expressions, and check whether degenerating evaluator
   spans invalidate norm-analytic projection dependence.
 
-**HP-95.124 finite witness criterion (2026-12-03):** By
+**HP-95.124 finite witness criterion (2026-12-03; numerical application on hold):** By
   `P_a=Y_a^perp`, the zero values for every jet characterize membership of
-  `beta_±` in `P_a`; a nonzero value proves `alpha_±<1`, but by itself
+  `beta_±` in `P_a`; a corrected nonzero value would prove `alpha_±<1`, but by itself
   does not prove `alpha_±>0`. HP-95.86 supplies the independent strict
   lower bound through surjectivity of the local-constant map on `P_a`.
 Details:
@@ -102,9 +101,8 @@ Details:
   Use the zero only as an external comparison point, not as construction
   data. Local root evidence:
   `experiments/results/hp95-124-first-zero-local.txt`.
-- **Acceptance/verification:** complete for `alpha_±<1` at `a=1/2`:
-  reproducible enclosures exclude zero. Combined with HP-95.86, the parity
-  projections into both `P_a` and `K_a` are nonzero at this scale.
+- **Acceptance/verification:** pending: corrected reproducible enclosures
+  must exclude zero before inferring `alpha_±<1` at `a=1/2`.
 
 **HP-95.123 parity projection formula (2026-12-03):** For the local-
 constant Riesz vectors `beta_±=(beta_1±beta_0)/sqrt(2)` and

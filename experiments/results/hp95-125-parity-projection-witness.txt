@@ -1,6 +1,14 @@
 HP-95.125 parity projection witness at a=1/2
 Date: 2026-12-03
 
+AUDIT STATUS (2026-12-03): WITHDRAWN PENDING RECOMPUTATION. A source audit
+found that build_r generated -P0 q instead of P0 q: its t^2 coefficient
+had the wrong sign. The source has been corrected, but the pinned Nix shell
+could not start because the Nix daemon socket was unavailable. The outputs
+below are retained as historical raw output only and are not accepted as
+verified evidence. Any conclusions below that depend on alpha_±<1 are
+therefore pending a corrected rerun.
+
 Reproducible command (pinned local Nix shell, FLINT 3.2.1):
 nix develop .#hp03 -c bash -c 'gcc -O2 -std=c11 -Wall -Wextra -Werror -DKERNEL_DEG=16 -DNEUMANN_TERMS=22 -DKERNEL_TAIL_CUTOFF=48 experiments/hp95-124-fredholm-witness.c -o /tmp/zetral-hp95-124-refined $(pkg-config --cflags --libs flint) && /tmp/zetral-hp95-124-refined'
 

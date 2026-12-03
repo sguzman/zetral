@@ -14,12 +14,13 @@ Proof: `research/operators/HP95-128-center-mode-excluded-from-projected-channel.
 
 Next characterize other vectors in `ker(S_K^*)`, particularly its odd part.
 
-## HP-95.127 — Full residue-coordinate image at `a=1/2` (2026-12-03)
+## HP-95.127 — Full residue-coordinate image at `a=1/2` (2026-12-03; on hold)
 
 The two-by-two compression in HP-95.120 is diagonal in parity with
-eigenvalues `alpha_±`. HP-95.86 gives strict positivity, while HP-95.125
-gives strict inequality below one at `a=1/2`. Therefore `R(D_K)=P1` for
-the actual operator domain at this scale. The proof and limitations are in
+eigenvalues `alpha_±`. HP-95.86 gives strict positivity. HP-95.125's
+proposed strict upper bounds are on hold after a sign error was found in
+the evaluator source; therefore `R(D_K)=P1` at this scale is not currently
+established. The conditional argument and limitations are in
 `research/operators/HP95-127-residue-domain-image-at-half.md`.
 
 Next characterize the derivative coordinate `R A_0(D_K)` and the Green
@@ -29,11 +30,10 @@ boundary trace, preserving the `K0` residual.
 
 The proposed implication from a nonzero Mellin zero-jet value to nonzero
 co-Poisson projection was invalid. HP-95.86 independently proves both
-parity projections into `P_a` are nonzero at every scale. HP-95.125
-evaluates both parity values at `a=1/2` using Arb intervals and analytic tails; each
-excludes zero, proving `beta_± notin P_a` and thus `alpha_±<1`. Combined,
-`0<alpha_±<1` and the corresponding `K_a` projections are nonzero there.
-The first comparison zero is
+parity projections into `P_a` are nonzero at every scale. The earlier
+HP-95.125 values are withdrawn pending a corrected rerun, so `alpha_±<1`
+and nonzero `K_a` projections at this scale are not established. The first
+comparison zero is
 locally isolated with FLINT/Arb; see
 `experiments/results/hp95-124-first-zero-local.txt` and
 `experiments/results/hp95-125-parity-projection-witness.txt`. Details:
@@ -42,33 +42,30 @@ locally isolated with FLINT/Arb; see
 The remaining test is whether these nonzero `K_a` vectors lie in
 `ker(S_K^*)`; do not infer quotient symmetry or spectral correspondence.
 
-## HP-95.125 — First-zero parity scalar bounds (2026-12-03)
+## HP-95.125 — First-zero parity scalar bounds (2026-12-03; withdrawn pending rerun)
 
-At `a=1/2`, the even and odd Mellin evaluations of the local-constant
-Riesz vectors are certified nonzero at the first zeta zero, proving
-`alpha_±<1`. HP-95.86 supplies the independent structural fact
-`alpha_±>0`; hence both parity projections into `P_a` and the corresponding
-vectors projected into `K_a` are nonzero at this scale. The computation
-uses a finite Taylor/Neumann model with rigorous analytic tail bounds. A parity audit
-corrected the sign mapping between HP-95.25 residue vectors and HP-95.123
-local-constant Riesz vectors; a separate projection audit corrected the
-reversed orthogonal-complement inference. Evidence:
+The earlier recorded Arb outputs are withdrawn: an independent audit found
+that the evaluator generated `-P0 q` rather than `P0 q`. The source sign is
+corrected, but the pinned local Nix shell was unavailable, so no corrected
+run has verified the proposed `alpha_±<1` bounds. HP-95.86 still proves
+`alpha_±>0` structurally at every scale. Historical output and audit status:
 `experiments/results/hp95-125-parity-projection-witness.txt`.
 
-Next test the nonzero `P_K r_±` against `ker(S_K^*)`, then continue the
-quotient symmetry analysis independently.
+Next rerun the corrected evaluator locally; defer dependent claims until
+that verification succeeds.
 
 ## HP-95.123 — Parity projection scalars (2026-12-03)
 
 The projected residue generators have exact formulas
 `P_Kr_±=r_±-alpha_±beta_±`, where
 `alpha_±=||r_±||²/||beta_±||²`. Vanishing is equivalent to the corresponding
-eigenvalue-one case in HP-95.120. At `a=1/2`, `0<alpha_±<1`; exact values
-and adjoint-kernel membership remain open. Details:
+eigenvalue-one case in HP-95.120. At `a=1/2`, the strict upper bound is on
+hold pending a corrected HP-95.125 run; exact values and adjoint-kernel
+membership remain open. Details:
 `research/operators/HP95-123-parity-projection-scalars.md`.
 
-Evaluate both ratios from the Fredholm Gram data, then test the remaining
-nonzero parity vectors against `ker(S_K^*)`.
+Rerun the corrected evaluator, then test nonzero parity vectors against
+`ker(S_K^*)` if strict upper bounds are restored.
 
 ## HP-95.122 — Parity localization of the derivative obstruction (2026-12-03)
 
