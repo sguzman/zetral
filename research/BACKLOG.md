@@ -1,12 +1,69 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-12-02. This is a prioritized queue, not a claim that any open
+Updated: 2026-12-03. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95 next investigation — rough dual separators / full weighted source core:**
+**HP-95 prioritized operator investigations:**
+
+- **Next — Burnol quotient symmetry defect (HP-95.20).** **Question:** for
+  `T[f]=[A_0 f]` on the dense quotient domain in `L_a/P_a`, does the exact
+  defect `delta(f,g)=<P_a f,A_0g>-<A_0f,P_a g>` vanish for every domain pair?
+  **Hypothesis:** the orthogonal projection onto the co-Poisson subspace has
+  enough domain compatibility for symmetry; this is unknown, and invariance
+  of `P_a` alone is insufficient. **Evidence:** HP-95.18–.20 establish a
+  dense, closable operator and the exact defect formula; HP-95.21 gives equal
+  deficiency indices only conditionally on symmetry. HP-95.23–.25 give
+  evaluator Gram structure but do not evaluate the defect. **Information
+  gain:** vanishing opens the self-adjoint-extension and spectral-inclusion
+  gates; one exact nonzero pair rules out this natural quotient action as a
+  symmetric Hilbert–Pólya operator. **Design:** express the projection
+  `P_a` in Burnol's Mellin/co-Poisson model, identify a graph core, and
+  calculate the defect first on explicit dense test vectors; do not infer
+  graph convergence from Hilbert-norm density. Try to falsify symmetry via
+  the rank-two residue/Fredholm representation and exact Mellin pairings.
+  **Dependencies:** HP-95.12, .17–.25 and Burnol's primary source; in
+  particular the projected-domain issue in HP-95.20. **Acceptance:** a
+  rigorous proof that the defect vanishes on the entire declared domain, or
+  an explicit pair in that domain with a nonzero exact defect. **Verification:**
+  independently rederive Fourier/Mellin conventions, projection signs,
+  domain membership and all limiting pairings; keep later extension and
+  zero-spectrum claims separate.
+
+- **Secondary — effective norming-weight convergence (HP-95.75):**
+  Suzuki's arithmetic spectral weights recover zero multiplicities
+  qualitatively and the compact-window measures converge vaguely. The
+  conditional Riesz-projection error estimate and missing finite-`a`
+  bounds are recorded in
+  `research/operators/HP95-75-local-weil-norming-weights.md`. Do not let
+  this numerical/quantitative task displace the distinct quotient-operator
+  investigation.
+
+- **HP-95.75 multiplicity-weight recovery audited:** Suzuki's local
+  arithmetic spectral weights converge to zero multiplicities, and the
+  local weighted measures converge vaguely on compact windows to the full
+  divisor measure. This is a spectral-measure correspondence, not higher
+  eigenspace multiplicity. The proof uses a prior qualitative
+  Hilbert–Schmidt compression limit. Next derive computable finite-`a`
+  bounds for the compression error, eigenvalue error and gap; a conditional
+  Riesz-projection inequality is in
+  `research/operators/HP95-75-local-weil-norming-weights.md`.
+  **Hypothesis:** these bounds can be obtained from the arithmetic form and
+  finite-interval resolvent without zero data. **Prerequisites:** local
+  Weil explicit formula, a lower form bound, resolvent residual/tail bounds,
+  and a separated contour. **Information gain:** an effective bound would
+  turn multiplicity recovery into an arithmetic certificate; a rigorous
+  obstruction would clarify the limit of the weighted model. **Design:**
+  bound `||C_a-C||`, track the local eigenvalue inside a certified contour,
+  and propagate the error to `1/J_a` using a compactly supported test with
+  nonzero Fourier value. **Acceptance:** explicit finite-data bounds that
+  isolate the integer weight, or a proof the needed bound cannot follow from
+  the proposed arithmetic inputs. **Verification:** independently audit
+  constants, prime tails and contour separation; use outward-rounded
+  arithmetic for any computation. Do not infer a rate from convergence or
+  call an atom weight eigenspace dimension.
 
 - **HP-95.74 set-level Hilbert–Pólya model activated:** the certified RH
   theorem discharges Suzuki's RH hypothesis. The global Weil completion has

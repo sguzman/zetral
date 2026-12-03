@@ -1,6 +1,29 @@
 # Research state
 
-## Latest research checkpoint — HP-95.74 (2026-12-02)
+## Latest research checkpoint — HP-95.75 (2026-12-03)
+
+Audited Suzuki's Nov. 24, 2026 local-Weil/canonical-system paper, especially
+Proposition 2.3, against its cited inverse-compression theorem. Under RH,
+each local arithmetic extension has simple eigenvalues
+`gamma_(a,n)>=gamma_n` converging to the distinct zero ordinates, while the
+reciprocal kernel diagonals converge to zero multiplicities. Derived that
+the local weighted spectral measures converge vaguely on compact windows to
+`sum_gamma m_gamma delta_gamma`; no infinite-sum/limit interchange is needed.
+Thus arithmetic norming weights recover the full divisor measure, although
+the operator eigenspaces remain one-dimensional. This is prior-art
+verification plus an elementary corollary, not a new operator construction
+or independent proof of Suzuki's Hilbert–Schmidt convergence input. A
+conditional resolvent-to-weight error bound is recorded, but no effective
+arithmetic rate or finite multiplicity certificate is established. Full
+derivation, source ranges and limits:
+`research/operators/HP95-75-local-weil-norming-weights.md`.
+
+Next investigate the independent Burnol quotient symmetry defect from
+HP-95.20: prove it vanishes on the full domain or exhibit a pair with nonzero
+defect. This can establish or falsify the symmetry prerequisite for that
+operator route. Keep effective norming-weight bounds as a secondary task.
+
+## Previous research checkpoint — HP-95.74 (2026-12-02)
 
 Composed the certified Lean RH theorem with Suzuki's explicitly RH-
 conditional Weil/de Branges construction. The construction now applies as a

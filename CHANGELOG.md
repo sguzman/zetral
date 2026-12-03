@@ -1,5 +1,19 @@
 # Research history
 
+## 2026-12-03 — HP-95.75 Arithmetic norming weights recover divisor measure
+
+- Audited Suzuki's 2026 local Weil paper: local simple eigenvalues approach
+  distinct zero ordinates while reciprocal reproducing-kernel diagonals
+  approach analytic multiplicities.
+- Derived compact-window vague convergence of the weighted local spectral
+  measures to the full zero-divisor measure, plus a conditional
+  resolvent-to-weight error reduction. The prior Hilbert–Schmidt convergence
+  input remains un-reproved here; no effective arithmetic rate, finite
+  multiplicity certificate, higher-dimensional eigenspace or new operator
+  construction is claimed.
+- Full mathematical scope and sources:
+  `research/operators/HP95-75-local-weil-norming-weights.md`.
+
 ## 2026-12-02 — HP-95.74 certified RH activates a set-level HP model
 
 - Composed the Lean FRO/Mathlib-certified RH theorem with Suzuki's

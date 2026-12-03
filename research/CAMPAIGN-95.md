@@ -2,6 +2,28 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.75 — Arithmetic norming weights recover divisor multiplicities
+
+Audited Suzuki arXiv:2611.33001v1, Proposition 2.3, against the local
+explicit formula and inverse-compression result in arXiv:2610.32704v1.
+Under RH, local eigenvalues are simple and converge monotonically to each
+distinct zero ordinate, while their arithmetic weights
+`1/J_a(gamma_(a,n),gamma_(a,n))` converge to the analytic multiplicity
+`m_gamma_n`. A finite-index argument using `gamma_(a,n)>=gamma_n` then gives
+vague convergence on compact spectral windows of the local arithmetic
+spectral measures to `sum_gamma m_gamma delta_gamma`. This recovers the full
+divisor as a weighted spectral-measure limit, not as eigenspace dimension.
+The central projection argument was rederived; its prior Hilbert–Schmidt
+convergence input was not independently reproved. No computation or Lean
+formalization was needed. Full scope and a conditional quantitative
+resolvent reduction: `research/operators/HP95-75-local-weil-norming-weights.md`.
+
+Next investigate the independent Burnol quotient symmetry defect in
+HP-95.20. Prove it vanishes on the full stated domain or produce an explicit
+nonzero defect; only then proceed to self-adjoint extensions. Keep the
+effective norming-weight rate as a secondary bounded follow-up, and retain
+the distinction between geometric multiplicity and arithmetic weights.
+
 ## HP-95.74 — Certified RH activates the Weil/de Branges model
 
 Suzuki's conditional global construction becomes applicable after composing
