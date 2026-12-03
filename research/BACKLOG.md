@@ -8,6 +8,17 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Conditional adjoint boundary pair (HP-95.90).** Local constants make
+  `r_++r_-` and `r_+-r_-` formal adjoint eigenvectors at `+i/2` and `-i/2`
+  for `A_0|P_a`, conditional on density of `Dom(A_0) intersect P_a`.
+  **Question:** is that domain dense in `P_a`? **Design:** resolve the
+  fixed-support weighted Fourier core statement in HP-95.14, tracking
+  `tau*zeta Fh` and zeta zeros. **Acceptance:** prove density or exhibit an
+  admissible nonzero separator. **Verification:** do not infer it from
+  quotient-domain density or Burnol minimality; audit support, weight, and
+  adjoint conventions. Full derivation:
+  `research/operators/HP95-90-conditional-copoisson-deficiency-pair.md`.
+
 - **Parity-diagonal boundary channel (HP-95.89).** Cosine symmetry forces
   the projected residue Gram matrix to `[[d,c],[c,d]]`, `c` real,
   `d>|c|`, and splits the rank-two channel into even/odd lines. The defect

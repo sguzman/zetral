@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.90 — Conditional adjoint boundary pair on `P_a`
+
+On `Dom(A_0) intersect P_a`, the local-constant combinations satisfy
+`ell_+(A_0p)=-i ell_-(p)/2` and `ell_-(A_0p)=-i ell_+(p)/2`. If this domain
+is dense in `P_a`, the two residue Riesz vectors belong to the adjoint
+domain, and their sum/difference have eigenvalues `+i/2` and `-i/2`.
+This density is unresolved (HP-95.14); these are not yet deficiency vectors
+of a verified densely-defined restriction and do not settle the quotient
+defect. Full conditional derivation:
+`research/operators/HP95-90-conditional-copoisson-deficiency-pair.md`.
+
+Next settle the fixed-support weighted-source density gate. If it passes,
+use the adjoint boundary pair to inform the quotient domain calculation.
+
 ## HP-95.89 — Parity-diagonal two-dimensional defect channel
 
 The cosine involution swaps `r_1=P_P b_1` and `r_0=P_P b_0`, so their Gram

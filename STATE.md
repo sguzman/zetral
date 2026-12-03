@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.90 (2026-12-03)
+
+On `Dom(A_0) intersect P_a`, local constants obey
+`ell_+(A_0p)=-i ell_-(p)/2` and `ell_-(A_0p)=-i ell_+(p)/2`. If this
+restriction domain is dense in `P_a`, the even/odd residue Riesz vectors
+are in its adjoint domain and their sum/difference are nonreal adjoint
+eigenvectors at `+i/2` and `-i/2`. Density is not known, so this is
+conditional boundary data, not a self-adjointness or quotient-defect
+result. It pins the next task to the HP-95.14 weighted-source core question.
+Details: `research/operators/HP95-90-conditional-copoisson-deficiency-pair.md`.
+
+Next prove or disprove density of `Dom(A_0) intersect P_a` in `P_a` in the
+fixed-support zeta-weighted Fourier norm.
+
 ## Latest research checkpoint — HP-95.89 (2026-12-03)
 
 Cosine symmetry swaps the two local-constant Riesz vectors and commutes with
