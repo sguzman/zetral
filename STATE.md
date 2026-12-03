@@ -1,5 +1,26 @@
 # Research state
 
+## Latest operator checkpoint — HP-95.109 (2026-12-04)
+
+For every generic scale in HP-95.104, the upper deficiency space of the
+co-Poisson generator restriction has dimension exactly one. In source
+coordinates, a deficiency vector `k` induces the distribution
+`g=F^{-1}(|zeta|^2 Fk)`, which lies in `H^(-1/4)` by the unconditional
+`|zeta| << |tau|^(1/6) log |tau|` bound. Its local adjoint equation is
+`g'=-g` on the source interval, so the map to its single exponential
+coefficient is injective: a zero coefficient annihilates the dense
+operator domain, using `H^1_0` endpoint regularity. HP-95.90 supplies
+nonzero deficiency, hence both indices are exactly `(1,1)`. The
+parity-coupled extension therefore has compact resolvent and discrete,
+sign-symmetric spectrum at generic scales. No zeta-zero correspondence or
+specific nonexceptional scale is established. The same coefficient argument
+shows all extension eigenvalues are simple. Full proof and audit:
+`research/operators/HP95-109-generic-deficiency-index-one.md`.
+
+Next derive the scalar extension eigencondition and compare it rigorously
+with Burnol's zero-evaluator system; compact discrete spectrum alone does
+not establish Hilbert–Pólya correspondence.
+
 ## Latest operator checkpoint — HP-95.108 (2026-12-04)
 
 The restriction `S_0=A_0|_(Dom(A_0) intersect P_a)` is already closed:
@@ -12,9 +33,9 @@ makes `S_0` dense and closed, with no additional graph-closure vectors.
 This does not identify its adjoint or deficiency dimension. Details:
 `research/operators/HP95-108-closed-restriction-source-domain.md`.
 
-Next characterize the adjoint equation in the weighted source space,
-retaining endpoint and domain conditions; then revisit HP-95.107's
-compression criterion.
+HP-95.109 uses this exact domain to derive a local distributional
+deficiency equation and prove generic deficiency one; the scalar extension
+eigencondition is now the next gate.
 
 ## Latest operator checkpoint — HP-95.107 (2026-12-04)
 
@@ -27,9 +48,9 @@ null unit sequence with boundary images bounded below disproves compact
 resolvent. This is an exact criterion, not a decision for the co-Poisson
 case. Details: `research/operators/HP95-107-parity-boundary-compression.md`.
 
-Next derive the compression or deficiency space in source coordinates;
-otherwise test for a weakly null sequence with separated boundary images.
-Continue the HP-95.20 quotient defect independently.
+HP-95.109 resolves the dimension and compactness alternatives by proving
+the boundary space is one-dimensional. The remaining spectral
+correspondence and the independent HP-95.20 quotient defect are open.
 
 ## Latest operator checkpoint — HP-95.106 (2026-12-04)
 
@@ -42,27 +63,27 @@ graph embedding of the co-Poisson restriction into `P_a` is compact at
 every scale. The restriction is already closed by HP-95.108. For any von Neumann extension,
 compact resolvent is therefore equivalent to compactness of its boundary
 map `J_U(u)=u+Uu`; for the parity extension this is `J_F`. Infinite
-deficiency alone does not determine compactness. The exact deficiency size,
-compactness of `J_F`, and any zeta-zero spectral correspondence remain
-open. Details and sources: `research/operators/HP95-106-compact-source-graph-embedding.md`.
+deficiency alone does not determine compactness. HP-95.109 resolves the
+generic deficiency size and compact resolvent; the zeta-zero spectral
+correspondence remains open. Details and sources:
+`research/operators/HP95-106-compact-source-graph-embedding.md`.
 
-Next determine whether `J_F` is compact or construct a bounded sequence
-showing failure; pursue the HP-95.20 quotient defect independently.
+HP-95.109 proves `J_F` has finite rank generically; pursue the remaining
+zero-eigenvalue correspondence and the independent HP-95.20 quotient
+defect.
 
 ## Latest operator checkpoint — HP-95.105 (2026-12-04)
 
-For every generic parameter covered by HP-95.104, the dense symmetric
-restriction `A_0|_(Dom(A_0) intersect P_a)` has equal, nonzero deficiency
-indices: the cosine involution gives a unitary bijection between upper and
-lower deficiency spaces, and HP-95.90 supplies nonzero vectors in each.
-This yields a parity-coupled self-adjoint extension abstractly, with
-`F S_F F=-S_F`. The deficiency spaces are not explicit, and no discreteness
-or zeta-zero spectral correspondence is proved. Details:
+At this checkpoint, the dense symmetric restriction was shown to have
+equal, nonzero deficiency indices and an abstract parity-coupled extension
+with `F S_F F=-S_F`. HP-95.109 later proves the indices are exactly `(1,1)`
+and the extension has compact resolvent. A zeta-zero spectral
+correspondence remains open. Original extension derivation:
 `research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
 
-Next characterize the deficiency spaces and test resolvent compactness;
-continue HP-95.20 separately, since this extension does not resolve its
-quotient defect.
+HP-95.109 characterizes the deficiency dimension as one and proves compact
+resolvent. This extension still does not resolve the HP-95.20 quotient
+defect.
 
 ## Latest research checkpoint — HP-95.104 (2026-12-04)
 

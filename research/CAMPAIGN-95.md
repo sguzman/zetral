@@ -2,6 +2,26 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.109 — Generic deficiency index one and compact resolvent
+
+The local source distribution attached to `k in ker(S_0^*-i)` satisfies
+`g'=-g` on `I=(-log(1/a),log(1/a))`. The zeta growth bound places `g` in
+`H^(-1/4)`. If its one exponential coefficient vanishes, `g` annihilates
+all `H^1_0(I)` sources; HP-95.104's density then forces `k=0`. Thus the
+upper deficiency index is at most one. HP-95.90 and constancy of deficiency
+dimension in the upper half-plane give exactly one; cosine gives the same
+lower index. The HP-95.105 parity extension has a one-dimensional boundary
+summand, so HP-95.106's compact base graph embedding yields compact
+resolvent. Its spectrum is discrete and sign symmetric generically, but
+simple as an operator spectrum and not yet related to zeta zeros. Full
+derivation, sign audit, assumptions,
+and falsification checks:
+`research/operators/HP95-109-generic-deficiency-index-one.md`.
+
+Next derive the actual scalar eigencondition for this extension and prove
+or disprove a two-way correspondence with Burnol's zero evaluators,
+including multiplicities.
+
 ## HP-95.108 — Closed restriction and exact source graph domain
 
 Because the ambient dilation generator and `P_a` are closed, and the
@@ -13,9 +33,8 @@ the redundant closure notation in HP-95.105, but does not calculate the
 adjoint or deficiency indices. Full proof and assumptions:
 `research/operators/HP95-108-closed-restriction-source-domain.md`.
 
-Next solve the adjoint equation against this actual weighted derivative
-domain; do not infer a one-dimensional deficiency space from the formal
-ODE alone.
+HP-95.109 carries out the adjoint-equation analysis using negative
+Sobolev regularity and generic domain density, proving the index is one.
 
 ## HP-95.107 — Deficiency compression criterion for compact resolvent
 
@@ -29,8 +48,8 @@ bounded below disproves compactness. No deficiency parametrization or
 outcome is yet known. Full derivation and acceptance requirements:
 `research/operators/HP95-107-parity-boundary-compression.md`.
 
-Next characterize `N_+` in the weighted source model or produce a
-countersequence. Keep the independent HP-95.20 quotient-defect campaign
+HP-95.109 resolves this compactness gate through the one-dimensional
+deficiency space. The separate HP-95.20 quotient-defect campaign remains
 active.
 
 ## HP-95.106 — Compact graph embedding and boundary criterion
@@ -43,13 +62,13 @@ show that the original restriction has compact graph embedding at every
 scale, as does its closure. For any von Neumann extension, compact
 resolvent is equivalent to compactness of the boundary embedding
 `J_U(u)=u+Uu`; finite deficiency is sufficient, while infinite deficiency
-alone decides nothing. For HP-95.105 the remaining test is `J_F`. No exact
-deficiency dimension, compact resolvent, or zeta-zero correspondence is
-established. Full proof and references:
+alone decides nothing. HP-95.109 later proves generic deficiency one and
+compact resolvent for `J_F`; the zeta-zero correspondence remains open.
+Full proof and references:
 `research/operators/HP95-106-compact-source-graph-embedding.md`.
 
-Next characterize the deficiency space and prove or disprove compactness
-of `J_F`; continue the HP-95.20 quotient-domain defect separately.
+The next gate is the scalar eigencondition and its comparison with the
+zeta-zero evaluator system; continue HP-95.20 separately.
 
 ## HP-95.105 — Parity-coupled self-adjoint extension at generic scales
 
@@ -63,8 +82,8 @@ operator in HP-95.20. No explicit deficiency basis, compact resolvent,
 discrete spectrum, or zeta-zero correspondence is known. Full derivation:
 `research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
 
-Next characterize the deficiency spaces and test resolvent compactness;
-continue the quotient defect campaign independently.
+HP-95.109 later proves the deficiency dimension is one and the extension
+has compact resolvent. The quotient defect remains independent.
 
 ## HP-95.104 — Generic density of the co-Poisson generator domain
 
