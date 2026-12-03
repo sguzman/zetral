@@ -3774,3 +3774,16 @@ The available Hermite–Biehler bound does not control the reflected term's
 phase/decay tightly enough to infer cancellation or a contradiction. This
 closes the type-only test; no minor or operator property was decided. Full
 audit: `research/operators/HP95-100-kernel-quotient-leading-scale.md`.
+
+## 2026-12-03 — HP-95.101 Weighted boundary Pick channel audited
+
+Proved directly from the co-Poisson constant windows that the two weighted
+source evaluations at `+/-i/2` are bounded by `a^(-1/2)`. Test-function
+independence makes their Riesz Gram/Pick matrix strictly positive definite;
+its two parity eigenvalues are positive and at most `2/a`. This verifies
+that HP-95.88/.89's boundary Riesz vectors exist on the complete weighted
+source space but leaves the matrix values, generator pairings, domain density
+and quotient symmetry defect unresolved. Also corrected the Burnol 2007
+reference in HP-95.14/.88: multiplier identity is Theorem 3.17, while
+Proposition 3.21 and Remark 3.23 address cosine reciprocity. Full audit:
+`research/operators/HP95-101-weighted-boundary-pick-audit.md`.

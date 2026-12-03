@@ -2,6 +2,25 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.101 — Weighted boundary evaluations are bounded and independent
+
+The local constants of the co-Poisson source and its cosine transform are
+the source evaluations `-Fh(-i/2)` and `-Fh(+i/2)`. The L2 constant windows
+bound each evaluation by `a^(-1/2)` in the full zeta-weighted source norm;
+test functions show the two functionals are independent. Therefore the
+Riesz representatives and positive-definite 2-by-2 boundary Gram matrix
+used in HP-95.88/.89 exist, with parity eigenvalues in `(0,2/a]`. This
+removes an existence gap but does not evaluate the matrix, generator
+pairings, density, or HP-95.20 symmetry defect. Details:
+`research/operators/HP95-101-weighted-boundary-pick-audit.md`.
+
+The same audit corrected the Burnol 2007 source numbering in HP-95.14/.88:
+Theorem 3.17 is the Mellin multiplier identity; Proposition 3.21 and
+Remark 3.23 concern the reciprocal cosine relation.
+
+Next compute or falsify HP-95.20's cross-parity defect on a verified domain
+core, and pursue the weighted generator pairings and density gate.
+
 ## HP-95.100 — Kernel quotient has the expected exponential scale
 
 The explicit kernel formula decomposes a three-section combination as

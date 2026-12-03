@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.101 (2026-12-03)
+
+The two weighted source evaluations at `+/-i/2` are bounded on the full
+fixed-support zeta-weighted source space, each with norm at most
+`a^(-1/2)`, and are linearly independent. Hence the two Riesz vectors and
+their positive-definite 2-by-2 Pick/Gram matrix used in HP-95.88/.89 really
+exist; in parity coordinates the eigenvalues lie in `(0,2/a]`. This does not
+compute the Gram entries, establish the needed generator-domain pairings, or
+decide HP-95.20's symmetry defect. The audit also corrected the Burnol 2007
+citation: Theorem 3.17 is the Mellin multiplier result; Proposition 3.21
+and Remark 3.23 give cosine reciprocity. Details:
+`research/operators/HP95-101-weighted-boundary-pick-audit.md`.
+
+Next resume HP-95.20: calculate or falsify the cross-parity defect on a
+verified operator-domain core, while separately pursuing the weighted
+generator pairings and density gate.
+
 ## Latest research checkpoint — HP-95.100 (2026-12-03)
 
 The three-section kernel formula decomposes the conditional minor vector as

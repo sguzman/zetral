@@ -8,6 +8,14 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **New bounded boundary-channel result (HP-95.101).** The evaluations at
+  `+/-i/2` are bounded and independent on the complete fixed-support
+  zeta-weighted source space, so their Riesz vectors exist and form a
+  positive-definite Pick matrix with eigenvalues at most `2/a`. The matrix
+  entries and generator pairings remain unknown. This resolves only the
+  representer-existence prerequisite, not the HP-95.20 defect. Audit:
+  `research/operators/HP95-101-weighted-boundary-pick-audit.md`.
+
 - **Selected next — Burnol quotient symmetry defect (HP-95.20).** Determine
   whether the cross-parity defect vanishes on the declared quotient domain,
   or find one exact admissible pair with nonzero defect. HP-95.81 reduces

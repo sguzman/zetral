@@ -45,12 +45,12 @@ states that a compactly supported integrable source whose co-Poisson sum
 belongs to `L_a` must be supported in `[a,A]` and is itself `L2`. Passing
 to log coordinates gives an `L2(I)` source `h`.
 
-To apply Burnol 2007, Theorem 3.23, set `f(x)=g(1/x)/x`. This inversion is
+To apply Burnol 2007, Theorem 3.17, set `f(x)=g(1/x)/x`. This inversion is
 unitary on `L2(dt)` and preserves `[a,A]` because `A=1/a`. Burnol's
 distribution `D_f` is the modified Poisson sum. Its transformed co-Poisson
 distribution is `C_g(t)=D_f(1/t)/t`; changing variables `x=1/t` identifies
 the right Mellin transform of `C_g` with the left Mellin transform of
-`D_f`. Theorem 3.23 proves
+`D_f`. Theorem 3.17 proves
 
     right-Mellin(C_g)(1/2+i tau)
       = zeta(1/2+i tau) right-Mellin(g)(1/2+i tau)
@@ -63,7 +63,7 @@ co-Poisson sum `F` is in `L2`, Plancherel implies the product belongs to
 
 Conversely, let `h in D_a` and let `g(t)=t^(-1/2)h(log t)`, extended by
 zero outside `[a,A]`. Then `g in L2` and, because `[a,A]` is compact away
-from zero, `g in L1`. Apply the inversion `f(x)=g(1/x)/x` and Theorem 3.23
+from zero, `g in L1`. Apply the inversion `f(x)=g(1/x)/x` and Theorem 3.17
 as above. It identifies the distributional co-Poisson transform with the
 inverse Mellin transform of the `L2` product
 `zeta Fh`; thus that co-Poisson transform is an `L2` function. Burnol 2004,
@@ -76,7 +76,7 @@ transform is also constant on `(0,a)`, so it belongs to `L_a`. Definition
 ## Consequence for the density gate
 
 This closes the concern in HP-95.13 that the admissible boundary Mellin
-identity might need a new proof: Burnol's Theorem 3.23, after this inversion,
+identity might need a new proof: Burnol's Theorem 3.17, after this inversion,
 supplies it at the distribution level for all `L2` sources. The target
 question is now a precise weighted support problem. Let
 `w(tau)=|zeta(1/2+i tau)|^2`. The
@@ -98,7 +98,9 @@ no abstract weighted-Sobolev core theorem has yet been shown to apply.
   65–94, §§2–3; Definition 4, Theorem 3.1 and the note following Definition
   4: <https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf>.
 - J.-F. Burnol, “Entrelacement de co-Poisson,” *Ann. Inst. Fourier* 57
-  (2007), 525–602, §3.D, Theorem 3.23:
+  (2007), 525–602, Theorem 3.17 for the Mellin multiplier identity;
+  Proposition 3.21 and Remark 3.23 for the reciprocal cosine-transform
+  relation used after inversion:
   <https://numdam.org/articles/10.5802/aif.2268/>.
 
 The two cited primary sources were inspected directly at the indicated

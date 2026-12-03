@@ -97,9 +97,11 @@ using the matrix to claim symmetry or a counterexample.
 - Zetral HP-95.25, ambient residue Riesz vectors and Sonine Fredholm model.
 - Zetral HP-95.86–.87, residue signs, Sonine representative reduction, and
   exact finite-rank defect formula.
-- Burnol, “Entrelacement de co-Poisson,” §3.D, Theorem 3.23, and “Two
-  complete and minimal systems associated with the zeros of the Riemann zeta
-  function,” §§2–4; exact links are retained in HP-95.14 and HP-95.25.
+- Burnol, “Entrelacement de co-Poisson,” Theorem 3.17 for the Mellin
+  multiplier identity and Proposition 3.21/Remark 3.23 for cosine
+  reciprocity, and “Two complete and minimal systems associated with the
+  zeros of the Riemann zeta function,” §§2–4; exact links are retained in
+  HP-95.14 and HP-95.25.
 
 ## Next step
 
