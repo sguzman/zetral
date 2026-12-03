@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.63 Modulated-source test for the domain gate
+
+Frequency modulation of one fixed smooth supported source shows that a
+reverse logarithmic-to-zeta norm inequality would force a logarithmic lower
+bound for every translate of the corresponding fixed Schwartz window. A
+targeted audit of Kovaleva (2025) found long-range averaged shifted-square
+correlations, not this uniform local lower bound. No counterexample is
+known. Full derivation and limits:
+`research/operators/HP95-63-modulated-source-necessary-test.md`.
+
 ## 2026-12-02 — HP-95.62 Closed-graph form of the domain gate
 
 By closed graph, maximal inclusion of the zeta form domain in the

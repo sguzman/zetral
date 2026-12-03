@@ -1,6 +1,21 @@
 # Research state
 
-## Latest research checkpoint — HP-95.62 (2026-12-02)
+## Latest research checkpoint — HP-95.63 (2026-12-02)
+
+Modulating any fixed nonzero smooth supported source by frequency `T` shows
+that the HP-95.62 reverse inequality would force every resulting fixed
+Schwartz-window translate of `|zeta|^2` to have mass at least
+`(2 pi ||phi||_2^2/C_I + o(1)) log T`, uniformly for all large centers.
+This is a necessary test only; no violating sequence is known. A targeted
+audit of Kovaleva (2025) found shifted-square correlations averaged over
+long center intervals, not the uniform local lower bound needed here. Full
+argument and limits: `research/operators/HP95-63-modulated-source-necessary-test.md`.
+
+Next seek a uniform local lower-moment theorem or a rigorous failure
+sequence for one fixed profile; otherwise pivot to the forward embedding or
+dual-separator route.
+
+## Previous research checkpoint — HP-95.62 (2026-12-02)
 
 By the closed graph theorem and the existing continuous injective L2
 embeddings, the HP-95.61 maximal-domain gate `D_zeta(I) subset H_log(I)` is

@@ -8,6 +8,14 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — resolve the weighted source core by duality:**
 
+- **HP-95.63 modulation test:** any reverse embedding `r_log <= C q_zeta`
+  forces logarithmic lower mass for every translate of a fixed Schwartz
+  profile `|F phi|^2`, with `phi` smooth and supported in `I`. A rigorous
+  sequence violating this for one profile would refute the domain inclusion;
+  none is known. Kovaleva's 2025 shifted-square result is averaged over
+  long center intervals and does not establish uniform local lower mass.
+  Details: `research/operators/HP95-63-modulated-source-necessary-test.md`.
+
 - **HP-95.62 domain criterion:** the maximal-domain inclusion gate is
   equivalent by closed graph to `r_log <= C q_zeta` on the entire maximal
   q-domain; smooth-test estimates alone do not suffice. The inspected Ivić

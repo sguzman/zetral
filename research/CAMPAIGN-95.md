@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.63 — Modulated-source necessary local test (2026-12-02)
+
+For a fixed nonzero `phi in C_c^infinity(I)`, the modulations
+`h_T(x)=exp(iTx)phi(x)` satisfy `r_log(h_T)/log T -> 2 pi ||phi||_2^2`.
+Therefore the reverse inequality `r_log <= C q_zeta` forces every
+corresponding fixed Schwartz-window translate of `|zeta|^2` to have
+logarithmic lower mass uniformly at all large centers. This is necessary,
+not sufficient, and no failure sequence is known. A targeted read of
+Kovaleva (2025) found shifted-square correlations averaged over long center
+intervals, which do not give this pointwise local bound. Full derivation and
+limits: `research/operators/HP95-63-modulated-source-necessary-test.md`.
+
+Next seek uniform local lower-moment control or a rigorous violating
+sequence; retain the forward embedding and dual separator as independent
+routes.
+
 ## HP-95.62 — Closed-graph criterion and local-moment audit (2026-12-02)
 
 The maximal-domain inclusion from HP-95.61 is equivalent to the reverse
