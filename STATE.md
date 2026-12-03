@@ -1,6 +1,24 @@
 # Research state
 
-## Latest research checkpoint — HP-95.70 (2026-12-02)
+## Latest research checkpoint — HP-95.71 (2026-12-02)
+
+Audited Manzur–Noor's 2026 bounded Hardy-space group `T_tau`, an RH
+invariant-subspace criterion based on vertical translation of zeta-evaluation
+kernels. Re-derived boundedness, the group law, and strong continuity. In
+the weaker norm `||Delta f||_2`, its completion is unitarily equivalent to
+the diagonal group with self-adjoint generator `A e_j=log(j+1)e_j`; the
+spectrum is `{log n}`, not zeta-zero ordinates. Thus this is relevant
+operator-theoretic prior art, but not a Hilbert–Pólya correspondence. The
+RH invariant-subspace theorem is stated in the original Hardy norm and does
+not automatically transfer to the completion. Full audit:
+`research/operators/HP95-71-hard-space-zero-shift-operator-audit.md`.
+
+Next test whether its invariant-subspace criterion transfers to the
+co-Poisson/Burnol completion via a bounded intertwiner with matching domains
+and inner products; if it does not, retain it as prior art and continue the
+independent weighted-source/de Branges routes.
+
+## Previous research checkpoint — HP-95.70 (2026-12-02)
 
 Audited a proposed half-plane growth proof for the exterior separator. In a
 parity sector the exterior cosine/sine transform is the sum/difference of

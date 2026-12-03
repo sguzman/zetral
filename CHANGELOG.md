@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.71 Hardy invariant-subspace operator audited
+
+Reviewed Manzur–Noor's recent bounded group on Hardy space. Its adjoint
+translates zeta-evaluation kernels, giving an RH invariant-subspace
+criterion. In the completion of the weaker `||Delta f||_2` norm, the group
+is unitary with generator spectrum `log n`, not zeta-zero ordinates. The
+criterion in the paper uses the original Hardy norm, so no transfer is
+claimed. Detailed derivation and a bounded-intertwiner gate:
+`research/operators/HP95-71-hard-space-zero-shift-operator-audit.md`.
+
 ## 2026-12-02 — HP-95.70 One-sided growth comparison is invalid
 
 Audited the exterior parity equation: its cosine/sine transform is a

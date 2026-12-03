@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.71 — Manzur–Noor Hardy operator and self-adjoint completion (2026-12-02)
+
+Audited the recent bounded group whose adjoint vertically translates
+zeta-evaluation kernels and whose invariant-subspace criterion is equivalent
+to RH. Independently checked its norm estimate, group law, and strong
+continuity. Completing the weaker `||Delta f||_2` norm makes the group
+unitary and yields a self-adjoint generator diagonal with eigenvalues
+`log n`, not zeta-zero ordinates. The original RH invariant-subspace
+criterion is in the standard Hardy norm and does not transfer automatically.
+This is prior art and an operator comparison, not a Hilbert–Pólya result.
+Full derivation and next gate:
+`research/operators/HP95-71-hard-space-zero-shift-operator-audit.md`.
+
 ## HP-95.70 — Parity equation is an additive boundary factorization (2026-12-02)
 
 The exterior cosine/sine transform is the sum/difference of the Fourier–

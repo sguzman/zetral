@@ -8,6 +8,13 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — rough dual separators / full weighted source core:**
 
+- **HP-95.71 Hardy-operator transfer gate:** Manzur–Noor's RH criterion is
+  an invariant-subspace condition for a bounded Hardy operator; its natural
+  unitary completion has generator spectrum `log n`, so it is not itself a
+  Hilbert–Pólya operator. Test transfer to the co-Poisson completion only
+  with an explicit bounded intertwiner, domain equality, and inner-product
+  equality. `research/operators/HP95-71-hard-space-zero-shift-operator-audit.md`.
+
 - **HP-95.70 additive-factorization gate:** the parity equation matches the
   zeta product to a sum/difference of opposite half-plane boundary values;
   one-sided growth comparison is invalid. Seek an additive Wiener–Hopf
