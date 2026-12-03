@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.117 — Exact generic `K0` deficiency index (2026-12-03)
+
+For generic scales from HP-95.104, `S0=A_0|_(Dom(A_0) intersect K0)` has
+indices `(1,1)`. The defect of a `K0` deficiency vector factors through the
+two moment constraints. The corresponding Riesz subspace is invariant under
+the larger co-Poisson adjoint, and its adjoint minus `i` is invertible;
+correcting there lifts the vector into the known one-dimensional larger
+deficiency space. Projection supplies the lower bound. Details:
+`research/operators/HP95-117-exact-k0-deficiency-index.md`.
+
+Next evaluate the actual Green boundary form and compare with HP-95.113's
+rank-two channel. This does not by itself establish quotient symmetry.
+
 ## HP-95.116 — Generic deficiency bound for `K0` (2026-12-03)
 
 At every generic scale covered by HP-95.104, the symmetric `K0` restriction
@@ -14,8 +27,9 @@ makes the coefficient map injective. Exact indices and possible cancellation
 with HP-95.113's rank-two term remain open. Full derivation:
 `research/operators/HP95-116-generic-k0-deficiency-bound.md`.
 
-Next characterize which coefficient triples extend to global weighted
-source vectors; then evaluate the total quotient defect.
+HP-95.117 sharpens the bound to the exact indices `(1,1)` by a finite-
+dimensional adjoint correction. The constrained-test derivation is retained
+in its note as an independent upper-bound proof.
 
 ## HP-95.115 — Generic `K0` residual as an adjoint boundary form (2026-12-03)
 
@@ -28,8 +42,9 @@ vectors. Essential self-adjointness of `S0` would force that residual to
 vanish; its indices and boundary form are not determined. Full derivation:
 `research/operators/HP95-115-k0-residual-boundary-form.md`.
 
-HP-95.116 now bounds the indices by `(n,n)`, `1<=n<=3`. Next determine the
-exact index and check possible cancellation with the rank-two channel.
+HP-95.116 first bounded the indices by `(n,n)`, `1<=n<=3`; HP-95.117 then
+proved they equal `(1,1)`. Next determine possible cancellation with the
+rank-two channel.
 
 ## HP-95.114 — Hilbert density of Sonine operator-domain vectors (2026-12-03)
 

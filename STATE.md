@@ -1,7 +1,23 @@
 # Research state
 
+## Latest operator theorem — HP-95.117 (2026-12-03)
+
+For every generic scale covered by HP-95.104, the symmetric restriction to
+`K0=K_a intersect P_a` has exact deficiency indices `(1,1)`. Any adjoint
+defect of a `K0` deficiency vector factors through the two moment
+constraints; HP-95.90's two-dimensional moment subspace is invariant under
+the larger adjoint, and `S_P^*-i` is invertible on it. Correcting there
+lifts every `K0` deficiency vector to the larger co-Poisson deficiency
+space, whose dimension is one by HP-95.109. Projection gives the matching
+lower bound. Details: `research/operators/HP95-117-exact-k0-deficiency-index.md`.
+
+Next calculate the resulting one-dimensional boundary form and compare it
+with HP-95.113's rank-two term; quotient symmetry is still unresolved.
+
 ## Latest operator bound — HP-95.116 (2026-12-03)
 
+This checkpoint's constrained-test proof gave the preliminary bound
+`1 <= n_+=n_- <= 3`; HP-95.117 supersedes it with the exact index `(1,1)`.
 For generic scales from HP-95.104, the densely defined symmetric
 `S0=A_0|_(Dom(A_0) intersect K0)` has equal deficiency indices with
 `1 <= n_+=n_- <= 3`. The lower bound projects the one-dimensional `i`
@@ -12,8 +28,8 @@ space spanned by `e^(-x),e^(x/2),e^(-x/2)`. Exact index and quotient-boundary
 cancellation remain unresolved. Details:
 `research/operators/HP95-116-generic-k0-deficiency-bound.md`.
 
-Next determine realizable source coefficients to sharpen the index bound,
-then compare the residual Green form with HP-95.113's rank-two term.
+The independent distributional upper-bound argument is retained in its
+note. The current next step is the total quotient-defect calculation.
 
 ## Latest operator reduction — HP-95.115 (2026-12-03)
 
@@ -27,9 +43,8 @@ exactly the Green boundary form of `S0^*` on projected domain vectors. If
 essential self-adjointness nor a nonzero boundary value is established.
 Details: `research/operators/HP95-115-k0-residual-boundary-form.md`.
 
-HP-95.116 bounds the indices by `(n,n)` with `1<=n<=3`. Next sharpen the
-index and compare the residual form on actual vectors with HP-95.113's
-rank-two term.
+HP-95.117 sharpens its generic deficiency indices to `(1,1)`. Compare the
+residual form on actual vectors with HP-95.113's rank-two term.
 
 ## Latest operator checkpoint — HP-95.114 (2026-12-03)
 
@@ -41,8 +56,8 @@ functionals are continuous. This is Hilbert-norm density, not graph-core
 density and not density in `K_a intersect P_a`. Details:
 `research/operators/HP95-114-sonine-domain-density.md`.
 
-HP-95.116 bounds its generic deficiency indices by `(n,n)` with `1<=n<=3`;
-the exact value and graph-domain behavior remain open.
+HP-95.117 proves its generic deficiency indices are `(1,1)`; its
+graph-domain behavior remains open.
 
 ## Latest operator audit — HP-95.113 (2026-12-03)
 

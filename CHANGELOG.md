@@ -3866,3 +3866,12 @@ by projecting the larger restriction's index-one vector; the upper bound
 uses the three-dimensional local ODE solution space for constrained tests.
 The exact index and quotient-boundary cancellation remain open. Full proof:
 `research/operators/HP95-116-generic-k0-deficiency-bound.md`.
+
+## 2026-12-03 — HP-95.117 Exact generic `K0` deficiency indices
+
+Sharpened HP-95.116's generic `(n,n)`, `1<=n<=3`, bound to exact indices
+`(1,1)`. The two moment Riesz directions form an invariant adjoint subspace;
+solving there corrects any defect from a `K0` deficiency vector and lifts it
+to the known index-one co-Poisson deficiency space. Quotient symmetry and
+the zero correspondence remain open. Full derivation:
+`research/operators/HP95-117-exact-k0-deficiency-index.md`.

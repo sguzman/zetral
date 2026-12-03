@@ -6,31 +6,25 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.116 result (2026-12-03):** At generic scales, the `K0` symmetric
-restriction has deficiency indices `(n,n)` with `1<=n<=3`. The lower bound
-projects the co-Poisson restriction's index-one vector past the removed
-moment span; the upper bound follows from the three local exponential
-solutions for the constrained-test adjoint equation. Determine which
-coefficient triples are globally realizable and calculate the Green form.
-Details: `research/operators/HP95-116-generic-k0-deficiency-bound.md`.
+**HP-95.117 result (2026-12-03):** At generic scales, the `K0` symmetric
+restriction has exact indices `(1,1)`. Every adjoint defect factors through
+the two moment constraints and is removed by solving in the invariant
+two-dimensional adjoint moment subspace, where `S_P^*-i` is invertible.
+Details: `research/operators/HP95-117-exact-k0-deficiency-index.md`.
 
-- **Question/hypothesis:** which of `c0,c+,c-` in HP-95.116's local
-  distribution equation are compatible with a global weighted source
-  `g=F^(-1)(w Fy)` and the two Sonine constraints? The local dimension-three
-  bound may be strict because of global range conditions.
-- **Prerequisites/dependencies:** HP-95.86, .104, .108, .109, .115, .116;
-  Burnol's weighted Paley-Wiener model and the exact source/adjoint pairing.
-- **Information gain/design:** an exact range characterization would pin
-  the deficiency index and determine the dimension of the boundary space
-  contributing to the `K0` Green form. Derive global transform constraints
-  on the three local ODE coefficients; seek an explicit independent family
-  of deficiency vectors as a countercheck against any upper-bound-only
-  inference.
-- **Acceptance/verification:** prove the exact index on every generic scale
-  (or identify a sharper scale condition); verify each proposed vector lies
-  in `K0`, satisfies the full adjoint identity on the actual weighted graph
-  domain, and is linearly independent. Then compare its Green form with the
-  HP-95.113 rank-two term. Do not infer quotient symmetry from the index.
+- **Question/hypothesis:** does the one-dimensional Green boundary form on
+  the projected Sonine domain cancel HP-95.113's rank-two channel, or is
+  there an explicit nonzero total quotient defect?
+- **Prerequisites/dependencies:** HP-95.113, .115, .117; actual quotient
+  metric of HP-95.86; domain and adjoint identities in HP-95.20.
+- **Information gain/design:** an exact pairing on explicit admissible
+  cross-parity domain vectors decides quotient symmetry; if it vanishes,
+  the `(1,1)` indices then give self-adjoint extension parameters, while a
+  nonzero value blocks this quotient realization as a direct HP route.
+- **Acceptance/verification:** derive the full defect on the actual domain,
+  including both residual and rank-two terms; prove it vanishes identically
+  or give one exact nonzero pair. Verify the quotient inner product and
+  operator-domain membership. Do not infer symmetry from deficiency alone.
 
 **HP-95.114 result (2026-12-03):** The domain
 `Dom(A_0) intersect K_a` is Hilbert-dense in `K_a` at every `0<a<1`.
@@ -42,8 +36,9 @@ density and says nothing about `K_a intersect P_a`. Details:
 **HP-95.115 reduction (2026-12-03):** At generic parameters from HP-95.104,
 `Dom(A_0) intersect K0` is dense in `K0=K_a intersect P_a`. The restriction
 `S0=A_0|K0` is symmetric, and HP-95.113's residual equals its adjoint Green
-form on the projected Sonine-domain vectors. Essential self-adjointness of
-`S0` would make the residual vanish, but its indices are unknown. Details:
+form on the projected Sonine-domain vectors. HP-95.117 proves its generic
+indices are `(1,1)`. Essential self-adjointness fails, but no nonzero Green
+value or total defect is known. Details:
 `research/operators/HP95-115-k0-residual-boundary-form.md`.
 
 **HP-95.112 obstruction (2026-12-03):** Jensen gives `O_a(T)` zeros for

@@ -1,8 +1,9 @@
 # HP-95.116 — Generic deficiency bounds for the doubly constrained restriction
 
-Date: 2026-12-03. Status: for every scale outside the HP-95.104 exceptional
-set, the densely defined symmetric restriction `S0=A_0|_(Dom(A_0) intersect
-K0)` has equal deficiency indices `n_+=n_-` with
+Date: 2026-12-03. Initial status: for every scale outside the HP-95.104
+exceptional set, the constrained-test argument below proves the densely
+defined symmetric restriction `S0=A_0|_(Dom(A_0) intersect K0)` has equal
+deficiency indices `n_+=n_-` with
 
     1 <= n_+ = n_- <= 3.
 
@@ -11,7 +12,10 @@ co-Poisson restriction and proves its deficiency vector survives projection
 onto `K0`. The upper bound injects the deficiency space into a three-
 dimensional local distribution-solution space. The exact index (1, 2, or 3),
 the Green form on the projected vectors, and any quotient cancellation remain
-open. This is a conditional operator-theoretic result, not an RH result.
+open at this checkpoint. HP-95.117 subsequently sharpens the bound to
+`(1,1)` by an exact finite-dimensional adjoint correction. The detailed
+distributional argument below is retained as an independent upper-bound
+route. Neither result is an RH conclusion.
 
 ## Setup
 
