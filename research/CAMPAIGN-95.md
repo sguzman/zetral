@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.50 — Broadly averaged fourth-weight packet ratio (2026-12-02)
+
+For any fixed nonzero `phi in C_c^infinity(I)`, broad modulation averages
+and the classical second/fourth zeta moments imply some `T in [X,2X]` has
+`Q_2(T)/Q_1(T) >= c_phi log^3 X`, where `Q_1` is the usual q energy and
+`Q_2` is the fourth-weight energy of `exp(i T x) phi`. The argument averages
+over modulation height, so it needs no lower bound on every fixed-width
+height interval. This shows the stronger multiplier norm is not uniformly
+controlled on these modulated packets. Combining the ratio with HP-95.14
+completeness, HP-95.43's continuous embedding into `L2(I)`, and the closed
+graph theorem proves nonconstructively that the fourth-weight domain is a
+proper subset of the original source domain. No explicit source in the
+difference or dual separator is constructed. Resume the separator equation
+on that nonempty rough complement. Full proof and primary references:
+`research/operators/HP95-50-modulation-fourth-weight-ratio.md`.
+
 ## HP-95.49 — Second-multiplier-domain exclusion (2026-12-02)
 
 Plancherel and positivity exclude every HP-95.15 dual separator satisfying

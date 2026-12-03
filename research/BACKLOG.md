@@ -51,38 +51,61 @@ analytic theorems and from any RH implication.
   `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
   closes that transfer only. Full scope audit:
   `research/operators/HP95-47-antilocality-transfer-audit.md`.
-- **Current checkpoint:** HP-95.49,
-  `research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
+- **Current checkpoint:** HP-95.50,
+  `research/operators/HP95-50-modulation-fourth-weight-ratio.md`.
 - **HP-95.49 restricted exclusion:** positivity rules out separators with
   `|zeta|^2 Fh in L2`; this requires the fourth-weight integral, and no
   inclusion from the original `q_I` domain has been established. Do not use
   this as a full separator proof. A valid arbitrary-domain argument must
-  control the distributional pairing, or construct a nonzero separator in the rough complementary
-  domain. Full calculation:
+  control the distributional pairing, or construct a nonzero separator in
+  the rough complementary domain. HP-95.50 proves this complement is
+  nonempty. Full calculation:
   `research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
-- **HP-95.50 next test — strictness of the multiplier domain:** Determine
+- **HP-95.50 — strictness of the multiplier domain (resolved):** Determine
   whether compact support and `zeta Fh in L2` imply `|zeta|^2 Fh in L2`.
   This is a premise audit for HP-95.49's exact gap, not a density proof.
-  **Hypothesis:** the inclusion is strict, so there are supported sources
-  with finite second zeta-weighted moment and divergent fourth-weight moment.
+  **Finding:** the inclusion is strict. Broad modulation averages give
+  unbounded fourth-weight/q ratios on smooth packets; HP-95.14 completeness,
+  HP-95.43 coercivity, and the closed graph theorem then force existence of
+  a supported source with finite q energy and infinite fourth-weight energy.
+  The source is nonconstructive.
   **Information gain:** a counterexample certifies that the restricted
   positivity exclusion leaves a real rough domain; an inclusion theorem
   upgrades it to the full separator criterion and resolves the density
-  gate. **Design:** use lacunary modulations of a fixed smooth interior
-  packet; derive uniform weighted second- and fourth-moment bounds for the
-  packet family, choose coefficients with summable q contribution but
-  nonsummable stronger contribution, and prove cross terms are negligible
-  or controlled. Falsify the construction by checking whether available
-  short-interval moment estimates support the required lower bounds at the
-  packet widths. **Dependencies:** HP-95.40–.41, .45–.49; classical
-  second/fourth moment estimates for zeta. **Acceptance:** either an
-  explicit supported `h` with `q(h)<infinity` and
-  `integral |zeta|^4 |Fh|^2=infinity`, with all series and cross terms
-  controlled, or a proof of the inclusion for every supported `h` in the
-  stated domain. **Verification:** exact interval support, full weighted
-  norm estimates, and an independent rederivation of moment bounds;
-  average or finite-height evidence alone is insufficient. Keep the
-  separator problem open until HP-95.15's full criterion is settled.
+  gate. **Partial result:** broad modulation averages and the classical
+  second/fourth zeta moments yield packets with fourth-weight/q-energy ratio
+  at least `c_phi log^3 X`; fixed-width short-interval lower bounds are not
+  needed. Full note:
+  `research/operators/HP95-50-modulation-fourth-weight-ratio.md`.
+  **Optional explicit witness:** use a lacunary subsequence of these
+  modulations, choose coefficients with summable q contribution but
+  nonsummable stronger contribution, and control cross terms and `L2`
+  convergence while retaining support in `I`. **Dependencies:** HP-95.40–.49;
+  classical
+  second/fourth moment estimates for zeta. **Acceptance achieved:** the
+  abstract strictness proof in HP-95.50 establishes a supported `h` with
+  `q(h)<infinity` and `integral |zeta|^4 |Fh|^2=infinity`. An explicit
+  witness is optional. **Verification:** exact interval support, full
+  weighted norm estimates, and an independent rederivation of moment bounds;
+  average or finite-height evidence alone is insufficient for an
+  explicit-source claim.
+- **HP-95.51 next main question — separator on the rough complement:** Since
+  HP-95.49 excludes separators in `D_I^(2)` and HP-95.50 proves the set
+  difference `D_I minus D_I^(2)` is nonempty, determine whether any nonzero `h` in that
+  complement satisfies `F^(-1)(|zeta|^2 Fh)=0` on `I`. **Hypothesis:** no
+  such separator exists, but positivity cannot be paired with a general
+  source. **Information gain:** proving no separator settles the weighted
+  source core; constructing one refutes it. **Design:** analyze the
+  distributional convolution using HP-95.48's scaling law while tracking
+  endpoint-supported terms; test Wiener–Hopf/Hardy decompositions of the
+  exterior `L2` components; attempt counterexamples in nearby polynomial
+  symbols. **Dependencies:** HP-95.14–.15, .34–.50 and the cited Burnol
+  source representation. **Acceptance:** a full-domain separator proof or
+  an explicit admissible nonzero separator with all distributional
+  pairings and weighted norms justified. Restricted Sobolev/BV results do
+  not pass. **Verification:** independently audit the domain and endpoint
+  pairings; keep source-core density distinct from Burnol graph density,
+  self-adjointness and the spectral correspondence.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's

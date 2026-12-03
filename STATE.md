@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.50 (2026-12-02)
+
+Broad modulation averages plus the classical second and fourth moments show
+that for every fixed nonzero smooth interior packet `phi`, some modulation
+height `T in [X,2X]` has fourth-weight/q-energy ratio at least
+`c_phi (log X)^3`. This avoids requiring a fixed-height short-interval
+moment lower bound. Together with HP-95.14 completeness and HP-95.43's
+continuous `q -> L2(I)` embedding, the closed graph theorem proves
+nonconstructively that `D_I^(2)` is a proper subset of `D_I`. No explicit
+source in the difference or dual separator is constructed. Full derivation:
+`research/operators/HP95-50-modulation-fourth-weight-ratio.md`.
+
+Next resume the full separator equation on the nonempty rough complement
+`D_I minus D_I^(2)`, retaining distributional and endpoint issues. A useful
+secondary task is to make the source outside `D_I^(2)` explicit by a
+lacunary construction, but that is not needed to state the main question.
+
 ## Latest research checkpoint — HP-95.49 (2026-12-02)
 
 Audited the tempting positivity argument for the HP-95.15 separator. It
@@ -10,11 +27,8 @@ The stated source domain supplies only `zeta Fh in L2`; no inclusion into
 this stronger fourth-weight domain has been established. Thus the argument does not settle the full core
 question; arbitrary separators remain distributional. Full restricted
 result and exact gap: `research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
-Next investigate whether compact support plus `zeta Fh in L2` forces the
-stronger condition `|zeta|^2 Fh in L2`. Attempt a lacunary modulated-packet
-construction with finite q-norm and divergent fourth-weight norm; success
-would show the restricted exclusion is genuinely weaker than the full
-problem. If the construction fails, seek a theorem proving the inclusion.
+HP-95.50 subsequently proves the fourth-weight domain is strictly smaller,
+though it does not construct a separator in the difference.
 
 ## Latest research checkpoint — HP-95.48 (2026-12-02)
 

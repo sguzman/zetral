@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.50 Broad modulation ratio for fourth-weight packets
+
+Using the global second and fourth zeta moments, showed that every fixed
+nonzero smooth interior packet has modulations with fourth-weight/q-energy
+ratio at least `c_phi log^3 X` at some height in `[X,2X]`. By closed graph,
+HP-95.14 completeness, and HP-95.43 coercivity, this proves nonconstructively
+that the fourth-weight domain is a proper subset of the original source
+domain. No explicit source in the difference or dual separator is supplied.
+Full derivation: `research/operators/HP95-50-modulation-fourth-weight-ratio.md`.
+
 ## 2026-12-02 — HP-95.49 Second-multiplier-domain separator exclusion
 
 Re-derived the duality and positivity pairing with exact Fourier constants.
