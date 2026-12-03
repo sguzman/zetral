@@ -15,11 +15,13 @@ zero jet to vanish. Details:
 - **Question/hypothesis:** can one rigorously certify a nonzero value
   `M^(k)(b_±;rho)` at a single externally verified zeta zero?
 - **Prerequisites/dependencies:** HP-95.26, .123-.124; an isolating
-  interval for a zero and rigorous Fredholm-series arithmetic with tails.
+  interval for a zero (now locally verified for the first zero) and
+  rigorous Fredholm-series arithmetic with tails.
 - **Information gain/design:** interval-evaluate the HP-95.26 expression
   at one zero; a result excluding zero settles `alpha_±<1` for that parity.
   Use the zero only as an external comparison point, not as construction
-  data.
+  data. Local root evidence:
+  `experiments/results/hp95-124-first-zero-local.txt`.
 - **Acceptance/verification:** reproducible interval enclosure including
   zero-isolation and series-tail errors, with output excluding zero. A
   floating-point approximation or finitely many near-zero values do not

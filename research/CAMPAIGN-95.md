@@ -7,11 +7,13 @@ Date opened: 2026-11-27. Status: ACTIVE.
 One nonzero Mellin zero-jet value of `b_±` proves its co-Poisson
 projection `r_±` is nonzero (`alpha_±<1`). A zero projection requires all
 zero jets to vanish. HP-95.26 supplies convergent formulas, but no
-certified evaluation exists. Details:
+certified Fredholm value has been evaluated. The first comparison zero is
+locally isolated with FLINT/Arb; see
+`experiments/results/hp95-124-first-zero-local.txt`. Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
-Attempt one rigorous interval evaluation with an external zero enclosure;
-do not treat a floating-point value as a proof.
+Next rigorously interval-evaluate the Fredholm expression at this zero; do
+not treat a floating-point value as a proof.
 
 ## HP-95.123 — Parity projection scalars (2026-12-03)
 

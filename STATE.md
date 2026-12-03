@@ -4,12 +4,14 @@
 
 Since `P_a=Y_a^perp`, a single nonzero zero-jet evaluation of either
 `b_±` proves `r_±=P_(P_a)b_±` is nonzero and hence `alpha_±<1`. HP-95.26
-has convergent Fredholm formulas but no certified evaluation at a zero has
-been made. The reverse direction requires all zero jets to vanish. Details:
+has convergent Fredholm formulas. The first comparison zero is locally
+isolated by the pinned FLINT shell, but the Fredholm value remains
+unevaluated. The reverse direction requires all zero jets to vanish. Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
-Find a rigorous, reproducible interval evaluation at one externally
-verified zero before attempting the full Gram matrix.
+Implement a rigorous interval evaluation of HP-95.26 at the isolated zero
+before attempting the full Gram matrix; root evidence is in
+`experiments/results/hp95-124-first-zero-local.txt`.
 
 ## Latest parity projection formulas — HP-95.123 (2026-12-03)
 

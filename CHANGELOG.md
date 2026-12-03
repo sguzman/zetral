@@ -7,8 +7,10 @@
   projection into `P_a` is nonzero. Proving a zero projection requires all
   zero jets to vanish.
 - HP-95.26 provides convergent formulas, but no certified value is yet
-  available. Next attempt one interval evaluation with an external zero
-  enclosure. Full criterion:
+  available. The pinned local FLINT/Arb smoke verifies a first-zero
+  isolating interval, endpoint signs and derivative exclusion; this is only
+  the external input, not a Fredholm evaluation. Evidence:
+  `experiments/results/hp95-124-first-zero-local.txt`. Full criterion:
   `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
 ## 2026-12-03 — HP-95.123 Parity-resolved projection formulas

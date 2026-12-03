@@ -1,0 +1,21 @@
+HP-95.124 external comparison-point verification
+
+Command (run in the pinned local Nix shell):
+nix develop .#hp03 -c bash -c 'gcc -O2 -std=c11 -Wall -Wextra -Werror experiments/hp03-58-flint-smoke.c -o /tmp/zetral-hp03-smoke $(pkg-config --cflags --libs flint) && /tmp/zetral-hp03-smoke'
+
+Environment: FLINT 3.2.1 from flake shell .#hp03; the C source requests
+128-bit Arb precision and first-zero index 1.
+
+Output:
+first Hardy-Z ordinate enclosure: [14.1347251417346937904572519835624702707 +/- 9.53e-38]
+local root interval: [14.134725 +/- 2.02e-7]
+local endpoint Z signs: -1, 1
+local Hardy-Z derivative enclosure: [0.79316 +/- 3.51e-6]
+first complex zeta zero enclosure: 0.5000000000000000000000000000000000000000 + [14.1347251417346937904572519835624702707 +/- 9.53e-38]*I
+FLINT certified-root API smoke passed at 128 bits
+
+The local interval contains a Hardy-Z root by the opposite endpoint signs;
+the derivative enclosure excludes zero, and the independently returned
+complex zeta-zero enclosure overlaps the same ordinate. This verifies the
+external zero input for the HP-95.124 experiment. It does not evaluate any
+HP-95.26 Fredholm series or establish a nonzero projection.
