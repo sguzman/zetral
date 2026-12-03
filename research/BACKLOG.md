@@ -8,6 +8,28 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Rank-two Sonine minor density audit (HP-95.97).** Essential
+  self-adjointness would give a Sonine-space determinant vanishing at all
+  but finitely many zeta zeros. Burnol's Theorem 7.7 permits the same
+  principal `T log T` zero density for nonzero Sonine transforms, so the
+  finite-type identity-theorem shortcut fails. **Hypothesis to test next:**
+  the determinant's support parameter or a precise finite-defect theorem
+  may still contradict the rank-two condition. **Prerequisites:** HP-95.24,
+  .39 and Burnol 2004 Theorems 3.2, 7.7 and Proposition 7.9. **Information
+  gain:** either turn the minor condition into a structural obstruction or
+  identify why the co-Poisson complement accommodates it. **Design:** derive
+  the determinant's Mellin/Sonine representative and support parameter;
+  test zero-set inclusion with a valid second Sonine function; independently
+  characterize the annihilator of all but finitely many K_a evaluators.
+  Falsify any use of finite exponential type on an individual transform.
+  **Acceptance:** a rigorous support/zero-set contradiction or explicit
+  description of the finite-defect space, with domains and growth class
+  checked; otherwise retain the shortcut as failed and pivot to an exact
+  minor enclosure. **Verification:** independently check the theorem
+  hypotheses and distinguish an entire function in the Sonine space from a
+  quotient of two such functions. Full negative result:
+  `research/operators/HP95-97-sonine-kernel-density-shortcut-audit.md`.
+
 - **Kernel mass/log-derivative consistency (HP-95.96).** The paired
   Hadamard product yields
   `sum_Gamma m_gamma/(gamma^2+4)=xi'(5/2)/(2xi(5/2))`; the corresponding

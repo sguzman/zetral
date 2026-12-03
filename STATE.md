@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.97 (2026-12-03)
+
+Audited a proposed identity-theorem attack on HP-95.39's rank-two kernel
+minor. Under essential self-adjointness, the minor as a function of one
+zero variable is a Sonine-space element vanishing at all but finitely many
+zeta zeros. Burnol's Theorem 7.7 gives nonzero Sonine transforms the same
+principal `T log T` zero-density scale, so the proposed finite-exponential-
+type `O(T)` argument is invalid. Burnol's Proposition 7.9 applies to a
+quotient under a zero-set inclusion, not to an individual kernel section.
+The exact minor remains unevaluated; this is a negative result about a
+shortcut, not about the operator. Details:
+`research/operators/HP95-97-sonine-kernel-density-shortcut-audit.md`.
+
+Next exploit support parameters or the finite-defect/co-Poisson structure,
+or rigorously enclose one HP-95.39 minor. Do not infer a contradiction from
+zero density alone.
+
 ## Latest research checkpoint — HP-95.96 (2026-12-03)
 
 Hadamard factorization and the de Branges kernel diagonal independently

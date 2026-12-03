@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.97 — Audit of a zero-density shortcut for the rank-two minor
+
+The determinant in HP-95.39, with two zero rows fixed and the third row
+variable, is a Sonine-space element which essential self-adjointness would
+force to vanish at all but finitely many zeta zeros. This does not force
+identical vanishing: Burnol's Theorem 7.7 allows nonzero Sonine transforms
+the same principal `T log T` zero-density scale, and Proposition 7.9 only
+gives finite exponential type for a quotient under a zero-set inclusion.
+The finite-type shortcut is rejected; no minor or operator property was
+decided. Full audit:
+`research/operators/HP95-97-sonine-kernel-density-shortcut-audit.md`.
+
+Next use support-parameter/zero-set inclusion information, characterize the
+finite-defect subspace in `K_a`, or certify one nonzero rank-two minor.
+
 ## HP-95.96 — Kernel-vector norm equals the `xi` logarithmic derivative
 
 The exact paired Hadamard product gives

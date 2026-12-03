@@ -3720,3 +3720,17 @@ evaluation with explicit geometric errors. No numerical value or
 nonorthogonality result. Manual proof from Burnol 2002/2004; no Lean or
 independent human review. Full note:
 `research/operators/HP95-26-zero-mellin-vector-series.md`.
+
+## 2026-12-03 — HP-95.97 Sonine zero-density shortcut audited
+
+Tested whether the rank-two kernel minor from HP-95.39 can be ruled out by
+an identity theorem using the zeta zero density. Under the conditional
+essential-self-adjointness premise, the variable-row determinant is a
+Sonine-space element vanishing at all but finitely many zeta zeros. Burnol's
+Theorem 7.7 gives nonzero Sonine transforms the same principal `T log T`
+zero-density scale, so zero density alone does not force identity. Burnol's
+finite-exponential-type conclusion in Proposition 7.9 is for a quotient
+under a zero-set inclusion and cannot be assigned to an individual kernel
+section. This rejects a shortcut, not the Burnol operator. No minor was
+computed and no operator property decided. Source-linked audit:
+`research/operators/HP95-97-sonine-kernel-density-shortcut-audit.md`.
