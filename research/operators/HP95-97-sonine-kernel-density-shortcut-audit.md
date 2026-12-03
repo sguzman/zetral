@@ -55,6 +55,21 @@ and it cannot be applied here until a second Sonine function with the
 required zero-set inclusion and support parameter has been identified.
 This distinction blocks a tempting but invalid use of that proposition.
 
+There is a second, stronger reason the zero pattern alone is not an
+obstruction. Burnol's Theorem 3.2 says the distinct-zero evaluators in
+`K_a` are a minimal system for `a<1`. By the definition of minimality, for
+each zero `sigma` there is a vector `b_sigma` orthogonal to every other
+zero evaluator but not to the evaluator at `sigma`. After rescaling,
+finite linear combinations of these biorthogonal witnesses can prescribe
+arbitrary values on any fixed finite set of simple zero evaluators while
+vanishing at all other zeros. (Under the essential-self-adjointness
+hypothesis, simplicity is already forced by HP-95.22.) Thus a nonzero
+Sonine transform with the determinant's all-but-finitely-many zero pattern
+is expected from minimality. This does **not** settle the determinant
+condition: the determinant is constrained to the span of the three fixed
+kernel sections `K_Ea(.,sigma_j)`, whereas the biorthogonal witnesses are
+not shown to belong to that finite span.
+
 ## Falsification and next gate
 
 The proposed route was tested against the exact growth class in the primary
@@ -62,15 +77,13 @@ source. It fails as a general density-only argument, not because the minor
 condition is true or the quotient operator is symmetric. No determinant was
 evaluated and no operator conclusion follows.
 
-The next analytic gate is to exploit additional structure beyond zero
-density: either identify the determinant's Sonine support parameter and
-apply a valid zero-set inclusion theorem, or characterize the exact
-finite-defect space of `K_a` elements vanishing at all but finitely many
-zeta zeros. Burnol's Theorem 3.2 says the zeta evaluators in `K_a` are
-minimal but not complete for `a<1`, so a nonzero annihilator is expected to
-be possible; any argument must account for that co-Poisson complement.
-Alternatively, a rigorously enclosed nonzero HP-95.39 minor bypasses this
-infinite-dimensional density issue.
+The next analytic gate is now narrower: test whether the span of a selected
+finite set of kernel sections intersects its biorthogonal finite-defect
+space nontrivially. Equivalently, use the Sonine kernel to decide whether a
+finite linear combination of those sections can be orthogonal to every
+other zero evaluator. A support-parameter/zero-set inclusion theorem could
+also help if its hypotheses can be met. Alternatively, a rigorously
+enclosed nonzero HP-95.39 minor bypasses this infinite-dimensional issue.
 
 ## Verification and prior art
 

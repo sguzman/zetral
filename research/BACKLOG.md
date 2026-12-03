@@ -12,22 +12,21 @@ analytic theorems and from any RH implication.
   self-adjointness would give a Sonine-space determinant vanishing at all
   but finitely many zeta zeros. Burnol's Theorem 7.7 permits the same
   principal `T log T` zero density for nonzero Sonine transforms, so the
-  finite-type identity-theorem shortcut fails. **Hypothesis to test next:**
-  the determinant's support parameter or a precise finite-defect theorem
-  may still contradict the rank-two condition. **Prerequisites:** HP-95.24,
-  .39 and Burnol 2004 Theorems 3.2, 7.7 and Proposition 7.9. **Information
-  gain:** either turn the minor condition into a structural obstruction or
-  identify why the co-Poisson complement accommodates it. **Design:** derive
-  the determinant's Mellin/Sonine representative and support parameter;
-  test zero-set inclusion with a valid second Sonine function; independently
-  characterize the annihilator of all but finitely many K_a evaluators.
-  Falsify any use of finite exponential type on an individual transform.
-  **Acceptance:** a rigorous support/zero-set contradiction or explicit
-  description of the finite-defect space, with domains and growth class
-  checked; otherwise retain the shortcut as failed and pivot to an exact
-  minor enclosure. **Verification:** independently check the theorem
-  hypotheses and distinguish an entire function in the Sonine space from a
-  quotient of two such functions. Full negative result:
+  finite-type identity-theorem shortcut fails. Burnol's minimality theorem
+  also guarantees vectors with the all-but-finite zero pattern; the
+  determinant remains special because it lies in the span of three fixed
+  kernel sections. **Prerequisites:** HP-95.24, .39 and Burnol 2004
+  Theorems 3.2, 7.7 and Proposition 7.9. **Information gain:** a proof that
+  this finite section span cannot meet its finite-defect space would refute
+  the quotient candidate; a nonzero intersection would explain why this
+  shortcut cannot decide it. **Design:** calculate the Gram cross-block
+  from the three fixed sections to all other evaluators; test support
+  parameter/zero-set inclusion only with a valid second Sonine function.
+  **Acceptance:** a rigorous zero/nonzero intersection result or a certified
+  nonzero HP-95.39 minor. **Verification:** distinguish arbitrary
+  biorthogonal witnesses from vectors in the three-section span and keep
+  finite exponential type attached only to the quotient covered by
+  Proposition 7.9. Full audit:
   `research/operators/HP95-97-sonine-kernel-density-shortcut-audit.md`.
 
 - **Kernel mass/log-derivative consistency (HP-95.96).** The paired

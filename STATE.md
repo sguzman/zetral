@@ -10,12 +10,15 @@ principal `T log T` zero-density scale, so the proposed finite-exponential-
 type `O(T)` argument is invalid. Burnol's Proposition 7.9 applies to a
 quotient under a zero-set inclusion, not to an individual kernel section.
 The exact minor remains unevaluated; this is a negative result about a
-shortcut, not about the operator. Details:
+shortcut, not about the operator. Theorem 3.2's minimality also guarantees
+Sonine vectors vanishing at all but any fixed finite set of simple zeros,
+so the remaining obstruction is whether such a vector lies in the span of
+the three kernel sections in the determinant. Details:
 `research/operators/HP95-97-sonine-kernel-density-shortcut-audit.md`.
 
-Next exploit support parameters or the finite-defect/co-Poisson structure,
-or rigorously enclose one HP-95.39 minor. Do not infer a contradiction from
-zero density alone.
+Next test this finite-section-span condition, exploit a valid support
+parameter/zero-set inclusion theorem, or rigorously enclose one HP-95.39
+minor. Do not infer a contradiction from zero density alone.
 
 ## Latest research checkpoint — HP-95.96 (2026-12-03)
 

@@ -3728,9 +3728,10 @@ an identity theorem using the zeta zero density. Under the conditional
 essential-self-adjointness premise, the variable-row determinant is a
 Sonine-space element vanishing at all but finitely many zeta zeros. Burnol's
 Theorem 7.7 gives nonzero Sonine transforms the same principal `T log T`
-zero-density scale, so zero density alone does not force identity. Burnol's
-finite-exponential-type conclusion in Proposition 7.9 is for a quotient
-under a zero-set inclusion and cannot be assigned to an individual kernel
-section. This rejects a shortcut, not the Burnol operator. No minor was
-computed and no operator property decided. Source-linked audit:
+zero-density scale, so zero density alone does not force identity. Theorem
+3.2's minimality even provides vectors with zeros at all but any chosen
+finite set; the determinant is special because it lies in a span of three
+fixed kernel sections. Proposition 7.9's finite-type quotient result cannot
+be assigned to individual sections. No minor was computed and no operator
+property decided. Source-linked audit:
 `research/operators/HP95-97-sonine-kernel-density-shortcut-audit.md`.

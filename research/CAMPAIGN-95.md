@@ -11,11 +11,13 @@ identical vanishing: Burnol's Theorem 7.7 allows nonzero Sonine transforms
 the same principal `T log T` zero-density scale, and Proposition 7.9 only
 gives finite exponential type for a quotient under a zero-set inclusion.
 The finite-type shortcut is rejected; no minor or operator property was
-decided. Full audit:
+decided. Burnol's minimality theorem further shows that the all-but-finite
+zero pattern itself is realizable in `K_a`; the outstanding restriction is
+membership in the finite span of the three kernel sections. Full audit:
 `research/operators/HP95-97-sonine-kernel-density-shortcut-audit.md`.
 
-Next use support-parameter/zero-set inclusion information, characterize the
-finite-defect subspace in `K_a`, or certify one nonzero rank-two minor.
+Next test the finite-section-span condition, use a valid support-parameter
+zero-set inclusion, or certify one nonzero rank-two minor.
 
 ## HP-95.96 — Kernel-vector norm equals the `xi` logarithmic derivative
 
