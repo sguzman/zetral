@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-02 — HP-95.52 Parity-reduced separator equations
+
+Reduced any hypothetical separator to a real even or real odd source and
+derived the exact cosine/sine equations on the half-interval, including
+Fourier normalization and the two compressed kernel signs. Combined with
+HP-95.51, rewrote the condition as matching the interior transform after
+multiplication by `|zeta|^2` to an exterior half-line transform. This is an
+equivalent analytic formulation; it leaves the distributional endpoint
+issue open. Full note:
+`research/operators/HP95-52-parity-reduced-separator-equations.md`.
+
 ## 2026-12-02 — HP-95.51 Sobolev support reduction for the separator
 
 Factored the dual output as `conj(zeta)*(zeta Fh)` and used the classical

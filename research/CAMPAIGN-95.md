@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.52 — Parity reduction to half-interval equations (2026-12-02)
+
+Since the log interval is symmetric and `m=|zeta|^2` is real even, any
+nonzero separator yields a nonzero real even or odd separator. Derived the
+exact cosine/sine transform equations on `(0,L)`, with q energies
+`8*integral_0^infinity m|C_u|^2` and
+`8*integral_0^infinity m|S_u|^2`, respectively, under the project Fourier
+normalization. Their kernels are `K(x-y)+K(x+y)` and
+`K(x-y)-K(x+y)`. Combining with HP-95.51, their transform equations match
+the zeta-weighted interior cosine/sine transforms to matching exterior
+transforms supported in `[L,infinity)`. The equations are distributional;
+no endpoint pairing or source-core result follows. Next analyze these
+parity-sector transform equations. Full derivation:
+`research/operators/HP95-52-parity-reduced-separator-equations.md`.
+
 ## HP-95.51 — Exterior Sobolev reduction for the dual separator (2026-12-02)
 
 For every `h in D_I` and every `s>1/6`, the output

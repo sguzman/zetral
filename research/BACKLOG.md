@@ -51,8 +51,8 @@ analytic theorems and from any RH implication.
   `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
   closes that transfer only. Full scope audit:
   `research/operators/HP95-47-antilocality-transfer-audit.md`.
-- **Current checkpoint:** HP-95.51,
-  `research/operators/HP95-51-exterior-sobolev-separator-reduction.md`.
+- **Current checkpoint:** HP-95.52,
+  `research/operators/HP95-52-parity-reduced-separator-equations.md`.
 - **HP-95.49 restricted exclusion:** positivity rules out separators with
   `|zeta|^2 Fh in L2`; this requires the fourth-weight integral, and no
   inclusion from the original `q_I` domain has been established. Do not use
@@ -98,11 +98,13 @@ analytic theorems and from any RH implication.
   source core; constructing one refutes it. **Partial result:** HP-95.51
   puts every dual output in `H^(-s)` for `s>1/6` and splits a separator into one-sided
   exterior distributions without isolated endpoint atoms; the resulting
-  additive factorization is unsolved. **Design:** analyze the distributional
-  convolution using HP-95.48's scaling law while tracking one-sided endpoint
-  singularities; test Wiener–Hopf/Hardy decompositions of the exterior
-  pieces; attempt counterexamples in nearby polynomial symbols.
-  **Dependencies:** HP-95.14–.15, .34–.51 and the cited Burnol
+  additive factorization is unsolved. HP-95.52 reduces the question to real
+  even/cosine and real odd/sine equations, equivalently matching `m*C_u` or
+  `m*S_u` to an exterior transform supported beyond `L`. **Design:** analyze
+  the cosine and sine equations separately using the exterior Sobolev
+  decomposition; exploit the Fourier-side zeta factorization and test
+  Wiener–Hopf/Hardy methods. Attempt counterexamples in nearby
+  polynomial symbols. **Dependencies:** HP-95.14–.15, .34–.52 and the cited Burnol
   source representation. **Acceptance:** a full-domain separator proof or
   an explicit admissible nonzero separator with all distributional
   pairings and weighted norms justified. Restricted Sobolev/BV results do

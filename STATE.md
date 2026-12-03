@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.52 (2026-12-02)
+
+Because `I=(-L,L)` and `m=|zeta|^2` is real even, every nonzero complex
+separator has a nonzero real even or real odd component. Derived the exact
+half-interval cosine and sine equations, their q-norm constants, and the
+compressed kernels `K(x-y)+K(x+y)` and `K(x-y)-K(x+y)`. The equations remain
+distributional. Combining with HP-95.51 gives the exact transform-side
+condition `m C_u=C_v` or `m S_u=S_v`, where the source is supported in `[0,L]`
+and the matching exterior distribution in `[L,infinity)`. Endpoint
+singularities and the form-domain pairing gap remain. Full normalization
+and factorization check:
+`research/operators/HP95-52-parity-reduced-separator-equations.md`.
+
+Next analyze these cosine and sine transform matching equations separately;
+a proof of triviality in both sectors would settle the full source-core
+question.
+
 ## Latest research checkpoint — HP-95.51 (2026-12-02)
 
 For every admissible source `h`, the distributional dual output
