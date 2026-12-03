@@ -17,7 +17,7 @@ and so does `K`.
 
 ## Theorem (renormalized dilation limit)
 
-As `epsilon` decreases to zero, in the weak topology of tempered
+As `epsilon` decreases to zero, in the strong topology of tempered
 distributions,
 
     epsilon K(epsilon .) - log(1/epsilon) delta_0
@@ -32,6 +32,21 @@ function `psi`,
 
 The logarithm is locally integrable at zero, so the right side is a
 well-defined tempered distribution.
+
+More quantitatively, fix any `theta<1` for which `E(T)=O(T^theta)` and
+define
+
+    R_epsilon = epsilon K(epsilon .) - log(1/epsilon)delta_0
+                  - F^(-1)[log(|t|/(2 pi))+2 gamma].
+
+Then for `0<epsilon<1`,
+
+    |<R_epsilon,psi>|
+       <= C_theta (epsilon^(1-theta)+epsilon^2)
+          sup_x (1+|x|)^3 |psi'(x)|.                         (2)
+
+In particular (2) is uniform on every bounded subset of `S` and proves
+strong-dual convergence.
 
 ## Proof
 
@@ -58,11 +73,13 @@ Insert the displayed main term for `M`. The logarithmic contribution is
 from differentiating `u log u` contributes one more `integral_R psi`.
 Together these give the constant `2 gamma` in (1).
 
-The error term tends to zero: on `u>=epsilon`, its absolute value is
-`O(epsilon^(1-theta) integral_0^infinity u^theta|psi_e'(u)|du)`; the range
-`0<u<epsilon` contributes `o(1)` using the defining formula for `E(T)` at
-bounded `T`. Schwartz decay makes all integrations and boundary terms
-valid. Since
+The error term is `-2 epsilon integral E(u/epsilon)psi_e'(u)du`. On
+`u>=epsilon`, its absolute value is
+`O(epsilon^(1-theta) integral_0^infinity u^theta|psi_e'(u)|du)`. On
+`0<u<epsilon`, the defining expression for `E(T)` gives
+`E(T)=O(T(1+|log T|))`, so this part is `O(epsilon^2 sup|psi'|)`.
+Since `theta<1`, both integrals are bounded by the seminorm in (2).
+Schwartz decay also validates the integrations and boundary terms. Since
 `F[epsilon K(epsilon .)](t)=m(t/epsilon)` and `F[delta_0]=1`, the test
 function identity is exactly (1).
 

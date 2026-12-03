@@ -4,7 +4,8 @@
 
 Derived a renormalized distributional dilation law for the Fourier kernel
 `K=F^(-1)|zeta(1/2+i .)|^2` from the classical mean-square formula:
-`epsilon K(epsilon .)-log(1/epsilon)delta_0` converges weakly in `S'` to
+`epsilon K(epsilon .)-log(1/epsilon)delta_0` converges strongly in `S'`,
+with an explicit `O(epsilon^(1-theta))` seminorm error, to
 `F^(-1)[log(|tau|/(2 pi))+2 gamma]`. Thus K is not a locally finite
 measure; the HP-95 separator is a genuine distributional convolution
 equation. The result uses an unconditional sublinear mean-square error and

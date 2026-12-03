@@ -28,8 +28,9 @@ analytic theorems and from any RH implication.
   HP-95.34 boundary gate remains separate.
 - **Design / falsification:** Analyze the distributional convolution
   `K*h`, where `K=F^(-1)[|zeta|^2]`, including endpoint-supported terms.
-  HP-95.48 derives the logarithmically renormalized dilation limit and shows
-  `K` is not a locally finite measure. Next determine whether the
+  HP-95.48 derives the logarithmically renormalized dilation limit, with
+  strong-`S'` error control, and shows `K` is not a locally finite measure.
+  Next determine whether the
   renormalized remainder has local estimates sufficient for endpoint
   pairings; attempt counterexamples in nearby polynomial and simple-zero
   models, without transferring those conclusions to zeta.

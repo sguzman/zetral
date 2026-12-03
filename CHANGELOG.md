@@ -5,7 +5,8 @@
 Applied the classical zeta mean-square formula to the Fourier inverse of
 `|zeta(1/2+it)|^2`: after dilation and logarithmic renormalization, the
 kernel converges in tempered distributions to the inverse transform of
-`log(|t|/(2 pi))+2 gamma`. In particular it is not a locally finite
+`log(|t|/(2 pi))+2 gamma`, uniformly on bounded Schwartz sets with an
+explicit sublinear-error rate. In particular it is not a locally finite
 measure. This gives a precise singular scaling law, not endpoint pairing or
 source-density control. See
 `research/operators/HP95-48-zeta-kernel-scaling-law.md`.
