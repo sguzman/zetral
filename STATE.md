@@ -1,5 +1,20 @@
 # Research state
 
+## Latest operator checkpoint — HP-95.107 (2026-12-04)
+
+For the parity-coupled extension, let `C=P_(N_+) F|_(N_+)` be cosine
+compressed to the upper deficiency space. It is a self-adjoint contraction,
+and the boundary map satisfies `J_F^*J_F=2(I+C)`. Therefore the extension
+has compact resolvent exactly when `I+C` is compact. Equivalently, along
+every orthonormal deficiency sequence, `u+Fu` must tend to zero; a weakly
+null unit sequence with boundary images bounded below disproves compact
+resolvent. This is an exact criterion, not a decision for the co-Poisson
+case. Details: `research/operators/HP95-107-parity-boundary-compression.md`.
+
+Next derive the compression or deficiency space in source coordinates;
+otherwise test for a weakly null sequence with separated boundary images.
+Continue the HP-95.20 quotient defect independently.
+
 ## Latest operator checkpoint — HP-95.106 (2026-12-04)
 
 Proved that every source in the maximal co-Poisson generator domain has a

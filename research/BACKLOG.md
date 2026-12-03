@@ -6,6 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**New HP-95.107 reduction (2026-12-04):** With
+`C=P_(N_+)F|N_+`, one has `J_F^*J_F=2(I+C)`. Compact resolvent of the
+parity extension is equivalent to compactness of `I+C`; a weakly null unit
+sequence whose `u+Fu` images stay bounded below disproves it. The source
+representation of the deficiency space and the outcome remain unknown.
+Details: `research/operators/HP95-107-parity-boundary-compression.md`.
+
 **New HP-95.106 result (2026-12-04):** Burnol's weighted Paley–Wiener
 theorems plus the zeta growth bound imply compact graph embedding for the
 co-Poisson generator restriction at every scale. The self-adjoint extension
@@ -23,19 +30,20 @@ is not the HP-95.20 quotient, and no discreteness or zero/eigenvalue map is
 shown. Next investigate explicit deficiency data and resolvent compactness.
 Details: `research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
 
-- **Selected next — parity boundary-map compactness (HP-95.106 follow-up).**
-  **Question:** is `J_F:N_+→P_a`, `u↦u+Fu`, compact at generic scales?
-  **Hypothesis:** compactness is possible despite infinite deficiency;
-  neither outcome is established. **Prerequisites:** HP-95.90/.104–.106,
+- **Selected next — parity boundary compression (HP-95.107 follow-up).**
+  **Question:** is `I+C` compact for `C=P_(N_+)F|N_+` at generic scales?
+  **Hypothesis:** compactness is equivalent to concentration of the
+  compression near `-I`; neither outcome is established.
+  **Prerequisites:** HP-95.90/.104–.107,
   the weighted Mellin source model in HP-95.14/.76, and von Neumann
   extension theory. **Information gain:** this decides compact resolvent
   for the parity extension because the base restriction has compact graph
   embedding. **Design/falsification:** characterize deficiency vectors in
-  source coordinates; estimate the angle between `N_+` and `F N_+`, or find
-  a bounded sequence in `N_+` whose `u+Fu` images have no convergent
-  subsequence. Compare any eigenvalue condition with Burnol evaluators only
-  after proving domain membership. **Dependencies:** HP-95.14, .76, .90,
-  .104–.106. **Acceptance:** proof or disproof of compactness of `J_F`,
+  source coordinates; estimate `1+Re<u,Fu>` on orthonormal sequences, or
+  find a weakly null sequence with boundary images bounded below. Compare
+  any eigenvalue condition with Burnol evaluators only after proving domain
+  membership. **Dependencies:** HP-95.14, .76, .90, .104–.107.
+  **Acceptance:** proof or disproof of compactness of `I+C`,
   preferably with the deficiency dimension. **Verification:** check the
   adjoint and extension domains and all estimates in the weighted source
   norm; distinguish discrete symmetric spectrum from a zeta-zero map.

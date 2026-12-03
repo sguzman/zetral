@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.107 — Deficiency compression criterion for compact resolvent
+
+On the upper deficiency space, the cosine compression
+`C=P_(N_+)F|_(N_+)` is a self-adjoint contraction and the parity boundary
+map satisfies `J_F^*J_F=2(I+C)`. Thus the extension has compact resolvent
+exactly when `I+C` is compact. This turns the unresolved boundary question
+into a concrete angle/spectral test: every orthonormal deficiency sequence
+must have `u+Fu -> 0`, while a weakly null sequence with boundary images
+bounded below disproves compactness. No deficiency parametrization or
+outcome is yet known. Full derivation and acceptance requirements:
+`research/operators/HP95-107-parity-boundary-compression.md`.
+
+Next characterize `N_+` in the weighted source model or produce a
+countersequence. Keep the independent HP-95.20 quotient-defect campaign
+active.
+
 ## HP-95.106 — Compact graph embedding and boundary criterion
 
 Burnol's weighted Paley–Wiener results imply every source in the maximal
