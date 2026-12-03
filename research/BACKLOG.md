@@ -6,7 +6,19 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95 next investigation — resolve the weighted source core by duality:**
+**HP-95 next investigation — rough dual separators / full weighted source core:**
+
+- **HP-95.67 roughness constraint:** any nonzero dual separator must be
+  outside every `H^s`, `s>1/6`, because that entire class is q-approximable
+  by the interior smooth core. This is a corollary, not separator
+  nonexistence. Test existence or exclusion in the remaining rough weighted
+  Paley–Wiener class using HP-95.52's exterior parity equations.
+  `research/operators/HP95-67-rough-separator-necessary-condition.md`.
+
+- **HP-95.66 local-value audit:** the two recent primary sources inspected
+  do not establish HP-95.65's uniform fixed-scale thick-set lower bound.
+  Preserve that criterion as conditional and redirect effort to the rough
+  separator gate. `research/operators/HP95-66-local-value-distribution-audit.md`.
 
 - **HP-95.65 thick-set criterion:** a uniform high-value set for `|zeta|^2`
   on every sufficiently short frequency interval yields coercivity of
@@ -81,8 +93,10 @@ analytic theorems and from any RH implication.
   `F^(-1)[|zeta|^2 Fh]=0 on I` force `h=0` for `h in D_I`?
 - **Evidence / limitations:** HP-95.15 proves strict-interior sources are
   approximable and states this exact dual criterion. HP-95.44 handles BV
-  boundary layers; HP-95.45 handles supported `H^s` sources for `s>1/6`;
-  HP-95.46 shows the union of all positive Sobolev subclasses is meager,
+  boundary layers; HP-95.45 handles supported `H^s` sources for `s>1/6`,
+  and HP-95.67 consequently excludes separators in every such class. Any
+  nonzero separator must therefore be rougher than all `H^s`, `s>1/6`;
+  this does not prove one exists. HP-95.46 shows the union of all positive Sobolev subclasses is meager,
   which does not rule out density. HP-95.37 proves the analogous
   first-moment density for every finite polynomial multiplier, so finite
   root geometry alone is not the obstruction. HP-95.34 separately shows
@@ -91,14 +105,15 @@ analytic theorems and from any RH implication.
   the full source-density gate; constructing a nonzero separator refutes it.
   Either result resolves a necessary graph-core condition, while the other
   HP-95.34 boundary gate remains separate.
-- **Design / falsification:** Analyze the distributional convolution
-  `K*h`, where `K=F^(-1)[|zeta|^2]`, including endpoint-supported terms.
-  HP-95.48 derives the logarithmically renormalized dilation limit, with
-  strong-`S'` error control, and shows `K` is not a locally finite measure.
-  Next determine whether the
-  renormalized remainder has local estimates sufficient for endpoint
-  pairings; attempt counterexamples in nearby polynomial and simple-zero
-  models, without transferring those conclusions to zeta.
+- **Design / falsification:** First test whether the weighted Paley–Wiener
+  constraint admits nonzero q-finite sources outside every `H^s`, `s>1/6`;
+  then impose HP-95.52's exterior cosine/sine transform equation. Seek either
+  an explicit admissible separator or an estimate excluding this rough
+  class. Prerequisites are the exact multiplier domain and endpoint
+  distribution definitions in HP-95.14/.15/.48/.51/.52. The scaling limit
+  in HP-95.48 is not a local kernel expansion and cannot alone justify
+  endpoint pairing. Nearby polynomial/simple-zero models may diagnose
+  failure modes but cannot establish the zeta case.
 - **Dependencies:** HP-95.14, .15, .32, .34, .35, .37, .43–.46; Burnol's
   weighted source representation; a precise distribution pairing at the
   interval endpoints.
@@ -106,10 +121,11 @@ analytic theorems and from any RH implication.
   in the full stated space or exhibit a nonzero admissible solution, with
   Fourier conventions, domains, endpoint distributions and norm finiteness
   explicit. A result restricted to BV/Sobolev sources does not pass.
-- **Verification:** Independently rederive the duality equivalence and
-  pairing signs; keep source density distinct from graph density and
-  operator self-adjointness. Literature search is targeted only; no novelty
-  claim.
+- **Verification:** Independently rederive the duality equivalence, Fourier
+  pairing signs, q-finiteness and endpoint terms; keep source density
+  distinct from graph density and operator self-adjointness. Literature
+  search is targeted only; no novelty claim. HP-95.67 is a manually checked
+  corollary and has not been Lean-checked or independently human-reviewed.
 - **Route closure (HP-95.47):** Berger–Schilling's 2026 Lévy UCP theorem is
   not a direct fit: it needs common-open-set vanishing of `h` and `T_m h`,
   whereas a full-support separator only gives `T_m h=0` on `I`; additionally

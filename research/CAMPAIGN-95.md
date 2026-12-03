@@ -2,6 +2,25 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.67 — Roughness required of any dual separator (2026-12-02)
+
+Combining HP-95.45's q-density of supported `H^s` sources for every
+`s>1/6` with HP-95.15's dual criterion excludes every separator in those
+Sobolev classes: orthogonality to the smooth interior core and q-convergence
+force q norm zero. Thus a nonzero separator, if one exists, must be outside
+all `H^s`, `s>1/6`. This is a rigorous corollary, not a full source-core
+result or a separator construction. Full argument and limits:
+`research/operators/HP95-67-rough-separator-necessary-condition.md`.
+
+## HP-95.66 — Recent local-value literature scope audit (2026-12-02)
+
+Inspected two recent primary sources on zeta values in short intervals.
+Their typical-center, shifted-line, logarithmically growing interval, or
+positive-upper-density conclusions do not establish HP-95.65's uniform
+positive-proportion lower bound on every fixed short critical-line interval.
+This gap is not evidence against the condition. Full scoped audit:
+`research/operators/HP95-66-local-value-distribution-audit.md`.
+
 ## HP-95.65 — Thick-set coercivity criterion (2026-12-02)
 
 Proved that if `|zeta|^2 >= c(1+log^+|t|)` on a uniformly positive

@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-02 — HP-95.67 Sobolev separators excluded by the existing core
+
+Combined HP-95.45's positive-Sobolev q-density with the HP-95.15 dual
+criterion: any separator in `H^s`, `s>1/6`, is q-orthogonal to a sequence
+converging to itself and therefore has zero q norm. A nonzero separator must
+lie outside every such Sobolev class. This is a corollary and narrows the
+remaining separator search; it does not prove full density. Also recorded
+the HP-95.66 audit that two recent short-interval value-distribution papers
+do not verify the uniform thick-set hypothesis required by HP-95.65. Details
+in `research/operators/HP95-67-rough-separator-necessary-condition.md` and
+`research/operators/HP95-66-local-value-distribution-audit.md`.
+
 ## 2026-12-02 — HP-95.65 Thick-set criterion for logarithmic-subspace coercivity
 
 A uniform positive-proportion set where `|zeta|^2` dominates the logarithmic

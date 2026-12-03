@@ -1,6 +1,23 @@
 # Research state
 
-## Latest research checkpoint — HP-95.65 (2026-12-02)
+## Latest research checkpoint — HP-95.67 (2026-12-02)
+
+The HP-95.15 dual-separator equation has no nonzero solution in any
+supported `H^s`, `s>1/6`: HP-95.45 approximates every such source by the
+interior smooth core in q, and orthogonality then forces its q norm to
+vanish. Thus any nonzero separator must be rougher than every positive
+Sobolev class above that threshold. This is a corollary of existing results,
+not a new core theorem or separator construction. The recent-literature
+audit HP-95.66 also found no support for HP-95.65's uniform thick-set
+hypothesis in the two statements inspected. Details:
+`research/operators/HP95-67-rough-separator-necessary-condition.md` and
+`research/operators/HP95-66-local-value-distribution-audit.md`.
+
+Next test whether the weighted Paley–Wiener form domain admits a nonzero
+source outside every `H^s`, `s>1/6`, satisfying the exterior parity equation;
+do not spend more effort on the already-excluded Sobolev separator class.
+
+## Previous research checkpoint — HP-95.65 (2026-12-02)
 
 Derived a quantitative sufficient criterion for the zeta quadratic form to
 control the logarithmic norm on the *logarithmic subspace*: it suffices for
