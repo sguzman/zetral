@@ -1,5 +1,34 @@
 # Research state
 
+## Latest research checkpoint — HP-95.87 (2026-12-03)
+
+Using `L_a=K_a+P_a`, decompose along `K0=K_a intersect P_a`. The complement
+`P1=P_a orthogonal-complement K0` has dimension two, because the two local
+constant functionals map `P_a` onto `C^2`. On Sonine representatives the
+original quotient metric is `<k1,l1>-<Rk1,Rl1>`, with `R` projection onto
+`P1`. Ambient symmetry cancels the base terms, leaving the exact defect
+`delta(k,l)=<Rk,R A_0l>-<R A_0k,Rl>`. This is a finite-dimensional target,
+not a symmetry result; the needed vectors and pairings are unevaluated.
+Details: `research/operators/HP95-87-finite-rank-quotient-defect.md`.
+
+Next compute `r_j=P_P b_j` and their Gram matrix, then seek graph-convergent
+Fredholm formulas for their `A_0` pairings. The ambient residue Gram matrix
+in HP-95.25 is not itself this projected Gram matrix.
+
+## Latest research checkpoint — HP-95.86 (2026-12-03)
+
+The two Mellin residues of smooth co-Poisson images are exactly their two
+local-constant coordinates: `(-g_hat(1),-g_hat(0))`. The moments are
+independent, so smooth co-Poisson vectors realize all of `L_a/K_a` and
+`L_a=K_a+P_a`. Subtracting such a smooth vector from any operator-domain
+vector gives a representative in `Dom(A_0) intersect K_a` of the same
+quotient class, with the same induced action. This is an algebraic domain
+reduction only; the original quotient metric must still be used. Details:
+`research/operators/HP95-86-co-poisson-residue-domain-reduction.md`.
+
+Next derive that pulled-back metric and evaluate the HP-95.20 cross-parity
+defect on Sonine-space representatives.
+
 ## Latest research checkpoint — HP-95.85 (2026-12-03)
 
 Independently rederived HP-95.84 from BCHB's original Theorem 1, including

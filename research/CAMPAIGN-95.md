@@ -2,6 +2,38 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.87 — Exact rank-two metric correction for the quotient defect
+
+Since `L_a=K_a+P_a` and `P_a/(P_a intersect K_a)` is two-dimensional, let
+`P1=P_a orthogonal-complement (P_a intersect K_a)` and `R=P_(P1)`. The
+original quotient inner product on Sonine representatives is
+`<k1,l1>-<Rk1,Rl1>`. For `k,l in Dom(A_0) intersect K_a`, ambient symmetry
+cancels the uncorrected term, giving
+`delta(k,l)=<Rk,R A_0l>-<R A_0k,Rl>`. This is the exact two-coordinate
+cross-parity target, not a proof or counterexample. Full derivation:
+`research/operators/HP95-87-finite-rank-quotient-defect.md`.
+
+The space `P1` is spanned by the restrictions' Riesz vectors `r_j=P_P b_j`,
+where `b_j` are HP-95.25's residue Riesz vectors; its projection is
+`B(B^*B)^(-1)B^*`. HP-95.25's ambient Gram matrix is not the projected Gram
+matrix. Next calculate `r_j`, their Gram matrix, and graph-valid generator
+pairings.
+
+## HP-95.86 — Quotient classes have Sonine-domain representatives
+
+For a smooth co-Poisson image `C_a g`, the two local constants are
+`(-g_hat(1),-g_hat(0))`, by the co-Poisson formula and completed Mellin
+residues at 1 and 0. These two source moments are independent, so the smooth
+images span `L_a/K_a` and `L_a=K_a+P_a`. Subtracting a smooth co-Poisson
+vector from any `Dom(A_0) intersect L_a` vector gives a representative in
+`Dom(A_0) intersect K_a` of the same quotient class and action. This does
+not preserve the intrinsic K-quotient metric and does not settle symmetry.
+Full derivation:
+`research/operators/HP95-86-co-poisson-residue-domain-reduction.md`.
+
+Next derive the original quotient metric on these representatives and test
+the reduced cross-parity defect.
+
 ## HP-95.85 — Independent rational-twist audit and literature refresh
 
 Recomputed HP-95.84 from BCHB's original Theorem 1. The fixed two-term

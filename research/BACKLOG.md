@@ -8,6 +8,23 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Selected operator subgate — rank-two quotient defect (HP-95.87).** The
+  quotient metric on the Sonine representatives differs from the intrinsic
+  metric by the projection onto the two-dimensional `P1`; the symmetry
+  defect is exactly `<Rk,R A_0l>-<R A_0k,Rl>`. Next compute `P1` and the
+  required pairings with domain control. Here `P1=span{P_P b_1,P_P b_0}`
+  for the residue Riesz vectors, and its projector is given by their
+  projected Gram inverse. Full derivation:
+  `research/operators/HP95-87-finite-rank-quotient-defect.md`.
+
+- **Domain reduction — Sonine representatives (HP-95.86).** Smooth
+  co-Poisson images realize the two local-constant coordinates, yielding
+  `L_a=K_a+P_a` and representatives in `Dom(A_0) intersect K_a` for every
+  quotient-domain class. The pulled-back metric remains the `L_a/P_a`
+  metric; the intrinsic K-quotient norm cannot be substituted. Next derive
+  that metric/projection and compute its cross-parity defect. Full proof:
+  `research/operators/HP95-86-co-poisson-residue-domain-reduction.md`.
+
 - **Independent audit and literature refresh (HP-95.85).** BCHB's original
   Theorem 1 independently confirms HP-95.84, including the error and
   polarization. The bounded current-literature screen found finite matrices
