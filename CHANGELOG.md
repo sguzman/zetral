@@ -1,5 +1,22 @@
 # Research history
 
+## 2026-12-02 — HP-95.73 external RH proof status recorded
+
+- Recorded the Lean FRO/Mathlib Initiative's certification of a Lean proof
+  of Mathlib's RH statement and the separate written exposition/refereeing
+  status. Zetral did not download or rebuild the archive.
+- Updated mission language: RH has a publicly certified formal proof, while
+  the separate Hilbert–Pólya operator-construction question remains active.
+- Source audit: `research/literature/2026-11-formal-rh-proof-status.md`.
+
+## 2026-12-02 — HP-95.72 spectral-counting transfer obstruction
+
+- Added a conditional `exp(T)` versus `O(T log T)` eigenvalue-counting
+  contradiction for the exact Hardy-completion/Burnol-quotient unitary route.
+  This closes only that route under explicit evaluator-domain hypotheses.
+- Full statement and limitations:
+  `research/operators/HP95-72-spectral-counting-transfer-obstruction.md`.
+
 ## 2026-12-02 — HP-95.71 Hardy invariant-subspace operator audited
 
 Reviewed Manzur–Noor's recent bounded group on Hardy space. Its adjoint

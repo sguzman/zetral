@@ -8,6 +8,25 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — rough dual separators / full weighted source core:**
 
+- **HP-95.73 external status reprioritization:** the Lean FRO and Mathlib
+  Initiative certified a Lean proof of Mathlib's RH statement on 2026-11-21;
+  Liu posted a written proof account on 2026-11-27. The Lean archive was not
+  rebuilt locally and the independent reading guide still describes its
+  exposition as unrefereed. RH is no longer simply an open conjecture in our
+  status language. The distinct Hilbert–Pólya operator question remains
+  active. Prioritize quotient-domain/operator correspondence over duplicating
+  an RH proof. Sources and exact scope:
+  `research/literature/2026-11-formal-rh-proof-status.md`.
+
+- **HP-95.72 exact transfer route closed:** the `Delta`-completion has
+  exponentially many eigenvalues through height `T`, while the complete
+  Burnol zero-evaluator family, if included in a self-adjoint quotient
+  extension, gives only `O(T log T)` eigenvalues. Thus that completion cannot
+  be unitarily identified with such a quotient realization. This is
+  conditional on evaluator-domain inclusion and applies only to the exact
+  unitary route. Pivot to the quotient defect form or maximal weighted-source
+  core. `research/operators/HP95-72-spectral-counting-transfer-obstruction.md`.
+
 - **HP-95.71 Hardy-operator transfer gate:** Manzur–Noor's RH criterion is
   an invariant-subspace condition for a bounded Hardy operator; its natural
   unitary completion has generator spectrum `log n`, so it is not itself a

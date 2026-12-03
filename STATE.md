@@ -1,5 +1,38 @@
 # Research state
 
+## Latest research update — HP-95.73 (2026-12-02)
+
+Checked the major November 2026 external development: the Lean FRO and
+Mathlib Initiative publicly certified a Lean proof of Mathlib's RH statement
+and reported independent kernel/checker verification. A separate readable
+proof manuscript is available, while the independent reading guide says its
+mathematical exposition is not yet human-refereed. Zetral did not download,
+build or independently audit the large Lean archive. RH must no longer be
+described as simply an open conjecture; this external result does not provide
+a Hilbert–Pólya operator. HP-95.72's conditional spectral-count mismatch is
+unchanged. Details and source record:
+`research/literature/2026-11-formal-rh-proof-status.md`.
+
+Next continue the independent operator objective, prioritizing the quotient
+defect/core gates and keeping any spectral correspondence separate from the
+formal proof of RH.
+
+## Latest research checkpoint — HP-95.72 (2026-12-02)
+
+Derived a conditional spectral-counting obstruction to the exact
+Manzur–Noor `Delta`-completion → Burnol-quotient unitary transfer. The Hardy
+generator has eigenvalue count `floor(exp(T))` on `[0,T]`; a self-adjoint
+quotient extension containing and acting on the complete zero-evaluator
+family would have the zeta-zero count `O(T log T)`. These cannot be unitarily
+equivalent. This rejects only that conjunction of norm, unitary map and
+evaluator-domain requirements; it is not a no-go for other operators or
+intertwiners. Full conditional argument and assumptions:
+`research/operators/HP95-72-spectral-counting-transfer-obstruction.md`.
+
+Next investigate the independent quotient defect form in HP-95.20 or return
+to the maximal weighted-source core/rough-separator gate. Do not revive the
+exact unitary-transfer proposal without changing one of its explicit gates.
+
 ## Latest research checkpoint — HP-95.71 (2026-12-02)
 
 Audited Manzur–Noor's 2026 bounded Hardy-space group `T_tau`, an RH

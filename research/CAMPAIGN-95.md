@@ -2,6 +2,39 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.73 — External formal RH proof status update
+
+The Lean FRO and Mathlib Initiative's 2026-11-21 joint statement reports
+that a Lean proof of Mathlib's RH theorem was checked by Lean's kernel and
+independent proof checkers, and certifies the statement and proof. Liu's
+2026-11-27 manuscript gives a written proof following the condensed route;
+the independent reading guide labels its exposition a working draft without
+human refereeing. Zetral did not rebuild or audit the archive. The external
+proof changes the program's status language and priorities, but it does not
+construct a Hilbert–Pólya operator or resolve the quotient's domain and
+spectral questions. The HP-95.72 counting obstruction remains valid under
+its explicit hypotheses. Source/status record:
+`research/literature/2026-11-formal-rh-proof-status.md`.
+
+Next continue the operator campaign, beginning with an independent check of
+the quotient defect/core gate rather than another route to proving RH.
+
+## HP-95.72 — Spectral-counting obstruction to exact Hardy/quotient transfer
+
+The `Delta`-completion of the Manzur–Noor Hardy group has generator
+`A e_n=(log n)e_n`, hence `floor(exp(T))` eigenvalues in `[0,T]`. If a
+self-adjoint extension of the Burnol quotient Euler operator contains every
+zero-evaluator vector in its domain and acts there by the induced rule, those
+vectors are a complete eigenfamily, forcing the zero ordinates to be its
+full spectrum. The Riemann–von Mangoldt count `O(T log T)` contradicts the
+Hardy generator's exponential count under unitary equivalence. This is a
+conditional obstruction to that exact transfer only; it does not rule out a
+weaker invariant-subspace map or a different Hilbert–Pólya operator. Full
+scope and assumptions: `research/operators/HP95-72-spectral-counting-transfer-obstruction.md`.
+
+Next pivot to the quotient defect form or maximal weighted-source core;
+require an explicit map and domain action for any renewed transfer attempt.
+
 ## HP-95.71 — Manzur–Noor Hardy operator and self-adjoint completion (2026-12-02)
 
 Audited the recent bounded group whose adjoint vertically translates
