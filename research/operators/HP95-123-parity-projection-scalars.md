@@ -69,6 +69,16 @@ product calculations. This is a manual derivation from HP-95.25, .87,
 review, derivative-range conclusion, self-adjointness, or spectral
 correspondence is claimed.
 
+Burnol's notation matters for the open scalar test: Proposition 2.2 defines
+the zero evaluators `Y^a_{rho,k}` in `L_a`, while the `Z^a_{rho,k}` in
+`K_a` are their orthogonal projections; Theorem 3.1 identifies
+`P_a=Y_a^perp`. Thus one cannot infer `K_a^perp subset P_a` by treating
+the `L_a` evaluators as vectors already in `K_a`. The scalar test above
+uses only the actual projection `P_(P_a)b_±`; it assumes no such inclusion.
+See the primary statements in Burnol 2004, Proposition 2.2 and Theorem 3.1
+(pp. 71–72):
+<https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf>.
+
 Next evaluate `alpha_±` with the Fredholm series and rigorous tails, or
 prove `b_±` cannot belong to `P_a` by a Mellin zero-evaluator argument.
 Then test the nonzero vectors from (1) against the parity components of
