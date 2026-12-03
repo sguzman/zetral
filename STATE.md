@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.60 (2026-12-02)
+
+Audited whether Suzuki's RH-conditional local Weil-form core result closes
+HP-95's co-Poisson source-core gate. It does not transfer directly:
+HP-95.14 uses the continuous norm
+`integral |zeta(1/2+i tau)|^2 |Fh(tau)|^2`, while Suzuki's local form is
+the discrete zero-sampling sum and has a logarithmic Fourier form-domain
+description. The primary source states no co-Poisson norm identity. The
+precise sufficient next gate is equality of maximal fixed-support domains
+plus a norm comparison; comparison on smooth tests alone is insufficient.
+No core theorem or counterexample was obtained. Full transfer audit:
+`research/operators/HP95-60-weil-form-transfer-and-weighted-core.md`.
+
+Next investigate weighted Paley–Wiener embedding criteria for the
+`|zeta|^2` measure against the logarithmic form weight; seek uniform local
+upper/lower mass bounds or a rigorous packet sequence that falsifies them.
+
 ## Latest research checkpoint — HP-95.59 (2026-12-02)
 
 Directly audited Suzuki arXiv:2610.32704v1 §2.3, equations (2.8)–(2.13):

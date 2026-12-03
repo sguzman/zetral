@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.60 — Weil-form transfer audit (2026-12-02)
+
+Suzuki's local Weil form and HP-95.14's co-Poisson norm are different
+formulas: discrete sampling at zeta-zero ordinates versus the continuous
+critical-line multiplier integral. The cited Suzuki paper does not identify
+them or mention the co-Poisson map. Therefore its local form-core theorem
+does not by itself prove HP-95.15. A possible transfer requires equality of
+the maximal supported domains and a fixed-interval norm comparison; smooth
+core comparison alone is not enough. Full audit and criteria:
+`research/operators/HP95-60-weil-form-transfer-and-weighted-core.md`.
+
+Next test the required weighted Paley–Wiener embedding via local interval
+mass bounds for `|zeta|^2`, and try to falsify it with rigorous supported
+packets. This does not replace the separate dual-separator route.
+
 ## HP-95.59 — Suzuki's Weil–de Branges unitary prior-art audit (2026-12-02)
 
 Direct inspection of Suzuki arXiv:2610.32704v1 §2.3, equations

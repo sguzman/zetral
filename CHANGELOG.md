@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.60 Suzuki's core theorem does not directly transfer
+
+Compared HP-95.14's continuous `|zeta|^2` source norm with Suzuki's
+discrete Weil zero-sampling form and logarithmic local form domain. The
+primary source states no co-Poisson norm identity, so its RH-conditional
+core theorem does not automatically solve HP-95.15. A transfer would need
+maximal-domain equality and a full fixed-support norm comparison. No such
+comparison or counterexample is established. Full audit:
+`research/operators/HP95-60-weil-form-transfer-and-weighted-core.md`.
+
 ## 2026-12-02 — HP-95.59 Suzuki's Weil–de Branges unitary confirmed in primary source
 
 Inspected Suzuki arXiv:2610.32704v1 §2.3 and verified the explicit unitary

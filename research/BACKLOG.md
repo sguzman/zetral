@@ -8,6 +8,15 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — resolve the weighted source core by duality:**
 
+- **HP-95.60 transfer gate:** Compare the maximal supported domain of
+  `q_zeta(h)=integral |zeta|^2 |Fh|^2` with Suzuki's logarithmic local Weil
+  form domain. Acceptance needs equality of maximal domains and a norm
+  comparison, or a rigorous separating packet/domain counterexample.
+  Smooth-test comparison alone is not enough. Next method: derive the exact
+  weighted Paley–Wiener measure criterion and test uniform local upper/lower
+  masses of `|zeta|^2`; HP-95.50's broad averages do not supply such uniform
+  bounds. Detailed gate: `research/operators/HP95-60-weil-form-transfer-and-weighted-core.md`.
+
 - **Operator-side update (HP-95.58):** Lagarias's de Branges candidate is
   exact conditional prior art, not a new result. The remaining useful
   question is whether the canonical positive Hamiltonian or its reproducing
