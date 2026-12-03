@@ -1,5 +1,18 @@
 # Research state
 
+## Latest domain-image criterion — HP-95.120 (2026-12-03)
+
+The residue coordinate `Rk` fills the two-dimensional channel `P1` on
+`D_K=Dom(A_0) intersect K_a` exactly when
+`P1 intersect K_a^perp={0}`. By HP-95.114 density, this is equivalent to
+the two-dimensional compression `C=P_(K_a^perp) P_(P_a)|_(K_a^perp)`
+having no eigenvalue one. Its matrix remains unevaluated; the domain-image
+dimension is open. Details:
+`research/operators/HP95-120-residue-channel-domain-image.md`.
+
+Next compute this compression or prove its spectral value one is excluded;
+then analyze the `R A_0k` and Green-boundary coordinates independently.
+
 ## Latest quotient parity reduction — HP-95.119 (2026-12-03)
 
 The six-coordinate defect data from HP-95.118 splits into three even and
@@ -10,8 +23,8 @@ single `3 x 3` sesquilinear block vanishing on the actual even/odd domain
 data images. Those images and the block entries remain unknown. Details:
 `research/operators/HP95-119-parity-defect-three-by-three.md`.
 
-Next characterize the image subspaces or find an exact admissible
-cross-parity pair with nonzero full defect.
+HP-95.120 reduces surjectivity of its `Rk` coordinate to an exact two-by-two
+projection-compression test.
 
 ## Latest quotient-defect compression — HP-95.118 (2026-12-03)
 

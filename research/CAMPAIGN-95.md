@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.120 — Residue-coordinate image criterion (2026-12-03)
+
+For `D_K=Dom(A_0) intersect K_a`, HP-95.114 density implies
+`R(D_K)=R(K_a)`. This equals all of `P1` iff
+`P1 intersect K_a^perp={0}`, equivalently iff the two-dimensional
+compression `P_(K_a^perp)P_(P_a)|_(K_a^perp)` has no eigenvalue one. The
+matrix is not evaluated. Details:
+`research/operators/HP95-120-residue-channel-domain-image.md`.
+
+Next compute or bound this eigenvalue-one condition; separately determine
+the `R A_0k` and Green-boundary image components.
+
 ## HP-95.119 — Three-by-three parity defect block (2026-12-03)
 
 HP-95.118's six-dimensional defect data split into three even and three
@@ -11,8 +23,8 @@ Symmetry is equivalent to the cross block vanishing on the actual parity
 domain images, which are not yet known. Details:
 `research/operators/HP95-119-parity-defect-three-by-three.md`.
 
-Next determine the weighted-source image subspaces or find an exact
-cross-parity pair with nonzero total defect.
+HP-95.120 gives an exact criterion for whether the `Rk` coordinate fills
+its two-dimensional channel; the other image coordinates remain open.
 
 ## HP-95.118 — Finite-dimensional quotient-defect compression (2026-12-03)
 

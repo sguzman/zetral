@@ -6,6 +6,24 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.120 criterion (2026-12-03):** The `Rk` coordinate of the actual
+Sonine operator domain fills `P1` iff the compression
+`P_(K_a^perp)P_(P_a)|_(K_a^perp)` has no eigenvalue one. HP-95.114 supplies
+the domain-density step; the two-by-two matrix is not evaluated. Details:
+`research/operators/HP95-120-residue-channel-domain-image.md`.
+
+- **Question/hypothesis:** does this positive contraction have eigenvalue
+  one, and can its matrix be extracted from the co-Poisson projection?
+- **Prerequisites/dependencies:** HP-95.25, .86, .87, .114, .118-.120;
+  exact Riesz vectors of the two local-constant functionals.
+- **Information gain/design:** no eigenvalue one proves `R(D_K)=P1`; an
+  eigenvalue-one vector identifies a missing residue direction. Derive the
+  matrix from `P_P b_j` pairings or from the evaluator-space orthogonal
+  projection, preserving the exact Gram metric.
+- **Acceptance/verification:** an exact determinant/positivity argument or
+  a rigorously certified eigenvalue-one vector; verify both projections and
+  basis Gram factors. Numerical samples alone do not settle equality.
+
 **HP-95.119 reduction (2026-12-03):** The six-coordinate defect data split
 into three even and three odd coordinates. Same-parity defect vanishes;
 symmetry is equivalent to the `3 x 3` cross block vanishing on the actual

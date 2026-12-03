@@ -1,0 +1,83 @@
+# HP-95.120 — Exact criterion for the residue-coordinate domain image
+
+Date: 2026-12-03. Status: the first two coordinates of HP-95.118's domain
+data map, `Rk`, fill `P1` exactly if and only if
+`P1 intersect K_a^perp = {0}`. The equivalence uses HP-95.114's Hilbert
+density of `D_K=Dom(A_0) intersect K_a`. This question is reduced to whether
+a two-dimensional compression of the co-Poisson projection has eigenvalue
+one. Its matrix is not evaluated, so the image dimension remains open.
+
+## Domain density transfers to the finite channel
+
+Work in `H=L_a`, let `K=K_a`, `P=P_a`, and let `P_P` be the orthogonal
+projection onto `P`. As in HP-95.87, set
+
+    K0=K intersect P,     P1=P orthogonal-complement K0 inside P,
+    R=P_(P1).
+
+The space `P1` has dimension two. HP-95.114 gives Hilbert-norm density of
+`D_K=Dom(A_0) intersect K` in `K`. Since `R|K:K->P1` is bounded,
+`R(D_K)` is dense in `R(K)`. The image `R(K)` is finite-dimensional and
+therefore closed; hence
+
+    R(D_K)=R(K).                                                (1)
+
+For `p in P1`, `Rp=p`. Thus
+
+    p orthogonal R(K)
+      iff <p,Rk>=0 for all k in K
+      iff <p,k>=0 for all k in K
+      iff p in K^perp.
+
+It follows that
+
+    R(D_K)=P1  iff  P1 intersect K^perp={0}.                  (2)
+
+In particular, the rank of the `Rk` coordinate on the actual operator
+domain is `2-dim(P1 intersect K^perp)`; no graph-core assertion is needed.
+
+## Two-dimensional projection-compression test
+
+Burnol's codimension-two result gives `J=K^perp` dimension two, and
+HP-95.87 identifies
+
+    P1 = P_P(J).
+
+Consider the positive self-adjoint contraction
+
+    C = P_J P_P|_J : J -> J,
+
+where `P_J` is the orthogonal projection onto `J`. Then
+
+    ker(C-I)=P intersect J=P1 intersect K^perp.              (3)
+
+Indeed, if `b in J` and `Cb=b`, then
+`||b||=||P_J P_Pb||<=||P_Pb||<=||b||`. Equality in the second projection
+contraction forces `P_Pb=b`, so `b in P intersect J`. Conversely, any
+`b in P intersect J` is fixed by both projections and hence by `C`.
+Because `J` is two-dimensional, (3) is an exact `2 x 2` eigenvalue-one
+test. Equations (2)-(3) show that the `Rk` channel fills `P1` exactly when
+`1` is absent from the spectrum of `C`.
+
+For a basis `b_0,b_1` of `J` consisting of the two local-constant Riesz
+vectors, the matrix entries of `C` are computed from pairings of
+`P_P b_j` with `b_i`. HP-95.25 gives an exact formula for the residue Gram
+matrix in `L_a`, but it does not evaluate these co-Poisson projection
+pairings. The required matrix is therefore not available from the current
+certificates.
+
+## Scope and next step
+
+This settles exactly what would decide surjectivity of the `Rk` coordinate
+image and uses the actual Hilbert-dense domain. It says nothing about the
+`[P0k]` boundary coordinate or `R A_0k`; either may still make the full
+parity data image larger or smaller than this channel indicates.
+
+Next obtain the two-by-two matrix of `C` from the co-Poisson projection (or
+prove `1` is excluded without evaluating it). Then separately characterize
+the image of `R A_0` and the Green-boundary trace. Preserve the full
+rank-two-plus-residual defect in any symmetry test.
+
+This is a manual Hilbert-space deduction from HP-95.25, .87, and .114.
+No numerical eigenvalue estimate, Lean proof, independent human review,
+symmetry conclusion, or RH implication is supplied.

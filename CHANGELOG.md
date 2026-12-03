@@ -3893,3 +3893,11 @@ has one direction of each parity, so only the cross block can remain.
 Symmetry is equivalent to its vanishing on the actual domain-data images;
 those images remain to be determined. Full derivation:
 `research/operators/HP95-119-parity-defect-three-by-three.md`.
+
+## 2026-12-03 — HP-95.120 Residue-coordinate image criterion
+
+Reduced surjectivity of `R` on the Sonine operator domain to whether a
+two-dimensional compression of the co-Poisson projection has eigenvalue
+one. The domain-density transfer is exact; the matrix remains unevaluated.
+This addresses one coordinate of the finite defect data only. Full note:
+`research/operators/HP95-120-residue-channel-domain-image.md`.
