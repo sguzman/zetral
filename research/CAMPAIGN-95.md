@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.94 — Cyclic spectral measure recovers zero multiplicities
+
+In Suzuki's weighted sampling model, the scalar spectral measure of a
+global Weil vector `[f]` has atom `m_gamma |f_hat(gamma)|^2` at each distinct
+zero ordinate. Baire's theorem on a fixed-support smooth test space gives
+existence of a cyclic vector with nonvanishing transform at every ordinate;
+its spectral measure therefore recovers the complete divisor after
+normalization. This does not change the simple geometric eigenspaces and
+the vector is not explicitly constructed. Exact derivation and scope:
+`research/operators/HP95-94-cyclic-spectral-measure-encodes-divisor.md`.
+
+Next determine whether this standard spectral-measure encoding satisfies
+the project's multiplicity requirement. If so, consolidate HP-95.74/.75/.94;
+otherwise retain geometric multiplicity as a separate open problem and
+continue the Burnol quotient route.
+
 ## HP-95.93 — Landau positivity does not itself give zero spectrum
 
 For a positive-coefficient Dirichlet series, weighting the coefficients at

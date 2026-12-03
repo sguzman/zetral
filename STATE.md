@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.94 (2026-12-03)
+
+Suzuki's global Weil sampling unitary gives an exact scalar spectral measure
+formula `mu_[f]({gamma})=m_gamma|f_hat(gamma)|^2`. A Baire argument on
+fixed-support `C_c^infinity` proves existence of one cyclic test vector
+whose transform is nonzero at every zero ordinate, so the cyclic spectral
+measure recovers the full divisor after division by `|f_hat|^2`. The
+operator still has one-dimensional eigenspaces; multiplicity is encoded in
+the measure/Weil norm, not geometric eigenspace dimension, and this vector
+is nonconstructive relative to the zero set. This is an exact corollary of
+Suzuki's prior model, not a new Zetral operator. Details:
+`research/operators/HP95-94-cyclic-spectral-measure-encodes-divisor.md`.
+
+Next state the project's Hilbert–Pólya multiplicity criterion explicitly;
+consolidate HP-95.74/.75/.94 if spectral-measure multiplicity is adequate,
+while retaining the Burnol quotient route as an independent construction.
+
 ## Latest research checkpoint — HP-95.93 (2026-12-03)
 
 Tested the natural spectralization of the new proof's Landau-positive

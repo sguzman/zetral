@@ -8,6 +8,20 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Global cyclic spectral measure and divisor multiplicity (HP-95.94).**
+  Suzuki's sampling unitary gives the exact atom
+  `mu_[f]({gamma})=m_gamma|f_hat(gamma)|^2`; a fixed-support Baire argument
+  supplies a cyclic test vector nonzero at every ordinate. This recovers
+  analytic multiplicity in the scalar spectral measure, not eigenspace
+  dimension. **Decision gate:** establish whether the project requires
+  geometric multiplicity or accepts the standard cyclic-measure formulation.
+  If accepted, consolidate HP-95.74/.75/.94 into a careful paper draft;
+  otherwise pursue an operator with higher-dimensional eigenspaces. **Check:**
+  the vector exists nonconstructively and depends on no arithmetic selection
+  algorithm; distinguish global exact spectral measure from local arithmetic
+  norming limits. Full proof:
+  `research/operators/HP95-94-cyclic-spectral-measure-encodes-divisor.md`.
+
 - **Landau-positive-series operator test (HP-95.93).** Positive Dirichlet
   coefficients have a simple diagonal semigroup representation with
   eigenvalues `log n`; for zeta this spectrum is not the zero ordinates, and

@@ -128,6 +128,11 @@ bound; no novelty is claimed.
   correspondence, not geometric spectral multiplicity. A cyclic spectral
   measure's atom mass depends on the chosen vector/normalization and is not
   by itself eigenspace dimension.
+- HP-95.94 gives the complementary exact global statement: for any Weil
+  vector `[f]`, its spectral atom is `m_gamma |f_hat(gamma)|^2`; a Baire
+  argument proves a cyclic test vector with all these factors nonzero
+  exists. Thus multiplicities are already represented in the global scalar
+  spectral measure, although not as higher-dimensional eigenspaces.
 - The result does not supply independent derivative-jet channels,
   multiplicity-dimensional eigenspaces, a uniform convergence rate, or a
   finite-`a` exact multiplicity certificate. It does not prove RH; its
@@ -142,13 +147,12 @@ bound; no novelty is claimed.
 ## Research consequence / next question
 
 The arithmetic spectral-measure route already recovers the full divisor as
-a vague limit; the remaining HP target is an operator whose eigenspace
-dimension itself records multiplicity, or a clearly stated acceptance of
-the weighted spectral-measure formulation. The next main direction is the
-independent Burnol quotient symmetry defect, which could yield or rule out a
-different operator model. Keep effective finite-arithmetic norming-weight
-bounds as a secondary, bounded follow-up rather than treating them as the
-main Hilbert–Pólya route.
+a vague limit, and HP-95.94 identifies an exact global cyclic spectral
+measure with those same multiplicity weights. Decide whether geometric
+eigenspace dimension is required or whether this standard spectral-measure
+encoding satisfies the HP criterion. The independent Burnol quotient
+symmetry defect remains a distinct possible operator model. Keep effective
+finite-arithmetic norming-weight bounds as a secondary follow-up.
 
 ## Verification and sources
 
