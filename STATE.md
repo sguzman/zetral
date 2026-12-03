@@ -1,6 +1,21 @@
 # Research state
 
-## Latest research checkpoint — HP-95.69 (2026-12-02)
+## Latest research checkpoint — HP-95.70 (2026-12-02)
+
+Audited a proposed half-plane growth proof for the exterior separator. In a
+parity sector the exterior cosine/sine transform is the sum/difference of
+two opposite half-plane analytic boundary values; the real-axis equation
+does not identify the zeta product with either one-sided transform alone.
+Thus comparing `M(z)C_u(z)` and a single exterior transform off the real
+axis is invalid without an additive Wiener–Hopf uniqueness theorem. This
+rules out that shortcut only. Exact analytic structure and missing gate:
+`research/operators/HP95-70-parity-factorization-growth-audit.md`.
+
+Next seek an additive factorization theorem for the one-sided `H^(-1/4)`
+distributions with endpoint growth, or pivot to a different operator route;
+do not use half-plane growth from the boundary identity alone.
+
+## Previous research checkpoint — HP-95.69 (2026-12-02)
 
 Tested a natural restricted-cutoff counterexample: smooth packets of width
 `epsilon` concentrated at an interior cut point. Both the original and

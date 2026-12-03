@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.70 One-sided growth comparison is invalid
+
+Audited the exterior parity equation: its cosine/sine transform is a
+sum/difference of opposite half-plane boundary values. The real-line
+identity therefore cannot be continued as equality with a single exterior
+transform, so off-axis growth or pole comparisons need an additive
+Wiener–Hopf theorem in the exact distribution classes. This closes only
+that shortcut. Full scope and next gate:
+`research/operators/HP95-70-parity-factorization-growth-audit.md`.
+
 ## 2026-12-02 — HP-95.69 Narrow-packet cutoff test
 
 For smooth packets concentrated around an interior cut, the full and

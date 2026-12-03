@@ -8,6 +8,13 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — rough dual separators / full weighted source core:**
 
+- **HP-95.70 additive-factorization gate:** the parity equation matches the
+  zeta product to a sum/difference of opposite half-plane boundary values;
+  one-sided growth comparison is invalid. Seek an additive Wiener–Hopf
+  theorem for the `H^(-1/4)` exterior distributions with endpoint growth, or
+  pivot if no applicable theorem exists.
+  `research/operators/HP95-70-parity-factorization-growth-audit.md`.
+
 - **HP-95.69 concentrating-packet falsification:** a fixed-profile packet
   narrowed around an interior cut has q energy `Theta(log(1/epsilon))` both
   before and after half-line truncation, so this family does not falsify

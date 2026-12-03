@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.70 — Parity equation is an additive boundary factorization (2026-12-02)
+
+The exterior cosine/sine transform is the sum/difference of the Fourier–
+Laplace transforms of right- and left-supported distributions, analytic in
+opposite half-planes. Thus the real separator identity does not give
+`M(z)C_u(z)=V(z)` in one half-plane, and the tempting off-axis growth/pole
+comparison is invalid without an additive Wiener–Hopf theorem in the exact
+distribution classes. This is a scope audit, not separator nonexistence.
+Full derivation and next gate:
+`research/operators/HP95-70-parity-factorization-growth-audit.md`.
+
 ## HP-95.69 — Concentrating-packet test of restricted cutoff (2026-12-02)
 
 For a fixed smooth profile concentrated at scale `epsilon` around an
