@@ -3735,3 +3735,16 @@ fixed kernel sections. Proposition 7.9's finite-type quotient result cannot
 be assigned to individual sections. No minor was computed and no operator
 property decided. Source-linked audit:
 `research/operators/HP95-97-sonine-kernel-density-shortcut-audit.md`.
+
+## 2026-12-03 — HP-95.98 Xi quotient reduction of the rank-two minor
+
+For a fixed triple of simple zeta zeros, constructed the reference
+`K_1` Sonine transform `2 xi(s)/product(s-rho)` by partial fractions from
+Burnol's `zeta(s)/(s-rho)` vectors; the completed residues at `0,1` vanish.
+Under essential self-adjointness the rank-two kernel condition gives a
+nonzero `K_a` section combination vanishing on the reference zero set.
+Burnol's Proposition 7.9 then forces their quotient to be entire of finite
+exponential type. This is stronger than a density comparison, but its type
+may encode the support change and no contradiction is established. Full
+derivation:
+`research/operators/HP95-98-rank_two_minor-xi-quotient.md`.

@@ -1,5 +1,24 @@
 # Research state
 
+## Latest research checkpoint — HP-95.98 (2026-12-03)
+
+Under essential self-adjointness, HP-95.39 makes the kernel evaluation
+matrix from a fixed triple of zeros to all other zeros have rank at most
+two. A nonzero combination of those three `K_a` kernel sections therefore
+vanishes at every zero outside the triple. Constructed a reference vector
+in `K_1` with completed Mellin transform `2 xi(s)/product_(rho in S)(s-rho)`:
+its bare transform is a partial-fraction combination of Burnol's
+`zeta(s)/(s-rho)` vectors, and its two residues vanish. Burnol's
+Proposition 7.9 then forces the section combination divided by this
+reference transform to be entire of finite exponential type. This is a
+stronger necessary condition, not a contradiction; its type can encode the
+support change. Full derivation:
+`research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
+
+Next bound the required exponential type from the kernel-section formula
+and compare it with the exact support scale; otherwise seek a certified
+nonzero HP-95.39 minor.
+
 ## Latest research checkpoint — HP-95.97 (2026-12-03)
 
 Audited a proposed identity-theorem attack on HP-95.39's rank-two kernel

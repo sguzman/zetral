@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.98 — Xi quotient forced by the rank-two kernel condition
+
+For any fixed triple `S` of simple zeta zeros, the rank-two condition
+forces a nonzero combination of `K_a` kernel sections to vanish at all
+other zeta zeros. The function `G_S(s)=2 xi(s)/product_(rho in S)(s-rho)`
+is a completed Mellin transform from `K_1`: its bare transform is a partial
+fraction combination of `zeta(s)/(s-rho)`, and its residues at `0,1`
+vanish. Burnol's zero-set quotient theorem therefore forces `D_S/G_S` to
+be entire of finite exponential type. This strengthens the failed
+density-only argument but does not contradict the support inequality; the
+finite type may encode the support change. Full proof and source anchors:
+`research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
+
+Next compare the type required of `D_S/G_S` with the Cauchy-kernel formula
+and support scale, or certify a nonzero minor.
+
 ## HP-95.97 — Audit of a zero-density shortcut for the rank-two minor
 
 The determinant in HP-95.39, with two zero rows fixed and the third row

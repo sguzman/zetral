@@ -8,6 +8,27 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Xi quotient constraint on the rank-two minor (HP-95.98).** For a fixed
+  triple `S`, Burnol's `G_S=2 xi/product_(rho in S)(s-rho)` belongs to `K_1`
+  and has exactly the zeta zeros outside `S`. Under essential
+  self-adjointness a nonzero section combination `D_S` in `K_a` vanishes on
+  those zeros, so Burnol Proposition 7.9 forces `D_S/G_S` to be entire of
+  finite exponential type. **Open hypothesis:** the exact `K_a` kernel
+  formula may require a type inconsistent with the support parameter
+  `a<1`. **Prerequisites:** HP-95.24/.39, Burnol 2004 Theorems 3.2, 3.3,
+  7.2, 7.8 and Proposition 7.9. **Information gain:** a type contradiction
+  would refute essential self-adjointness without computing a single minor;
+  a matching type would identify the precise support change the candidate
+  must realize. **Design:** derive the indicator/mean type of the quotient
+  from the two-variable Sonine kernel, track the gamma factor and residues,
+  and compare with the support endpoints; attempt to construct a model
+  finite-type factor as a counterexample. **Acceptance:** rigorous
+  incompatible type bounds or an exact compatible factorization; otherwise
+  pivot to an interval-certified minor. **Verification:** independently
+  audit membership in `K_1`, exact zero-set inclusion, and the hypotheses
+  of Proposition 7.9. Full derivation:
+  `research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
+
 - **Rank-two Sonine minor density audit (HP-95.97).** Essential
   self-adjointness would give a Sonine-space determinant vanishing at all
   but finitely many zeta zeros. Burnol's Theorem 7.7 permits the same
