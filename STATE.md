@@ -1,6 +1,19 @@
 # Research state
 
-## Latest research checkpoint — HP-95.64 (2026-12-02)
+## Latest research checkpoint — HP-95.65 (2026-12-02)
+
+Derived a quantitative sufficient criterion for the zeta quadratic form to
+control the logarithmic norm on the *logarithmic subspace*: it suffices for
+`|zeta|^2` to dominate `log(2+|t|)` on a uniformly thick subset of every
+short interval, at a scale small enough to absorb the source-derivative
+term. This is conditional; no such thick-set property is established for
+zeta, and the estimate does not control the full maximal q-domain. Details
+and exact constants: `research/operators/HP95-65-thick-set-reverse-embedding.md`.
+
+Next test the high-value-set condition using local value-distribution
+results; keep full-domain inclusion and the forward q bound separate.
+
+## Previous research checkpoint — HP-95.64 (2026-12-02)
 
 Proved unconditionally that `C_c^infinity((-L,L))` is dense in the supported
 logarithmic Fourier domain with weight `1+log^+|t|`: compress sources inward

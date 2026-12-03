@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.65 — Thick-set coercivity criterion (2026-12-02)
+
+Proved that if `|zeta|^2 >= c(1+log^+|t|)` on a uniformly positive
+proportion of every interval of a sufficiently small fixed length, then
+`q_zeta` controls `r_log` on `H_log(I)`. The proof uses a local `H^1`
+sampling inequality and absorbs the weighted derivative via bounded source
+multiplication. The condition is not verified for zeta, and the result
+does not establish finiteness on all of `H_log(I)` or inclusion of the
+maximal q-domain in `H_log(I)`. Full criterion and limits:
+`research/operators/HP95-65-thick-set-reverse-embedding.md`.
+
+Next investigate the thick-set hypothesis and keep the full-domain and
+forward-embedding gates distinct.
+
 ## HP-95.64 — Unconditional logarithmic-domain core (2026-12-02)
 
 Proved `C_c^infinity(I)` dense in the maximal supported Fourier space with

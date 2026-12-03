@@ -8,6 +8,13 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — resolve the weighted source core by duality:**
 
+- **HP-95.65 thick-set criterion:** a uniform high-value set for `|zeta|^2`
+  on every sufficiently short frequency interval yields coercivity of
+  `q_zeta` over `H_log(I)` by a local `H^1` estimate and absorption. The
+  property is unproved, and this does not establish the full maximal-domain
+  inclusion or q-finiteness of every logarithmic source. Details:
+  `research/operators/HP95-65-thick-set-reverse-embedding.md`.
+
 - **HP-95.64 logarithmic core resolved:** inward dilation followed by
   mollification proves `C_c^infinity(I)` dense in the supported logarithmic
   Fourier domain, unconditionally. This removes the smooth-core condition

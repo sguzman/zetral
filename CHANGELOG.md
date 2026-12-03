@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-02 — HP-95.65 Thick-set criterion for logarithmic-subspace coercivity
+
+A uniform positive-proportion set where `|zeta|^2` dominates the logarithmic
+weight on sufficiently short intervals implies a lower q-form bound on the
+logarithmic source subspace. The condition is not verified and does not
+settle maximal-domain inclusion. Full proof and limits:
+`research/operators/HP95-65-thick-set-reverse-embedding.md`.
+
 ## 2026-12-02 — HP-95.64 Logarithmic Fourier domain has an interior smooth core
 
 Proved unconditional density by inward source dilation and mollification in
