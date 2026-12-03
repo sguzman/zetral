@@ -9,7 +9,8 @@ critical-line zero the two parity Mellin witnesses are real-analytic in the
 window parameter. Their small-window leading terms oscillate as
 `a^(-1/2) Re(c a^(-i gamma))` and `i a^(-1/2) Im(c a^(-i gamma))`, with
 errors `O(a^(9/2))`; phase-selected sequences show neither is identically
-zero. Their exceptional zero sets are therefore discrete. Together with
+zero. Their witness zero sets are discrete, and the actual sets where
+`alpha_±=1` are contained in those sets, possibly strictly. Together with
 HP-95.86, both parity projections into `K_a` are nonzero for an open dense,
 full-measure set of scales. The special scale `a=1/2` and all operator
 correspondences remain open. Full argument and assumptions:

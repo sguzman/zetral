@@ -117,8 +117,15 @@ is identically zero on `(0,1)`.
 ## Generic-scale consequence
 
 The zero set of each nontrivial real-analytic scalar `F_±(a,rho)` is
-discrete in `(0,1)`. Outside the union of these two discrete sets, both
-values are nonzero, hence
+discrete in `(0,1)`. The true projection-exception set
+
+    E_±={a in (0,1): alpha_±(a)=1}
+
+is contained in `{a:F_±(a,rho)=0}`, since `alpha_±=1` means
+`beta_± in P_a` and every zero-jet evaluation then vanishes. Thus `E_±` is
+itself discrete. The inclusion may be strict: vanishing at the one selected
+zero does not imply membership in `P_a`. Outside the union of the witness
+zero sets, both selected values are nonzero, hence
 
     0 < alpha_±(a) < 1,       P_K r_± != 0.
 

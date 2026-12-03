@@ -7,8 +7,10 @@ Mellin formulas give real-analytic parity witnesses `M(beta_±(a);rho)`.
 Their small-window leading terms are phase-oscillating with size
 `a^(-1/2)` and errors `O_rho(a^(9/2))`, so each witness is nontrivial.
 Each zero set is discrete. Therefore, outside the union of two discrete
-sets, `0<alpha_±(a)<1` and both `P_Kr_±` are nonzero. This is generic-scale
-only; `a=1/2` remains unresolved pending a corrected local Arb run. Full
+sets, `0<alpha_±(a)<1` and both `P_Kr_±` are nonzero. The actual scale set
+where `alpha_±=1` is contained in each witness's discrete zero set, though
+that containment can be strict. This is generic-scale only; `a=1/2` remains
+unresolved pending a corrected local Arb run. Full
 argument: `research/operators/HP95-131-generic-parity-projection-nonvanishing.md`.
 
 The corrected `.#hp03` run was retried in this batch and again could not
