@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.78 — Endpoint-vanishing smooth sources are graph approximable
+
+For every `G` smooth on the closed source interval and zero at both
+endpoints, the zero extension is in `H^(4/3)`. The explicit critical-line
+bound `zeta(1/2+it)=O(t^(1/6)log t)` gives the pointwise weight bound by
+`C(1+t^2)^(4/3)`. Inward compression and mollification therefore approximate
+`G` by `C_c^infinity(I)` in the co-Poisson Euler graph norm. This is a proper
+subcase only; it neither handles nonzero endpoint traces nor proves that the
+class is dense in the full maximal weighted domain. Full proof:
+`research/operators/HP95-78-vanishing-endpoint-source-core.md`.
+
+Next determine whether arbitrary finite-graph-norm sources have boundary
+regularity/trace conditions sufficient to reduce to this class. Keep the
+HP-95.77 adjoint-domain criterion as an alternative proof route.
+
 ## HP-95.77 — Endpoint density as an adjoint-core problem
 
 Rewrote the HP-95.76 graph weight as the modulus square of the complex

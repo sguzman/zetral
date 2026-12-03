@@ -1,6 +1,23 @@
 # Research state
 
-## Latest research checkpoint — HP-95.77 (2026-12-03)
+## Latest research checkpoint — HP-95.78 (2026-12-03)
+
+Proved a concrete subcase of the HP-95.76 weighted-core question: every
+source smooth on the closed log interval and vanishing at both endpoints has
+finite zeta Euler graph norm and is approximable by interior smooth sources
+in that norm. The zero extension lies in `H^(4/3)`; Hiary–Patel–Yang's
+critical-line bound gives `(1+t^2)|zeta|^2 <= C(1+t^2)^(4/3)`, and inward
+compression plus mollification gives the approximation. This neither proves
+that the subcase is dense in the full maximal weighted domain nor handles
+nonzero endpoint traces. Full proof and source:
+`research/operators/HP95-78-vanishing-endpoint-source-core.md`.
+
+Next investigate whether finite weighted norm forces endpoint trace
+conditions or whether rough boundary sources lie outside this approximable
+class; also pursue HP-95.77's adjoint-domain comparison. The full HP-95.76
+acceptance condition remains open.
+
+## Previous research checkpoint — HP-95.77 (2026-12-03)
 
 Recast HP-95.76's zeta-weighted endpoint-density question as a closed
 Fourier-multiplier core problem using the complex symbol

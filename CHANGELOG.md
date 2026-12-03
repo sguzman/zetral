@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-03 — HP-95.78 Endpoint-vanishing sources are graph approximable
+
+- Proved every source smooth on the closed log interval and zero at both
+  endpoints belongs to `H^(4/3)` after zero extension. The explicit
+  `O(t^(1/6) log t)` zeta bound controls the Euler graph weight by the
+  `H^(4/3)` weight; inward compression and mollification yield interior
+  smooth graph approximation.
+- This does not handle nonzero endpoint traces or prove density in the full
+  maximal weighted class. Full proof and limitations:
+  `research/operators/HP95-78-vanishing-endpoint-source-core.md`.
+
 ## 2026-12-03 — HP-95.77 Endpoint density as an adjoint-core problem
 
 - Recast the co-Poisson graph weight as the modulus square of the complex

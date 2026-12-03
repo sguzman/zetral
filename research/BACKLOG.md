@@ -8,6 +8,17 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Completed subcase — endpoint-vanishing smooth sources (HP-95.78).**
+  Smooth sources on the closed interval that vanish at both endpoints lie in
+  `H^(4/3)` after zero extension. The explicit `O(t^(1/6) log t)` critical-
+  line zeta bound controls the graph weight by the `H^(4/3)` weight, and
+  inward compression plus mollification gives graph approximation by
+  `C_c^infinity(I)`. This does not show the subcase is dense in the full
+  finite-weight domain and does not cover nonzero traces. Next test whether
+  finite graph norm forces a trace condition or permits rough boundary
+  sources. Full derivation and source:
+  `research/operators/HP95-78-vanishing-endpoint-source-core.md`.
+
 - **Active subgate — adjoint-domain comparison (HP-95.77).** **Question:**
   for the maximal supported Fourier multiplier
   `B G = F^{-1}(sqrt(1+t^2) zeta(1/2+it) F G)`, does the adjoint of its
