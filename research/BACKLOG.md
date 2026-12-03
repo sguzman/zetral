@@ -8,6 +8,13 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — resolve the weighted source core by duality:**
 
+- **HP-95.64 logarithmic core resolved:** inward dilation followed by
+  mollification proves `C_c^infinity(I)` dense in the supported logarithmic
+  Fourier domain, unconditionally. This removes the smooth-core condition
+  from HP-95.61; only the reverse maximal-domain inclusion and a sufficient
+  forward zeta-weight estimate remain. Full proof:
+  `research/operators/HP95-64-log-domain-interior-core.md`.
+
 - **HP-95.63 modulation test:** any reverse embedding `r_log <= C q_zeta`
   forces logarithmic lower mass for every translate of a fixed Schwartz
   profile `|F phi|^2`, with `phi` smooth and supported in `I`. A rigorous

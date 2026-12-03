@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.64 — Unconditional logarithmic-domain core (2026-12-02)
+
+Proved `C_c^infinity(I)` dense in the maximal supported Fourier space with
+logarithmic weight by first compressing the source inward and then
+mollifying. Dilation is strongly continuous in `L2((1+log^+|t|)dt)`, and
+the mollifier multiplier converges by dominated convergence. This removes
+the third/smooth-core assumption from HP-95.61 without Suzuki's RH-
+conditional Weil identification. The maximal q-domain inclusion and the
+forward zeta-weight estimate remain unresolved. Full proof:
+`research/operators/HP95-64-log-domain-interior-core.md`.
+
+Next investigate either zeta-weighted inequality directly; preserve the
+dual-separator route.
+
 ## HP-95.63 — Modulated-source necessary local test (2026-12-02)
 
 For a fixed nonzero `phi in C_c^infinity(I)`, the modulations

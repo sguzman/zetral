@@ -44,9 +44,9 @@ quantitative inequalities on the appropriate domains:
 - forward bound `q_zeta <= C r_log` on `H_log(I)`, for which the uniform
   unit-interval mass condition in HP-95.61 is sufficient.
 
-If both hold and smooth interior functions are an r-core, the two norms are
-equivalent on the common domain and the q-core follows. Neither inequality
-is established by this criterion.
+If both hold, HP-95.64 supplies the unconditional logarithmic smooth core;
+the two norms are then equivalent on the common domain and the q-core
+follows. Neither inequality is established by this criterion.
 
 ## Literature gate audit
 

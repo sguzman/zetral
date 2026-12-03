@@ -1,5 +1,12 @@
 # Research history
 
+## 2026-12-02 — HP-95.64 Logarithmic Fourier domain has an interior smooth core
+
+Proved unconditional density by inward source dilation and mollification in
+the weighted Fourier `L2` norm. This removes the smooth-core assumption from
+HP-95.61; the two zeta-weighted inequalities remain open. Full proof:
+`research/operators/HP95-64-log-domain-interior-core.md`.
+
 ## 2026-12-02 — HP-95.63 Modulated-source test for the domain gate
 
 Frequency modulation of one fixed smooth supported source shows that a

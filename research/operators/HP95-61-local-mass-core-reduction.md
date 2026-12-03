@@ -23,7 +23,6 @@ Suppose:
 2. for some `C_I`,
    `integral_n^(n+1) |zeta(1/2+i t)|^2 dt <= C_I ell(n)` for every integer
    `n` (enlarging `C_I` handles the bounded range near zero);
-3. `C_c^infinity(I)` is dense in `H_log(I)` in the `r_log` norm.
 
 Then `C_c^infinity(I)` is dense in `D_zeta(I)` in the `q_zeta` norm.
 
@@ -58,7 +57,7 @@ for every `h in H_log(I)`.
 
 ### Core transfer
 
-Take `h in D_zeta(I)`. Assumption 1 and assumption 3 provide
+Take `h in D_zeta(I)`. Assumption 1 and HP-95.64 provide
 `phi_j in C_c^infinity(I)` with `r_log(phi_j-h)->0`. By (3),
 `q_zeta(phi_j-phi_k)->0`, so `(phi_j)` is Cauchy in the complete
 HP-95.14 source space. Its `q_zeta` limit agrees with `h` in `L2(I)`:
@@ -68,11 +67,9 @@ The source map is injective, so the `q_zeta` limit is `h`. This proves the
 claim.
 
 The proof uses no RH in the multiplier estimate or in the abstract transfer.
-Assumption 3 can be supplied by Suzuki's local form-core theorem only in
-the setting where its conditional Weil form is identified with this
-logarithmic domain; that route carries its RH hypothesis. Alternatively,
-one may prove assumption 3 directly for the supported logarithmic Fourier
-space.
+HP-95.64 proves the logarithmic-domain smooth-core fact directly, without
+Suzuki's conditional Weil-form identification. The only unproved gates in
+this reduction are assumptions 1 and 2.
 
 ## What is and is not established
 
@@ -103,9 +100,8 @@ bandwidth and spike width must both be controlled.
 
 - HP-95.14 and HP-95.43 give the exact source norm, completeness, and
   continuous `q_zeta -> L2(I)` embedding.
-- Suzuki, arXiv:2610.32704v1, §2.2, equations (2.3)–(2.4), gives the
-  logarithmic local form-domain identification and smooth form core under
-  RH; see `research/operators/HP95-60-weil-form-transfer-and-weighted-core.md`.
+- HP-95.64 proves the supported logarithmic Fourier-domain core by dilation
+  and mollification; no RH assumption or Weil-form identification is used.
 - The unit-interval Sobolev estimate, the weighted convolution bound, and
   the Cauchy-limit transfer above were checked directly. No numerical or
   Lean calculation, independent human review, novelty claim, or RH result.

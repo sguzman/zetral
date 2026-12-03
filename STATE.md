@@ -1,6 +1,20 @@
 # Research state
 
-## Latest research checkpoint — HP-95.63 (2026-12-02)
+## Latest research checkpoint — HP-95.64 (2026-12-02)
+
+Proved unconditionally that `C_c^infinity((-L,L))` is dense in the supported
+logarithmic Fourier domain with weight `1+log^+|t|`: compress sources inward
+to create endpoint margin, then mollify, using strong continuity of
+dilations in the weighted Fourier `L2` space. This removes the smooth-core
+hypothesis from HP-95.61 and the RH-conditional Suzuki route. The two
+zeta-weighted gates remain open: maximal-domain inclusion and a sufficient
+forward norm bound. Full proof:
+`research/operators/HP95-64-log-domain-interior-core.md`.
+
+Next continue direct attacks on the reverse inequality and forward
+embedding, while retaining the dual separator as an independent criterion.
+
+## Previous research checkpoint — HP-95.63 (2026-12-02)
 
 Modulating any fixed nonzero smooth supported source by frequency `T` shows
 that the HP-95.62 reverse inequality would force every resulting fixed
