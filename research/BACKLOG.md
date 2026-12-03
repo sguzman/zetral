@@ -6,6 +6,46 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.119 reduction (2026-12-03):** The six-coordinate defect data split
+into three even and three odd coordinates. Same-parity defect vanishes;
+symmetry is equivalent to the `3 x 3` cross block vanishing on the actual
+parity domain-data images. Details:
+`research/operators/HP95-119-parity-defect-three-by-three.md`.
+
+- **Question/hypothesis:** what are the even/odd images of
+  `Phi(k)=([P0k],Rk,RA_0k)` for genuine weighted source-domain vectors?
+- **Prerequisites/dependencies:** HP-95.108, .117-.119, Burnol source model,
+  exact quotient metric from HP-95.86/.87.
+- **Information gain/design:** determine image dimensions and evaluate the
+  restricted cross block. Seek exact source constraints or a constructive
+  admissible pair; if its image is full in both parity spaces, symmetry
+  reduces to vanishing of the full matrix.
+- **Acceptance/verification:** characterize both images sufficiently to
+  prove the pairing is zero everywhere or exhibit one nonzero exact pair.
+  Audit parity, source and graph-domain membership, and all defect terms.
+
+**HP-95.118 result (2026-12-03):** The total quotient defect factors
+through a six-dimensional data space: the two-dimensional Green boundary
+quotient for `S0`, and the two-dimensional residue channel applied to both
+`k` and `A_0k`. Symmetry is equivalent to vanishing of the fixed form on the
+image of the actual domain, which remains unknown. Details:
+`research/operators/HP95-118-finite-dimensional-defect-compression.md`.
+
+- **Question/hypothesis:** is the domain-data image a proper subspace on
+  which the compressed defect vanishes, or does it contain an exact
+  nonzero-defect pair?
+- **Prerequisites/dependencies:** HP-95.20, .81, .87, .113, .115, .117,
+  .118; the weighted source graph domain in HP-95.108.
+- **Information gain/design:** HP-95.119 resolves the parity split; solve
+  the source constraints for domain vectors or prove a range/density
+  statement in the two finite-dimensional parity data spaces, and evaluate
+  the restricted sesquilinear form exactly.
+- **Acceptance/verification:** establish that the form vanishes on the full
+  domain image, or give a rigorously admissible pair with nonzero total
+  defect. Check original quotient metric, both source constraints, and
+  graph-domain membership; do not infer symmetry from testing a finite
+  sample or from the rank-two channel alone.
+
 **HP-95.117 result (2026-12-03):** At generic scales, the `K0` symmetric
 restriction has exact indices `(1,1)`. Every adjoint defect factors through
 the two moment constraints and is removed by solving in the invariant

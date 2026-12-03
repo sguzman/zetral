@@ -2,6 +2,31 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.119 — Three-by-three parity defect block (2026-12-03)
+
+HP-95.118's six-dimensional defect data split into three even and three
+odd coordinates. Von Neumann parity on the `(1,1)` Green boundary quotient
+and the one-even/one-odd `P1` channel imply same-parity defect vanishes.
+Symmetry is equivalent to the cross block vanishing on the actual parity
+domain images, which are not yet known. Details:
+`research/operators/HP95-119-parity-defect-three-by-three.md`.
+
+Next determine the weighted-source image subspaces or find an exact
+cross-parity pair with nonzero total defect.
+
+## HP-95.118 — Finite-dimensional quotient-defect compression (2026-12-03)
+
+At generic scales the full quotient defect factors through at most six
+coordinates: the two-dimensional Green quotient of `S0` plus the two
+rank-two channel projections of `k` and `A_0k`. The symmetry question is
+equivalent to vanishing of a fixed sesquilinear form on the image of the
+actual domain under this data map. This image is not characterized, so no
+symmetry conclusion follows. Derivation:
+`research/operators/HP95-118-finite-dimensional-defect-compression.md`.
+
+HP-95.119 splits its data into three-dimensional parity spaces and isolates
+one cross block; characterize those image subspaces next.
+
 ## HP-95.117 — Exact generic `K0` deficiency index (2026-12-03)
 
 For generic scales from HP-95.104, `S0=A_0|_(Dom(A_0) intersect K0)` has

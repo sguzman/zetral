@@ -1,5 +1,31 @@
 # Research state
 
+## Latest quotient parity reduction — HP-95.119 (2026-12-03)
+
+The six-coordinate defect data from HP-95.118 splits into three even and
+three odd coordinates. The Green boundary quotient has one direction of
+each parity, and its form vanishes on same-parity pairs; `P1` also has one
+direction of each parity. Quotient symmetry is therefore equivalent to a
+single `3 x 3` sesquilinear block vanishing on the actual even/odd domain
+data images. Those images and the block entries remain unknown. Details:
+`research/operators/HP95-119-parity-defect-three-by-three.md`.
+
+Next characterize the image subspaces or find an exact admissible
+cross-parity pair with nonzero full defect.
+
+## Latest quotient-defect compression — HP-95.118 (2026-12-03)
+
+At generic scales, the full quotient symmetry defect on Sonine-domain
+vectors factors through a space of dimension at most six: a two-dimensional
+Green boundary quotient for `S0` (from HP-95.117), plus two coordinates
+each from the `P1` components of `k` and `A_0k`. The quotient operator is
+symmetric exactly when the resulting finite-dimensional form vanishes on
+the image of the actual operator domain. That image is not yet characterized,
+so symmetry remains unresolved. Details:
+`research/operators/HP95-118-finite-dimensional-defect-compression.md`.
+
+HP-95.119 reduces the symmetry check to the even/odd `3 x 3` cross block.
+
 ## Latest operator theorem — HP-95.117 (2026-12-03)
 
 For every generic scale covered by HP-95.104, the symmetric restriction to

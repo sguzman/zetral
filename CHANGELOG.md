@@ -3875,3 +3875,21 @@ solving there corrects any defect from a `K0` deficiency vector and lifts it
 to the known index-one co-Poisson deficiency space. Quotient symmetry and
 the zero correspondence remain open. Full derivation:
 `research/operators/HP95-117-exact-k0-deficiency-index.md`.
+
+## 2026-12-03 — HP-95.118 Finite-dimensional quotient-defect compression
+
+Using the exact `(1,1)` index, factored the residual Green term through a
+two-dimensional adjoint-domain quotient. Together with the two-dimensional
+residue channel on `k` and `A_0k`, the full defect depends on at most six
+complex data coordinates. Symmetry is reduced to the restricted form on the
+actual operator-domain image, which is still unknown. Full derivation:
+`research/operators/HP95-118-finite-dimensional-defect-compression.md`.
+
+## 2026-12-03 — HP-95.119 Parity reduction to a three-by-three block
+
+Split the six-coordinate defect data into three even and three odd
+coordinates. The Green form is parity-odd, and the finite residue channel
+has one direction of each parity, so only the cross block can remain.
+Symmetry is equivalent to its vanishing on the actual domain-data images;
+those images remain to be determined. Full derivation:
+`research/operators/HP95-119-parity-defect-three-by-three.md`.
