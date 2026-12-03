@@ -1,5 +1,19 @@
 # Research state
 
+## Latest Mellin-side parameter audit — HP-95.130 (2026-12-03)
+
+Burnol Prop. 4.1 represents `widehat L_a` as the intersection of two
+Hardy-type spaces on one critical-line `L2`; scale variation is modulation
+by `exp(i tau log(1/a))`. The individual Hardy projections have norm
+distance `1` at distinct scales. This blocks naive norm-analytic
+perturbation of the factors but proves no discontinuity for their
+intersection or the zero-evaluator projection. Since
+`P_(Y_a)=P_(L_a)-P_(P_a)`, both projections still need analysis. Details:
+`research/operators/HP95-130-mellin-scale-family-and-hardype-projection.md`.
+
+Next analyze the eigenspace-at-one projection of
+`P_(H_A)J P_(H_A)J P_(H_A)` or use HP-95.13's weighted Fourier model.
+
 ## Latest analytic-window result — HP-95.129 (2026-12-03)
 
 Unitary dilation puts HP-95.25's compact compression on fixed `L2(0,1)`;

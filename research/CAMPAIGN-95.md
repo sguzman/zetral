@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.130 — Mellin-side scale family (2026-12-03)
+
+Burnol's Proposition 4.1 gives `widehat L_a=H_A intersect JH_A` with
+`A=1/a`; changing scale modulates each constituent Hardy boundary space.
+Their orthogonal projections have norm distance one at distinct scales,
+so a direct norm-analytic perturbation argument for the constituent spaces
+fails. This does not prove discontinuity of the intersection, `Y_a`, or
+`P_a`. Since `P_(Y_a)=P_(L_a)-P_(P_a)`, both moving projections require
+separate control. Exact derivation and scope limits:
+`research/operators/HP95-130-mellin-scale-family-and-hardype-projection.md`.
+
+Next study the eigenprojection at one of `P_(H_A)J P_(H_A)J P_(H_A)` on
+`H_A`, or compute `P_(P_a)` from HP-95.13's weighted Fourier range.
+
 ## HP-95.129 — Small-window Fredholm compression (2026-12-03)
 
 Under unitary dilation to `(0,1)`, the HP-95.25 compact compression is an

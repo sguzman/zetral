@@ -85,6 +85,14 @@ distance estimates do so?
   spans invalidate norm-analytic projection dependence. HP-95.129 is only
   an analytic ingredient result, not completion of this criterion.
 
+HP-95.130 supplies a fixed critical-line representation
+`widehat L_a=H_A intersect JH_A` from Burnol Prop. 4.1. The constituent
+Hardy projections have norm jump one across distinct scales, ruling out a
+naive norm-analytic factor argument. This does not settle regularity of the
+intersection or `Y_a`; the next exact test is its eigenspace-at-one
+compression, while `P_(Y_a)=P_(L_a)-P_(P_a)` identifies the two projections
+that actually need bounds.
+
 **HP-95.124 finite witness criterion (2026-12-03; numerical application on hold):** By
   `P_a=Y_a^perp`, the zero values for every jet characterize membership of
   `beta_±` in `P_a`; a corrected nonzero value would prove `alpha_±<1`, but by itself

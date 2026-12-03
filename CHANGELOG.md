@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-03 — HP-95.130 Mellin-side parameter audit
+
+Checked Burnol's Proposition 4.1 directly: on the critical line,
+`widehat L_a=H_A intersect JH_A`, and the Hardy factor varies by frequency
+modulation. The projections onto the individual Hardy factors have norm
+distance one at distinct scales. This rules out a naive norm-analytic
+perturbation argument for the factors, but does not imply discontinuity of
+the intersection, `Y_a`, or `P_a`. Recorded the exact projection identity
+`P_(Y_a)=P_(L_a)-P_(P_a)` and next test the intersection's eigenspace at
+one. Primary-source review and derivation:
+`research/operators/HP95-130-mellin-scale-family-and-hardype-projection.md`.
+
 ## 2026-12-03 — HP-95.129 Small-window Fredholm compression
 
 Derived an entire Hilbert-Schmidt fixed-space family for the HP-95.25
