@@ -3,13 +3,15 @@
 ## Latest research checkpoint — HP-95.94 (2026-12-03)
 
 Suzuki's global Weil sampling unitary gives an exact scalar spectral measure
-formula `mu_[f]({gamma})=m_gamma|f_hat(gamma)|^2`. A Baire argument on
-fixed-support `C_c^infinity` proves existence of one cyclic test vector
-whose transform is nonzero at every zero ordinate, so the cyclic spectral
-measure recovers the full divisor after division by `|f_hat|^2`. The
-operator still has one-dimensional eigenspaces; multiplicity is encoded in
-the measure/Weil norm, not geometric eigenspace dimension, and this vector
-is nonconstructive relative to the zero set. This is an exact corollary of
+formula `mu_[f]({gamma})=m_gamma|f_hat(gamma)|^2`. Exponentially tilting any
+fixed nonzero smooth compactly supported bump by a real parameter outside
+the countable imaginary-part set of zeros of its Fourier transform gives a
+cyclic vector nonvanishing on the entire real axis; this selection does not
+use zeta zeros, though no explicit parameter is computed. The cyclic
+spectral measure recovers the full divisor after division by `|f_hat|^2`.
+The operator still has one-dimensional eigenspaces; multiplicity is encoded
+in the measure/Weil norm, not geometric eigenspace dimension. This is an
+exact corollary of
 Suzuki's prior model, not a new Zetral operator. Details:
 `research/operators/HP95-94-cyclic-spectral-measure-encodes-divisor.md`.
 

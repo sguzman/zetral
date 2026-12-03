@@ -1,7 +1,7 @@
 # HP-95.94 — A cyclic spectral measure encodes the full zero divisor
 
 Date: 2026-12-03. Status: exact corollary of Suzuki's sampling model and an
-elementary Baire-category existence argument. This encodes multiplicities
+elementary zero-free-line tilt argument. This encodes multiplicities
 in a spectral measure, not in eigenspace dimensions.
 
 ## Question
@@ -38,31 +38,39 @@ spectral measure after division by the known sampling factor, whenever
 it does not change the fact that the eigenspace at each distinct `gamma` is
 one-dimensional.
 
-## One cyclic test vector exists
+## A cyclic vector independent of the zeta zero set
 
-Fix any `a>0` and let `X=C_K^infinity(R)` for `K=[-a,a]`, with its usual
-Fréchet topology. For each `gamma in Gamma`, evaluation
-`L_gamma(f)=f_hat(gamma)` is a continuous, nonzero linear functional on
-`X`. To see it is nonzero, take a nonnegative smooth bump `psi` supported
-near zero with integral one and rescale it to `psi_epsilon` supported in
-`(-a,a)`. Then
+Choose any nonzero `chi in C_c^infinity((-a,a))`, for one fixed `a>0`, and
+write `chi_hat(z)=integral chi(x) exp(i z x) dx`. This is a nonzero entire
+function, so its zero set `Z_chi` is discrete and countable. The exceptional
+set
 
-    psi_epsilon_hat(gamma)=psi_hat(epsilon*gamma) -> 1
+    E_chi = {-Im(z): z in Z_chi}
 
-as `epsilon -> 0`. Hence `X minus ker(L_gamma)` is open and dense. The zeros
-of the nonzero entire function `xi(1/2-i z)` form a countable discrete set,
-so Baire's theorem supplies an `f in X` with
-`f_hat(gamma) != 0` for every `gamma in Gamma`.
+is countable. For any real `c` outside `E_chi`, set
+`f_c(x)=exp(c*x) chi(x)`. Then `f_c` is still a compactly supported smooth
+test function and
 
-For this `f`, every one-dimensional eigenspace projection of `[f]` is
-nonzero. The linear span of those projections is dense in `H_W`, so `[f]`
+    (f_c)_hat(t) = chi_hat(t - i*c) != 0  for every real t.
+
+Indeed, a zero at a real `t` would put a zero of `chi_hat` on the horizontal
+line with imaginary part `-c`, contrary to `c notin E_chi`. Since all
+ordinates in `Gamma` are real under RH, this one vector has nonzero sampling
+coordinate at every spectral point. Almost every real `c` works. The
+selection depends only on the chosen bump's transform, not on zeta zeros;
+the argument does not give a particular computable value of `c`.
+
+For this `f_c`, every one-dimensional eigenspace projection of `[f_c]` is
+nonzero. The linear span of those projections is dense in `H_W`, so `[f_c]`
 is a cyclic vector for `D_W`. Its scalar spectral measure (2) has support
 all of `Gamma`, and
 
-    m_gamma = mu_[f]({gamma}) / |f_hat(gamma)|^2.
+    m_gamma = mu_[f_c]({gamma}) / |(f_c)_hat(gamma)|^2.
 
-The vector's existence is nonconstructive relative to the zero set; this
-argument does not provide a finite arithmetic recipe for selecting it.
+Alternatively, Baire's theorem on fixed-support test functions gives the
+same existence conclusion. The exponential-tilt argument is stronger
+because its nonvanishing holds on the whole real axis and its parameter
+selection does not use `Gamma`.
 
 ## Scope: what multiplicity means here
 
@@ -75,10 +83,11 @@ multiplicity weight is already part of the Weil inner product
 separate arithmetic approximation to this divisor measure, converging
 vaguely to `sum m_gamma delta_gamma`.
 
-This is a direct consequence of established prior art plus Baire's theorem;
+This is a direct consequence of established prior art plus elementary
+entire-function theory;
 no novelty is claimed. It removes the apparent need to seek geometric
 multiplicity if the accepted Hilbert–Pólya criterion allows multiplicity
-to be represented in a canonical spectral measure. If that criterion
+to be represented in a cyclic-vector spectral measure. If that criterion
 requires eigenspace dimension, that stronger problem remains open.
 
 ## Verification and dependencies
@@ -86,10 +95,11 @@ requires eigenspace dimension, that stronger problem remains open.
 The global unitary sampling model and diagonal operator are Suzuki,
 arXiv:2610.32704v1, equations (2.3), (2.8), (2.12) and (2.13). Formula (1)
 is the spectral theorem for a diagonal self-adjoint operator on the
-weighted sequence space. The Baire argument was checked directly: the
-fixed-support smooth space is Fréchet, each evaluation is continuous and
-nonzero, and `Gamma` is countable. Compactly supported smooth functions
-belong to the initial test domain of `H_W`. No Lean proof, numerical
+weighted sequence space. The cyclic-vector argument was checked directly:
+the transform of a compactly supported smooth function is entire with
+countable zero set, and excluding its projected imaginary parts makes the
+exponential tilt nonzero on the real axis. Compactly supported smooth
+functions belong to the initial test domain of `H_W`. No Lean proof, numerical
 calculation, full Suzuki-paper audit, or independent human review was
 performed. Applicability remains conditional on accepting RH and Suzuki's
 published construction; the Lean FRO and Mathlib Initiative publicly
@@ -115,5 +125,5 @@ spectral measure recovering divisor multiplicities, now available by composition
 or (ii) the stronger geometric-multiplicity requirement, which remains
 unresolved. Then either consolidate HP-95.74/.75/.94 into a careful
 source-attributed paper draft, or keep the Burnol quotient route as a
-distinct construction campaign. Do not describe the Baire-selected vector
-as explicitly arithmetic.
+distinct construction campaign. Do not claim a computable parameter `c`
+without locating it outside `E_chi`.

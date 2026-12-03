@@ -10,15 +10,16 @@ analytic theorems and from any RH implication.
 
 - **Global cyclic spectral measure and divisor multiplicity (HP-95.94).**
   Suzuki's sampling unitary gives the exact atom
-  `mu_[f]({gamma})=m_gamma|f_hat(gamma)|^2`; a fixed-support Baire argument
-  supplies a cyclic test vector nonzero at every ordinate. This recovers
+  `mu_[f]({gamma})=m_gamma|f_hat(gamma)|^2`; an exponential tilt of a fixed
+  smooth bump is nonzero across the real axis for all but countably many
+  parameters, supplying a cyclic test vector without zeta-zero input. This recovers
   analytic multiplicity in the scalar spectral measure, not eigenspace
   dimension. **Decision gate:** establish whether the project requires
   geometric multiplicity or accepts the standard cyclic-measure formulation.
   If accepted, consolidate HP-95.74/.75/.94 into a careful paper draft;
   otherwise pursue an operator with higher-dimensional eigenspaces. **Check:**
-  the vector exists nonconstructively and depends on no arithmetic selection
-  algorithm; distinguish global exact spectral measure from local arithmetic
+  the parameter is not explicitly computed and depends on no zeta-zero data;
+  distinguish global exact spectral measure from local arithmetic
   norming limits. Full proof:
   `research/operators/HP95-94-cyclic-spectral-measure-encodes-divisor.md`.
 

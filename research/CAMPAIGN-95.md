@@ -6,11 +6,12 @@ Date opened: 2026-11-27. Status: ACTIVE.
 
 In Suzuki's weighted sampling model, the scalar spectral measure of a
 global Weil vector `[f]` has atom `m_gamma |f_hat(gamma)|^2` at each distinct
-zero ordinate. Baire's theorem on a fixed-support smooth test space gives
-existence of a cyclic vector with nonvanishing transform at every ordinate;
-its spectral measure therefore recovers the complete divisor after
-normalization. This does not change the simple geometric eigenspaces and
-the vector is not explicitly constructed. Exact derivation and scope:
+zero ordinate. Exponential tilting of any fixed compactly supported smooth
+bump gives a vector whose transform is nonzero on the entire real axis for
+all but countably many tilt parameters; this yields a cyclic vector without
+using zeta-zero data to select it. Its measure recovers the complete divisor
+after normalization. This does not change the simple geometric eigenspaces,
+and no particular parameter is computed. Exact derivation and scope:
 `research/operators/HP95-94-cyclic-spectral-measure-encodes-divisor.md`.
 
 Next determine whether this standard spectral-measure encoding satisfies
