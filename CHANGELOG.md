@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.55 Hardy-source Euler deficiency obstruction
+
+Identified the log-source derivative on the pole-cancelled Hardy closure
+with HP-95.12's existing Euler generator. It is symmetric on the smooth
+source image, but evaluation at `s=3/2` produces a nonzero `+i` adjoint
+eigenvector, so this realization is not essentially self-adjoint. The
+opposite deficiency index and any extension/spectral correspondence remain
+open. Full derivation:
+`research/operators/HP95-55-hardieuler-deficiency-obstruction.md`.
+
 ## 2026-12-02 — HP-95.54 Pole-cancelled Hardy source criterion
 
 Recast Bagchi's RH equivalence in the growing-window co-Poisson source

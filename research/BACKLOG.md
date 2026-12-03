@@ -51,32 +51,33 @@ analytic theorems and from any RH implication.
   `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
   closes that transfer only. Full scope audit:
   `research/operators/HP95-47-antilocality-transfer-audit.md`.
-- **Current checkpoint:** HP-95.54,
-  `research/operators/HP95-54-pole-cancelled-hard-core-rh-criterion.md`.
-- **HP-95.54 follow-up — does the growing-window Hardy criterion help the
-  operator construction?** **Question:** Does the pole-cancelled equivalence
-  expose a useful symmetric/operator domain or intertwiner, or is it only a
-  restatement of Bagchi's criterion in source coordinates? **Hypothesis:**
-  the current result is exactly a repackaging; a spectral benefit requires
-  additional structure linking the source closure to a self-adjoint
-  generator. **Evidence:** HP-95.54 proves RH iff `1/s` lies in the Hardy
-  closure of `zeta(s)B_h(s)` for smooth compact positive-log sources with
-  `B_h(1)=0`. **Information gain:** an explicit symmetric operator and
-  spectral correspondence would connect the criterion to Hilbert–Pólya;
-  a rigorous no-transfer audit prevents overstating a classical
-  reformulation. **Design:** derive the source-side inner product and
-  multiplication/dilation action, check invariance of the pole-cancelled
-  family, and compare its adjoint/domain with HP-95.12 and HP-95.22. Attempt
-  to identify an actual self-adjoint operator with zero-evaluation
-  eigenvectors; falsify using off-line zero evaluations and boundary terms.
-  **Dependencies:** HP-95.12, .19, .22, .53, .54; Bagchi 2006; Manzur–
-  Quintero arXiv:2611.03924. **Acceptance:** a densely defined symmetric
-  operator with proved closure/deficiency or self-adjointness and a
-  two-way spectral correspondence, or a precise obstruction showing this
-  criterion supplies no additional operator structure. **Verification:**
-  keep the RH-equivalent closure theorem distinct from an operator
-  construction, audit the pole at `s=1`, and check every evaluation domain.
-  Full source criterion:
+- **Current checkpoint:** HP-95.55,
+  `research/operators/HP95-55-hardieuler-deficiency-obstruction.md`.
+- **HP-95.55 follow-up — classify the Hardy-source Euler extensions:**
+  **Question:** For the symmetric source derivative `S_0 Z_h=Z_(-ih')`
+  on `K=closure_H2{zeta B_h:B_h(1)=0}`, what is the negative deficiency
+  index, and can a self-adjoint extension retain a zeta-zero correspondence?
+  **Hypothesis:** the one-sided Hardy domain makes the two indices unequal,
+  but only `n_+>=1` is currently proved; equality remains possible.
+  **Evidence:** HP-95.55 identifies the operator with the HP-95.12 Euler
+  multiplier and constructs a nonzero `+i` adjoint eigenvector by
+  evaluation at `s=3/2`; it is not essentially self-adjoint. **Information
+  gain:** unequal indices exclude all self-adjoint extensions; equal
+  indices would require a concrete extension and spectral audit. **Design:**
+  characterize `K` in Paley–Wiener/source coordinates, compute both
+  deficiency kernels, and test the effect of doubling by the reflected
+  Hardy space. Attempt falsification using the full `H^2` half-line
+  derivative model, while not transferring its indices to `K` without a
+  reducing-subspace proof. **Dependencies:** HP-95.12, .19, .22, .54, .55;
+  half-plane Paley–Wiener theory. **Acceptance:** exact `n_+,n_-` or a
+  rigorous extension theorem/obstruction, plus an explicit statement of
+  whether zero-evaluation vectors belong to the extension domain.
+  **Verification:** check the adjoint convention and signs, density of the
+  core, pole cancellation under the derivative, and unitary identifications;
+  no spectral claim from the formal Mellin multiplier alone. Full work:
+  `research/operators/HP95-55-hardieuler-deficiency-obstruction.md`.
+- **Prior HP-95.54 checkpoint — pole-cancelled growing-window criterion:**
+  Bagchi's equivalence repackaged through the source model; full proof:
   `research/operators/HP95-54-pole-cancelled-hard-core-rh-criterion.md`.
 - **Prior HP-95.53 question — can the recent Hardy criterion transfer back to
   a fixed window?** **Question:** Does a pole-cancelled subspace of

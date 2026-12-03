@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.55 (2026-12-02)
+
+On the HP-95.54 pole-cancelled Hardy-source closure, the log derivative
+defines a densely defined symmetric operator with boundary action
+multiplication by `t`. This is the same Euler generator as HP-95.12, not a
+new construction. A nonzero bounded evaluation at `s=3/2` yields an
+adjoint eigenvector at `+i`, so the positive deficiency index is nonzero
+and this realization is not essentially self-adjoint. The opposite
+deficiency index and any self-adjoint extension remain unknown; the
+exhibited eigenvalue is not a zeta zero and no spectral correspondence
+follows. Full audit:
+`research/operators/HP95-55-hardieuler-deficiency-obstruction.md`.
+
+Next compute the opposite deficiency space or test a two-sided/doubled
+Hardy realization; return to the fixed-window parity separator as a
+separate gate.
+
 ## Latest research checkpoint — HP-95.54 (2026-12-02)
 
 Added an exact pole-cancelled Hardy formulation of RH using the growing

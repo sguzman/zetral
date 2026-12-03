@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.55 — Hardy-source Euler deficiency audit (2026-12-02)
+
+On the closure of pole-cancelled images `zeta(s)B_h(s)`, source
+differentiation `h -> -i h'` induces the same boundary multiplier
+`-i(s-1/2)` as HP-95.12's Euler generator. It is symmetric on the dense
+smooth source image. A two-bump source with `B_h(1)=0` and
+`B_h(3/2)!=0` makes Hardy evaluation at `3/2` nonzero; its Riesz
+representer is an adjoint eigenvector at `+i`. Therefore this realization
+is not essentially self-adjoint. The opposite deficiency index, possible
+self-adjoint extensions, and any zero/spectrum correspondence remain
+open. This is a domain-specific obstruction for an existing differential
+expression, not a new operator or an RH result. Full audit:
+`research/operators/HP95-55-hardieuler-deficiency-obstruction.md`.
+
+Next compute the other deficiency index or test a two-sided Hardy
+realization. Keep this operator distinct from the Burnol quotient until a
+unitary intertwiner is proved.
+
 ## HP-95.54 — Pole-cancelled Hardy source criterion (2026-12-02)
 
 For `h in C_c^infinity((0,infinity))`, set
