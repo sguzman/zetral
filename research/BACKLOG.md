@@ -1,10 +1,19 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-12-03. This is a prioritized queue, not a claim that any open
+Updated: 2026-12-04. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
+
+**New HP-95.104 result (2026-12-04):** Burnol's published filtration
+theorem implies `closure(Dom(A_0) intersect P_a)=P_a` for all but at most
+countably many `a`, after a smooth two-moment correction. The exceptional
+set is not identified; this is not a fixed-parameter conclusion unless
+regularity of that parameter is separately established. The generic result
+activates HP-95.90/.102's adjoint boundary analysis but does not resolve
+HP-95.20. Full proof and a backlog for the exceptional set:
+`research/operators/HP95-104-generic-copoisson-domain-density.md`.
 
 **HP-95 prioritized operator investigations:**
 

@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.104 — Generic density of the co-Poisson generator domain
+
+Burnol's Theorem 6.14 gives `W_a=W'_a` outside an at-most-countable
+exceptional set; his earlier paper identifies `W'_a=P_a intersect K_a`.
+Matching the two source moments by a smooth interior co-Poisson source
+reduces any `p in P_a` to this zero-moment subspace. Therefore
+`Dom(A_0) intersect P_a` is dense in `P_a` for every nonexceptional `a`.
+This verifies the density assumption used by HP-95.90/.102 generically,
+but neither characterizes the exceptional set nor resolves density at a
+specified parameter. It is a transfer of prior work, not a novelty claim.
+Full proof, assumptions, and next tests:
+`research/operators/HP95-104-generic-copoisson-domain-density.md`.
+
+Next investigate the exceptional-parameter question and continue the
+HP-95.20 quotient defect for parameters where density is established.
+
 ## HP-95.103 — Recent Suzuki multiplicity-test literature audit
 
 Reviewed version 2 (2 Dec 2026) of a finite arithmetic simplicity criterion

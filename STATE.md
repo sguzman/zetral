@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.104 (2026-12-04)
+
+Transferred Burnol's co-Poisson filtration theorem to the active generator
+density gate. For all but at most countably many `a in (0,1)`,
+`Dom(A_0) intersect P_a` is dense in `P_a`: match the two source moments
+with a smooth interior source, then use `W_a=W'_a=P_a intersect K_a` on
+the zero-moment remainder. This activates HP-95.90/.102's adjoint boundary
+conclusions at generic parameters, but identifies no particular parameter
+and does not settle the quotient defect or graph-core density. Details:
+`research/operators/HP95-104-generic-copoisson-domain-density.md`.
+
+Next determine whether Burnol's countable exceptional set is empty or
+identify/test a specific parameter, while pursuing the HP-95.20 quotient
+defect. Do not specialize generic density to an unnamed fixed `a`.
+
 ## Latest literature audit — HP-95.103 (2026-12-03)
 
 Reviewed the 2 Dec version of a finite arithmetic simplicity test using
