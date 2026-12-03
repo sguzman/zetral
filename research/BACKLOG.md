@@ -8,6 +8,16 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Canonical de Branges cyclic vector (HP-95.95).** Suzuki's eigenbasis
+  gives the reproducing kernel at `2i` spectral mass
+  `m_gamma|xi(5/2)|^2/(pi(gamma^2+4))`; this is nonzero at every ordinate
+  and recovers the full zero divisor by scalar normalization. **Status:**
+  exact corollary of prior art, not novel; operator eigenspaces remain
+  simple and the model depends on `xi`, not solely finite prime data.
+  **Next:** continue the independent Burnol quotient operator, while keeping
+  geometric multiplicity as a separate stronger requirement. Full derivation:
+  `research/operators/HP95-95-canonical-kernel-cyclic-measure.md`.
+
 - **Global cyclic spectral measure and divisor multiplicity (HP-95.94).**
   Suzuki's sampling unitary gives the exact atom
   `mu_[f]({gamma})=m_gamma|f_hat(gamma)|^2`; an exponential tilt of a fixed

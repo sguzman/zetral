@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.95 — Fixed de Branges kernel vector gives exact multiplicity weights
+
+At `z_0=2i`, the global de Branges reproducing kernel has nonzero inner
+product with every eigenfunction `E F_gamma`, since its value is
+`i sqrt(m_gamma/pi) xi(5/2)/(2i-gamma)`. Its scalar spectral atom is
+`m_gamma |xi(5/2)|^2/(pi(gamma^2+4))`, so a fixed cyclic-vector measure
+recovers the full divisor multiplicity exactly. No zero list is used to
+select the vector, but the model depends on `xi`, and eigenspaces remain
+simple. Full normalization audit:
+`research/operators/HP95-95-canonical-kernel-cyclic-measure.md`.
+
+Next continue Burnol's independent quotient-domain/defect construction;
+keep this xi-based spectral-measure correspondence distinct from a
+prime-local operator or geometric multiplicity claim.
+
 ## HP-95.94 — Cyclic spectral measure recovers zero multiplicities
 
 In Suzuki's weighted sampling model, the scalar spectral measure of a

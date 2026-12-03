@@ -1,5 +1,22 @@
 # Research state
 
+## Latest research checkpoint — HP-95.95 (2026-12-03)
+
+In Suzuki's de Branges model, the reproducing kernel vector at `2i` is
+cyclic for the self-adjoint multiplication operator. Using the published
+eigenbasis `psi_gamma(z)=i sqrt(m_gamma/pi) A(z)/(z-gamma)`, its spectral
+mass at `gamma` is exactly
+`m_gamma |xi(5/2)|^2/(pi (gamma^2+4))`. Thus one fixed, zero-list-independent
+vector in the xi-defined de Branges space recovers every divisor
+multiplicity by an explicit scalar normalization. This remains spectral
+measure multiplicity, not eigenspace dimension, and is not prime-local.
+Derivation and source anchors:
+`research/operators/HP95-95-canonical-kernel-cyclic-measure.md`.
+
+Next continue the distinct Burnol quotient construction; retain geometric
+multiplicity as a separate stronger criterion and audit any paper claim
+against Suzuki's prior art.
+
 ## Latest research checkpoint — HP-95.94 (2026-12-03)
 
 Suzuki's global Weil sampling unitary gives an exact scalar spectral measure
