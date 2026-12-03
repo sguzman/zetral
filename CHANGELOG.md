@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.69 Narrow-packet cutoff test
+
+For smooth packets concentrated around an interior cut, the full and
+half-line-truncated zeta q energies both scale as `Theta(log(1/epsilon))`.
+The proof combines the global second moment, the truncated transform's
+`1/t` tail, and a proportional-interval second-moment lower bound. This
+natural family does not show restricted cutoff unboundedness; the general
+question remains open. Full calculation and limits:
+`research/operators/HP95-69-concentrating-cutoff-packet-test.md`.
+
 ## 2026-12-02 — HP-95.68 Ambient A2 cutoff route fails
 
 Critical-line zeros force `1/|zeta(1/2+it)|^2` to be nonintegrable locally,

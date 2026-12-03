@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.69 — Concentrating-packet test of restricted cutoff (2026-12-02)
+
+For a fixed smooth profile concentrated at scale `epsilon` around an
+interior cut, both the full source and its half-line truncation have q energy
+`Theta(log(1/epsilon))`. The upper bound uses the global zeta second moment
+and the truncated transform's `1/t` tail; the lower bound uses the
+second-moment asymptotic on a proportional frequency interval. Hence this
+natural packet family does not yield an unbounded cutoff ratio. It proves
+neither boundedness nor the core theorem. Full calculation:
+`research/operators/HP95-69-concentrating-cutoff-packet-test.md`.
+
 ## HP-95.68 — A2 obstruction to ambient weighted cutoffs (2026-12-02)
 
 At any critical-line zero of multiplicity `m>=1`, the weight

@@ -8,6 +8,13 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — rough dual separators / full weighted source core:**
 
+- **HP-95.69 concentrating-packet falsification:** a fixed-profile packet
+  narrowed around an interior cut has q energy `Theta(log(1/epsilon))` both
+  before and after half-line truncation, so this family does not falsify
+  restricted cutoff boundedness. Next vary shapes to target low-value
+  clusters or return to separator construction; prove support and q-finiteness
+  explicitly. `research/operators/HP95-69-concentrating-cutoff-packet-test.md`.
+
 - **HP-95.68 restricted projection test:** the critical-line zero factors
   make `w=|zeta|^2` fail `A_2`, so the ambient weighted Hilbert/Riesz
   projections are unbounded and the standard theorem cannot justify source

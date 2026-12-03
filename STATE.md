@@ -1,6 +1,21 @@
 # Research state
 
-## Latest research checkpoint — HP-95.68 (2026-12-02)
+## Latest research checkpoint — HP-95.69 (2026-12-02)
+
+Tested a natural restricted-cutoff counterexample: smooth packets of width
+`epsilon` concentrated at an interior cut point. Both the original and
+half-line-truncated q energies are `Theta_phi(log(1/epsilon))`, using the
+global second moment and the truncated transform's `1/t` jump tail. Their
+ratio stays bounded for this family, so it does not falsify the fixed-window
+projection bound. This is a scoped negative test only; general boundedness
+and the full q-domain remain open. Proof and limitations:
+`research/operators/HP95-69-concentrating-cutoff-packet-test.md`.
+
+Next vary packet shape to test concentration near low-value clusters, or
+return to direct exterior-separator construction; any candidate must retain
+fixed spatial support and prove q-finiteness after splitting.
+
+## Previous research checkpoint — HP-95.68 (2026-12-02)
 
 The ambient weight `w(t)=|zeta(1/2+it)|^2` is not `A_2`: at any critical-
 line zero of multiplicity `m>=1`, it vanishes like `|t-gamma|^(2m)`, so
