@@ -1,5 +1,20 @@
 # Research state
 
+## Latest operator checkpoint — HP-95.111 (2026-12-04)
+
+Extended HP-95.110's boundary-coefficient equation to complex spectral
+parameters. For every generic scale, `k_lambda` lies in the parity
+extension domain exactly when `Delta_a(conjugate(lambda))=0`. A nonreal
+zero of the entire `Delta_a` would therefore give a nonreal eigenvalue of
+a self-adjoint operator, which is impossible. Thus all zeros of
+`Delta_a(z)=(1-iz) ehat_-(z)-(1+iz) ehat_+(z)` are real and coincide as a
+set with the simple discrete spectrum of the extension. The Riesz
+transforms remain unevaluated; these are not shown to be zeta zeros.
+Details: `research/operators/HP95-111-characteristic-real-rootedness.md`.
+
+Next compare `Delta_a` with the completed zeta zero-evaluator system;
+preserve the distinction between a candidate real spectrum and an RH proof.
+
 ## Latest operator checkpoint — HP-95.110 (2026-12-04)
 
 The one-dimensional deficiency construction yields an exact scalar
@@ -7,9 +22,10 @@ characteristic function. Let `e_+=k_i` be the weighted Riesz vector for
 source evaluation at `-i`, and `e_-` its cosine transform. Then
 `Delta_a(z)=(1-i z) ehat_-(z)-(1+i z) ehat_+(z)` is entire of type at most
 `log(1/a)`, and for real `t`, `t` is an eigenvalue of the parity extension
-iff `Delta_a(t)=0`. This is a real-axis spectral criterion; the Riesz
-transforms are unevaluated and no equality with Burnol's zero-evaluator
-system is known. Details:
+iff `Delta_a(t)=0`. HP-95.111 extends the boundary equation to complex
+parameters and proves `Delta_a` has no nonreal zeros. The Riesz transforms
+remain unevaluated and no equality with Burnol's zero-evaluator system is
+known. Details:
 `research/operators/HP95-110-scalar-extension-characteristic.md`.
 
 Next calculate/relate the weighted Riesz transforms and prove or disprove

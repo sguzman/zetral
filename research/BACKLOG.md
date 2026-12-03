@@ -6,6 +6,14 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**New HP-95.111 result (2026-12-04):** Extending the extension-domain
+equation to complex parameters proves every zero of the entire scalar
+characteristic `Delta_a` is real; its zero set is the simple discrete
+spectrum of the self-adjoint parity extension at generic scales. This
+characteristic has not been identified with xi or the zeta zero-evaluator
+system. Details:
+`research/operators/HP95-111-characteristic-real-rootedness.md`.
+
 **New HP-95.110 result (2026-12-04):** The parity extension's real
 spectrum is exactly the real zero set of
 `Delta_a(z)=(1-iz) ehat_-(z)-(1+iz) ehat_+(z)`, an entire function of
@@ -57,19 +65,19 @@ is not the HP-95.20 quotient. HP-95.109 sharpens this to indices `(1,1)`
 and proves compact resolvent; a zeta-zero eigenvalue map remains open.
 Details: `research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
 
-- **Selected next — identify the scalar characteristic (HP-95.110
+- **Selected next — identify the real-rooted characteristic (HP-95.111
   follow-up).** **Question:** can `ehat_±` be computed or related
-  rigorously to Burnol's zero-evaluator functions so that the real zero
-  sets and multiplicities correspond? **Hypothesis:** no such identity
-  has been established. **Prerequisites:** HP-95.14, .19–.20, .88–.90,
-  .104–.110, the weighted Mellin source model, and von Neumann extension
+  rigorously to xi/Burnol evaluators so that zero sets and multiplicities
+  correspond? **Hypothesis:** no such identity has been established.
+  **Prerequisites:** HP-95.14, .19–.20, .88–.90, .104–.111, the weighted
+  Mellin source model, and von Neumann extension
   theory. **Information gain:** a proven equivalence would connect the
   extension's now-established discrete spectrum to zeta zeros; a mismatch
   would expose the remaining obstruction. **Design/falsification:**
   compute the two weighted reproducing vectors and cosine image in source
-  coordinates, then compare equation (3) in HP-95.110 with evaluator
+  coordinates, then compare HP-95.110's equation (3) with evaluator
   zeros without assuming critical-line zeros. **Dependencies:** HP-95.14,
-  .19–.20, .76, .88–.90, .104–.110. **Acceptance:** a two-way spectral correspondence with
+  .19–.20, .76, .88–.90, .104–.111. **Acceptance:** a two-way spectral correspondence with
   multiplicity, or a rigorous obstruction. **Verification:** prove domain
   membership and convergence of every evaluator expansion; compact
   resolvent and sign symmetry alone do not count.

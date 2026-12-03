@@ -91,9 +91,10 @@ belongs to `ker(S_0^*-t)`, which HP-95.109 proves is spanned by `k_t`; its
 von Neumann boundary coefficients must agree, so (2) forces
 `Delta_a(t)=0`. HP-95.109 gives compact resolvent and simple eigenspaces,
 so the real zero set of `Delta_a` is exactly the simple discrete spectrum.
-In particular `Delta_a` is not identically zero. This statement concerns
-real zeros only; no claim is made about its nonreal zeros or analytic zero
-multiplicities.
+In particular `Delta_a` is not identically zero. HP-95.111 subsequently
+extends the boundary equation to complex parameters and proves all zeros
+of `Delta_a` are real. Analytic multiplicities of these zeros remain
+undetermined.
 
 ## What remains before a Hilbert–Pólya correspondence
 

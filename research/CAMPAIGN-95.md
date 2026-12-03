@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.111 — Real-rootedness of the extension characteristic
+
+The boundary-coefficient equation in HP-95.110 extends to every complex
+parameter: `k_lambda` lies in the self-adjoint extension domain iff
+`Delta_a(conjugate(lambda))=0`. Any nonreal zero would produce a nonreal
+eigenvalue, so every zero of `Delta_a` is real. Conversely its real zeros
+are exactly the extension spectrum; eigenspaces are one-dimensional.
+This is a real-rooted entire function built from the zeta-weighted source
+space, not yet identified with xi or Burnol's zero evaluators. Full
+conjugation and domain audit:
+`research/operators/HP95-111-characteristic-real-rootedness.md`.
+
+Next compare its zeros and normalization with the zeta evaluator system;
+real-rootedness alone says nothing about RH.
+
 ## HP-95.110 — Scalar characteristic equation
 
 For each complex `lambda`, the weighted source Hilbert space has a Riesz
