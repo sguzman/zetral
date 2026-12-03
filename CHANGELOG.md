@@ -4,7 +4,7 @@
 
 - Used the quotient cosine involution and Euler anticommutation to show the
   exact symmetry defect vanishes on same-parity pairs. Symmetry now reduces
-  to equality of the two even–odd adjoint blocks.
+  to the two off-diagonal adjoint inclusions, including their domains.
 - No cross-parity pairing or symmetry conclusion has been obtained. Full
   reduction and domain caveat:
   `research/operators/HP95-81-quotient-defect-parity-reduction.md`.

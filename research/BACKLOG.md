@@ -10,9 +10,10 @@ analytic theorems and from any RH implication.
 
 - **Completed structural reduction — quotient defect parity (HP-95.81).**
   The cosine involution `J` preserves the quotient domain and anticommutes
-  with `T`, so the exact defect vanishes for same-parity pairs and only the
-  even–odd block can obstruct symmetry. This follows from HP-95.20/.21 and
-  does not evaluate that block. Full proof:
+  with `T`, so the exact defect vanishes for same-parity pairs. In block
+  form, symmetry is exactly the two off-diagonal adjoint inclusions. This
+  follows from HP-95.20/.21 and does not evaluate those domains or blocks.
+  Full proof:
   `research/operators/HP95-81-quotient-defect-parity-reduction.md`.
 
 - **Selected next main campaign — Burnol quotient symmetry defect

@@ -52,6 +52,24 @@ blocks. Symmetry reduces to checking that those two densely defined blocks
 are mutual adjoints on their actual domains; parity alone does not supply
 that domain equality.
 
+More explicitly, put
+
+    D_+ = D intersect Q_+,   D_- = D intersect Q_-,
+    A = T|_(D_+):D_+ -> Q_-,
+    B = T|_(D_-):D_- -> Q_+.
+
+Both `D_+` and `D_-` are dense in their parity spaces, since the bounded
+parity projections preserve the dense domain `D`. The full operator is
+symmetric exactly when
+
+    A subset B^*,    B subset A^*.
+
+These are domain inclusions as well as action equalities. For example,
+`A subset B^*` means every `x_+ in D_+` belongs to `D(B^*)` and
+`B^* x_+ = A x_+`. This is a direct route to the acceptance criterion: prove
+the two block inclusions or find a cross-parity pair violating one of the
+corresponding inner-product identities.
+
 ## Consequences for the explicit projection defect
 
 HP-95.20's formula

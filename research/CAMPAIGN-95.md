@@ -7,8 +7,11 @@ Date opened: 2026-11-27. Status: ACTIVE.
 HP-95.21's cosine-transform involution `J` preserves the dense quotient
 domain and anticommutes with the induced Euler operator. The exact
 HP-95.20 symmetry defect therefore vanishes on same-parity pairs and is
-determined by its even–odd block. This is an exact algebraic reduction, not a
-symmetry proof or counterexample. Full derivation:
+determined by its even–odd block. With `T_(+-)` and `T_(-+)` the two
+off-diagonal restrictions, symmetry is exactly
+`T_(+-) subset T_(-+)^*` and `T_(-+) subset T_(+-)^*`, including domain
+inclusion. This is an exact algebraic reduction, not a symmetry proof or
+counterexample. Full derivation:
 `research/operators/HP95-81-quotient-defect-parity-reduction.md`.
 
 Next compute that block on explicit domain vectors, checking both domain
