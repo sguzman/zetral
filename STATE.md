@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-95.89 (2026-12-03)
+
+Cosine symmetry swaps the two local-constant Riesz vectors and commutes with
+projection onto `P_a`. The projected Gram matrix is therefore
+`[[d,c],[c,d]]` with real `c` and `d>|c|`; its two-dimensional range splits
+into one even and one odd line. In this normalized basis the HP-95.87
+cross-parity defect is the two-scalar expression (1) in the detailed note.
+Those pairings remain unknown; no symmetry conclusion follows. Details:
+`research/operators/HP95-89-parity-diagonal-boundary-channel.md`.
+
+Next compute the parity Riesz vectors/weak generator pairings in the
+weighted source model, with explicit adjoint-domain checks.
+
 ## Latest research checkpoint — HP-95.88 (2026-12-03)
 
 In the weighted source model `h(x)=e^(x/2)g(e^x)`, the two local constants

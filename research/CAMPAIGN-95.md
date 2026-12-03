@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.89 — Parity-diagonal two-dimensional defect channel
+
+The cosine involution swaps `r_1=P_P b_1` and `r_0=P_P b_0`, so their Gram
+matrix is `[[d,c],[c,d]]` with `c` real and `d>|c|`. The range splits into
+one even and one odd line. In normalized vectors `u_+,u_-`, the only
+remaining defect is
+`<k_+,u_+><u_+,A_0l_->-<A_0k_+,u_-><u_-,l_->`. The scalar pairing relation
+is unknown; the reduction is not a symmetry proof. Full derivation:
+`research/operators/HP95-89-parity-diagonal-boundary-channel.md`.
+
+Next evaluate the parity Riesz vectors and their weak generator pairings in
+the weighted source model, checking adjoint domains before integration by
+parts.
+
 ## HP-95.88 — Weighted source-space boundary Pick matrix
 
 Under HP-95.14's isometry, the two local-constant functionals on `P_a` are

@@ -8,6 +8,19 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Parity-diagonal boundary channel (HP-95.89).** Cosine symmetry forces
+  the projected residue Gram matrix to `[[d,c],[c,d]]`, `c` real,
+  `d>|c|`, and splits the rank-two channel into even/odd lines. The defect
+  reduces to the exact two-scalar relation in (1). **Question:** do these
+  scalar pairings match on the full parity domains? **Design:** characterize
+  the parity Riesz vectors in the weighted source model, prove their
+  adjoint-domain regularity or calculate the weak form directly, then test
+  the relation analytically. **Acceptance:** prove the relation on the
+  declared domains or exhibit one admissible nonzero pair. **Verification:**
+  preserve inner-product convention, domain membership, and cross-parity
+  signs; numerical samples cannot prove vanishing. Full note:
+  `research/operators/HP95-89-parity-diagonal-boundary-channel.md`.
+
 - **Weighted boundary Pick matrix (HP-95.88).** The two residue channels are
   the bounded evaluations at `±i/2` on the zeta-weighted Paley–Wiener source
   space. **Question:** compute their 2x2 Riesz/Pick matrix and the generator
