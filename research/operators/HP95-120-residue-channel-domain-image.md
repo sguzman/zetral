@@ -3,9 +3,10 @@
 Date: 2026-12-03. Status: the first two coordinates of HP-95.118's domain
 data map, `Rk`, fill `P1` exactly if and only if
 `P1 intersect K_a^perp = {0}`. The equivalence uses HP-95.114's Hilbert
-density of `D_K=Dom(A_0) intersect K_a`. This question is reduced to whether
-a two-dimensional compression of the co-Poisson projection has eigenvalue
-one. Its matrix is not evaluated, so the image dimension remains open.
+density of `D_K=Dom(A_0) intersect K_a`. The compression has eigenvalue
+one exactly when this image fails to be all of `P1`. HP-95.127 proves the
+eigenvalue-one obstruction absent at `a=1/2`, so `R(D_K)=P1` there; the
+general-scale image dimension remains open.
 
 ## Domain density transfers to the finite channel
 
@@ -77,12 +78,13 @@ codimension statements, but do not evaluate this Gram matrix. The original
 paper is available at
 <https://www2.math.ethz.ch/EMIS/journals/JTNB/2004-1/Burnol.pdf>.
 
-For a basis `b_0,b_1` of `J` consisting of the two local-constant Riesz
-vectors, the entries of `C` are computed from pairings of `P_P b_j` with
-`b_i`; equivalently (4) requires the Gram matrix of their projections into
-`Y`. HP-95.25 gives the residue Gram matrix in `L_a`, but not these
-projections. The required matrix is therefore not available from the
-current certificates.
+For a basis `beta_0,beta_1` of `J` consisting of the two local-constant
+Riesz vectors, the entries of `C` are computed from pairings of
+`P_P beta_j` with `beta_i`; equivalently (4) requires the Gram matrix of
+their projections into `Y`. HP-95.25 gives the residue Gram matrix in
+`L_a`, but not these projections. At `a=1/2`, HP-95.125 and HP-95.86
+nevertheless prove the two eigenvalues `alpha_±` lie strictly between zero
+and one, without numerically evaluating the matrix entries.
 
 ## Scope and next step
 
@@ -91,11 +93,12 @@ image and uses the actual Hilbert-dense domain. It says nothing about the
 `[P0k]` boundary coordinate or `R A_0k`; either may still make the full
 parity data image larger or smaller than this channel indicates.
 
-Next obtain the two-by-two matrix of `C` from the co-Poisson projection (or
-prove `1` is excluded without evaluating it). Then separately characterize
-the image of `R A_0` and the Green-boundary trace. Preserve the full
+At `a=1/2`, separately characterize the image of `R A_0` and the
+Green-boundary trace. At other scales, obtain the two-by-two matrix of `C`
+or prove `1` is excluded without evaluating it. Preserve the full
 rank-two-plus-residual defect in any symmetry test.
 
-This is a manual Hilbert-space deduction from HP-95.25, .87, and .114.
-No numerical eigenvalue estimate, Lean proof, independent human review,
-symmetry conclusion, or RH implication is supplied.
+The criterion is a manual Hilbert-space deduction from HP-95.25, .87, and
+.114; its `a=1/2` application is HP-95.127 plus the interval evidence in
+HP-95.125. No numerical eigenvalue bounds, Lean proof, independent human
+review, symmetry conclusion, or RH implication is supplied.

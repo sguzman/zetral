@@ -16,11 +16,14 @@ Hilbert Riesz vectors of `c_f,c_(F_+f)`, respectively, and set
     r_+=P beta_+,                    r_-=P beta_-.
 
 Then `K^perp` inside `L` is `span{beta_+,beta_-}`. The vectors
-`beta_+,beta_-` are
-nonzero, orthogonal, and have opposite `F_+` parity. The vectors `r_+,r_-`
+`beta_+,beta_-` are nonzero, orthogonal, and have opposite `F_+` parity.
+The vectors `r_+,r_-`
 are nonzero, orthogonal, and span the corresponding one-dimensional
-parity lines `P1_+,P1_-` by HP-95.89. Since `K` and `P1` are invariant
-under `F_+`, their orthogonal projections preserve these parity lines.
+parity lines `P1_+,P1_-` by HP-95.89. Nonvanishing also follows directly
+from HP-95.86: the local-constant map restricted to `P_a` is onto, so the
+Riesz vectors of its two parity combinations are nonzero. Since `K` and
+`P1` are invariant under `F_+`, their orthogonal projections preserve
+these parity lines.
 
 ## Projection formula and scalar test
 
@@ -48,28 +51,29 @@ Combining (1) with HP-95.121 gives the exact parity tests
        iff P_K r_±=0 or P_K r_± is a nonzero vector in ker(S_K^*),
 
 for any nonzero generator `p_±` of `P1_±`. The zero case is completely
-separated from the adjoint-kernel case. HP-95.122 shows that the known
-center mode can address only the even test; the odd test requires a separate
-odd adjoint-kernel analysis.
+separated from the adjoint-kernel case. HP-95.128 proves the known center
+mode lies outside `P_K(P1)`; any obstruction must come from another
+adjoint-kernel vector.
 
 ## What is still unknown
 
 HP-95.25 supplies a convergent Fredholm formula for the Gram matrix of its
 residue vectors `b_1=-beta_1,b_0=beta_0`; changing this one coordinate sign
 gives an exact norm-convergent representation for `||beta_±||^2`.
-HP-95.89 gives `||r_±||^2=d±c`, but the Fredholm/projection quantities
-`d,c` have not been evaluated. Thus (1) does not yet decide whether either
-projection vanishes. Even when nonzero, it does not prove that the vector
-lies in `ker(S_K^*)`.
+HP-95.89 gives `||r_±||^2=d±c`, but the numerical values of the
+Fredholm/projection quantities `d,c` remain unevaluated. HP-95.125 proves
+`alpha_±<1` at `a=1/2`; together with `alpha_±>0` from HP-95.86, (2) shows
+both vectors `P_Kr_±` are nonzero at this scale. Whether either lies in
+`ker(S_K^*)` remains open.
 
 ## Verification and next step
 
 The formula is finite-dimensional orthogonal projection using the exact
 Riesz representation of `ker Gamma`; equations (1)–(2) are direct inner
 product calculations. This is a manual derivation from HP-95.25, .87,
-.89, .120-.122. No numerical evaluation, Lean proof, independent human
-review, derivative-range conclusion, self-adjointness, or spectral
-correspondence is claimed.
+.89, .120-.122. HP-95.125 adds a rigorous interval upper bound on
+`alpha_±` at `a=1/2`, but no exact ratio values, Lean proof, independent
+human review, self-adjointness, or spectral correspondence are claimed.
 
 Burnol's notation matters for the open scalar test: Proposition 2.2 defines
 the zero evaluators `Y^a_{rho,k}` in `L_a`, while the `Z^a_{rho,k}` in
@@ -84,7 +88,7 @@ See the primary statements in Burnol 2004, Proposition 2.2 and Theorem 3.1
 (pp. 71–72):
 <https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf>.
 
-Next evaluate `alpha_±` with the Fredholm series and rigorous tails, or
-prove `beta_±` cannot belong to `P_a` by a Mellin zero-evaluator argument.
-Then test the nonzero vectors from (1) against the parity components of
-`ker(S_K^*)` using the weighted derivative-domain description.
+Next test the nonzero vectors `P_Kr_±` at `a=1/2` against the parity
+components of `ker(S_K^*)` using the weighted derivative-domain
+description. Exact scalar values remain useful but are not needed to know
+these vectors are nonzero at this scale.

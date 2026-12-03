@@ -1,10 +1,9 @@
 # HP-95.122 — Parity localization of the derivative-range obstruction
 
 Date: 2026-12-03. Status: the known center-evaluation vector in
-`ker(S_K^*)` is cosine-even. Its contribution to HP-95.121's
-finite-dimensional obstruction can therefore occur only in the even line of
-`P1`. The odd line is still unresolved: it can fail through a zero
-projection or through a different odd vector in `ker(S_K^*)`.
+`ker(S_K^*)` is cosine-even, but HP-95.128 proves it is orthogonal to
+`P_K(P1)` and contributes no obstruction there. Other even modes and all
+odd adjoint-kernel modes remain unresolved.
 
 ## Setup
 
@@ -30,9 +29,10 @@ anticommutes with `F` on its invariant domain, so the adjoint kernel is
 `F`-invariant and splits into even and odd parts.
 
 For any `p` in either parity line of `P1`, `P_Kp` has the same parity as
-`p`. Therefore the particular known mode `span{y_0}` can meet
-`P_K(P1)` only through `P_K(P1_+)`; it cannot be the nonzero projection of
-an odd residue vector.
+`p`. Thus the known mode could meet the image only through
+`P_K(P1_+)` by parity. HP-95.128 sharpens this: `y_0` is not in
+`K1=K_a orthogonal-complement K0`, while `P_K(P1)` is contained in `K1`.
+So it meets neither parity image.
 
 ## Exact residual possibilities
 
@@ -45,13 +45,11 @@ For `p_- in P1_-`, membership in this complement is equivalent to either
 is exactly `p_- in P1 intersect K_a^perp`, already part of HP-95.120's
 unresolved residue-projection test. The center mode does not explain either
 case. For `p_+ in P1_+`, the same alternatives hold in the even sector;
-the center mode is one possible nonzero value, but equality
-`P_Kp_+ in span{y_0}` has not been shown.
+HP-95.128 rules out the known center vector as a nonzero value of `P_Kp_+`.
 
-Consequently the center evaluator contributes at most one dimension to the
-range obstruction, and only in even parity. This is a localization of a
-known obstruction, not a determination of the full adjoint kernel or the
-range dimension.
+Consequently the center evaluator contributes zero dimensions to the
+projected range obstruction. This does not determine the full adjoint
+kernel or the range dimension.
 
 ## Verification and next step
 
@@ -60,7 +58,7 @@ The parity statements follow from the unitary involution, its invariance of
 projection matrix, numerical computation, Lean proof, independent human
 review, symmetry conclusion, or spectral correspondence is supplied.
 
-Next determine the two scalar projections `P_Kp_+` and `P_Kp_-`, or prove
-that `ker(S_K^*)` has no odd component and that its even component is
-`span{y_0}`. Keep the zero-projection case separate and use HP-95.120's
-two-dimensional compression criterion rather than inferring injectivity.
+Next characterize other vectors in `ker(S_K^*)`, including its odd part.
+HP-95.127 settles the zero-projection case at `a=1/2`; do not infer that
+the derivative image is onto merely because the known center mode misses
+the projected residue channel.

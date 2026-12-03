@@ -35,12 +35,12 @@ term is negative semidefinite; the resulting metric is positive definite
 because (1) is exactly the Hilbert quotient norm. No numerical conditioning
 estimate is asserted.
 
-There is a direct route to a basis for `P1`. Let `b_1,b_0 in H` be the
+There is a direct route to a basis for `P1`. Let `beta_1,beta_0 in H` be the
 Riesz representatives of the two local-constant functionals
-`f -> c_f` and `f -> c_(F_+f)` from HP-95.25. Their restrictions to `P` have
+`f -> c_f` and `f -> c_(F_+f)` from HP-95.86. Their restrictions to `P` have
 Riesz representatives
 
-    r_1=P_P b_1,    r_0=P_P b_0.
+    r_1=P_P beta_1,    r_0=P_P beta_0.
 
 The surjectivity in HP-95.86 implies `r_1,r_0` are independent and
 `P1=span{r_1,r_0}`. If `B:C^2 -> H` maps the standard basis to `r_1,r_0`,
@@ -49,9 +49,14 @@ formula
 
     R = B (B^* B)^(-1) B^*.
 
-The remaining analytic task is to evaluate these projected residue vectors
-and their pairings with `A_0 k`; HP-95.25's ambient residue Gram matrix alone
+The remaining analytic task is to evaluate these projected local-constant
+Riesz vectors and their pairings with `A_0 k`; HP-95.25's ambient residue Gram matrix alone
 does not supply `B^*B` because it does not calculate the `P_a` projection.
+
+Notation correction: HP-95.25 uses `b_1,b_0` for residue Riesz vectors,
+with `b_1=-beta_1` and `b_0=beta_0`. This section's `beta_j` are the
+Riesz vectors of the positive local-constant functionals; apply this sign
+change when importing HP-95.25 formulas.
 
 ## Exact defect formula
 

@@ -9,8 +9,9 @@ exact orthogonal-complement criterion. With
 
 Moreover `ker(S_K^*)` is nonzero: the Riesz vector of completed Mellin
 evaluation at the center `s=1/2` lies in it. This proves the full range
-`A_0(D_K)` is not dense in `K_a`, but does not determine the projected
-range `R A_0(D_K)`: the central evaluator need not lie in `P_K(P1)`.
+`A_0(D_K)` is not dense in `K_a`. HP-95.128 proves this known central
+mode does not lie in `P_K(P1)`, so it contributes no obstruction to the
+projected range. Other even or odd adjoint-kernel modes remain possible.
 
 ## The zero-adjoint mode
 
@@ -52,19 +53,18 @@ The left side is finite-dimensional. Consequently `R A_0(D_K)` is all of
 `K1=K_a orthogonal-complement K0 inside K_a`, since every `p in P1` is
 orthogonal to `K0`.
 
-The vector `y_0` shows that `ker(S_K^*)` itself is nonzero, but supplies a
-missing `P1` direction only if some nonzero `p in P1` has `P_Kp` in that
-kernel. The present results do not show this. In particular, non-density of
-`Ran(S_K)` cannot be silently transferred through the finite-rank
-projection `R`.
+The vector `y_0` shows that `ker(S_K^*)` itself is nonzero, but HP-95.128
+shows it cannot equal `P_Kp` for nonzero `p in P1`. In particular,
+non-density of `Ran(S_K)` cannot be silently transferred through the
+finite-rank projection `R`.
 
 ## Limits and next step
 
 This rules out a full-range assumption for the generator on `K_a` and
 reduces the projected derivative-channel question to the intersection in
-(1). Determine `ker(S_K^*)` beyond the central mode, or evaluate
-`P_K(P1)` against its zero eigenspace. Then use HP-95.120's `Rk` criterion
-and HP-95.118's Green coordinate to assess the full domain-data image.
+(1). Determine `ker(S_K^*)` beyond the central mode, especially its odd
+part. Then use HP-95.127's `Rk` result and HP-95.118's Green coordinate to
+assess the full domain-data image.
 
 Manual derivation from HP-95.12, .99, and .114 plus the standard adjoint
 criterion. No Lean proof, graph-core approximation, numerical computation,

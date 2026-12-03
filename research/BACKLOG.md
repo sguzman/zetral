@@ -6,41 +6,72 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.127 residue-channel domain image (2026-12-03):** At `a=1/2`,
+`R(D_K)=P1`; the actual Sonine operator domain fills the full
+two-dimensional residue channel. HP-95.86 gives `alpha_±>0`, while the
+HP-95.125 interval values give `alpha_±<1`, so the parity eigenvalues of
+HP-95.120's compression are strictly below one. Details:
+`research/operators/HP95-127-residue-domain-image-at-half.md`.
+
+- **Question/hypothesis:** determine the image of the remaining `R A_0k`
+  derivative coordinate and Green-boundary trace, then test the full
+  quotient defect.
+- **Prerequisites/dependencies:** HP-95.113, .118-.127; actual operator
+  domain and weighted adjoint equations.
+- **Information gain/design:** exploit full surjectivity of `Rk` at
+  `a=1/2` to isolate the other image coordinates; retain the `K0` residual.
+- **Acceptance/verification:** characterize the actual data image and prove
+  full defect vanishing or produce an admissible pair with nonzero defect.
+
+**HP-95.128 central adjoint-mode exclusion (2026-12-03):** The known center
+evaluator is nonzero on `K0`, whereas `P_K(P1)` is orthogonal to `K0`; hence
+that adjoint mode cannot obstruct the projected derivative channel, at any
+`0<a<1`. Other even and odd modes remain open.
+
+- **Question/hypothesis:** characterize the remaining `ker(S_K^*)`, with
+  special attention to odd parity, and decide whether it intersects
+  `P_K(P1)`.
+- **Prerequisites/dependencies:** HP-95.121, .122, .127, .128; the weighted
+  Mellin source equation and domain adjoint characterization.
+- **Information gain/design:** derive the adjoint ODE/distribution equation
+  in each parity and use the co-Poisson three-moment witness to eliminate
+  the known central mode from further calculations.
+- **Acceptance/verification:** exact description of the relevant kernel
+  components or a rigorous nonzero intersection witness, with domain
+  regularity and completeness justified.
+
 **HP-95.125 parity Mellin values (2026-12-03):** At `a=1/2`, rigorous Arb
 evaluation at the first zeta zero gives nonzero even and odd Mellin values.
-This proves `beta_± notin P_a` and `alpha_±<1`, but does not determine
-`P_(P_a)beta_±`:
-zero projection is equivalent to `beta_± in Y_a`, a closed-span membership
-question. Details:
+This proves `alpha_±<1`. HP-95.86 independently proves
+`alpha_±>0` for every scale, so `0<alpha_±<1` at `a=1/2` and the
+corresponding `K_a` projections are nonzero. Details:
 `experiments/results/hp95-125-parity-projection-witness.txt`.
 
-- **Question/hypothesis:** determine whether either parity Riesz vector lies
-  in `Y_a`, or compute its projection onto `P_a` directly.
-- **Prerequisites/dependencies:** HP-95.121-.125; full zero-evaluator span
-  characterization or a convergent projection algorithm with error bound.
-- **Information gain/design:** use the full Gram/frame geometry of the
-  evaluator family; a finite set of nonzero values cannot settle membership
-  in the closed span. Then test any nonzero projected vector against
-  `ker(S_K^*)`.
-- **Acceptance/verification:** exact closed-span proof or certified
-  projection norm bounds. Keep projection nonvanishing separate from
-  adjoint-kernel membership and quotient symmetry.
+- **Question/hypothesis:** determine whether either parity Riesz vector's
+  nonzero `K_a` projection lies in `ker(S_K^*)` and obstructs the derivative
+  channel.
+- **Prerequisites/dependencies:** HP-95.86, .121-.125; weighted
+  source-domain adjoint equation and parity decomposition.
+- **Information gain/design:** use `0<alpha_±<1` at `a=1/2` to obtain the
+  explicit nonzero `P_Kr_±`. HP-95.128 eliminates the known center mode;
+  characterize any remaining even modes and solve the odd adjoint equation.
+- **Acceptance/verification:** exact adjoint-domain argument or rigorous
+  evaluation proving membership/nonmembership in each parity. Keep this
+  separate from quotient symmetry.
 
 **HP-95.126 parameter-dependent projection / small-window asymptotics
-(candidate, not yet active):** Could the parity projection norm vary
-real-analytically with the window parameter after unitary dilation to a
-fixed Hilbert space, allowing a small-window asymptotic to prove generic
-nonvanishing? HP-95.125 establishes `alpha_±<1` at one scale, which can
-exclude the identity `alpha_±(a) == 1` if analyticity is established, but
-does not establish `alpha_±>0` or nonzero projection.
+(candidate, not yet active):** HP-95.86 proves `alpha_±(a)>0` for every
+scale, while HP-95.125 proves `alpha_±(1/2)<1`. Can analytic dependence of
+`alpha_±(a)` establish `alpha_±(a)<1` generically, making the `K_a`
+projection nonzero on a generic set, or can a small-window asymptotic do so?
 
 - **Prerequisites/dependencies:** HP-95.25, .89, .123-.125; a fixed-space
   representation of `Y_a` and the zero-evaluator family; analytic-family
   results for the associated closed-span projections.
-- **Information gain/design:** derive the dilated evaluator Gram operator,
-  prove its range/closure varies analytically (or identify why it does
-  not), then compute the leading small-window asymptotic of
-  `||P_(P_a)beta_±||²` with a rigorous remainder.
+- **Information gain/design:** derive the dilated evaluator Gram operator
+  or Fredholm formula for `alpha_±`; prove analytic dependence (or identify
+  why it fails), then derive a small-window asymptotic with rigorous
+  remainder if needed.
 - **Acceptance/verification:** prove a valid analytic projection-family
   theorem and an asymptotic with nonzero leading coefficient, or give a
   counterexample to the required analyticity. Discrete-zero conclusions
@@ -52,9 +83,9 @@ does not establish `alpha_±>0` or nonzero projection.
 
 **HP-95.124 finite witness criterion (2026-12-03):** By
   `P_a=Y_a^perp`, the zero values for every jet characterize membership of
-  `beta_±` in `P_a`; nonzero values only prove the vector is not in `P_a`.
-  They do not decide whether it lies in `Y_a` (equivalently, has zero
-  projection onto `P_a`).
+  `beta_±` in `P_a`; a nonzero value proves `alpha_±<1`, but by itself
+  does not prove `alpha_±>0`. HP-95.86 supplies the independent strict
+  lower bound through surjectivity of the local-constant map on `P_a`.
 Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
@@ -65,37 +96,39 @@ Details:
   interval for a zero (now locally verified for the first zero) and
   rigorous Fredholm-series arithmetic with tails.
 - **Information gain/design:** interval-evaluate the HP-95.26 expression
-  at one zero; a result excluding zero settles `alpha_±<1` for that parity,
-  but does not prove the projection itself is nonzero.
+  at one zero; a result excluding zero settles `alpha_±<1` for that parity.
+  Combined with HP-95.86 this gives `0<alpha_±<1` and nonzero projection
+  into `K_a`.
   Use the zero only as an external comparison point, not as construction
   data. Local root evidence:
   `experiments/results/hp95-124-first-zero-local.txt`.
-- **Acceptance/verification:** complete for the `alpha_±<1` criterion:
-  reproducible enclosures exclude zero. Projection nonvanishing remains
-  open because the vector may lie in `Y_a`.
+- **Acceptance/verification:** complete for `alpha_±<1` at `a=1/2`:
+  reproducible enclosures exclude zero. Combined with HP-95.86, the parity
+  projections into both `P_a` and `K_a` are nonzero at this scale.
 
-**HP-95.123 parity projection formula (2026-12-03):** For
-`b_±=(b_1±b_0)/sqrt(2)` and `r_±=P_(P_a)b_±`,
-`P_K r_±=r_±-alpha_±b_±`, where
-`alpha_±=||r_±||²/||b_±||²`. Zero projection is exactly `alpha_±=1`;
-otherwise adjoint-kernel membership is still required. Details:
+**HP-95.123 parity projection formula (2026-12-03):** For the local-
+constant Riesz vectors `beta_±=(beta_1±beta_0)/sqrt(2)` and
+`r_±=P_(P_a)beta_±`,
+`P_Kr_±=r_±-alpha_±beta_±`, where
+`alpha_±=||r_±||²/||beta_±||²`. Zero projection into `K_a` is exactly
+`alpha_±=1`; at `a=1/2` HP-95.127 proves `P_Kr_± != 0`. Details:
 `research/operators/HP95-123-parity-projection-scalars.md`.
 
 - **Question/hypothesis:** evaluate the exact ratios and determine whether
   either nonzero projected line lies in `ker(S_K^*)`.
 - **Prerequisites/dependencies:** HP-95.25, .87, .89, .120-.123; weighted
   source-domain adjoint equation.
-- **Information gain/design:** use the norm-convergent Fredholm formula
-  for `||b_±||²` and evaluate `||r_±||²`; alternatively rule out
-  `b_± in P_a` via zero-evaluator data. Then solve the parity adjoint test.
+- **Information gain/design:** compute exact ratios if useful, then solve
+  the parity adjoint test for the already nonzero `P_Kr_±` at `a=1/2`.
 - **Acceptance/verification:** rigorous scalar bounds/equalities with tail
   control, plus an exact adjoint-domain argument for nonzero projections.
   Do not treat positivity of the Gram matrix as a value for either ratio.
 
 **HP-95.122 parity localization (2026-12-03):** The known center-evaluation
-mode is cosine-even, so it can obstruct only the even line of `P1`. The odd
-line remains open through zero projection or another odd adjoint-kernel
-vector. Details: `research/operators/HP95-122-parity-localization-of-derivative-obstruction.md`.
+mode is cosine-even. HP-95.128 proves it is orthogonal to `P_K(P1)` and
+contributes no projected range obstruction. Other even and odd modes
+remain open. Details:
+`research/operators/HP95-122-parity-localization-of-derivative-obstruction.md`.
 
 - **Question/hypothesis:** determine the even/odd pieces of
   `P_K(P1) intersect ker(S_K^*)`, separating zero projections from
@@ -113,16 +146,16 @@ vector. Details: `research/operators/HP95-122-parity-localization-of-derivative-
 **HP-95.121 criterion (2026-12-03):** The orthogonal complement of
 `R A_0(D_K)` in `P1` consists exactly of `p` with `P_Kp in ker(S_K^*)`.
 The center evaluator `M(f)(1/2)` supplies a nonzero vector in this adjoint
-kernel, but whether it lies in the projected residue channel is unknown.
+kernel, but HP-95.128 proves it misses the projected residue channel.
 Details: `research/operators/HP95-121-derivative-channel-range.md`.
 
-- **Question/hypothesis:** does `P_K(P1)` intersect the zero eigenspace of
-  `S_K^*`, and what is the full intersection dimension?
+- **Question/hypothesis:** do other even or odd vectors in `ker(S_K^*)`
+  intersect `P_K(P1)`, and what is the full intersection dimension?
 - **Prerequisites/dependencies:** HP-95.12, .99, .114, .118-.121; exact
   projection geometry between `K_a` and `P1`.
 - **Information gain/design:** the intersection dimension is exactly the
-  codimension of the `R A_0(D_K)` image. Compute the central evaluator's
-  projection or characterize `ker(S_K^*)` by the weighted source equation.
+  codimension of the `R A_0(D_K)` image. The known center mode is excluded;
+  characterize the remaining kernel by the weighted source equation.
 - **Acceptance/verification:** prove the intersection dimension or give
   explicit basis vectors; verify evaluator continuity/nonvanishing,
   adjoint-domain identity and projection membership. Do not transfer
@@ -130,8 +163,8 @@ Details: `research/operators/HP95-121-derivative-channel-range.md`.
 
 **HP-95.120 criterion (2026-12-03):** The `Rk` coordinate of the actual
 Sonine operator domain fills `P1` iff the compression
-`P_(K_a^perp)P_(P_a)|_(K_a^perp)` has no eigenvalue one. HP-95.114 supplies
-the domain-density step; the two-by-two matrix is not evaluated. Details:
+`P_(K_a^perp)P_(P_a)|_(K_a^perp)` has no eigenvalue one. HP-95.127 proves
+this at `a=1/2`; the general-scale matrix remains open. Details:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 
 - **Question/hypothesis:** does this positive contraction have eigenvalue
@@ -139,8 +172,8 @@ the domain-density step; the two-by-two matrix is not evaluated. Details:
 - **Prerequisites/dependencies:** HP-95.25, .86, .87, .114, .118-.120;
   exact Riesz vectors of the two local-constant functionals.
 - **Information gain/design:** no eigenvalue one proves `R(D_K)=P1`; an
-  eigenvalue-one vector identifies a missing residue direction. Derive the
-  matrix from `P_P b_j` pairings or from the evaluator-space orthogonal
+  eigenvalue-one vector identifies a missing residue direction. For other
+  scales, derive the matrix from `P_P beta_j` pairings or from the evaluator-space orthogonal
   projection, preserving the exact Gram metric. Equivalently prove that
   `P_Y b_0,P_Y b_1` have positive-definite Gram matrix.
 - **Acceptance/verification:** an exact determinant/positivity argument or

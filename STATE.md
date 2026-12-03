@@ -1,54 +1,80 @@
 # Research state
 
-## Latest parity Mellin-value evaluation — HP-95.125 (2026-12-03)
+## Latest adjoint-kernel intersection audit — HP-95.128 (2026-12-03)
 
-At the scale `a=1/2`, 192-bit Arb evaluation of the HP-95.26 Fredholm
-expressions, with analytic source, kernel, Neumann and Mellin tails, gives
-nonzero even and odd zero-jet values at the first zeta zero. This proves
-`beta_± notin P_a`, hence `alpha_±<1`, but does not prove
-`P_(P_a)beta_± != 0`: zero projection means membership in the closed span
-`Y_a`, which is not excluded by individual values. The exact command and enclosures are in
+For every `0<a<1`, the center Mellin evaluator is nonzero on
+`K0=K_a intersect P_a`. Since `P_K(P1)` is orthogonal to `K0`, the known
+center vector in `ker(S_K^*)` does not lie in the projected residue channel
+and contributes no obstruction to `(R A_0(D_K))^perp`. Other even and odd
+adjoint-kernel vectors remain possible. Proof:
+`research/operators/HP95-128-center-mode-excluded-from-projected-channel.md`.
+
+Next characterize the rest of `ker(S_K^*)`, especially its odd part, while
+retaining the `K0` Green residual in quotient symmetry tests.
+
+## Latest residue-channel domain image — HP-95.127 (2026-12-03)
+
+At `a=1/2`, HP-95.120's compression has eigenvalues `alpha_±`. HP-95.86
+gives `alpha_±>0`; the certified HP-95.125 Mellin values give
+`alpha_±<1`. Hence `R(D_K)=P1`: the actual Sonine operator domain fills
+the two-dimensional residue channel at this scale. This does not decide
+the derivative-coordinate image, full quotient symmetry, or spectral
+correspondence. Proof: `research/operators/HP95-127-residue-domain-image-at-half.md`.
+
+Next characterize `R A_0(D_K)` and the Green-boundary trace while retaining
+the `K0` residual from HP-95.113.
+
+## Latest parity projection scalars — HP-95.125 (2026-12-03)
+
+HP-95.86 structurally proves `P_(P_a)beta_± != 0` for both parities at
+every `0<a<1`, because the local-constant map restricted to `P_a` is onto.
+At `a=1/2`, 192-bit Arb evaluation of the HP-95.26 Fredholm expressions,
+with analytic source, kernel, Neumann and Mellin tails, gives nonzero even
+and odd zero-jet values at the first zeta zero. This proves
+`beta_± notin P_a`, hence `alpha_±<1`; combined with the structural lower
+bound, `0<alpha_±<1` and `P_K r_± != 0` at this scale. The exact command and enclosures are in
 `experiments/results/hp95-125-parity-projection-witness.txt`; the C evaluator
 is `experiments/hp95-124-fredholm-witness.c`. A parity check caught and
-corrected a residue/Riesz sign mismatch. Projection status, adjoint-kernel
-membership, quotient symmetry and spectral correspondence remain unresolved.
+corrected a residue/Riesz sign mismatch. Whether those vectors lie in
+`ker(S_K^*)`,
+quotient symmetry and spectral correspondence remain unresolved.
 
-Next address membership of each Riesz vector in `Y_a` or directly evaluate
-its projection onto `P_a`, then continue the independent operator-domain
-symmetry analysis.
+Next test the explicit nonzero `P_K r_±` vectors against `ker(S_K^*)`, and
+continue the independent operator-domain symmetry analysis.
 
-## Latest nonzero-projection witness criterion — HP-95.124 (2026-12-03)
+## Projection-witness audit — HP-95.124 (2026-12-03)
 
-The prior proposed criterion was reversed in its projection conclusion:
+The prior proposed criterion was invalid in its implication from a
+nonzero Mellin value to nonzero projection (that fact instead follows from
+HP-95.86):
 nonzero zero-jet evaluation shows `beta_± notin P_a` and hence
-`alpha_±<1`, but it does not imply nonzero `P_a` projection.
-HP-95.125 computes both parity values at the first comparison zero for
-`a=1/2`, but the projection question remains open. Details:
+`alpha_±<1`. Together with HP-95.86's `alpha_±>0`, HP-95.125 gives
+`0<alpha_±<1` at `a=1/2`. Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
-Determine closed-span membership in `Y_a` or directly compute the
-projection; comparison-zero evidence is in
-`experiments/results/hp95-124-first-zero-local.txt`.
+Test the nonzero `P_K r_±` vectors against `ker(S_K^*)`; comparison-zero
+evidence is in `experiments/results/hp95-124-first-zero-local.txt`.
 
 ## Latest parity projection formulas — HP-95.123 (2026-12-03)
 
 Each parity projection of the two-dimensional residue channel into `K_a`
-is `P_K r_±=r_±-alpha_±b_±`, with
-`alpha_±=||r_±||²/||b_±||² in (0,1]`. It vanishes exactly when
-`alpha_±=1`, the parity-specific eigenvalue-one case of HP-95.120. The
-scalars and nonzero projected-vector membership in `ker(S_K^*)` remain
-unknown. Details: `research/operators/HP95-123-parity-projection-scalars.md`.
+is `P_K r_±=r_±-alpha_±beta_±`, with
+`alpha_±=||r_±||²/||beta_±||² in (0,1]`. It vanishes exactly when
+`alpha_±=1`, the parity-specific eigenvalue-one case of HP-95.120. At
+`a=1/2`, `0<alpha_±<1`, so these K projections are nonzero; exact ratios
+and membership in `ker(S_K^*)` remain unknown. Details:
+`research/operators/HP95-123-parity-projection-scalars.md`.
 
 Evaluate the two Fredholm ratios and keep zero projection separate from
 adjoint-kernel membership.
 
 ## Latest parity localization — HP-95.122 (2026-12-03)
 
-The known center-evaluation vector in `ker(S_K^*)` is cosine-even. Thus its
-contribution to HP-95.121's derivative-range obstruction can occur only in
-the one-dimensional even part of `P1`. The odd part remains open through
-either a zero projection (HP-95.120) or a different odd adjoint-kernel
-vector. Details: `research/operators/HP95-122-parity-localization-of-derivative-obstruction.md`.
+The known center-evaluation vector in `ker(S_K^*)` is cosine-even, but
+HP-95.128 proves it is orthogonal to `P_K(P1)`. It contributes no
+obstruction to the projected derivative range; other even and odd modes
+remain open. Details:
+`research/operators/HP95-122-parity-localization-of-derivative-obstruction.md`.
 
 Next evaluate the even and odd projections separately and keep zero
 projection distinct from a nonzero adjoint-kernel obstruction.
@@ -59,11 +85,11 @@ The orthogonal complement of `R A_0(D_K)` in `P1` is exactly
 `{p in P1 : P_Kp in ker(S_K^*)}`, where `S_K=A_0|D_K` on `K_a`. The
 adjoint kernel is nonzero: the center evaluator `M(f)(1/2)` gives a
 nonzero vector in `ker(S_K^*)`. This proves `A_0(D_K)` is not dense in
-`K_a`, but does not tell whether this zero mode intersects `P_K(P1)`.
+`K_a`; HP-95.128 proves this mode misses `P_K(P1)`.
 Details: `research/operators/HP95-121-derivative-channel-range.md`.
 
-Next evaluate this finite-dimensional intersection and continue the
-derivative and Green-boundary image analysis.
+Next characterize any other adjoint-kernel vectors that could meet
+`P_K(P1)`, then continue the derivative and Green-boundary image analysis.
 
 ## Latest domain-image criterion — HP-95.120 (2026-12-03)
 
@@ -71,14 +97,14 @@ The residue coordinate `Rk` fills the two-dimensional channel `P1` on
 `D_K=Dom(A_0) intersect K_a` exactly when
 `P1 intersect K_a^perp={0}`. By HP-95.114 density, this is equivalent to
 the two-dimensional compression `C=P_(K_a^perp) P_(P_a)|_(K_a^perp)`
-having no eigenvalue one. Its matrix remains unevaluated; the domain-image
-dimension is open. Details:
+having no eigenvalue one. HP-95.127 proves this at `a=1/2`, so
+`R(D_K)=P1` there; the general-scale image dimension remains open. Details:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 
-Equivalently, the two residue vectors projected onto the zero-evaluator
-span must have a positive-definite Gram matrix; these projections remain
-unknown. HP-95.121 now gives a separate adjoint-kernel criterion for the
-`R A_0k` image; its projected center mode is unresolved.
+Equivalently, the projections of the local-constant Riesz vectors into the
+zero-evaluator span have a positive-definite Gram matrix at `a=1/2`.
+HP-95.121 gives a separate adjoint-kernel criterion for the `R A_0k`
+image; other adjoint modes remain to be characterized.
 
 ## Latest quotient parity reduction — HP-95.119 (2026-12-03)
 

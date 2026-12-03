@@ -1,29 +1,52 @@
 # Research history
 
+## 2026-12-03 — HP-95.128 Central adjoint mode excluded from projected channel
+
+For every `0<a<1`, selected a smooth co-Poisson source with vanishing
+zeroth and first moments but nonzero half-moment. Its image lies in
+`K0=K_a intersect P_a` and has nonzero center Mellin value. Therefore the
+center Riesz vector is not in `K1=K_a orthogonal-complement K0`, whereas
+`P_K(P1)` is contained in `K1`; the known center mode contributes no
+obstruction to the projected derivative range. Other adjoint-kernel modes
+remain open. Proof:
+`research/operators/HP95-128-center-mode-excluded-from-projected-channel.md`.
+
+## 2026-12-03 — HP-95.127 Full residue-coordinate image at half scale
+
+Combined HP-95.86's onto local-constant map on `P_a` with HP-95.125's
+certified first-zero parity values. These imply the two parity eigenvalues
+of HP-95.120's compression satisfy `0<alpha_±<1` at `a=1/2`; consequently
+the actual Sonine-domain map `R(D_K)` fills the full two-dimensional `P1`
+channel. This is qualitative exact surjectivity; the individual `alpha`
+values are not numerically enclosed. The derivative coordinate, `K0`
+Green residual, quotient symmetry and spectral correspondence remain open.
+Proof: `research/operators/HP95-127-residue-domain-image-at-half.md`.
+
 ## 2026-12-03 — HP-95.125 Certified parity Mellin values and projection audit
 
 Locally compiled and ran an Arb/FLINT evaluator in the pinned `.#hp03` Nix
 shell. At `a=1/2`, rigorous intervals with analytic source, kernel,
 Neumann and Mellin tails exclude zero for both parity Mellin evaluations
 at the first zeta zero. This proves both Riesz vectors are outside `P_a`
-and hence `alpha_±<1`, but does not determine their projection onto
-`P_a=Y_a^perp`: zero
-projection is equivalent to membership in the closed span `Y_a`, and
-individual evaluations do not decide that. A parity audit corrected the
-sign convention between HP-95.25 residue vectors and HP-95.123
-local-constant Riesz vectors. A separate audit rejected the initial
-reversed-complement inference. No projection, adjoint-kernel membership,
-quotient symmetry, Hilbert–Pólya spectral correspondence or RH result is
-established. Evidence: `experiments/results/hp95-125-parity-projection-witness.txt`.
+and hence `alpha_±<1`. HP-95.86 independently proves `alpha_±>0` at every
+scale; thus `0<alpha_±<1` and the associated `K_a` projections are nonzero
+at `a=1/2`. A parity audit corrected the sign convention between HP-95.25
+residue vectors and HP-95.123 local-constant Riesz vectors. The projection
+audit rejected the direct finite-witness inference, while recognizing the
+independent HP-95.86 proof of nonvanishing. Adjoint-kernel membership,
+quotient symmetry, Hilbert–Pólya spectral correspondence and RH remain
+unresolved. Evidence:
+`experiments/results/hp95-125-parity-projection-witness.txt`.
 
 ## 2026-12-03 — HP-95.124 Finite witness criterion for nonzero projection
 
-- The proposed implication was reversed: zero values for every jet
-  characterize membership in `P_a`, while zero projection onto `P_a`
-  means membership in the closed span `Y_a`. A nonzero value does not rule
-  out that closed-span membership.
+- The proposed implication from a nonzero value to nonzero projection was
+  invalid: zero values for every jet characterize membership in `P_a`,
+  while zero projection onto `P_a` means membership in the closed span
+  `Y_a`. HP-95.86 independently proves that projection nonzero.
 - HP-95.26 parity values were later evaluated with rigorous tails and both
-  exclude zero; this only proves the Riesz vectors lie outside `P_a`.
+  exclude zero; this proves `alpha_±<1`, complementing HP-95.86's strict
+  positivity to give `0<alpha_±<1` at `a=1/2`.
   Evidence:
   `experiments/results/hp95-124-first-zero-local.txt`. Full criterion:
   `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
@@ -31,20 +54,19 @@ established. Evidence: `experiments/results/hp95-125-parity-projection-witness.t
 ## 2026-12-03 — HP-95.123 Parity-resolved projection formulas
 
 - Expressed each projection of the residue channel into `K_a` as
-  `P_Kr_±=r_±-alpha_±b_±`, with an exact scalar ratio of projected to
-  ambient Riesz norms.
+  `P_Kr_±=r_±-alpha_±beta_±`, with an exact scalar ratio of projected to
+  ambient local-constant Riesz norms. HP-95.125/127 later give
+  `0<alpha_±<1` at `a=1/2`.
 - The zero-projection case is the parity-specific eigenvalue-one case of
   HP-95.120. The ratios and nonzero adjoint-kernel tests remain open. Full
   derivation: `research/operators/HP95-123-parity-projection-scalars.md`.
 
-## 2026-12-03 — HP-95.122 Center adjoint obstruction is parity-localized
+## 2026-12-03 — HP-95.122 Center adjoint mode is even
 
-- The center Mellin evaluator is fixed by the cosine involution, so its
-  known zero-adjoint mode lies in the even sector and can affect only the
-  even line of the two-dimensional residue channel.
-- The odd line remains unresolved through zero projection or a separate odd
-  adjoint-kernel mode. This narrows the question without deciding the
-  derivative range. Full derivation:
+- The center Mellin evaluator is fixed by the cosine involution. HP-95.128
+  later shows its Riesz vector is not in the projected residue channel,
+  using a co-Poisson half-moment witness in `K0`.
+- Other even and odd adjoint-kernel modes remain unresolved. Full derivation:
   `research/operators/HP95-122-parity-localization-of-derivative-obstruction.md`.
 
 ## 2026-12-03 — HP-95.84 Rational-log twists force zero endpoint values
@@ -3945,7 +3967,8 @@ those images remain to be determined. Full derivation:
 
 Reduced surjectivity of `R` on the Sonine operator domain to whether a
 two-dimensional compression of the co-Poisson projection has eigenvalue
-one. The domain-density transfer is exact; the matrix remains unevaluated.
+one. The domain-density transfer is exact; HP-95.127 later excludes the
+eigenvalue-one case at `a=1/2`, proving this residue coordinate onto there.
 This addresses one coordinate of the finite defect data only. Full note:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 
@@ -3954,8 +3977,9 @@ This addresses one coordinate of the finite defect data only. Full note:
 Characterized the orthogonal complement of `R A_0(D_K)` by the zero
 eigenspace of the adjoint on the projected residue channel. Mellin
 evaluation at `s=1/2` gives a nonzero adjoint zero mode, so the full
-Sonine-generator range is not dense; its effect after projection to `P1`
-is undetermined. Full note:
+Sonine-generator range is not dense. HP-95.128 later proves that this
+specific mode misses the projected residue channel; other adjoint modes
+remain possible. Full note:
 `research/operators/HP95-121-derivative-channel-range.md`.
 
 ## 2026-12-03 — Targeted Hilbert–Pólya literature refresh

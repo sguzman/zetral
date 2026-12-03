@@ -23,20 +23,22 @@ Interpretation: with beta_1,beta_0 the Riesz vectors of the local
 functionals c_f,c_(F_+f), respectively, and beta_+=(beta_1+beta_0)/sqrt(2),
 beta_-=(beta_1-beta_0)/sqrt(2), both Mellin evaluations exclude zero.
 Consequently neither beta_+ nor beta_- belongs to P_a=Y_a^perp, so both
-projection ratios alpha_± are strictly less than one. This does not imply
-that either P_(P_a) beta_+ or P_(P_a) beta_- is nonzero: a zero
-projection onto P_a means membership in Y_a, the closed span of all zero
-evaluators, and individual nonzero evaluations do not rule that out. In the
+projection ratios alpha_± are strictly less than one. HP-95.86 independently
+proves alpha_±>0 at every scale: the local-constant map restricted to P_a
+is onto, hence its even and odd Riesz vectors P_(P_a) beta_± are nonzero.
+Together, these facts yield 0<alpha_±<1 at a=1/2. By HP-95.123,
+P_K r_± is therefore nonzero for each parity there. In the
 HP-95.26 residue convention b_1=-beta_1 and b_0=beta_0; this sign relation
 was checked by requiring the even evaluation to be real and the odd one
 pure imaginary on the critical line. The initial mapping failed this
 parity check and was corrected before recording this output.
 
-Scope: this establishes nonzero Mellin evaluations (equivalently, nonzero
-components in Y_a) and alpha_±<1 at the one scale a=1/2. It does not
-determine whether either co-Poisson projection is itself nonzero or whether a projected vector lies in
-ker(S_K^*), establish quotient symmetry, construct a self-adjoint
-Hilbert-Polya operator, or imply RH. This is numerical computation with
+Scope: the numerical computation establishes nonzero Mellin evaluations
+and alpha_±<1 at a=1/2; HP-95.86 supplies the structural alpha_±>0
+argument. Thus both projected vectors P_K r_± are nonzero there. It does
+not determine whether either belongs to ker(S_K^*), establish quotient
+symmetry, construct a self-adjoint Hilbert-Polya operator, or imply RH.
+This is numerical computation with
 rigorous interval arithmetic and analytic error bounds, not a Lean theorem
 or an independent human proof audit.
 

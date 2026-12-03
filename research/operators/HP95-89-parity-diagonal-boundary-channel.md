@@ -4,17 +4,17 @@ Date: 2026-12-03. Status: the parity and Gram reduction is exact. The
 two-scalar expression is only the rank-two component of the full defect;
 the `K0` residual identified in HP-95.113 remains unevaluated.
 
-## Cosine action on the residue functionals
+## Cosine action on the local-constant functionals
 
 Let `F=F_+` be Burnol's unitary involution on `H=L_a`. It preserves `P_a`.
 Write `ell_1(f)=c_f` and `ell_0(f)=c_(Ff)`, with linear-first Riesz vectors
-`b_1,b_0` in `H`. Since `F` is self-adjoint and the two functionals swap
+`beta_1,beta_0` in `H`. Since `F` is self-adjoint and the two functionals swap
 under `f -> Ff`,
 
-    F b_1=b_0,    F b_0=b_1.
+    F beta_1=beta_0,    F beta_0=beta_1.
 
 The projection onto `P_a` commutes with `F`, because `P_a` is `F`-invariant.
-Thus for `r_j=P_(P_a)b_j` from HP-95.87,
+Thus for `r_j=P_(P_a)beta_j` from HP-95.87,
 
     F r_1=r_0,    F r_0=r_1.
 
@@ -77,7 +77,9 @@ The Gram symmetry follows from `F r_1=r_0` and the self-adjoint involution
 identity; strict positivity follows from independence of `r_1,r_0`. The
 two displayed boundary terms are the HP-95.87 rank-two contribution in the
 normalized parity basis; the `K0` residual is retained. No use is made of
-zeta-zero numerical data. This is a manual deduction, not machine-checked
+zeta-zero numerical data. The notation `beta_j` distinguishes these
+local-constant Riesz vectors from HP-95.25's residue vectors
+`b_1=-beta_1,b_0=beta_0`. This is a manual deduction, not machine-checked
 or independently reviewed. It evaluates neither `d,c` nor the generator
 pairings and makes no self-adjointness or spectral claim.
 
