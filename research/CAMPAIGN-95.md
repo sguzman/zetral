@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.49 — Second-multiplier-domain exclusion (2026-12-02)
+
+Plancherel and positivity exclude every HP-95.15 dual separator satisfying
+`|zeta|^2 Fh in L2`, equivalently the fourth-weight source integral is
+finite. This does not follow from the original domain, which only requires
+`zeta Fh in L2`, and no inclusion in that stronger domain is established;
+the inverse `F^(-1)(|zeta|^2 Fh)` is only known to be distributional for a
+general source, so pairing it with an arbitrary `L2` source is not
+justified. This makes the missing regularity explicit but does not improve
+the full density result. Full proof and domain audit:
+`research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
+
 ## HP-95.48 — Zeta-kernel distributional scaling law (2026-12-02)
 
 For `K=F^(-1)|zeta(1/2+i .)|^2`, the classical second-moment formula gives

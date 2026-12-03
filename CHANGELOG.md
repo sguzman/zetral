@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-02 — HP-95.49 Second-multiplier-domain separator exclusion
+
+Re-derived the duality and positivity pairing with exact Fourier constants.
+The pairing proves there is no nonzero separator if
+`|zeta|^2 Fh in L2` (a fourth-weight condition). The actual source domain
+only guarantees `zeta Fh in L2`, so this does not close the density gate;
+it identifies why positivity alone cannot be applied to a general
+distributional separator. Full note:
+`research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
+
 ## 2026-12-02 — HP-95.48 Zeta-kernel distributional scaling law
 
 Applied the classical zeta mean-square formula to the Fourier inverse of

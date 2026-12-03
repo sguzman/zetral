@@ -51,8 +51,15 @@ analytic theorems and from any RH implication.
   `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
   closes that transfer only. Full scope audit:
   `research/operators/HP95-47-antilocality-transfer-audit.md`.
-- **Current checkpoint:** HP-95.48,
-  `research/operators/HP95-48-zeta-kernel-scaling-law.md`.
+- **Current checkpoint:** HP-95.49,
+  `research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
+- **HP-95.49 restricted exclusion:** positivity rules out separators with
+  `|zeta|^2 Fh in L2`; this requires the fourth-weight integral, and no
+  inclusion from the original `q_I` domain has been established. Do not use
+  this as a full separator proof. A valid arbitrary-domain argument must
+  control the distributional pairing, or construct a nonzero separator in the rough complementary
+  domain. Full calculation:
+  `research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's

@@ -1,5 +1,16 @@
 # Research state
 
+## Latest research checkpoint — HP-95.49 (2026-12-02)
+
+Audited the tempting positivity argument for the HP-95.15 separator. It
+rigorously rules out separators when `|zeta|^2 Fh` is in `L2`, because the
+inverse multiplier then vanishes as an `L2` function on the support of
+`h`, and Plancherel identifies the pairing with the positive weighted norm.
+The stated source domain supplies only `zeta Fh in L2`; no inclusion into
+this stronger fourth-weight domain has been established. Thus the argument does not settle the full core
+question; arbitrary separators remain distributional. Full restricted
+result and exact gap: `research/operators/HP95-49-second-multiplier-domain-exclusion.md`.
+
 ## Latest research checkpoint — HP-95.48 (2026-12-02)
 
 Derived a renormalized distributional dilation law for the Fourier kernel
