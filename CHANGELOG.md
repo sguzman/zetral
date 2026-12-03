@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-02 — HP-95.47 Anti-locality transfer audit
+
+Checked a recent Lévy-operator unique-continuation theorem against the
+zeta-weighted dual separator. Its common-open-set vanishing condition is not
+supplied by the separator equation, and the zeta weight is not a shifted
+negative-definite Lévy symbol. This closes only the direct theorem-transfer
+route; the source-density question is open. See
+`research/operators/HP95-47-antilocality-transfer-audit.md`.
+
 ## 2026-12-02 — HP-03.62.186 Canonical Hamiltonian convention audit
 
 Reconciled Suzuki's reciprocal diagonal formulas: the introduction uses a

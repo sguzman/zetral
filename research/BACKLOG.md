@@ -6,78 +6,50 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95 next investigation — connect Sobolev-controlled modulation bounds
-to the weighted source core:**
+**HP-95 next investigation — resolve the weighted source core by duality:**
 
-- **Question / hypothesis:** Does the actual zeta-weighted source norm
-  `q_a(h)=integral |zeta(1/2+i tau)|^2 |hhat(tau)|^2 d tau` control enough
-  Sobolev regularity to approximate every admissible source by the
-  scale-controlled families in HP-95.41? Alternatively, can one construct
-  admissible sources whose transform mass escapes the central modulation
-  band while retaining bounded `q_a`-norm?
-- **Evidence / limitations:** HP-95.40 proves fixed-profile averaged
-  asymptotics. HP-95.41 gives a uniform lower bound when
-  `||h^(m)||<=kappa X^m||h||`, `2*kappa<1`, but the derivative term can
-  dominate for unrestricted sources. HP-95.32 identifies weighted-source
-  density as necessary for the split graph core; HP-95.34 shows that this
-  density alone does not settle boundary coupling.
-- **Expected information gain:** A transfer theorem would establish a
-  nontrivial uniform subfamily estimate toward the source-density gate; a
-  counterexample would show why modulation averaging cannot control that
-  gate without extra frequency localization.
-- **Design / falsification:** Derive inequalities comparing `q_a` to
-  derivative norms on compact frequency bands, accounting for neighborhoods
-  of zeta zeros. Try compactly supported oscillatory sources with carrier
-  frequencies tending faster than the averaging scale and check whether the
-  proposed comparison fails. Use exact analytic estimates; numerics only
-  select candidates.
-- **Dependencies:** HP-95.32, .34, .36–.41; Burnol's weighted source
-  representation; the Fourier-tail inequality in HP-95.41.
-- **Acceptance:** A full weighted-norm density proof, a graph-continuous
-  separator, or a rigorously verified obstruction to the proposed transfer,
-  with domains and topology explicit. A band-restricted estimate alone does
-  not pass the gate.
-- **Verification:** Independently rederive any source norm comparison;
-  state constants and zero-neighborhood losses; preserve a counterexample
-  even if it refutes only the transfer route. Do not infer the full graph
-  core without the separate boundary-coupling analysis.
-- **Current checkpoint:** HP-95.41, `research/operators/HP95-41-uniform-modulation-band-bound.md`.
-- **Falsification / route closure (HP-95.42):** No estimate of the form
-  `||h^(m)||^2 <= C q_a(h)+C||h||^2` can hold on supported smooth sources:
-  fixed-profile modulations have weighted norm `O(log T)` along a selected
-  sequence but derivative norm `Omega(T^m)`. This blocks Sobolev coercivity
-  as the transfer mechanism for HP-95.41, not the density claim itself.
-  Next try weighted approximation directly or construct a continuous
-  annihilator. Full argument:
-  `research/operators/HP95-42-no-sobolev-coercivity-of-zeta-source-norm.md`.
-- **Structural progress (HP-95.43):** The exact isometry onto closed `P_a`
-  makes the weighted source space complete; its inverse into `L2(I)` has
-  closed graph. Thus `||h||_2<=C_a||h||_(q_a)` for a nonconstructive
-  interval-dependent constant. This gives no derivative coercivity and no
-  density result. Next seek an effective lower bound or boundary trace from
-  this embedding. Full proof:
-  `research/operators/HP95-43-closed-graph-source-lower-bound.md`.
-- **Partial boundary-core theorem (HP-95.44):** For every supported BV
-  source, the boundary truncation error satisfies
-  `||h-h_delta||_(q_a)^2 <= C (||h||_infinity+TV(h))^2
-  delta log(2/delta)`. Thus BV sources, including endpoint jumps, are in
-  the q-closure of smooth interior sources. The unresolved step is q-density
-  of BV in all admissible sources (or a non-BV counterexample). Full proof:
-  `research/operators/HP95-44-BV-boundary-layer-density.md`.
-- **Sobolev regularity core (HP-95.45):** For any `s>1/6`, the classical
-  critical-line growth bound gives `q_a(h)<=C||h||_(H^s)^2`; compression
-  and mollification make `C_c^infinity(I)` dense among `H^s` sources
-  supported in the closed interval. This covers rougher examples than BV
-  but may still be a q-nondense subspace of `D_a`. Next test that inclusion
-  or construct admissible sources outside all `H^s`, `s>1/6`. Full proof:
-  `research/operators/HP95-45-subcritical-sobolev-source-core.md`.
-- **Category limitation (HP-95.46):** For each `s>0`, `D_a intersect H^s`
-  is meager in the weighted Hilbert source space, and the union over all
-  positive Sobolev orders is meager. Hence q-generic sources are rougher
-  than every positive Sobolev order. This does not preclude density of the
-  Sobolev core; dense subspaces can be meager. Next investigate density of
-  the core by the HP-95.15 dual separator equation. Full proof:
-  `research/operators/HP95-46-baire-generic-source-roughness.md`.
+- **Question / hypothesis:** For the fixed log interval `I`, is
+  `C_c^infinity(I)` dense in
+  `D_I={h in L2(I): zeta(1/2+i tau) hhat(tau) in L2}` under
+  `q_I(h)=integral |zeta(1/2+i tau)|^2 |hhat(tau)|^2 d tau`? Equivalently,
+  does the distributional separator equation
+  `F^(-1)[|zeta|^2 Fh]=0 on I` force `h=0` for `h in D_I`?
+- **Evidence / limitations:** HP-95.15 proves strict-interior sources are
+  approximable and states this exact dual criterion. HP-95.44 handles BV
+  boundary layers; HP-95.45 handles supported `H^s` sources for `s>1/6`;
+  HP-95.46 shows the union of all positive Sobolev subclasses is meager,
+  which does not rule out density. HP-95.37 proves the analogous
+  first-moment density for every finite polynomial multiplier, so finite
+  root geometry alone is not the obstruction. HP-95.34 separately shows
+  source density would not settle the boundary-coupling gate.
+- **Expected information gain:** Proving the separator is zero establishes
+  the full source-density gate; constructing a nonzero separator refutes it.
+  Either result resolves a necessary graph-core condition, while the other
+  HP-95.34 boundary gate remains separate.
+- **Design / falsification:** Analyze the distributional convolution
+  `K*h`, where `K=F^(-1)[|zeta|^2]`, including endpoint-supported terms.
+  First identify its local singular structure and any endpoint terms.
+  Attempt counterexamples in nearby polynomial and simple-zero models, but
+  do not transfer those conclusions to zeta.
+- **Dependencies:** HP-95.14, .15, .32, .34, .35, .37, .43–.46; Burnol's
+  weighted source representation; a precise distribution pairing at the
+  interval endpoints.
+- **Acceptance:** Either prove the dual equation has only the zero solution
+  in the full stated space or exhibit a nonzero admissible solution, with
+  Fourier conventions, domains, endpoint distributions and norm finiteness
+  explicit. A result restricted to BV/Sobolev sources does not pass.
+- **Verification:** Independently rederive the duality equivalence and
+  pairing signs; keep source density distinct from graph density and
+  operator self-adjointness. Literature search is targeted only; no novelty
+  claim.
+- **Route closure (HP-95.47):** Berger–Schilling's 2026 Lévy UCP theorem is
+  not a direct fit: it needs common-open-set vanishing of `h` and `T_m h`,
+  whereas a full-support separator only gives `T_m h=0` on `I`; additionally
+  `|zeta|^2` is not a shifted symmetric negative-definite symbol. This
+  closes that transfer only. Full scope audit:
+  `research/operators/HP95-47-antilocality-transfer-audit.md`.
+- **Current checkpoint:** HP-95.47,
+  `research/operators/HP95-47-antilocality-transfer-audit.md`.
 
 **Priority change from external RH proof:** as of the 2026-12-02 source check,
 the Lean FRO and Mathlib Initiative certify Alpöge's formal proof of Mathlib's

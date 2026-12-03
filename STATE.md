@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.47 (2026-12-02)
+
+Audited whether recent anti-locality/unique-continuation results solve the
+HP-95.15 dual separator equation. They do not transfer directly: the
+separator gives `T_m h=0` on `I` but does not give `h=0` on the same open
+set, and the 2026 Lévy-operator theorem requires a negative-definite
+characteristic symbol, unlike `m=|zeta(1/2+i tau)|^2` (positive at zero,
+zero at nonzero critical-line ordinates). The route remains possible only
+after a different theorem supplies the correct symbol class and vanishing
+hypotheses. Next derive the convolution kernel and retain endpoint
+distributions. This closes a literature-transfer attempt only; source
+density and graph-core questions remain open. Full audit:
+`research/operators/HP95-47-antilocality-transfer-audit.md`.
+
 ## Latest research checkpoint — HP-03.62.186 (2026-12-02)
 
 Resolved the suspected reciprocal Hamiltonian mismatch in the Suzuki source.

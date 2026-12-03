@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.47 — Anti-locality transfer audit (2026-12-02)
+
+The direct use of global unique continuation for Lévy operators does not
+solve the HP-95.15 dual equation. A separator has `T_m h=0` on `I`, but
+anti-locality requires `h=0` there as well; a possible full-support
+separator has no such common open zero set. Moreover, the zeta weight is
+not a scalar shift of a symmetric negative-definite Lévy symbol because it
+is positive at zero and vanishes at nonzero critical-line ordinates. This
+closes that transfer only. Next analyze `K*h=0` with `K=F^(-1)|zeta|^2` and
+endpoint distributions explicit. Full scope audit:
+`research/operators/HP95-47-antilocality-transfer-audit.md`.
+
 ## HP-03.62.186 — Canonical Hamiltonian convention audit (2026-12-02)
 
 Resolved the apparent reciprocal mismatch between Suzuki's introduction
