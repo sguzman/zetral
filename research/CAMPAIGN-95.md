@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.83 — Exceptional endpoint radii have dimension zero
+
+Sharpened HP-95.80's almost-every-frequency twisted-moment result. Its
+Plancherel/fourth-moment estimate gives bad-set measure
+`O_epsilon((log T)^2/T)`. Since `M_omega(T)` is Lipschitz in `omega` with
+constant at most `T M_0(T)=O(T^2 log T)`, a maximal separated-set argument
+covers each bad set by `O_epsilon((log T)^2)` intervals of length
+`O_epsilon(1/T)`. Hausdorff–Cantelli then gives a dimension-zero limsup
+exceptional set. Outside it, the HP-95.80 smooth endpoint trace conclusion
+holds. No fixed exceptional radius is resolved and the full maximal-domain
+core question remains open. Full proof:
+`research/operators/HP95-83-zero-dimensional-exceptional-radii.md`.
+
+Next return to the Burnol quotient defect; do not numerically search the
+dimension-zero exceptional set.
+
 ## HP-95.82 — Adjoint evaluator chains split across parity blocks
 
 The known zero-evaluator eigenvectors and generalized chains of the

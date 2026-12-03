@@ -8,6 +8,13 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Completed analytic refinement — endpoint exceptional-set dimension
+  (HP-95.83).** The Plancherel and fourth-moment estimate in HP-95.80,
+  combined with the frequency Lipschitz bound, shows the exceptional radius
+  set has Hausdorff dimension zero. It is not shown empty or effective, and
+  the theorem remains restricted to smooth sources. Full derivation:
+  `research/operators/HP95-83-zero-dimensional-exceptional-radii.md`.
+
 - **Completed structural follow-up — adjoint evaluator parity blocks
   (HP-95.82).** The cosine involution splits every known adjoint evaluator
   eigenvector/generalized chain into coupled vectors in the two block-adjoint

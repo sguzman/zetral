@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-03 — HP-95.83 Endpoint exceptional radii have dimension zero
+
+- Strengthened the HP-95.80 almost-every-radius theorem: bad frequencies at
+  dyadic height `T` can be covered by `O_epsilon((log T)^2)` intervals of
+  length `O_epsilon(T^-1)`, using the frequency Lipschitz bound and the
+  Plancherel/fourth-moment estimate. The limsup exceptional set has
+  Hausdorff dimension zero.
+- The smooth-source endpoint theorem remains non-effective and does not
+  resolve individual exceptional radii or the full maximal weighted domain.
+  Full proof: `research/operators/HP95-83-zero-dimensional-exceptional-radii.md`.
+
 ## 2026-12-03 — HP-95.82 Adjoint evaluator chains split across parity blocks
 
 - Derived the block form of the quotient adjoint from the cosine involution.

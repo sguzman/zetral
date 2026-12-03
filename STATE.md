@@ -1,5 +1,21 @@
 # Research state
 
+## Latest research checkpoint — HP-95.83 (2026-12-03)
+
+Refined HP-95.80's almost-every-radius statement: Plancherel plus the fourth
+moment controls each bad-frequency set in measure, and the twisted moment's
+frequency Lipschitz bound turns this into covers with `O_epsilon((log T)^2)`
+intervals of diameter `O_epsilon(T^-1)` at dyadic height `T`. The limsup
+exceptional set therefore has Hausdorff dimension zero. Outside it, every
+smooth source has finite graph norm exactly when both endpoint values
+vanish; zero-trace sources are graph-approximable. This does not settle any
+particular exceptional radius or the full maximal weighted domain. Details:
+`research/operators/HP95-83-zero-dimensional-exceptional-radii.md`.
+
+Next return to HP-95.20's quotient symmetry defect and seek a genuine
+cross-parity pair in the operator domain. The dimension-zero exceptional
+set is not shown empty; do not treat numerical radius searches as a proof.
+
 ## Latest research checkpoint — HP-95.82 (2026-12-03)
 
 Applied the cosine parity involution to the known adjoint evaluator chains.
