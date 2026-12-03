@@ -1,16 +1,33 @@
 # Research state
 
+## Latest parity Mellin-value evaluation — HP-95.125 (2026-12-03)
+
+At the scale `a=1/2`, 192-bit Arb evaluation of the HP-95.26 Fredholm
+expressions, with analytic source, kernel, Neumann and Mellin tails, gives
+nonzero even and odd zero-jet values at the first zeta zero. This proves
+`beta_± notin P_a`, hence `alpha_±<1`, but does not prove
+`P_(P_a)beta_± != 0`: zero projection means membership in the closed span
+`Y_a`, which is not excluded by individual values. The exact command and enclosures are in
+`experiments/results/hp95-125-parity-projection-witness.txt`; the C evaluator
+is `experiments/hp95-124-fredholm-witness.c`. A parity check caught and
+corrected a residue/Riesz sign mismatch. Projection status, adjoint-kernel
+membership, quotient symmetry and spectral correspondence remain unresolved.
+
+Next address membership of each Riesz vector in `Y_a` or directly evaluate
+its projection onto `P_a`, then continue the independent operator-domain
+symmetry analysis.
+
 ## Latest nonzero-projection witness criterion — HP-95.124 (2026-12-03)
 
-Since `P_a=Y_a^perp`, a single nonzero zero-jet evaluation of either
-`b_±` proves `r_±=P_(P_a)b_±` is nonzero and hence `alpha_±<1`. HP-95.26
-has convergent Fredholm formulas. The first comparison zero is locally
-isolated by the pinned FLINT shell, but the Fredholm value remains
-unevaluated. The reverse direction requires all zero jets to vanish. Details:
+The prior proposed criterion was reversed in its projection conclusion:
+nonzero zero-jet evaluation shows `beta_± notin P_a` and hence
+`alpha_±<1`, but it does not imply nonzero `P_a` projection.
+HP-95.125 computes both parity values at the first comparison zero for
+`a=1/2`, but the projection question remains open. Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
-Implement a rigorous interval evaluation of HP-95.26 at the isolated zero
-before attempting the full Gram matrix; root evidence is in
+Determine closed-span membership in `Y_a` or directly compute the
+projection; comparison-zero evidence is in
 `experiments/results/hp95-124-first-zero-local.txt`.
 
 ## Latest parity projection formulas — HP-95.123 (2026-12-03)

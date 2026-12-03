@@ -1,15 +1,30 @@
 # Research history
 
+## 2026-12-03 — HP-95.125 Certified parity Mellin values and projection audit
+
+Locally compiled and ran an Arb/FLINT evaluator in the pinned `.#hp03` Nix
+shell. At `a=1/2`, rigorous intervals with analytic source, kernel,
+Neumann and Mellin tails exclude zero for both parity Mellin evaluations
+at the first zeta zero. This proves both Riesz vectors are outside `P_a`
+and hence `alpha_±<1`, but does not determine their projection onto
+`P_a=Y_a^perp`: zero
+projection is equivalent to membership in the closed span `Y_a`, and
+individual evaluations do not decide that. A parity audit corrected the
+sign convention between HP-95.25 residue vectors and HP-95.123
+local-constant Riesz vectors. A separate audit rejected the initial
+reversed-complement inference. No projection, adjoint-kernel membership,
+quotient symmetry, Hilbert–Pólya spectral correspondence or RH result is
+established. Evidence: `experiments/results/hp95-125-parity-projection-witness.txt`.
+
 ## 2026-12-03 — HP-95.124 Finite witness criterion for nonzero projection
 
-- Since the co-Poisson space is the orthogonal complement of the
-  zero-evaluator span, one nonzero zero-jet value of `b_±` proves its
-  projection into `P_a` is nonzero. Proving a zero projection requires all
-  zero jets to vanish.
-- HP-95.26 provides convergent formulas, but no certified value is yet
-  available. The pinned local FLINT/Arb smoke verifies a first-zero
-  isolating interval, endpoint signs and derivative exclusion; this is only
-  the external input, not a Fredholm evaluation. Evidence:
+- The proposed implication was reversed: zero values for every jet
+  characterize membership in `P_a`, while zero projection onto `P_a`
+  means membership in the closed span `Y_a`. A nonzero value does not rule
+  out that closed-span membership.
+- HP-95.26 parity values were later evaluated with rigorous tails and both
+  exclude zero; this only proves the Riesz vectors lie outside `P_a`.
+  Evidence:
   `experiments/results/hp95-124-first-zero-local.txt`. Full criterion:
   `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 

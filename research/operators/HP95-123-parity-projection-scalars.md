@@ -9,13 +9,14 @@ The scalar values, and membership in `ker(S_K^*)` when nonzero, remain open.
 ## The Riesz geometry
 
 Work in `L=L_a`, let `K=K_a=ker Gamma` for the onto local-constant map
-`Gamma(f)=(c_f,c_(F_+f))`, and let `P=P_a`. As in HP-95.25/.87/.89, let
-`b_1,b_0` be the Riesz vectors of the two coordinates, and set
+`Gamma(f)=(c_f,c_(F_+f))`, and let `P=P_a`. Let `beta_1,beta_0` be the
+Hilbert Riesz vectors of `c_f,c_(F_+f)`, respectively, and set
 
-    b_+=(b_1+b_0)/sqrt(2),   b_-=(b_1-b_0)/sqrt(2),
-    r_+=P b_+,               r_-=P b_-.
+    beta_+=(beta_1+beta_0)/sqrt(2),   beta_-=(beta_1-beta_0)/sqrt(2),
+    r_+=P beta_+,                    r_-=P beta_-.
 
-Then `K^perp` inside `L` is `span{b_+,b_-}`. The vectors `b_+,b_-` are
+Then `K^perp` inside `L` is `span{beta_+,beta_-}`. The vectors
+`beta_+,beta_-` are
 nonzero, orthogonal, and have opposite `F_+` parity. The vectors `r_+,r_-`
 are nonzero, orthogonal, and span the corresponding one-dimensional
 parity lines `P1_+,P1_-` by HP-95.89. Since `K` and `P1` are invariant
@@ -27,17 +28,17 @@ The projection onto `K` within `L` is the identity minus the projection
 onto `K^perp`. Opposite parity makes the latter projection diagonal on
 `r_+` and `r_-`. For each sign,
 
-    P_K r_± = r_± - alpha_± b_±,
-    alpha_± = ||r_±||^2 / ||b_±||^2,                  (1)
+    P_K r_± = r_± - alpha_± beta_±,
+    alpha_± = ||r_±||^2 / ||beta_±||^2,              (1)
 
-because `<r_±,b_±>=<P b_±,b_±>=||r_±||^2` in the linear-first
+because `<r_±,beta_±>=<P beta_±,beta_±>=||r_±||^2` in the linear-first
 convention. Hence
 
     0 < alpha_± <= 1,
     ||P_K r_±||^2 = ||r_±||^2 (1-alpha_±).             (2)
 
 In particular `P_K r_±=0` exactly when `alpha_±=1`, equivalently
-`b_±` belongs to `P_a`. This is the parity-diagonal form of the
+`beta_±` belongs to `P_a`. This is the parity-diagonal form of the
 eigenvalue-one obstruction in HP-95.120. If `alpha_±<1`, the projected
 residue line is nonzero and is spanned by the explicit vector in (1).
 
@@ -53,8 +54,9 @@ odd adjoint-kernel analysis.
 
 ## What is still unknown
 
-HP-95.25 supplies a convergent Fredholm formula for the Gram matrix of
-`b_1,b_0`, so `||b_±||^2` has an exact norm-convergent representation.
+HP-95.25 supplies a convergent Fredholm formula for the Gram matrix of its
+residue vectors `b_1=-beta_1,b_0=beta_0`; changing this one coordinate sign
+gives an exact norm-convergent representation for `||beta_±||^2`.
 HP-95.89 gives `||r_±||^2=d±c`, but the Fredholm/projection quantities
 `d,c` have not been evaluated. Thus (1) does not yet decide whether either
 projection vanishes. Even when nonzero, it does not prove that the vector
@@ -74,12 +76,15 @@ the zero evaluators `Y^a_{rho,k}` in `L_a`, while the `Z^a_{rho,k}` in
 `K_a` are their orthogonal projections; Theorem 3.1 identifies
 `P_a=Y_a^perp`. Thus one cannot infer `K_a^perp subset P_a` by treating
 the `L_a` evaluators as vectors already in `K_a`. The scalar test above
-uses only the actual projection `P_(P_a)b_±`; it assumes no such inclusion.
+uses only the actual projection `P_(P_a)beta_±`; it assumes no such
+inclusion. The symbols `b_1,b_0` in HP-95.25 are residue vectors, with
+`b_1=-beta_1` and `b_0=beta_0`; this sign distinction is essential when
+combining Mellin-value formulas.
 See the primary statements in Burnol 2004, Proposition 2.2 and Theorem 3.1
 (pp. 71–72):
 <https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf>.
 
 Next evaluate `alpha_±` with the Fredholm series and rigorous tails, or
-prove `b_±` cannot belong to `P_a` by a Mellin zero-evaluator argument.
+prove `beta_±` cannot belong to `P_a` by a Mellin zero-evaluator argument.
 Then test the nonzero vectors from (1) against the parity components of
 `ker(S_K^*)` using the weighted derivative-domain description.

@@ -4,16 +4,34 @@ Date opened: 2026-11-27. Status: ACTIVE.
 
 ## HP-95.124 — Finite witness for nonzero projection (2026-12-03)
 
-One nonzero Mellin zero-jet value of `b_±` proves its co-Poisson
-projection `r_±` is nonzero (`alpha_±<1`). A zero projection requires all
-zero jets to vanish. HP-95.26 supplies convergent formulas, but no
-certified Fredholm value has been evaluated. The first comparison zero is
+The proposed implication from a nonzero Mellin zero-jet value to nonzero
+co-Poisson projection was reversed and is false. HP-95.125 evaluates both
+parity values at `a=1/2` using Arb intervals and analytic tails; each
+excludes zero, proving `beta_± notin P_a` and thus `alpha_±<1`, but not
+nonzero projection onto `P_a`. The first comparison zero is
 locally isolated with FLINT/Arb; see
-`experiments/results/hp95-124-first-zero-local.txt`. Details:
+`experiments/results/hp95-124-first-zero-local.txt` and
+`experiments/results/hp95-125-parity-projection-witness.txt`. Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
-Next rigorously interval-evaluate the Fredholm expression at this zero; do
-not treat a floating-point value as a proof.
+The projection question remains open: zero projection means `beta_± in Y_a`,
+and individual Mellin values do not decide membership in this closed span.
+Do not infer quotient symmetry or spectral correspondence.
+
+## HP-95.125 — First-zero parity projection evaluation (2026-12-03)
+
+At `a=1/2`, the even and odd Mellin evaluations of the local-constant
+Riesz vectors are certified nonzero at the first zeta zero. This proves
+both vectors have nonzero components in `Y_a`, but does not determine their
+projections onto `P_a=Y_a^perp`. The computation uses a finite
+Taylor/Neumann model with rigorous analytic tail bounds. A parity audit
+corrected the sign mapping between HP-95.25 residue vectors and HP-95.123
+local-constant Riesz vectors; a separate projection audit corrected the
+reversed orthogonal-complement inference. Evidence:
+`experiments/results/hp95-125-parity-projection-witness.txt`.
+
+Next determine closed-span membership in `Y_a` or directly evaluate the
+`P_a` projections before any adjoint-kernel test.
 
 ## HP-95.123 — Parity projection scalars (2026-12-03)
 

@@ -6,26 +6,49 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.125 parity Mellin values (2026-12-03):** At `a=1/2`, rigorous Arb
+evaluation at the first zeta zero gives nonzero even and odd Mellin values.
+This proves `beta_± notin P_a` and `alpha_±<1`, but does not determine
+`P_(P_a)beta_±`:
+zero projection is equivalent to `beta_± in Y_a`, a closed-span membership
+question. Details:
+`experiments/results/hp95-125-parity-projection-witness.txt`.
+
+- **Question/hypothesis:** determine whether either parity Riesz vector lies
+  in `Y_a`, or compute its projection onto `P_a` directly.
+- **Prerequisites/dependencies:** HP-95.121-.125; full zero-evaluator span
+  characterization or a convergent projection algorithm with error bound.
+- **Information gain/design:** use the full Gram/frame geometry of the
+  evaluator family; a finite set of nonzero values cannot settle membership
+  in the closed span. Then test any nonzero projected vector against
+  `ker(S_K^*)`.
+- **Acceptance/verification:** exact closed-span proof or certified
+  projection norm bounds. Keep projection nonvanishing separate from
+  adjoint-kernel membership and quotient symmetry.
+
 **HP-95.124 finite witness criterion (2026-12-03):** By
-`P_a=Y_a^perp`, one nonzero zero-jet value of `b_±` proves its projection
-`r_±` is nonzero (`alpha_±<1`). Proving zero projection requires every
-zero jet to vanish. Details:
+  `P_a=Y_a^perp`, the zero values for every jet characterize membership of
+  `beta_±` in `P_a`; nonzero values only prove the vector is not in `P_a`.
+  They do not decide whether it lies in `Y_a` (equivalently, has zero
+  projection onto `P_a`).
+Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
-- **Question/hypothesis:** can one rigorously certify a nonzero value
-  `M^(k)(b_±;rho)` at a single externally verified zeta zero?
+- **Question/hypothesis:** can one certify a nonzero value
+  `M^(k)(beta_±;rho)` at an externally verified zero, and what does it
+  decide about the projection scalar?
 - **Prerequisites/dependencies:** HP-95.26, .123-.124; an isolating
   interval for a zero (now locally verified for the first zero) and
   rigorous Fredholm-series arithmetic with tails.
 - **Information gain/design:** interval-evaluate the HP-95.26 expression
-  at one zero; a result excluding zero settles `alpha_±<1` for that parity.
+  at one zero; a result excluding zero settles `alpha_±<1` for that parity,
+  but does not prove the projection itself is nonzero.
   Use the zero only as an external comparison point, not as construction
   data. Local root evidence:
   `experiments/results/hp95-124-first-zero-local.txt`.
-- **Acceptance/verification:** reproducible interval enclosure including
-  zero-isolation and series-tail errors, with output excluding zero. A
-  floating-point approximation or finitely many near-zero values do not
-  prove projection vanishing or nonvanishing.
+- **Acceptance/verification:** complete for the `alpha_±<1` criterion:
+  reproducible enclosures exclude zero. Projection nonvanishing remains
+  open because the vector may lie in `Y_a`.
 
 **HP-95.123 parity projection formula (2026-12-03):** For
 `b_±=(b_1±b_0)/sqrt(2)` and `r_±=P_(P_a)b_±`,

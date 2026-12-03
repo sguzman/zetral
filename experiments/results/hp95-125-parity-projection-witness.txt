@@ -1,0 +1,53 @@
+HP-95.125 parity projection witness at a=1/2
+Date: 2026-12-03
+
+Reproducible command (pinned local Nix shell, FLINT 3.2.1):
+nix develop .#hp03 -c bash -c 'gcc -O2 -std=c11 -Wall -Wextra -Werror -DKERNEL_DEG=16 -DNEUMANN_TERMS=22 -DKERNEL_TAIL_CUTOFF=48 experiments/hp95-124-fredholm-witness.c -o /tmp/zetral-hp95-124-refined $(pkg-config --cflags --libs flint) && /tmp/zetral-hp95-124-refined'
+
+The program uses 192-bit Arb arithmetic. It bounds the source Taylor tail,
+the operator-kernel tail in trace/norm, the Neumann-series remainder and
+the Mellin evaluation of the omitted kernel. The comparison zero is the
+first zeta zero, independently enclosed in
+experiments/results/hp95-124-first-zero-local.txt.
+
+Output:
+first zeta-zero enclosure: 0.50000000000000000000000000000000000 + [14.134725141734693790457251983562470 +/- 2.71e-34]*I
+kernel operator bound Q: [0.1289238228060723 +/- 4.82e-17]
+kernel tail epsilon: [2.1611797e-34 +/- 2.08e-42]
+analytic error bound for each parity value: [2.4913975e-37 +/- 3.99e-46]
+certified even local-constant Riesz value: [-1.789488373816925073559032233928e-6 +/- 6.33e-37] + [+/- 2.50e-37]*I
+certified odd local-constant Riesz value: [+/- 2.50e-37] + [-4.33384445146605078336447925451e-7 +/- 4.36e-37]*I
+contains zero: plus=0 minus=0
+
+Interpretation: with beta_1,beta_0 the Riesz vectors of the local
+functionals c_f,c_(F_+f), respectively, and beta_+=(beta_1+beta_0)/sqrt(2),
+beta_-=(beta_1-beta_0)/sqrt(2), both Mellin evaluations exclude zero.
+Consequently neither beta_+ nor beta_- belongs to P_a=Y_a^perp, so both
+projection ratios alpha_± are strictly less than one. This does not imply
+that either P_(P_a) beta_+ or P_(P_a) beta_- is nonzero: a zero
+projection onto P_a means membership in Y_a, the closed span of all zero
+evaluators, and individual nonzero evaluations do not rule that out. In the
+HP-95.26 residue convention b_1=-beta_1 and b_0=beta_0; this sign relation
+was checked by requiring the even evaluation to be real and the odd one
+pure imaginary on the critical line. The initial mapping failed this
+parity check and was corrected before recording this output.
+
+Scope: this establishes nonzero Mellin evaluations (equivalently, nonzero
+components in Y_a) and alpha_±<1 at the one scale a=1/2. It does not
+determine whether either co-Poisson projection is itself nonzero or whether a projected vector lies in
+ker(S_K^*), establish quotient symmetry, construct a self-adjoint
+Hilbert-Polya operator, or imply RH. This is numerical computation with
+rigorous interval arithmetic and analytic error bounds, not a Lean theorem
+or an independent human proof audit.
+
+Sensitivity replay with default parameters KERNEL_DEG=12,
+NEUMANN_TERMS=18, KERNEL_TAIL_CUTOFF=44:
+nix develop .#hp03 -c bash -c 'gcc -O2 -std=c11 -Wall -Wextra -Werror experiments/hp95-124-fredholm-witness.c -o /tmp/zetral-hp95-124-default $(pkg-config --cflags --libs flint) && /tmp/zetral-hp95-124-default'
+
+The default run also excludes zero in both parity values:
+kernel operator bound Q: [0.1289238228060723 +/- 4.82e-17]
+kernel tail epsilon: [5.4672325e-24 +/- 4.03e-32]
+analytic error bound for each parity value: [6.3765859e-27 +/- 5.00e-35]
+certified even local-constant Riesz value: [-1.78948837381692507356e-6 +/- 7.34e-27] + [+/- 6.38e-27]*I
+certified odd local-constant Riesz value: [+/- 6.38e-27] + [-4.333844451466050783e-7 +/- 4.29e-26]*I
+contains zero: plus=0 minus=0
