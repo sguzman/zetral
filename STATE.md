@@ -1,5 +1,18 @@
 # Research state
 
+## Latest research checkpoint — HP-95.96 (2026-12-03)
+
+Hadamard factorization and the de Branges kernel diagonal independently
+confirm the HP-95.95 normalization:
+`sum_{gamma in Gamma} m_gamma/(gamma^2+4) = (1/2) xi'(5/2)/xi(5/2)` and
+`||k_(2i)||^2=xi(5/2)xi'(5/2)/(2 pi)`. The first sum counts both signs;
+the second identity also checks the kernel mass factor. This is an exact
+source-derived consistency result, not a novelty claim. Details:
+`research/operators/HP95-96-kernel-mass-log-derivative-check.md`.
+
+Next continue the Burnol quotient route; use this identity to cross-check
+the spectral-measure exposition and keep geometric multiplicity separate.
+
 ## Latest research checkpoint — HP-95.95 (2026-12-03)
 
 In Suzuki's de Branges model, the reproducing kernel vector at `2i` is

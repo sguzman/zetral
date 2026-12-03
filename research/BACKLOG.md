@@ -8,6 +8,15 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Kernel mass/log-derivative consistency (HP-95.96).** The paired
+  Hadamard product yields
+  `sum_Gamma m_gamma/(gamma^2+4)=xi'(5/2)/(2xi(5/2))`; the corresponding
+  cyclic-vector norm equals the de Branges kernel diagonal at `2i`.
+  **Use:** exact normalization checksum for the full divisor spectral
+  measure. **Limits:** source-derived corollary, not a new operator or
+  effective prime-local multiplicity computation. Full derivation:
+  `research/operators/HP95-96-kernel-mass-log-derivative-check.md`.
+
 - **Canonical de Branges cyclic vector (HP-95.95).** Suzuki's eigenbasis
   gives the reproducing kernel at `2i` spectral mass
   `m_gamma|xi(5/2)|^2/(pi(gamma^2+4))`; this is nonzero at every ordinate

@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.96 — Kernel-vector norm equals the `xi` logarithmic derivative
+
+The exact paired Hadamard product gives
+`sum_{gamma in Gamma} m_gamma/(gamma^2+4)=(1/2)xi'(5/2)/xi(5/2)`.
+Consequently the total mass of HP-95.95's cyclic spectral measure is
+`xi(5/2)xi'(5/2)/(2 pi)`. Direct evaluation of the de Branges kernel
+diagonal at `2i` gives the same norm, checking the spectral normalization
+independently. Full derivation:
+`research/operators/HP95-96-kernel-mass-log-derivative-check.md`.
+
+Next continue the independent Burnol quotient construction and preserve
+this as the exact mass checksum for any write-up.
+
 ## HP-95.95 — Fixed de Branges kernel vector gives exact multiplicity weights
 
 At `z_0=2i`, the global de Branges reproducing kernel has nonzero inner
