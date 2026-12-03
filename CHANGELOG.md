@@ -3902,6 +3902,15 @@ one. The domain-density transfer is exact; the matrix remains unevaluated.
 This addresses one coordinate of the finite defect data only. Full note:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 
+## 2026-12-03 — HP-95.121 Derivative-channel range criterion
+
+Characterized the orthogonal complement of `R A_0(D_K)` by the zero
+eigenspace of the adjoint on the projected residue channel. Mellin
+evaluation at `s=1/2` gives a nonzero adjoint zero mode, so the full
+Sonine-generator range is not dense; its effect after projection to `P1`
+is undetermined. Full note:
+`research/operators/HP95-121-derivative-channel-range.md`.
+
 ## 2026-12-03 — Targeted Hilbert–Pólya literature refresh
 
 Rechecked Hedenmalm's theta pencil and Shi's finite Prime–Weil matrix

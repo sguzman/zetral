@@ -1,5 +1,17 @@
 # Research state
 
+## Latest derivative-channel criterion — HP-95.121 (2026-12-03)
+
+The orthogonal complement of `R A_0(D_K)` in `P1` is exactly
+`{p in P1 : P_Kp in ker(S_K^*)}`, where `S_K=A_0|D_K` on `K_a`. The
+adjoint kernel is nonzero: the center evaluator `M(f)(1/2)` gives a
+nonzero vector in `ker(S_K^*)`. This proves `A_0(D_K)` is not dense in
+`K_a`, but does not tell whether this zero mode intersects `P_K(P1)`.
+Details: `research/operators/HP95-121-derivative-channel-range.md`.
+
+Next evaluate this finite-dimensional intersection and continue the
+derivative and Green-boundary image analysis.
+
 ## Latest domain-image criterion — HP-95.120 (2026-12-03)
 
 The residue coordinate `Rk` fills the two-dimensional channel `P1` on
@@ -12,8 +24,8 @@ dimension is open. Details:
 
 Equivalently, the two residue vectors projected onto the zero-evaluator
 span must have a positive-definite Gram matrix; these projections remain
-unknown. Next compute that Gram matrix or prove its nondegeneracy;
-then analyze the `R A_0k` and Green-boundary coordinates independently.
+unknown. HP-95.121 now gives a separate adjoint-kernel criterion for the
+`R A_0k` image; its projected center mode is unresolved.
 
 ## Latest quotient parity reduction — HP-95.119 (2026-12-03)
 

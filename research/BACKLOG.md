@@ -6,6 +6,24 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.121 criterion (2026-12-03):** The orthogonal complement of
+`R A_0(D_K)` in `P1` consists exactly of `p` with `P_Kp in ker(S_K^*)`.
+The center evaluator `M(f)(1/2)` supplies a nonzero vector in this adjoint
+kernel, but whether it lies in the projected residue channel is unknown.
+Details: `research/operators/HP95-121-derivative-channel-range.md`.
+
+- **Question/hypothesis:** does `P_K(P1)` intersect the zero eigenspace of
+  `S_K^*`, and what is the full intersection dimension?
+- **Prerequisites/dependencies:** HP-95.12, .99, .114, .118-.121; exact
+  projection geometry between `K_a` and `P1`.
+- **Information gain/design:** the intersection dimension is exactly the
+  codimension of the `R A_0(D_K)` image. Compute the central evaluator's
+  projection or characterize `ker(S_K^*)` by the weighted source equation.
+- **Acceptance/verification:** prove the intersection dimension or give
+  explicit basis vectors; verify evaluator continuity/nonvanishing,
+  adjoint-domain identity and projection membership. Do not transfer
+  non-density through `R` without this check.
+
 **HP-95.120 criterion (2026-12-03):** The `Rk` coordinate of the actual
 Sonine operator domain fills `P1` iff the compression
 `P_(K_a^perp)P_(P_a)|_(K_a^perp)` has no eigenvalue one. HP-95.114 supplies

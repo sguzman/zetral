@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.121 — Derivative-channel range criterion (2026-12-03)
+
+The orthogonal complement of `R A_0(D_K)` in `P1` is
+`{p : P_Kp in ker(S_K^*)}`. The center Mellin evaluator is a nonzero
+element of `ker(S_K^*)`, so the full range `A_0(D_K)` is not dense in
+`K_a`. Whether this mode meets `P_K(P1)` is unresolved, so the projected
+derivative image remains open. Details:
+`research/operators/HP95-121-derivative-channel-range.md`.
+
+Next calculate the intersection in the range criterion and compare its
+dimension with HP-95.120's residue coordinate.
+
 ## HP-95.120 — Residue-coordinate image criterion (2026-12-03)
 
 For `D_K=Dom(A_0) intersect K_a`, HP-95.114 density implies
@@ -11,8 +23,8 @@ compression `P_(K_a^perp)P_(P_a)|_(K_a^perp)` has no eigenvalue one. The
 matrix is not evaluated. Details:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 
-Next compute or bound this eigenvalue-one condition; separately determine
-the `R A_0k` and Green-boundary image components.
+HP-95.121 supplies an exact adjoint-kernel criterion for the derivative
+coordinate; the Green-boundary image remains open.
 
 ## HP-95.119 — Three-by-three parity defect block (2026-12-03)
 
