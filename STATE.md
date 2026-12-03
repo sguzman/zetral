@@ -1,5 +1,22 @@
 # Research state
 
+## HP-95.132 — Independent estimate audit (2026-12-03)
+
+Direct kernel estimates confirm HP-95.131's weighted Mellin composition
+bound, with explicit constant
+`|Lambda_s C_a h| <= 8 pi^2 a^5 ||h||_2/(sqrt(5)(1-Re(s)))`, and the
+dilated source expansion has uniform remainder at most
+`(8/15) pi^4 a^9`. These establish the stated `O(a^(9/2))` corrections on
+the critical line and validate the phase-sequence nonidentity argument.
+Manual proof audit only; not Lean-checked or computer-assisted. The local
+`.#hp03` retry again stopped before compilation because the Lix daemon socket
+is unavailable. Half-scale interval evaluation remains open. Full audit:
+`research/operators/HP95-132-audit-of-generic-parity-witness-estimates.md`.
+
+Next pursue a corrected local `a=1/2` interval evaluation when the pinned
+Nix daemon is available; independently continue the parity adjoint-kernel
+analysis rather than treating generic-scale survival as an operator result.
+
 ## Latest generic-scale result — HP-95.131 (2026-12-03)
 
 For one fixed verified critical-line zero `rho=1/2+i gamma`, HP-95.26's

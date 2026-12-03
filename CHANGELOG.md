@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-03 — HP-95.132 Explicit witness estimate audit
+
+Independently derived explicit kernel bounds for the weighted Mellin
+functional and small-window source remainder in HP-95.131. This confirms
+the asymptotic error order and generic-scale phase argument by hand, without
+formal or computational verification. The pinned local Nix shell remains
+blocked by the unavailable Lix daemon; the half-scale interval check is
+still open. Details:
+`research/operators/HP95-132-audit-of-generic-parity-witness-estimates.md`.
+
 ## 2026-12-03 — HP-95.131 Generic parity projection nonvanishing
 
 Used the exact HP-95.26 Fredholm formulas to show that, for one fixed

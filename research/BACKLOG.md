@@ -95,8 +95,11 @@ HP-95.131 bypasses projection-family regularity: for one verified critical-
 line zero, the explicit Mellin witness is analytic and not identically zero
 in each parity, so `alpha_±(a)<1` off a discrete exceptional set. This
 settles generic-scale nonvanishing, but not the half-scale value or the
-exceptional scales. The accepted task is now the exact exceptional-set
-audit and the corrected `a=1/2` interval computation.
+exceptional scales. HP-95.132 independently audits the Mellin bounds and
+phase argument with explicit constants. A single witness only bounds the
+true `alpha_±=1` sets by discrete supersets; it cannot classify those sets.
+Prioritize the corrected `a=1/2` interval computation when local Nix is
+available, and meanwhile characterize parity components of `ker(S_K^*)`.
 
 **HP-95.124 finite witness criterion (2026-12-03; numerical application on hold):** By
   `P_a=Y_a^perp`, the zero values for every jet characterize membership of

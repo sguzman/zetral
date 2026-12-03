@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.132 — Explicit audit bounds for the generic parity witnesses
+
+The `O_s(a^5)` weighted Mellin functional estimate and `O(a^9)` source
+remainder in HP-95.131 follow directly from the dilated kernel. Explicit
+bounds are `8 pi^2 a^5/(sqrt(5)(1-Re(s)))` for `Lambda_s C_a` and
+`(8/15) pi^4 a^9` in sup norm for the source remainder. This verifies the
+critical-line `O(a^(9/2))` corrections and phase-selected nonidentity
+argument by hand; it is not formalized or computer-assisted. Exact
+exceptional scales and the value at `a=1/2` remain unknown. Full audit:
+`research/operators/HP95-132-audit-of-generic-parity-witness-estimates.md`.
+
+The pinned `.#hp03` retry could not reach compilation because the Lix daemon
+socket is unavailable. Resume the corrected half-scale interval calculation
+when local Nix works, and continue the independent parity adjoint-kernel
+analysis in the meantime.
+
 ## HP-95.131 — Generic parity projection nonvanishing (2026-12-03)
 
 Using HP-95.26's exact Fredholm Mellin formulas, for one fixed verified
