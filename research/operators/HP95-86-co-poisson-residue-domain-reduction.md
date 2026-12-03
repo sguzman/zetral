@@ -1,8 +1,9 @@
 # HP-95.86 — Co-Poisson residues reduce the quotient domain to the Sonine core
 
 Date: 2026-12-03. Status: exact algebraic domain reduction established from
-the stated co-Poisson and residue identities. It does not evaluate the
-quotient symmetry defect or preserve the quotient norm under the reduction.
+the stated co-Poisson and residue identities. HP-95.114 further proves
+`Dom(A_0) intersect K_a` is Hilbert-dense in `K_a`; neither result evaluates
+the quotient symmetry defect or preserves the quotient norm under reduction.
 
 ## Question
 
@@ -61,8 +62,8 @@ Moreover `A_0p` is again a smooth co-Poisson vector by HP-95.12, so
 
 The existing dense quotient domain can consequently be tested using
 representatives in the Sonine space `K_a`. This is a domain reduction for
-the same quotient operator, not a construction of new test vectors or a
-proof that `D_L intersect K_a` is dense in `K_a`.
+the same quotient operator. HP-95.114 proves that these representatives
+form a Hilbert-dense subset of `K_a`.
 
 ## Important metric limitation
 
@@ -90,13 +91,13 @@ identifies `Res_(s=0)M(f)=c_(F_+f)`. The Gamma factor contributes residue
 `c_(F_+ C_a g)`. Independence of the two source moments is an elementary
 test-function argument. The codimension-two assertion and Mellin/cosine
 identities are cited inputs from Burnol; see HP-95.12 and HP-95.25 for exact
-source passages. This is a manual derivation, not machine-checked or
-independently reviewed.
+source passages. The domain-density corollary is HP-95.114. These are manual
+derivations, not machine-checked or independently reviewed.
 
 ## Next step
 
-On `D_L intersect K_a`, use the pulled-back `L_a/P_a` metric to calculate
-the cross-parity defect from HP-95.20. First derive the metric/projection in
-the decomposition `L_a=K_a+P_a`; do not replace it by the intrinsic
-`K_a/(K_a intersect P_a)` norm. Then seek an exact vanishing proof or one
-explicit nonzero cross-parity pairing.
+Use the Hilbert-dense `D_L intersect K_a` test domain, but do not infer
+graph-core density from HP-95.114. Evaluate the full HP-95.20 defect with
+the pulled-back `L_a/P_a` metric, including HP-95.113's `K0` residual; do
+not replace it by the intrinsic `K_a/(K_a intersect P_a)` norm. Seek an
+exact vanishing proof or one explicit nonzero cross-parity pairing.

@@ -3839,3 +3839,11 @@ example falsifies the inference from domain-intersection invariance alone.
 This identifies a proof gap, not a nonzero Zetral defect; HP95-87/.89 and the
 backlog were corrected. Full derivation:
 `research/operators/HP95-113-rank-two-defect-domain-audit.md`.
+
+## 2026-12-03 — HP-95.114 Sonine-domain Hilbert density
+
+Combined HP-95.18's density in `L_a` with HP-95.86's two independent smooth
+co-Poisson moment corrections to prove `Dom(A_0) intersect K_a` is dense in
+`K_a` for every `0<a<1`. This fills the Hilbert-density gap only; graph-core
+density and density in `K_a intersect P_a` remain open. Full proof:
+`research/operators/HP95-114-sonine-domain-density.md`.

@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.114 — Hilbert density of Sonine operator-domain vectors (2026-12-03)
+
+For every `0<a<1`, `Dom(A_0) intersect K_a` is dense in `K_a`: approximate
+in `L_a` using HP-95.18, then subtract a linear combination of two fixed
+smooth co-Poisson domain vectors to cancel the two continuous local
+constants. This closes the Hilbert-density gap noted in HP-95.86. It gives
+neither graph-norm density nor density in `K_a intersect P_a`, and it does
+not remove HP-95.113's quotient-defect residual. Full proof:
+`research/operators/HP95-114-sonine-domain-density.md`.
+
+Next use actual cross-parity Sonine domain vectors to address the full defect,
+including its residual term; graph-core control is still required for any
+vanishing proof on the whole domain.
+
 ## HP-95.113 — Rank-two quotient defect domain audit (2026-12-03)
 
 The quotient metric decomposition in HP-95.87 is valid, but the full

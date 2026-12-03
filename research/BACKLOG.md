@@ -6,6 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.114 result (2026-12-03):** The domain
+`Dom(A_0) intersect K_a` is Hilbert-dense in `K_a` at every `0<a<1`.
+Correct two-moment subtraction from HP-95.86's fixed smooth co-Poisson
+vectors upgrades HP-95.18's density in `L_a`. This is not graph-core
+density and says nothing about `K_a intersect P_a`. Details:
+`research/operators/HP95-114-sonine-domain-density.md`.
+
 **HP-95.112 obstruction (2026-12-03):** Jensen gives `O_a(T)` zeros for
 `Delta_a`, while Littlewood's theorem gives superlinear growth for even the
 distinct xi zero set. Suzuki 2023, Lemma 2.1, states this finite-type
