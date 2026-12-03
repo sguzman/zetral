@@ -8,6 +8,24 @@ analytic theorems and from any RH implication.
 
 **HP-95 next investigation — resolve the weighted source core by duality:**
 
+- **Operator-side update (HP-95.58):** Lagarias's de Branges candidate is
+  exact conditional prior art, not a new result. The remaining useful
+  question is whether the canonical positive Hamiltonian or its reproducing
+  kernel can be derived from the arithmetic/Weil form without assuming RH.
+  See `research/operators/HP95-58-lagarias-debranges-prior-art-and-gap.md`.
+  First compare kernels on a finite test family and derive the identity
+  required for a full-space correspondence; no finite match is accepted as
+  proof. This complements, rather than replaces, the outstanding fixed-
+  window weighted-source core problem below.
+
+- **Operator-side audit (HP-95.59):** Suzuki already gives the exact
+  RH-conditional unitary from the global Weil completion to `H(E)`, with
+  self-adjoint domain identity and local inverse compression; multiplicities
+  are allowed. This closes the de Branges/Weil identification question but
+  not RH or HP-95's unconditional weighted-source core. Return to HP-95.14/.15
+  and test whether any domain theorem transfers without assuming RH. Full
+  source audit: `research/operators/HP95-59-conditional-weil-debranges-unitary.md`.
+
 - **Question / hypothesis:** For the fixed log interval `I`, is
   `C_c^infinity(I)` dense in
   `D_I={h in L2(I): zeta(1/2+i tau) hhat(tau) in L2}` under

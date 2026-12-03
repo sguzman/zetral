@@ -1,5 +1,29 @@
 # Research history
 
+## 2026-12-02 — HP-95.59 Suzuki's Weil–de Branges unitary confirmed in primary source
+
+Inspected Suzuki arXiv:2610.32704v1 §2.3 and verified the explicit unitary
+from the global Weil completion to `H(E)`, the self-adjoint operator
+identity with domains, and transport of local inverse compression. It
+handles multiplicities; Lagarias's strict-space formula cross-checks the
+simple-zero scaling after correcting the completed-`xi` normalization.
+This confirms existing RH-conditional prior art, not a Zetral discovery or
+RH progress. The unconditional HP-95 source-core gate remains open. Full
+audit:
+`research/operators/HP95-59-conditional-weil-debranges-unitary.md`.
+
+## 2026-12-02 — HP-95.58 Lagarias de Branges construction is conditional prior art
+
+Audited the primary source for the zeta de Branges candidate. Lagarias's
+`E=A-iB`, with `A(z)=xi(1/2-iz)` and `B(z)=i xi'(1/2-iz)`, yields the
+Hilbert–Pólya operator conditionally: the de Branges property is equivalent
+to RH, and strictness additionally requires simple zeros. The operator's
+self-adjoint spectrum is the zero ordinates once the hypotheses hold. This
+is not a new construction or RH result. The open Zetral task is a
+zero-independent derivation of the positive canonical data with this exact
+endpoint. Full sign and prior-art audit:
+`research/operators/HP95-58-lagarias-debranges-prior-art-and-gap.md`.
+
 ## 2026-12-02 — HP-95.57 Naive two-sided completion has no zeta point spectrum
 
 Showed that arbitrary two-sided compact sources, even with the pole moment

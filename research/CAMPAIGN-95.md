@@ -2,6 +2,42 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.59 — Suzuki's Weil–de Branges unitary prior-art audit (2026-12-02)
+
+Direct inspection of Suzuki arXiv:2610.32704v1 §2.3, equations
+(2.8)–(2.13), found the exact conditional unitary from the global Weil
+completion to `H(E)` and the self-adjoint operator identity, including
+domains and local inverse compression. It accommodates zero multiplicities
+as sampling weights and does not require simplicity. A Lagarias comparison
+cross-checks the simple-zero normalization, including the factor-two
+difference in completed `xi` conventions. This is already established
+literature under RH, not a new Zetral construction or RH result. It does not
+settle HP-95's unconditional weighted-source core or quotient boundary
+questions. Full audit:
+`research/operators/HP95-59-conditional-weil-debranges-unitary.md`.
+
+Resume the HP-95.14/.15 weighted source-core question; keep Suzuki's
+RH-conditional global Weil space distinct from the unconditional
+critical-line multiplier domain.
+
+## HP-95.58 — Lagarias de Branges prior-art audit (2026-12-02)
+
+The exact de Branges Hilbert–Pólya construction is already in Lagarias:
+`E=A-iB` with `A(z)=xi(1/2-iz)` and
+`B(z)=i xi'(1/2-iz)=-A'(z)`. Theorem 1 says its de Branges property is
+equivalent to RH; the strict form additionally requires simple zeros. Under
+that condition the associated self-adjoint differential operator has the
+zero ordinates as its spectrum. Thus this is conditional prior art, not a
+new Zetral operator. The unresolved constructive task is to obtain the
+positive canonical Hamiltonian/reproducing kernel from arithmetic or Weil
+data without assuming the Hermite–Biehler inequality. Full source and sign
+audit: `research/operators/HP95-58-lagarias-debranges-prior-art-and-gap.md`.
+
+Next compare the candidate de Branges reproducing kernel with the existing
+Weil-form compression on a finite test family, derive the exact identity
+that would be needed for a full correspondence, and try to falsify the
+normalization before attempting any positivity claim.
+
 ## HP-95.57 — Naive two-sided completion has only continuous spectrum (2026-12-02)
 
 For arbitrary full-line compact sources, Fourier transforms are dense in

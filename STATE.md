@@ -1,5 +1,39 @@
 # Research state
 
+## Latest research checkpoint — HP-95.59 (2026-12-02)
+
+Directly audited Suzuki arXiv:2610.32704v1 §2.3, equations (2.8)–(2.13):
+under RH, it explicitly constructs the unitary from the global Weil
+completion to `H(E)` and proves the self-adjoint multiplication-operator
+identity including domains. The construction handles multiplicities
+through the sampling weights; simplicity is unnecessary. Lagarias's
+earlier strict-space formula agrees in the simple-zero case after accounting
+for the factor-two difference in `xi` normalization. This is a recent
+literature cross-check, not new Zetral mathematics or RH progress. The
+global conditional operator does not settle HP-95's unconditional
+weighted-source core or Burnol quotient gates. Full audit:
+`research/operators/HP95-59-conditional-weil-debranges-unitary.md`.
+
+Next resume the HP-95.14/.15 weighted source-core question, carefully
+distinguishing its unconditional multiplier domain from Suzuki's
+RH-conditional Weil form domain.
+
+## Latest research checkpoint — HP-95.58 (2026-12-02)
+
+Primary-source audit confirms Lagarias already gives a conditional de
+Branges Hilbert–Pólya construction with `A(z)=xi(1/2-iz)` and
+`B(z)=i xi'(1/2-iz)=-A'(z)`: the Hermite–Biehler property is equivalent to
+RH, and strictness also requires simple zeros. The corresponding
+self-adjoint differential operator has the zero ordinates as spectrum
+under those hypotheses. This is prior art, not a new Zetral construction
+or RH progress. The remaining constructive gap is a zero-independent
+positive canonical Hamiltonian/reproducing kernel with the exact endpoint
+function. Full audit: `research/operators/HP95-58-lagarias-debranges-prior-art-and-gap.md`.
+
+Next: compare the de Branges kernel against the existing Weil-form
+compression on a finite test family, derive the exact full identity needed,
+and attempt to falsify its normalization before pursuing positivity.
+
 ## Latest research checkpoint — HP-95.57 (2026-12-02)
 
 Audited the naive two-sided source repair. Fourier transforms of
