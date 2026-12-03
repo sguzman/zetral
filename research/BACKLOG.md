@@ -8,6 +8,29 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Active subgate — co-Poisson weighted graph core (HP-95.76).**
+  **Question:** are smooth sources supported strictly inside
+  `I_a=(log(a),-log(a))` dense among all sources supported in its closure
+  for the norm
+  `integral (1+tau^2)|zeta(1/2+i tau)|^2 |Ghat(tau)|^2 d tau`?
+  **Hypothesis:** endpoint localization is continuous in this fixed-support
+  class. **Evidence:** the Mellin transform gives the exact Euler graph norm;
+  interior-supported graph-admissible sources are smoothable by convolution
+  and dominated convergence. No endpoint cutoff estimate is known. The
+  weight vanishes at critical-line zeros, so generic translation-moderate
+  multiplier arguments fail; this is not evidence that density fails.
+  **Information gain:** a core theorem closes one prerequisite for the
+  co-Poisson Euler domain; a concrete counterexample identifies a genuine
+  obstruction. Neither alone proves the quotient defect vanishes.
+  **Design:** prove inward compression or endpoint cutoff continuity in the
+  weighted norm, or construct a finite-norm boundary sequence. Test support,
+  graph convergence and zeta-zero effects explicitly. **Dependencies:**
+  HP-95.12, .18, .20, .64, .68; Burnol's co-Poisson formula.
+  **Acceptance:** a full weighted-core proof or an admissible counterexample.
+  **Verification:** independently recheck Mellin conventions, the `tau`
+  multiplier, post-mollification support, and weighted dominated convergence;
+  do not infer from unweighted `L2` convergence.
+
 - **Next — Burnol quotient symmetry defect (HP-95.20).** **Question:** for
   `T[f]=[A_0 f]` on the dense quotient domain in `L_a/P_a`, does the exact
   defect `delta(f,g)=<P_a f,A_0g>-<A_0f,P_a g>` vanish for every domain pair?
@@ -40,30 +63,6 @@ analytic theorems and from any RH implication.
   `research/operators/HP95-75-local-weil-norming-weights.md`. Do not let
   this numerical/quantitative task displace the distinct quotient-operator
   investigation.
-
-- **HP-95.75 multiplicity-weight recovery audited:** Suzuki's local
-  arithmetic spectral weights converge to zero multiplicities, and the
-  local weighted measures converge vaguely on compact windows to the full
-  divisor measure. This is a spectral-measure correspondence, not higher
-  eigenspace multiplicity. The proof uses a prior qualitative
-  Hilbert–Schmidt compression limit. Next derive computable finite-`a`
-  bounds for the compression error, eigenvalue error and gap; a conditional
-  Riesz-projection inequality is in
-  `research/operators/HP95-75-local-weil-norming-weights.md`.
-  **Hypothesis:** these bounds can be obtained from the arithmetic form and
-  finite-interval resolvent without zero data. **Prerequisites:** local
-  Weil explicit formula, a lower form bound, resolvent residual/tail bounds,
-  and a separated contour. **Information gain:** an effective bound would
-  turn multiplicity recovery into an arithmetic certificate; a rigorous
-  obstruction would clarify the limit of the weighted model. **Design:**
-  bound `||C_a-C||`, track the local eigenvalue inside a certified contour,
-  and propagate the error to `1/J_a` using a compactly supported test with
-  nonzero Fourier value. **Acceptance:** explicit finite-data bounds that
-  isolate the integer weight, or a proof the needed bound cannot follow from
-  the proposed arithmetic inputs. **Verification:** independently audit
-  constants, prime tails and contour separation; use outward-rounded
-  arithmetic for any computation. Do not infer a rate from convergence or
-  call an atom weight eigenspace dimension.
 
 - **HP-95.74 set-level Hilbert–Pólya model activated:** the certified RH
   theorem discharges Suzuki's RH hypothesis. The global Weil completion has

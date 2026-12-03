@@ -1,6 +1,23 @@
 # Research state
 
-## Latest research checkpoint — HP-95.75 (2026-12-03)
+## Latest research checkpoint — HP-95.76 (2026-12-03)
+
+Reduced the graph-domain question for Burnol's co-Poisson Euler operator to
+the exact Fourier norm with weight `(1+tau^2)|zeta(1/2+i tau)|^2` in
+log-source coordinates. Proved that any graph-admissible source already
+supported away from the endpoints can be smoothed in graph norm by an
+interior approximate identity. The unresolved step is endpoint localization
+for the full weighted source class; zeta zeros prevent invoking generic
+translation-moderate-weight cutoff theorems. This is a scoped core reduction,
+not a proof of full density or of HP-95.20's quotient symmetry defect. Full
+derivation and acceptance criteria:
+`research/operators/HP95-76-copoisson-graph-core-mellin-reduction.md`.
+
+Next prove or falsify endpoint density in the zeta-weighted Fourier norm,
+then evaluate the exact quotient defect separately. Do not infer symmetry
+from the core reduction alone.
+
+## Previous research checkpoint — HP-95.75 (2026-12-03)
 
 Audited Suzuki's Nov. 24, 2026 local-Weil/canonical-system paper, especially
 Proposition 2.3, against its cited inverse-compression theorem. Under RH,

@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.76 — Co-Poisson graph-core Mellin reduction
+
+The graph norm of the co-Poisson Euler image is exactly the weighted Fourier
+norm with weight `(1+tau^2)|zeta(1/2+i tau)|^2` on the logarithmic source.
+For sources already supported away from the endpoints, interior mollification
+is graph-convergent by dominated convergence. The full endpoint localization
+step is open; zeta zeros invalidate a generic translation-moderate-weight
+argument but do not disprove density in the source-supported class. This is
+not a proof of the quotient defect identity. Full reduction:
+`research/operators/HP95-76-copoisson-graph-core-mellin-reduction.md`.
+
+Next prove endpoint density in this weighted space or give a counterexample.
+Then calculate the HP-95.20 quotient defect; source graph-core information
+alone does not settle it.
+
 ## HP-95.75 — Arithmetic norming weights recover divisor multiplicities
 
 Audited Suzuki arXiv:2611.33001v1, Proposition 2.3, against the local

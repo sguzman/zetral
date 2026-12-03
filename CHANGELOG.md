@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-03 — HP-95.76 Co-Poisson graph-core reduction
+
+- Derived the exact Mellin/Fourier graph norm for Burnol's co-Poisson
+  Euler image, with weight `(1+tau^2)|zeta(1/2+i tau)|^2`.
+- Proved graph-norm smoothing for admissible sources already supported in
+  the interior. Endpoint localization remains open; critical-line zeros
+  defeat automatic moderate-weight cutoff arguments, but no counterexample
+  or full density theorem is claimed.
+- This is a subgate for the Burnol quotient line, not a proof that its
+  symmetry defect vanishes. Full derivation and scope:
+  `research/operators/HP95-76-copoisson-graph-core-mellin-reduction.md`.
+
 ## 2026-12-03 — HP-95.75 Arithmetic norming weights recover divisor measure
 
 - Audited Suzuki's 2026 local Weil paper: local simple eigenvalues approach
