@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.91 (2026-12-03)
+
+For every bounded nonnegative multiplier positive almost everywhere,
+Plancherel rules out a nonzero compactly supported `L2` separator: the
+distributional equation makes the multiplier output vanish on the source
+support, so its positive quadratic pairing is zero. This applies to finite
+Dirichlet-symbol models but not to `|zeta|^2`: on the full form domain its
+output may only be in `H^(-s)`, while every hypothetical separator is rougher
+than all `H^s`, `s>1/6`. Uniform control to pass the positive pairing to the
+zeta limit is missing. Details:
+`research/operators/HP95-91-finite-symbol-separator-audit.md`.
+
+Next seek a limit topology that controls `<T_mh,h>`; otherwise keep the
+separator equation in its full weighted domain and do not infer density.
+
 ## Latest research checkpoint — HP-95.90 (2026-12-03)
 
 On `Dom(A_0) intersect P_a`, local constants obey

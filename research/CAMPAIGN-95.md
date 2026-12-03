@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.91 — Finite-symbol separator route fails for a precise reason
+
+For any bounded nonnegative multiplier positive a.e., no nonzero `L2`
+source supported in `I` can satisfy `F^-1(m Fh)=0` on `I`, by pairing the
+`L2` output with `h` and using Plancherel. This covers finite Dirichlet
+polynomial symbols. It does not cover `m=|zeta|^2` on its full form domain:
+the output may only be in negative Sobolev space, and a separator must be
+rougher than every `H^s`, `s>1/6`. No limiting pairing theorem is available.
+Full argument and limits:
+`research/operators/HP95-91-finite-symbol-separator-audit.md`.
+
+Next determine whether a uniform topology can preserve the positive pairing
+as finite symbols approach the zeta multiplier; otherwise pivot away from
+finite truncations.
+
 ## HP-95.90 — Conditional adjoint boundary pair on `P_a`
 
 On `Dom(A_0) intersect P_a`, the local-constant combinations satisfy

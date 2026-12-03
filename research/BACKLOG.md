@@ -8,6 +8,17 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Finite-symbol separator audit (HP-95.91).** Every bounded positive-a.e.
+  multiplier rules out supported `L2` separators by direct positivity, so
+  finite Dirichlet-symbol truncations cannot produce a separator. **Open
+  question:** can their pairing argument pass to `|zeta|^2` on the full form
+  domain? **Evidence:** the zeta output is only known in `H^(-s)`, while any
+  separator must lie outside all `H^s`, `s>1/6`. **Design:** find uniform
+  convergence/integrability that legitimizes `<T_mh,h>` or abandon finite
+  truncation as a decision method. **Acceptance:** a rigorous limit theorem,
+  or a proof that the needed pairing fails under current hypotheses. Full
+  note: `research/operators/HP95-91-finite-symbol-separator-audit.md`.
+
 - **Conditional adjoint boundary pair (HP-95.90).** Local constants make
   `r_++r_-` and `r_+-r_-` formal adjoint eigenvectors at `+i/2` and `-i/2`
   for `A_0|P_a`, conditional on density of `Dom(A_0) intersect P_a`.
