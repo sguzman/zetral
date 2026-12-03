@@ -1,5 +1,23 @@
 # Research state
 
+## Latest research checkpoint — HP-95.99 (2026-12-03)
+
+Burnol's projection formula was extended to critical-line Mellin evaluators
+by treating the finite-interval cosine data as a holomorphic compactly
+supported distribution. The resulting tail formula is `X_w^a(t)=t^(-w)+H_w(t)`
+for `t>a`, with `H_w` entire, including at `Re(w)=1/2`. Monodromy then
+proves that every nonzero finite combination of distinct critical-line
+evaluators, and its cosine transform, has exact lower support endpoint `a`.
+Thus the HP-95.98 conditional xi quotient has exact exponential type
+`log(1/a)`; this is compatible with the kernel scale and is not a
+contradiction. Full derivation and the boundary-extension details:
+`research/operators/HP95-99-boundary-evaluator-support.md`.
+
+Next compare the two-sided indicator and leading coefficients of this
+quotient with the explicit de Branges kernel formula, seeking an
+incompatibility or a compatible model explanation. The operator conclusion
+remains conditional and unresolved.
+
 ## Latest research checkpoint — HP-95.98 (2026-12-03)
 
 Under essential self-adjointness, HP-95.39 makes the kernel evaluation

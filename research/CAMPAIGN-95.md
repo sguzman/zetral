@@ -2,6 +2,25 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.99 — Critical-line evaluators have exact support endpoint
+
+Extended Burnol's projection formula to critical-line Mellin evaluators:
+the finite-interval cosine data continue as compactly supported
+distributions, the sinc resolvent acts continuously on them, and the
+resulting evaluator tail is a power `t^(-w)` plus an entire correction.
+Monodromy proves that every nonzero finite combination of distinct
+critical-line evaluators has lower support endpoint `a`; the functional
+equation gives the same endpoint for its cosine transform. Hence
+`a(D)=a`, and HP-95.98's conditional xi quotient has exact type
+`log(1/a)`. This is compatible with the kernel's scale, not a contradiction.
+The proof and its precise boundary passage are in
+`research/operators/HP95-99-boundary-evaluator-support.md`.
+
+Next compare the quotient's two-sided indicator and leading coefficients
+with the explicit de Branges kernel formula; seek an incompatibility or a
+compatible model explanation. The rank-two premise and operator conclusion
+remain unresolved.
+
 ## HP-95.98 — Xi quotient forced by the rank-two kernel condition
 
 For any fixed triple `S` of simple zeta zeros, the rank-two condition

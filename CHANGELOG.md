@@ -3750,3 +3750,16 @@ combination and its cosine transform; it lies between `log(1/a(D))` and
 `log(1/a)`. This constrains the support change but gives no contradiction.
 Full derivation:
 `research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
+
+## 2026-12-03 — HP-95.99 Critical-line evaluators have exact support endpoint
+
+Extended Burnol's projection formula to critical-line evaluators by
+continuing the finite-interval cosine data as compactly supported
+distributions and applying the smoothing sinc resolvent. The evaluator tail
+is a critical-line power `t^(-w)` plus an entire correction. Monodromy shows
+that every nonzero finite combination of distinct critical-line evaluators
+has exact lower support endpoint `a`; the cosine-transform combination has
+the same endpoint. The conditional HP-95.98 xi quotient therefore has exact
+type `log(1/a)`, compatible with the kernel scale and not a contradiction.
+No minor or operator property was decided. Full derivation:
+`research/operators/HP95-99-boundary-evaluator-support.md`.

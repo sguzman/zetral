@@ -8,24 +8,27 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
-- **Xi quotient constraint on the rank-two minor (HP-95.98).** For a fixed
-  triple `S`, Burnol's `G_S=2 xi/product_(rho in S)(s-rho)` belongs to `K_1`
-  and has exactly the zeta zeros outside `S`. Under essential
-  self-adjointness a nonzero section combination `D_S` in `K_a` vanishes on
-  those zeros, so Burnol Proposition 7.9 forces `D_S/G_S` to be entire of
-  finite exponential type, exactly
-  `max(log(1/lambda_D),log(1/mu_D))`. **Open hypothesis:** finite section
-  combinations may have exact support parameter `a(D)=a`, forcing type
-  `log(1/a)`. **Prerequisites:** HP-95.24/.39, Burnol 2004 Theorems 3.2,
-  3.3, 7.2, 7.8 and Proposition 7.9. **Information gain:** exact endpoint
-  support would fix the quotient type for comparison with the kernel
-  formula. **Design:** prove or falsify `a(D)=a` by tracking the source and
-  cosine-transform boundary jumps of a finite kernel-section combination;
-  then compare both mean types with the two-variable kernel formula.
-  **Acceptance:** rigorous endpoint support and the resulting quotient
-  type, or a certified nonzero HP-95.39 minor. **Verification:** independently
-  audit membership in `K_1`, exact zero-set inclusion, and the hypotheses
-  of Proposition 7.9. Full derivation:
+- **Compare the exact-type xi quotient with the kernel formula (HP-95.99
+  following HP-95.98).** For fixed distinct critical-line parameters, the
+  projection formula gives each Sonine evaluator a tail `t^(-w)+H_w(t)`
+  through the boundary; monodromy proves every nonzero finite combination
+  has both support endpoints exactly `a`. Under the conditional rank-two
+  premise, the quotient by `G_S=2 xi/product_(rho in S)(s-rho)` is therefore
+  entire of exact type `log(1/a)`. **Remaining hypothesis:** HP-95.39's
+  rank-two condition, equivalent to the candidate's essential
+  self-adjointness, is still unproved. **Prerequisites:** HP-95.24/.39/.98,
+  Burnol 2002 Theorem 4 and Lemmas 2–3, Burnol 2004 Theorems 3.2, 3.3, 7.2,
+  7.8 and Proposition 7.9. **Information gain:** an impossible leading
+  coefficient or indicator would refute this candidate; compatible data
+  would sharpen its remaining obstruction. **Design:** expand the two
+  de Branges kernel terms in opposite half-planes, retain their leading
+  coefficients and phase factors, and impose the three-section null-vector
+  condition. **Acceptance:** a rigorous incompatibility, a certified
+  nonzero HP-95.39 minor, or a precise explanation of compatibility.
+  **Verification:** independently audit the distribution-valued boundary
+  extension, projection/evaluator conjugation, both endpoint arguments and
+  quotient mean-type formulas. Full notes:
+  `research/operators/HP95-99-boundary-evaluator-support.md` and
   `research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
 
 - **Rank-two Sonine minor density audit (HP-95.97).** Essential
