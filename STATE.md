@@ -10,7 +10,9 @@ having no eigenvalue one. Its matrix remains unevaluated; the domain-image
 dimension is open. Details:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 
-Next compute this compression or prove its spectral value one is excluded;
+Equivalently, the two residue vectors projected onto the zero-evaluator
+span must have a positive-definite Gram matrix; these projections remain
+unknown. Next compute that Gram matrix or prove its nondegeneracy;
 then analyze the `R A_0k` and Green-boundary coordinates independently.
 
 ## Latest quotient parity reduction — HP-95.119 (2026-12-03)

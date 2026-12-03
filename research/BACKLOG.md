@@ -19,7 +19,8 @@ the domain-density step; the two-by-two matrix is not evaluated. Details:
 - **Information gain/design:** no eigenvalue one proves `R(D_K)=P1`; an
   eigenvalue-one vector identifies a missing residue direction. Derive the
   matrix from `P_P b_j` pairings or from the evaluator-space orthogonal
-  projection, preserving the exact Gram metric.
+  projection, preserving the exact Gram metric. Equivalently prove that
+  `P_Y b_0,P_Y b_1` have positive-definite Gram matrix.
 - **Acceptance/verification:** an exact determinant/positivity argument or
   a rigorously certified eigenvalue-one vector; verify both projections and
   basis Gram factors. Numerical samples alone do not settle equality.

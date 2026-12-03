@@ -59,12 +59,30 @@ Because `J` is two-dimensional, (3) is an exact `2 x 2` eigenvalue-one
 test. Equations (2)-(3) show that the `Rk` channel fills `P1` exactly when
 `1` is absent from the spectrum of `C`.
 
+There is an equivalent Gram test that exposes the missing information. By
+Burnol's Theorem 3.1, `P=Y^perp`, where `Y` is the closed span of the
+zero-evaluator vectors, so `P_P=I-P_Y`. Hence
+
+    C = I_J - D,       D=P_J P_Y|_J,
+    <Db,b> = ||P_Y b||^2   (b in J).
+
+Thus `C` has eigenvalue one iff `P_Y|_J` has a nonzero kernel. For a basis
+`b_0,b_1` of `J`, this is equivalent to linear dependence of
+`P_Yb_0,P_Yb_1`, or singularity of their `2 x 2` Gram matrix. Therefore
+
+    R(D_K)=P1  iff  Gram(P_Yb_0,P_Yb_1) is positive definite.  (4)
+
+Burnol's Theorem 3.1 and Proposition 4.5 give the orthogonal-complement and
+codimension statements, but do not evaluate this Gram matrix. The original
+paper is available at
+<https://www2.math.ethz.ch/EMIS/journals/JTNB/2004-1/Burnol.pdf>.
+
 For a basis `b_0,b_1` of `J` consisting of the two local-constant Riesz
-vectors, the matrix entries of `C` are computed from pairings of
-`P_P b_j` with `b_i`. HP-95.25 gives an exact formula for the residue Gram
-matrix in `L_a`, but it does not evaluate these co-Poisson projection
-pairings. The required matrix is therefore not available from the current
-certificates.
+vectors, the entries of `C` are computed from pairings of `P_P b_j` with
+`b_i`; equivalently (4) requires the Gram matrix of their projections into
+`Y`. HP-95.25 gives the residue Gram matrix in `L_a`, but not these
+projections. The required matrix is therefore not available from the
+current certificates.
 
 ## Scope and next step
 
