@@ -3847,3 +3847,13 @@ co-Poisson moment corrections to prove `Dom(A_0) intersect K_a` is dense in
 `K_a` for every `0<a<1`. This fills the Hilbert-density gap only; graph-core
 density and density in `K_a intersect P_a` remain open. Full proof:
 `research/operators/HP95-114-sonine-domain-density.md`.
+
+## 2026-12-03 — HP-95.115 Generic residual boundary-form reduction
+
+At generic scales, proved `Dom(A_0) intersect K0` is dense in
+`K0=K_a intersect P_a`. The restriction to `K0` is densely defined and
+symmetric; projected Sonine-domain vectors lie in its adjoint domain, and
+the HP-95.113 residual is its Green boundary form. Essential
+self-adjointness would kill that term, but the deficiency indices remain
+unknown. Full derivation:
+`research/operators/HP95-115-k0-residual-boundary-form.md`.

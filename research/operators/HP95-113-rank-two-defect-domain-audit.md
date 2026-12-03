@@ -85,6 +85,9 @@ reduction; it is not a Zetral test pair.
   The next exact question is whether `P0` reduces the restricted generator,
   whether (2) vanishes directly, or whether an admissible cross-parity
   pair gives a nonzero residual.
+- HP-95.115 sharpens the generic case: the residual is the Green boundary
+  form of the densely defined symmetric operator `A_0` restricted to `K0`.
+  Its deficiency indices are still unknown.
 
 ## Verification level
 

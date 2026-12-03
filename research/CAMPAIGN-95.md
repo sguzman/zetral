@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.115 — Generic `K0` residual as an adjoint boundary form (2026-12-03)
+
+For parameters covered by HP-95.104, finite-dimensional correction gives
+`Dom(A_0) intersect K0` dense in `K0=K_a intersect P_a`. The restriction
+`S0=A_0|K0` is densely defined and symmetric. For Sonine-domain `k`,
+`P0k` lies in `Dom(S0^*)` with `S0^*P0k=P0A_0k`, so the missing residual in
+HP-95.113 equals the Green boundary form of `S0^*` on these projected
+vectors. Essential self-adjointness of `S0` would force that residual to
+vanish; its indices and boundary form are not determined. Full derivation:
+`research/operators/HP95-115-k0-residual-boundary-form.md`.
+
+Next calculate the deficiency indices of `S0` or find an admissible nonzero
+boundary value, then check possible cancellation with the rank-two channel.
+
 ## HP-95.114 — Hilbert density of Sonine operator-domain vectors (2026-12-03)
 
 For every `0<a<1`, `Dom(A_0) intersect K_a` is dense in `K_a`: approximate

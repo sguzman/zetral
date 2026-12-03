@@ -1,5 +1,20 @@
 # Research state
 
+## Latest operator reduction — HP-95.115 (2026-12-03)
+
+At every generic scale where HP-95.104 gives density in `P_a`, the same
+two-moment correction proves `Dom(A_0) intersect K0` dense in
+`K0=K_a intersect P_a`. The restriction `S0=A_0|K0` is then densely defined
+and symmetric. For `k in Dom(A_0) intersect K_a`,
+`P0k in Dom(S0^*)` and `S0^*P0k=P0A_0k`; hence HP-95.113's residual is
+exactly the Green boundary form of `S0^*` on projected domain vectors. If
+`S0` were essentially self-adjoint, the residual would vanish, but neither
+essential self-adjointness nor a nonzero boundary value is established.
+Details: `research/operators/HP95-115-k0-residual-boundary-form.md`.
+
+Next determine the deficiency indices of `S0` or exhibit a nonzero residual
+on actual domain vectors, then compare it with HP-95.113's rank-two term.
+
 ## Latest operator checkpoint — HP-95.114 (2026-12-03)
 
 Using HP-95.18's density of `Dom(A_0) intersect L_a` and HP-95.86's two
@@ -10,9 +25,8 @@ functionals are continuous. This is Hilbert-norm density, not graph-core
 density and not density in `K_a intersect P_a`. Details:
 `research/operators/HP95-114-sonine-domain-density.md`.
 
-Next use the dense Sonine domain to investigate HP-95.113's `K0` residual;
-do not infer graph convergence or projection-domain invariance from this
-density result.
+HP-95.115 gives the generic `K0` restriction interpretation; its deficiency
+and graph-domain behavior remain open.
 
 ## Latest operator audit — HP-95.113 (2026-12-03)
 
