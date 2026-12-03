@@ -8,6 +8,23 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
+- **Weighted boundary Pick matrix (HP-95.88).** The two residue channels are
+  the bounded evaluations at `±i/2` on the zeta-weighted Paley–Wiener source
+  space. **Question:** compute their 2x2 Riesz/Pick matrix and the generator
+  pairings needed in HP-95.87. **Hypothesis:** a weighted-support duality
+  formula may characterize the matrix, but zeros of the weight and source
+  support are material. **Information gain:** exact matrix plus domain control
+  decides the finite-rank defect; a failed bounded multiplier route identifies
+  the gap. **Design:** solve the two Riesz equations on full `D_a`, test
+  weighted kernel formulas, then establish multiplication/domain validity.
+  **Dependencies:** HP-95.14, .25, .87; Burnol's co-Poisson source theorem.
+  **Acceptance:** a rigorously evaluated matrix and pairings sufficient to
+  prove defect zero or exhibit an admissible nonzero value, or a rigorous
+  obstruction closing this route. **Verification:** check Fourier signs,
+  imaginary evaluation points, completeness of the weighted source norm,
+  positivity of the Pick matrix, and operator-domain membership. Full
+  formulation: `research/operators/HP95-88-weighted-paley-wiener-boundary-kernel.md`.
+
 - **Selected operator subgate — rank-two quotient defect (HP-95.87).** The
   quotient metric on the Sonine representatives differs from the intrinsic
   metric by the projection onto the two-dimensional `P1`; the symmetry

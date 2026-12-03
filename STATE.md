@@ -1,5 +1,19 @@
 # Research state
 
+## Latest research checkpoint — HP-95.88 (2026-12-03)
+
+In the weighted source model `h(x)=e^(x/2)g(e^x)`, the two local constants
+on co-Poisson images are evaluations `-Fh(-i/2)` and `-Fh(i/2)`. Since
+HP-95.14 isometrically identifies the complete zeta-weighted Fourier source
+space with `P_a`, their Riesz representatives define a two-point Pick
+matrix for evaluations at `±i/2`. This characterizes the two-dimensional
+metric channel from HP-95.87 but does not evaluate the matrix or the needed
+generator pairings. Details:
+`research/operators/HP95-88-weighted-paley-wiener-boundary-kernel.md`.
+
+Next compute/bound that weighted Pick matrix and establish the generator
+domain needed for its use in the defect form.
+
 ## Latest research checkpoint — HP-95.87 (2026-12-03)
 
 Using `L_a=K_a+P_a`, decompose along `K0=K_a intersect P_a`. The complement

@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.88 — Weighted source-space boundary Pick matrix
+
+Under HP-95.14's isometry, the two local-constant functionals on `P_a` are
+the negative Fourier-Laplace evaluations at `-i/2` and `i/2`. Their Riesz
+vectors are the two generators of `P1` in HP-95.87, so the missing projected
+Gram matrix is exactly their two-point Pick matrix in the zeta-weighted
+support-constrained Fourier space. This is a precise characterization, not
+an evaluation; the multiplier-domain pairings also remain open. Full details:
+`research/operators/HP95-88-weighted-paley-wiener-boundary-kernel.md`.
+
+Next derive the weighted reproducing kernel or a decisive bound and prove
+the generator-domain statement needed for the defect calculation.
+
 ## HP-95.87 — Exact rank-two metric correction for the quotient defect
 
 Since `L_a=K_a+P_a` and `P_a/(P_a intersect K_a)` is two-dimensional, let
