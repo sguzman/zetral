@@ -3790,10 +3790,10 @@ Proposition 3.21 and Remark 3.23 address cosine reciprocity. Full audit:
 
 ## 2026-12-03 — HP-95.102 Conditional boundary-domain exclusion
 
-Using the boundary adjoint pair and the local-constant generator identities,
-proved that if the co-Poisson restriction domain is dense, neither boundary
-Riesz vector can itself lie in that domain: either inclusion would force a
-positive sum of squared norms to vanish. The vectors are genuine adjoint
-boundary data, not domain test vectors. This leaves density and the quotient
-symmetry defect unresolved. Full conditional proof:
+Using the boundary adjoint pair and local-constant generator identities,
+proved that if the co-Poisson restriction domain is dense, its two-dimensional
+boundary Riesz plane intersects the domain only at zero. Both coefficients
+of any domain vector in that plane must vanish. The plane is genuine adjoint
+boundary data, not a source of domain test vectors. Density and quotient
+symmetry remain unresolved. Full conditional proof:
 `research/operators/HP95-102-boundary-riesz-vectors-excluded-from-generator-domain.md`.

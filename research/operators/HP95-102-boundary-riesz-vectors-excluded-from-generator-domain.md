@@ -35,39 +35,47 @@ The signs in (2) conjugate the scalar in the second slot of the inner
 product. Since `S_P` is a restriction of the symmetric ambient operator,
 it is symmetric, and density gives `S_P subset S_P^*`.
 
-## Neither boundary vector can belong to the restriction domain
+## The boundary Riesz plane misses the restriction domain
 
-Suppose first that `r_+ in D_P`. Symmetry and (2) then imply
-`A_0 r_+=S_P r_+=S_P^*r_+=i r_-/2`. Apply `ell_-` and use (1):
+The parity relations give
 
-    -i/2 ell_+(r_+) = ell_-(A_0 r_+)
-                    = ell_-(i r_-/2)
-                    = +i/2 ell_-(r_-).
+    ell_+(r_-)=ell_-(r_+)=0,
+    N_+=ell_+(r_+)=||r_+||^2>0,
+    N_-=ell_-(r_-)=||r_-||^2>0.
 
-But `ell_+(r_+)=||r_+||^2>0` and
-`ell_-(r_-)=||r_-||^2>0`. The equality would make the sum of these two
-positive squared norms zero. Therefore `r_+ notin D_P`.
+Take `v=alpha r_+ + beta r_-` and suppose `v in D_P`. Since `S_P` is
+symmetric, (2) forces
 
-If instead `r_- in D_P`, symmetry and (2) imply
-`A_0 r_-=i r_+/2`. Applying `ell_+` gives
+    A_0 v = S_P v = S_P^*v
+          = (i/2)(beta r_+ + alpha r_-).
 
-    -i/2 ell_-(r_-) = ell_+(A_0 r_-)
-                    = ell_+(i r_+/2)
-                    = +i/2 ell_+(r_+),
+Apply the two local identities (1) and evaluate the Riesz functionals. The
+`ell_+` equation is
 
-which is the same contradiction. Hence `r_- notin D_P` as well. Each
-exclusion is proved separately; it does not assume the other vector is in
-the domain.
+    -i beta N_-/2 = ell_+(A_0v) = +i beta N_+/2,
+
+so `beta=0`. The `ell_-` equation is
+
+    -i alpha N_+/2 = ell_-(A_0v) = +i alpha N_-/2,
+
+so `alpha=0`. Positivity of `N_+` and `N_-` is enough; no equality of their
+norms is needed. Therefore
+
+    span{r_+,r_-} intersect D_P = {0}.                    (3)
+
+In particular neither boundary vector individually belongs to the domain.
+This proof checks arbitrary linear combinations, not only the two basis
+vectors.
 
 ## Consequences and limits
 
-Conditional on (D), the boundary Riesz pair belongs to the adjoint domain
-but lies outside the operator domain. Thus neither vector can be used as a
-domain test vector to evaluate the HP-95.20 quotient defect, even under the
-density hypothesis. This validates the domain caution in HP-95.87/.90 and
-rules out the tempting shortcut of substituting a boundary Riesz vector
-into the restriction's local differential identity as an operator-domain
-element.
+Conditional on (D), the full boundary Riesz plane belongs to the adjoint
+domain and has trivial intersection with the operator domain. Thus no
+nonzero linear combination of these boundary directions can be used as a
+domain test vector, even under the density hypothesis. This validates the
+domain caution in HP-95.87/.90 and rules out substituting boundary Riesz
+data into the restriction's local differential identity as domain
+elements.
 
 The result neither proves (D) nor disproves it. It does not establish
 symmetry or nonsymmetry of the quotient operator on `L_a/P_a`, and it does
@@ -80,7 +88,7 @@ cross-parity domain vectors.
 
 The proof uses HP-95.90's local-constant identities and adjoint signs,
 HP-95.101's existence/independence of the Riesz representatives, and the
-definition of the adjoint for the dense symmetric restriction. Both cases
-were checked separately with the linear-first inner product. No numerical
-work, Lean proof, independent human review, domain-density proof, or
-conclusion about HP-95.20 is claimed.
+definition of the adjoint for the dense symmetric restriction. The two
+coefficient equations and scalar conjugations were checked with the
+linear-first inner product. No numerical work, Lean proof, independent
+human review, domain-density proof, or conclusion about HP-95.20 is claimed.

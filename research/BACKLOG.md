@@ -9,10 +9,11 @@ analytic theorems and from any RH implication.
 **HP-95 prioritized operator investigations:**
 
 - **Conditional boundary-domain exclusion (HP-95.102).** If
-  `Dom(A_0) intersect P_a` is dense in `P_a`, neither boundary Riesz vector
-  lies in that domain: the adjoint action plus local-constant identities
-  contradict domain membership. This confirms they are boundary data, not
-  admissible test vectors. Density and the quotient defect remain open.
+  `Dom(A_0) intersect P_a` is dense in `P_a`, the entire two-dimensional
+  boundary Riesz plane intersects that domain only at zero. The adjoint
+  action plus local-constant identities force both coefficients to vanish.
+  This confirms the plane consists of boundary data, not admissible test
+  vectors. Density and quotient defect remain open.
   Details: `research/operators/HP95-102-boundary-riesz-vectors-excluded-from-generator-domain.md`.
 
 - **New bounded boundary-channel result (HP-95.101).** The evaluations at
