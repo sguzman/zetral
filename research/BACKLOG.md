@@ -6,6 +6,14 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**New HP-95.110 result (2026-12-04):** The parity extension's real
+spectrum is exactly the real zero set of
+`Delta_a(z)=(1-iz) ehat_-(z)-(1+iz) ehat_+(z)`, an entire function of
+type at most `log(1/a)` built from two weighted source Riesz vectors. This
+is a scalar characteristic equation, not a zeta-zero correspondence; the
+Riesz transforms remain unevaluated. Details:
+`research/operators/HP95-110-scalar-extension-characteristic.md`.
+
 **New HP-95.109 result (2026-12-04):** At every generic scale, the
 co-Poisson restriction has deficiency indices `(1,1)`. The proof injects
 the upper deficiency space into a scalar coefficient of a local
@@ -49,20 +57,19 @@ is not the HP-95.20 quotient. HP-95.109 sharpens this to indices `(1,1)`
 and proves compact resolvent; a zeta-zero eigenvalue map remains open.
 Details: `research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
 
-- **Selected next — scalar eigencondition and zero correspondence
-  (HP-95.109 follow-up).** **Question:** does the unique deficiency
-  direction yield an eigencondition equivalent to Burnol's zero-evaluator
-  condition, with multiplicities? **Hypothesis:** no correspondence has
-  yet been established. **Prerequisites:** HP-95.14, .19–.20, .90,
-  .104–.109, the weighted Mellin source model, and von Neumann extension
+- **Selected next — identify the scalar characteristic (HP-95.110
+  follow-up).** **Question:** can `ehat_±` be computed or related
+  rigorously to Burnol's zero-evaluator functions so that the real zero
+  sets and multiplicities correspond? **Hypothesis:** no such identity
+  has been established. **Prerequisites:** HP-95.14, .19–.20, .88–.90,
+  .104–.110, the weighted Mellin source model, and von Neumann extension
   theory. **Information gain:** a proven equivalence would connect the
   extension's now-established discrete spectrum to zeta zeros; a mismatch
   would expose the remaining obstruction. **Design/falsification:**
-  express the unique boundary coefficient through the weighted source
-  Riesz map, derive the extension eigencondition in both directions, and
-  compare it with Burnol's evaluator zeros without assuming those zeros
-  are on the critical line. **Dependencies:** HP-95.14, .19–.20, .76,
-  .90, .104–.109. **Acceptance:** a two-way spectral correspondence with
+  compute the two weighted reproducing vectors and cosine image in source
+  coordinates, then compare equation (3) in HP-95.110 with evaluator
+  zeros without assuming critical-line zeros. **Dependencies:** HP-95.14,
+  .19–.20, .76, .88–.90, .104–.110. **Acceptance:** a two-way spectral correspondence with
   multiplicity, or a rigorous obstruction. **Verification:** prove domain
   membership and convergence of every evaluator expansion; compact
   resolvent and sign symmetry alone do not count.

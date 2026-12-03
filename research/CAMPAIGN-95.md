@@ -2,6 +2,26 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.110 — Scalar characteristic equation
+
+For each complex `lambda`, the weighted source Hilbert space has a Riesz
+vector `k_lambda` representing evaluation at `conjugate(lambda)`; the
+source derivative identity proves `S_0^*k_lambda=lambda k_lambda`. For
+real `t`, graph projection onto the one-dimensional von Neumann boundary
+channels gives the exact eigencondition
+
+    Delta_a(t)=(1-it) ehat_-(t)-(1+it) ehat_+(t)=0,
+
+where `e_+=k_i` and `e_-` is its cosine transform. The entire function
+`Delta_a` has type at most `log(1/a)`, and its real zero set is exactly the
+simple spectrum of the compact-resolvent parity extension. Its weighted
+Riesz transforms are unevaluated and no zeta-zero correspondence is
+established. Full sign/domain proof:
+`research/operators/HP95-110-scalar-extension-characteristic.md`.
+
+Next compute or structurally identify these two transforms and compare
+the real zero condition in both directions with Burnol's evaluator system.
+
 ## HP-95.109 — Generic deficiency index one and compact resolvent
 
 The local source distribution attached to `k in ker(S_0^*-i)` satisfies

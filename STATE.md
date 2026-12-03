@@ -1,5 +1,20 @@
 # Research state
 
+## Latest operator checkpoint — HP-95.110 (2026-12-04)
+
+The one-dimensional deficiency construction yields an exact scalar
+characteristic function. Let `e_+=k_i` be the weighted Riesz vector for
+source evaluation at `-i`, and `e_-` its cosine transform. Then
+`Delta_a(z)=(1-i z) ehat_-(z)-(1+i z) ehat_+(z)` is entire of type at most
+`log(1/a)`, and for real `t`, `t` is an eigenvalue of the parity extension
+iff `Delta_a(t)=0`. This is a real-axis spectral criterion; the Riesz
+transforms are unevaluated and no equality with Burnol's zero-evaluator
+system is known. Details:
+`research/operators/HP95-110-scalar-extension-characteristic.md`.
+
+Next calculate/relate the weighted Riesz transforms and prove or disprove
+a two-way spectral correspondence with the zeta-zero evaluators.
+
 ## Latest operator checkpoint — HP-95.109 (2026-12-04)
 
 For every generic scale in HP-95.104, the upper deficiency space of the
