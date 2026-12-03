@@ -6,6 +6,14 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**New HP-95.108 domain audit (2026-12-04):** The ambient closed generator
+restricted to the closed co-Poisson subspace is already closed. In the
+source model the domain is precisely `h in D_a` with zero-extension
+derivative `h' in D_a`, and the action is `-i h'`. Generic density therefore
+gives a dense closed symmetric operator without adding graph-closure
+vectors. Its adjoint remains unknown. Details:
+`research/operators/HP95-108-closed-restriction-source-domain.md`.
+
 **New HP-95.107 reduction (2026-12-04):** With
 `C=P_(N_+)F|N_+`, one has `J_F^*J_F=2(I+C)`. Compact resolvent of the
 parity extension is equivalent to compactness of `I+C`; a weakly null unit
@@ -30,19 +38,21 @@ is not the HP-95.20 quotient, and no discreteness or zero/eigenvalue map is
 shown. Next investigate explicit deficiency data and resolvent compactness.
 Details: `research/operators/HP95-105-parity-coupled-self-adjoint-extension.md`.
 
-- **Selected next — parity boundary compression (HP-95.107 follow-up).**
-  **Question:** is `I+C` compact for `C=P_(N_+)F|N_+` at generic scales?
-  **Hypothesis:** compactness is equivalent to concentration of the
-  compression near `-I`; neither outcome is established.
-  **Prerequisites:** HP-95.90/.104–.107,
+- **Selected next — weighted deficiency equation (HP-95.108 follow-up).**
+  **Question:** characterize `ker(S_0^*-i)` against the exact weighted
+  derivative domain, then decide compactness of `I+C` for
+  `C=P_(N_+)F|N_+`. **Hypothesis:** compactness is equivalent to
+  concentration of the compression near `-I`; neither outcome is
+  established. **Prerequisites:** HP-95.90/.104–.108,
   the weighted Mellin source model in HP-95.14/.76, and von Neumann
   extension theory. **Information gain:** this decides compact resolvent
   for the parity extension because the base restriction has compact graph
-  embedding. **Design/falsification:** characterize deficiency vectors in
-  source coordinates; estimate `1+Re<u,Fu>` on orthonormal sequences, or
-  find a weakly null sequence with boundary images bounded below. Compare
+  embedding. **Design/falsification:** solve the adjoint equation against
+  HP-95.108's actual weighted derivative domain, then estimate
+  `1+Re<u,Fu>` on orthonormal sequences, or find a weakly null sequence
+  with boundary images bounded below. Compare
   any eigenvalue condition with Burnol evaluators only after proving domain
-  membership. **Dependencies:** HP-95.14, .76, .90, .104–.107.
+  membership. **Dependencies:** HP-95.14, .76, .90, .104–.108.
   **Acceptance:** proof or disproof of compactness of `I+C`,
   preferably with the deficiency dimension. **Verification:** check the
   adjoint and extension domains and all estimates in the weighted source

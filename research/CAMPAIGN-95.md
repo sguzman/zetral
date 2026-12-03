@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.108 — Closed restriction and exact source graph domain
+
+Because the ambient dilation generator and `P_a` are closed, and the
+restricted action preserves `P_a`, `S_0=A_0|_(Dom(A_0) intersect P_a)` is
+already closed. In the weighted source model, its domain is exactly the
+admissible sources whose distributional zero-extension derivative also
+lies in the zeta-weighted source space; the action is `-i h'`. This removes
+the redundant closure notation in HP-95.105, but does not calculate the
+adjoint or deficiency indices. Full proof and assumptions:
+`research/operators/HP95-108-closed-restriction-source-domain.md`.
+
+Next solve the adjoint equation against this actual weighted derivative
+domain; do not infer a one-dimensional deficiency space from the formal
+ODE alone.
+
 ## HP-95.107 — Deficiency compression criterion for compact resolvent
 
 On the upper deficiency space, the cosine compression

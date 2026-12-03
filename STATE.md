@@ -1,5 +1,21 @@
 # Research state
 
+## Latest operator checkpoint — HP-95.108 (2026-12-04)
+
+The restriction `S_0=A_0|_(Dom(A_0) intersect P_a)` is already closed:
+the ambient dilation generator and `P_a` are closed, and HP-95.12 gives
+invariance of the restricted action. In source coordinates its exact
+domain consists of admissible `h` whose zero-extension derivative `h'`
+also belongs to the zeta-weighted source space; the action is `-i h'` and
+the graph norm is the sum of the two source norms. Thus generic density
+makes `S_0` dense and closed, with no additional graph-closure vectors.
+This does not identify its adjoint or deficiency dimension. Details:
+`research/operators/HP95-108-closed-restriction-source-domain.md`.
+
+Next characterize the adjoint equation in the weighted source space,
+retaining endpoint and domain conditions; then revisit HP-95.107's
+compression criterion.
+
 ## Latest operator checkpoint — HP-95.107 (2026-12-04)
 
 For the parity-coupled extension, let `C=P_(N_+) F|_(N_+)` be cosine
@@ -23,7 +39,7 @@ The proof uses Burnol's weighted Paley–Wiener theorems and a closed-graph
 bound from the weighted type norm to ordinary `L^2`. Together with the
 critical-line upper bound for zeta and Rellich compactness, this proves the
 graph embedding of the co-Poisson restriction into `P_a` is compact at
-every scale, and the same for its closure. For any von Neumann extension,
+every scale. The restriction is already closed by HP-95.108. For any von Neumann extension,
 compact resolvent is therefore equivalent to compactness of its boundary
 map `J_U(u)=u+Uu`; for the parity extension this is `J_F`. Infinite
 deficiency alone does not determine compactness. The exact deficiency size,
