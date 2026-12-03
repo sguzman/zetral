@@ -3763,3 +3763,14 @@ the same endpoint. The conditional HP-95.98 xi quotient therefore has exact
 type `log(1/a)`, compatible with the kernel scale and not a contradiction.
 No minor or operator property was decided. Full derivation:
 `research/operators/HP95-99-boundary-evaluator-support.md`.
+
+## 2026-12-03 — HP-95.100 Kernel quotient has the expected exponential scale
+
+Expanded a three-section Sonine kernel combination into `E_a(s)` and
+`E_a(1-s)` terms with nonzero proper rational coefficients. Burnol's
+explicit formula gives the first term the expected `a^(1/2-s)` scale, so
+the quotient's exact type from HP-95.99 is consistent at exponential order.
+The available Hermite–Biehler bound does not control the reflected term's
+phase/decay tightly enough to infer cancellation or a contradiction. This
+closes the type-only test; no minor or operator property was decided. Full
+audit: `research/operators/HP95-100-kernel-quotient-leading-scale.md`.

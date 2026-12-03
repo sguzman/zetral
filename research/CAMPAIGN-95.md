@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.100 — Kernel quotient has the expected exponential scale
+
+The explicit kernel formula decomposes a three-section combination as
+`E_a(s)R_+(s)-E_a(1-s)R_-(s)` with nonzero proper rational factors. Burnol's
+formula gives `E_a(s)/Lambda(s)=a^(1/2-s)(1+O(1/s))` on the positive real
+ray. This is the same exponential scale forced for the conditional xi
+quotient by HP-95.99. The Hermite–Biehler bound does not control the phase or
+decay of the reflected term enough to infer cancellation or contradiction.
+Thus type alone is not a minor test. Details:
+`research/operators/HP95-100-kernel-quotient-leading-scale.md`.
+
+Next return to HP-95.20's cross-parity symmetry defect and seek an exact
+domain pair or a verified graph core. Keep the kernel minor as a separate
+falsification route.
+
 ## HP-95.99 — Critical-line evaluators have exact support endpoint
 
 Extended Burnol's projection formula to critical-line Mellin evaluators:
@@ -16,10 +31,9 @@ equation gives the same endpoint for its cosine transform. Hence
 The proof and its precise boundary passage are in
 `research/operators/HP95-99-boundary-evaluator-support.md`.
 
-Next compare the quotient's two-sided indicator and leading coefficients
-with the explicit de Branges kernel formula; seek an incompatibility or a
-compatible model explanation. The rank-two premise and operator conclusion
-remain unresolved.
+HP-95.100 completed the type-scale comparison, finding matching scale but
+no contradiction because the reflected-term phase remains uncontrolled.
+The rank-two premise and operator conclusion remain unresolved.
 
 ## HP-95.98 — Xi quotient forced by the rank-two kernel condition
 
@@ -37,9 +51,10 @@ and its cosine transform, its quotient type is exactly
 `log(1/a(D))`. Full proof and source anchors:
 `research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
 
-Next determine whether finite combinations of kernel sections have exact
-support parameter `a(D)=a`, then compare types with the kernel formula; or
-certify a nonzero minor.
+HP-95.99 proved `a(D)=a` for the finite combinations at issue, and HP-95.100
+found no contradiction at exponential-type scale. A new phase/coefficient
+estimate or a certified nonzero minor would be needed to revive this route.
+Current priority is the direct HP-95.20 quotient-domain defect.
 
 ## HP-95.97 — Audit of a zero-density shortcut for the rank-two minor
 

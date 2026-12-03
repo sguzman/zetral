@@ -8,28 +8,34 @@ analytic theorems and from any RH implication.
 
 **HP-95 prioritized operator investigations:**
 
-- **Compare the exact-type xi quotient with the kernel formula (HP-95.99
-  following HP-95.98).** For fixed distinct critical-line parameters, the
-  projection formula gives each Sonine evaluator a tail `t^(-w)+H_w(t)`
-  through the boundary; monodromy proves every nonzero finite combination
-  has both support endpoints exactly `a`. Under the conditional rank-two
-  premise, the quotient by `G_S=2 xi/product_(rho in S)(s-rho)` is therefore
-  entire of exact type `log(1/a)`. **Remaining hypothesis:** HP-95.39's
-  rank-two condition, equivalent to the candidate's essential
-  self-adjointness, is still unproved. **Prerequisites:** HP-95.24/.39/.98,
-  Burnol 2002 Theorem 4 and Lemmas 2–3, Burnol 2004 Theorems 3.2, 3.3, 7.2,
-  7.8 and Proposition 7.9. **Information gain:** an impossible leading
-  coefficient or indicator would refute this candidate; compatible data
-  would sharpen its remaining obstruction. **Design:** expand the two
-  de Branges kernel terms in opposite half-planes, retain their leading
-  coefficients and phase factors, and impose the three-section null-vector
-  condition. **Acceptance:** a rigorous incompatibility, a certified
-  nonzero HP-95.39 minor, or a precise explanation of compatibility.
-  **Verification:** independently audit the distribution-valued boundary
-  extension, projection/evaluator conjugation, both endpoint arguments and
-  quotient mean-type formulas. Full notes:
-  `research/operators/HP95-99-boundary-evaluator-support.md` and
-  `research/operators/HP95-98-rank_two_minor-xi-quotient.md`.
+- **Selected next — Burnol quotient symmetry defect (HP-95.20).** Determine
+  whether the cross-parity defect vanishes on the declared quotient domain,
+  or find one exact admissible pair with nonzero defect. HP-95.81 reduces
+  symmetry to cross-parity; HP-95.87–.90 reduce the metric correction to a
+  two-dimensional boundary channel but leave its projected Gram matrix,
+  generator pairings and density gate unresolved. **Hypothesis:** the
+  co-Poisson projection has sufficient operator-domain compatibility; this
+  is unproved. **Prerequisites:** HP-95.12, .17–.25, .81, .87–.90 and the
+  Burnol co-Poisson source model. **Information gain:** a verified nonzero
+  defect rules out this quotient action as a symmetric Hilbert–Pólya
+  operator; vanishing on a verified core advances the extension route.
+  **Design:** choose explicit smooth co-Poisson sources, compute their two
+  residue coordinates and the projected Riesz vectors, then evaluate the
+  cross-parity pairings with domain limits justified in the weighted norm.
+  **Acceptance:** one nonzero exact defect on domain elements, or a proof
+  that the defect vanishes on a graph core dense in the full declared
+  domain. **Verification:** independently check the Mellin/Fourier signs,
+  projection formula, operator-domain membership, density, and every limit;
+  Hilbert-norm density alone is insufficient. Full scope and prior results
+  are detailed in the existing HP-95.20 entry below.
+
+- **Completed type-only diagnostic (HP-95.99/.100).** Boundary evaluators
+  have exact support endpoint `a`, so the conditional xi quotient has type
+  `log(1/a)`. The kernel formula has the same exponential scale, but the
+  reflected term's phase/decay is not controlled enough for a contradiction.
+  This is a closed negative result at type level, not an operator result.
+  Notes: `research/operators/HP95-99-boundary-evaluator-support.md` and
+  `research/operators/HP95-100-kernel-quotient-leading-scale.md`.
 
 - **Rank-two Sonine minor density audit (HP-95.97).** Essential
   self-adjointness would give a Sonine-space determinant vanishing at all

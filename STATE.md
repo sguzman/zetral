@@ -1,5 +1,20 @@
 # Research state
 
+## Latest research checkpoint — HP-95.100 (2026-12-03)
+
+The three-section kernel formula decomposes the conditional minor vector as
+`E_a(s)R_+(s)-E_a(1-s)R_-(s)`, with nonzero proper rational factors. The
+unreflected term has the expected `a^(1/2-s)` scale, while the available
+Hermite–Biehler bound does not control the reflected term's phase/decay
+well enough to force a contradiction. Thus the exact type `log(1/a)` is a
+scale-consistency result, not a minor test. This closes the type-only
+comparison; stop extending it absent a new coefficient estimate. Details:
+`research/operators/HP95-100-kernel-quotient-leading-scale.md`.
+
+Next return to HP-95.20 and compute or falsify the cross-parity quotient
+symmetry defect on a verified operator-domain core. The exact kernel-minor
+route remains available as a separate falsification test.
+
 ## Latest research checkpoint — HP-95.99 (2026-12-03)
 
 Burnol's projection formula was extended to critical-line Mellin evaluators
@@ -13,10 +28,10 @@ Thus the HP-95.98 conditional xi quotient has exact exponential type
 contradiction. Full derivation and the boundary-extension details:
 `research/operators/HP95-99-boundary-evaluator-support.md`.
 
-Next compare the two-sided indicator and leading coefficients of this
-quotient with the explicit de Branges kernel formula, seeking an
-incompatibility or a compatible model explanation. The operator conclusion
-remains conditional and unresolved.
+HP-95.100 performed the bounded type-scale comparison: the kernel formula
+has the same exponential scale, but the reflected-term phase is not
+controlled well enough to prove compatibility or contradiction. The
+operator conclusion remains conditional and unresolved.
 
 ## Latest research checkpoint — HP-95.98 (2026-12-03)
 
@@ -35,9 +50,11 @@ support change. Full derivation:
 
 The quotient type is `max(log(1/lambda_D),log(1/mu_D))`, where the two
 terms are the lower support endpoints of the section combination and its
-cosine transform. It lies between `log(1/a(D))` and `log(1/a)`. Next
-determine whether finite kernel-section combinations have `a(D)=a`; if so
-the type is exactly `log(1/a)`. Otherwise seek a certified HP-95.39 minor.
+cosine transform. HP-95.99 proves both endpoints equal `a` for a nonzero
+finite critical-line evaluator combination, so the type is exactly
+`log(1/a)`. HP-95.100 found no type-scale contradiction. A new phase or
+coefficient estimate is needed to revive the quotient route; priority moves
+to the direct HP-95.20 domain-defect test.
 
 ## Latest research checkpoint — HP-95.97 (2026-12-03)
 
