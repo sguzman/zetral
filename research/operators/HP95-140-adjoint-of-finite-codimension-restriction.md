@@ -62,6 +62,15 @@ This identity does not classify `Dom(S_L^*)` or compute
 that adjoint. Therefore the generic joint map, the `K0` Green contribution,
 and the quotient symmetry question remain unresolved.
 
+The tempting shortcut of inferring `P_(P_a)beta_± in Dom(S_L^*)` from
+invariance of `P_a` under `S_L` is invalid. Invariance only says
+`S_L(D_L intersect P_a) subset P_a`; it does not show that the orthogonal
+projection `P_(P_a)` preserves `D_L` or commutes with `S_L`. HP-95.113's
+periodic-derivative example already falsifies this general implication for
+unbounded symmetric operators. The candidate vectors must instead be
+tested in the weak adjoint identity on all of `D_L`, or by a domain-valid
+graph estimate.
+
 ## Falsification and verification
 
 The reverse implication uses only algebraic factorization through the

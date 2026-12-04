@@ -9,7 +9,10 @@ analytic theorems and from any RH implication.
 **HP-95.140 adjoint reduction complete:**
 `Dom(S_K*)=K_a intersect Dom(S_L*)` and `S_K*=P_K S_L*` on that domain.
 Use this to test the two projected parity residue vectors against the full
-ambient adjoint, not only its generalized zero-kernel. Details:
+ambient adjoint, not only its generalized zero-kernel. Invariance of `P_a`
+alone cannot establish projection domain regularity (HP-95.113's abstract
+counterexample applies); next use the weak adjoint identity or a valid graph
+estimate. Details:
 `research/operators/HP95-140-adjoint-of-finite-codimension-restriction.md`.
 
 **HP-95.139 range filtration complete:** `Ran(S_L^n)` is the common kernel
