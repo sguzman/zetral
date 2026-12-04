@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-03 — HP-03.62.189 tempered theta-null strong synthesis
+
+Upgraded HP-03.62.30's Fourier-support classification: every tempered
+theta-null distribution is a strong `T_theta'` limit of finite exact
+zero-jet modes. Compact frequency cutoffs converge strongly in `S'`, and
+LF regularity transfers convergence to Zetral's test-space dual. This does
+not cover non-tempered nulls or establish predual synthesis, RH, or an
+operator correspondence. The active synthesis gap is now explicitly the
+non-tempered smooth nullspace.
+Details: `research/operators/HP03-62-tempered-null-strong-synthesis.md`.
+
 ## 2026-12-03 — HP-03.62.188 polynomial divisor-jet strong tails
 
 For RH-conditional bounded-order zero-jet sums with polynomially bounded

@@ -6,6 +6,34 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-03.62.189 — Tempered theta-null strong synthesis (proved):** Every
+theta-null tempered distribution, restricted to `T_theta`, is in the strong
+dual closure of finite exact zero-jet modes at real `Xi` zeros. Fourier
+cutoffs give convergence in `S'_beta`; regularity of the LF test space
+transfers it to `T_theta'`. This is a closure theorem for the tempered
+subspace, not for arbitrary strong-dual nulls, and gives no step-profile or
+operator result. Full proof:
+`research/operators/HP03-62-tempered-null-strong-synthesis.md`.
+
+**Next investigation — non-tempered smooth null synthesis:** For the smooth
+null functions supplied by HP-03.62.168, determine whether any useful
+sub-double-exponential growth condition plus exact nullity implies strong
+approximation by finite divisor modes, or construct a counterexample.
+Prerequisites: HP-03.62.30–.34, .168, .170, .187, and .189. Experimental
+design: compare the analytic convolution strip and Fourier-boundary
+arguments in the growth classes already in HP-03.62.31/.32/.70 with the
+strong-dual mollification topology; explicitly test whether frequency
+cutoffs can be defined without a tempered Fourier transform. Attempt
+counterexamples from the known non-tempered zero-kernel carriers and audit
+whether they actually satisfy the full theta-null equation. Acceptance:
+a theorem for a stated growth class or an exact null counterexample outside
+the finite-mode closure, with continuity and topology proved. Verification:
+separate regularized/mollified approximations from finite exact-null sums;
+no RH, predual synthesis, or operator conclusion follows automatically.
+Expected information gain is high because this isolates the only remaining
+strong-dual synthesis class after HP-03.62.189; tractability is uncertain,
+so pivot if the growth methods fail to transfer.
+
 **HP-03.62.188 — Polynomial zero-jet strong tails (proved under RH):**
 Bounded-order zero-jet sums with polynomially bounded coefficients have
 fixed continuity order `d+2`, step profile

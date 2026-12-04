@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-03.62.189 — Strong synthesis for tempered theta-null functionals
+
+The Fourier support result HP-03.62.30 upgrades to strong-dual synthesis on
+the tempered subspace: compact frequency cutoffs give finite exact zero-jet
+null modes converging in `S'_beta`, hence in `T_theta'` on bounded LF sets.
+This needs no RH or zero-separation estimate. It leaves the non-tempered
+smooth nullspace, quantitative cutoff profiles, predual synthesis, and
+operator correspondence open. Full proof and topology transfer:
+`research/operators/HP03-62-tempered-null-strong-synthesis.md`.
+
+**Next:** attack the remaining non-tempered smooth null solutions from
+HP-03.62.168, with an explicit growth class or a counterexample to strong
+divisor-mode approximation. The theorem above does not resolve this gate.
+
 ## HP-03.62.188 — Polynomial zero-jet profile and strong tails
 
 Under RH, bounded-order zero-jet sums with polynomially bounded

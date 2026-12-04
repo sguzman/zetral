@@ -1,5 +1,21 @@
 # Research state
 
+## HP-03.62.189 — Strong synthesis for tempered theta-null functionals
+
+Every theta-null tempered distribution restricts to an element of
+`T_theta'` that is a strong-dual limit of finite exact zero-jet null modes
+at real zeros of `Xi`. The proof applies compact cutoffs to its Fourier
+transform, uses HP-03.62.30's support theorem, then transfers strong
+`S'` convergence to `T_theta'` because bounded LF sets are Schwartz-bounded.
+It does not assume RH or control non-tempered null elements, step profiles,
+predual synthesis, or a spectral operator. Full argument:
+`research/operators/HP03-62-tempered-null-strong-synthesis.md`.
+
+**Next question:** determine whether the smooth non-tempered null functions
+left by HP-03.62.168 can be approximated strongly by finite divisor modes, or
+construct an exact null solution outside their strong closure. The remaining
+gap is now specifically non-tempered; do not infer an operator result.
+
 ## HP-03.62.188 — Polynomial zero-jet profile and strong tails
 
 Under RH, bounded-order zero-jet sums with polynomially bounded
