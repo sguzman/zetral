@@ -1,6 +1,15 @@
 # Research state
 
-## Current checkpoint — HP-95.186
+## Current checkpoint — HP-95.187
+
+Burnol's primary-source Theorem 3.2 proves the projected zeta evaluators
+are minimal but incomplete in `K_a` for `a<1`. Thus every finite Gram block
+of distinct evaluator indices is positive definite, while no uniform
+smallest-eigenvalue bound follows. Their orthogonal complement is the
+co-Poisson channel `K0`. Details:
+`research/operators/HP95-187-burnol-minimality-finite-gram-audit.md`.
+
+## Prior checkpoint — HP-95.186
 
 Derived an exact finite Gram/target-pairing formula for projected
 evaluators from the HP-95.183 block projector. For `a<1/2`, Neumann

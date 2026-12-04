@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.187 — Literature audit of evaluator minimality
+
+Burnol 2004, Proposition 2.2 and Theorem 3.2, confirms that for `a<1` the
+projected zeta evaluators in `K_a` are minimal but not complete. This makes
+every finite Gram block of distinct evaluator indices strictly positive
+definite, and identifies its complement as `K0`; it gives no uniform
+conditioning rate. Primary-source notation audit:
+`research/operators/HP95-187-burnol-minimality-finite-gram-audit.md`.
+
+**Next:** seek quantitative lower bounds or decay for the smallest
+eigenvalues of finite projected-evaluator blocks; finite invertibility
+alone does not control the full projection.
+
 ## HP-95.186 — Projected-evaluator Fredholm Gram system
 
 The Sonine block inverse gives exact finite Gram and target pairings for

@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-04 — HP-95.187 Burnol minimality audit
+
+Checked Burnol's primary source: projected zeta evaluators are minimal but
+not complete for `a<1`. Thus distinct finite evaluator blocks have positive
+definite Gram matrices, with co-Poisson channel `K0` as complement; no
+uniform conditioning rate follows. This sharpens the finite-solve premise
+without supplying a full projection tail. Details:
+`research/operators/HP95-187-burnol-minimality-finite-gram-audit.md`.
+
 ## 2026-12-04 — HP-95.186 projected-evaluator Fredholm Gram system
 
 Derived exact finite Gram and target-pairing formulas from the Sonine

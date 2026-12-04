@@ -43,8 +43,11 @@ All pairings use the repository's linear-first convention. For
 
 These identities require no zero-specific simplification and apply to
 Burnol's projected evaluators `y_j` whenever they are represented in the
-ambient Hilbert space. The finite Gram matrix may be singular if the chosen
-vectors are dependent; no inversion is presumed.
+ambient Hilbert space. For arbitrary choices, the finite Gram matrix may
+be singular if the chosen vectors are dependent; no inversion is presumed.
+For distinct zeta-evaluator indices at `a<1`, Burnol's minimality theorem
+does imply finite linear independence and strict positive definiteness;
+it gives no uniform conditioning estimate. See HP-95.187.
 
 ## Explicit truncation at small scale
 

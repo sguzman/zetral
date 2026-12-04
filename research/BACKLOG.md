@@ -69,6 +69,20 @@ is infinite dimensional; seek a stable Gram/frame formula with a rigorous
 tail bound. Details:
 `research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
 
+**HP-95.187 — Evaluator minimality and conditioning:** Burnol 2004,
+Proposition 2.2/Theorem 3.2, proves the projected zeta evaluators are
+minimal but incomplete for `a<1`. Hence finite Gram blocks of distinct
+indices are positive definite and their complement is `K0`; no uniform
+conditioning follows. Question: how do smallest block eigenvalues decay?
+Prerequisites: HP-95.186 and fixed evaluator normalization/enumeration.
+Information gain: stability of finite approximation or a route-blocking
+decay result. Design: derive analytic entries, then use frozen interval
+blocks only to falsify bounds. Dependencies include zero spacing and
+evaluator norm estimates. Acceptance: a rigorous lower-eigenvalue bound
+or rigorous asymptotic decay against a stated candidate. Audit source
+notation and distinguish conditioning from finite invertibility. Details:
+`research/operators/HP95-187-burnol-minimality-finite-gram-audit.md`.
+
 **HP-95.186 — Projected-evaluator Fredholm Gram system:** Exact finite
 Gram/target formulas follow from the HP-95.183 block inverse; for `a<1/2`
 each projected vector has a certified Neumann truncation error. Seek a
