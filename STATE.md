@@ -1,5 +1,16 @@
 # Research state
 
+## HP-03.62.190 — Independent audit of tempered-null strong synthesis
+
+HP-03.62.189 survives a scoped manual audit: compact frequency cutoffs of a
+tempered null distribution remain annihilated by `Xi`, have finite support
+on the real zero divisor, and therefore reduce to the correct finite jets.
+Strong convergence in `S'` restricts to `T_theta'` because `T_theta -> S`
+is continuous and sends bounded sets to bounded sets. This covers only the
+tempered subspace; the smooth non-tempered nullspace and its strong
+synthesis remain the active gap. Full audit:
+`research/operators/HP03-62-tempered-null-synthesis-audit.md`.
+
 ## HP-03.62.189 — Strong synthesis for tempered theta-null functionals
 
 Every theta-null tempered distribution restricts to an element of

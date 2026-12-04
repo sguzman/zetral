@@ -2,6 +2,16 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-03.62.190 — Independent audit of tempered-null strong synthesis
+
+HP-03.62.189 survives an independent manual check of the Schwartz cutoff,
+real-divisor support, finite jet-order, and strong-topology transfer steps.
+In particular, continuity `T_theta -> S` alone sends bounded sets to
+bounded sets, so no extra LF regularity step is needed for the strong
+restriction. The audit does not cover non-tempered nulls or establish
+general synthesis. Full record:
+`research/operators/HP03-62-tempered-null-synthesis-audit.md`.
+
 ## HP-03.62.189 — Strong synthesis for tempered theta-null functionals
 
 The Fourier support result HP-03.62.30 upgrades to strong-dual synthesis on

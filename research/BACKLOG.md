@@ -15,6 +15,12 @@ subspace, not for arbitrary strong-dual nulls, and gives no step-profile or
 operator result. Full proof:
 `research/operators/HP03-62-tempered-null-strong-synthesis.md`.
 
+**Independent audit (HP-03.62.190):** The Schwartz cutoff, support on the
+real zero divisor, finite jet-order, and strong-dual restriction steps in
+.189 were independently rederived and no flaw was found in that scope. The
+non-tempered gap is unchanged. Audit:
+`research/operators/HP03-62-tempered-null-synthesis-audit.md`.
+
 **Next investigation — faster-than-exponential smooth null synthesis:**
 HP-03.62.40 already proves strong-dual synthesis for continuous null
 features of at most exponential growth; HP-03.62.189 proves it for tempered
