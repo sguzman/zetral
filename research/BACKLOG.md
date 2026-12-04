@@ -6,6 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.151 exact `H_0` reduction (derived):** The odd obstruction lies in
+`P_a` iff `H_0` contains the full nontrivial-zero divisor. Full completion
+invariance additionally requires `d=0` or `e in P_a`; the center membership
+is not decided. Apply the HP-95.146 growth/kernel analysis specifically to
+`H_0`, and resolve the center projection independently. Details:
+`research/operators/HP95-151-invariance-obstruction-and-common-divisor.md`.
+
 **HP-95.150 parity obstruction (derived):** The full co-Poisson invariance
 condition splits into the parameter-independent odd membership
 `u=Bx+cB^*e in P_a` and the even condition `d=0 or e in P_a`. First test

@@ -1,5 +1,15 @@
 # Research state
 
+## HP-95.151 — Odd invariance obstruction and `H_0`
+
+For the odd residual `u=Bx+cB^*e`, an exact transform identity shows
+`u in P_a` iff `H_0(s)=(s-1/2)M(y_1;s)+M(y_0;s)` contains every nontrivial
+zeta zero with full multiplicity. Thus `T_d` preserves `P_a` exactly when
+this divisor condition holds and (`d=0` or `e in P_a`). The latter branch
+is unresolved: the fact that `y_1` pairs nontrivially with a vector in
+`P_a` does not show `y_1 notin P_a`. No spectral correspondence follows.
+Full derivation: `research/operators/HP95-151-invariance-obstruction-and-common-divisor.md`.
+
 ## HP-95.150 — Parity split of the invariance condition
 
 The HP-95.149 residual vector splits as `T_d p_0=u+d c e`, with fixed

@@ -2,6 +2,15 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.151 — Odd obstruction equals the `H_0` divisor condition
+
+The odd residual `u=Bx+cB^*e` belongs to `P_a` exactly when `H_0` contains
+the full nontrivial-zero divisor, including multiplicities. Consequently
+full `T_d` invariance requires that divisor condition and (`d=0` or
+`e in P_a`). The `e in P_a` branch remains open; nonzero pairing of `y_1`
+with a vector in `P_a` does not rule out membership of `y_1` in `P_a`.
+Details: `research/operators/HP95-151-invariance-obstruction-and-common-divisor.md`.
+
 ## HP-95.150 — Parity split of full-space invariance
 
 The residual condition from HP-95.149 is `T_d p_0=u+d c e`, where `u` is

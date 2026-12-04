@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-03 — HP-95.151 odd obstruction and `H_0`
+
+Derived an exact Mellin-transform identity showing that the odd component
+of the co-Poisson invariance obstruction belongs to `P_a` exactly when
+`H_0` contains the full zero divisor with multiplicities. The remaining
+center-vector branch was kept open after correcting an invalid inference
+from nonzero pairing to nonmembership.
+Details:
+`research/operators/HP95-151-invariance-obstruction-and-common-divisor.md`.
+
 ## 2026-12-03 — HP-95.150 parity split of the invariance condition
 
 Used cosine parity to separate the fixed odd component of the co-Poisson
