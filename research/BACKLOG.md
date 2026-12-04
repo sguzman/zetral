@@ -6,18 +6,24 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.143 extension spectral gate:** The compression equation is automatic
-for each evaluator eigenvector. Evaluate the remaining center-jet ratio
-`M(y_1;rho)/M(y_0;rho)` from the Mellin reproducing kernel/Fredholm formulas,
-test whether all critical-line zeros give the same admissible parameter, and
-analyze the zero-denominator case. Do not infer spectral correspondence
-from existence of `A_d`. Details:
+**HP-95.144 extension spectral gate:** Analyze the logarithmic center
+derivative of the full evaluator kernel in (4) of
+`research/operators/HP95-144-kernel-form-of-extension-parameter.md`. Seek a
+zero-independent identity/asymptotic proving nonconstancy or a common
+parameter, and resolve simultaneous vanishing. Finite agreement is not
+spectral correspondence.
+
+**HP-95.143 criterion (derived):** The compression equation is automatic
+for each evaluator eigenvector; the remaining domain condition is scalar.
+Its parameter expression is reduced to the full evaluator-kernel derivative
+in HP-95.144. The open follow-up is to analyze that expression across zeros.
+Details:
 `research/operators/HP95-143-evaluator-domain-test-for-extension-family.md`.
 
 **HP-95.142 self-adjoint realization complete (candidate):** Bounded
 self-adjoint completions of the inverse `B` yield a continuum of injective
-self-adjoint extensions of `S_L`. Next derive their evaluator-domain
-boundary condition and test whether any extension retains the zeta Mellin
+self-adjoint extensions of `S_L`. HP-95.143–.144 derive their exact
+evaluator-domain gate; test whether any extension retains the zeta Mellin
 eigenvectors with complete spectrum. No correspondence is established.
 Details:
 `research/operators/HP95-142-self-adjoint-extension-by-inverse-completion.md`.

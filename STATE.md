@@ -1,5 +1,14 @@
 # Research state
 
+## HP-95.144 — Kernel form of the extension parameter (2026-12-03)
+
+Combining HP-95.24–.26 with HP-95.143 expresses the forced extension
+parameter as `mu_rho^(-1)-i conjugate(D_c K_La(c,rho)/K_La(c,rho))`, where
+`D_c` is the real first-parameter derivative at the center. The numerator
+and denominator reduce to the Sonine kernel plus the rank-two Fredholm
+correction. No values at zeros or common-parameter identity are established.
+Full reduction: `research/operators/HP95-144-kernel-form-of-extension-parameter.md`.
+
 ## HP-95.143 — Evaluator inclusion criterion for `A_d` (2026-12-03)
 
 For an adjoint Mellin evaluator `w_rho=u_rho+xi_rho e`, the compression

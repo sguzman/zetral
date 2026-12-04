@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.144 kernel reduction
+
+Combined the exact evaluator Gram decomposition and Fredholm formulas with
+the extension-domain criterion. The required parameter is a center
+logarithmic derivative of the full `L_a` evaluator kernel. Its values at
+zeta zeros and any common-parameter relation remain unknown. Details:
+`research/operators/HP95-144-kernel-form-of-extension-parameter.md`.
+
 ## 2026-12-03 — HP-95.143 evaluator-domain criterion
 
 Derived a necessary and sufficient scalar domain test for a zeta-evaluator

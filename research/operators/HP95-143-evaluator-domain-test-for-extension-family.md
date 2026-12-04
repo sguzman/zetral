@@ -111,7 +111,8 @@ correspondence or an RH proof. The derivation is manual, conditional on
 HP-95.12/.142 and the bounded evaluator theorem; it is not Lean-checked or
 independently human-reviewed, and uses no numerical zero data.
 
-Next evaluate the center-jet ratio in (4) from the reproducing kernel or
-Fredholm formulas, check whether it is constant across critical-line zeros,
-and resolve the simultaneous-vanishing case. Only after this should
-completeness or extra spectrum be assessed.
+HP-95.144 rewrites (4) as a logarithmic center derivative of the full
+evaluator kernel and substitutes HP-95.24–.26's rank-two/Fredholm formulas.
+The remaining task is to establish nonconstancy or a common value across
+critical-line zeros, and resolve simultaneous vanishing. Only after this
+should completeness or extra spectrum be assessed.

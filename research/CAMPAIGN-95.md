@@ -2,6 +2,14 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.144 — Kernel form of the extension parameter
+
+HP-95.24–.26 express the HP-95.143 scalar condition as a logarithmic
+center derivative of the full `L_a` evaluator kernel, with an explicit
+rank-two Fredholm correction. This is an exact reduction; the values at
+zeros, their constancy, and the center-kernel simultaneous-zero case remain
+open. Full note: `research/operators/HP95-144-kernel-form-of-extension-parameter.md`.
+
 ## HP-95.143 — Evaluator boundary condition for `A_d`
 
 The Riesz vector of evaluation at a zeta zero belongs to `Dom(S_L*)` with
