@@ -2,6 +2,34 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.174 — Weighted-frequency cancellation system
+
+In the generic Burnol source model, `K0` is represented by zero-moment
+sources `h`; its generator domain is `h in H^1_0(I)` with `h'` in the
+weighted source space. The evaluator channel `C=K_a intersect P_a^perp`
+is characterized by `F^{-1}(conjugate(zeta) F(Wc))=0` on `I`, distributionally
+and using generic smooth-source density. A pure-Green pair is exactly a
+source/evaluator pair for which neither Fourier component has the generator
+multiplier regularity, while their sum does:
+`tau*(zeta*Fh+F(Wc)) in L2`. This gives an exact cancellation target but no
+existence or obstruction result. Full derivation and parameter conditions:
+`research/operators/HP95-174-frequency-cancellation-system.md`.
+
+**Next:** derive endpoint/high-frequency behavior from the zero-moment
+conditions and evaluator annihilator equation. Test whether sum-domain
+regularity forces separate regularity; alternatively construct an exact
+pair. Keep generic source density and the half-scale gate distinct.
+
+## HP-95.173 — Dense zero-residue domain and Green trace
+
+On the common generic set, a finite-dimensional right inverse of
+`R|D_K` corrects any Hilbert approximation in `D_K` to one in
+`D_K intersect E0`, where `E0=K0 orthogonal-sum C`. This domain is dense in
+`E0`, and the restricted generator is closed symmetric. The Green-class
+map `k -> [P0k]` is graph-norm continuous, with zero trace exactly when the
+domain splits across `K0` and `C`. Its range remains unknown. Full proof:
+`research/operators/HP95-173-zero-residue-domain-trace.md`.
+
 ## HP-95.172 — Orthogonal Sonine-channel splitting
 
 Set `C=K_a intersect P_a^perp` and `U=P_K(P1)`. The Hilbert-space identity

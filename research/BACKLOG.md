@@ -6,6 +6,22 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.174 — Weighted-frequency cancellation system:** Generically,
+`K0` is the zero-moment source channel, while
+`C=K_a intersect P_a^perp` is described by the distributional annihilator
+`F^{-1}(conjugate(zeta)F(Wc))=0` on `I`. A pure-Green witness requires both
+components to fail separate generator-domain regularity while
+`tau*(zeta*Fh+F(Wc))` is in `L2`. This is an exact source-side problem; no
+solution or impossibility proof exists. Details:
+`research/operators/HP95-174-frequency-cancellation-system.md`.
+
+**HP-95.173 — Dense zero-residue domain and Green trace:** A finite-rank
+right inverse shows `Dom(A0) intersect E0` is Hilbert-dense in
+`E0=K0 orthogonal-sum C` generically. The restriction is closed symmetric,
+and its continuous Green trace vanishes exactly when the zero-residue
+domain splits. The trace range is unknown. Details:
+`research/operators/HP95-173-zero-residue-domain-trace.md`.
+
 **HP-95.172 — Orthogonal Sonine channels:** `K_a` splits as
 `K0 ⊕ (K_a intersect P_a^perp) ⊕ P_K(P1)`; on the generic projection set
 the final summand is two-dimensional. HP-95.171's pure-Green witness is a

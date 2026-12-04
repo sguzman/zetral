@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-04 — HP-95.173/.174 domain trace and source formulation
+
+Used the generic finite-rank residue map to prove Hilbert density of the
+zero-residue domain in `E0=K0⊕(K_a∩P_a^perp)`. The restricted generator is
+closed symmetric and has a continuous Green-class trace; its vanishing is
+equivalent to domain splitting. Rewrote the remaining trace-range question
+as exact weighted Fourier constraints: an evaluator-channel annihilator on
+the source interval and cancellation of the two multiplier tails in the
+sum. Neither coupling nor splitting is established. Full records:
+`research/operators/HP95-173-zero-residue-domain-trace.md` and
+`research/operators/HP95-174-frequency-cancellation-system.md`.
+
 ## 2026-12-04 — HP-95.172 orthogonal Sonine channels
 
 Proved the Hilbert-space splitting `K_a=K0 ⊕ (K_a∩P_a^perp) ⊕ P_K(P1)`.

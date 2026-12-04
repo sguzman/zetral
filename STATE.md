@@ -1,6 +1,19 @@
 # Research state
 
-## Current checkpoint — HP-95.172
+## Current checkpoint — HP-95.174
+
+The generic HP-95.173 Green trace now has an exact weighted-frequency
+formulation. A core component is `T_a h` for a zero-moment source; the
+orthogonal evaluator component `c` is characterized by
+`F^{-1}(conjugate(zeta) F(Wc))=0` distributionally on the source interval.
+The pair is a pure-Green witness exactly when each component separately
+fails the generator domain test but their Fourier sum satisfies
+`tau*(zeta*Fh+F(Wc)) in L2`. This identifies the needed high-frequency
+cancellation but neither constructs it nor rules it out. Details:
+`research/operators/HP95-173-zero-residue-domain-trace.md` and
+`research/operators/HP95-174-frequency-cancellation-system.md`.
+
+## Prior checkpoint — HP-95.172
 
 The Sonine space now has the exact orthogonal decomposition
 `K_a=K0 ⊕ (K_a∩P_a^perp) ⊕ P_K(P1)`. On the generic set the last channel
