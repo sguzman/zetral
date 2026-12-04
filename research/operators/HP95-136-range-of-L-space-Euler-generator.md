@@ -107,6 +107,24 @@ the strict upper bounds generically. Thus the derivative-coordinate map is
 onto `P1` on an open dense, full-measure set of scales. The special scale
 `a=1/2` is not decided here.
 
+The same projection criterion also gives the zeroth-order residue image.
+By HP-95.114, `D_K` is dense in `K_a`; continuity of `R` and finite
+dimensionality of `P1` show
+
+    R(D_K)^perp_(P1) = P1 intersect K_a^perp.
+
+Combined with (3), this gives the exact all-scale identities
+
+    R(D_K) = R A_0(D_K) = (P1 intersect K_a^perp)^perp_(P1).       (4)
+
+Thus both individual coordinates are onto `P1` exactly when neither
+parity line is annihilated by `P_K`, equivalently when both
+`alpha_±<1`. HP-95.131 proves this generically, but not at `a=1/2`. Equality
+of the two marginal images does not prove the joint map
+`k -> (Rk, R A_0k)` is onto `P1 direct-sum P1`, nor does it dispose of the
+`K0` Green coordinate. The codimension of either marginal image in `P1`
+is exactly the number of parity lines with `alpha_±=1`.
+
 ## Falsification checks, limits, and next step
 
 - The division `H/tau` uses analyticity only near zero; for large `|tau|`

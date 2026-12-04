@@ -8,9 +8,12 @@ transform by `tau`, then checking both local-constant conditions from the
 Euler ODE. Hence `ker(S_L^*)` is exactly the central-evaluator Riesz line.
 HP-95.135 transfers this to `K_a`; HP-95.121/.128 reduce the derivative
 boundary obstruction to `P1 intersect K_a^perp`, i.e. only parity lines
-with zero Sonine projection. Combining HP-95.131, the derivative coordinate
-is onto `P1` for an open dense, full-measure set of scales. The value at
-`a=1/2` remains open. Manual, conditional operator derivation; full proof:
+with zero Sonine projection. By density of `D_K` and finite dimensionality,
+the residue coordinate `R(D_K)` has the same obstruction. Combining
+HP-95.131, both individual boundary coordinates are onto `P1` for an open
+dense, full-measure set of scales. Their joint image and the `K0` Green
+coordinate are unresolved; the value at `a=1/2` also remains open. Manual,
+conditional operator derivation; full proof:
 `research/operators/HP95-136-range-of-L-space-Euler-generator.md`.
 
 Next combine the generic derivative-coordinate result with the unresolved

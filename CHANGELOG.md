@@ -6,9 +6,10 @@ Proved the range on `L_a` is exactly the kernel of center Mellin evaluation,
 using log-Fourier division and a separate check of both local-constant
 conditions. This classifies the adjoint kernel on `L_a` and, by HP-95.135,
 on `K_a`. The derivative-coordinate map is therefore onto its two-dimensional
-target at generic scales where the residue projections survive. The special
-half-scale and the full quotient defect remain open. Manual conditional
-proof: `research/operators/HP95-136-range-of-L-space-Euler-generator.md`.
+target at generic scales where the residue projections survive; density also
+gives the same surjectivity criterion for the value coordinate. The joint
+image, special half-scale, and full quotient defect remain open. Manual
+conditional proof: `research/operators/HP95-136-range-of-L-space-Euler-generator.md`.
 
 ## 2026-12-03 — HP-95.135 finite-codimension adjoint reduction
 

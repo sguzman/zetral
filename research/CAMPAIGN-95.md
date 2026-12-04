@@ -11,8 +11,10 @@ and the two local-constant conditions follow from the physical ODE and
 cosine anticommutation. Thus `ker(S_L^*)` is precisely the central
 evaluation line. HP-95.135 transfers it to `K_a`; using HP-95.128, the
 derivative-coordinate obstruction reduces to residue lines annihilated by
-`P_K`. HP-95.131 makes that coordinate onto `P1` for generic scales, but
-not yet at `a=1/2`. Manual conditional derivation:
+`P_K`. By density and finite dimensionality the zeroth-order residue
+coordinate has the same obstruction. HP-95.131 makes both individual
+coordinates onto `P1` for generic scales, but not yet at `a=1/2`; the joint
+image and `K0` Green coordinate remain open. Manual conditional derivation:
 `research/operators/HP95-136-range-of-L-space-Euler-generator.md`.
 
 Next pair this generic coordinate result with the `K0` Green form and
