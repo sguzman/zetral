@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.172 — Orthogonal Sonine channels:** `K_a` splits as
+`K0 ⊕ (K_a intersect P_a^perp) ⊕ P_K(P1)`; on the generic projection set
+the final summand is two-dimensional. HP-95.171's pure-Green witness is a
+domain-coupling pair `k0+c` across the first two channels, with neither
+component individually in `Dom(A0)` but their sum in `Dom(A0)`. Whether the
+zero-residue domain splits is unknown; if it does, the HP-95.170 slope test
+still remains. Detailed proof and acceptance criteria:
+`research/operators/HP95-172-orthogonal-sonine-channel-splitting.md`.
+
 **HP-95.171 — Pure-Green kernel criterion:** On the common generic set, a
 full parity data block (and hence nonsymmetry by HP-95.170) is equivalent to
 an actual domain vector with zero `R` coordinate and nonzero class

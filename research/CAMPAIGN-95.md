@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.172 — Orthogonal Sonine-channel splitting
+
+Set `C=K_a intersect P_a^perp` and `U=P_K(P1)`. The Hilbert-space identity
+`K_a=K0 orthogonal-sum C orthogonal-sum U` follows directly from
+orthogonality and taking the orthogonal complement. Generically `U` is
+two-dimensional, and `R|U:U->P1` is an isomorphism. Therefore `Rk=0` iff
+`k=k0+c` with `k0 in K0`, `c in C`. HP-95.171's full-block witness is
+exactly a pair with neither component in its own operator domain but whose
+sum lies in `Dom(A0)`. This identifies the missing phenomenon as
+graph-domain coupling; it does not prove coupling or splitting.
+
+**Next:** characterize `Dom(A0) intersect K_a intersect (K0 orthogonal-sum C)`
+in the weighted source/evaluator model. Try to construct an actual coupled
+pair; if the zero-residue domain splits, proceed to the Green-slope
+cancellation instead. Details: `research/operators/HP95-172-orthogonal-sonine-channel-splitting.md`.
+
 ## HP-95.171 — Pure-Green kernel criterion
 
 For either parity on the common generic parameter set, its Green-augmented

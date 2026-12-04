@@ -1,6 +1,17 @@
 # Research state
 
-## Current checkpoint — HP-95.171
+## Current checkpoint — HP-95.172
+
+The Sonine space now has the exact orthogonal decomposition
+`K_a=K0 ⊕ (K_a∩P_a^perp) ⊕ P_K(P1)`. On the generic set the last channel
+is two-dimensional and `R` is an isomorphism from it to `P1`. Thus the
+zero-residue subspace is exactly the first two channels, and HP-95.171's
+pure-Green witness is a graph-domain coupling pair `k0+c`: neither component
+is individually in `Dom(A0)`, but their sum is. No such pair or domain
+splitting theorem is known; if the zero-residue domain splits, the HP-95.170
+slope condition remains. Details: `research/operators/HP95-172-orthogonal-sonine-channel-splitting.md`.
+
+## Prior checkpoint — HP-95.171
 
 HP-95.170's generic parity-image dimension test is now reduced to one exact
 domain question: a parity block is full iff an admissible `k` has `Rk=0`

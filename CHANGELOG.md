@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-04 — HP-95.172 orthogonal Sonine channels
+
+Proved the Hilbert-space splitting `K_a=K0 ⊕ (K_a∩P_a^perp) ⊕ P_K(P1)`.
+On the generic projection set the last summand is two-dimensional, and the
+zero-residue pure-Green test becomes an explicit graph-domain coupling pair
+across the first two summands. No pair or domain-splitting theorem is yet
+known; the scalar Green-slope branch remains. Full proof and backlog:
+`research/operators/HP95-172-orthogonal-sonine-channel-splitting.md`.
+
 ## 2026-12-04 — HP-95.171 and external RH-claim screen
 
 Reduced HP-95.170's generic parity-block dichotomy to an exact domain test:
