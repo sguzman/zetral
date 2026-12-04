@@ -6,7 +6,8 @@ Since `Ran(B)=Dom(S_L)` is dense, `B^*` is injective; symmetry gives
 `C=B^*|_(J_1)` and `v=B^*e`. The kernel equation for `T_d` with nonzero
 `e`-coordinate would imply `B^*(h+e)=0` for `h in J_1`, impossible.
 Thus every real `d` is admissible. At `d=0`, `T_0(i y_0)=y_1`, so
-`A_(d=0)y_1=i y_0`. No zeta spectral correspondence follows.
+`A_(d=0)y_1=i y_0`; moreover `y_1 in Dom(A_d)` iff `d=0`. No zeta
+spectral correspondence follows.
 Full audit: `research/operators/HP95-147-all-parameter-injectivity.md`.
 
 ## HP-95.146 — Common-parameter zero-divisor reformulation (2026-12-03)

@@ -8,7 +8,8 @@ The coupling vector `v=B^*e` is not in `Ran(C)`, because
 `C=B^*|_(J_1)`, `B^*` is injective, and `e` is orthogonal to `J_1`.
 Therefore no block kernel can occur for any real `d`; every inverse
 completion gives a self-adjoint extension. The same identities give
-`T_0(i y_0)=y_1` and `A_(d=0)y_1=i y_0`. Full proof:
+`T_0(i y_0)=y_1` and `A_(d=0)y_1=i y_0`; subtracting this identity shows
+`y_1` belongs to no other extension domain. Full proof:
 `research/operators/HP95-147-all-parameter-injectivity.md`.
 
 ## HP-95.146 — Common-parameter zero-divisor test

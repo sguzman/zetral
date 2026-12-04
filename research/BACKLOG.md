@@ -10,7 +10,8 @@ analytic theorems and from any RH implication.
 inverse-completion family is admissible because `B^*` is injective and
 `v=B^*e` is outside `Ran(C)`. This removes the former exceptional-parameter
 condition from HP-95.143–.146. The `d=0` extension also contains `y_1` with
-image `i y_0`. Follow up by checking whether this center-jet boundary fact
+image `i y_0`; in fact `y_1 in Dom(A_d)` iff `d=0`. Follow up by checking
+whether this center-jet boundary fact
 constrains the common-parameter zero divisor. Details:
 `research/operators/HP95-147-all-parameter-injectivity.md`.
 

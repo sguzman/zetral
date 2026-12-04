@@ -60,6 +60,20 @@ domain: `S_L^*y_0=0`, any extension is a restriction of `S_L^*`, and each
 `A_d` is injective. This is one domain vector from the generalized center
 chain, not a zeta-zero correspondence.
 
+In fact `y_1` belongs to exactly this one extension domain. For arbitrary
+`d`,
+
+    T_d(i y_0)=y_1+i d y_0.
+
+If `d!=0` and `y_1` were in `Ran(T_d)`, then subtracting it from
+`T_d(i y_0)` would put `y_0` in `Ran(T_d)`, contrary to the preceding
+domain exclusion. Conversely `T_0(i y_0)=y_1`. Therefore
+
+    y_1 in Dom(A_d)  iff  d=0.
+
+So the first center-jet domain condition selects one parameter exactly,
+even though every real parameter defines a self-adjoint extension.
+
 ## Audit and limits
 
 The proof uses only density of `Dom(S_L)`, symmetry/injectivity of `B`,

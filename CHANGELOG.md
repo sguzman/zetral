@@ -5,7 +5,8 @@
 Strengthened HP-95.142: injectivity of `B^*` shows the coupling vector is
 outside the compression range, so every real completion parameter is
 admissible. The zero-parameter extension contains the first center jet in
-its domain and maps it to `i y_0`. Details:
+its domain and maps it to `i y_0`; no other parameter contains that jet.
+Details:
 `research/operators/HP95-147-all-parameter-injectivity.md`.
 
 ## 2026-12-03 — HP-95.146 zero-divisor reformulation
