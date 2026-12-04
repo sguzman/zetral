@@ -14,6 +14,13 @@ Details: `research/operators/HP95-202-trivial-padded-strong-resolvent-limit.md`.
 and Green forms; vector renormalization or complement padding alone cannot
 retain the spectral data.
 
+**Literature watch (2026-12-04):** CMI has acknowledged the Alpöge RH proof
+announcement while stating that rigorous human understanding remains in
+progress. Recent human-readable reconstructions isolate an arithmetic
+estimate they do not prove; this does not supply an HP-95 operator map. The
+dedicated integration branch remains parked. Details:
+`research/discovery/2026-12-04-alpoge-claim-screen.md`.
+
 ## Prior checkpoint — HP-95.201
 
 If the ambient projections onto `K0(a)` converge strongly to zero, unit

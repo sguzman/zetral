@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — RH literature watch refresh
+
+Updated the parked Alpöge–Claude source screen after the Clay Institute's
+status update and two new human-readable preprints. The reconstructions
+identify an arithmetic estimate they do not prove; no compatible operator
+transfer was found, and the active HP-95 campaign remains unchanged. See
+`research/discovery/2026-12-04-alpoge-claim-screen.md`.
+
 ## 2026-12-04 — HP-95.202 fixed-complement strong-resolvent limit
 
 Proved that every generic `K0(a)` self-adjoint extension, padded by a fixed

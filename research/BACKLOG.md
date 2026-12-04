@@ -328,11 +328,14 @@ Full prerequisites, design, falsification and acceptance requirements:
 
 **Parked literature watch — Alpöge–Claude RH announcement:** Read-only
 screened `research/alpoge-integration` at upstream commit
-`9870584c8554dad37958be60836b03dfa9c1b7b5`. External sources report formal
-checks; this campaign has not replayed the artifacts. The documented
-arithmetic determinant/lattice mechanism presently supplies no
-domain-compatible Hilbert-space map for HP-95. Keep parked per owner
-direction. Screening note:
+`9870584c8554dad37958be60836b03dfa9c1b7b5`; branch remains parked. The
+2026-12-04 Clay update acknowledges the formal proof announcement while
+emphasizing that rigorous human understanding is still being established.
+Holtz arXiv:2612.03144 and Askianakis arXiv:2612.00887 each leave a key
+arithmetic estimate unresolved in their human-readable reconstructions.
+The arithmetic exterior-volume determinant does not currently provide a
+domain-compatible Hilbert-space map for HP-95. Keep the active operator
+campaign unchanged. Screening and source details:
 `research/discovery/2026-12-04-alpoge-claim-screen.md`.
 
 **HP-95.160 — Full defect-domain annihilator (partly solved):** The full
