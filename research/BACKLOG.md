@@ -15,6 +15,15 @@ solution. This characterizes the image but does not settle symmetry. Full
 question, dependencies, falsification and acceptance tests:
 `research/operators/HP95-160-full-defect-image-annihilator.md`.
 
+**HP-95.163 — Center-mode annihilator test (conditional):** If
+`Q1 y0 in U=P_K(P1)`, the known center adjoint mode yields the nonzero
+Green class `[-Q0y0]` and a proper full data image. HP-95.128's
+`y0 notin U` does not decide the projected membership. Next test this exact
+condition in the HP-95.88 weighted source/Pick model; if it fails, pursue
+other adjoint modes. A nonzero annihilator alone is not a symmetry result.
+Full record:
+`research/operators/HP95-163-center-mode-annihilator-test.md`.
+
 **HP-95.162 — Full annihilator as `E/Dom(S0)` (derived, generic scales):**
 When `P_K|P1` is injective, annihilators correspond conjugate-linearly to
 vectors in `Dom(S_L*) intersect K_a` whose `K1` value and `K1` adjoint

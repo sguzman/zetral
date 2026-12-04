@@ -1,5 +1,19 @@
 # Research state
 
+## HP-95.163 — Center-mode annihilator test
+
+The known adjoint zero mode `y0` belongs to HP-95.162's candidate space
+exactly when `Q1 y0 in U=P_K(P1)`. If so, its Green boundary class
+`[-Q0y0]` is nonzero, giving an exact nonzero annihilator and a proper
+six-coordinate data image. HP-95.128's `y0 notin U` does not decide this
+projected condition. No membership result or symmetry conclusion is
+established. Full derivation and falsification record:
+`research/operators/HP95-163-center-mode-annihilator-test.md`.
+
+**Next:** determine `Q1 y0 in U` from the weighted source/Pick model; if it
+fails, move to noncentral adjoint modes rather than repeating dense-jet
+approximations.
+
 ## HP-95.162 — Domain-subspace model for the annihilator
 
 At generic scales where `P_K|P1` is injective, the full annihilator is

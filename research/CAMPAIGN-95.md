@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.163 — Center-mode candidate for a nonzero annihilator
+
+The known `y0 in ker(S_L*)` belongs to HP-95.162's candidate space iff
+`Q1 y0 in U=P_K(P1)`. If true, the Green class `[-Q0y0]` is nonzero, so the
+full six-coordinate data image is proper. HP-95.128's `y0 notin U` does not
+settle membership of its `K1` projection. This test remains unresolved;
+even a positive result would not decide symmetry. Details:
+`research/operators/HP95-163-center-mode-annihilator-test.md`.
+
+**Next:** decide the exact plane membership in the weighted source/Pick
+model. If false, test a distinct adjoint mode.
+
 ## HP-95.162 — Domain-subspace classification of the annihilator
 
 For generic scales with `P_K|P1` injective, the full annihilator is

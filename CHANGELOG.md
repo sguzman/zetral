@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-04 — HP-95.163 center-mode test for a full annihilator
+
+Isolated an exact candidate: the known center adjoint mode gives a nonzero
+Green-boundary annihilator exactly if its `K1` projection lies in the
+projected residue plane. Its Green class is provably nonzero, but this
+projected membership is unresolved. HP-95.128's exclusion of the full mode
+from that plane does not answer the projected test. No symmetry conclusion
+follows. Details:
+`research/operators/HP95-163-center-mode-annihilator-test.md`.
+
 ## 2026-12-04 — HP-95.162 annihilator as an adjoint-domain subspace quotient
 
 Split the HP-95.160 adjoint equation along `K0 direct-sum K1`. At generic
