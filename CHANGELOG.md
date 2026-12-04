@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.186 projected-evaluator Fredholm Gram system
+
+Derived exact finite Gram and target-pairing formulas from the Sonine
+block projector and an explicit small-scale Neumann error for each
+projected vector. The error certifies finite entries only; quantitative
+control of the infinite evaluator span remains open. Details:
+`research/operators/HP95-186-projected-evaluator-fredholm-gram.md`.
+
 ## 2026-12-04 — HP-95.185 evaluator convergence without a rate
 
 Proved finite projected-evaluator spans converge strongly to the full

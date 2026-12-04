@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.186 — Projected-evaluator Fredholm Gram system
+
+The Sonine block inverse gives exact finite Gram and target pairings for
+the projected evaluator family. For `a<1/2`, each projected vector has an
+explicit Neumann truncation error. This certifies finite Fredholm entries
+but does not estimate the infinite evaluator correction. Full formulas:
+`research/operators/HP95-186-projected-evaluator-fredholm-gram.md`.
+
+**Next:** use the formulas to derive actual evaluator frame estimates;
+separate the finite `U` channel and seek full-family small singular-value
+control.
+
 ## HP-95.185 — Density versus an effective evaluator tail
 
 An enumeration of the projected evaluators gives finite projections

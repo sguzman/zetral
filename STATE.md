@@ -1,6 +1,15 @@
 # Research state
 
-## Current checkpoint — HP-95.185
+## Current checkpoint — HP-95.186
+
+Derived an exact finite Gram/target-pairing formula for projected
+evaluators from the HP-95.183 block projector. For `a<1/2`, Neumann
+truncation approximates each projected vector with error at most
+`(1+q)q^N/(1-q)||y||`, `q=||B_a||<=2a`. This controls finite entries,
+not the infinite evaluator-span tail. Details:
+`research/operators/HP95-186-projected-evaluator-fredholm-gram.md`.
+
+## Prior checkpoint — HP-95.185
 
 Finite spans of a countable dense projected-evaluator family converge
 strongly to the full evaluator projection, so the HP-95.182 deficiency

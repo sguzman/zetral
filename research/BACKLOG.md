@@ -69,6 +69,20 @@ is infinite dimensional; seek a stable Gram/frame formula with a rigorous
 tail bound. Details:
 `research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
 
+**HP-95.186 — Projected-evaluator Fredholm Gram system:** Exact finite
+Gram/target formulas follow from the HP-95.183 block inverse; for `a<1/2`
+each projected vector has a certified Neumann truncation error. Seek a
+full-family frame or tail estimate, including lower singular-value control.
+Prerequisites: HP-95.12/.172/.183/.185 and explicit evaluator norms.
+Information gain: convert finite systems to a controlled deficiency-vector
+approximation or quantify instability. Design: derive symbolic entries,
+apply the Fredholm error bound, and test candidate frame constants on
+finite blocks; numerical failure is diagnostic only. Acceptance requires
+a rigorous infinite-family remainder/frame estimate or a rigorous
+counterexample to a stated candidate. Independently check signs, convention,
+and interval arithmetic. Details:
+`research/operators/HP95-186-projected-evaluator-fredholm-gram.md`.
+
 **HP-95.185 — Effective evaluator tail:** Countable dense projected
 evaluators give qualitative norm convergence of finite projections to the
 deficiency vector, but an `ell2` construction proves no rate follows from
