@@ -1,6 +1,22 @@
 # Research state
 
-## Current checkpoint — HP-95.197
+## Current checkpoint — HP-95.198
+
+Using the block-Fredholm projector for `K_a=(L2(0,a)+F L2(0,a))^perp`,
+rescale its cosine compression to `(0,1)`. The kernel varies continuously
+in Hilbert–Schmidt norm, so Burnol's strict contraction at `a=1` is uniform
+near one. The ambient Neumann series then proves `Pi_(K_a)->Pi_(K_1)`
+strongly in `L2(0,infinity)`. This supplies a common-space limit for the
+first Sonine projection only; it does not control evaluator correction or
+operator resolvents. Details:
+`research/operators/HP95-198-strong-limit-sonine-projections.md`.
+
+**Next:** determine whether the evaluator-corrected subspaces `K_0(a)` also
+converge, and whether the de Branges self-adjoint extensions converge under
+any compatible identification. Keep strong subspace convergence separate
+from spectral/operator convergence.
+
+## Prior checkpoint — HP-95.197
 
 Rescaling Burnol's finite cosine operator to `(0,1)` makes its kernel
 continuous in scale; Burnol's strict contraction bound gives uniformly

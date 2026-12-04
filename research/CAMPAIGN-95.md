@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.198 — Strong common-space limit for Sonine projections
+
+In the ambient `L2(0,infinity)`, the block-Fredholm formula for the
+orthogonal projection onto `K_a` and a uniformly convergent Neumann series
+give `Pi_(K_a)->Pi_(K_1)` strongly as `a->1`. Uniform contraction follows
+from the continuously rescaled finite-cosine kernel and Burnol's strict
+contraction at one. This covers the first Sonine projection only; the
+zero-evaluator correction and de Branges operator resolvents remain open.
+Details: `research/operators/HP95-198-strong-limit-sonine-projections.md`.
+
+**Next:** test convergence of the evaluator-corrected `K_0(a)` spaces and
+identify any common-space operators/domains. Projection convergence alone
+does not imply spectral convergence.
+
 ## HP-95.197 — Uniform moving-scale phase asymptotic
 
 Rescaling Burnol's finite cosine operators to `(0,1)` gives a norm-
@@ -13,9 +27,8 @@ requires `1-a_T=O(log(T)/T)`. This is only a counting condition; no common
 Hilbert space or operator limit is constructed. Details:
 `research/operators/HP95-197-uniform-scale-phase-near-one.md`.
 
-**Next:** establish common-space kernel/form convergence and strong or norm
-resolvent convergence for a moving scale. A height-by-height phase fit is
-not an operator construction.
+**Next:** HP-95.198 supplies strong convergence for the first Sonine stage;
+the evaluator correction and operator resolvents are the remaining gates.
 
 ## HP-95.196 — Scale-one equidistribution obstruction
 

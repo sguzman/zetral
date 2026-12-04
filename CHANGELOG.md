@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.198 strong Sonine projection limit
+
+Proved strong convergence of the ambient Sonine projections as `a->1` by
+rescaling the finite cosine compression and using a uniformly convergent
+block-resolvent series. The infinite evaluator correction and operator
+resolvents remain open. Details:
+`research/operators/HP95-198-strong-limit-sonine-projections.md`.
+
 ## 2026-12-04 — HP-95.197 moving-scale phase bound
 
 Proved uniformity of Burnol's phase asymptotic near `a=1` using rescaled

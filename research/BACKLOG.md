@@ -141,6 +141,18 @@ uniform Riemann–Lebesgue. Acceptance: uniform constants and an explicit
 statement of the missing common-space/resolvent step. Details:
 `research/operators/HP95-197-uniform-scale-phase-near-one.md`.
 
+**HP-95.198 — Strong limit of Sonine projections:** The block-Fredholm
+projector and uniform Neumann series prove `Pi_(K_a)->Pi_(K_1)` strongly in
+the shared ambient `L2` as `a->1`. This is only the first Sonine projection;
+the evaluator correction defining `K_0(a)` and operator domains remain
+uncontrolled. Prerequisites: HP-95.183/.186/.197 and Burnol Lemma 2/Theorem
+4. Information gain: confirms a common-space subspace limit while isolating
+the exact missing stages. Design: rescale the cosine compression, obtain a
+uniform contraction near one, and pass to the strong limit in the block
+resolvent. Acceptance: exact projector identity and distinction from
+resolvent convergence. Next: study continuity of the evaluator correction.
+Details: `research/operators/HP95-198-strong-limit-sonine-projections.md`.
+
 **HP-95.194 — Negative-moment obstruction for fixed witnesses:** Published
 RH-conditional upper bounds for `sum |zeta'(rho)|^-2` apply to a separated
 subfamily, and the HP-95.193 product still gives a growing dyadic sum even
