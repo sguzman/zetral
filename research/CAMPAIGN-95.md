@@ -7,8 +7,10 @@ Date opened: 2026-11-27. Status: ACTIVE.
 The exact HP-95.136 range makes `S_L` injective onto a closed codimension-one
 subspace, hence its inverse `B` is bounded. The ambient adjoint domain is
 exactly `Ran(B*) plus the center-evaluator line`, with adjoint action given
-by the `B*` preimage. This reformulates the HP-95.138 residue test as a
-bounded range problem but does not solve it. Full derivation:
+by the `B*` preimage. Projected center jets give a dense explicit subspace
+of the nonclosed `Ran(B*)`; the odd projected residue lies in `J_1` and the
+even one requires subtracting its center-evaluator component. Density does
+not settle exact membership. Full derivation:
 `research/operators/HP95-141-bounded-inverse-adjoint-domain.md`.
 
 ## HP-95.140 — Full adjoint-domain restriction identity

@@ -4,9 +4,9 @@
 
 Derived a bounded inverse for the ambient Euler restriction on its exact
 closed codimension-one range, and represented the adjoint domain as the
-range of the inverse's adjoint plus the center-evaluator line. The projected
-residue problem is now an explicit bounded range-membership equation, still
-unsolved. Details:
+range of the inverse's adjoint plus the center-evaluator line. That range is
+dense but nonclosed; projected center jets give an explicit dense subspace,
+and parity isolates the exact tests for the residue vectors. Details:
 `research/operators/HP95-141-bounded-inverse-adjoint-domain.md`.
 
 ## 2026-12-03 — HP-95.140 compressed adjoint identity

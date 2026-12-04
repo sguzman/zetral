@@ -9,8 +9,10 @@ analytic theorems and from any RH implication.
 **HP-95.141 adjoint-domain reformulation:** The inverse of `S_L` on
 `J_1=y_0^perp` is bounded; `Dom(S_L*)=Ran(B*) plus span{y_0}`. Test the
 projected residues by solving `B*h=P_(J_1)P_Kr_±` and checking whether
-`P_Kh` lies in the opposite parity line. The bounded operator `B*` has not
-been evaluated. Details:
+`P_Kh` lies in the opposite parity line. Projected center jets form a dense
+explicit subspace of the nonclosed `Ran(B*)`, but exact membership is open.
+The odd candidate itself lies in `J_1`; the even candidate requires removal
+of its center-evaluator component. Details:
 `research/operators/HP95-141-bounded-inverse-adjoint-domain.md`.
 
 **HP-95.140 adjoint reduction complete:**

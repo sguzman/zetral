@@ -6,8 +6,11 @@ HP-95.136 makes `S_L` injective with closed codimension-one range, so its
 inverse `B:J_1->L_a` is bounded. Then
 `Dom(S_L*)=Ran(B*) direct-sum span{y_0}` and
 `S_L*(B*h+c y_0)=h`. The projected-residue domain test is now a bounded
-range-membership equation for `B*`; its solution set is not known. Manual
-derivation:
+range-membership equation for `B*`; projected center jets give an explicit
+dense subspace of its nonclosed range, but exact candidate membership is
+unknown. Parity reduces the odd test to `P_Kr_- in Ran(B*)`; the even test
+requires subtracting its center-evaluator component first.
+Manual derivation:
 `research/operators/HP95-141-bounded-inverse-adjoint-domain.md`.
 
 ## HP-95.140 — Full adjoint domain under the Sonine restriction (2026-12-03)
