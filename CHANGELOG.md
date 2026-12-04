@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-04 — HP-95.178 localized exponential trace criterion
+
+Used the deficiency source's local ODE and the two zero moments to reduce
+the Green coordinate to one bounded weighted-source functional, the
+extension of the `e^{-x}` moment, on the projected generator-output range.
+Its range remains unresolved; no pointwise evaluation for rough sources is
+claimed. Details:
+`research/operators/HP95-178-localized-exponential-trace-functional.md`.
+
 ## 2026-12-04 — HP-95.177 weighted-frequency trace pairing
 
 Converted the deficiency-coordinate trace into an absolutely convergent

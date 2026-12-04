@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.178 — Localized exponential trace functional
+
+The deficiency coordinate reduces to the bounded weighted-source extension
+of the `e^{-x}` moment applied to `T_a^{-1}P0(A0+i)k`. The two `e^{±x/2}`
+terms in the local adjoint profile vanish because the projected source is
+in `K0`. This avoids needing the deficiency transform globally, but the
+functional's range on actual domain vectors is still unknown. Full proof:
+`research/operators/HP95-178-localized-exponential-trace-functional.md`.
+
+**Next:** determine whether this bounded functional vanishes on the actual
+projected generator-output range; distinguish its weighted-norm extension
+from literal `Fh(-i)` on rough sources.
+
 ## HP-95.177 — Weighted-frequency trace pairing
 
 For an actual zero-residue domain vector with total Fourier transform `H`,

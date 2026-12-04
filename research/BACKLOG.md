@@ -28,6 +28,13 @@ Next seek a weighted reproducing-kernel formula; do not infer its value from
 the local profile. Details:
 `research/operators/HP95-177-weighted-frequency-trace-pairing.md`.
 
+**HP-95.178 — Localized exponential trace functional:** The parity Green
+coordinate is a nonzero constant times the bounded weighted-source
+extension of the `e^{-x}` moment on `T_a^{-1}P0(A0+i)D_E`; the other two
+local profile moments vanish on `K0`. Determine this functional's range and
+separately whether it equals ordinary `Fh(-i)` for rough sources. Details:
+`research/operators/HP95-178-localized-exponential-trace-functional.md`.
+
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,
 `K0` is the zero-moment source channel, while
 `C=K_a intersect P_a^perp` is described by the distributional annihilator

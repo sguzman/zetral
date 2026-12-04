@@ -1,13 +1,14 @@
 # Research state
 
-## Current checkpoint — HP-95.177
+## Current checkpoint — HP-95.178
 
-The trace scalar is an absolutely convergent weighted-frequency pairing
-`(4 pi i)^(-1)∫(τ+i)H conjugate(C_+) dτ`, where `H` is the Fourier transform
-of the actual coupled domain vector and `C_+` is the deficiency vector's
-global transform. The local adjoint ODE determines only the weighted source
-on the source interval, not this global transform; the trace range remains
-open. Details: `research/operators/HP95-177-weighted-frequency-trace-pairing.md`.
+The trace scalar also has a localized formula: it is a nonzero constant
+times the bounded weighted-source extension of `h↦∫h(x)e^{-x}dx`, applied
+to `T_a^{-1}P0(A0+i)k`. The ±i/2 moment terms vanish because this source is
+in `K0`. Whether the functional vanishes on that actual range remains open.
+Details: `research/operators/HP95-178-localized-exponential-trace-functional.md`.
+
+## Prior checkpoint — HP-95.177
 
 ## Prior checkpoint — HP-95.176
 
