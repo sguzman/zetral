@@ -1,8 +1,9 @@
 # HP-95.138 — Exact annihilator of the joint residue/derivative image
 
-Date: 2026-12-03. Status: exact adjoint characterization, all scales;
-generic consequence excludes separate-coordinate obstructions but leaves
-possible coupled obstructions unresolved.
+Date: 2026-12-03; updated 2026-12-04. Status: exact adjoint
+characterization at all scales; HP-95.169 explicitly solves it on the
+generic set, giving a two-dimensional joint image with two coupled
+annihilators. Quotient symmetry remains unresolved.
 
 ## Question
 
@@ -44,7 +45,12 @@ zero intersection with `P_K(P1)`. Thus `q=0`. Consequently any failure of
 joint surjectivity at a generic scale must be a genuinely coupled
 annihilator with both `p` and `q` nonzero. This is stronger than merely
 knowing both marginals are onto, but it does not rule out such a coupled
-pair.
+pair. HP-95.169 now constructs two such pairs directly from HP-95.90's
+parity adjoint identities: `q=s_±`, `p=-(i/2)s_∓`, where `s_±` are the
+parity Riesz vectors spanning `P1`. Consequently the joint residue image
+has dimension exactly two on the generic set where `D_P` is dense and
+`R(D_K)=P1`; see the full sign audit and proof in
+`research/operators/HP95-169-generic-joint-residue-image.md`.
 
 Cosine parity sharpens this further. The involution preserves `K_a` and
 `P1`, while `S_K^*` anticommutes with it. Write `P1=P1_+ direct-sum P1_-`
@@ -58,18 +64,19 @@ P_K q_- in Dom(S_L^*) and P_K S_L^*P_K q_- in P_K(P1_+).
 
 For any such vector the opposite-parity component of `p` is uniquely fixed
 by `S_K^*P_Kq=-P_Kp`. Conversely, parity orthogonality forces each
-component of a coupled solution to satisfy its own test. Thus joint
-surjectivity reduces to checking two explicit projected residue vectors in
-the adjoint domain and testing their images against the opposite parity
-line. HP-95.140 proves this equivalent ambient-adjoint formulation. The
-notes do not yet establish either domain membership or image condition.
+component of a coupled solution to satisfy its own test. HP-95.169 now
+verifies both tests using HP-95.90's exact `S_P*` identities restricted to
+`D_K`; the resulting two independent annihilators give the exact
+two-dimensional joint image on the common generic set. Details and sign
+audit: `research/operators/HP95-169-generic-joint-residue-image.md`.
 
 The criterion characterizes only `(Rk, R A_0k)`. It does not include the
 `[P0k]` Green-boundary coordinate in HP-95.118, prove vanishing of the full
 quotient defect, or establish self-adjointness or spectral correspondence.
-HP-95.166 now verifies injectivity of `P_K|P1` at `a=1/2`; a remaining
-joint obstruction would still have to couple the two residue coordinates,
-and the Green-coordinate equation remains to be included.
+HP-95.166 verifies injectivity of `P_K|P1` at `a=1/2`, but HP-95.169's
+additional density hypothesis is not established at that fixed scale.
+On its generic set, the two residue coordinates satisfy the exact coupled
+constraints; the Green-coordinate equation remains to be included.
 
 ## Falsification and verification status
 
@@ -81,6 +88,6 @@ and the orthogonality in HP-95.128. This is a manual operator argument,
 not Lean-checked or independently human-reviewed. No numerical zero data
 are used, and no novelty claim is made.
 
-Next determine whether a nonzero coupled pair can satisfy (1), and then
-include the Green class `[P0k]` to test HP-95.118's full six-coordinate
-defect form on actual domain data.
+The coupled pairs are now explicit. Include the Green class `[P0k]` to test
+HP-95.118's full defect form on actual domain data; the residue annihilators
+alone do not decide symmetry.

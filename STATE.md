@@ -1,5 +1,18 @@
 # Research state
 
+## Current checkpoint — HP-95.169
+
+The generic joint residue/derivative image is now exactly `graph(T)` for an
+explicit parity-swapping map `T` with `T^2=-(1/4)I`; both marginals are onto
+and the graph gives two explicit coupled annihilators. The full
+six-coordinate Green-defect image has codimension at least two. The Green
+pairing on the actual image remains unresolved. This theorem applies on the
+common generic set from HP-95.104 and HP-95.131. The half-scale marginal
+results HP-95.166/.167 are established, but the full Green model at `a=1/2`
+still requires HP-95.168's endpoint-density result. Current next question:
+evaluate the Green-plus-rank-two defect on the actual generic parity image.
+Full derivation: `research/operators/HP95-169-generic-joint-residue-image.md`.
+
 ## HP-95.166 — Half-scale parity projections verified
 
 Corrected the HP-95.124 Arb source normalization, removed a duplicate Arb
@@ -49,6 +62,27 @@ fails. Details: `research/operators/HP95-168-half-scale-density-gate.md`.
 **Next:** prove or disprove `W_(1/2)=W'_(1/2)` in Burnol's weighted
 entire-function norm; continue HP-95.160 independently on the established
 generic-scale set.
+
+## HP-95.169 — Generic joint residue image determined
+
+Restricted HP-95.90's exact parity adjoint identities from the dense
+co-Poisson domain `D_P` to `D_K`. This gives
+`S_K* P_K s_±=(i/2)P_K s_∓` and two explicit independent annihilators
+`(p,q)=(-(i/2)s_∓,s_±)` of `(Rk,R A_0k)`. On the common generic set where
+HP-95.104 density and HP-95.131 strict projection bounds hold, `R(D_K)=P1`;
+the two annihilators therefore determine the joint residue/derivative image
+exactly as `graph(T)` for a parity-swapping map with `T^2=-(1/4)I` (both
+marginals onto, joint map not onto).
+Via HP-95.162 this also yields `dim(E/Dom(S0))>=2` on that generic set.
+They extend with zero Green functional to two constraints on HP-95.118's
+full six-coordinate data image, proving codimension at least two. No
+quotient-symmetry conclusion follows, since the Green form may cancel on
+the actual image. Proof and sign audit:
+`research/operators/HP95-169-generic-joint-residue-image.md`.
+
+**Next:** evaluate the Green-plus-rank-two form on the actual two-plane
+parity images, and determine how its Green coordinate varies along each
+image line. At `a=1/2`, first settle HP-95.168's density gate.
 
 ## HP-95.165 — Discrete exceptional scales for the center mode
 

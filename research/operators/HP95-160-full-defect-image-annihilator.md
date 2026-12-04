@@ -2,8 +2,9 @@
 
 Date: 2026-12-04. Status: exact annihilator criterion at generic scales
 covered by HP-95.104/.115/.117. It includes the Green-boundary coordinate
-omitted by the earlier joint residue/derivative criterion. The criterion
-does not determine whether a nonzero annihilator exists.
+omitted by the earlier joint residue/derivative criterion. HP-95.169 gives
+an explicit two-dimensional family of nonzero annihilators with zero Green
+functional; the full image may have further constraints.
 
 ## Question
 
@@ -115,8 +116,11 @@ solved.
   `P_K q in Dom(S_K*)` and `S_K*P_Kq=-P_Kp`, exactly HP-95.138.
 - The Green term is retained rather than assumed to vanish or cancel the
   finite-rank residue channel.
+- HP-95.169 supplies two actual coupled solutions of (2) with `b=0`, proving
+  the full six-coordinate data image is proper (codimension at least two)
+  on the common generic set. This does not determine its Green pairing.
 - Surjectivity of each marginal map `k -> Rk` and `k -> R A0k` does not
-  settle (2) for coupled triples. Nor does a nonzero form on all abstract
+  imply joint surjectivity. Nor does a nonzero form on all abstract
   boundary coordinates prove nonsymmetry unless those coordinates occur in
   the actual image.
 
@@ -128,25 +132,23 @@ claimed.
 
 ## Backlog
 
-- **Question:** does the coupled adjoint equation (2) have a nonzero
-  solution at a generic scale, and what is the resulting restricted Green
-  pairing on `span(Phi(D_K))`?
-- **Hypothesis:** the six-coordinate image may be proper because of coupled
-  adjoint solutions; ruling them out would show the image is full, while a
-  nonzero solution would identify an exact constraint but would not alone
-  decide symmetry.
+- **Question:** what annihilators remain beyond HP-95.169's two zero-Green
+  solutions, and what is the restricted Green pairing on
+  `span(Phi(D_K))`?
+- **Hypothesis:** the two known zero-Green constraints may be the only
+  annihilators, or additional solutions may involve the Green class. Even
+  an exact full-image description does not alone decide symmetry.
 - **Prerequisites:** HP-95.104/.115/.117/.118/.138/.140; the actual domains
   of `S_K*` and the Green quotient; no numerical zero input.
-- **Expected information gain:** determines whether the generic data image
-  fills its six-dimensional ambient boundary space and isolates every
-  possible domain constraint.
+- **Expected information gain:** determine the remaining annihilator beyond
+  the known two-dimensional family and isolate every domain constraint.
 - **Design / falsification:** analyze the bounded parity equations (5) and
   the `Ran(B*)` condition from HP-95.141; attempt exact range membership or
   a contradiction from Mellin transforms. A formal finite-dimensional rank
   count is insufficient.
-- **Acceptance:** a proof that (2) has only the zero solution, or an exact
-  nonzero solution together with its induced restriction on the defect
-  form. Neither conclusion by itself proves quotient symmetry.
+- **Acceptance:** classify all solutions of (2), then evaluate the induced
+  restriction of the defect form. Neither step alone proves quotient
+  symmetry.
 - **Verification:** check Green-form nondegeneracy, representative
   independence, adjoint signs, projection identities, parity, and the
   reduction to HP-95.138 when `ell=0`.

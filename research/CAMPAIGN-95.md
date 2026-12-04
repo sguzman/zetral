@@ -45,6 +45,21 @@ proof, not a negative result. Audit and backlog:
 **Next:** investigate weighted endpoint approximation at `T=log 2`; retain
 HP-95.160 as a separate generic-scale direction.
 
+## HP-95.169 — Generic joint residue image
+
+HP-95.90's dense-domain parity adjoint vectors restrict to exact adjoint
+identities on `D_K`. They give two independent coupled annihilators of
+`(Rk,R A_0k)`. Together with `R(D_K)=P1`, this determines the joint image as
+a two-dimensional plane on the common generic set. The same constraints
+annihilate the full six-coordinate image with zero Green functional, so
+that image has codimension at least two. The Green pairing on its actual
+image remains unevaluated; this gives no symmetry result. Full derivation:
+`research/operators/HP95-169-generic-joint-residue-image.md`.
+
+**Next:** compute the Green-augmented parity image and restrict HP-95.118's
+full defect form to it. Do not specialize to `a=1/2` before the HP-95.168
+density prerequisite is established.
+
 ## HP-95.165 — Analytic exceptional-scale set
 
 The exterior cosine Mellin correction is a full Mellin transform minus a
@@ -91,12 +106,14 @@ For generic scales with `P_K|P1` injective, the full annihilator is
 conjugate-linearly isomorphic to `E/Dom(S0)`, where both the `K1` value and
 `K1` adjoint image of a vector in `Dom(S_L*) intersect K_a` must lie in
 `U=P_K(P1)`. The `K0` adjoint equation is automatic by the boundary
-projection identity. This classifies the image constraints but does not
-compute them or settle symmetry; it is not asserted at `a=1/2`. Full
+projection identity. HP-95.169 shows `dim(E/Dom(S0))>=2` on the common
+generic set; the exact quotient and symmetry remain unresolved. It is not
+asserted at `a=1/2`. Full
 derivation: `research/operators/HP95-162-domain-subspace-model-for-annihilator.md`.
 
-**Next:** compute `E/Dom(S0)` by Mellin or weighted-source domain methods;
-retain the Green form when evaluating symmetry.
+**Next:** determine the exact dimension and representatives of
+`E/Dom(S0)` by Mellin or weighted-source domain methods; retain the Green
+form when evaluating symmetry.
 
 ## HP-95.161 — Finite-codimension reduction of the `B*` equations
 
@@ -118,7 +135,9 @@ Green-boundary class `b` and residue vectors `p,q`, and the exact criterion
 is `P_K(q-b) in Dom(S_K*)` with
 `S_K*P_K(q-b)=-P_K(S0*b+p)`. HP-95.140/.141 convert this to two coupled
 bounded inverse-adjoint range equations after cosine parity. The system
-remains unsolved, so the actual image and quotient symmetry remain open.
+has two explicit zero-Green nonzero solutions from HP-95.169, so the full
+data image is proper (codimension at least two) on the common generic set.
+Other annihilators and the restricted Green form remain open.
 Full derivation:
 `research/operators/HP95-160-full-defect-image-annihilator.md`.
 
@@ -443,12 +462,12 @@ For the actual domain map `k -> (Rk, R A_0k)`, the orthogonal annihilator
 consists exactly of `(p,q)` satisfying `P_Kq in Dom(S_K*)` and
 `S_K*P_Kq=-P_Kp`. At generic scales neither coordinate axis can contain a
 nonzero annihilator, by HP-95.136/.128 and injectivity of `P_K|P1`; a
-remaining obstruction would have to couple both coordinates. The joint
-image and the `[P0k]` Green term remain unresolved. Full derivation:
+remaining obstruction must couple both coordinates. HP-95.169 constructs
+two exact independent coupled solutions, so the joint image is a
+two-dimensional graph `graph(T)`, with `T^2=-(1/4)I`, on the common generic
+set. The Green-augmented image and restricted defect form remain unresolved.
+Full derivation:
 `research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
-The parity form of the remaining test asks whether either `P_K(P1_+)` or
-`P_K(P1_-)` lies in `Dom(S_K*)` with adjoint image in the opposite projected
-residue line; neither membership is established.
 
 ## HP-95.137 — Projection, sign, and scale-claim audit
 

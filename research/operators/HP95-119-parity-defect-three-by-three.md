@@ -57,13 +57,15 @@ repository's linear-first inner-product convention,
 
 for `v_+=Phi(k_+)`, `v_-=Phi(k_-)`. Symmetry is equivalent to this pairing
 vanishing on `V_+ x V_-`; `V_+` and `V_-` need not equal the full coordinate
-spaces. Same-parity vanishing follows structurally from parity and agrees
-with HP-95.81.
+spaces. HP-95.169 now determines the residue/derivative projection of each
+actual parity image as a line on the generic density/projection set; its
+Green coordinate and the restricted cross block remain unknown. Same-parity
+vanishing follows structurally from parity and agrees with HP-95.81.
 
 ## Scope and next step
 
 This refines the at-most-six-dimensional compression without reducing the
-actual domain image or evaluating a matrix entry. A nonzero entry of `M`
+Green-augmented domain image or evaluating a matrix entry. A nonzero entry of `M`
 alone does not disprove symmetry if its coordinate vectors are outside
 `V_+` or `V_-`. Conversely, a complete characterization of both image
 subspaces and a zero restricted pairing would prove symmetry.

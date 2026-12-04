@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.169
+
+Used HP-95.90's parity adjoint vectors to determine the generic joint
+residue/derivative image exactly as `graph(T)`, where `T` swaps parity and
+`T^2=-(1/4)I`. This supplies
+two nonzero annihilators of the full defect data with zero Green functional;
+the Green-form symmetry question remains open.
+
 ## 2026-12-04 — HP-95.168
 
 Audited the parameter scope of the full Green-defect framework. Its domain

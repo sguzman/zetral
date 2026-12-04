@@ -26,8 +26,9 @@ their sum is `P_K` on `K_a`.
 At scales outside the HP-95.104 exceptional set, `S0` on `K0` is densely
 defined and symmetric. Further restrict to the generic set where
 `P_K|P1` is injective, as supplied by HP-95.131's strict projection bounds.
-These conditions hold simultaneously off a null exceptional set; the
-special scale `a=1/2` is not asserted to satisfy the second condition.
+These conditions hold simultaneously off a null exceptional set. HP-95.166
+now verifies injectivity at `a=1/2`, but HP-95.168's density gate for `S0`
+is still unresolved there.
 
 ## A projection lemma for the adjoint domain
 
@@ -112,9 +113,12 @@ linear-first Riesz and Green-functional representations: scaling `y` by
 - No closure argument suffices. `E` is defined using the exact domain
   `Dom(S_L*)`, and the quotient by `Dom(S0)` retains the Green boundary
   class. Approximate membership in `U` is not exact membership.
-- At `a=1/2`, injectivity of `P_K|P1` is not established by the withdrawn
-  HP-95.125 computation, so the isomorphism is not claimed there unless
-  injectivity is proved independently.
+- HP-95.169 constructs two independent generic-scale annihilators, so under
+  this isomorphism `dim(E/Dom(S0))>=2` on the common HP-95.104/.131 set. This
+  lower bound does not classify the quotient or evaluate the Green form.
+- At `a=1/2`, HP-95.166 establishes injectivity of `P_K|P1`; the isomorphism
+  is still not claimed there because HP-95.104's dense-domain hypothesis on
+  `S0` has not been verified at this prescribed scale (HP-95.168).
 
 ## Verification and next question
 
@@ -126,9 +130,9 @@ This is a manual derivation, not Lean-checked or independently
 human-reviewed. It makes no quotient-symmetry, self-adjointness,
 zero-correspondence, or RH claim.
 
-**Next:** determine whether `E/Dom(S0)` is zero, beginning with an explicit
-Mellin or weighted-source description of `Dom(S_L*)` subject to the two
-`U` constraints. If it is nonzero, compute the Green pairing on the
+**Next:** classify `E/Dom(S0)` beyond the HP-95.169 lower bound of two,
+using an explicit Mellin or weighted-source description of `Dom(S_L*)`
+subject to the two `U` constraints. Compute the Green pairing on the
 corresponding data image; do not infer nonsymmetry from nonzero annihilator
 alone.
 

@@ -69,9 +69,10 @@ It preserves the full Green-boundary variable `b`, both residue variables,
 and the adjoint-domain requirement. Setting the Green coordinate to zero
 still specializes to HP-95.138 after imposing the corresponding `b=0`.
 
-This is an exact algebraic/functional-analytic reformulation, not a proof
-that the image is full or proper, not a solution of the range membership,
-and not a quotient-symmetry or RH result. It uses no computation, Lean
+HP-95.169 later supplies two explicit generic-scale instances of nonzero
+annihilators, hence two exact solutions of this affine `B*` membership test
+with zero Green functional. The general range classification remains open.
+This is not a quotient-symmetry or RH result. It uses no computation, Lean
 formalization, new literature claim, or independent human review.
 
 ## Backlog

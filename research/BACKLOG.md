@@ -6,13 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.160 — Full defect-domain annihilator (derived):** The full six-
-coordinate image from HP-95.118 has an exact coupled adjoint annihilator
-equation including the `K0` Green term; setting that coordinate to zero
-recovers HP-95.138. HP-95.140/.141 plus parity split the condition into two
-bounded inverse-adjoint range equations. Next solve or construct a nonzero
-solution. This characterizes the image but does not settle symmetry. Full
-question, dependencies, falsification and acceptance tests:
+**HP-95.160 — Full defect-domain annihilator (partly solved):** The full
+six-coordinate image from HP-95.118 has an exact coupled adjoint equation
+including the `K0` Green term. HP-95.169 provides two explicit nonzero
+solutions with zero Green functional; hence the image has codimension at
+least two on the common generic set. Remaining work is the full image and
+Green form on actual data. This does not settle symmetry. Full question,
+dependencies, falsification and acceptance tests:
 `research/operators/HP95-160-full-defect-image-annihilator.md`.
 
 **HP-95.164 — Small-window center-mode determinant (proved candidate
@@ -37,9 +37,9 @@ continue HP-95.160 independently. Full proof:
 scope):** Corrected Arb intervals for both parity Mellin values exclude zero
 at `a=1/2`; with HP-95.86 this gives `0<alpha_±<1` and both separate
 residue marginals onto `P1`. This repairs the old withdrawn HP-95.125
-numerical premise. The joint residue/derivative image, Green coordinate,
-and symmetry remain open. Next analyze `Delta(1/2)` and HP-95.160's coupled
-equations. Full evidence:
+numerical premise. The joint image at `a=1/2` still depends on the density
+gate in HP-95.168. HP-95.169 later determines the generic joint image.
+Next analyze `Delta(1/2)` and the Green coordinate. Full evidence:
 `research/operators/HP95-166-half-scale-parity-projection-witness.md`.
 
 **HP-95.167 — Derivative marginal audit:** Independently rederived the
@@ -58,6 +58,15 @@ equality `W_(1/2)=W'_(1/2)`; otherwise keep the six-coordinate result at
 generic scales. Details:
 `research/operators/HP95-168-half-scale-density-gate.md`.
 
+**HP-95.169 — Generic joint residue image (proved):** HP-95.90's parity
+adjoint pair yields two exact independent annihilators; with the generic
+onto `R` marginal, the joint `(Rk,RA_0k)` image is exactly `graph(T)`,
+where `T` swaps parity and `T^2=-(1/4)I`.
+These extend with zero Green functional to two constraints on the full
+six-coordinate image. The Green-augmented image and symmetry remain open.
+Details, parameter set, and sign audit:
+`research/operators/HP95-169-generic-joint-residue-image.md`.
+
 **HP-95.163 — Center-mode annihilator test (conditional):** If
 `Q1 y0 in U=P_K(P1)`, the known center adjoint mode yields the nonzero
 Green class `[-Q0y0]` and a proper full data image. HP-95.128's
@@ -70,10 +79,9 @@ Full record:
 **HP-95.162 — Full annihilator as `E/Dom(S0)` (derived, generic scales):**
 When `P_K|P1` is injective, annihilators correspond conjugate-linearly to
 vectors in `Dom(S_L*) intersect K_a` whose `K1` value and `K1` adjoint
-image lie in `U=P_K(P1)`, modulo `Dom(S0)`. The six-coordinate image is
-full iff this quotient vanishes. Next compute it from the weighted-source
-or Mellin domain; then evaluate the Green pairing on the actual image. Not
-asserted at `a=1/2`. Full proof:
+image lie in `U=P_K(P1)`, modulo `Dom(S0)`. HP-95.169 proves this quotient
+has dimension at least two on the common generic set; its exact dimension
+and the Green pairing remain open. Not asserted at `a=1/2`. Full proof:
 `research/operators/HP95-162-domain-subspace-model-for-annihilator.md`.
 
 **HP-95.161 — Finite-codimension `B*` range reduction (derived):** Eliminating
@@ -367,9 +375,9 @@ domain membership. Details:
 `k -> (Rk,R A_0k)` is characterized by `S_K^*P_Kq=-P_Kp`. At generic
 scales either-axis obstructions are excluded; cosine parity reduces a
 coupled obstruction to two one-dimensional projected-residue adjoint-domain
-tests. HP-95.140 identifies these with membership in `Dom(S_L*)` and a
-compressed ambient-adjoint image condition. Determine them and incorporate
-`[P0k]` in the full defect data map. Details:
+tests. HP-95.169 solves both tests explicitly from HP-95.90, proving the
+joint image is exactly a two-plane on the common generic set. The remaining
+work is the Green-augmented image and restricted full defect form. Details:
 `research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
 
 **HP-95.137 audit complete (2026-12-03):** The reversed-complement
