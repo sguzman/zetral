@@ -53,15 +53,16 @@ and `q=q_++q_-`. Then `S_K^*P_Kq_+` is odd and
 nonzero annihilator exists exactly when at least one of the following
 one-dimensional tests succeeds:
 
-    P_K q_+ in Dom(S_K^*) and S_K^*P_K q_+ in P_K(P1_-),
-    P_K q_- in Dom(S_K^*) and S_K^*P_K q_- in P_K(P1_+).
+P_K q_+ in Dom(S_L^*) and P_K S_L^*P_K q_+ in P_K(P1_-),
+P_K q_- in Dom(S_L^*) and P_K S_L^*P_K q_- in P_K(P1_+).
 
 For any such vector the opposite-parity component of `p` is uniquely fixed
 by `S_K^*P_Kq=-P_Kp`. Conversely, parity orthogonality forces each
 component of a coupled solution to satisfy its own test. Thus joint
 surjectivity reduces to checking two explicit projected residue vectors in
 the adjoint domain and testing their images against the opposite parity
-line. The notes do not yet establish either domain membership.
+line. HP-95.140 proves this equivalent ambient-adjoint formulation. The
+notes do not yet establish either domain membership or image condition.
 
 The criterion characterizes only `(Rk, R A_0k)`. It does not include the
 `[P0k]` Green-boundary coordinate in HP-95.118, prove vanishing of the full

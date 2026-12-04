@@ -2,6 +2,16 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.140 — Full adjoint-domain restriction identity
+
+The finite-codimension local-constant constraint gives the all-scale
+identity `Dom(S_K*)=K_a intersect Dom(S_L*)` and
+`S_K*y=P_K S_L*y`. Thus the HP-95.138 coupled obstruction reduces to
+ambient-adjoint domain and image tests for the two projected parity residue
+vectors. HP-95.139 classifies the generalized zero-kernel but does not give
+these full adjoint images. Full proof:
+`research/operators/HP95-140-adjoint-of-finite-codimension-restriction.md`.
+
 ## HP-95.139 — Iterated range and adjoint zero chain
 
 At every finite order, the range of `S_L^n` is exactly the common kernel

@@ -1,5 +1,14 @@
 # Research state
 
+## HP-95.140 — Full adjoint domain under the Sonine restriction (2026-12-03)
+
+Finite-codimension factorization through the local-constant map proves
+`Dom(S_K*)=K_a intersect Dom(S_L*)` and `S_K*y=P_K S_L*y`. This upgrades
+HP-95.135's kernel reduction to the full adjoint action and converts the
+HP-95.138 parity tests into ambient-adjoint calculations for `P_K r_±`.
+Their ambient adjoint images are not yet known. Manual proof:
+`research/operators/HP95-140-adjoint-of-finite-codimension-restriction.md`.
+
 ## HP-95.139 — Range powers and complete adjoint zero chain (2026-12-03)
 
 Iterating HP-95.136 gives `Ran(S_L^n)={g: M^(j)(g;1/2)=0, j<n}` at every
@@ -17,9 +26,9 @@ The annihilator of `k -> (Rk, R A_0k)` is exactly the set of
 scales, HP-95.136/.128 exclude either axis, so any failure of joint
 surjectivity must come from a coupled pair with both entries nonzero.
 Cosine parity reduces this to two one-dimensional tests of projected
-residue vectors in `Dom(S_K*)` and their adjoint images. Neither domain test
-is resolved. This does not resolve the joint image or the `K0` Green
-coordinate. Manual derivation:
+residue vectors in `Dom(S_L*)` and their compressed adjoint images. Neither
+domain test is resolved. This does not resolve the joint image or the `K0`
+Green coordinate. Manual derivation:
 `research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
 
 ## HP-95.137 — Projection/sign audit and stale half-scale correction (2026-12-03)

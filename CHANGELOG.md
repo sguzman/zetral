@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-03 — HP-95.140 compressed adjoint identity
+
+Proved that the adjoint of the generator restricted by the two local
+constant conditions has domain `K_a intersect Dom(S_L*)` and acts as
+`P_K S_L*`. This upgrades the earlier kernel-only reduction and gives the
+remaining joint-map test an ambient-adjoint formulation. Full adjoint
+images remain unknown. Details:
+`research/operators/HP95-140-adjoint-of-finite-codimension-restriction.md`.
+
 ## 2026-12-03 — HP-95.139 iterated Euler range filtration
 
 Iterated the exact HP-95.136 range theorem: the range of the `n`th power

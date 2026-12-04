@@ -6,6 +6,12 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.140 adjoint reduction complete:**
+`Dom(S_K*)=K_a intersect Dom(S_L*)` and `S_K*=P_K S_L*` on that domain.
+Use this to test the two projected parity residue vectors against the full
+ambient adjoint, not only its generalized zero-kernel. Details:
+`research/operators/HP95-140-adjoint-of-finite-codimension-restriction.md`.
+
 **HP-95.139 range filtration complete:** `Ran(S_L^n)` is the common kernel
 of the first `n` center Mellin jets, and the generalized adjoint zero-kernel
 has dimension exactly `n`. Next compare this filtration with the `K0`
@@ -17,8 +23,9 @@ domain membership. Details:
 `k -> (Rk,R A_0k)` is characterized by `S_K^*P_Kq=-P_Kp`. At generic
 scales either-axis obstructions are excluded; cosine parity reduces a
 coupled obstruction to two one-dimensional projected-residue adjoint-domain
-tests. Determine those memberships and incorporate `[P0k]` in the full
-defect data map. Details:
+tests. HP-95.140 identifies these with membership in `Dom(S_L*)` and a
+compressed ambient-adjoint image condition. Determine them and incorporate
+`[P0k]` in the full defect data map. Details:
 `research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
 
 **HP-95.137 audit complete (2026-12-03):** The reversed-complement
