@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-03 — HP-95.143 evaluator-domain criterion
+
+Derived a necessary and sufficient scalar domain test for a zeta-evaluator
+Riesz vector to lie in an HP-95.142 self-adjoint extension. Its compression
+equation is automatic; critical-line evaluators each determine a real
+parameter through a center-jet ratio, whose agreement across zeros remains
+unevaluated. No spectral correspondence is established. Details:
+`research/operators/HP95-143-evaluator-domain-test-for-extension-family.md`.
+
 ## 2026-12-03 — HP-95.142 self-adjoint extension family
 
 Completed the bounded inverse of `S_L` to a one-parameter family of bounded

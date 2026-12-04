@@ -1,5 +1,16 @@
 # Research state
 
+## HP-95.143 — Evaluator inclusion criterion for `A_d` (2026-12-03)
+
+For an adjoint Mellin evaluator `w_rho=u_rho+xi_rho e`, the compression
+block equation is automatic. If `xi_rho!=0`, membership as an eigenvector
+of `A_d` is equivalent to the scalar condition
+`d=mu_rho^(-1)-i overline(M(y_1;rho)/M(y_0;rho))`; when `xi_rho=0`, it
+requires `M(y_1;rho)=0`. Critical-line zeros give real individual parameters,
+but their equality across zeros and the zero-center case are unevaluated, so
+no spectral correspondence is established. Full criterion:
+`research/operators/HP95-143-evaluator-domain-test-for-extension-family.md`.
+
 ## HP-95.142 — Self-adjoint extension construction (2026-12-03)
 
 The bounded inverse `B=S_L^(-1)` on `J_1=y_0^perp` is symmetric. Completing

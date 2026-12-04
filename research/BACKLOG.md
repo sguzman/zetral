@@ -6,6 +6,14 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.143 extension spectral gate:** The compression equation is automatic
+for each evaluator eigenvector. Evaluate the remaining center-jet ratio
+`M(y_1;rho)/M(y_0;rho)` from the Mellin reproducing kernel/Fredholm formulas,
+test whether all critical-line zeros give the same admissible parameter, and
+analyze the zero-denominator case. Do not infer spectral correspondence
+from existence of `A_d`. Details:
+`research/operators/HP95-143-evaluator-domain-test-for-extension-family.md`.
+
 **HP-95.142 self-adjoint realization complete (candidate):** Bounded
 self-adjoint completions of the inverse `B` yield a continuum of injective
 self-adjoint extensions of `S_L`. Next derive their evaluator-domain

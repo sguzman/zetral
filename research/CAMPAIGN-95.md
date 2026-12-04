@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.143 — Evaluator boundary condition for `A_d`
+
+The Riesz vector of evaluation at a zeta zero belongs to `Dom(S_L*)` with
+eigenvalue `mu_rho=i(conjugate(rho)-1/2)`. Its compression block equation
+for `A_d` follows automatically from the adjoint eigenvector identity. The
+remaining scalar condition gives an individual parameter in terms of
+`M(y_1;rho)/M(y_0;rho)` when the denominator is nonzero; critical-line zeros
+give real individual parameters. Agreement across zeros and simultaneous
+vanishing in the zero-denominator case are unevaluated. Thus HP-95.142
+supplies extensions but not spectral correspondence. Full test:
+`research/operators/HP95-143-evaluator-domain-test-for-extension-family.md`.
+
 ## HP-95.142 — Self-adjoint extensions by inverse completion
 
 The bounded symmetric inverse on the center-evaluation kernel has a
