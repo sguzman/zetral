@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-03 — HP-95.137 projection and sign audit
+
+Audited the orthogonal-complement logic, residue sign conversion, and
+generic-window argument suggested for review. Corrected HP-95.120, which
+still incorrectly credited the withdrawn HP-95.125 output with proving
+`alpha_±<1` at `a=1/2`. The generic-scale result stands; the half-scale
+remains open. Audit:
+`research/operators/HP95-137-audit-projection-signs-and-half-scale-claim.md`.
+
 ## 2026-12-03 — HP-95.136 Euler-generator range and adjoint kernel
 
 Proved the range on `L_a` is exactly the kernel of center Mellin evaluation,

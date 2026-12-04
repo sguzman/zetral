@@ -4,10 +4,11 @@ Date: 2026-12-03. Status: the first two coordinates of HP-95.118's domain
 data map, `Rk`, fill `P1` exactly if and only if
 `P1 intersect K_a^perp = {0}`. The equivalence uses HP-95.114's Hilbert
 density of `D_K=Dom(A_0) intersect K_a`. The compression has eigenvalue
-one exactly when this image fails to be all of `P1`. HP-95.127's proposed
-exclusion of eigenvalue one at `a=1/2` is on hold because its HP-95.125
-numerical premise was withdrawn after a source sign error. The image
-dimension there and at general scales remains open.
+one exactly when this image fails to be all of `P1`. HP-95.131 and .136
+show the image is all of `P1` on an open dense, full-measure set of scales.
+At `a=1/2`, HP-95.127's proposed exclusion of eigenvalue one is on hold
+because its HP-95.125 numerical premise was withdrawn after a source sign
+error; the image dimension there remains open.
 
 ## Domain density transfers to the finite channel
 
@@ -83,9 +84,12 @@ For a basis `beta_0,beta_1` of `J` consisting of the two local-constant
 Riesz vectors, the entries of `C` are computed from pairings of
 `P_P beta_j` with `beta_i`; equivalently (4) requires the Gram matrix of
 their projections into `Y`. HP-95.25 gives the residue Gram matrix in
-`L_a`, but not these projections. At `a=1/2`, HP-95.125 and HP-95.86
-nevertheless prove the two eigenvalues `alpha_±` lie strictly between zero
-and one, without numerically evaluating the matrix entries.
+`L_a`, but not these projections. HP-95.125's proposed strict upper bounds
+at `a=1/2` are withdrawn: its source polynomial had the wrong Taylor sign,
+and the corrected interval run has not been completed. HP-95.86 proves
+`alpha_±>0` at every scale, but does not prove `alpha_±<1` at `a=1/2`.
+By HP-95.131 and HP-95.136, `R(D_K)=P1` for an open dense, full-measure
+set of scales; the half-scale rank remains undetermined.
 
 ## Scope and next step
 
@@ -95,11 +99,12 @@ image and uses the actual Hilbert-dense domain. It says nothing about the
 parity data image larger or smaller than this channel indicates.
 
 At `a=1/2`, separately characterize the image of `R A_0` and the
-Green-boundary trace. At other scales, obtain the two-by-two matrix of `C`
-or prove `1` is excluded without evaluating it. Preserve the full
+Green-boundary trace. At exceptional scales not covered by HP-95.131,
+determine whether `C` has eigenvalue one. Preserve the full
 rank-two-plus-residual defect in any symmetry test.
 
 The criterion is a manual Hilbert-space deduction from HP-95.25, .87, and
-.114; its `a=1/2` application is HP-95.127 plus the interval evidence in
-HP-95.125. No numerical eigenvalue bounds, Lean proof, independent human
-review, symmetry conclusion, or RH implication is supplied.
+.114. Its generic-scale full-rank consequence uses HP-95.131 and .136; no
+half-scale interval evidence is currently accepted. No numerical eigenvalue
+bounds, Lean proof, independent human review, symmetry conclusion, or RH
+implication is supplied.

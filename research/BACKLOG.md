@@ -6,6 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.137 audit complete (2026-12-03):** The reversed-complement
+equivalence, residue/parity sign conversion, and generic analytic argument
+were checked against HP-95.124, .25, .89, .123, .129, and .131. One stale
+HP-95.120 assertion crediting the withdrawn HP-95.125 values with proving
+`alpha_±<1` at `a=1/2` was corrected. See
+`research/operators/HP95-137-audit-projection-signs-and-half-scale-claim.md`.
+
 **HP-95.127 residue-channel domain image (ON HOLD, 2026-12-03):** The
 claimed `R(D_K)=P1` at `a=1/2` depends on HP-95.125, whose evaluator had a
 Taylor sign error. Only `alpha_±>0` is currently established; rerun corrected
@@ -209,12 +216,14 @@ Details: `research/operators/HP95-121-derivative-channel-range.md`.
 **HP-95.120 criterion (2026-12-03):** The `Rk` coordinate of the actual
 Sonine operator domain fills `P1` iff the compression
 `P_(K_a^perp)P_(P_a)|_(K_a^perp)` has no eigenvalue one. HP-95.127 proves
-this criterion, but its proposed `a=1/2` application is on hold pending a
-corrected HP-95.125 run; the image dimension remains open. Details:
+this criterion, and HP-95.131/.136 establish full image on an open dense,
+full-measure set of scales. Its proposed `a=1/2` application is on hold
+pending a corrected HP-95.125 run. Details:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 
 - **Question/hypothesis:** does this positive contraction have eigenvalue
-  one, and can its matrix be extracted from the co-Poisson projection?
+  one at `a=1/2` or any exceptional scale, and can its matrix be extracted
+  from the co-Poisson projection?
 - **Prerequisites/dependencies:** HP-95.25, .86, .87, .114, .118-.120;
   exact Riesz vectors of the two local-constant functionals.
 - **Information gain/design:** no eigenvalue one proves `R(D_K)=P1`; an

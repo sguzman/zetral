@@ -1,5 +1,14 @@
 # Research state
 
+## HP-95.137 — Projection/sign audit and stale half-scale correction (2026-12-03)
+
+Independent consistency review confirms HP-95.124's reversed-complement
+correction, the `b_1=-beta_1`, `b_0=beta_0` residue-sign conversion, and
+HP-95.131's distinct small-window analytic route to generic nonvanishing.
+It found and corrected a stale HP-95.120 claim that withdrawn HP-95.125
+proved `alpha_±<1` at `a=1/2`. The half-scale rank remains open. Audit:
+`research/operators/HP95-137-audit-projection-signs-and-half-scale-claim.md`.
+
 ## HP-95.136 — Exact generator range and adjoint kernel (2026-12-03)
 
 For the dense restriction on `L_a`, `Ran(S_L)` equals the kernel of center

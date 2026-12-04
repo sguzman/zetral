@@ -2,6 +2,16 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.137 — Projection, sign, and scale-claim audit
+
+The projection-complement equivalence in HP-95.124 and the residue/parity
+sign conversion across HP-95.25, .89, .123, and .131 are consistent. The
+generic analytic argument in HP-95.131 does not settle `a=1/2`. This audit
+found that HP-95.120 still repeated the withdrawn HP-95.125 strict upper
+bound at that scale; the claim is corrected. Only `alpha_±>0` is known at
+the half-scale. Full audit:
+`research/operators/HP95-137-audit-projection-signs-and-half-scale-claim.md`.
+
 ## HP-95.136 — Exact range of the Euler generator on `L_a`
 
 The all-scale range of `S_L=A_0|_(Dom(A_0) intersect L_a)` is exactly the
