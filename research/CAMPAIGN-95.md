@@ -2,6 +2,16 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.149 — Generic co-Poisson inverse invariance
+
+At generic scales, HP-95.104/.109 identify
+`closure Ran(S_P)=P_a intersect y_0^perp`; continuity of `B=S_L^(-1)`
+then gives `B(P_a intersect y_0^perp) subset P_a`. Thus `T_d` preserves
+the center-vanishing slice for every real `d`. Full `P_a` invariance is
+equivalent to the one-vector condition `T_d(P_P y_0) in P_a`, whose explicit
+affine projection equation remains open. Details:
+`research/operators/HP95-149-co-poisson-range-and-inverse-invariance.md`.
+
 ## HP-95.148 — Scalar domain equation
 
 The inverse-adjoint decomposition gives an exact scalar criterion

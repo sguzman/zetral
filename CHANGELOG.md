@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-03 — HP-95.149 generic co-Poisson inverse invariance
+
+Combined the generic one-dimensional adjoint-eigenspace bound with the
+projected center mode to determine the closure of the co-Poisson generator
+range. Continuity of the bounded inverse proves invariance of the full
+center-vanishing slice; full co-Poisson invariance reduces to one explicit
+vector equation. No spectral correspondence follows.
+Details:
+`research/operators/HP95-149-co-poisson-range-and-inverse-invariance.md`.
+
 ## 2026-12-03 — HP-95.148 scalar extension-domain equation
 
 Derived a necessary and sufficient scalar boundary condition for every

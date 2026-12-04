@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.149 generic inverse-invariance reduction (proved):** At scales
+outside HP-95.104's exceptional set, `ker(S_P*)=span{P_P y_0}` by
+HP-95.109, and consequently `closure Ran(S_P)=P_a intersect y_0^perp`.
+The bounded inverse `B` preserves this slice by continuity. Next solve the
+explicit affine vector equation for `T_d(P_P y_0) in P_a`; this is exactly
+the remaining condition for full `P_a` invariance. Do not specialize to a
+named scale without resolving genericity. Details:
+`research/operators/HP95-149-co-poisson-range-and-inverse-invariance.md`.
+
 **HP-95.147 injectivity refinement (proved):** Every real `d` in the
 inverse-completion family is admissible because `B^*` is injective and
 `v=B^*e` is outside `Ran(C)`. This removes the former exceptional-parameter

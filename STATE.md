@@ -1,5 +1,16 @@
 # Research state
 
+## HP-95.149 — Generic co-Poisson range closure and inverse invariance
+
+At every generic scale covered by HP-95.104/.109, the projected center
+evaluator spans `ker(S_P*)`, so `closure Ran(S_P)=P_a intersect y_0^perp`.
+Boundedness of the ambient inverse then proves `B(P_a intersect y_0^perp)`
+is contained in `P_a`; every completion `T_d` preserves this slice. Full
+invariance of `P_a` reduces to the single vector test `T_d(P_P y_0) in
+P_a`, not yet resolved. This is a generic-scale result, not valid at a
+named scale without excluding the exceptional set. Full derivation:
+`research/operators/HP95-149-co-poisson-range-and-inverse-invariance.md`.
+
 ## HP-95.148 — Scalar extension-domain boundary equation (2026-12-03)
 
 For `y in Dom(S_L*)`, with `h=S_L*y`, membership in `Dom(A_d)` is exactly
