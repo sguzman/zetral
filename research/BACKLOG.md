@@ -8,8 +8,9 @@ analytic theorems and from any RH implication.
 
 **HP-95.138 joint-map criterion:** The annihilator of
 `k -> (Rk,R A_0k)` is characterized by `S_K^*P_Kq=-P_Kp`. At generic
-scales either-axis obstructions are excluded, leaving only a coupled pair.
-Next test whether such pairs exist and incorporate `[P0k]` in the full
+scales either-axis obstructions are excluded; cosine parity reduces a
+coupled obstruction to two one-dimensional projected-residue adjoint-domain
+tests. Determine those memberships and incorporate `[P0k]` in the full
 defect data map. Details:
 `research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
 

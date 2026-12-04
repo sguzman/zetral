@@ -46,6 +46,23 @@ annihilator with both `p` and `q` nonzero. This is stronger than merely
 knowing both marginals are onto, but it does not rule out such a coupled
 pair.
 
+Cosine parity sharpens this further. The involution preserves `K_a` and
+`P1`, while `S_K^*` anticommutes with it. Write `P1=P1_+ direct-sum P1_-`
+and `q=q_++q_-`. Then `S_K^*P_Kq_+` is odd and
+`S_K^*P_Kq_-` is even. At generic scales, where `P_K|P1` is injective, a
+nonzero annihilator exists exactly when at least one of the following
+one-dimensional tests succeeds:
+
+    P_K q_+ in Dom(S_K^*) and S_K^*P_K q_+ in P_K(P1_-),
+    P_K q_- in Dom(S_K^*) and S_K^*P_K q_- in P_K(P1_+).
+
+For any such vector the opposite-parity component of `p` is uniquely fixed
+by `S_K^*P_Kq=-P_Kp`. Conversely, parity orthogonality forces each
+component of a coupled solution to satisfy its own test. Thus joint
+surjectivity reduces to checking two explicit projected residue vectors in
+the adjoint domain and testing their images against the opposite parity
+line. The notes do not yet establish either domain membership.
+
 The criterion characterizes only `(Rk, R A_0k)`. It does not include the
 `[P0k]` Green-boundary coordinate in HP-95.118, prove vanishing of the full
 quotient defect, or establish self-adjointness or spectral correspondence.

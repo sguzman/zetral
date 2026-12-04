@@ -11,6 +11,9 @@ nonzero annihilator, by HP-95.136/.128 and injectivity of `P_K|P1`; a
 remaining obstruction would have to couple both coordinates. The joint
 image and the `[P0k]` Green term remain unresolved. Full derivation:
 `research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
+The parity form of the remaining test asks whether either `P_K(P1_+)` or
+`P_K(P1_-)` lies in `Dom(S_K*)` with adjoint image in the opposite projected
+residue line; neither membership is established.
 
 ## HP-95.137 — Projection, sign, and scale-claim audit
 
