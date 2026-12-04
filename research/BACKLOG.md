@@ -4091,6 +4091,12 @@ Catalan's constant gives `0<=b_k<=1` and the rigorous positive tail bound
 remains unaudited. See
 `research/positivity/U76-13-catalan-tail-audit.md`.
 
+**Progress (2026-12-04, U76-14):** A source-level interval proof audit
+supports the range-reduced alternating-Taylor `exp(-x)` primitive and
+monotonic interval reversal. The logarithm/atanh series and complete scalar
+entry remain unaudited. See
+`research/positivity/U76-14-exp-primitive-audit.md`.
+
 ### B1 — Analytical extension beyond finite cutoffs
 
 - **Question / hypothesis:** Can the certified finite quadratic-form positivity

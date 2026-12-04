@@ -4786,6 +4786,15 @@ An integral representation of the Euler-transform differences gives
 `research/positivity/U76-13-catalan-tail-audit.md`. The finite fixed-point
 interval computation is not independently verified.
 
+## U76-14 — fixed-point exponential enclosure reviewed — 2026-12-04
+
+A source-level proof audit supports the `expNegPoint` interval: range
+reduction, the degree-80 alternating Taylor remainder, repeated positive
+squaring, and monotonic interval reversal are directionally valid. See
+`research/positivity/U76-14-exp-primitive-audit.md`. This is not an
+independent implementation and leaves logarithm primitives and final entry
+arithmetic open.
+
 ## B1-01 latest analytical checkpoint — 2026-11-26
 
 `research/positivity/B1-01-theta-cutoff-scope.md` records B1-01 through B1-06. The prime component norm grows at least `c_L e^(h/2)`, but on smooth paired boundary profiles the archimedean term has the same leading coefficient, so those terms cancel in the full direct formula to `o(e^(h/2))`. The sign and exact remainder remain unknown; no full-form obstruction or positivity result follows. Next bound that remainder uniformly and generalize beyond this test family before hosted computation.

@@ -444,3 +444,13 @@ representation in `[0,1]`, giving a positive omitted tail at most `2^-N`.
 This independently confirms the analytic tail bound used at `N=280` in the
 constant-entry driver. Derivation: `research/positivity/U76-13-catalan-tail-audit.md`.
 The fixed-point evaluation of the finite differences remains unaudited.
+
+## U76-14 fixed-point exponential primitive audit — 2026-12-04
+
+The source-level argument for `expNegPoint` was checked: range reduction
+puts the input in `[0,1/2]`, the degree-80 alternating Taylor sum plus its
+next term encloses the exponential, and positive repeated interval squaring
+preserves containment. Monotonic endpoint reversal correctly handles an
+input interval. See `research/positivity/U76-14-exp-primitive-audit.md`.
+This manual source audit does not cover the logarithm primitives, final entry
+arithmetic, or the complete interval result.
