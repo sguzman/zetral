@@ -1,5 +1,23 @@
 # Research history
 
+## 2026-12-04 — HP-03.62.193 audit of cutoff residual profiles
+
+Audited the fixed- and expanding-window residual estimates, including the
+weakened test-step constants. Strengthened the ambient non-null obstruction
+by constructing test bumps that give a lower bound on the actual dual
+seminorm at every fixed derivative order. The theta-null-specific profile
+question remains open.
+Details: `research/operators/HP03-62-cutoff-residual-audit.md`.
+
+## 2026-12-04 — HP-03.62.192 audit of strong-dual mollification
+
+Independently checked HP-03.62.168's weaker-step translation estimate,
+strong-dual convergence, sub-double-exponential growth of each fixed
+mollification, density of compactly supported tests, and preservation of
+theta-nullity. The reduction to smooth nulls is supported; synthesis for
+the faster-than-exponential smooth class remains open.
+Details: `research/operators/HP03-62-strong-dual-mollification-audit.md`.
+
 ## 2026-12-03 — HP-03.62.189 tempered theta-null strong synthesis
 
 Upgraded HP-03.62.30's Fourier-support classification: every tempered

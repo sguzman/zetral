@@ -2,6 +2,38 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-03.62.193 — Audit of expanding-window cutoff residual
+
+HP-03.62.187's fixed- and expanding-window estimates survive a scoped
+manual audit, including the step choice `b_T=(pi/4)exp(-2T)` and the
+remaining `exp(-(pi/2)exp(2(R-T)))` tail. The ambient example
+`exp(exp(x))` has an actual continuity-seminorm lower bound
+`c_N b^(N+1/2)exp(1/(4b))` for every fixed derivative order `N`, not merely
+a large convenient integral majorant. It is not theta-null, so the
+null-specific profile question remains open. Full audit:
+`research/operators/HP03-62-cutoff-residual-audit.md`.
+
+**Next:** use the exact null equation to prove a useful step-profile bound,
+or construct a theta-null functional that defeats the expanding-window
+decay criterion. Do not extrapolate the explicit divisor-mode profile in
+HP-03.62.188.
+
+## HP-03.62.192 — Independent audit of strong-dual mollification
+
+HP-03.62.168 survives a scoped manual audit assuming HP-03.62.38's
+regularity of `T_theta`. The weaker-step estimate gives an explicit
+`O(epsilon)` strong-dual bound on each bounded test set; fixed
+mollifications are smooth with sub-double-exponential growth, preserve the
+null equation, and agree with their integration representatives by density
+of compactly supported tests. This validates only the reduction to smooth
+nulls. Full audit:
+`research/operators/HP03-62-strong-dual-mollification-audit.md`.
+
+This audit confirms the regularization reduction. The next question is
+whether theta-nullity controls the step profile needed for expanding-window
+cutoff residuals; HP-03.62.188 covers only an explicit divisor-supported
+subclass.
+
 ## HP-03.62.191 — Audit of the predual synthesis equivalence
 
 HP-03.62.39 survives a scoped manual audit of its strong-dual topology,

@@ -1,10 +1,26 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-12-03. This is a prioritized queue, not a claim that any open
+Updated: 2026-12-04. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
+
+**HP-03.62.193 — Independent audit (accepted within scope):** HP-03.62.187's
+translated cutoff estimate survives, including its `b_T` weakening and
+double-exponential tail. The non-null ambient function `exp(exp(x))` has a
+true fixed-order dual-seminorm lower bound
+`c_N b^(N+1/2)exp(1/(4b))`; this strengthens the topology-only obstruction
+but does not settle null-specific profiles. Audit:
+`research/operators/HP03-62-cutoff-residual-audit.md`.
+
+**HP-03.62.192 — Independent audit (accepted within scope):** HP-03.62.168's
+compact mollification preserves the exact theta-null equation and converges
+strongly in the dual. An explicit step-loss estimate gives `O(epsilon)` on
+each bounded test set; fixed mollifications have sub-double-exponential
+growth and compactly supported tests are dense. The smooth-null synthesis
+gap remains. Audit:
+`research/operators/HP03-62-strong-dual-mollification-audit.md`.
 
 **HP-03.62.189 — Tempered theta-null strong synthesis (proved):** Every
 theta-null tempered distribution, restricted to `T_theta`, is in the strong
@@ -27,14 +43,16 @@ double annihilators, and zero-jet pairings, assuming HP-03.62.38. The open
 target is thus the exact predual division/cyclicity equality. Audit:
 `research/operators/HP03-62-predual-synthesis-equivalence-audit.md`.
 
-**Next investigation — faster-than-exponential smooth null synthesis:**
+**Next investigation — theta-null-specific step profile and smooth synthesis:**
 HP-03.62.40 already proves strong-dual synthesis for continuous null
 features of at most exponential growth; HP-03.62.189 proves it for tempered
 distributions. For the smooth regularizations supplied by HP-03.62.168,
 determine whether a useful growth class strictly between exponential and
 double-exponential yields strong approximation by finite divisor modes, or
 construct an exact null counterexample. Prerequisites: HP-03.62.30–.34,
-.40, .168, .170, .187, and .189. Experimental design: compare the analytic
+.40, .168, .170, .187, and .189. HP-03.62.193 independently audited
+HP-03.62.187's cutoff residual and step loss; HP-03.62.188's positive
+profile covers only an explicit divisor-supported subclass. Compare the analytic
 convolution-strip and Fourier-boundary arguments in HP-03.62.31/.32/.70
 with the strong-dual mollification topology; test whether a Fourier cutoff
 or another spectral regularization exists without a tempered Fourier
@@ -81,9 +99,10 @@ window. Prerequisites: HP-03.62.168–.185, especially the strong-dual
 mollification reduction and compact-nullspace obstruction. Design: derive
 the cutoff estimate with explicit `C_b,N_b`; try to control it from the
 null equation and approximate-identity family. Falsification check: the
-ambient Gevrey functional `exp(exp(x))` has a direct order-zero continuity
-majorant at least `c sqrt(b) exp(1/(4b))`, but is not null, so it blocks
-topology-only claims without answering the constrained problem. Expected
+ambient functional `exp(exp(x))` is not null, but test bumps give its actual
+fixed-order dual seminorm the lower bound
+`c_N b^(N+1/2)exp(1/(4b))`; this rules out topology-only profile claims
+without answering the constrained problem. Expected
 information gain: a global translate residual estimate usable in a
 tail-correction theorem, or a precise obstruction. Acceptance: theorem or
 counterexample in the exact

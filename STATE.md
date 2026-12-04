@@ -1,5 +1,35 @@
 # Research state
 
+## HP-03.62.193 — Audit of expanding-window cutoff residual
+
+HP-03.62.187's translated-tail estimate survives a scoped audit, including
+the weakening-step factor `b_T=(pi/4)exp(-2T)`. The ambient non-null example
+`exp(exp(x))` has a genuine dual-seminorm lower bound
+`c_N b^(N+1/2)exp(1/(4b))` at each fixed derivative order `N`, strengthening
+its earlier majorant calculation. This still does not determine the
+profile of theta-null functionals. Full audit:
+`research/operators/HP03-62-cutoff-residual-audit.md`.
+
+**Next:** derive a step-profile bound from the exact theta-null equation or
+construct an exact null with a profile violating the expanding-window
+criterion. The polynomial divisor-mode profile in HP-03.62.188 is not
+evidence for a general bound.
+
+## HP-03.62.192 — Independent audit of strong-dual mollification
+
+HP-03.62.168 survives a scoped manual audit: the step loss gives uniform
+translation convergence on bounded test sets, the distribution-order bound
+implies sub-double-exponential growth for each fixed mollification and
+derivative, compactly supported tests are dense, and theta-nullity is
+preserved. This reduces arbitrary strong-dual nulls to smooth nulls but does
+not synthesize them. Full audit:
+`research/operators/HP03-62-strong-dual-mollification-audit.md`.
+
+This audit confirms the strong-dual regularization reduction. The next
+question is whether theta-nullity itself controls the step profile needed
+for expanding-window cutoff residuals; HP-03.62.188 covers only an explicit
+polynomial divisor-mode family.
+
 ## K02-W04 — lead disposition
 
 The independent K01/K02 source and proof audit is **accepted within scope**.
