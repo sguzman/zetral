@@ -153,6 +153,20 @@ resolvent. Acceptance: exact projector identity and distinction from
 resolvent convergence. Next: study continuity of the evaluator correction.
 Details: `research/operators/HP95-198-strong-limit-sonine-projections.md`.
 
+**HP-95.199 — Strong collapse of the zero-corrected channel:** The
+subspaces `K0(a)` are nested by scale-independent Mellin zero-jet
+constraints. Burnol's completeness theorem at `a=1` makes their intersection
+zero, hence their projections converge strongly to zero. The HP-95.182
+projected power vector also vanishes in norm. No rate or normalized
+deficiency/operator limit follows. Prerequisites: HP-95.12/.182/.183/.185
+and Burnol Proposition 2.2/Theorem 3.1. Information gain: closes the
+qualitative evaluator-correction limit without assuming continuity of
+individual zero evaluators. Design: nesting, endpoint completeness, and
+monotone projections. Acceptance: retain multiplicity jets and identify
+the zero intersection. Next: seek a quantitative rate or normalized-line
+limit. Details:
+`research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
+
 **HP-95.194 — Negative-moment obstruction for fixed witnesses:** Published
 RH-conditional upper bounds for `sum |zeta'(rho)|^-2` apply to a separated
 subfamily, and the HP-95.193 product still gives a growing dyadic sum even

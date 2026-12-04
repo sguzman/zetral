@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.199 — Co-Poisson channel collapses at the endpoint
+
+The spaces `K0(a)=K_a intersect P_a` are nested decreasing because Mellin
+zero-jet conditions do not depend on scale. Burnol's Theorem 3.1 gives
+completeness of the zeta evaluators in `L_1`, so their endpoint orthogonal
+complement is zero. The monotone projection theorem proves
+`Pi_(K0(a))->0` strongly as `a->1-`. The HP-95.182 power vector also tends
+to zero in ambient norm. No rate, normalized deficiency-line limit, or
+operator convergence is proved. Details:
+`research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
+
+**Next:** derive a quantitative endpoint rate or study the normalized
+deficiency lines and resolvents; keep these distinct from projection
+convergence.
+
 ## HP-95.198 — Strong common-space limit for Sonine projections
 
 In the ambient `L2(0,infinity)`, the block-Fredholm formula for the
@@ -12,9 +27,8 @@ contraction at one. This covers the first Sonine projection only; the
 zero-evaluator correction and de Branges operator resolvents remain open.
 Details: `research/operators/HP95-198-strong-limit-sonine-projections.md`.
 
-**Next:** test convergence of the evaluator-corrected `K_0(a)` spaces and
-identify any common-space operators/domains. Projection convergence alone
-does not imply spectral convergence.
+**Next:** HP-95.199 establishes strong convergence for the evaluator
+correction as well; the missing issues are rates and operator domains.
 
 ## HP-95.197 — Uniform moving-scale phase asymptotic
 

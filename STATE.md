@@ -1,6 +1,22 @@
 # Research state
 
-## Current checkpoint — HP-95.198
+## Current checkpoint — HP-95.199
+
+The co-Poisson zero-corrected spaces `K0(a)=K_a intersect P_a` are nested
+decreasing as `a` increases: their zero-jet constraints are independent of
+the scale. Burnol's Theorem 3.1 makes the zeta evaluators complete in `L_1`
+at `a=1`, so the intersection of all `K0(a)` for `a<1` is zero. The
+monotone projection theorem gives `Pi_(K0(a))->0` strongly. Since the
+HP-95.182 input `phi_a=1_(a,infinity)t^(-3/2)` also converges in `L2`, its
+projected vector tends to zero in norm. No rate or normalized deficiency
+line/operator convergence follows. Details:
+`research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
+
+**Next:** quantify this collapse or determine whether normalized deficiency
+lines have a limit; separately test resolvent convergence of any common-space
+operator realization.
+
+## Prior checkpoint — HP-95.198
 
 Using the block-Fredholm projector for `K_a=(L2(0,a)+F L2(0,a))^perp`,
 rescale its cosine compression to `(0,1)`. The kernel varies continuously
@@ -11,10 +27,9 @@ first Sonine projection only; it does not control evaluator correction or
 operator resolvents. Details:
 `research/operators/HP95-198-strong-limit-sonine-projections.md`.
 
-**Next:** determine whether the evaluator-corrected subspaces `K_0(a)` also
-converge, and whether the de Branges self-adjoint extensions converge under
-any compatible identification. Keep strong subspace convergence separate
-from spectral/operator convergence.
+**Next:** HP-95.199 proves strong collapse of the evaluator-corrected
+subspaces; rates, normalized deficiency lines and operator resolvents remain
+open.
 
 ## Prior checkpoint — HP-95.197
 

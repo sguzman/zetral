@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.199 co-Poisson channel endpoint limit
+
+Burnol's evaluator completeness at `a=1` and the scale-independent
+zero-jet constraints imply that `K0(a)` projections converge strongly to
+zero. The HP-95.182 projected power vector vanishes in norm, with no rate
+or normalized-line conclusion. Details:
+`research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
+
 ## 2026-12-04 — HP-95.198 strong Sonine projection limit
 
 Proved strong convergence of the ambient Sonine projections as `a->1` by
