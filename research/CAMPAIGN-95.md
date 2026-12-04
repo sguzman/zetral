@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.164 — Small-window center-mode determinant
+
+The HP-95.163 candidate membership forces a 2-by-2 evaluator determinant
+to vanish. Its leading small-window exponential polynomial has a nonzero
+highest-frequency coefficient, so the center mode is excluded on a
+relatively dense and positive-lower-density set of small logarithmic scales.
+This does not settle the full annihilator or symmetry. An independent audit
+corrected HP-95.28's reversed phase signs; its 3-by-3 determinant argument
+survives with the extreme frequency now the largest. Full record:
+`research/operators/HP95-164-small-window-center-mode-determinant.md`.
+
+**Next:** establish or refute real-analytic scale dependence of the exact
+two-zero determinant. If established, its nonidentity implies a discrete
+exception set. Continue the full HP-95.160 annihilator problem independently.
+
 ## HP-95.163 — Center-mode candidate for a nonzero annihilator
 
 The known `y0 in ker(S_L*)` belongs to HP-95.162's candidate space iff

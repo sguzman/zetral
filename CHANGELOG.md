@@ -1,5 +1,19 @@
 # Research history
 
+## 2026-12-04 — HP-95.164 center-mode determinant and HP-95.28 phase audit
+
+Reduced the center-mode membership from HP-95.163 to a necessary two-zero
+determinant. A nonzero highest-frequency coefficient in its small-window
+exponential polynomial proves candidate exclusion on a relatively dense
+subset and, separately, a positive-lower-density subset of small logarithmic
+scales. This is not a full-annihilator or quotient-symmetry result. The
+independent kernel-phase audit found that HP-95.28 had reversed its leading
+exponential signs relative to `a^(-i gamma)=exp(+i gamma log(1/a))`; corrected
+the formula and extreme-frequency label. Its determinant nonvanishing
+conclusion survives. No numerical or Lean verification was used. Details:
+`research/operators/HP95-164-small-window-center-mode-determinant.md` and
+`research/operators/HP95-28-small-window-cross-minor.md`.
+
 ## 2026-12-04 — HP-95.163 center-mode test for a full annihilator
 
 Isolated an exact candidate: the known center adjoint mode gives a nonzero

@@ -84,8 +84,8 @@ critical-line kernel formula (2) of HP-95.27, together with (1), give
     K_Ea(rho_i,sigma_j) = Q_ij(L) + O(a),
     L=log(1/a),
 
-    Q_ij(L) = [c_i d_j exp(-i(gamma_i+delta_j)L)
-                 - conjugate(c_i d_j) exp(i(gamma_i+delta_j)L)]
+    Q_ij(L) = [c_i d_j exp(+i(gamma_i+delta_j)L)
+                 - conjugate(c_i d_j) exp(-i(gamma_i+delta_j)L)]
                 / [i(gamma_i+delta_j)].
 
 The errors are entrywise `O(a)` for these fixed six zeros, hence
@@ -93,9 +93,9 @@ The errors are entrywise `O(a)` for these fixed six zeros, hence
     det[K_Ea(rho_i,sigma_j)] = D(L)+O(a),
     D(L)=det[Q_ij(L)].
 
-`D` is a finite exponential polynomial in `L`. Its smallest frequency is
-`-(gamma_1+gamma_2+gamma_3+delta_1+delta_2+delta_3)`. Since all ordinates
-are positive, this frequency arises only by choosing the negative
+`D` is a finite exponential polynomial in `L`. Its largest frequency is
+`gamma_1+gamma_2+gamma_3+delta_1+delta_2+delta_3`. Since all ordinates
+are positive, this frequency arises only by choosing the positive
 exponential from every matrix entry. Its coefficient is
 
     i^(-3) (product_i c_i) (product_j d_j)
@@ -121,7 +121,11 @@ error is below `M/4`, and hence
 The translated large return set remains relatively dense. By HP-95.27,
 `T_(exp(-L))` cannot be essentially self-adjoint at any of these scales.
 
-There is also a positive-density subset. Group equal frequencies and write
+The phase correction is an audit finding: the preceding version had the two
+exponential signs reversed despite (1) and the kernel formula (2). The
+determinant nonvanishing proof remains valid, with the extreme frequency now
+the largest rather than the smallest. There is also a positive-density
+subset. Group equal frequencies and write
 `D(L)=sum_k A_k exp(i nu_k L)` with distinct real `nu_k`; put
 `m=sum_k |A_k|^2>0` and `B=sum_k |A_k|`. Orthogonality of distinct
 exponentials in Cesaro mean gives

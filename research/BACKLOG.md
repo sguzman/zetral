@@ -15,6 +15,15 @@ solution. This characterizes the image but does not settle symmetry. Full
 question, dependencies, falsification and acceptance tests:
 `research/operators/HP95-160-full-defect-image-annihilator.md`.
 
+**HP-95.164 — Small-window center-mode determinant (proved candidate
+exclusion):** The HP-95.163 membership forces a 2-by-2 determinant to vanish.
+Its leading exponential polynomial is nonzero, so the center mode is absent
+on a relatively dense and positive-lower-density set of small logarithmic
+scales. This does not compute the full annihilator. Next test real-analytic
+dependence to control the exceptional-scale set; in parallel continue
+HP-95.160's full domain-annihilator equations. Full proof and backlog:
+`research/operators/HP95-164-small-window-center-mode-determinant.md`.
+
 **HP-95.163 — Center-mode annihilator test (conditional):** If
 `Q1 y0 in U=P_K(P1)`, the known center adjoint mode yields the nonzero
 Green class `[-Q0y0]` and a proper full data image. HP-95.128's
