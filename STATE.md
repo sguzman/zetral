@@ -1,21 +1,21 @@
 # Research state
 
-## Current checkpoint — HP-95.206
+## Current checkpoint — HP-95.207
 
-Strong projection collapse of nested subspaces does not determine the
-normalized Mellin spectral modulus: orthonormal tail-space countermodels
-give both phase-correctable and phase-obstructed outcomes. Thus HP-95.199
-cannot settle HP-95.205 without zeta-specific estimates. Details:
-`research/operators/HP95-206-endpoint-collapse-does-not-control-phase-moduli.md`.
+For the HP-95.183 projected-evaluator correction, the normalized Mellin
+modulus error from truncating to N evaluators is at most
+`delta_(a,N)/||q_a||`, where `delta_(a,N)` is the omitted projection tail.
+This exact reduction identifies the missing uniform estimate; the tail is
+known only to vanish for each fixed a. Details:
+`research/operators/HP95-207-normalized-evaluator-tail-criterion.md`.
 
-**Prior checkpoint — HP-95.205:** phase-only strong convergence of the
-normalized deficiency line is equivalent to strong convergence of its
-Mellin spectral modulus. Details:
+**Prior checkpoints:** HP-95.206 proves projection collapse alone cannot
+decide the phase-modulus question; HP-95.205 gives its exact modulus
+criterion. Details: `research/operators/HP95-206-endpoint-collapse-does-not-control-phase-moduli.md` and
 `research/operators/HP95-205-mellin-phase-transport-criterion.md`.
 
-**Next:** derive a norm-tail or frame estimate for the actual
-projected-evaluator correction in HP-95.183/.186, then apply the HP-95.205
-criterion to the normalized deficiency line.
+**Next:** bound `delta_(a,N)/||q_a||` for an explicit scale-dependent N,
+using HP-95.186's finite Gram formula and the full evaluator tail.
 
 ## Prior checkpoint — HP-95.203
 

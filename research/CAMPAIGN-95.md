@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.207 — Relative evaluator-tail criterion
+
+For finite projected-evaluator spans `G_(a,N) subset G_a`, the normalized
+deficiency approximation error is bounded by the omitted projection tail
+`delta_(a,N)/||q_a||`. This is exact and reduces the HP-95.205 modulus test
+to a relative tail estimate; the existing HP-95.186 Gram formula computes
+finite pieces but no uniform full-family remainder. Derivation:
+`research/operators/HP95-207-normalized-evaluator-tail-criterion.md`.
+
+**Next:** establish or falsify a bound for
+`delta_(a,N(a))/||q_a||` as `a->1-`, with `N(a)` explicit, then check
+Cauchy convergence of the approximant moduli. Pointwise convergence in N
+for each fixed a is insufficient.
+
 ## HP-95.206 — Endpoint collapse is insufficient for phase transport
 
 HP-95.199's nested strong-projection collapse does not determine whether

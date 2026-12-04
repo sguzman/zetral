@@ -200,6 +200,15 @@ Acceptance: estimate or counterexample for the actual correction, not a
 generic Hilbert-space model. Details:
 `research/operators/HP95-206-endpoint-collapse-does-not-control-phase-moduli.md`.
 
+**HP-95.207 — Relative projected-evaluator tail:** For the finite span
+`G_(a,N)` and full evaluator closure `G_a`, orthogonality gives a normalized
+vector error at most `delta_(a,N)/||q_a||`, where
+`delta_(a,N)=||(Pi_Ga-Pi_GaN)x_a||`. HP-95.186 supplies finite Gram values;
+the infinite residual tail and a lower bound for `||q_a||` remain open.
+Next target an explicit `N(a)` with relative tail tending to zero, or a
+rigorous obstruction. Pointwise-in-a convergence is too weak. Details:
+`research/operators/HP95-207-normalized-evaluator-tail-criterion.md`.
+
 **HP-95.203 — Collapse after support-normalizing dilation:** The unitary
 `D_(1/a)` fixes the physical support gap but sends the cosine-transform gap
 to `a^2`; the Mellin zero jets are unchanged. These transported spaces are
