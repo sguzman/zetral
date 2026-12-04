@@ -45,14 +45,37 @@ parity. Equation (1) reduces to `d i||y_0||=0`, hence
     y_1 in Dom(A_d) iff d=0,
     A_(d=0)y_1=i y_0.
 
+More generally define
+
+    y_d=y_1+i d y_0.
+
+The identity `T_d(i y_0)=y_d` shows `y_d in Dom(A_d)` and
+`A_d y_d=S_L^*y_d=i y_0` for every real `d`. For `x,w in Dom(S_L^*)`,
+define the Green boundary form
+
+    [x,w]_S=<S_L^*x,w>-<x,S_L^*w>.
+
+If `w_rho` is a critical-line evaluator with `rho=1/2+i gamma`, then
+`S_L^*w_rho=gamma w_rho`, and direct evaluation gives
+
+    [y_d,w_rho]_S
+      =i F_0(rho)-gamma(F_1(rho)+i d F_0(rho))
+      =i H_d(rho),
+
+where `H_d` is HP-95.146's zero-divisor function. Substitution in (1)
+shows that this boundary form vanishes exactly when
+`w_rho in Dom(A_d)`. Thus HP-95.146's all-zero condition is precisely the
+boundary-form compatibility of every zero-evaluator with the natural
+boundary vector `y_d`; it is not merely an unrelated analytic identity.
+
 For a nontrivial-zero evaluator, `S_L^*w_rho=mu_rho w_rho`. Writing
 `w_rho=u_rho+xi_rho e`, equation (1) becomes
 
     mu_rho(<u_rho,v>+d xi_rho)=xi_rho,
 
 which is HP-95.143's scalar eigenvector-domain condition after division by
-`mu_rho!=0`. This verifies its conjugation-free boundary form directly;
-the zero-coordinate case remains `<u_rho,v>=0`.
+`mu_rho!=0`. In the case `xi_rho=0`, it reduces to
+`<u_rho,v>=0`, equivalently `F_1(rho)=0`.
 
 ## Scope and verification
 

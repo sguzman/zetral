@@ -4,8 +4,10 @@
 
 For `y in Dom(S_L*)`, with `h=S_L*y`, membership in `Dom(A_d)` is exactly
 `<P_(J_1)h,v>+d<h,e>=<y,e>`. This recovers the zeta-evaluator scalar test
-and proves `y_1 in Dom(A_d)` iff `d=0`. It characterizes this family, not
-all possible extensions. Full derivation:
+and proves `y_1 in Dom(A_d)` iff `d=0`. More generally
+`y_d=y_1+i d y_0` lies in `Dom(A_d)` with image `i y_0`; its Green-boundary
+defect against an evaluator is `iH_d(rho)`. It characterizes this family,
+not all possible extensions. Full derivation:
 `research/operators/HP95-148-scalar-boundary-condition-for-inverse-completions.md`.
 
 ## HP-95.147 — Injectivity of every inverse completion (2026-12-03)

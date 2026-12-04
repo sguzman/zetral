@@ -39,6 +39,12 @@ So `H_d` is not identically zero, for every `d`. This turns the common
 parameter question into a nontrivial zero-divisor problem for a specific
 center-jet combination, not an identity that can hold vacuously.
 
+HP-95.148 identifies `H_d(rho)` as the scalar Green-boundary defect
+between `y_d=y_1+i d y_0` and the zero-evaluator `w_rho` for the extension
+`A_d`: the defect is `iH_d(rho)`. Thus the zero-divisor reformulation is
+equivalently the requirement that every value-evaluator be boundary
+compatible with this one extension.
+
 ## Growth obstruction attempt and its failure
 
 If a fixed polynomial clears the poles of `H_d` and the resulting entire

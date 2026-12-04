@@ -4,7 +4,8 @@
 
 Derived a necessary and sufficient scalar boundary condition for every
 domain in the inverse-completion family. It recovers the zeta-evaluator
-criterion and the unique inclusion parameter for the first center jet.
+criterion; the natural boundary vector `y_1+i d y_0` has boundary defect
+`iH_d(rho)` against each critical-line evaluator.
 Details:
 `research/operators/HP95-148-scalar-boundary-condition-for-inverse-completions.md`.
 

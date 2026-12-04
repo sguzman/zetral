@@ -18,8 +18,9 @@ constrains the common-parameter zero divisor. Details:
 **HP-95.148 boundary-domain equation (derived):** Each extension's domain
 is the scalar boundary condition in
 `research/operators/HP95-148-scalar-boundary-condition-for-inverse-completions.md`.
-Use it to compare the inverse-completion family with the quotient operator's
-boundary form; do not assume it exhausts all self-adjoint extensions.
+It identifies `H_d(rho)` as the boundary-form defect for the natural vector
+`y_1+i d y_0`. Next seek a zero-independent constraint on this defect; do
+not assume the family exhausts all self-adjoint extensions.
 
 **HP-95.146 common-parameter zero divisor:**
 
