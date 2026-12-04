@@ -4746,6 +4746,29 @@ Active portfolio: XCIII/HP-01 audits the RH-independent arithmetic-to-spectrum t
 
 At h=251/100, the direct source-form G22 enclosure on Actions run 45912557912 is wholly contained in the shared compressed interval, with margins about 2.62193e-63 and 2.51243e-63. The endpoint remainder is below 1.13e-68. Exact integer endpoint arithmetic using the direct G00, G02 and G22 intervals gives a positive determinant enclosure for the even 2x2 principal block. Run artifacts and exact determinant are recorded in research/CAMPAIGN-76.md; runner readback is commit f6dd112 after source/workflow commit d624ddb. Full-matrix positivity, the full original-form mapping, independent interval-code audit and any RH implication remain open. Next: investigate uniform analytic tail control under backlog B1.
 
+## U76-10 — determinant arithmetic independently checked — 2026-12-04
+
+A separately written Node `BigInt` audit recomputed the even 2x2 determinant
+interval from the six stored source-entry decimal endpoints. Both exact
+integer numerators match U76-09 and the lower endpoint is positive; see
+`research/positivity/U76-10-determinant-endpoint-audit.md` and
+`experiments/u76-determinant-endpoint-audit.js`. This validates only endpoint
+arithmetic, not the entry enclosures or their formulas. Next audit the direct
+`G_00`, `G_02`, and `G_22` interval derivations independently; full 52x52
+source-form positivity remains open. No CI was used.
+
+## U76-11 — constant-entry kernel identity checked — 2026-12-04
+
+An independent symbolic reduction confirms the paired Laplace decomposition
+for the `G_00` subtracted-kernel term, including the factor of two and its
+positive geometric tail; see
+`research/positivity/U76-11-constant-kernel-identity-audit.md`. This is an
+algebraic check only: a factor-of-four slip in an intermediate odd-residue
+conversion was caught and corrected; fixed-point primitives and the complete
+`G_00` enclosure are not independently verified. Next audit those interval
+bounds, then decide whether to continue the full-block campaign or prioritize
+an analytic B1 extension. No RH implication follows.
+
 ## B1-01 latest analytical checkpoint — 2026-11-26
 
 `research/positivity/B1-01-theta-cutoff-scope.md` records B1-01 through B1-06. The prime component norm grows at least `c_L e^(h/2)`, but on smooth paired boundary profiles the archimedean term has the same leading coefficient, so those terms cancel in the full direct formula to `o(e^(h/2))`. The sign and exact remainder remain unknown; no full-form obstruction or positivity result follows. Next bound that remainder uniformly and generalize beyond this test family before hosted computation.

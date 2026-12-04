@@ -400,3 +400,29 @@ machine-checked theorem. Next pivot from finite entry growth to the backlog's
 analytic extension question B1: seek a uniform tail inequality or a rigorous
 counterexample to the current sign hypothesis, without adding another finite
 cutoff as the main result.
+
+## U76-10 exact determinant endpoint audit — 2026-12-04
+
+A separately written `BigInt` checker recomputes the determinant bounds from
+the six stored decimal endpoints in the U76-09 JSON artifact. It exactly
+matches both previously recorded integer numerators and confirms the lower
+endpoint is positive. This closes only the determinant-arithmetic audit; it
+does not validate any of the three source-form intervals, their formula or
+tail bounds, or the compressed comparator. Details and reproduction command:
+`research/positivity/U76-10-determinant-endpoint-audit.md` and
+`experiments/u76-determinant-endpoint-audit.js`. Next audit the interval
+derivations independently, while retaining B1 analytic extension as a
+separate open direction.
+
+## U76-11 constant-kernel identity audit — 2026-12-04
+
+The `G_00` subtracted-kernel integral was independently reduced to a paired
+Laplace series. Its non-exponential part is exactly
+`pi/2 + log(2) - (pi^2+8G)/(2h)`, with the remaining positive terms bounded by
+the geometric tail in the scalar driver. The derivation is recorded in
+`research/positivity/U76-11-constant-kernel-identity-audit.md`. This checks
+the symbolic formula and factor of two, not the interval primitives or their
+rounding. An intermediate factor-of-four error in converting `a_j^-2` to an
+odd-residue sum was caught and corrected before recording the result. Next
+audit the outward-rounded scalar implementation; do not count this as a
+verified `G_00` interval.

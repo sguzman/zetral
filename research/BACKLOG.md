@@ -4069,6 +4069,16 @@ makes quantitative full-space coercivity a concrete target, but does not turn
 a finite positive block into a lower bound for the full form. See
 `research/positivity/B1-07-local-kernel-criterion.md`.
 
+**Progress (2026-12-04, U76-10/11):** An independent exact-`BigInt` replay
+confirms the positive determinant endpoint from the stored `G_00/G_02/G_22`
+intervals. A separate symbolic calculation verifies the paired `G_00`
+subtracted-kernel identity and its geometric tail. Neither result validates
+the outward-rounded entry intervals; U76's next audit is the scalar interval
+primitives and special-function remainders. Keep B1 as the next qualitatively
+different direction after that bounded audit; do not extend the numerical
+frontier by additional entries alone. See the U76-10/11 records in
+`research/CAMPAIGN-76.md`.
+
 ### B1 — Analytical extension beyond finite cutoffs
 
 - **Question / hypothesis:** Can the certified finite quadratic-form positivity
