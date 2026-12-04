@@ -167,6 +167,16 @@ the zero intersection. Next: seek a quantitative rate or normalized-line
 limit. Details:
 `research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
 
+**HP-95.204 — Weak escape under every multiplicative dilation:** For any
+`a_n->1-` and `c_n>0`, unit vectors in `D_(c_n)K0(a_n)` are weakly null.
+Finite positive scale limits use the HP-95.199 projection collapse;
+extreme scales force one physical/Fourier gap to infinity. This closes the
+entire pure-dilation family in the common ambient space. Prerequisites:
+HP-95.199/.201/.203. Acceptance: prove all three scale regimes and the
+projection consequence without claiming a quantitative rate. Next: seek a
+non-dilation transport that explicitly maps domains and Green forms.
+Details: `research/operators/HP95-204-all-dilation-transports-escape-weakly.md`.
+
 **HP-95.203 — Collapse after support-normalizing dilation:** The unitary
 `D_(1/a)` fixes the physical support gap but sends the cosine-transform gap
 to `a^2`; the Mellin zero jets are unchanged. These transported spaces are

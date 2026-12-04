@@ -1,6 +1,18 @@
 # Research state
 
-## Current checkpoint — HP-95.203
+## Current checkpoint — HP-95.204
+
+For every sequence `a_n->1-` and every positive dilation scale `c_n`,
+unit vectors in `D_(c_n)K0(a_n)` converge weakly to zero. Finite positive
+scale limits follow from HP-95.199; scales tending to zero or infinity
+send one support gap to infinity. Thus no multiplicative dilation retains
+a fixed nonzero defect direction in ambient `L2`. Details:
+`research/operators/HP95-204-all-dilation-transports-escape-weakly.md`.
+
+**Next:** close pure multiplicative dilations as a transport route and
+investigate a genuinely different domain-compatible construction.
+
+## Prior checkpoint — HP-95.203
 
 The canonical dilation `D_(1/a)` normalizes the physical support gap of
 `K0(a)` to one, but changes the Fourier gap to `a^2`. Mellin scaling

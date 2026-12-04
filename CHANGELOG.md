@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.204 all dilation transports escape weakly
+
+Proved that every multiplicative-dilation transport of `K0(a)` has
+projections converging strongly to zero as `a->1-`: finite scales inherit
+endpoint collapse, while extreme scales send a support gap to infinity.
+The full dilation family cannot retain a fixed nonzero defect direction.
+See `research/operators/HP95-204-all-dilation-transports-escape-weakly.md`.
+
 ## 2026-12-04 — HP-95.203 support-normalizing dilation collapse
 
 Computed the exact dilation covariance: normalizing the physical gap

@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.204 — Every multiplicative dilation sends the defect channel weakly to zero
+
+For arbitrary `a_n->1-`, positive dilation scales `c_n`, and unit vectors
+in `D_(c_n)K0(a_n)`, prove weak convergence to zero by a three-regime
+subsequence argument. Finite positive scale limits use HP-95.199; scales
+vanishing or diverging send the cosine or physical gap to infinity. Thus
+the full multiplicative-dilation transport family cannot retain a fixed
+nonzero ambient defect direction. Details:
+`research/operators/HP95-204-all-dilation-transports-escape-weakly.md`.
+
+**Next:** close pure multiplicative dilations as a transport route and
+select a genuinely different domain-compatible construction.
+
 ## HP-95.203 — Support-normalizing dilation still collapses the defect channel
 
 The canonical dilation normalizing the physical gap sends the Fourier gap
