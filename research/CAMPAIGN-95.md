@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.171 — Pure-Green kernel criterion
+
+For either parity on the common generic parameter set, its Green-augmented
+image fills the two-dimensional block exactly when some actual
+`k in Dom(A_0) intersect K_a` of that parity has `Rk=0` but
+`[P0k]!=0` in `Dom(S0*)/Dom(S0)`. Equivalently,
+`P_a k=P0k` while `P0k notin Dom(S0)`. This would settle generic
+nonsymmetry by HP-95.170. If neither parity has such a vector, both images
+are graph lines and the exact slope condition remains. No existence result
+is established. Detailed derivation and falsification checks:
+`research/operators/HP95-171-pure-green-kernel-criterion.md`.
+
+**Next:** characterize the actual domain intersection
+`Dom(A_0) intersect (K0 + (K_a intersect P_a^perp))` in the weighted
+Mellin/source model. Check whether the `K0` component can leave
+`Dom(S0)`. The generic hypotheses from HP-95.104/.131 remain required;
+the half-scale density gate HP-95.168 remains open.
+
 ## HP-95.166 — Corrected half-scale parity-projection certificate
 
 The corrected local Arb evaluator encloses both parity Mellin values at

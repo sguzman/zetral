@@ -1,6 +1,26 @@
 # Research state
 
-## Current checkpoint — HP-95.169
+## Current checkpoint — HP-95.171
+
+HP-95.170's generic parity-image dimension test is now reduced to one exact
+domain question: a parity block is full iff an admissible `k` has `Rk=0`
+while `[P0k]` is a nonzero Green class. Equivalently, the `K0` component of
+some domain vector in `K0+(K_a intersect P_a^perp)` leaves `Dom(S0)`. No such
+vector is constructed yet; if both parity kernels have zero Green class, the
+remaining question is the scalar graph-slope cancellation. This uses the
+HP-95.169 generic hypotheses and does not apply at `a=1/2` until HP-95.168.
+Full criterion and acceptance tests:
+`research/operators/HP95-171-pure-green-kernel-criterion.md`.
+
+Literature watch: selectively screened parked branch
+`research/alpoge-integration` at `9870584c8554dad37958be60836b03dfa9c1b7b5`
+and its transfer map. The reported Alpöge–Claude RH development is a major
+external claim with source-reported Lean checks; no artifact was independently
+replayed in this work batch. Its arithmetic determinant/lattice-volume
+mechanism supplies no current HP-95 Hilbert-space intertwiner. The branch
+remains parked; no campaign activation or branch switch.
+
+## Prior checkpoint — HP-95.169
 
 The generic joint residue/derivative image is now exactly `graph(T)` for an
 explicit parity-swapping map `T` with `T^2=-(1/4)I`; both marginals are onto

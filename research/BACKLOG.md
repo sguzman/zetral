@@ -6,6 +6,25 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.171 — Pure-Green kernel criterion:** On the common generic set, a
+full parity data block (and hence nonsymmetry by HP-95.170) is equivalent to
+an actual domain vector with zero `R` coordinate and nonzero class
+`[P0k] in Dom(S0*)/Dom(S0)`. Equivalently, the `K0` component of a vector
+in `Dom(A_0) intersect (K0 + (K_a intersect P_a^perp))` must leave
+`Dom(S0)`. No witness is known. If both parity kernels have zero Green
+class, the images are graph lines and the scalar slope condition remains.
+Full prerequisites, design, falsification and acceptance requirements:
+`research/operators/HP95-171-pure-green-kernel-criterion.md`.
+
+**Parked literature watch — Alpöge–Claude RH announcement:** Read-only
+screened `research/alpoge-integration` at upstream commit
+`9870584c8554dad37958be60836b03dfa9c1b7b5`. External sources report formal
+checks; this campaign has not replayed the artifacts. The documented
+arithmetic determinant/lattice mechanism presently supplies no
+domain-compatible Hilbert-space map for HP-95. Keep parked per owner
+direction. Screening note:
+`research/discovery/2026-12-04-alpoge-claim-screen.md`.
+
 **HP-95.160 — Full defect-domain annihilator (partly solved):** The full
 six-coordinate image from HP-95.118 has an exact coupled adjoint equation
 including the `K0` Green term. HP-95.169 provides two explicit nonzero

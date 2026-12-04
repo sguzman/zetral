@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-04 — HP-95.171 and external RH-claim screen
+
+Reduced HP-95.170's generic parity-block dichotomy to an exact domain test:
+a full block exists iff a parity domain vector has `Rk=0` and a nonzero
+Green class `[P0k]`. This identifies the concrete existence problem but does
+not produce a witness or settle symmetry. Separately, screened the parked
+Alpöge integration branch and recorded the source-reported formal-check
+status and the absence of a current Hilbert-space transfer map. This did not
+activate that branch's campaigns or supersede the pre-existing Campaign
+LXXVII source-status audit. Details:
+`research/operators/HP95-171-pure-green-kernel-criterion.md` and
+`research/discovery/2026-12-04-alpoge-claim-screen.md`.
+
 ## 2026-12-04 — HP-95.170
 
 Reduced generic quotient symmetry to the actual Green-image dimensions and
