@@ -2,12 +2,13 @@
 
 ## HP-03.62.194 — Unconditional complex zero-jet profiles
 
-For bounded-order zero-jet series over the full complex Xi divisor, polynomial
-coefficient growth gives an explicit step profile
+For strongly convergent ordered zero-jet series of uniformly bounded order
+over the full complex Xi divisor, the coefficient bound from HP-03.62.136
+and the fixed zero strip give an explicit step profile
 `O(b^(-1/4)(log(2/b))^(J+1))`. The `b^(-1/4)` loss accounts for the fixed
 off-axis strip. Finite exact-null truncations converge strongly, and the
 profile still suffices for HP-03.62.187's expanding-window cutoff estimate
-for every `kappa<1`. This removes RH from that explicit mode-sum subclass;
+for every `kappa<1`. This removes RH from that ordered mode-sum subclass;
 it does not bound arbitrary theta-null functionals. Full derivation:
 `research/operators/HP03-62-complex-polynomial-zero-jet-profile.md`.
 

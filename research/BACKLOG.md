@@ -7,11 +7,12 @@ each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
 **HP-03.62.194 — Complex zero-jet profile (proved, unconditional):** For
-bounded-order exact zero-jet series over the full Xi divisor with polynomially
-bounded coefficients, the off-axis strip gives step profile
+strongly convergent ordered exact zero-jet series of bounded order over the
+full Xi divisor, HP-03.62.136 supplies polynomial coefficient growth and the
+off-axis strip gives step profile
 `O(b^(-1/4)(log(2/b))^(J+1))`. Truncations converge strongly and the cutoff
 residual decays on every fixed expanding-window ratio. This removes RH only
-for the explicit mode-sum class; no general null-specific profile follows.
+for the ordered mode-sum class; no general null-specific profile follows.
 Full proof: `research/operators/HP03-62-complex-polynomial-zero-jet-profile.md`.
 
 **HP-03.62.193 — Independent audit (accepted within scope):** HP-03.62.187's

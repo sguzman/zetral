@@ -34,6 +34,13 @@ No RH assumption is used. Each `Psi` is theta-null. By HP-03.62.187, its
 compact-cutoff residual tends to zero on every expanding window
 `|t|<=kappa R`, for every fixed `0<kappa<1`.
 
+The polynomial coefficient hypothesis is automatic for an ordered series
+over distinct Xi zeros with a common finite jet-order bound whose partial
+sums converge strongly in `T_theta'`: HP-03.62.136's coefficient-control
+argument proves `||c_z||<=C(1+|z|)^d` for some finite `C,d`. Hence this
+estimate covers that full strongly convergent ordered-series subclass, not
+only series for which polynomial growth was separately assumed.
+
 ## Weighted estimate, including off-axis roots
 
 Write `z=u+iv`. The Xi zero strip gives `|v|<1/2`, so the Fourier integral
@@ -133,4 +140,6 @@ data, Lean proof, independent human review, or novelty claim is asserted.
 Inputs: HP-03.62.34/.38/.136/.187/.188, Titchmarsh (2nd ed.) Theorem 9.4,
 and the classical critical-strip location of the completed-zeta zeros; see
 [NIST DLMF §25.10](https://dlmf.nist.gov/25.10) for the zero region and
-Titchmarsh for the Riemann-von Mangoldt count.
+Titchmarsh for the Riemann-von Mangoldt count. The coefficient-control
+argument invoked above is the first part of HP-03.62.136, before its
+additional seed-translate hypothesis is used.
