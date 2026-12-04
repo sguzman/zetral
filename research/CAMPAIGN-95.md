@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.195 — Fixed-scale Burnol phase-density obstruction
+
+Burnol's explicit structure function and Riemann–Lebesgue imply
+`phi_a(T)=theta(T)-T log(a)+o(1)`. For every fixed `0<a<1`, each
+canonical de Branges phase spectrum therefore has a positive linear excess
+in its counting function over the total multiplicity-counted zeta zeros.
+This rules out exact spectral equality for the current subunit-scale
+Sonine de Branges family without RH or simplicity. It does not exclude
+`a=1`, variable-scale limits, or other spaces. Derivation and convention
+audit: `research/operators/HP95-195-burnol-scale-phase-density-obstruction.md`.
+
+**Next:** at `a=1`, derive the exact necessary phase congruence for matching
+zeta ordinates and determine what the structure-function formula proves
+beyond density agreement.
+
 ## HP-95.194 — Negative-moment obstruction for the fixed witness
 
 The published RH-conditional upper bound for reciprocal `zeta'` moments
@@ -13,10 +28,9 @@ close the fixed-witness global frame criterion. It does not rule out other
 witnesses or operator models. Full source audit and exponent calculation:
 `research/operators/HP95-194-negative-moment-obstruction.md`.
 
-**Next:** investigate a qualitatively different operator route: whether the
-existing de Branges space has a spectral correspondence with zeta zeros,
-and state exactly what identity would be required. Keep evaluator-frame
-optimization as an open alternate route.
+**Next:** test the scale-one endpoint after the subunit-scale phase-count
+obstruction; retain the conditional Suzuki model and weighted-source
+domain questions as separate operator routes.
 
 ## HP-95.193 — Critical-line evaluator scale
 

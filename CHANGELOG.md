@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.195 Burnol scale phase-count obstruction
+
+Derived a linear phase drift `-T log(a)` for Burnol's fixed-scale Sonine
+de Branges function. For `0<a<1`, every canonical phase spectrum has more
+points than the zeta zero set can supply, even when zeta zeros are counted
+with multiplicity. This excludes only that fixed-scale candidate family.
+Details: `research/operators/HP95-195-burnol-scale-phase-density-obstruction.md`.
+
 ## 2026-12-04 — HP-95.194 fixed-witness negative-moment audit
 
 Applied the RH-conditional reciprocal-derivative moment bound on separated

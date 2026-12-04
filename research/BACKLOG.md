@@ -99,13 +99,27 @@ Acceptance: rigorous blockwise normalized witness/frame bound or a
 rigorous obstruction, with multiplicity cases addressed separately.
 Details: `research/operators/HP95-193-critical-line-evaluator-scale.md`.
 
+**HP-95.195 — Burnol scale phase-density obstruction:** The explicit
+Sonine structure function gives `phi_a(T)=theta(T)-T log(a)+o(1)`. For
+every fixed `0<a<1`, canonical de Branges phase spectra have a positive
+linear excess over the total multiplicity-counted zeta zero count, ruling
+out exact spectral equality at those scales. This is specific to `B(E_a)`;
+it does not exclude `a=1`, variable scales, or other spaces. Next examine
+the scale-one phase congruence at each zeta ordinate. Prerequisites: Burnol
+Theorem 8, de Branges phase spectra, and Riemann–von Mangoldt.
+Information gain: an unconditional counting obstruction for the fixed
+subunit scale family. Design: use the L1 structure-function tail and
+Riemann–Lebesgue, then compare counts with multiplicity. Acceptance: exact
+scale/sign conventions and a scope-limited no-go. No novelty claim.
+Details: `research/operators/HP95-195-burnol-scale-phase-density-obstruction.md`.
+
 **HP-95.194 — Negative-moment obstruction for fixed witnesses:** Published
 RH-conditional upper bounds for `sum |zeta'(rho)|^-2` apply to a separated
 subfamily, and the HP-95.193 product still gives a growing dyadic sum even
 under an optimistic `M=2+epsilon` source estimate. Full-family upper bounds
 are unavailable under RH and simplicity alone. This closes one proposed
-route, not the frame question. Next test scale-dependent phase density in
-the Burnol Sonine de Branges space before pursuing any spectral match.
+route, not the frame question. Next test the scale-one endpoint phase
+condition after the HP-95.195 subunit-scale obstruction.
 Prerequisites: HP-95.193 and Bui–Florea–Milinovich (2024), Theorem 1.1.
 Information gain: distinguishes a valid separated-family conditional
 bound from a full-spectrum claim. Design: audit the moment theorem and

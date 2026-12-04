@@ -1,6 +1,22 @@
 # Research state
 
-## Current checkpoint — HP-95.194
+## Current checkpoint — HP-95.195
+
+Derived the phase of Burnol's Sonine de Branges structure function at fixed
+scale `0<a<1`: `phi_a(T)=theta(T)-T log(a)+o(1)`. Every canonical phase
+spectrum therefore has an extra `(-log a)T/pi` eigenvalue count relative to
+the Riemann–von Mangoldt count. Since zeta's distinct-zero count is no larger
+than its multiplicity-counted count, no such fixed subunit-scale extension
+can realize the zeta zero set. This is a no-go for this candidate family,
+not for other Hilbert–Pólya models. Details:
+`research/operators/HP95-195-burnol-scale-phase-density-obstruction.md`.
+
+**Next:** examine the exceptional endpoint `a=1`, where the linear count
+drift cancels. Derive the exact phase-congruence condition for a spectral
+match and determine whether Burnol's formula supplies more than matching
+the leading zero density.
+
+## Prior checkpoint — HP-95.194
 
 Audited known reciprocal-`zeta'` moment bounds against the HP-95.193
 scale-invariant witness criterion. Under RH, the published `J_-1` upper
