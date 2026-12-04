@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.165 — Analytic exceptional-scale set
+
+The exterior cosine Mellin correction is a full Mellin transform minus a
+finite-interval integral. This representation proves the exact two-zero
+determinant is real-analytic on `(0,1)`. Its HP-95.164 small-window
+asymptotic is nontrivial, so center-mode membership can occur only on a
+discrete, measure-zero scale set. It does not decide `a=1/2` or the full
+annihilator. Details: `research/operators/HP95-165-analytic-exception-set.md`.
+
+**Next:** rigorously enclose `Delta(1/2)` or prove an exact inequality;
+independently solve the full HP-95.160 range equations and evaluate the
+Green form on the actual image.
+
 ## HP-95.164 — Small-window center-mode determinant
 
 The HP-95.163 candidate membership forces a 2-by-2 evaluator determinant
@@ -13,9 +26,8 @@ corrected HP-95.28's reversed phase signs; its 3-by-3 determinant argument
 survives with the extreme frequency now the largest. Full record:
 `research/operators/HP95-164-small-window-center-mode-determinant.md`.
 
-**Next:** establish or refute real-analytic scale dependence of the exact
-two-zero determinant. If established, its nonidentity implies a discrete
-exception set. Continue the full HP-95.160 annihilator problem independently.
+**Disposition:** real-analytic dependence and the discrete exceptional-set
+conclusion are proved in HP-95.165. The half-scale remains unresolved.
 
 ## HP-95.163 — Center-mode candidate for a nonzero annihilator
 

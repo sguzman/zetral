@@ -24,6 +24,15 @@ dependence to control the exceptional-scale set; in parallel continue
 HP-95.160's full domain-annihilator equations. Full proof and backlog:
 `research/operators/HP95-164-small-window-center-mode-determinant.md`.
 
+**HP-95.165 — Analytic exceptional-scale set (proved):** The Mellin tail is
+rewritten as a full transform minus a compact integral, proving the exact
+two-zero determinant real-analytic. Combined with HP-95.164's nonzero
+small-window polynomial, the candidate-membership scales lie in a discrete
+measure-zero set. The exceptional set may include `a=1/2`; no full
+annihilator or symmetry conclusion follows. Next enclose `Delta(1/2)` and
+continue HP-95.160 independently. Full proof:
+`research/operators/HP95-165-analytic-exception-set.md`.
+
 **HP-95.163 — Center-mode annihilator test (conditional):** If
 `Q1 y0 in U=P_K(P1)`, the known center adjoint mode yields the nonzero
 Green class `[-Q0y0]` and a proper full data image. HP-95.128's

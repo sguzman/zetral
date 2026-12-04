@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-04 — HP-95.165 analytic exceptional-scale theorem
+
+Proved real-analytic dependence of the exact two-zero center-mode determinant
+on `0<a<1`. The key rewrite expresses Burnol's exterior Mellin correction
+as the full cosine Mellin transform minus a compact-interval integral; this
+avoids unjustified differentiation of a scale-dependent oscillatory tail.
+Since HP-95.164 gives a nonzero small-window leading polynomial, the
+candidate-membership scales lie in a discrete, measure-zero set. This does
+not decide `a=1/2`, other adjoint modes, the full annihilator or symmetry.
+Manual proof, no numerical or Lean verification. Full proof:
+`research/operators/HP95-165-analytic-exception-set.md`.
+
 ## 2026-12-04 — HP-95.164 center-mode determinant and HP-95.28 phase audit
 
 Reduced the center-mode membership from HP-95.163 to a necessary two-zero

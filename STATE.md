@@ -1,5 +1,20 @@
 # Research state
 
+## HP-95.165 — Discrete exceptional scales for the center mode
+
+Rewrote Burnol's exterior Mellin correction as a full cosine Mellin
+transform minus a compact integral. The fixed-space finite-cosine
+Fredholm family and both scalar terms are real-analytic in `a` on `(0,1)`;
+therefore the HP-95.164 determinant is real-analytic. Its nonzero small-scale
+leading exponential polynomial shows it is not identically zero, so its
+zeros are discrete. Center-mode membership is confined to this
+measure-zero exceptional set. The scale `a=1/2` and all other adjoint modes
+remain unresolved. Full proof: `research/operators/HP95-165-analytic-exception-set.md`.
+
+**Next:** evaluate `Delta(1/2)` with a rigorous Fredholm enclosure or exact
+inequality, while solving HP-95.160's full annihilator equations in parallel.
+Do not turn the one-mode result into a symmetry conclusion.
+
 ## HP-95.164 — Small-window exclusion of the center-mode candidate
 
 The HP-95.163 membership `Q1 y0 in U` forces a two-zero determinant
@@ -14,10 +29,8 @@ nonvanishing conclusion survives with the extreme frequency relabeled.
 Full derivation and audit: `research/operators/HP95-164-small-window-center-mode-determinant.md`;
 corrected formula: `research/operators/HP95-28-small-window-cross-minor.md`.
 
-**Next:** test real-analytic dependence of `Delta(a)` on `(0,1)` from the
-fixed-space Fredholm formulas; if verified, deduce the center mode is absent
-except at a discrete set of scales. In parallel, resume HP-95.160's full
-annihilator equations rather than treating this one mode as decisive.
+**Disposition:** the analytic-dependence question is resolved in HP-95.165;
+the determinant's zero set is discrete. The half-scale remains open.
 
 ## HP-95.163 — Center-mode annihilator test
 
