@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.193 — Critical-line evaluator scale
+
+Burnol's de Branges kernel gives the exact critical-line diagonal
+`d_rho^2=Im(E_a(rho)^2)/gamma`. The explicit structure function bounds it
+by `C_a |gamma|^(-3/2)e^(-pi|gamma|/2)`. Combining with the corrected
+HP-95.189 witness cancels the Gamma exponential in the normalized dual
+norm, leaving zeta-derivative control unresolved. Derivation:
+`research/operators/HP95-193-critical-line-evaluator-scale.md`.
+
+**Next:** make `C_a` effective through the finite-cosine Fredholm
+resolvents, and investigate the weighted reciprocal derivative term,
+including multiplicity jets.
+
 ## HP-95.192 — Off-critical evaluator norm bound
 
 The support gap `f=0` on `(0,a)` and Mellin Cauchy–Schwarz give an exact

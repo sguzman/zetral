@@ -85,17 +85,24 @@ with evaluator norms. Independently check support and Gamma tails; raw
 witness growth is insufficient. Details:
 `research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
 
-**HP-95.192 — Critical-line evaluator diagonal:** Support and Mellin
-Cauchy give exact evaluator-norm bounds off the line, but diverge at
-`Re(rho)=1/2`. Find a support-sensitive estimate there and combine it with
-the HP-95.191 scale-invariant witness criterion. Prerequisites:
-HP-95.186/.188/.190/.191 and Burnol's de Branges evaluator kernel.
-Information gain: the critical-line diagonal is necessary for normalized
-frame bounds under RH. Design: derive it from the Fredholm Gram formula or
-structure-function kernel, then audit constants analytically. Dependencies:
-structure-function diagonal asymptotics and zeta derivative estimates.
-Acceptance: a rigorous critical-line evaluator norm bound; off-line
-extrapolation is not sufficient. Details:
+**HP-95.193 — Effective critical-line frame bound:** The de Branges
+diagonal and absolute structure-function integral give an exponential
+evaluator-norm upper bound. Paired with HP-95.189, Gamma scales cancel and
+leave polynomial growth times `1/|zeta'(rho)|`. Can the Fredholm equations
+bound `C_a` effectively and can reciprocal derivatives be controlled?
+Prerequisites: HP-95.188/.189/.191/.192, HP-95.24, Burnol Theorem 8.
+Information gain: the first scale-invariant critical-line estimate or a
+derivative-based obstruction. Design: derive resolvent norms, then combine
+with zero derivative bounds; finite samples are diagnostic only.
+Dependencies: finite-cosine resolvent and zeta derivative estimates.
+Acceptance: rigorous blockwise normalized witness/frame bound or a
+rigorous obstruction, with multiplicity cases addressed separately.
+Details: `research/operators/HP95-193-critical-line-evaluator-scale.md`.
+
+**HP-95.192 — Off-critical evaluator norm bound (closed):** Support and
+Mellin Cauchy give explicit evaluator-norm bounds for `Re(rho)!=1/2`; these
+diverge on the critical line. HP-95.193 supplies the separate critical-line
+bound. Preserve this as a negative boundary-case result. Details:
 `research/operators/HP95-192-off-critical-evaluator-norm-bound.md`.
 
 **HP-95.191 — Scale-invariant conditioning:** For `d_rho=||z_rho||`,

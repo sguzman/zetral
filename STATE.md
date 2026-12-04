@@ -1,6 +1,16 @@
 # Research state
 
-## Current checkpoint — HP-95.192
+## Current checkpoint — HP-95.193
+
+Burnol's de Branges diagonal gives `d_rho^2=Im(E_a(rho)^2)/gamma` on
+the critical line. Absolute convergence of the explicit structure function
+then yields `d_rho <= C_a |gamma|^(-3/4)e^(-pi|gamma|/4)`. For the HP-95.189
+simple-zero witness, this cancels the Gamma exponential in the normalized
+product, leaving a polynomial factor times `1/|zeta'(rho)|`; uniform
+derivative control is still missing. Details:
+`research/operators/HP95-193-critical-line-evaluator-scale.md`.
+
+## Prior checkpoint — HP-95.192
 
 The support gap gives explicit evaluator-norm bounds when
 `Re(rho)!=1/2`, using Mellin Cauchy–Schwarz and the functional equation.

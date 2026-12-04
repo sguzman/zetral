@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-04 — HP-95.193 critical-line evaluator scale
+
+Used Burnol's de Branges kernel and explicit structure function to bound
+critical-line evaluator norms by `C_a |gamma|^(-3/4)e^(-pi|gamma|/4)`.
+For the HP-95.189 witness, this cancels the Gamma exponential in the
+normalized product, reducing the remaining issue to zeta-derivative
+control. Details:
+`research/operators/HP95-193-critical-line-evaluator-scale.md`.
+
 ## 2026-12-04 — HP-95.192 off-critical evaluator norm bound
 
 Used the support gap and Mellin Cauchy–Schwarz to bound the evaluator
