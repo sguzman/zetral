@@ -2,6 +2,31 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.190 — Completed Mellin norm correction
+
+Corrected HP-95.188's norm formula: the uncompleted right Mellin transform
+is unitary, so the Gamma completion must be divided out on the critical
+line. The biorthogonal Gram inequality is unaffected; HP-95.189's
+fixed-profile exponential leakage estimate was recalculated and survives.
+Audit: `research/operators/HP95-190-completed-mellin-norm-correction.md`.
+
+**Next:** continue HP-95.189's zero-dependent profile optimization using
+the corrected quadratic norm.
+
+## HP-95.189 — Fixed-profile witness leakage
+
+Frequency-modulating one fixed compact log-source profile centers its
+Mellin transform at each zero ordinate, but low critical-line frequencies
+sample the profile's subexponential Fourier tail. For an explicit smooth
+infinite-convolution profile, that leakage is exponentially amplified by
+the Gamma normalization, making normalized witnesses exponentially large
+along any unbounded simple-zero sequence. This rejects only that fixed-
+profile family. Full derivation:
+`research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
+
+**Next:** investigate zero-dependent profile optimization and whether a
+support-constrained uncertainty bound controls its infimum.
+
 ## HP-95.188 — Biorthogonal witness norm criterion
 
 Burnol's minimality proof explicitly constructs, for a simple zero, a

@@ -43,14 +43,21 @@ linear-first convention. The source proof is explicitly presented first
 for simple zeros; the multiple-zero jet case requires a jet-adapted family
 of witnesses and is not derived here.
 
-The witness norm is exactly
+The completed Mellin transform is not itself the unitary Mellin
+coordinate: the unitary map is the right Mellin transform, and completion
+multiplies it by `kappa(s)=pi^(-s/2)Gamma(s/2)`. Therefore the witness norm
+is exactly
 
-    ||b_rho||^2 = |H_rho(rho)|^(-2) (1/(2 pi))
-         integral_R |H_rho(1/2+it)|^2 dt,                    (3)
+    ||b_rho||^2 = [2 pi |H_rho(rho)|^2]^(-1)
+         integral_R |H_rho(1/2+it)/kappa(1/2+it)|^2 dt       (3)
+       = [2 pi |kappa(rho)rho(rho-1)theta_hat(rho)zeta'(rho)|^2]^(-1)
+         integral_R |(1/2+it)(-1/2+it)theta_hat(1/2+it)
+                    zeta(1/2+it)/(1/2+it-rho)|^2 dt.
 
-by the Mellin-Plancherel isometry. Smooth compact support makes the
-vertical-strip decay needed for finiteness. Formula (3) depends on the
-chosen `theta`; no optimized choice or zero-uniform estimate is known.
+This follows from Mellin-Plancherel applied to the uncompleted transform.
+Smooth compact support makes the vertical-strip decay needed for
+finiteness. Formula (3) depends on the chosen `theta`; no optimized choice
+or zero-uniform estimate is known.
 
 ## A rigorous finite-block criterion
 
@@ -105,7 +112,8 @@ large norms.
   multiplicities separately.
 - **Acceptance:** A rigorous height-uniform or explicit blockwise bound
   in (4), or a rigorous obstruction for a stated admissible test class.
-- **Verification:** Audit all Mellin normalizations, linear-first
+- **Verification:** Audit all Mellin normalizations, including division
+  by the completion factor on the critical line, linear-first
   conjugations, witness vanishing conditions, and Plancherel constants;
   distinguish the simple-zero result from the unresolved jet case.
 
@@ -114,4 +122,6 @@ large norms.
 J.-F. Burnol, “Two complete and minimal systems associated with the zeros
 of the Riemann zeta function,” *Journal de Théorie des Nombres de
 Bordeaux* 16 (2004), 65–94, Proposition 2.2, Theorem 3.2, and the proof of
-Theorem 6.7, DOI <https://doi.org/10.5802/jtnb.434>.
+Theorem 6.7, DOI <https://doi.org/10.5802/jtnb.434>. Section 1,
+equation (7), states that the uncompleted right Mellin transform is the
+unitary map; the norm formula above follows by undoing the completion.

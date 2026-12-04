@@ -1,5 +1,22 @@
 # Research history
 
+## 2026-12-04 — HP-95.190 completed Mellin norm correction
+
+Caught and corrected an HP-95.188 normalization error: the completed
+Mellin transform is not unitary, so its Gamma factor must be removed in
+the norm integral. The finite-block inequality is unchanged, and HP-95.189
+was re-derived using the correct norm; its fixed-profile leakage result
+survives. Details: `research/operators/HP95-190-completed-mellin-norm-correction.md`.
+
+## 2026-12-04 — HP-95.189 fixed-profile witness leakage
+
+Tested frequency modulation of a fixed compact log-source profile in
+Burnol's biorthogonal construction. An explicit smooth profile has a
+subexponential Fourier lower tail, which is exponentially amplified by
+the completed Mellin Gamma normalization at high simple zeros. This rejects
+that fixed-profile family, not zero-dependent optimization. Details:
+`research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
+
 ## 2026-12-04 — HP-95.188 biorthogonal witness criterion
 
 Unpacked Burnol's minimality proof for a simple zero: a Mellin transform

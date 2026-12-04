@@ -69,6 +69,21 @@ is infinite dimensional; seek a stable Gram/frame formula with a rigorous
 tail bound. Details:
 `research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
 
+**HP-95.189 — Zero-dependent witness optimization:** A fixed-profile
+frequency modulation has exponentially large normalized witnesses because
+of low-frequency leakage amplified by the Gamma factor; this rejects only
+that family. Question: can `theta_rho` adapted to each zero suppress the
+leakage, or is there a support-uncertainty lower bound? Prerequisites:
+HP-95.188/.190 and exact Mellin/Fourier normalization. Information gain: a
+quantitative frame route or a broader obstruction. Design: formulate the
+quadratic minimization of (2) subject to `theta_hat(rho)=1`, then analyze
+the restricted positive operator before finite experiments. Dependencies:
+zero ordinates, support concentration and zeta derivative bounds.
+Acceptance: rigorous profile construction with bounded norms or a lower
+bound for the constrained infimum. Independently check support and Gamma
+tails; the fixed-profile negative result is insufficient. Details:
+`research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
+
 **HP-95.188 — Biorthogonal witness conditioning:** Burnol's Theorem 6.7
 proof constructs a simple-zero biorthogonal witness from a test Mellin
 transform; its norm gives `lambda_min >= 1/sum ||b_rho||^2`. Determine if

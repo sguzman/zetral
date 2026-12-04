@@ -1,6 +1,25 @@
 # Research state
 
-## Current checkpoint — HP-95.188
+## Current checkpoint — HP-95.190
+
+Independent normalization audit corrected HP-95.188: the completed Mellin
+transform is not unitary; its Gamma completion must be divided out in the
+norm integral. The finite-block inequality is unchanged, and HP-95.189's
+fixed-profile leakage lower bound was re-derived with the corrected norm.
+Details: `research/operators/HP95-190-completed-mellin-norm-correction.md`.
+
+## Prior checkpoint — HP-95.189
+
+Tested a natural HP-95.188 witness choice: modulate one fixed compact
+log-source profile by each simple-zero ordinate. A smooth infinite
+convolution profile has Fourier tail bounded below by
+`exp(-C sqrt(gamma)log gamma)`; the completed Mellin Gamma factor then
+forces the normalized witness norm to grow exponentially along any
+unbounded simple-zero sequence. This rejects that fixed-profile family,
+not zero-dependent profiles generally. Details:
+`research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
+
+## Prior checkpoint — HP-95.188
 
 Burnol's proof gives, for each simple zero, a Sonine-space biorthogonal
 witness from `s(s-1) theta_hat(s) zeta(s)/(s-rho)`. Its Mellin norm yields
