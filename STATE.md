@@ -1,6 +1,20 @@
 # Research state
 
-## Current checkpoint — HP-95.202
+## Current checkpoint — HP-95.203
+
+The canonical dilation `D_(1/a)` normalizes the physical support gap of
+`K0(a)` to one, but changes the Fourier gap to `a^2`. Mellin scaling
+preserves all zero jets. The transported spaces are nested and collapse
+strongly to zero at `a=1`, so normalized deficiency vectors still escape
+weakly. Dilation preserves the differential action and each-scale Green
+pairing but does not fix the operator domain or establish resolvent
+convergence. Details:
+`research/operators/HP95-203-support-normalizing-dilation-collapse.md`.
+
+**Next:** any viable alternative transport must be nontrivial in the limit
+and include explicit maps of operator domains and Green forms.
+
+## Prior checkpoint — HP-95.202
 
 For generic scales, any self-adjoint extension of the restriction on
 `K0(a)`, embedded into ambient `L2` by assigning a fixed scalar on

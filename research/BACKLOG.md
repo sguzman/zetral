@@ -167,6 +167,16 @@ the zero intersection. Next: seek a quantitative rate or normalized-line
 limit. Details:
 `research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
 
+**HP-95.203 — Collapse after support-normalizing dilation:** The unitary
+`D_(1/a)` fixes the physical support gap but sends the cosine-transform gap
+to `a^2`; the Mellin zero jets are unchanged. These transported spaces are
+nested and their projections converge strongly to zero by endpoint
+completeness. Prerequisites: HP-95.03/.199/.200. Acceptance: preserve both
+gaps and all multiplicity conditions; no resolvent inference. Next: test
+only transports with an explicit limiting action on domains and Green
+forms. Details:
+`research/operators/HP95-203-support-normalizing-dilation-collapse.md`.
+
 **HP-95.202 — Trivial limit under fixed-complement padding:** For generic
 `a`, take any self-adjoint extension on `K0(a)` and pad by `cI` on its
 ambient orthogonal complement. Strong collapse of the projections forces

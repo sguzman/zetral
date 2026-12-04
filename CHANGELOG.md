@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.203 support-normalizing dilation collapse
+
+Computed the exact dilation covariance: normalizing the physical gap
+changes the Fourier gap to `a^2` and preserves the Mellin zero jets. The
+transported co-Poisson spaces still collapse strongly at the endpoint, so
+the canonical dilation cannot retain a nonzero defect vector. See
+`research/operators/HP95-203-support-normalizing-dilation-collapse.md`.
+
 ## 2026-12-04 — RH literature watch refresh
 
 Updated the parked Alpöge–Claude source screen after the Clay Institute's

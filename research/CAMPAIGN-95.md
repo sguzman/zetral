@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.203 — Support-normalizing dilation still collapses the defect channel
+
+The canonical dilation normalizing the physical gap sends the Fourier gap
+to `a^2` and preserves the Mellin zero jets. These transported spaces are
+nested and collapse strongly to zero by endpoint completeness. The
+normalized deficiency line is weakly null after transport; dilation does
+not produce a nonzero endpoint defect or resolvent limit. Details:
+`research/operators/HP95-203-support-normalizing-dilation-collapse.md`.
+
+**Next:** any alternative transport must be nontrivial in the limit and
+carry explicit operator domains and Green forms.
+
 ## HP-95.202 — Fixed-complement padding has only a scalar strong-resolvent limit
 
 The generic `(1,1)` restriction extensions on `K0(a)`, embedded into
