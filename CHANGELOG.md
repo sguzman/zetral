@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.138 joint boundary-map annihilator
+
+Reduced the annihilator of the joint value/derivative residue map to an
+exact adjoint equation. At generic scales its coordinate axes are excluded,
+so only a coupled obstruction could prevent joint surjectivity. The Green
+boundary coordinate and full quotient defect remain open. Manual derivation:
+`research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
+
 ## 2026-12-03 — HP-95.137 projection and sign audit
 
 Audited the orthogonal-complement logic, residue sign conversion, and

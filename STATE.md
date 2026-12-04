@@ -1,5 +1,14 @@
 # Research state
 
+## HP-95.138 — Joint boundary-map annihilator (2026-12-03)
+
+The annihilator of `k -> (Rk, R A_0k)` is exactly the set of
+`(p,q) in P1^2` with `P_Kq in Dom(S_K*)` and `S_K*P_Kq=-P_Kp`. At generic
+scales, HP-95.136/.128 exclude either axis, so any failure of joint
+surjectivity must come from a coupled pair with both entries nonzero. This
+does not resolve the joint image or the `K0` Green coordinate. Manual
+derivation: `research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
+
 ## HP-95.137 — Projection/sign audit and stale half-scale correction (2026-12-03)
 
 Independent consistency review confirms HP-95.124's reversed-complement

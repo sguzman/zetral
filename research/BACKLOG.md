@@ -6,6 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.138 joint-map criterion:** The annihilator of
+`k -> (Rk,R A_0k)` is characterized by `S_K^*P_Kq=-P_Kp`. At generic
+scales either-axis obstructions are excluded, leaving only a coupled pair.
+Next test whether such pairs exist and incorporate `[P0k]` in the full
+defect data map. Details:
+`research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
+
 **HP-95.137 audit complete (2026-12-03):** The reversed-complement
 equivalence, residue/parity sign conversion, and generic analytic argument
 were checked against HP-95.124, .25, .89, .123, .129, and .131. One stale

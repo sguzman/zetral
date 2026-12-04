@@ -2,6 +2,16 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.138 — Joint residue/derivative image criterion
+
+For the actual domain map `k -> (Rk, R A_0k)`, the orthogonal annihilator
+consists exactly of `(p,q)` satisfying `P_Kq in Dom(S_K*)` and
+`S_K*P_Kq=-P_Kp`. At generic scales neither coordinate axis can contain a
+nonzero annihilator, by HP-95.136/.128 and injectivity of `P_K|P1`; a
+remaining obstruction would have to couple both coordinates. The joint
+image and the `[P0k]` Green term remain unresolved. Full derivation:
+`research/operators/HP95-138-joint-residue-derivative-annihilator.md`.
+
 ## HP-95.137 — Projection, sign, and scale-claim audit
 
 The projection-complement equivalence in HP-95.124 and the residue/parity
