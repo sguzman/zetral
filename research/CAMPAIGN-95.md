@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.197 — Uniform moving-scale phase asymptotic
+
+Rescaling Burnol's finite cosine operators to `(0,1)` gives a norm-
+continuous kernel family. Their strict contractions yield uniformly
+bounded Fredholm resolvents near `a=1`; smooth integral equations give
+uniform `C1` bounds and an `O(1/t)` tail. Thus the HP-95.195 phase formula
+is uniform near one. Matching the zeta count within its `O(log T)` error
+requires `1-a_T=O(log(T)/T)`. This is only a counting condition; no common
+Hilbert space or operator limit is constructed. Details:
+`research/operators/HP95-197-uniform-scale-phase-near-one.md`.
+
+**Next:** establish common-space kernel/form convergence and strong or norm
+resolvent convergence for a moving scale. A height-by-height phase fit is
+not an operator construction.
+
 ## HP-95.196 — Scale-one equidistribution obstruction
 
 At `a=1`, Burnol's structure-function phase is `theta(T)+o(1)`. If a
@@ -13,8 +28,8 @@ Together with HP-95.195, no fixed `0<a<=1` Burnol phase extension matches
 the zeta zero set (unconditionally below one, conditional on RH at one).
 Details: `research/operators/HP95-196-scale-one-phase-equidistribution-obstruction.md`.
 
-**Next:** investigate a scale-dependent limit `a(T)->1`; determine whether
-the de Branges spaces and their operators converge to a fixed operator.
+**Next:** HP-95.197 gives uniform scale control and the necessary counting
+rate; a genuine operator limit remains to be established.
 
 ## HP-95.195 — Fixed-scale Burnol phase-density obstruction
 

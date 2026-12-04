@@ -128,6 +128,19 @@ Design: compare the exact phase congruence with the normalized-zero
 exponential mean. Acceptance: preserve RH dependence and multiplicities.
 Details: `research/operators/HP95-196-scale-one-phase-equidistribution-obstruction.md`.
 
+**HP-95.197 — Uniform moving-scale phase and rate:** The rescaled
+Fredholm kernels vary continuously near `a=1`; uniform inverse and `C1`
+bounds give a uniform `1/t` tail and a phase formula uniform in scale.
+Matching zero counts within the Riemann–von Mangoldt `O(log T)` error
+requires `1-a_T=O(log(T)/T)`. This does not yield an operator limit.
+Prerequisites: HP-95.195/.196 and Burnol Lemma 2/Theorem 7–8.
+Information gain: a necessary tuning rate and the separation of phase
+matching from operator convergence. Design: rescale to `(0,1)`, prove
+uniform Fredholm control, integrate by parts for the tail, then use
+uniform Riemann–Lebesgue. Acceptance: uniform constants and an explicit
+statement of the missing common-space/resolvent step. Details:
+`research/operators/HP95-197-uniform-scale-phase-near-one.md`.
+
 **HP-95.194 — Negative-moment obstruction for fixed witnesses:** Published
 RH-conditional upper bounds for `sum |zeta'(rho)|^-2` apply to a separated
 subfamily, and the HP-95.193 product still gives a growing dyadic sum even

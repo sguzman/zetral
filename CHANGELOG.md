@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.197 moving-scale phase bound
+
+Proved uniformity of Burnol's phase asymptotic near `a=1` using rescaled
+Fredholm resolvents and a uniform Fourier tail. Any moving scale that matches
+the zero count to the known error must satisfy `1-a_T=O(log(T)/T)`. No
+operator convergence follows. Details:
+`research/operators/HP95-197-uniform-scale-phase-near-one.md`.
+
 ## 2026-12-04 — HP-95.196 scale-one phase obstruction
 
 Combined Burnol's endpoint phase `theta(T)+o(1)` with Arias de Reyna's

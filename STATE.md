@@ -1,6 +1,22 @@
 # Research state
 
-## Current checkpoint — HP-95.196
+## Current checkpoint — HP-95.197
+
+Rescaling Burnol's finite cosine operator to `(0,1)` makes its kernel
+continuous in scale; Burnol's strict contraction bound gives uniformly
+bounded Fredholm resolvents near `a=1`. The resulting Sonine sources have
+uniform `C1` bounds, yielding a uniform `O(1/t)` tail for
+`psi_+^a-psi_-^a`. This makes the HP-95.195 phase asymptotic uniform near
+one. Any moving-scale candidate whose count matches the Riemann–von
+Mangoldt count within `O(log T)` must satisfy
+`1-a_T=O(log(T)/T)`. This does not prove operator convergence. Details:
+`research/operators/HP95-197-uniform-scale-phase-near-one.md`.
+
+**Next:** identify the changing de Branges spaces in a common Hilbert space
+and test strong/norm resolvent convergence. Only a fixed-operator limit can
+address the Hilbert–Pólya objective.
+
+## Prior checkpoint — HP-95.196
 
 At the endpoint `a=1`, the structure-function phase satisfies
 `phi_1(T)=theta(T)+o(1)`. An exact match of a fixed extension spectrum with
@@ -12,10 +28,8 @@ HP-95.195 this closes fixed `0<a<=1` Burnol phase extensions (unconditionally
 for `a<1`, RH-conditionally for `a=1`). Details:
 `research/operators/HP95-196-scale-one-phase-equidistribution-obstruction.md`.
 
-**Next:** test whether a scale-dependent family `a(T)->1` can have a
-nontrivial self-adjoint operator limit, rather than merely erase the
-fixed-scale counting drift. Require convergence of spaces/operators, not
-just convergence of individual phase counts.
+**Next:** HP-95.197 establishes a uniform phase estimate and necessary
+counting rate; common-space operator convergence remains unresolved.
 
 ## Prior checkpoint — HP-95.195
 
