@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-04 — HP-95.162 annihilator as an adjoint-domain subspace quotient
+
+Split the HP-95.160 adjoint equation along `K0 direct-sum K1`. At generic
+scales with injective residue projection, the full annihilator is
+conjugate-linearly isomorphic to `E/Dom(S0)`, where an ambient
+adjoint-domain vector must have both its `K1` value and `K1` adjoint image
+in the projected residue plane. This gives an exact criterion for whether
+the six-coordinate data image is full, but does not compute the quotient
+or settle symmetry. Details:
+`research/operators/HP95-162-domain-subspace-model-for-annihilator.md`.
+
 ## 2026-12-04 — HP-95.161 finite-codimension reduction of the full annihilator
 
 Used the prescribed `K_a` component of the adjoint witness to eliminate the

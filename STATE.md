@@ -1,5 +1,20 @@
 # Research state
 
+## HP-95.162 — Domain-subspace model for the annihilator
+
+At generic scales where `P_K|P1` is injective, the full annihilator is
+conjugate-linearly isomorphic to `E/Dom(S0)`, where `E` consists of `y in
+Dom(S_L*) intersect K_a` whose `K1` value and `K1` adjoint image both lie
+in `U=P_K(P1)`. The `K0` equation follows automatically from the Green
+boundary representative. The full data image is six-dimensional iff
+`E=Dom(S0)`. This does not determine that quotient or prove quotient
+symmetry, and is not claimed at `a=1/2`. Full proof:
+`research/operators/HP95-162-domain-subspace-model-for-annihilator.md`.
+
+**Next:** compute `E/Dom(S0)` from an exact weighted-source or Mellin
+description of `Dom(S_L*)`, then evaluate the Green defect on the actual
+image.
+
 ## HP-95.161 — Finite-codimension range reduction
 
 Eliminated HP-95.160's unrestricted auxiliary `h`: its `K_a` component is

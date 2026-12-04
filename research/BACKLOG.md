@@ -15,6 +15,15 @@ solution. This characterizes the image but does not settle symmetry. Full
 question, dependencies, falsification and acceptance tests:
 `research/operators/HP95-160-full-defect-image-annihilator.md`.
 
+**HP-95.162 — Full annihilator as `E/Dom(S0)` (derived, generic scales):**
+When `P_K|P1` is injective, annihilators correspond conjugate-linearly to
+vectors in `Dom(S_L*) intersect K_a` whose `K1` value and `K1` adjoint
+image lie in `U=P_K(P1)`, modulo `Dom(S0)`. The six-coordinate image is
+full iff this quotient vanishes. Next compute it from the weighted-source
+or Mellin domain; then evaluate the Green pairing on the actual image. Not
+asserted at `a=1/2`. Full proof:
+`research/operators/HP95-162-domain-subspace-model-for-annihilator.md`.
+
 **HP-95.161 — Finite-codimension `B*` range reduction (derived):** Eliminating
 HP-95.160's `h` leaves an affine range membership `P_(J1)y in
 B*(w+K_a^perp)` with a uniquely determined center component. The correction

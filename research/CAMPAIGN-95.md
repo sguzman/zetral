@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.162 — Domain-subspace classification of the annihilator
+
+For generic scales with `P_K|P1` injective, the full annihilator is
+conjugate-linearly isomorphic to `E/Dom(S0)`, where both the `K1` value and
+`K1` adjoint image of a vector in `Dom(S_L*) intersect K_a` must lie in
+`U=P_K(P1)`. The `K0` adjoint equation is automatic by the boundary
+projection identity. This classifies the image constraints but does not
+compute them or settle symmetry; it is not asserted at `a=1/2`. Full
+derivation: `research/operators/HP95-162-domain-subspace-model-for-annihilator.md`.
+
+**Next:** compute `E/Dom(S0)` by Mellin or weighted-source domain methods;
+retain the Green form when evaluating symmetry.
+
 ## HP-95.161 — Finite-codimension reduction of the `B*` equations
 
 The `h` variable in HP-95.160 is fixed on `K_a` by the second equation;
