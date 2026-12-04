@@ -1,5 +1,25 @@
 # Research state
 
+## HP-95.157 — Conditional polynomial-Hardy quotient bound
+
+Assuming `Q=s(s-1)H_0` contains every zero of completed zeta with full
+multiplicity, the quotient `Theta=Q/xi` is entire. The HP-95.156 Hardy
+factorization and Burnol's `H2` factorization for `(s-1)zeta(s)/s^2` put
+`Theta` in the Nevanlinna class on both half-planes; symmetry and Krein's
+theorem give finite exponential type at most `log(1/a)` for `0<a<1`.
+This is conditional on the unresolved divisor inclusion and is not a
+contradiction: symmetric nonconstant factors of that type can preserve the
+divisor. It gives no RH or spectral result. Full derivation and falsification
+attempt: `research/operators/HP95-157-conditional-polynomial-Hardy-quotient.md`.
+
+**Next direction:** pivot from further refinements of the `H_0` quotient to
+the distinct zero-independent positive-metric problem for Hedenmalm's theta
+pencil. Test one concrete variable two-point kernel beyond common-translate
+and polynomial-growth feature classes, with exact positivity, Gram,
+faithfulness, density, closability, adjoint-domain, and spectral
+correspondence gates. Backlog records the candidate classes already ruled
+out; do not infer a general no-go from them.
+
 ## HP-95.156 — Polynomial-Hardy growth extension
 
 Although HP-95.155 rules out `g_a in L2`, Burnol's Theorem 4.8 gives

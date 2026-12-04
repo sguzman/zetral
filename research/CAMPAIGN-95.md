@@ -2,6 +2,26 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.157 — Conditional polynomial-Hardy quotient bound
+
+Under the unresolved hypothesis that `Q=s(s-1)H_0` contains the full
+completed-zeta divisor, `Q/xi` is entire and the polynomial-Hardy
+factorization gives it finite exponential type at most `log(1/a)` for
+`0<a<1`. This follows by adapting Burnol's two-half-plane bounded-type
+argument; its `L2` Sonine hypotheses are not asserted. The bound and the
+center value do not contradict the hypothesis, since symmetric nonconstant
+finite-type multipliers remain possible. No divisor inclusion, RH result,
+or operator correspondence follows. Full note:
+`research/operators/HP95-157-conditional-polynomial-Hardy-quotient.md`.
+
+**Disposition / next direction:** close this bounded quotient investigation
+with no contradiction and pivot to the backlog's zero-independent,
+positive variable-kernel problem for the theta pencil. The next experiment
+must specify a concrete feature map/kernel and test exact Gram orthogonality
+and faithfulness before attempting closure or a spectral theorem. Existing
+formal-kernel, common-translate, finite-rank, and polynomial-growth
+obstructions delimit but do not settle this wider class.
+
 ## HP-95.156 — Polynomial-Hardy growth extension
 
 The endpoint-cleared Mellin transform has a degree-three polynomial times

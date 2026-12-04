@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-03 — HP-95.157 conditional polynomial-Hardy quotient bound
+
+Assuming the unresolved full-multiplicity zero inclusion, the quotient of
+the endpoint-cleared candidate by completed zeta is entire and has finite
+exponential type at most `log(1/a)` for `0<a<1`. Adapted the Hardy-factor
+and Krein argument, then falsified a hoped-for contradiction: symmetric
+nonconstant multipliers satisfy the type and center-value constraints.
+No divisor inclusion, RH result, or spectral correspondence follows. The
+next direction is the distinct zero-independent variable-kernel metric
+problem for the theta pencil.
+Details: `research/operators/HP95-157-conditional-polynomial-Hardy-quotient.md`.
+
 ## 2026-12-03 — HP-95.156 polynomial-Hardy growth extension
 
 Factored the raw Mellin transform of `Q=s(s-1)H_0` as a degree-three

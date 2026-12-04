@@ -6,13 +6,29 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.157 polynomial-Hardy quotient criterion (next):** HP-95.156 extends
-Burnol's CRG density argument to `Q=s(s-1)H_0`. Investigate whether
-Proposition 7.9's finite-exponential-type quotient conclusion extends to
-this class and applies conditionally if `Q` contains the full completed-zeta
-zero divisor. State every endpoint and multiplicity condition; do not infer
-divisor inclusion from density. Details:
-`research/operators/HP95-156-polynomial-Hardy-growth-extension.md`.
+**HP-95.157 polynomial-Hardy quotient bound (derived, conditional):** If
+`Q=s(s-1)H_0` contains the completed-zeta divisor with full multiplicity,
+then `Q/xi` is entire of exponential type at most `log(1/a)` for `0<a<1`.
+The positive bound permits symmetric nonconstant multipliers, so this does
+not contradict or support the divisor inclusion. Details:
+`research/operators/HP95-157-conditional-polynomial-Hardy-quotient.md`.
+
+**Next investigation — zero-independent variable-kernel metric:** Select a
+concrete positive two-point kernel or feature map built from theta/prime data
+outside the already tested common-translate and polynomial-growth classes.
+Question: can its feature images of distinct theta-pencil roots be
+orthogonal, nonzero, and complete while defining a dense closable form and
+an exact self-adjoint realization? Prerequisites: source root-chain
+equations, HP-03.9/.13/.29/.30/.31/.47/.62, and an explicit zero-independent
+domain/topology. Design: derive finite Gram matrices exactly; test positivity,
+pair orthogonality, and faithfulness before proving closability, adjoint
+density, and resolvent correspondence; try to falsify the candidate against
+off-line and multiple-root chains. Expected information gain: a viable
+operator construction or a candidate-specific obstruction that narrows the
+remaining class. Acceptance: all operator and spectral properties with
+multiplicity/no extra spectrum, or a rigorous no-go for the explicitly
+stated class. Verification: independent domain/adjoint audit and prior-art
+review; no fitting to known zeros. Broader candidate class remains open.
 
 **HP-95.154 distribution-level Sonine bridge (proved):**
 `s(s-1)H_0(s)` is the Mellin transform of the Sonine distribution
