@@ -1,5 +1,21 @@
 # Research state
 
+## HP-03.62.188 — Polynomial zero-mode profile and strong tails
+
+Under RH, polynomially weighted real-zero evaluation sums have fixed
+continuity order `d+2` and step constants `O_d(log(2/b))`. Their finite
+divisor-mode truncations converge strongly in `T_theta'`; applying HP-187
+then gives cutoff residuals tending to zero uniformly on every expanding
+window `|t|<=kappa R`, `kappa<1`. This is an explicit divisor-supported
+subclass, not a consequence of theta-nullness for arbitrary dual elements.
+It does not prove predual synthesis or operator correspondence. Full note:
+`research/operators/HP03-62-polynomial-divisor-mode-strong-tail.md`.
+
+**Next question:** derive this step-profile control from the theta-null
+equation itself, or construct a null functional outside the divisor-mode
+families with a profile that defeats all useful expanding windows. The
+general strong-dual synthesis gate remains open.
+
 ## HP-95.157 — Conditional polynomial-Hardy quotient bound
 
 Assuming `Q=s(s-1)H_0` contains every zero of completed zeta with full
@@ -12,12 +28,11 @@ contradiction: symmetric nonconstant factors of that type can preserve the
 divisor. It gives no RH or spectral result. Full derivation and falsification
 attempt: `research/operators/HP95-157-conditional-polynomial-Hardy-quotient.md`.
 
-**Next direction:** continue the current strong-dual theta-null synthesis
-frontier. HP-03.62.187 bounds compact-cutoff residuals on expanding
-translate windows in terms of the explicit step-continuity profile, but the
-profile is uncontrolled. Try to derive a null-specific bound or construct
-a theta-null counterexample in the exact `T_theta'` topology. Do not infer
-synthesis from compact-uniform convergence.
+**Next direction:** continue the strong-dual theta-null synthesis frontier.
+HP-03.62.188 supplies profile control and strong truncations for an explicit
+divisor-supported family. Determine whether the null equation alone yields
+comparable control, or find a genuine null functional outside that family
+that violates it. Do not infer general synthesis from the explicit family.
 
 ## HP-95.156 — Polynomial-Hardy growth extension
 

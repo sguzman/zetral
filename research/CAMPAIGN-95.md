@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-03.62.188 — Polynomial zero-mode profile and strong tails
+
+Under RH, the polynomially weighted real-zero evaluation families from
+HP-03.62.184 have fixed step order `d+2`, continuity profile
+`O_d(log(2/b))`, and finite divisor-mode truncations converging strongly in
+`T_theta'`. Consequently their compact-cutoff residuals vanish uniformly
+for `|t|<=kappa R`, each fixed `kappa<1`. This is divisor-supported and does
+not show that arbitrary theta-null functionals have such profiles or that
+dual null-mode approximation implies predual translate synthesis. Full
+derivation: `research/operators/HP03-62-polynomial-divisor-mode-strong-tail.md`.
+
+**Next question:** obtain a step-profile bound from the exact null equation
+for a general strong-dual null functional, or construct a null functional
+outside this explicit mode class that violates the expanding-window
+criterion. No general synthesis or Hilbert–Pólya result follows from HP-188.
+
 ## HP-95.157 — Conditional polynomial-Hardy quotient bound
 
 Under the unresolved hypothesis that `Q=s(s-1)H_0` contains the full
@@ -16,11 +32,10 @@ or operator correspondence follows. Full note:
 
 **Disposition / next direction:** close this bounded quotient investigation
 with no contradiction. The active strong-dual theta-null synthesis frontier
-continues in HP-03.62.187: compact-cutoff residuals are exponentially small
-on an expanding translate window provided a test-step continuity profile is
-controlled. The exact null equation may supply that control; the ambient
-dual topology alone does not. This is a bounded analytic checkpoint, not a
-synthesis result.
+continues in HP-03.62.187–.188: the expanding-window cutoff estimate has
+been applied to polynomially weighted divisor-mode functionals, whose step
+profile is logarithmic. Whether arbitrary theta-null functionals have
+adequate profiles remains open; this does not establish synthesis.
 
 ## HP-95.156 — Polynomial-Hardy growth extension
 

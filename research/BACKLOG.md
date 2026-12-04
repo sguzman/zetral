@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-03.62.188 — Polynomial zero-mode strong tails (proved under RH):** For
+the explicit divisor-supported functionals with coefficients
+`m_gamma(1+gamma^2)^(d/2)`, the step continuity order is `d+2`, constants
+grow only as `O_d(log(2/b))`, and finite divisor-mode truncations converge
+strongly. Thus HP-187's cutoff residual vanishes on `|t|<=kappa R` for
+every fixed `kappa<1`. This does not prove `N=S^perp` or apply to arbitrary
+null functionals. Full note:
+`research/operators/HP03-62-polynomial-divisor-mode-strong-tail.md`.
+
 **HP-95.157 polynomial-Hardy quotient bound (derived, conditional):** If
 `Q=s(s-1)H_0` contains the completed-zeta divisor with full multiplicity,
 then `Q/xi` is entire of exponential type at most `log(1/a)` for `0<a<1`.
@@ -30,14 +39,19 @@ window. Prerequisites: HP-03.62.168–.185, especially the strong-dual
 mollification reduction and compact-nullspace obstruction. Design: derive
 the cutoff estimate with explicit `C_b,N_b`; try to control it from the
 null equation and approximate-identity family. Falsification check: the
-ambient Gevrey functional `exp(exp(x))` has step norm at least
-`c sqrt(b) exp(1/(4b))`, but is not null, so it blocks topology-only claims
-without answering the constrained problem. Expected information gain: a
+ambient Gevrey functional `exp(exp(x))` has a direct order-zero continuity
+majorant at least `c sqrt(b) exp(1/(4b))`, but is not null, so it blocks
+topology-only claims without answering the constrained problem. Expected information gain: a
 global translate residual estimate usable in a tail-correction theorem, or
 a precise obstruction. Acceptance: theorem or counterexample in the exact
 strong-dual nullspace; compact-parameter convergence alone does not pass.
 Verification: audit step embeddings, derivative orders, and constants, and
 do not infer spectral synthesis or operator correspondence from the bound.
+
+The first explicit positive case is HP-03.62.188, whose profile comes from
+known divisor-mode coefficients. The unresolved priority is to derive a
+bound from the null equation without assuming a divisor expansion, or
+falsify it with a genuine strong-dual null functional outside that family.
 
 **HP-95.154 distribution-level Sonine bridge (proved):**
 `s(s-1)H_0(s)` is the Mellin transform of the Sonine distribution

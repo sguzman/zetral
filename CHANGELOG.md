@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-03 — HP-03.62.188 polynomial divisor-mode strong tails
+
+For RH-conditional polynomially weighted zero-measure functionals, derived
+an explicit `O(log(1/b))` step-continuity profile, proved finite exact-null
+mode truncations converge strongly, and applied HP-187 to obtain
+expanding-window cutoff residual decay for every fixed `kappa<1`. This is a
+divisor-supported subclass result only; arbitrary null synthesis remains
+open.
+Details: `research/operators/HP03-62-polynomial-divisor-mode-strong-tail.md`.
+
 ## 2026-12-03 — HP-03.62.187 expanding-window cutoff residual estimate
 
 Extended compact-cutoff residual control from fixed translate windows to
