@@ -67,6 +67,14 @@ six-coordinate image. The Green-augmented image and symmetry remain open.
 Details, parameter set, and sign audit:
 `research/operators/HP95-169-generic-joint-residue-image.md`.
 
+**HP-95.170 — Green-cancellation dichotomy:** The generic actual parity
+images are either graph lines, in which case symmetry is one exact scalar
+condition, or a full Green-plus-residue block, which forces nonsymmetry.
+Their dimensions and Green slopes are unknown. Next characterize
+`P0(D_K)` modulo `Dom(S0)`; the half-scale still needs HP-95.168. Full
+reduction:
+`research/operators/HP95-170-green-cancellation-dichotomy.md`.
+
 **HP-95.163 — Center-mode annihilator test (conditional):** If
 `Q1 y0 in U=P_K(P1)`, the known center adjoint mode yields the nonzero
 Green class `[-Q0y0]` and a proper full data image. HP-95.128's

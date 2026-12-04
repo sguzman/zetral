@@ -1,5 +1,11 @@
 # Research history
 
+## 2026-12-04 — HP-95.170
+
+Reduced generic quotient symmetry to the actual Green-image dimensions and
+one scalar cancellation condition. Any full two-dimensional parity block
+forces nonsymmetry; the remaining graph-line case is unresolved.
+
 ## 2026-12-04 — HP-95.169
 
 Used HP-95.90's parity adjoint vectors to determine the generic joint

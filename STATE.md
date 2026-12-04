@@ -9,9 +9,12 @@ six-coordinate Green-defect image has codimension at least two. The Green
 pairing on the actual image remains unresolved. This theorem applies on the
 common generic set from HP-95.104 and HP-95.131. The half-scale marginal
 results HP-95.166/.167 are established, but the full Green model at `a=1/2`
-still requires HP-95.168's endpoint-density result. Current next question:
-evaluate the Green-plus-rank-two defect on the actual generic parity image.
-Full derivation: `research/operators/HP95-169-generic-joint-residue-image.md`.
+still requires HP-95.168's endpoint-density result. HP-95.170 reduces the
+generic symmetry question to a dichotomy: a two-dimensional parity block
+forces nonsymmetry; otherwise both are graph lines and one exact Green-slope
+cancellation remains. Full derivations:
+`research/operators/HP95-169-generic-joint-residue-image.md` and
+`research/operators/HP95-170-green-cancellation-dichotomy.md`.
 
 ## HP-95.166 — Half-scale parity projections verified
 

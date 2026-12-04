@@ -60,6 +60,20 @@ image remains unevaluated; this gives no symmetry result. Full derivation:
 full defect form to it. Do not specialize to `a=1/2` before the HP-95.168
 density prerequisite is established.
 
+## HP-95.170 — Green-cancellation dichotomy
+
+On the actual generic parity image, each parity block is either a graph
+line over its one-dimensional residue coordinate or the full
+two-dimensional Green-plus-residue block. A full block forces a nonzero
+cross defect. If both are graph lines, symmetry is equivalent to one exact
+scalar cancellation between their Green slopes and the nonzero rank-two
+coefficient `(i/2)(N_++N_-)`. Actual Green dimensions/slopes are still
+unknown. Full derivation:
+`research/operators/HP95-170-green-cancellation-dichotomy.md`.
+
+**Next:** determine the actual `P0(D_K)` boundary image or produce domain
+vectors realizing a second independent Green coordinate.
+
 ## HP-95.165 — Analytic exceptional-scale set
 
 The exterior cosine Mellin correction is a full Mellin transform minus a

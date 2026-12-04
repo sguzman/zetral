@@ -59,13 +59,17 @@ for `v_+=Phi(k_+)`, `v_-=Phi(k_-)`. Symmetry is equivalent to this pairing
 vanishing on `V_+ x V_-`; `V_+` and `V_-` need not equal the full coordinate
 spaces. HP-95.169 now determines the residue/derivative projection of each
 actual parity image as a line on the generic density/projection set; its
-Green coordinate and the restricted cross block remain unknown. Same-parity
-vanishing follows structurally from parity and agrees with HP-95.81.
+Green coordinate remains unknown. HP-95.170 shows that if either
+Green-augmented parity image fills its two-dimensional block, the quotient
+is nonsymmetric; otherwise symmetry is one explicit Green-slope cancellation.
+Same-parity vanishing follows structurally from parity and agrees with
+HP-95.81.
 
 ## Scope and next step
 
-This refines the at-most-six-dimensional compression without reducing the
-Green-augmented domain image or evaluating a matrix entry. A nonzero entry of `M`
+This refines the at-most-six-dimensional compression by reducing the
+Green-augmented parity image to two dimension/slope questions, but it does
+not yet evaluate their actual values or the restricted cross block. A nonzero entry of `M`
 alone does not disprove symmetry if its coordinate vectors are outside
 `V_+` or `V_-`. Conversely, a complete characterization of both image
 subspaces and a zero restricted pairing would prove symmetry.
