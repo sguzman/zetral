@@ -4079,6 +4079,18 @@ different direction after that bounded audit; do not extend the numerical
 frontier by additional entries alone. See the U76-10/11 records in
 `research/CAMPAIGN-76.md`.
 
+**Progress (2026-12-04, U76-12):** DLMF §2.10 (2.10.8) confirms the sign and
+first-neglected-term bound for the Euler-constant expansion used by `G_00`,
+after the exact `H_(N-1)` to `H_N` index conversion. The fixed-point
+implementation remains unaudited. See
+`research/positivity/U76-12-euler-constant-remainder-audit.md`.
+
+**Progress (2026-12-04, U76-13):** The Euler-transform representation of
+Catalan's constant gives `0<=b_k<=1` and the rigorous positive tail bound
+`2^-N` used in the `G_00` driver. Finite-difference interval arithmetic
+remains unaudited. See
+`research/positivity/U76-13-catalan-tail-audit.md`.
+
 ### B1 — Analytical extension beyond finite cutoffs
 
 - **Question / hypothesis:** Can the certified finite quadratic-form positivity

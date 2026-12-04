@@ -426,3 +426,21 @@ rounding. An intermediate factor-of-four error in converting `a_j^-2` to an
 odd-residue sum was caught and corrected before recording the result. Next
 audit the outward-rounded scalar implementation; do not count this as a
 verified `G_00` interval.
+
+## U76-12 Euler-constant remainder audit — 2026-12-04
+
+DLMF §2.10 equation (2.10.8), after converting its `H_(n-1)` indexing to
+`H_n`, confirms the sign and first-omitted-term bound used for Euler's
+constant in the `G_00` driver. The exact coefficient `43867/14364` matches
+the omitted `B_18/18` term. See
+`research/positivity/U76-12-euler-constant-remainder-audit.md`. This verifies
+the analytic remainder premise only; JavaScript fixed-point rounding and the
+complete `G_00` enclosure remain unaudited.
+
+## U76-13 Catalan tail audit — 2026-12-04
+
+The Euler-transform differences for Catalan's constant have an integral
+representation in `[0,1]`, giving a positive omitted tail at most `2^-N`.
+This independently confirms the analytic tail bound used at `N=280` in the
+constant-entry driver. Derivation: `research/positivity/U76-13-catalan-tail-audit.md`.
+The fixed-point evaluation of the finite differences remains unaudited.

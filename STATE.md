@@ -4769,6 +4769,23 @@ conversion was caught and corrected; fixed-point primitives and the complete
 bounds, then decide whether to continue the full-block campaign or prioritize
 an analytic B1 extension. No RH implication follows.
 
+## U76-12 — Euler-constant remainder sign checked — 2026-12-04
+
+DLMF §2.10 (2.10.8), with the exact `H_(N-1)` to `H_N` conversion, confirms
+that the omitted Bernoulli remainder in the driver's Euler-constant formula
+is positive and bounded by `43867/(14364 N^18)`. See
+`research/positivity/U76-12-euler-constant-remainder-audit.md`. This is an
+analytic remainder audit, not a fixed-point code audit; other interval
+primitives and the complete scalar enclosure remain open.
+
+## U76-13 — Catalan tail bound checked — 2026-12-04
+
+An integral representation of the Euler-transform differences gives
+`0<=b_k<=1`, proving the positive Catalan tail after N terms is at most
+`2^-N`. This matches the bound used for `N=280`; see
+`research/positivity/U76-13-catalan-tail-audit.md`. The finite fixed-point
+interval computation is not independently verified.
+
 ## B1-01 latest analytical checkpoint — 2026-11-26
 
 `research/positivity/B1-01-theta-cutoff-scope.md` records B1-01 through B1-06. The prime component norm grows at least `c_L e^(h/2)`, but on smooth paired boundary profiles the archimedean term has the same leading coefficient, so those terms cancel in the full direct formula to `o(e^(h/2))`. The sign and exact remainder remain unknown; no full-form obstruction or positivity result follows. Next bound that remainder uniformly and generalize beyond this test family before hosted computation.
