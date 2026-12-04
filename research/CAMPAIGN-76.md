@@ -454,3 +454,21 @@ preserves containment. Monotonic endpoint reversal correctly handles an
 input interval. See `research/positivity/U76-14-exp-primitive-audit.md`.
 This manual source audit does not cover the logarithm primitives, final entry
 arithmetic, or the complete interval result.
+
+## U76-15 logarithm/atanh primitive audit — 2026-12-04
+
+For the current call paths, the atanh series has a positive geometric tail
+bounded by `2 y^(2N+1)/((2N+1)(1-y^2))`. Logarithm normalization yields
+`0<=y<=1/3`; the hyperbolic-tail call has `y=e^-h` with `0<y<1`. This
+supports the formulas and domain assumptions used by the driver. See
+`research/positivity/U76-15-log-atanh-primitive-audit.md`. It remains a
+manual proof audit, not independent execution of the fixed-point routines.
+
+## U76-16 pi and square-root primitive audit — 2026-12-04
+
+The 80-term arctangent enclosure uses the correct alternating-series bounds,
+and Machin's identity is checked by tangent addition. Integer Newton square
+root plus the adjacent-integer endpoint encloses each `Q sqrt(q)` exactly.
+Details: `research/positivity/U76-16-pi-and-square-root-primitives.md`.
+This is a mathematical source audit, not an independent implementation or
+full entry verification.

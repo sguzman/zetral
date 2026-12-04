@@ -4097,6 +4097,18 @@ monotonic interval reversal. The logarithm/atanh series and complete scalar
 entry remain unaudited. See
 `research/positivity/U76-14-exp-primitive-audit.md`.
 
+**Progress (2026-12-04, U76-15):** The logarithm normalization and atanh
+series tail are analytically valid on the scalar driver's current call paths,
+including the hyperbolic tail. This is a manual proof audit; fixed-point
+operations and final entry arithmetic remain open. See
+`research/positivity/U76-15-log-atanh-primitive-audit.md`.
+
+**Progress (2026-12-04, U76-16):** The arctangent series remainder, Machin
+identity for pi, and exact integer-square-root enclosure used by the prime
+sum were checked at source level. No independent complete scalar evaluation
+has been made. See
+`research/positivity/U76-16-pi-and-square-root-primitives.md`.
+
 ### B1 — Analytical extension beyond finite cutoffs
 
 - **Question / hypothesis:** Can the certified finite quadratic-form positivity

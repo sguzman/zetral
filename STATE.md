@@ -4795,6 +4795,23 @@ squaring, and monotonic interval reversal are directionally valid. See
 independent implementation and leaves logarithm primitives and final entry
 arithmetic open.
 
+## U76-15 — logarithm/atanh series checked — 2026-12-04
+
+For the driver's current call paths, the positive atanh series remainder is
+bounded by `2 y^(2N+1)/((2N+1)(1-y^2))`; logarithm reduction gives `y<=1/3`,
+and the hyperbolic tail has `y=e^-h<1`. See
+`research/positivity/U76-15-log-atanh-primitive-audit.md`. This is a manual
+source-level audit, not verification of fixed-point arithmetic or the full
+`G_00` enclosure.
+
+## U76-16 — pi and square-root bounds reviewed — 2026-12-04
+
+The alternating arctangent bounds and Machin identity for pi, and the exact
+integer-square-root endpoint construction used for prime-power coefficients,
+were checked at source level. See
+`research/positivity/U76-16-pi-and-square-root-primitives.md`. The scalar
+driver still lacks an independent full evaluation of `G_00`.
+
 ## B1-01 latest analytical checkpoint — 2026-11-26
 
 `research/positivity/B1-01-theta-cutoff-scope.md` records B1-01 through B1-06. The prime component norm grows at least `c_L e^(h/2)`, but on smooth paired boundary profiles the archimedean term has the same leading coefficient, so those terms cancel in the full direct formula to `o(e^(h/2))`. The sign and exact remainder remain unknown; no full-form obstruction or positivity result follows. Next bound that remainder uniformly and generalize beyond this test family before hosted computation.
