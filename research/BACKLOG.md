@@ -6,6 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.152 explicit `H_0` kernel formula (derived):** The target is a
+symmetric de Branges structure-function sum plus a rank-two Fredholm
+correction. Next derive growth indicators from the finite-interval source
+formulas; rank two alone gives no zero-count bound. Keep determinant or
+Weil-positivity analogies unclaimed absent an exact map. Details:
+`research/operators/HP95-152-fredholm-formula-for-H0.md`.
+
 **HP-95.151 exact `H_0` reduction (derived):** The odd obstruction lies in
 `P_a` iff `H_0` contains the full nontrivial-zero divisor. Full completion
 invariance additionally requires `d=0` or `e in P_a`; the center membership

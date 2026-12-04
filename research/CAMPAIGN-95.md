@@ -2,6 +2,14 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.152 — Explicit kernel formula for `H_0`
+
+The center-kernel combination `H_0=zD_cK_La(c,s)+K_La(c,s)` simplifies
+to `E_a'(c)(E_a(s)+E_a(1-s))` plus the explicit rank-two Fredholm
+correction from HP-95.24–.26. The quotient terms cancel; no growth or
+divisor conclusion follows. Details:
+`research/operators/HP95-152-fredholm-formula-for-H0.md`.
+
 ## HP-95.151 — Odd obstruction equals the `H_0` divisor condition
 
 The odd residual `u=Bx+cB^*e` belongs to `P_a` exactly when `H_0` contains

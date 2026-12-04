@@ -1,5 +1,14 @@
 # Research state
 
+## HP-95.152 — Fredholm formula for `H_0`
+
+Using the rank-two Gram decomposition, `H_0(s)` equals
+`E_a'(1/2)(E_a(s)+E_a(1-s))` plus an explicit rank-two Fredholm term
+`[overline(m(c))^T+(s-c)overline(m'(c))^T]G^(-1)m(s)`. The kernel
+quotients cancel exactly. This gives an explicit analytic form for the
+divisor obstruction but no growth or nonvanishing theorem. Full derivation:
+`research/operators/HP95-152-fredholm-formula-for-H0.md`.
+
 ## HP-95.151 — Odd invariance obstruction and `H_0`
 
 For the odd residual `u=Bx+cB^*e`, an exact transform identity shows
