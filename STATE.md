@@ -1,6 +1,20 @@
 # Research state
 
-## Current checkpoint — HP-95.201
+## Current checkpoint — HP-95.202
+
+For generic scales, any self-adjoint extension of the restriction on
+`K0(a)`, embedded into ambient `L2` by assigning a fixed scalar on
+`K0(a)^perp`, converges in strong-resolvent sense to that scalar operator.
+The resolvent estimate is independent of the extension choice, so this
+fixed-complement padding loses all internal spectral data as `a->1-`.
+This does not exclude different Hilbert-space identifications or transports.
+Details: `research/operators/HP95-202-trivial-padded-strong-resolvent-limit.md`.
+
+**Next:** only pursue a transported limit with an explicit map on domains
+and Green forms; vector renormalization or complement padding alone cannot
+retain the spectral data.
+
+## Prior checkpoint — HP-95.201
 
 If the ambient projections onto `K0(a)` converge strongly to zero, unit
 vectors in these subspaces are weakly null. A family of unitary transports

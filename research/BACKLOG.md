@@ -167,6 +167,16 @@ the zero intersection. Next: seek a quantitative rate or normalized-line
 limit. Details:
 `research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
 
+**HP-95.202 — Trivial limit under fixed-complement padding:** For generic
+`a`, take any self-adjoint extension on `K0(a)` and pad by `cI` on its
+ambient orthogonal complement. Strong collapse of the projections forces
+strong-resolvent convergence to `cI`, uniformly over extension choices.
+Prerequisites: HP-95.117/.199. Acceptance: prove the direct-sum resolvent
+estimate for every nonreal parameter; do not generalize to other
+identifications. Next: make any proposed transported domain and Green-form
+maps explicit. Details:
+`research/operators/HP95-202-trivial-padded-strong-resolvent-limit.md`.
+
 **HP-95.201 — Strong unitary transport obstruction:** Combine the strong
 collapse of `K0(a)` with strong-* convergence of ambient unitaries. Test
 whether any relevant common-space identification meets this condition and

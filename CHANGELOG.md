@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.202 fixed-complement strong-resolvent limit
+
+Proved that every generic `K0(a)` self-adjoint extension, padded by a fixed
+scalar on the ambient complement, converges in strong-resolvent sense to
+that scalar as `a->1-`. This embedding erases internal spectral data;
+different transports remain open. See
+`research/operators/HP95-202-trivial-padded-strong-resolvent-limit.md`.
+
 ## 2026-12-04 — HP-95.201 strong unitary transport obstruction
 
 Derived a conditional Hilbert-space no-go: strongly convergent ambient

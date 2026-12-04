@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.202 — Fixed-complement padding has only a scalar strong-resolvent limit
+
+The generic `(1,1)` restriction extensions on `K0(a)`, embedded into
+ambient `L2` with a fixed scalar on `K0(a)^perp`, have resolvents converging
+strongly to that scalar operator as `a->1-`. The estimate is uniform over
+all internal extension choices because the projections onto `K0(a)` tend
+strongly to zero. This excludes only the stated padding convention.
+Details: `research/operators/HP95-202-trivial-padded-strong-resolvent-limit.md`.
+
+**Next:** any operator limit proposal must specify scale-dependent maps of
+domains and boundary forms; investigate whether these can be defined while
+the subspaces collapse.
+
 ## HP-95.201 — Strongly convergent unitary transports cannot retain the defect line
 
 Combining HP-95.199/.200 with strong-* convergence of unitaries proves that
