@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.168
+
+Audited the parameter scope of the full Green-defect framework. Its domain
+density prerequisite is only known generically, and the cited theorem leaves
+an unidentified countable exceptional set that may include `a=1/2`. The
+half-scale marginal claims remain valid; full six-coordinate analysis there
+needs an endpoint-density proof.
+
 ## 2026-12-04 — HP-95.167
 
 Audited the derivative-coordinate range obstruction and verified that the

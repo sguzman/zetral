@@ -12,9 +12,9 @@ evaluations at the first certified critical-line zero exclude zero, proving
 `experiments/results/hp95-166-corrected-half-scale-witness.txt`;
 derivation/audit: `research/operators/HP95-166-half-scale-parity-projection-witness.md`.
 
-**Next:** evaluate the center determinant `Delta(1/2)` if tractable, and
-solve HP-95.160's coupled six-coordinate annihilator with the now-verified
-half-scale injectivity assumption. The quotient symmetry question remains.
+**Next:** evaluate the center determinant `Delta(1/2)` if tractable. HP-95.160
+is presently established at generic scales; the half-scale Green-defect
+application first needs HP-95.168's independent density gate.
 
 ## HP-95.167 — Audit of the half-scale derivative marginal
 
@@ -29,8 +29,26 @@ the zeroth-order residue marginal. This does not imply joint surjectivity or
 symmetry. The audit also removes stale contradictory half-scale statements
 from HP-95.136. Details: `research/operators/HP95-167-derivative-marginal-audit.md`.
 
-**Next:** solve the coupled HP-95.160 range equations, retaining the Green
-coordinate; the individual marginal gates are settled.
+**Next:** HP-95.160 remains actionable at generic scales. At the half-scale,
+first settle HP-95.168's `Dom(A_0) intersect P_a` density gate; the marginal
+results alone do not establish the dense `K0` domain required by the Green
+quotient.
+
+## HP-95.168 — Half-scale density prerequisite audit
+
+The generic full-defect framework HP-95.115/.117/.118/.160 depends on
+`closure(Dom(A_0) intersect P_a)=P_a`, which HP-95.104 establishes only
+outside an unidentified at-most-countable exceptional set. Burnol's
+Theorem 6.28 explicitly allows strict `W_a subset W'_a` at exceptional
+parameters; the checked source does not exclude `a=1/2`, and repository
+search found no separate half-scale proof. Thus HP-95.166/.167 establish
+half-scale marginals but do not yet license the full six-coordinate Green-
+defect model there. This is an applicability gap, not evidence that density
+fails. Details: `research/operators/HP95-168-half-scale-density-gate.md`.
+
+**Next:** prove or disprove `W_(1/2)=W'_(1/2)` in Burnol's weighted
+entire-function norm; continue HP-95.160 independently on the established
+generic-scale set.
 
 ## HP-95.165 — Discrete exceptional scales for the center mode
 

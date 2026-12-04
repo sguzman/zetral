@@ -49,6 +49,15 @@ zeroth-order residue marginal is onto. These separate results do not settle
 the coupled six-coordinate image or Green form. Full audit:
 `research/operators/HP95-167-derivative-marginal-audit.md`.
 
+**HP-95.168 — Half-scale Green-model applicability:** HP-95.104's domain
+density result is generic outside an unidentified countable set. Burnol's
+Theorem 6.28 permits endpoint strict inclusion and does not exclude
+`a=1/2`. The marginal results do not supply density of the `K0` restriction
+needed for HP-95.118's Green quotient. Prove or disprove the exact endpoint
+equality `W_(1/2)=W'_(1/2)`; otherwise keep the six-coordinate result at
+generic scales. Details:
+`research/operators/HP95-168-half-scale-density-gate.md`.
+
 **HP-95.163 — Center-mode annihilator test (conditional):** If
 `Q1 y0 in U=P_K(P1)`, the known center adjoint mode yields the nonzero
 Green class `[-Q0y0]` and a proper full data image. HP-95.128's

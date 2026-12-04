@@ -28,8 +28,22 @@ condition at `a=1/2`. This is a separate marginal result; the coupled map
 and Green boundary coordinate remain unresolved. Full scoped audit:
 `research/operators/HP95-167-derivative-marginal-audit.md`.
 
-**Next:** continue the HP-95.160 coupled annihilator, including the Green
-coordinate.
+**Next:** continue HP-95.160 on its established generic-scale set. Applying
+the full Green quotient at `a=1/2` first requires HP-95.168's density gate.
+
+## HP-95.168 — Half-scale density gate
+
+The full HP-95.115/.117/.118/.160 Green-defect model requires density of
+`Dom(A_0) intersect P_a`, presently proved only off an unidentified
+at-most-countable exceptional set by HP-95.104. Burnol's Theorem 6.28 allows
+strict endpoint inclusion at exceptional parameters and does not identify
+whether `a=1/2` is one. The half-scale marginal results remain valid but do
+not establish this additional domain-density premise. This is a missing
+proof, not a negative result. Audit and backlog:
+`research/operators/HP95-168-half-scale-density-gate.md`.
+
+**Next:** investigate weighted endpoint approximation at `T=log 2`; retain
+HP-95.160 as a separate generic-scale direction.
 
 ## HP-95.165 — Analytic exceptional-scale set
 
