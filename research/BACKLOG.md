@@ -6,6 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.141 adjoint-domain reformulation:** The inverse of `S_L` on
+`J_1=y_0^perp` is bounded; `Dom(S_L*)=Ran(B*) plus span{y_0}`. Test the
+projected residues by solving `B*h=P_(J_1)P_Kr_±` and checking whether
+`P_Kh` lies in the opposite parity line. The bounded operator `B*` has not
+been evaluated. Details:
+`research/operators/HP95-141-bounded-inverse-adjoint-domain.md`.
+
 **HP-95.140 adjoint reduction complete:**
 `Dom(S_K*)=K_a intersect Dom(S_L*)` and `S_K*=P_K S_L*` on that domain.
 Use this to test the two projected parity residue vectors against the full

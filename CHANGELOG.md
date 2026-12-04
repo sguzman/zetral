@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-03 — HP-95.141 bounded inverse-adjoint representation
+
+Derived a bounded inverse for the ambient Euler restriction on its exact
+closed codimension-one range, and represented the adjoint domain as the
+range of the inverse's adjoint plus the center-evaluator line. The projected
+residue problem is now an explicit bounded range-membership equation, still
+unsolved. Details:
+`research/operators/HP95-141-bounded-inverse-adjoint-domain.md`.
+
 ## 2026-12-03 — HP-95.140 compressed adjoint identity
 
 Proved that the adjoint of the generator restricted by the two local
