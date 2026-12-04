@@ -1,12 +1,19 @@
 # Research state
 
-## Current checkpoint — HP-95.179
+## Current checkpoint — HP-95.180
+
+The pure-Green trace is equivalent to the Mellin value at `s=3/2` of the
+projected output `P0(A0+i)k`: explicitly, its coefficient is a nonzero
+constant times `∫[P0(A0+i)k](t)t^(-3/2)dt`. This integral is absolutely
+convergent, but its value on the actual domain range is unknown. Details:
+`research/operators/HP95-180-half-plane-mellin-trace-criterion.md`.
+
+## Prior checkpoint — HP-95.179
 
 The weighted source norm controls ordinary `L2(I)` by the closed graph
 theorem, so the bounded extension of the `e^{-x}` moment in HP-95.178
 coincides with literal `Fh(-i)` on every source. The constant is
-non-quantitative, and the moment's value on the actual projected generator
-range remains open. Details:
+non-quantitative. Details:
 `research/operators/HP95-179-weighted-source-controls-L2.md`.
 
 ## Prior checkpoint — HP-95.178

@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.180 — Mellin criterion for the Green trace
+
+For a zero-moment co-Poisson source, the exponential source moment at
+`-i` equals the ordinary Mellin transform of its image at `s=3/2`, divided
+by `zeta(3/2)`. Therefore the Green trace is nonzero exactly when
+`∫[P0(A0+i)k](t)t^(-3/2)dt` is nonzero. Absolute convergence is proved;
+the value on the actual domain range remains open. Full argument:
+`research/operators/HP95-180-half-plane-mellin-trace-criterion.md`.
+
+**Next:** determine whether this Mellin functional vanishes on
+`P0(A0+i)D_E`, parity by parity, using the residue graph and exact
+frequency-cancellation system.
+
 ## HP-95.179 — Weighted source norm controls ordinary `L2`
 
 HP-95.14's onto isometry to closed `P_a` makes `D_a` complete in the

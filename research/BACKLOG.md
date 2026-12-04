@@ -42,6 +42,13 @@ constant. An explicit or uniform bound could enable rigorous off-axis
 moment estimates; test uniformity against frequency shifts near zeta zeros.
 Details: `research/operators/HP95-179-weighted-source-controls-L2.md`.
 
+**HP-95.180 — Mellin trace at `s=3/2`:** The generic pure-Green coordinate
+is a nonzero scalar multiple of
+`∫[P0(A0+i)k](t)t^(-3/2)dt`. The integral converges absolutely; whether it
+vanishes on the actual zero-residue domain is unresolved. Determine its
+range by exact source/domain analysis, not finite approximation. Details:
+`research/operators/HP95-180-half-plane-mellin-trace-criterion.md`.
+
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,
 `K0` is the zero-moment source channel, while
 `C=K_a intersect P_a^perp` is described by the distributional annihilator

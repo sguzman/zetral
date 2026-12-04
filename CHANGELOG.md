@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.180 off-critical Mellin trace criterion
+
+Converted the generic Green coordinate into the absolutely convergent
+Mellin integral at `s=3/2` of the projected vector `P0(A0+i)k`. This removes
+the weighted-source extension from the criterion but does not decide its
+value on the actual domain range.
+Details: `research/operators/HP95-180-half-plane-mellin-trace-criterion.md`.
+
 ## 2026-12-04 — HP-95.179 weighted-source `L2` embedding
 
 Applied the closed graph theorem to Zetral's complete weighted source space
