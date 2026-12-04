@@ -6,6 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.150 parity obstruction (derived):** The full co-Poisson invariance
+condition splits into the parameter-independent odd membership
+`u=Bx+cB^*e in P_a` and the even condition `d=0 or e in P_a`. First test
+the odd vector using the exact Fredholm/Sonine projection; a failure rules
+out every completion parameter. Both memberships are open. Details:
+`research/operators/HP95-150-parity-splitting-of-invariance-obstruction.md`.
+
 **HP-95.149 generic inverse-invariance reduction (proved):** At scales
 outside HP-95.104's exceptional set, `ker(S_P*)=span{P_P y_0}` by
 HP-95.109, and consequently `closure Ran(S_P)=P_a intersect y_0^perp`.

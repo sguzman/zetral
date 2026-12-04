@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-03 — HP-95.150 parity split of the invariance condition
+
+Used cosine parity to separate the fixed odd component of the co-Poisson
+invariance obstruction from the even extension-parameter term. Parameter
+tuning cannot cure failure of the odd membership condition. The needed
+memberships remain unresolved.
+Details:
+`research/operators/HP95-150-parity-splitting-of-invariance-obstruction.md`.
+
 ## 2026-12-03 — HP-95.149 generic co-Poisson inverse invariance
 
 Combined the generic one-dimensional adjoint-eigenspace bound with the

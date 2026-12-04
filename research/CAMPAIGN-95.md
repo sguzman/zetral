@@ -2,6 +2,14 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.150 — Parity split of full-space invariance
+
+The residual condition from HP-95.149 is `T_d p_0=u+d c e`, where `u` is
+odd and `e` is even. Thus the parameter cannot repair failure of `u in P_a`;
+if that membership holds, the allowed parameters depend only on whether
+`e in P_a` (only `d=0` if not, all `d` if so). Both memberships remain open.
+Details: `research/operators/HP95-150-parity-splitting-of-invariance-obstruction.md`.
+
 ## HP-95.149 — Generic co-Poisson inverse invariance
 
 At generic scales, HP-95.104/.109 identify

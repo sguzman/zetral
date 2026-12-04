@@ -1,5 +1,15 @@
 # Research state
 
+## HP-95.150 — Parity split of the invariance condition
+
+The HP-95.149 residual vector splits as `T_d p_0=u+d c e`, with fixed
+odd part `u=Bx+cB^*e` and even center vector `e`. Therefore full `P_a`
+invariance requires `u in P_a`; if that fails, no parameter works. If it
+holds, only `d=0` works when `e notin P_a`, while every `d` works when
+`e in P_a`. Neither membership is settled. This is still conditional on
+generic scale and gives no spectral correspondence. Full derivation:
+`research/operators/HP95-150-parity-splitting-of-invariance-obstruction.md`.
+
 ## HP-95.149 — Generic co-Poisson range closure and inverse invariance
 
 At every generic scale covered by HP-95.104/.109, the projected center
