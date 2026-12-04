@@ -1,5 +1,15 @@
 # Research state
 
+## HP-95.142 — Self-adjoint extension construction (2026-12-03)
+
+The bounded inverse `B=S_L^(-1)` on `J_1=y_0^perp` is symmetric. Completing
+its compression to a bounded self-adjoint block `T_d` on `L_a` gives an
+injective operator for every real parameter except at most one. Its inverse
+is a self-adjoint extension `A_d` of `S_L`; this yields a continuum of such
+extensions. No nontrivial-zero evaluator is known to lie in any `Dom(A_d)`,
+so there is no spectral correspondence yet. Full construction:
+`research/operators/HP95-142-self-adjoint-extension-by-inverse-completion.md`.
+
 ## HP-95.141 — Bounded inverse formulation of the adjoint domain (2026-12-03)
 
 HP-95.136 makes `S_L` injective with closed codimension-one range, so its

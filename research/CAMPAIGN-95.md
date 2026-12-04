@@ -2,6 +2,16 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.142 — Self-adjoint extensions by inverse completion
+
+The bounded symmetric inverse on the center-evaluation kernel has a
+one-parameter family of bounded self-adjoint completions. Except for at
+most one parameter, each completion is injective and its inverse is a
+self-adjoint extension of `S_L`. This is an operator realization, not a
+Hilbert–Pólya correspondence: evaluator-domain inclusion and spectral
+completeness are open. Full proof:
+`research/operators/HP95-142-self-adjoint-extension-by-inverse-completion.md`.
+
 ## HP-95.141 — Inverse-adjoint domain model
 
 The exact HP-95.136 range makes `S_L` injective onto a closed codimension-one

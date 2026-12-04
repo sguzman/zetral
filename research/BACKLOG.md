@@ -6,6 +6,14 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.142 self-adjoint realization complete (candidate):** Bounded
+self-adjoint completions of the inverse `B` yield a continuum of injective
+self-adjoint extensions of `S_L`. Next derive their evaluator-domain
+boundary condition and test whether any extension retains the zeta Mellin
+eigenvectors with complete spectrum. No correspondence is established.
+Details:
+`research/operators/HP95-142-self-adjoint-extension-by-inverse-completion.md`.
+
 **HP-95.141 adjoint-domain reformulation:** The inverse of `S_L` on
 `J_1=y_0^perp` is bounded; `Dom(S_L*)=Ran(B*) plus span{y_0}`. Test the
 projected residues by solving `B*h=P_(J_1)P_Kr_±` and checking whether

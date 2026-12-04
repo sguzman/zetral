@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.142 self-adjoint extension family
+
+Completed the bounded inverse of `S_L` to a one-parameter family of bounded
+self-adjoint operators; for all but at most one parameter, their inverses
+are self-adjoint extensions of `S_L`. The family has no established zeta
+eigenvalue correspondence or completeness result. Details:
+`research/operators/HP95-142-self-adjoint-extension-by-inverse-completion.md`.
+
 ## 2026-12-03 — HP-95.141 bounded inverse-adjoint representation
 
 Derived a bounded inverse for the ambient Euler restriction on its exact
