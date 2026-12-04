@@ -1,6 +1,15 @@
 # Research state
 
-## Current checkpoint — HP-95.180
+## Current checkpoint — HP-95.181
+
+The generator links the two parity trace ranges: applying `A0` to any
+zero-residue domain vector with nonzero Green class produces an opposite-
+parity vector with nonzero Green class. Thus the trace ranges are either
+both zero or both full; one witness suffices to decide both. Whether any
+witness exists is still open. Details:
+`research/operators/HP95-181-parity-paired-green-trace.md`.
+
+## Prior checkpoint — HP-95.180
 
 The pure-Green trace is equivalent to the Mellin value at `s=3/2` of the
 projected output `P0(A0+i)k`: explicitly, its coefficient is a nonzero

@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.181 parity-paired Green trace ranges
+
+Proved that `A0` maps every nonzero pure-Green trace witness to an
+opposite-parity witness. Therefore the two parity trace ranges are either
+both zero or both full. This cuts the witness search in half but does not
+decide it. Details:
+`research/operators/HP95-181-parity-paired-green-trace.md`.
+
 ## 2026-12-04 — HP-95.180 off-critical Mellin trace criterion
 
 Converted the generic Green coordinate into the absolutely convergent

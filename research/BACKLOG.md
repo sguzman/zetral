@@ -49,6 +49,12 @@ vanishes on the actual zero-residue domain is unresolved. Determine its
 range by exact source/domain analysis, not finite approximation. Details:
 `research/operators/HP95-180-half-plane-mellin-trace-criterion.md`.
 
+**HP-95.181 — Parity trace ranges are paired:** A nonzero Green trace in
+either parity forces one in the other by applying `A0`; therefore both
+parity ranges vanish or both are full. This reduces the existence search to
+one parity. The actual witness/vanishing question remains open. Details:
+`research/operators/HP95-181-parity-paired-green-trace.md`.
+
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,
 `K0` is the zero-moment source channel, while
 `C=K_a intersect P_a^perp` is described by the distributional annihilator

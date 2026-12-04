@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.181 — Parity-paired Green traces
+
+The adjoint projection identity gives
+`gamma(A0 k)=[S0*P0k]`. Von Neumann coordinates show that if `gamma(k)` is
+nonzero in parity `epsilon`, then `gamma(A0k)` is nonzero in parity
+`-epsilon`. Hence the two parity trace ranges are coupled: both zero or
+both full. The existence question remains. Full derivation:
+`research/operators/HP95-181-parity-paired-green-trace.md`.
+
+**Next:** the HP-95.180 Mellin criterion need only find one actual witness;
+if it succeeds, apply `A0` and verify the opposite-parity partner.
+
 ## HP-95.180 — Mellin criterion for the Green trace
 
 For a zero-moment co-Poisson source, the exponential source moment at
