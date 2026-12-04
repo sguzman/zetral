@@ -2,6 +2,15 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.148 — Scalar domain equation
+
+The inverse-adjoint decomposition gives an exact scalar criterion
+`<P_(J_1)S_L^*y,v>+d<S_L^*y,e>=<y,e>` for membership in each
+`Dom(A_d)`. It recovers the evaluator condition and selects `d=0` exactly
+for the first center jet. It does not show this family exhausts all
+extensions. Full derivation:
+`research/operators/HP95-148-scalar-boundary-condition-for-inverse-completions.md`.
+
 ## HP-95.147 — All-parameter injectivity audit
 
 The coupling vector `v=B^*e` is not in `Ran(C)`, because

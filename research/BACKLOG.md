@@ -15,6 +15,12 @@ whether this center-jet boundary fact
 constrains the common-parameter zero divisor. Details:
 `research/operators/HP95-147-all-parameter-injectivity.md`.
 
+**HP-95.148 boundary-domain equation (derived):** Each extension's domain
+is the scalar boundary condition in
+`research/operators/HP95-148-scalar-boundary-condition-for-inverse-completions.md`.
+Use it to compare the inverse-completion family with the quotient operator's
+boundary form; do not assume it exhausts all self-adjoint extensions.
+
 **HP-95.146 common-parameter zero divisor:**
 
 - **Question / hypothesis:** Can the nonzero meromorphic combination `H_d`

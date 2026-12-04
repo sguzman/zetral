@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.148 scalar extension-domain equation
+
+Derived a necessary and sufficient scalar boundary condition for every
+domain in the inverse-completion family. It recovers the zeta-evaluator
+criterion and the unique inclusion parameter for the first center jet.
+Details:
+`research/operators/HP95-148-scalar-boundary-condition-for-inverse-completions.md`.
+
 ## 2026-12-03 — HP-95.147 all-parameter extension audit
 
 Strengthened HP-95.142: injectivity of `B^*` shows the coupling vector is

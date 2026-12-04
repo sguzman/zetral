@@ -1,5 +1,13 @@
 # Research state
 
+## HP-95.148 — Scalar extension-domain boundary equation (2026-12-03)
+
+For `y in Dom(S_L*)`, with `h=S_L*y`, membership in `Dom(A_d)` is exactly
+`<P_(J_1)h,v>+d<h,e>=<y,e>`. This recovers the zeta-evaluator scalar test
+and proves `y_1 in Dom(A_d)` iff `d=0`. It characterizes this family, not
+all possible extensions. Full derivation:
+`research/operators/HP95-148-scalar-boundary-condition-for-inverse-completions.md`.
+
 ## HP-95.147 — Injectivity of every inverse completion (2026-12-03)
 
 Since `Ran(B)=Dom(S_L)` is dense, `B^*` is injective; symmetry gives
