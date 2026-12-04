@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.135 finite-codimension adjoint reduction
+
+Derived an exact all-scale isomorphism between the adjoint kernels for the
+Euler generator on `L_a` and on `K_a`, using the invertible two-dimensional
+local-constant block and a boundary-coordinate correction. The map preserves
+cosine parity. This is a reduction, not a kernel classification. Details:
+`research/operators/HP95-135-finite-codimension-adjoint-kernel-reduction.md`.
+
 ## 2026-12-03 — HP-95.134 finite center-jet chain
 
 Extended the first-derivative audit to every finite center Mellin-jet

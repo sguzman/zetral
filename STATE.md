@@ -1,5 +1,19 @@
 # Research state
 
+## HP-95.135 — Finite-codimension adjoint-kernel reduction (2026-12-03)
+
+For `S_L=A_0|_(Dom(A_0) intersect L_a)` and
+`S_K=A_0|_(Dom(A_0) intersect K_a)`, the exact criterion is
+`ker(S_K^*)={y in K_a intersect Dom(S_L^*): S_L^*y in K_a^perp}`.
+The two-dimensional `K_a^perp` block is invariant and invertible under
+`S_L^*`; subtracting its unique boundary-coordinate correction gives a
+parity-preserving isomorphism `ker(S_L^*) ≅ ker(S_K^*)`, all scales.
+This reduces but does not classify the kernel. Manual operator proof;
+full note: `research/operators/HP95-135-finite-codimension-adjoint-kernel-reduction.md`.
+
+Next characterize `ker(S_L^*)` in log coordinates or from the weighted
+Mellin source equation; transfer parity components via the isomorphism.
+
 ## HP-95.134 — Finite center-jet span in the adjoint kernel (2026-12-03)
 
 Every finite family of center Mellin jets is independent on `K_a`, witnessed

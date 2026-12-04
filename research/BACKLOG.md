@@ -34,14 +34,20 @@ Mellin-jet family is independent and forms an adjoint Jordan chain. Only
 derivative is generalized, not a kernel mode. Details:
 `research/operators/HP95-134-center-jet-span-kernel.md`.
 
+**HP-95.135 finite-codimension reduction (2026-12-03):**
+`ker(S_K^*)` is parity-preservingly isomorphic to `ker(S_L^*)` through the
+invertible local-constant Riesz block. The remaining task is to characterize
+the larger-space adjoint kernel, especially its odd component. Proof:
+`research/operators/HP95-135-finite-codimension-adjoint-kernel-reduction.md`.
+
 - **Question/hypothesis:** characterize the remaining `ker(S_K^*)`, with
   special attention to odd parity, and decide whether it intersects
   `P_K(P1)`.
-- **Prerequisites/dependencies:** HP-95.121, .122, .127, .128; the weighted
-  Mellin source equation and domain adjoint characterization.
-- **Information gain/design:** derive the adjoint ODE/distribution equation
-  in each parity and use the co-Poisson three-moment witness to eliminate
-  the known central mode from further calculations.
+- **Prerequisites/dependencies:** HP-95.121, .122, .127, .128, .133-.135;
+  the weighted Mellin source equation and domain adjoint characterization.
+- **Information gain/design:** characterize the parity components of
+  `ker(S_L^*)` in the log-coordinate model, then transfer through HP-95.135.
+  Use the co-Poisson three-moment witness to remove the known central mode.
 - **Acceptance/verification:** exact description of the relevant kernel
   components or a rigorous nonzero intersection witness, with domain
   regularity and completeness justified.

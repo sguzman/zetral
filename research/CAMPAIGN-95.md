@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.135 — Reduce the adjoint kernel by the local-constant boundary map
+
+The adjoint kernel for the restriction to `K_a=ker Gamma` is exactly the
+set of `y in K_a intersect Dom(S_L^*)` whose larger-space adjoint image
+lies in `K_a^perp`. The two residue Riesz directions span an invariant
+invertible block of `S_L^*`, yielding an explicit parity-preserving
+isomorphism `ker(S_L^*) -> ker(S_K^*)` by a unique finite boundary
+correction. This is all-scale and manual; it reduces but does not solve the
+kernel classification. Full proof:
+`research/operators/HP95-135-finite-codimension-adjoint-kernel-reduction.md`.
+
+Next solve or bound the parity components of `ker(S_L^*)` in the weighted
+Mellin/log-coordinate model.
+
 ## HP-95.134 — Center-jet span kernel classification
 
 For every finite order, co-Poisson sources with the two endpoint moments
