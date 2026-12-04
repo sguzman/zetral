@@ -15,12 +15,12 @@ or operator correspondence follows. Full note:
 `research/operators/HP95-157-conditional-polynomial-Hardy-quotient.md`.
 
 **Disposition / next direction:** close this bounded quotient investigation
-with no contradiction and pivot to the backlog's zero-independent,
-positive variable-kernel problem for the theta pencil. The next experiment
-must specify a concrete feature map/kernel and test exact Gram orthogonality
-and faithfulness before attempting closure or a spectral theorem. Existing
-formal-kernel, common-translate, finite-rank, and polynomial-growth
-obstructions delimit but do not settle this wider class.
+with no contradiction. The active strong-dual theta-null synthesis frontier
+continues in HP-03.62.187: compact-cutoff residuals are exponentially small
+on an expanding translate window provided a test-step continuity profile is
+controlled. The exact null equation may supply that control; the ambient
+dual topology alone does not. This is a bounded analytic checkpoint, not a
+synthesis result.
 
 ## HP-95.156 — Polynomial-Hardy growth extension
 
@@ -6044,3 +6044,16 @@ super-exponential-growth class but does not classify it. The local
 ultradifferentiable theorem still lacks a global topology-preserving
 transfer. Full proof:
 `research/operators/HP03-62-strong-dual-mollification-reduction.md`.
+
+## HP-03.62.187 — Compact-cutoff residual on expanding translate windows
+
+For a theta-null `Psi in T_theta'` and compact cutoff `Psi_R=chi_R Psi`,
+the residual obeys a double-exponential tail estimate on every fixed
+translate window. On an expanding window `|t|<=kappa R`, the estimate
+continues with an explicit continuity constant and derivative order from
+the weakening test step `b_R=(pi/4)exp(-2kappa R)`. Those constants are
+uncontrolled as `b_R` tends to zero. The existing ambient non-tempered
+Gevrey functional shows topology alone cannot provide a useful uniform
+profile, but it is not theta-null. No tail correction or synthesis follows.
+Full estimate and falsification boundary:
+`research/operators/HP03-62-cutoff-residual-window-bound.md`.

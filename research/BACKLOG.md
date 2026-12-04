@@ -13,22 +13,31 @@ The positive bound permits symmetric nonconstant multipliers, so this does
 not contradict or support the divisor inclusion. Details:
 `research/operators/HP95-157-conditional-polynomial-Hardy-quotient.md`.
 
-**Next investigation — zero-independent variable-kernel metric:** Select a
-concrete positive two-point kernel or feature map built from theta/prime data
-outside the already tested common-translate and polynomial-growth classes.
-Question: can its feature images of distinct theta-pencil roots be
-orthogonal, nonzero, and complete while defining a dense closable form and
-an exact self-adjoint realization? Prerequisites: source root-chain
-equations, HP-03.9/.13/.29/.30/.31/.47/.62, and an explicit zero-independent
-domain/topology. Design: derive finite Gram matrices exactly; test positivity,
-pair orthogonality, and faithfulness before proving closability, adjoint
-density, and resolvent correspondence; try to falsify the candidate against
-off-line and multiple-root chains. Expected information gain: a viable
-operator construction or a candidate-specific obstruction that narrows the
-remaining class. Acceptance: all operator and spectral properties with
-multiplicity/no extra spectrum, or a rigorous no-go for the explicitly
-stated class. Verification: independent domain/adjoint audit and prior-art
-review; no fitting to known zeros. Broader candidate class remains open.
+**HP-03.62.187 — Compact-cutoff residual on expanding translate windows
+(derived; null-specific gate open):** For `Psi in ker(w*) subset T_theta'`,
+`Psi_R=chi_R Psi` has residual `r_R(t)=<Psi_R,w(.-t)>`. On `|t|<=T`, the
+theta tail gives `|r_R(t)| <= C_(Psi,T) exp(-c exp(2(R-T)))`. For `T=kappa R`,
+the same estimate holds with a step constant at `b_R=(pi/4)exp(-2kappa R)`.
+The unresolved factor is that step's continuity constant and derivative
+order; topology alone supplies no uniform profile. Full calculation:
+`research/operators/HP03-62-cutoff-residual-window-bound.md`.
+
+**Next investigation — null-specific step-profile bound:** Determine whether
+the exact theta-null equation bounds the continuity profile of `Psi` on
+`T_b` as `b downarrow 0` strongly enough to make the expanding-window
+residual vanish, or construct a null functional that defeats every useful
+window. Prerequisites: HP-03.62.168–.185, especially the strong-dual
+mollification reduction and compact-nullspace obstruction. Design: derive
+the cutoff estimate with explicit `C_b,N_b`; try to control it from the
+null equation and approximate-identity family. Falsification check: the
+ambient Gevrey functional `exp(exp(x))` has step norm at least
+`c sqrt(b) exp(1/(4b))`, but is not null, so it blocks topology-only claims
+without answering the constrained problem. Expected information gain: a
+global translate residual estimate usable in a tail-correction theorem, or
+a precise obstruction. Acceptance: theorem or counterexample in the exact
+strong-dual nullspace; compact-parameter convergence alone does not pass.
+Verification: audit step embeddings, derivative orders, and constants, and
+do not infer spectral synthesis or operator correspondence from the bound.
 
 **HP-95.154 distribution-level Sonine bridge (proved):**
 `s(s-1)H_0(s)` is the Mellin transform of the Sonine distribution

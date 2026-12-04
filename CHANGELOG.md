@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-03 — HP-03.62.187 expanding-window cutoff residual estimate
+
+Extended compact-cutoff residual control from fixed translate windows to
+windows `|t|<=kappa R`, exposing the exact dependence on the weakening
+weighted-step continuity constant and derivative order. An ambient
+non-tempered Gevrey functional shows the dual topology alone gives no useful
+uniform profile; it is not theta-null, so the constrained question remains
+open. No synthesis or operator result follows.
+Details: `research/operators/HP03-62-cutoff-residual-window-bound.md`.
+
 ## 2026-12-03 — HP-95.157 conditional polynomial-Hardy quotient bound
 
 Assuming the unresolved full-multiplicity zero inclusion, the quotient of

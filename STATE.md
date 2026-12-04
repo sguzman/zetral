@@ -12,13 +12,12 @@ contradiction: symmetric nonconstant factors of that type can preserve the
 divisor. It gives no RH or spectral result. Full derivation and falsification
 attempt: `research/operators/HP95-157-conditional-polynomial-Hardy-quotient.md`.
 
-**Next direction:** pivot from further refinements of the `H_0` quotient to
-the distinct zero-independent positive-metric problem for Hedenmalm's theta
-pencil. Test one concrete variable two-point kernel beyond common-translate
-and polynomial-growth feature classes, with exact positivity, Gram,
-faithfulness, density, closability, adjoint-domain, and spectral
-correspondence gates. Backlog records the candidate classes already ruled
-out; do not infer a general no-go from them.
+**Next direction:** continue the current strong-dual theta-null synthesis
+frontier. HP-03.62.187 bounds compact-cutoff residuals on expanding
+translate windows in terms of the explicit step-continuity profile, but the
+profile is uncontrolled. Try to derive a null-specific bound or construct
+a theta-null counterexample in the exact `T_theta'` topology. Do not infer
+synthesis from compact-uniform convergence.
 
 ## HP-95.156 — Polynomial-Hardy growth extension
 
