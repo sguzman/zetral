@@ -1,5 +1,16 @@
 # Research state
 
+## HP-95.156 — Polynomial-Hardy growth extension
+
+Although HP-95.155 rules out `g_a in L2`, Burnol's Theorem 4.8 gives
+`A^(-s)(s-1)R_j(s)/s in H2` for each center-jet vector. Thus the raw Mellin
+transform of `g_a` is an explicit degree-three polynomial times an H2
+function on the right half-plane; cosine symmetry gives the reflected left
+factorization. Adapting Burnol's Theorem 7.7 proof yields the same refined
+order `r log r`, indicator `|cos(theta)|/2`, and principal `T log T` zero
+density. This does not decide the zeta-divisor condition. Full argument:
+`research/operators/HP95-156-polynomial-Hardy-growth-extension.md`.
+
 ## HP-95.155 — Burnol Sonine hypothesis audit
 
 Burnol §7 defines a Sonine function as an element of `union_a K_a subset
@@ -7,8 +18,8 @@ L2(0,infinity)` (2004, p. 86). The HP-95.154 distribution is proved not to
 be L2: if it were, ellipticity gives `H=y_0+E y_1 in H²` in log
 coordinates; then `y_1 in Dom(A_0)`, and density plus `S_L^*y_1=i y_0`
 forces `H=0`, contradicting `M(H;1/2)=||y_0||²`. Thus Burnol's §7 theorems
-cannot apply directly at any scale. Full proof and next distribution-growth
-question:
+cannot apply directly at any scale. HP-95.156 instead obtains growth
+through polynomial-Hardy factorization. Full obstruction proof:
 `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
 
 ## HP-95.154 — Endpoint-cleared `H_0` is Sonine distribution
@@ -18,8 +29,8 @@ completed Mellin transform of the nonzero cosine-even Sonine distribution
 `D y_0 + D E y_1`. The operator kills local constants and commutes with
 cosine, so both open support windows vanish. This preserves the nontrivial
 zero divisor. Burnol's §7 theorems require an `L2` Sonine function, and
-HP-95.155 proves this distribution is not L2; a distribution-level
-extension would be needed.
+HP-95.155 proves this distribution is not L2. HP-95.156 supplies a growth
+extension via polynomial-Hardy factorization, but no zero-set consequence.
 Full construction:
 `research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
 
@@ -29,9 +40,9 @@ The pole residue satisfies `Res_(s=1)H_0=(1/2)overline(m_1'(1/2)+2m_1(1/2))`.
 HP-95.129/.26's small-window expansions give
 `m_1'+2m_1=-2G(1/2)a^(-1/2)[-log(a)+G'/G+4+O(a^5|log a|)]`, hence it is
 nonzero for all sufficiently small `a`. Thus `H_0` itself is not entire
-there. HP-95.154 shows its polynomial multiple `s(s-1)H_0` is a Sonine
-distribution, so distribution-level zero-set methods remain to be checked.
-This does not refute its divisor condition. Full proof:
+there. HP-95.154 clears these poles; HP-95.156 gives the cleared transform's
+principal zero density, compatible with zeta. Neither result decides its
+divisor condition. Full proof:
 `research/operators/HP95-153-small-window-pole-obstruction.md`.
 
 ## HP-95.152 — Fredholm formula for `H_0`

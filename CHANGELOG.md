@@ -1,11 +1,20 @@
 # Research history
 
+## 2026-12-03 — HP-95.156 polynomial-Hardy growth extension
+
+Factored the raw Mellin transform of `Q=s(s-1)H_0` as a degree-three
+polynomial times an `H2` function on the right half-plane, with the reflected
+factorization from cosine symmetry. Adapting Burnol's Theorem 7.7 proof gives
+the same refined-order indicator and principal `T log T` zero density. This
+does not imply zeta-divisor inclusion.
+Details: `research/operators/HP95-156-polynomial-Hardy-growth-extension.md`.
+
 ## 2026-12-03 — HP-95.155 Burnol Sonine hypothesis audit
 
 Checked Burnol §7's exact definition and proved the HP-95.154 distribution
 is not `L2`: assuming it is leads through the center-jet adjoint identity to
 the contradiction `H=0` versus `M(H;1/2)=||y_0||²`. Thus the `L2` upgrade
-fails; a distribution-level growth theorem is now required for that route.
+fails. HP-95.156 supplies a separate polynomial-Hardy growth extension.
 Details: `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
 
 ## 2026-12-03 — HP-95.154 endpoint-cleared Sonine distribution

@@ -83,21 +83,12 @@ identities in HP-95.154.
 
 ## Next bounded investigation
 
-- **Question:** can Burnol's refined-order or zero-set arguments be extended
-  from `L2` Sonine functions to this specific non-L2 Sonine distribution?
-- **Prerequisites:** explicit or weak formulations of the Riesz equations
-  for `y_0,y_1`; control of the finite-cosine transform at the window
-  boundary; a proof that any distributional endpoint terms cancel.
-- **Information gain:** a valid extension could yield a support/zero-set
-  constraint on `H_0`; a proof that the distribution class is outside the
-  theorem's growth assumptions would close this transfer route.
-- **Experiment/design:** inspect the proof of Burnol Theorem 7.7 and isolate
-  exactly where `L2` and Hardy-space membership enter; derive replacement
-  growth bounds for the HP-95 Mellin transform from its evaluator/Fredholm
-  formulas. Keep this distinct from any `L2` theorem.
-- **Acceptance:** prove a distribution-level replacement with explicit
-  growth hypotheses that `g_a` satisfies, or record a precise incompatibility
-  that rules out the transfer. Do not invoke Burnol §7 as written.
+HP-95.156 adapts Burnol's Theorem 7.7 growth proof using a polynomial-Hardy
+factorization, so the remaining question is whether the quotient conclusion
+of Proposition 7.9 also survives this extension. Inspect its Nevanlinna/Krein
+argument, formulate the exact polynomial-Hardy class, and apply it to
+`Q` only under an explicit full zero-divisor inclusion hypothesis. Do not
+invoke Proposition 7.9 as printed for this non-`L2` distribution.
 
 ## Verification and scope
 

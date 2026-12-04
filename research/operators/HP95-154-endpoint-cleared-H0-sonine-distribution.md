@@ -62,8 +62,9 @@ every nontrivial zeta zero, since `s(s-1)` has no zero there.
 The small-scale poles of `H_0` do not prevent the endpoint-cleared
 function `Q` from having the same nontrivial zero divisor. Burnol's §7
 results cannot be invoked for `g_a`: HP-95.155 proves it is not an `L2`
-function. The next question is whether a distribution-level growth theorem
-can replace them. No zero-count or support-threshold conclusion is imported.
+function. HP-95.156 instead adapts the proof of the growth theorem through
+a polynomial-Hardy factorization. Its leading zero density is compatible
+with zeta and gives no divisor inclusion.
 
 ## Verification and scope
 
@@ -80,16 +81,17 @@ can replace them. No zero-count or support-threshold conclusion is imported.
 
 ## Backlog
 
-- **Question:** can the refined-order growth argument be extended
-  rigorously to this non-`L2` distribution class? Can its support edge be
-  determined? HP-95.155 rules out an `L2` upgrade.
+- **Question:** can the polynomial-Hardy factorization also extend Burnol's
+  quotient conclusion, and does that give a useful conditional constraint
+  on the required zeta divisor? Can the support edge be determined?
+  HP-95.155 rules out an `L2` upgrade; HP-95.156 supplies the density result.
 - **Information gain:** an affirmative answer would place the `H_0`
   divisor condition inside an established support/zero-set framework;
   a mismatch would rule out that transfer without affecting the bounded
   operator result.
-- **Design:** inspect exact hypotheses in Burnol 2004 §§6–7; independently
-  bound regularity of `Dy_0+DEy_1` near `a` and infinity; try to identify
-  its support edge. Keep the `L^2` and distribution settings separate.
+- **Design:** inspect Proposition 7.9's Nevanlinna/Krein quotient proof and
+  test it for polynomial-Hardy factors, then compare with the completed
+  zeta function only under an explicit divisor-inclusion assumption.
 - **Acceptance:** formulate and prove a distribution-level replacement with
   precise growth hypotheses that this `g_a` satisfies, or record a concrete
   obstruction to such a transfer. No theorem may be imported from Burnol §7

@@ -2,12 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.156 — Polynomial-Hardy growth extension
+
+The endpoint-cleared Mellin transform has a degree-three polynomial times
+an `H2` factor on the right half-plane, derived from Burnol's Theorem 4.8
+for the two `L_a` center jets. Adapting the proof of Theorem 7.7 gives its
+CRG indicator and leading zero density, despite the distribution not being
+`L2`. This density is compatible with zeta and does not decide the divisor
+test. Details:
+`research/operators/HP95-156-polynomial-Hardy-growth-extension.md`.
+
 ## HP-95.155 — Burnol hypothesis audit
 
 Burnol's §7 theorems require an `L2` Sonine function. HP-95.155 proves the
 distribution in HP-95.154 is not L2 at any scale, using the center-jet
-adjoint relation and ambient generator domain. Next investigate a
-distribution-level growth theorem; details:
+adjoint relation and ambient generator domain. HP-95.156 adapts the growth
+argument via a polynomial-Hardy factorization; details:
 `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
 
 ## HP-95.154 — Polynomially cleared Sonine distribution
@@ -16,7 +26,8 @@ The endpoint poles in `H_0` are removed by `s(s-1)`, which corresponds to
 `D=E^2-1/4`. Applying `D` to `y_0+E y_1` kills its local constants and
 commutes with cosine, producing a cosine-even Sonine distribution with the
 same nontrivial zero divisor, but the distribution is not itself `L2`
-(HP-95.155), so Burnol's §7 theorems do not apply directly. Details:
+(HP-95.155), so Burnol's §7 theorems do not apply directly. HP-95.156
+recovers its leading growth density separately. Details:
 `research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
 
 ## HP-95.153 — Small-scale obstruction to the Sonine route

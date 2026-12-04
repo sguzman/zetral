@@ -6,20 +6,19 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.156 distributional zero-growth extension (active):** HP-95.155
-proves the endpoint-cleared Sonine distribution is not `L2`, so Burnol §7's
-function-level results do not apply. Inspect Theorem 7.7's proof for a
-finite-order distribution extension and derive the required growth from the
-HP-95 evaluator/Fredholm formulas. Accept only a proved theorem with all
-hypotheses checked, or a precise obstruction; do not transfer conclusions
-from the `L2` theorem. Details:
-`research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
+**HP-95.157 polynomial-Hardy quotient criterion (next):** HP-95.156 extends
+Burnol's CRG density argument to `Q=s(s-1)H_0`. Investigate whether
+Proposition 7.9's finite-exponential-type quotient conclusion extends to
+this class and applies conditionally if `Q` contains the full completed-zeta
+zero divisor. State every endpoint and multiplicity condition; do not infer
+divisor inclusion from density. Details:
+`research/operators/HP95-156-polynomial-Hardy-growth-extension.md`.
 
 **HP-95.154 distribution-level Sonine bridge (proved):**
 `s(s-1)H_0(s)` is the Mellin transform of the Sonine distribution
 `(E^2-1/4)(y_0+E y_1)`, with the same nontrivial zero divisor; HP-95.155
-proves it is not `L2`. A distribution-level zero-set implication remains
-open. Details:
+proves it is not `L2`, while HP-95.156 establishes its principal zero
+density. A divisor inclusion remains open. Details:
 `research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
 
 **HP-95.153 endpoint-pole fact (small scales):** The residue `Res_1 H_0`
