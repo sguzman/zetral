@@ -1,11 +1,30 @@
 # Research history
 
+## 2026-12-03 — HP-95.155 Burnol Sonine hypothesis audit
+
+Checked Burnol §7's exact definition: its zero-set theorems assume Sonine
+functions in `union_a K_a subset L2`, so they do not directly apply to the
+distribution in HP-95.154. The missing regularity is stated in logarithmic
+coordinates; it remains unresolved, with no counterexample claimed.
+Details: `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
+
+## 2026-12-03 — HP-95.154 endpoint-cleared Sonine distribution
+
+Showed that `s(s-1)H_0(s)` is the completed Mellin transform of
+`(E^2-1/4)(y_0+E y_1)`, a nonzero cosine-even Sonine distribution. This
+preserves the nontrivial zero divisor while clearing endpoint poles. HP-95.155
+confirms Burnol's Hilbert-space zero-set theorems require an `L2` Sonine
+function, a property not established for this distribution.
+Details:
+`research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
+
 ## 2026-12-03 — HP-95.153 small-window pole obstruction
 
 Computed the endpoint-pole residue of `H_0` from the residue Riesz vector
 and used the small-window Fredholm expansion to prove it is nonzero for all
-sufficiently small scales. This rules out Burnol's Sonine quotient route
-there, but does not decide the zeta-zero divisor condition.
+sufficiently small scales. This rules out applying that route directly to
+`H_0` there; HP-95.154 later clears the poles by a polynomial while
+preserving its nontrivial zero divisor. Neither note decides the divisor.
 Details: `research/operators/HP95-153-small-window-pole-obstruction.md`.
 
 ## 2026-12-03 — HP-95.152 explicit Fredholm formula for `H_0`

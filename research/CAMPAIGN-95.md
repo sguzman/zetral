@@ -2,13 +2,31 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.155 — Burnol hypothesis audit
+
+Burnol's §7 defines its Sonine functions in `union_a K_a subset L2`; the
+Theorems 7.7–7.8 and Proposition 7.9 do not directly apply to the
+distribution in HP-95.154. In log coordinates the outstanding question is
+whether its third-order Euler derivative combination belongs to `L2`.
+Details and bounded follow-up:
+`research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
+
+## HP-95.154 — Polynomially cleared Sonine distribution
+
+The endpoint poles in `H_0` are removed by `s(s-1)`, which corresponds to
+`D=E^2-1/4`. Applying `D` to `y_0+E y_1` kills its local constants and
+commutes with cosine, producing a cosine-even Sonine distribution with the
+same nontrivial zero divisor. Burnol's §7 theorems require an `L2` function;
+HP-95.155 audits this gap. Details:
+`research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
+
 ## HP-95.153 — Small-scale obstruction to the Sonine route
 
 The exact endpoint-pole coefficient of `H_0` is the Fredholm scalar
 `(1/2)overline(m_1'(1/2)+2m_1(1/2))`; its small-window asymptotic is
-nonzero due to the leading `-log(a)` term. Hence `H_0` is not a Sonine
-transform for all sufficiently small scales, though this does not decide
-the zero-divisor condition. Details:
+nonzero due to the leading `-log(a)` term, so `H_0` is not entire there.
+HP-95.154 shows `s(s-1)H_0` is nevertheless a Sonine distribution.
+Details:
 `research/operators/HP95-153-small-window-pole-obstruction.md`.
 
 ## HP-95.152 — Explicit kernel formula for `H_0`

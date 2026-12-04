@@ -1,13 +1,37 @@
 # Research state
 
+## HP-95.155 — Burnol Sonine hypothesis audit
+
+Burnol §7 defines a Sonine function as an element of `union_a K_a subset
+L2(0,infinity)` (2004, p. 86); Theorems 7.7–7.8 and Proposition 7.9
+therefore do not directly cover HP-95.154's distribution. In logarithmic
+coordinates the missing condition is the L2 membership of
+`(d²-1/4)Y_0+(d³-d/4)Y_1`; only `Y_0,Y_1 in L2` is established. No
+counterexample to that stronger membership is known. Full source audit and
+next regularity question:
+`research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
+
+## HP-95.154 — Endpoint-cleared `H_0` is Sonine distribution
+
+With `E=t d/dt+1/2` and `D=E^2-1/4`, `Q(s)=s(s-1)H_0(s)` is the
+completed Mellin transform of the nonzero cosine-even Sonine distribution
+`D y_0 + D E y_1`. The operator kills local constants and commutes with
+cosine, so both open support windows vanish. This preserves the nontrivial
+zero divisor. Burnol's §7 theorems require an `L2` Sonine function, so their
+application remains unavailable unless the regularity gate in HP-95.155 is
+resolved.
+Full construction:
+`research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
+
 ## HP-95.153 — Small-window pole obstruction
 
 The pole residue satisfies `Res_(s=1)H_0=(1/2)overline(m_1'(1/2)+2m_1(1/2))`.
 HP-95.129/.26's small-window expansions give
 `m_1'+2m_1=-2G(1/2)a^(-1/2)[-log(a)+G'/G+4+O(a^5|log a|)]`, hence it is
-nonzero for all sufficiently small `a`. Thus `H_0` is not entire, and
-Burnol's Sonine quotient theorem is unavailable in this range. This does
-not refute its zero-divisor condition. Full proof:
+nonzero for all sufficiently small `a`. Thus `H_0` itself is not entire
+there. HP-95.154 shows its polynomial multiple `s(s-1)H_0` is a Sonine
+distribution, so distribution-level zero-set methods remain to be checked.
+This does not refute its divisor condition. Full proof:
 `research/operators/HP95-153-small-window-pole-obstruction.md`.
 
 ## HP-95.152 — Fredholm formula for `H_0`

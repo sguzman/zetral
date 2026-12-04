@@ -6,12 +6,26 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.153 Sonine-class gate (small scales, negative):** The residue
-`Res_1 H_0` is nonzero for every sufficiently small `a`, by the asymptotic
-of `m_1'(1/2)+2m_1(1/2)`. So `H_0` is not an entire Sonine Mellin transform
-there, and Burnol's quotient proposition cannot apply. At moderate/large
-scales the residue may vanish; even then support conditions remain. Next
-prioritize direct divisor/Fredholm analysis. Details:
+**HP-95.155 Euler-Sobolev regularity gate (active):** Burnol's §7 zero-set
+theorems require a Sonine function in `union_a K_a subset L2`, while HP-95.154
+constructs only a finite-order Sonine distribution. In log coordinates the
+missing condition is `(d²-1/4)Y_0+(d³-d/4)Y_1 in L2`. Derive regularity from
+the Fredholm Riesz formulas and inspect window-edge terms. Accept only an
+`L2` upgrade, a verified singular obstruction, or a documented unresolved
+gap; do not invoke Burnol §7 otherwise. Details:
+`research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
+
+**HP-95.154 distribution-level Sonine bridge (proved):**
+`s(s-1)H_0(s)` is the Mellin transform of the Sonine distribution
+`(E^2-1/4)(y_0+E y_1)`, with the same nontrivial zero divisor. Determine
+whether it can be upgraded to an `L^2` Sonine vector. Details:
+`research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
+
+**HP-95.153 endpoint-pole fact (small scales):** The residue `Res_1 H_0`
+is nonzero for every sufficiently small `a`, by the asymptotic of
+`m_1'(1/2)+2m_1(1/2)`. Thus `H_0` itself is not entire there, but its
+polynomial multiple in HP-95.154 removes the poles without changing
+nontrivial zeros. Details:
 `research/operators/HP95-153-small-window-pole-obstruction.md`.
 
 **HP-95.152 explicit `H_0` kernel/literature audit (derived):** The target
