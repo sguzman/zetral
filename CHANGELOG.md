@@ -1,5 +1,12 @@
 # Research history
 
+## 2026-12-04 — HP-95.201 strong unitary transport obstruction
+
+Derived a conditional Hilbert-space no-go: strongly convergent ambient
+unitaries cannot transport the normalized defect line from the collapsing
+`K0(a)` channel to a fixed nonzero limit. General transports and resolvent
+limits remain open. See `research/operators/HP95-201-obstruction-to-strong-unitary-transport.md`.
+
 ## 2026-12-04 — HP-95.200 weak escape of normalized deficiency lines
 
 Showed that every normalized vector in the collapsing `K0(a)` spaces is

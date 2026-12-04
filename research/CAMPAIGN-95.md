@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.201 — Strongly convergent unitary transports cannot retain the defect line
+
+Combining HP-95.199/.200 with strong-* convergence of unitaries proves that
+no family of ambient unitaries converging strongly to a unitary can carry
+the normalized deficiency line to a fixed nonzero endpoint direction. This
+is conditional on that transport convergence and gives no general
+strong-resolvent obstruction. Details:
+`research/operators/HP95-201-obstruction-to-strong-unitary-transport.md`.
+
+**Next:** investigate non-strongly-convergent transports only through their
+operator domains and Green forms.
+
 ## HP-95.200 — Normalized deficiency lines escape weakly
 
 Strong collapse of `K0(a)` implies every unit vector in `K0(a)` is weakly

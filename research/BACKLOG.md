@@ -167,6 +167,14 @@ the zero intersection. Next: seek a quantitative rate or normalized-line
 limit. Details:
 `research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
 
+**HP-95.201 — Strong unitary transport obstruction:** Combine the strong
+collapse of `K0(a)` with strong-* convergence of ambient unitaries. Test
+whether any relevant common-space identification meets this condition and
+then compare domains and Green forms. Prerequisites: HP-95.199/.200.
+Acceptance: keep the obstruction restricted to strongly convergent unitaries;
+do not infer a general resolvent no-go. Verification: prove adjoint strong
+convergence and check the weak-pairing argument.
+
 **HP-95.200 — Weak escape of normalized deficiency lines:** Strong
 collapse of `K0(a)` implies any unit vectors in those subspaces are weakly
 null in ambient `L2`; hence the normalized HP-95.182 representative and

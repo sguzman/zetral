@@ -1,6 +1,20 @@
 # Research state
 
-## Current checkpoint — HP-95.200
+## Current checkpoint — HP-95.201
+
+If the ambient projections onto `K0(a)` converge strongly to zero, unit
+vectors in these subspaces are weakly null. A family of unitary transports
+that converges strongly to a unitary preserves this weak escape, so it cannot
+send the normalized HP-95.182 deficiency line to a fixed nonzero limit.
+This rules out only strongly convergent ambient unitaries; general operator
+resolvent limits remain open. Details:
+`research/operators/HP95-201-obstruction-to-strong-unitary-transport.md`.
+
+**Next:** assess transports without a strong unitary limit and analyze their
+domains/Green forms directly; do not infer resolvent convergence from vector
+transport alone.
+
+## Prior checkpoint — HP-95.200
 
 Because the projections onto `K0(a)` converge strongly to zero, every unit
 vector in these subspaces is weakly null as `a->1-`. Where the HP-95.182
