@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.176 — Deficiency-coordinate test for the Green trace
+
+HP-95.117's generic indices `(1,1)` and von Neumann decomposition express
+the trace of `P0k` by two deficiency pairings. For actual zero-residue
+domain vectors these reduce to `<A0k+i k,y_+>` and `<A0k-i k,y_->`;
+cosine parity ties them to one scalar in each parity. The scalar's range is
+unknown. Derivation: `research/operators/HP95-176-deficiency-coordinate-test-for-green-trace.md`.
+
+**Next:** derive a source-coordinate representative for `y_+` from
+HP-95.109/.117, then evaluate the scalar against HP-95.174's exact
+cancellation system. Do not infer nonvanishing from approximating vectors.
+
 ## HP-95.175 — Invariant channels and domain coupling
 
 The HP-95.174 distributional annihilator equation gives

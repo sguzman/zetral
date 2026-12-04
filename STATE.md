@@ -1,6 +1,15 @@
 # Research state
 
-## Current checkpoint — HP-95.175
+## Current checkpoint — HP-95.176
+
+The generic Green trace has explicit deficiency coordinates. For unit
+`y_±∈ker(S0*∓i)`, its coefficients on `P0k` are
+`<A0k+i k,y_+>/(2i)` and `-<A0k-i k,y_->/(2i)`. Cosine parity links the two
+coordinates, leaving one scalar per parity. Whether that scalar vanishes on
+the actual zero-residue domain remains open. Details:
+`research/operators/HP95-176-deficiency-coordinate-test-for-green-trace.md`.
+
+## Prior checkpoint — HP-95.175
 
 The source annihilator equation also proves that `C=K_a∩P_a^perp` is
 generator-invariant on its own operator domain: `q_(A0c)=-i q_c'`, and a

@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.176 deficiency coordinates for the Green trace
+
+Applied the generic `(1,1)` deficiency-index result and von Neumann
+decomposition to express the Green trace by two explicit pairings with
+deficiency vectors. Cosine parity reduces each parity sector to one scalar;
+its vanishing on the actual Zetral domain remains unresolved.
+Details: `research/operators/HP95-176-deficiency-coordinate-test-for-green-trace.md`.
+
 ## 2026-12-04 — HP-95.175 invariant channels and coupling counterexample
 
 Derived generic invariance of the evaluator channel from the source

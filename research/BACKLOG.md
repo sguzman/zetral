@@ -14,6 +14,13 @@ domain, even when both channels and the coupled vector are parity-stable.
 The Zetral Green-trace range is still unknown. Full argument and negative
 control: `research/operators/HP95-175-invariant-channels-domain-coupling.md`.
 
+**HP-95.176 — Deficiency-coordinate Green-trace criterion:** For a generic
+scale, the trace vanishes on `k` exactly when its two deficiency pairings
+vanish; parity reduces this to one scalar. The range on the actual
+zero-residue domain is unknown. Next derive the normalized deficiency
+representative in source coordinates and evaluate that scalar. Details:
+`research/operators/HP95-176-deficiency-coordinate-test-for-green-trace.md`.
+
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,
 `K0` is the zero-moment source channel, while
 `C=K_a intersect P_a^perp` is described by the distributional annihilator
