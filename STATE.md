@@ -64,7 +64,11 @@ announcement while stating that rigorous human understanding remains in
 progress. Recent human-readable reconstructions isolate an arithmetic
 estimate they do not prove; this does not supply an HP-95 operator map. The
 dedicated integration branch remains parked. Details:
-`research/discovery/2026-12-04-alpoge-claim-screen.md`.
+`research/discovery/2026-12-04-alpoge-claim-screen.md` and the selective
+transfer triage at
+`research/discovery/2026-12-04-alpoge-transfer-triage.md`. The inspected
+branch documents give no exact arithmetic-to-Weil form identity or
+domain-compatible operator map.
 
 ## Prior checkpoint — HP-95.201
 
