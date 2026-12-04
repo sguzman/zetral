@@ -2,6 +2,15 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-03.62.191 — Audit of the predual synthesis equivalence
+
+HP-03.62.39 survives a scoped manual audit of its strong-dual topology,
+Hahn–Banach extension, double-annihilator, and Laplace-jet steps, assuming
+the completeness/Montel result HP-03.62.38. The synthesis question is
+therefore still exactly the predual division/cyclicity problem; no solution
+or counterexample was obtained. Full audit:
+`research/operators/HP03-62-predual-synthesis-equivalence-audit.md`.
+
 ## HP-03.62.190 — Independent audit of tempered-null strong synthesis
 
 HP-03.62.189 survives an independent manual check of the Schwartz cutoff,

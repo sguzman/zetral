@@ -21,6 +21,12 @@ real zero divisor, finite jet-order, and strong-dual restriction steps in
 non-tempered gap is unchanged. Audit:
 `research/operators/HP03-62-tempered-null-synthesis-audit.md`.
 
+**Independent audit (HP-03.62.191):** The strong-dual/predual equivalence
+in HP-03.62.39 survives checks of Montel reflexivity, Hahn–Banach extension,
+double annihilators, and zero-jet pairings, assuming HP-03.62.38. The open
+target is thus the exact predual division/cyclicity equality. Audit:
+`research/operators/HP03-62-predual-synthesis-equivalence-audit.md`.
+
 **Next investigation — faster-than-exponential smooth null synthesis:**
 HP-03.62.40 already proves strong-dual synthesis for continuous null
 features of at most exponential growth; HP-03.62.189 proves it for tempered

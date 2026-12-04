@@ -1,5 +1,14 @@
 # Research state
 
+## HP-03.62.191 — Audit of the predual synthesis equivalence
+
+HP-03.62.39 survives a scoped audit: Montel reflexivity identifies the
+continuous dual of `T_theta'_beta` with `T_theta`, and Hahn–Banach plus the
+double-annihilator theorem gives the stated equivalence between strong
+zero-jet synthesis and the predual Laplace zero-set closure. This confirms
+the reduction but does not solve the predual division/cyclicity problem.
+Full audit: `research/operators/HP03-62-predual-synthesis-equivalence-audit.md`.
+
 ## HP-03.62.190 — Independent audit of tempered-null strong synthesis
 
 HP-03.62.189 survives a scoped manual audit: compact frequency cutoffs of a
