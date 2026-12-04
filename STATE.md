@@ -14,8 +14,9 @@ Full analysis: `research/operators/HP95-146-common-parameter-zero-divisor.md`.
 If one self-adjoint `A_d` contains every value-evaluator as an eigenvector,
 the resolvent preserves their closed span, making it a reducing subspace
 with a pure-point self-adjoint restriction. This would force RH for the
-included zeros, but it does not encode analytic zero multiplicities, and no
-common parameter is known. Full lemma:
+included zeros. Burnol's jet system is minimal; if a zero is multiple, the
+value-evaluator span is a proper subspace of `Y_a`, so multiplicity
+correspondence is not obtained. No common parameter is known. Full lemma:
 `research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
 
 ## HP-95.144 — Kernel form of the extension parameter (2026-12-03)

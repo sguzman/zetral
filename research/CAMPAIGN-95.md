@@ -15,9 +15,11 @@ but no such growth bound is known and the ordinary Sonine class permits
 
 The resolvent shows that if one `A_d` contains all value-evaluators as
 eigenvectors, their closed span reduces it and carries a pure-point
-self-adjoint restriction. This gives the spectral step conditional on the
-common-parameter gate, but does not encode analytic zero multiplicity.
-Full lemma: `research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
+self-adjoint restriction. Burnol's source defines `Y_a` using all zero jets
+and proves that indexed family minimal; if a zero is multiple, the
+value-evaluator span is a proper subspace. Thus the restriction reaches all
+of `Y_a` only under simplicity, which remains open. Full lemma and source:
+`research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
 
 ## HP-95.144 — Kernel form of the extension parameter
 

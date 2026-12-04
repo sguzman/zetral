@@ -34,11 +34,15 @@ parameter, and resolve simultaneous vanishing. Finite agreement is not
 spectral correspondence.
 
 **HP-95.145 multiplicity gate:** Conditional on a common extension
-parameter, identify whether the value-evaluator span equals Burnol's full
-evaluator subspace when zeros are multiple, and determine whether the
-restricted pure-point spectrum can encode analytic zero orders. The
-resolvent reduction alone sees only distinct value-evaluator vectors.
-Details: `research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
+parameter, determine whether the restricted pure-point spectrum can encode
+analytic zero orders. Burnol's Definition 3 and Theorem 3.1 show that if a
+zero is multiple, its higher-jet vector lies outside the closed span of
+value-evaluators alone; under simplicity, that span is all of `Y_a`.
+Dependencies: common-parameter gate plus a domain/multiplicity argument.
+Acceptance: prove simplicity and identify the full spectral multiplicities,
+or state a weaker distinct-zero realization without conflating it with RH
+plus simplicity. Details:
+`research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
 
 **HP-95.143 criterion (derived):** The compression equation is automatic
 for each evaluator eigenvector; the remaining domain condition is scalar.

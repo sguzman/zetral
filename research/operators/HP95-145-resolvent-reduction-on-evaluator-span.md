@@ -40,21 +40,31 @@ on the critical line. The closed span of the value-evaluators then reduces
 distinct ordinates. This implication depends on evaluator inclusion; the
 existence of `A_d` alone gives none of it.
 
-The conclusion does **not** match zero multiplicities. A repeated zero has
-one value-evaluator `w_rho`; HP-95.19's generalized chains concern the
-quotient operator and do not establish higher-jet domain/action identities
-for `A_d`. To obtain a multiplicity correspondence one would need a
-separate argument identifying spectral eigenspace dimensions with
-analytic zero orders, or a no-go result forcing simple zeros. If the
-value-evaluators do not span all of Burnol's evaluator subspace in the
-multiple-zero setting, the reduction applies only to their closed span.
+The conclusion does **not** match zero multiplicities. Burnol's Definition
+3 defines `Y_a` as the closed span of all jet evaluators
+`Y_(rho,k)^a`, `0<=k<m_rho`, and Theorem 3.1 says this indexed family is
+minimal for `a<=1`. Consequently, if `m_rho>1`, each higher-jet vector is
+outside the closed span of all the other jets, hence outside the closed
+span `Y_0` of value-evaluators alone. The reduction then applies to a
+proper subspace of `Y_a`, not the full evaluator subspace. If all zeros
+are simple, the value-evaluators do span `Y_a`, and the conditional
+restriction is on the full evaluator subspace. Neither case establishes
+that zero multiplicities match spectral eigenspace dimensions. HP-95.19's
+generalized chains concern the quotient operator and do not establish
+higher-jet domain/action identities for `A_d`.
 
 ## Verification level and next gate
 
 The resolvent argument is a direct proof for any self-adjoint operator;
-its application uses HP-95.143 and the evaluator definitions in HP-95.19
-and HP-95.24. This is not an independent human review or a Lean theorem.
+its application uses HP-95.143, the evaluator definitions in HP-95.19 and
+HP-95.24, and Burnol 2004, Definition 3 and Theorem 3.1 (jet indexing and
+minimality). This is not a Lean theorem.
 No common `d`, zero inclusion, zero multiplicity, or RH conclusion has been
 verified. The live obstruction remains HP-95.144's common-parameter test;
 after that, multiplicity and the exact evaluator-span identification remain
 separate gates.
+
+Primary source: J.-F. Burnol, “Two complete and minimal systems associated
+with the zeros of the Riemann zeta function,” *Journal de Théorie des
+Nombres de Bordeaux* 16 (2004), Definition 3 and Theorem 3.1, pp. 6–7,
+<https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf>.

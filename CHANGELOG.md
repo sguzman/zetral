@@ -12,8 +12,9 @@ growth theorem for this function. Details:
 
 Proved that if a single self-adjoint extension contains all value-evaluators
 as eigenvectors, their closed span reduces the operator and carries a
-pure-point restriction. The lemma does not establish inclusion or account
-for analytic zero multiplicities. Details:
+pure-point restriction. Burnol's minimal jet system confirms that this span
+is proper in `Y_a` if a zero is multiple; simplicity is needed to reach all
+of `Y_a`. Details:
 `research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
 
 ## 2026-12-03 — HP-95.144 kernel reduction
