@@ -62,6 +62,13 @@ line of `S0` is spanned by the ambient projection onto `K0` of
 it through the Sonine/Fredholm model and evaluate the trace range. Details:
 `research/operators/HP95-182-projected-power-deficiency-vector.md`.
 
+**HP-95.183 — Infinite evaluator correction:** The projection onto `K0`
+equals the compact Fredholm projection onto `K_a` minus projection onto
+the closed span of the Sonine-projected zero evaluators. The second stage
+is infinite dimensional; seek a stable Gram/frame formula with a rigorous
+tail bound. Details:
+`research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
+
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,
 `K0` is the zero-moment source channel, while
 `C=K_a intersect P_a^perp` is described by the distributional annihilator

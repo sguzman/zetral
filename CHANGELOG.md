@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.183 two-stage deficiency projection
+
+Factored the projection onto `K0` into a compact Fredholm projection onto
+the Sonine space followed by an infinite projected-evaluator correction.
+This shows why the finite two-residue Gram matrix alone cannot compute the
+deficiency vector; the infinite stage has no certified truncation yet.
+Details: `research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
+
 ## 2026-12-04 — HP-95.182 projected power deficiency vector
 
 Identified the generic `+i` deficiency vector of the zero-residue

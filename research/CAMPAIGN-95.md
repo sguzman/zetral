@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.183 — Sonine/Fredholm and evaluator projection stages
+
+The ambient projection onto `K0` factors as `Pi_K` followed by removal of
+the closed span of projected zero evaluators. `Pi_K` has a compact
+finite-cosine Fredholm formula; the evaluator correction is infinite
+dimensional and is not supplied by HP-95.25's two-residue Gram matrix.
+Full decomposition:
+`research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
+
+**Next:** determine whether Burnol's evaluator system yields a stable
+projected Gram/frame representation for the second correction; do not
+interpret finite truncations as the deficiency vector.
+
 ## HP-95.182 — Projected power-function deficiency vector
 
 For generic `a`, the `+i` deficiency vector of `S0` is spanned by the

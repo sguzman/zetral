@@ -1,12 +1,18 @@
 # Research state
 
-## Current checkpoint — HP-95.182
+## Current checkpoint — HP-95.183
 
-The generic `+i` deficiency vector of `S0` is exactly the normalized
-ambient projection of `1_(a,∞)t^(-3/2)` onto `K0`. Integration by parts
-shows this projection is a deficiency vector, and the `s=3/2` Mellin
-identity makes it nonzero. The projection is not evaluated, and the trace
-range remains open. Details:
+The projected deficiency vector has a two-stage formula: a compact
+Fredholm projector onto `K_a`, followed by orthogonal removal of the
+closed span of all projected zero evaluators. The second stage is infinite
+dimensional and remains unevaluated. Details:
+`research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
+
+## Prior checkpoint — HP-95.182
+
+The generic `+i` deficiency vector of `S0` is the normalized ambient
+projection of `1_(a,∞)t^(-3/2)` onto `K0`; the projection and trace range
+remain unknown. Details:
 `research/operators/HP95-182-projected-power-deficiency-vector.md`.
 
 ## Prior checkpoint — HP-95.181
