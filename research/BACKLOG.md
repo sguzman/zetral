@@ -69,6 +69,25 @@ is infinite dimensional; seek a stable Gram/frame formula with a rigorous
 tail bound. Details:
 `research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
 
+**HP-95.185 — Effective evaluator tail:** Countable dense projected
+evaluators give qualitative norm convergence of finite projections to the
+deficiency vector, but an `ell2` construction proves no rate follows from
+density alone. Seek an actual frame/coefficient bound after separating the
+finite `U` channel. Prerequisites: HP-95.12/.172/.183/.184 and a normalized
+enumeration of projected evaluators. Information gain: a certified full
+vector approximation, or a concrete instability barrier. Design: derive
+the exact projected Gram/target system, then prove candidate bounds before
+interval falsification. Acceptance: a rigorous explicit remainder tending
+to zero, or a rigorous obstruction to a stated bound; finite Gram data do
+not suffice. Independent proof audit required. Details:
+`research/operators/HP95-185-no-universal-evaluator-tail-from-density.md`.
+
+**HP-95.184 — Small-scale Sonine tail:** For `a<1/2`, the first Fredholm
+projection has an explicit geometric `L2` remainder. The infinite
+projected-evaluator correction remains uncontrolled; seek a separate tail
+bound before claiming an approximation to the deficiency vector. Details:
+`research/operators/HP95-184-small-scale-sonine-projection-tail.md`.
+
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,
 `K0` is the zero-moment source channel, while
 `C=K_a intersect P_a^perp` is described by the distributional annihilator

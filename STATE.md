@@ -1,11 +1,28 @@
 # Research state
 
-## Current checkpoint — HP-95.183
+## Current checkpoint — HP-95.185
 
-The projected deficiency vector has a two-stage formula: a compact
-Fredholm projector onto `K_a`, followed by orthogonal removal of the
-closed span of all projected zero evaluators. The second stage is infinite
-dimensional and remains unevaluated. Details:
+Finite spans of a countable dense projected-evaluator family converge
+strongly to the full evaluator projection, so the HP-95.182 deficiency
+vector is a norm limit of finite projections. Density gives no rate: an
+explicit `ell2` example realizes any prescribed monotone residual sequence.
+An effective bound needs additional frame/coefficient information for the
+actual evaluator family. Details:
+`research/operators/HP95-185-no-universal-evaluator-tail-from-density.md`.
+
+## Prior checkpoint — HP-95.184
+
+For `a<1/2`, the Sonine projection of the power function has a geometric
+Fredholm-series tail bound with whole-space `L2` error
+`(1+2a)(2a)^(2N)/((1-4a^2)sqrt(2)a)`. This controls only the first stage;
+the infinite evaluator correction still has no tail bound. Details:
+`research/operators/HP95-184-small-scale-sonine-projection-tail.md`.
+
+## Prior checkpoint — HP-95.183
+
+The projection onto `K0` factors through a compact Fredholm projector onto
+`K_a`, then removes the closed span of all projected zero evaluators. The
+second stage remains unevaluated. Details:
 `research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
 
 ## Prior checkpoint — HP-95.182

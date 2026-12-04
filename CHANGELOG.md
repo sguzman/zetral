@@ -1,5 +1,22 @@
 # Research history
 
+## 2026-12-04 — HP-95.185 evaluator convergence without a rate
+
+Proved finite projected-evaluator spans converge strongly to the full
+projection, hence to the deficiency vector, when their union is dense.
+An elementary `ell2` construction shows density alone permits arbitrary
+monotone residual decay, so the actual system needs quantitative frame or
+coefficient control. This is not a Zetral-specific slow-convergence result.
+Details: `research/operators/HP95-185-no-universal-evaluator-tail-from-density.md`.
+
+## 2026-12-04 — HP-95.184 small-scale Sonine tail bound
+
+Used the finite-cosine compression's Hilbert–Schmidt bound `||B_a||<=2a`
+to give an explicit geometric whole-space error for the first-stage
+projection when `a<1/2`. The infinite evaluator correction remains
+unbounded, so this is not yet an approximation to the deficiency vector.
+Details: `research/operators/HP95-184-small-scale-sonine-projection-tail.md`.
+
 ## 2026-12-04 — HP-95.183 two-stage deficiency projection
 
 Factored the projection onto `K0` into a compact Fredholm projection onto

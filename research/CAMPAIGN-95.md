@@ -2,6 +2,31 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.185 — Density versus an effective evaluator tail
+
+An enumeration of the projected evaluators gives finite projections
+converging strongly to the infinite correction and hence to `Pi0 phi_a`.
+An explicit `ell2` construction shows dense span alone permits arbitrarily
+slow prescribed convergence. This is an abstract limitation, not evidence
+that Zetral's evaluator system is slow. Details:
+`research/operators/HP95-185-no-universal-evaluator-tail-from-density.md`.
+
+**Next:** derive actual projected Gram/target data and seek a quantitative
+frame or coefficient estimate; separate HP-95.172's finite `U` channel
+from the infinite `C` channel.
+
+## HP-95.184 — Small-scale Sonine projection tail
+
+For `a<1/2`, the full finite-cosine compression satisfies
+`||B_a||<=2a` by its Hilbert–Schmidt norm. Truncating its Neumann series
+gives an explicit whole-space `L2` error for `Pi_K phi_a`. This is only the
+Sonine stage; no evaluator-correction tail or full deficiency-vector
+approximation follows. Bound:
+`research/operators/HP95-184-small-scale-sonine-projection-tail.md`.
+
+**Next:** keep the projected-evaluator remainder separate and seek a frame
+or completeness-rate bound before combining it with the Sonine estimate.
+
 ## HP-95.183 — Sonine/Fredholm and evaluator projection stages
 
 The ambient projection onto `K0` factors as `Pi_K` followed by removal of
