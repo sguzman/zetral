@@ -167,6 +167,18 @@ the zero intersection. Next: seek a quantitative rate or normalized-line
 limit. Details:
 `research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
 
+**HP-95.200 — Weak escape of normalized deficiency lines:** Strong
+collapse of `K0(a)` implies any unit vectors in those subspaces are weakly
+null in ambient `L2`; hence the normalized HP-95.182 representative and
+rank-one line projection vanish in the identity embedding. This excludes a
+nonzero strong line limit there, but permits transported unitary limits.
+Prerequisites: HP-95.182/.199. Information gain: identifies the precise
+failure mode for naively normalizing the vanishing vector. Design: apply
+the strong projection limit to fixed test vectors. Acceptance: restrict to
+scales where the representative is nonzero and avoid claims about
+resolvents. Next: assess common-space unitary transport. Details:
+`research/operators/HP95-200-weak-escape-of-deficiency-lines.md`.
+
 **HP-95.194 — Negative-moment obstruction for fixed witnesses:** Published
 RH-conditional upper bounds for `sum |zeta'(rho)|^-2` apply to a separated
 subfamily, and the HP-95.193 product still gives a growing dyadic sum even

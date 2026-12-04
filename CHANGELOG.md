@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.200 weak escape of normalized deficiency lines
+
+Showed that every normalized vector in the collapsing `K0(a)` spaces is
+weakly null under the natural ambient embedding. The associated rank-one
+line projections converge strongly to zero; transported operator limits
+remain open. Details:
+`research/operators/HP95-200-weak-escape-of-deficiency-lines.md`.
+
 ## 2026-12-04 — HP-95.199 co-Poisson channel endpoint limit
 
 Burnol's evaluator completeness at `a=1` and the scale-independent

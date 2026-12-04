@@ -1,6 +1,21 @@
 # Research state
 
-## Current checkpoint — HP-95.199
+## Current checkpoint — HP-95.200
+
+Because the projections onto `K0(a)` converge strongly to zero, every unit
+vector in these subspaces is weakly null as `a->1-`. Where the HP-95.182
+power projection is nonzero, its normalized deficiency representative and
+its rank-one line projection therefore converge weakly/strongly to zero in
+the natural ambient `L2` embedding. No nonzero strong limit exists there;
+scale-dependent unitary transports remain possible but must also carry
+domains and Green forms. Details:
+`research/operators/HP95-200-weak-escape-of-deficiency-lines.md`.
+
+**Next:** determine whether a mathematically natural unitary transport can
+retain the deficiency channel and yield resolvent convergence; otherwise
+record the natural embedding as a no-go for a nonzero deficiency limit.
+
+## Prior checkpoint — HP-95.199
 
 The co-Poisson zero-corrected spaces `K0(a)=K_a intersect P_a` are nested
 decreasing as `a` increases: their zero-jet constraints are independent of
@@ -12,9 +27,8 @@ projected vector tends to zero in norm. No rate or normalized deficiency
 line/operator convergence follows. Details:
 `research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
 
-**Next:** quantify this collapse or determine whether normalized deficiency
-lines have a limit; separately test resolvent convergence of any common-space
-operator realization.
+**Next:** HP-95.200 shows normalized lines are weakly null in the natural
+embedding; a transported operator limit remains open.
 
 ## Prior checkpoint — HP-95.198
 

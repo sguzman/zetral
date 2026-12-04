@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.200 — Normalized deficiency lines escape weakly
+
+Strong collapse of `K0(a)` implies every unit vector in `K0(a)` is weakly
+null in the natural ambient `L2` embedding. The normalized HP-95.182 power
+representative and its rank-one line projection therefore vanish weakly/
+strongly where defined. There is no nonzero strong limit under the identity
+embedding. Scale-dependent unitary transport is not excluded, but it must
+also transport domains and Green forms. Details:
+`research/operators/HP95-200-weak-escape-of-deficiency-lines.md`.
+
+**Next:** test whether a canonical common-space unitary transport yields a
+strong-resolvent limit; do not infer it from vector renormalization alone.
+
 ## HP-95.199 — Co-Poisson channel collapses at the endpoint
 
 The spaces `K0(a)=K_a intersect P_a` are nested decreasing because Mellin
@@ -13,9 +26,8 @@ to zero in ambient norm. No rate, normalized deficiency-line limit, or
 operator convergence is proved. Details:
 `research/operators/HP95-199-co-poisson-channel-collapses-at-endpoint.md`.
 
-**Next:** derive a quantitative endpoint rate or study the normalized
-deficiency lines and resolvents; keep these distinct from projection
-convergence.
+**Next:** HP-95.200 shows normalized lines escape weakly in the identity
+embedding; transported resolvent convergence remains open.
 
 ## HP-95.198 — Strong common-space limit for Sonine projections
 
