@@ -1,8 +1,9 @@
 # HP-95.165 — Analytic determinant and discrete center-mode exception set
 
-Date: 2026-12-04. Status: analytic classification of the candidate-membership
-exception set. It does not settle membership at `a=1/2`, the full annihilator,
-or quotient symmetry.
+Date: 2026-12-04. Status: analytic discreteness theorem for a necessary
+candidate obstruction; the actual exceptional scales are not determined.
+It does not settle membership at `a=1/2`, the full annihilator, or quotient
+symmetry.
 
 ## Question and result
 
