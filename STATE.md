@@ -1,5 +1,14 @@
 # Research state
 
+## K02-W04 — lead disposition
+
+The independent K01/K02 source and proof audit is **accepted within scope**.
+Worker head `d7af9f55b2b9fd1f3f5f4ddf23f766a792bc0651`; the K01/K02 blobs
+match the audited baseline. No sign, projection, multiplicity, or local
+analytic-continuation error was found. Full weak-escape tails, K03, formal
+or interval verification, and human review remain unchecked. Review:
+`research/workers/K02-W04/LEAD-REVIEW.md`.
+
 ## HP-03.62.191 — Audit of the predual synthesis equivalence
 
 HP-03.62.39 survives a scoped audit: Montel reflexivity identifies the
