@@ -4,10 +4,12 @@ Date opened: 2026-11-27. Status: ACTIVE.
 
 ## HP-95.152 — Explicit kernel formula for `H_0`
 
-The center-kernel combination `H_0=zD_cK_La(c,s)+K_La(c,s)` simplifies
-to `E_a'(c)(E_a(s)+E_a(1-s))` plus the explicit rank-two Fredholm
-correction from HP-95.24–.26. The quotient terms cancel; no growth or
-divisor conclusion follows. Details:
+The center-kernel combination simplifies to `2E_a'(c)A_a(s)` plus the
+rank-two Fredholm correction. Burnol's Theorem 7.7 and Remark 19 put the
+structure-function term at the same principal zero-density order as the
+completed zeta function, so finite-type counting does not dispose of it.
+Burnol's quotient criterion is not applicable unless `H_0` is shown to be
+a Sonine transform. No divisor conclusion follows. Details:
 `research/operators/HP95-152-fredholm-formula-for-H0.md`.
 
 ## HP-95.151 — Odd obstruction equals the `H_0` divisor condition

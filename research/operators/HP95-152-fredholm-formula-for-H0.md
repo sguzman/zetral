@@ -44,12 +44,37 @@ continuation at `s=c` if an intermediate quotient in (2) is removable.
 
 ## What the formula does and does not say
 
-The first term is explicitly symmetric under `s -> 1-s`. The second term
-uses only the two residue directions, with a coefficient affine in `z`;
-all its components have norm-convergent finite-interval Fredholm
-representations from HP-95.25/.26. Thus the full common-parameter question
-for `d=0` is reduced to whether the structure-function sum plus this
-rank-two correction vanishes to full zeta multiplicity at every zero.
+Burnol writes the de Branges function as `E_a=A_a-iB_a`, where
+`A_a(1-s)=A_a(s)` and `B_a(1-s)=-B_a(s)`. Therefore
+`E_a(s)+E_a(1-s)=2A_a(s)`, and (3) sharpens to
+
+    H_0(s)=2 E_a'(c) A_a(s) + a_a(s)+z b_a(s),
+
+    a_a(s)=overline(m(c))^T G^(-1)m(s),
+    b_a(s)=overline(m'(c))^T G^(-1)m(s).                    (4)
+
+The correction uses only the two residue directions, with coefficient
+affine in `z`; its components have norm-convergent finite-interval
+Fredholm representations from HP-95.25/.26. The full common-parameter
+question for `d=0` asks whether this correction cancels the `A_a` term to
+full zeta multiplicity at every zero.
+
+## Prior-art audit and failed growth shortcut
+
+Burnol's Theorem 7.7 proves that completed Mellin transforms of nonzero
+Sonine functions have completely regular growth of refined order
+`r log r`, with indicator `|cos(theta)|/2`. His Remark 19 identifies the
+Sonine structure functions `A_a` and `B_a` as having the same principal
+zero-density order as the completed zeta function. Thus the `A_a` term in
+(4) has a zero-density scale compatible with the target; a finite
+exponential-type `O(T)` zero-count contradiction is not available from
+the structure-function term. Burnol's Proposition 7.9 also gives a
+zero-set-inclusion theorem forcing finite exponential type for a quotient
+of two Sonine transforms, but it cannot yet be applied to `H_0`: no proof
+shows that the full rank-two expression (4) is itself a Sonine transform.
+
+This literature audit rejects a tempting shortcut but does not prove that
+the rank-two correction can or cannot cancel `A_a` at the zeta zeros.
 
 This is not a determinant identity and does not imply a growth bound. In
 particular, the rank-two label concerns the correction as a two-variable
@@ -69,20 +94,25 @@ condition only with certified error bounds; they cannot establish it.
   de Branges kernel and the convergent Fredholm series. This derivation is
   manual, not Lean-checked or independently human-reviewed. No numerical
   data, novelty claim, RH conclusion, or zero-divisor result is supplied.
+- Burnol, “Two complete and minimal systems associated with the zeros of
+  the Riemann zeta function,” Theorem 7.7, Proposition 7.9, and Remark 19,
+  <https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf>; Burnol,
+  “Sur les espaces de Sonine associés par de Branges à la transformation
+  de Fourier,” Theorem 8, <https://arxiv.org/abs/math/0208121>.
 
 ## Backlog
 
-- **Question:** can (3) be factored, bounded in a useful half-plane, or
+- **Question:** can (4) be factored, bounded in a useful half-plane, or
   compared with the completed zeta function so that its zero divisor can
   be tested analytically?
 - **Information gain:** a nonvanishing point or incompatible divisor
   asymptotic would rule out the `d=0` invariance route; an exact divisor
   relation would identify the obstruction needed for a spectral reduction.
-- **Design:** first derive uniform growth indicators for `E(s)`, `m(s)`,
-  and their center coefficients from the finite-interval source formulas.
-  Then assess whether the rank-two correction changes the relevant
-  indicator or only lower-order terms. Keep any determinant/Weil-positivity
-  analogy separate unless an exact map is proved.
+- **Design:** first test whether (4) is a completed Mellin transform of a
+  Sonine vector; if so, assess Burnol's zero-set quotient criterion. If not,
+  derive uniform growth indicators for `A_a`, `m(s)`, and the correction
+  from the finite-interval source formulas. Keep any determinant/Weil-
+  positivity analogy separate unless an exact map is proved.
 - **Acceptance:** a rigorous growth or divisor theorem for (3), with
   multiplicities and parameter hypotheses explicit; finite samples alone
   are diagnostic only.

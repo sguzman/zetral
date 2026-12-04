@@ -2,11 +2,13 @@
 
 ## HP-95.152 — Fredholm formula for `H_0`
 
-Using the rank-two Gram decomposition, `H_0(s)` equals
-`E_a'(1/2)(E_a(s)+E_a(1-s))` plus an explicit rank-two Fredholm term
-`[overline(m(c))^T+(s-c)overline(m'(c))^T]G^(-1)m(s)`. The kernel
-quotients cancel exactly. This gives an explicit analytic form for the
-divisor obstruction but no growth or nonvanishing theorem. Full derivation:
+Using the rank-two Gram decomposition and `E_a=A_a-iB_a`, `H_0(s)` equals
+`2E_a'(1/2)A_a(s)` plus the explicit rank-two Fredholm term
+`a_a(s)+(s-c)b_a(s)`. Burnol's prior results show Sonine structure-function
+zeros have RH symmetry and zeta-compatible principal density, so an O(T)
+finite-type shortcut is unavailable for the base term; Burnol's quotient
+criterion cannot be applied until `H_0` is shown to be a Sonine transform.
+No growth or nonvanishing theorem follows. Full derivation:
 `research/operators/HP95-152-fredholm-formula-for-H0.md`.
 
 ## HP-95.151 — Odd invariance obstruction and `H_0`

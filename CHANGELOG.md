@@ -4,9 +4,10 @@
 
 Combined the center derivative of the full evaluator kernel with its
 Sonine plus rank-two decomposition. The de Branges quotient terms cancel,
-leaving a symmetric structure-function sum and an explicit rank-two
-Fredholm correction. This exposes the divisor target but supplies no
-growth bound or zero result.
+leaving `2E_a'(1/2)A_a(s)` plus an explicit rank-two Fredholm correction.
+Primary-source review of Burnol's Theorem 7.7, Proposition 7.9 and Remark 19
+shows why finite-type counting does not settle the divisor condition and
+why the quotient theorem is not yet applicable. No zero result follows.
 Details: `research/operators/HP95-152-fredholm-formula-for-H0.md`.
 
 ## 2026-12-03 — HP-95.151 odd obstruction and `H_0`

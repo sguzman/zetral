@@ -6,11 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.152 explicit `H_0` kernel formula (derived):** The target is a
-symmetric de Branges structure-function sum plus a rank-two Fredholm
-correction. Next derive growth indicators from the finite-interval source
-formulas; rank two alone gives no zero-count bound. Keep determinant or
-Weil-positivity analogies unclaimed absent an exact map. Details:
+**HP-95.152 explicit `H_0` kernel/literature audit (derived):** The target
+is `2E_a'(1/2)A_a(s)` plus a rank-two Fredholm correction. Burnol's
+Theorem 7.7 and Remark 19 give the structure-function term compatible
+principal zero density; his Proposition 7.9 is conditional on both
+functions being Sonine transforms, which is not known for `H_0`. Next test
+that membership or derive an indicator bound. No determinant or
+Weil-positivity connection is claimed. Details:
 `research/operators/HP95-152-fredholm-formula-for-H0.md`.
 
 **HP-95.151 exact `H_0` reduction (derived):** The odd obstruction lies in
