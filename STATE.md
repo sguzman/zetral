@@ -1,6 +1,13 @@
 # Research state
 
-## Current checkpoint — HP-95.191
+## Current checkpoint — HP-95.192
+
+The support gap gives explicit evaluator-norm bounds when
+`Re(rho)!=1/2`, using Mellin Cauchy–Schwarz and the functional equation.
+The bound diverges on the critical line, so it does not cover the RH case.
+Details: `research/operators/HP95-192-off-critical-evaluator-norm-bound.md`.
+
+## Prior checkpoint — HP-95.191
 
 Rescaling the finite Gram criterion shows normalized conditioning depends
 on `||z_rho|| ||b_rho||`, not the raw witness norm alone. HP-95.189's raw

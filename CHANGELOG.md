@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.192 off-critical evaluator norm bound
+
+Used the support gap and Mellin Cauchy–Schwarz to bound the evaluator
+Riesz norm on either side of the critical line via the functional equation.
+The estimate diverges on the critical line, leaving the RH-relevant case
+open. Details:
+`research/operators/HP95-192-off-critical-evaluator-norm-bound.md`.
+
 ## 2026-12-04 — HP-95.191 scale-invariant Gram conditioning
 
 Rescaled the finite-block witness criterion to unit evaluators. The

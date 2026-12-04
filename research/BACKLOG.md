@@ -85,6 +85,19 @@ with evaluator norms. Independently check support and Gamma tails; raw
 witness growth is insufficient. Details:
 `research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
 
+**HP-95.192 — Critical-line evaluator diagonal:** Support and Mellin
+Cauchy give exact evaluator-norm bounds off the line, but diverge at
+`Re(rho)=1/2`. Find a support-sensitive estimate there and combine it with
+the HP-95.191 scale-invariant witness criterion. Prerequisites:
+HP-95.186/.188/.190/.191 and Burnol's de Branges evaluator kernel.
+Information gain: the critical-line diagonal is necessary for normalized
+frame bounds under RH. Design: derive it from the Fredholm Gram formula or
+structure-function kernel, then audit constants analytically. Dependencies:
+structure-function diagonal asymptotics and zeta derivative estimates.
+Acceptance: a rigorous critical-line evaluator norm bound; off-line
+extrapolation is not sufficient. Details:
+`research/operators/HP95-192-off-critical-evaluator-norm-bound.md`.
+
 **HP-95.191 — Scale-invariant conditioning:** For `d_rho=||z_rho||`,
 unit-normalizing evaluator vectors changes their global dual witnesses to
 `d_rho b_rho`; hence the frame criterion uses

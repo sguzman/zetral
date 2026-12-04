@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.192 — Off-critical evaluator norm bound
+
+The support gap `f=0` on `(0,a)` and Mellin Cauchy–Schwarz give an exact
+upper bound for the evaluator Riesz norm when `Re(rho)>1/2`; the Mellin
+functional equation gives its counterpart for `Re(rho)<1/2`. Both bounds
+blow up as the critical line is approached and do not settle the case
+relevant under RH. Details:
+`research/operators/HP95-192-off-critical-evaluator-norm-bound.md`.
+
+**Next:** find a support-sensitive critical-line diagonal estimate, using
+the HP-95.186 Fredholm formula or Burnol's de Branges kernel.
+
 ## HP-95.191 — Scale-invariant evaluator conditioning
 
 Rescaling the finite Gram criterion shows normalized conditioning depends
@@ -31,7 +43,7 @@ Frequency-modulating one fixed compact log-source profile centers its
 Mellin transform at each zero ordinate, but low critical-line frequencies
 sample the profile's subexponential Fourier tail. For an explicit smooth
 infinite-convolution profile, that leakage is exponentially amplified by
-the Gamma normalization, making normalized witnesses exponentially large
+the Gamma normalization, making raw witness norms exponentially large
 along any unbounded simple-zero sequence. This bounds raw witness norms;
 the normalized conditioning effect remains open. Full derivation:
 `research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
