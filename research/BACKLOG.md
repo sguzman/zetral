@@ -69,6 +69,20 @@ is infinite dimensional; seek a stable Gram/frame formula with a rigorous
 tail bound. Details:
 `research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
 
+**HP-95.188 — Biorthogonal witness conditioning:** Burnol's Theorem 6.7
+proof constructs a simple-zero biorthogonal witness from a test Mellin
+transform; its norm gives `lambda_min >= 1/sum ||b_rho||^2`. Determine if
+test functions can be chosen uniformly and derive multiplicity-jet
+witnesses. Prerequisites: HP-95.186/.187 and Mellin Plancherel.
+Information gain: a controlled block condition estimate or proof that this
+construction is quantitatively too weak. Design: optimize compactly
+supported test functions against the exact Mellin norm, analytically before
+interval computation. Dependencies: zeta derivative, Gamma and support
+Paley-Wiener bounds. Acceptance: explicit blockwise/uniform estimate or a
+rigorous obstruction for a stated test class; independently audit
+normalization and conjugation. Details:
+`research/operators/HP95-188-biorthogonal-witness-conditioning-criterion.md`.
+
 **HP-95.187 — Evaluator minimality and conditioning:** Burnol 2004,
 Proposition 2.2/Theorem 3.2, proves the projected zeta evaluators are
 minimal but incomplete for `a<1`. Hence finite Gram blocks of distinct

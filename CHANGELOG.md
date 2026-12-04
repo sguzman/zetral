@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-04 — HP-95.188 biorthogonal witness criterion
+
+Unpacked Burnol's minimality proof for a simple zero: a Mellin transform
+with one selected zero divided out gives an explicit biorthogonal witness.
+The sum of witness norm squares bounds a finite Gram block's least
+eigenvalue. The norm sum has not been bounded uniformly, and the multiple
+zero jet case remains open. Details:
+`research/operators/HP95-188-biorthogonal-witness-conditioning-criterion.md`.
+
 ## 2026-12-04 — HP-95.187 Burnol minimality audit
 
 Checked Burnol's primary source: projected zeta evaluators are minimal but

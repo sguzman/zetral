@@ -1,6 +1,14 @@
 # Research state
 
-## Current checkpoint — HP-95.187
+## Current checkpoint — HP-95.188
+
+Burnol's proof gives, for each simple zero, a Sonine-space biorthogonal
+witness from `s(s-1) theta_hat(s) zeta(s)/(s-rho)`. Its Mellin norm yields
+the finite-block bound `lambda_min >= 1/sum ||b_rho||^2`; no uniform bound
+on these witness norms is known, and multiple-zero jets remain untreated.
+Details: `research/operators/HP95-188-biorthogonal-witness-conditioning-criterion.md`.
+
+## Prior checkpoint — HP-95.187
 
 Burnol's primary-source Theorem 3.2 proves the projected zeta evaluators
 are minimal but incomplete in `K_a` for `a<1`. Thus every finite Gram block

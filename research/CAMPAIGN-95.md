@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.188 — Biorthogonal witness norm criterion
+
+Burnol's minimality proof explicitly constructs, for a simple zero, a
+Sonine vector with Mellin transform zero at the other zeros and nonzero at
+that one. Normalization gives a biorthogonal witness, and its norm bounds
+finite Gram eigenvalues by `lambda_min >= 1/sum ||b_rho||^2`. No uniform
+witness-norm estimate or multiple-zero jet construction is established.
+Details: `research/operators/HP95-188-biorthogonal-witness-conditioning-criterion.md`.
+
+**Next:** seek an admissible uniform choice of compactly supported test
+functions in the witness formula; separately derive jet witnesses if
+multiplicities are retained.
+
 ## HP-95.187 — Literature audit of evaluator minimality
 
 Burnol 2004, Proposition 2.2 and Theorem 3.2, confirms that for `a<1` the
