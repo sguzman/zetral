@@ -72,12 +72,20 @@ Summing the squares gives
 
     lambda_min(Gram(z_j : j in J)) >= 1/sum_(j in J)||b_j||^2. (4)
 
-This is an explicit sufficient conditioning bound. Substituting (3) would
-reduce it to weighted vertical integrals of the selected test functions
-and zeta values/derivatives. The unresolved task is to choose or control
-`theta_rho` uniformly enough that the right side of (4) is useful as `J`
-grows. Separate witnesses are allowed by the theorem but may have very
-large norms.
+This is an explicit sufficient bound for the unnormalized Gram matrix.
+For scale-invariant conditioning, put `d_j=||z_j||`; the normalized
+evaluators `z_j/d_j` have biorthogonal witnesses `d_j b_j`, so the
+corresponding bound is
+
+    lambda_min(normalized Gram) >= 1/sum_(j in J) d_j^2||b_j||^2.
+
+Substituting (3) reduces the raw-scale bound to weighted vertical
+integrals of the selected test functions and zeta values/derivatives, but
+stable normalized conditioning also requires control of `d_j`. The
+unresolved task is to choose or control `theta_rho` and the evaluator norms
+uniformly enough that the scale-invariant bound is useful as `J` grows.
+Separate witnesses are allowed by the theorem but may have very large
+norms.
 
 ## Falsification and limits
 

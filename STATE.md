@@ -1,6 +1,15 @@
 # Research state
 
-## Current checkpoint — HP-95.190
+## Current checkpoint — HP-95.191
+
+Rescaling the finite Gram criterion shows normalized conditioning depends
+on `||z_rho|| ||b_rho||`, not the raw witness norm alone. HP-95.189's raw
+growth therefore does not reject its candidate as a normalized frame
+witness. HP-95.186 supplies finite evaluator norms, but their asymptotics
+remain open. Details:
+`research/operators/HP95-191-scale-invariant-evaluator-conditioning.md`.
+
+## Prior checkpoint — HP-95.190
 
 Independent normalization audit corrected HP-95.188: the completed Mellin
 transform is not unitary; its Gamma completion must be divided out in the
@@ -14,9 +23,9 @@ Tested a natural HP-95.188 witness choice: modulate one fixed compact
 log-source profile by each simple-zero ordinate. A smooth infinite
 convolution profile has Fourier tail bounded below by
 `exp(-C sqrt(gamma)log gamma)`; the completed Mellin Gamma factor then
-forces the normalized witness norm to grow exponentially along any
-unbounded simple-zero sequence. This rejects that fixed-profile family,
-not zero-dependent profiles generally. Details:
+forces the raw witness norm to grow exponentially along any unbounded
+simple-zero sequence. The normalized conditioning effect remains open.
+Details:
 `research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
 
 ## Prior checkpoint — HP-95.188

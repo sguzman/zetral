@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.191 — Scale-invariant evaluator conditioning
+
+Rescaling the finite Gram criterion shows normalized conditioning depends
+on `||z_rho|| ||b_rho||`, not the raw biorthogonal witness norm alone.
+HP-95.189's exponential raw-norm growth therefore does not reject its
+fixed-profile family as a normalized frame witness. HP-95.186 supplies
+finite evaluator diagonals but no asymptotics. Details:
+`research/operators/HP95-191-scale-invariant-evaluator-conditioning.md`.
+
+**Next:** combine the HP-95.186 Fredholm diagonal with the corrected
+HP-95.188 witness norm and estimate their scale-invariant product.
+
 ## HP-95.190 — Completed Mellin norm correction
 
 Corrected HP-95.188's norm formula: the uncompleted right Mellin transform
@@ -20,8 +32,8 @@ Mellin transform at each zero ordinate, but low critical-line frequencies
 sample the profile's subexponential Fourier tail. For an explicit smooth
 infinite-convolution profile, that leakage is exponentially amplified by
 the Gamma normalization, making normalized witnesses exponentially large
-along any unbounded simple-zero sequence. This rejects only that fixed-
-profile family. Full derivation:
+along any unbounded simple-zero sequence. This bounds raw witness norms;
+the normalized conditioning effect remains open. Full derivation:
 `research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
 
 **Next:** investigate zero-dependent profile optimization and whether a

@@ -1,9 +1,10 @@
 # HP-95.189 — Frequency modulation leaves an amplified Mellin tail
 
-Date: 2026-12-04. Status: one candidate family of Burnol biorthogonal
-witnesses is quantitatively rejected. This applies to a fixed compactly
-supported profile modulated to each zero ordinate; it does not rule out
-profiles that depend more substantially on the zero.
+Date: 2026-12-04. Status: the unnormalized witness norms for one
+fixed-profile family are quantitatively bounded below. The family is not
+ruled out as a normalized frame witness, because the corresponding
+evaluator norms have not been included. This applies to a fixed
+compactly-supported profile modulated to each zero ordinate.
 
 ## Question
 
@@ -111,23 +112,25 @@ Restricting (2) to `J` therefore proves, for this fixed profile,
     ||b_rho|| >= exp(pi gamma/4-C sqrt(gamma)log(2+gamma))
                     /(C gamma^(M+3)).                         (4)
 
-For every sufficiently high simple zero, the bound is exponentially
-large. Hence along any unbounded simple-zero sequence this fixed-profile
-witness norm grows exponentially. Their sum in HP-95.188 cannot give a
-useful uniform lower-eigenvalue bound on such a sequence.
+For every sufficiently high simple zero, the unnormalized witness bound
+is exponentially large. Hence along any unbounded simple-zero sequence
+this fixed-profile witness norm grows exponentially. This makes the raw
+HP-95.188 lower-eigenvalue bound weak. It does not decide the normalized
+quantity `||z_rho|| ||b_rho||`; see HP-95.191.
 
 ## Limits and falsification
 
-- This rejects `q_gamma=e^(i gamma x)q_0` for the constructed smooth
-  profile. It is not a lower bound for the optimal witness norm and does
-  not reject arbitrary `theta_rho`.
+- This establishes raw witness growth for `q_gamma=e^(i gamma x)q_0` for
+  the constructed smooth profile. It is not a lower bound for the optimal
+  witness norm and does not reject arbitrary `theta_rho`.
 - The mechanism is low-frequency leakage of a compactly supported Mellin
   source, amplified by the Gamma normalization at a high zero.
 - The bound uses a fixed critical-line interval and standard polynomial
   zeta bounds. It does not use RH, numerical zero locations or simplicity
   beyond the selected witness.
 - The infinite-convolution regularity and product estimates are derived
-  here; no novelty claim, frame theorem or RH conclusion is made.
+  here; no novelty claim, normalized frame theorem or RH conclusion is
+  made.
 
 ## Backlog
 
@@ -147,8 +150,8 @@ useful uniform lower-eigenvalue bound on such a sequence.
 - **Dependencies:** zero ordinates, zeta derivative bounds, and spectral
   concentration estimates for compactly supported functions.
 - **Acceptance:** A rigorous zero-dependent profile bound or a rigorous
-  lower bound for the constrained infimum in (2). Rejection of one fixed
-  profile is not enough.
+  lower bound for the constrained infimum in (2), combined with evaluator
+  norm scaling. Raw witness growth alone does not pass.
 - **Verification:** Independently check the Mellin coordinate change,
   infinite-convolution regularity and lower product bound, and Stirling
   exponents; maintain the stated profile-only scope.

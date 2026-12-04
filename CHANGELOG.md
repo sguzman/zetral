@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.191 scale-invariant Gram conditioning
+
+Rescaled the finite-block witness criterion to unit evaluators. The
+relevant quantity is `||z_rho|| ||b_rho||`; HP-95.189's raw witness-norm
+growth does not establish normalized ill-conditioning. The evaluator
+diagonal asymptotics remain open. Details:
+`research/operators/HP95-191-scale-invariant-evaluator-conditioning.md`.
+
 ## 2026-12-04 — HP-95.190 completed Mellin norm correction
 
 Caught and corrected an HP-95.188 normalization error: the completed
@@ -12,9 +20,9 @@ survives. Details: `research/operators/HP95-190-completed-mellin-norm-correction
 
 Tested frequency modulation of a fixed compact log-source profile in
 Burnol's biorthogonal construction. An explicit smooth profile has a
-subexponential Fourier lower tail, which is exponentially amplified by
-the completed Mellin Gamma normalization at high simple zeros. This rejects
-that fixed-profile family, not zero-dependent optimization. Details:
+subexponential Fourier lower tail, which gives exponentially large raw
+witness norms after Gamma normalization at high simple zeros. The
+scale-normalized conditioning effect remains open. Details:
 `research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
 
 ## 2026-12-04 — HP-95.188 biorthogonal witness criterion

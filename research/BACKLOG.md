@@ -70,19 +70,33 @@ tail bound. Details:
 `research/operators/HP95-183-sonine-projection-evaluator-correction.md`.
 
 **HP-95.189 — Zero-dependent witness optimization:** A fixed-profile
-frequency modulation has exponentially large normalized witnesses because
-of low-frequency leakage amplified by the Gamma factor; this rejects only
-that family. Question: can `theta_rho` adapted to each zero suppress the
-leakage, or is there a support-uncertainty lower bound? Prerequisites:
-HP-95.188/.190 and exact Mellin/Fourier normalization. Information gain: a
-quantitative frame route or a broader obstruction. Design: formulate the
-quadratic minimization of (2) subject to `theta_hat(rho)=1`, then analyze
-the restricted positive operator before finite experiments. Dependencies:
-zero ordinates, support concentration and zeta derivative bounds.
-Acceptance: rigorous profile construction with bounded norms or a lower
-bound for the constrained infimum. Independently check support and Gamma
-tails; the fixed-profile negative result is insufficient. Details:
+frequency modulation has exponentially large raw witness norms because
+of low-frequency leakage amplified by the Gamma factor; its normalized
+conditioning effect remains unknown. Question: can `theta_rho` adapted to
+each zero suppress the leakage, or is there a support-uncertainty lower
+bound? Prerequisites: HP-95.188/.190/.191 and exact Mellin/Fourier
+normalization. Information gain: a quantitative frame route or a broader
+obstruction. Design: formulate the quadratic minimization of (2) subject
+to `theta_hat(rho)=1`, then analyze the restricted positive operator
+before finite experiments. Dependencies: zero ordinates, support
+concentration and zeta derivative bounds. Acceptance: rigorous normalized
+profile construction or a lower bound for the constrained infimum combined
+with evaluator norms. Independently check support and Gamma tails; raw
+witness growth is insufficient. Details:
 `research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
+
+**HP-95.191 — Scale-invariant conditioning:** For `d_rho=||z_rho||`,
+unit-normalizing evaluator vectors changes their global dual witnesses to
+`d_rho b_rho`; hence the frame criterion uses
+`sum d_rho^2||b_rho||^2`. HP-95.189's raw witness growth gives no
+normalized obstruction. Question: estimate this product from the HP-95.186
+Fredholm diagonal and corrected Mellin norm. Prerequisites: HP-95.186/.188-
+.190. Information gain: normalized frame lower bound or obstruction.
+Design: combine exact formulas, then rigorous asymptotics; finite interval
+blocks are diagnostic only. Dependencies: evaluator diagonal and zeta
+derivative bounds. Acceptance: rigorous scale-invariant block estimate.
+Audit scalar normalization. Details:
+`research/operators/HP95-191-scale-invariant-evaluator-conditioning.md`.
 
 **HP-95.188 — Biorthogonal witness conditioning:** Burnol's Theorem 6.7
 proof constructs a simple-zero biorthogonal witness from a test Mellin
