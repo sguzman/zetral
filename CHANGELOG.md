@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-04 — HP-03.62.194 complex zero-jet profiles without RH
+
+Extended the polynomially bounded, bounded-order divisor-jet cutoff result
+from real Xi zeros to the full complex divisor. The fixed off-axis strip
+costs an explicit `b^(-1/4)` in the weighted-step profile; this remains small
+enough for expanding-window residual decay. Finite truncations converge in
+the strong dual. The result remains restricted to explicit mode sums and
+does not classify arbitrary theta-null functionals.
+Details: `research/operators/HP03-62-complex-polynomial-zero-jet-profile.md`.
+
 ## 2026-12-04 — HP-03.62.193 audit of cutoff residual profiles
 
 Audited the fixed- and expanding-window residual estimates, including the

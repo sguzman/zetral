@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-03.62.194 — Unconditional complex zero-jet profiles
+
+For bounded-order zero-jet series over all complex Xi zeros with polynomially
+bounded coefficients, integration by parts and the fixed zero strip give
+the step profile `O(b^(-1/4)(log(2/b))^(J+1))`. Riemann-von Mangoldt
+summability yields strong convergence of finite exact-null truncations.
+Although off-axis roots cost `b^(-1/4)`, the profile is still dominated by
+HP-03.62.187's double-exponential residual on every fixed expanding-window
+ratio `kappa<1`. This removes the RH assumption from HP-03.62.188's explicit
+mode-sum class, not from general null synthesis. Full derivation:
+`research/operators/HP03-62-complex-polynomial-zero-jet-profile.md`.
+
 ## HP-03.62.193 — Audit of expanding-window cutoff residual
 
 HP-03.62.187's fixed- and expanding-window estimates survive a scoped
