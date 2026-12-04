@@ -1,16 +1,21 @@
 # Research state
 
-## Current checkpoint — HP-95.204
+## Current checkpoint — HP-95.205
 
-For every sequence `a_n->1-` and every positive dilation scale `c_n`,
-unit vectors in `D_(c_n)K0(a_n)` converge weakly to zero. Finite positive
-scale limits follow from HP-95.199; scales tending to zero or infinity
-send one support gap to infinity. Thus no multiplicative dilation retains
-a fixed nonzero defect direction in ambient `L2`. Details:
-`research/operators/HP95-204-all-dilation-transports-escape-weakly.md`.
+For unit vectors `y_a` with Mellin-Fourier representatives `Y_a`, a
+measurable unimodular spectral multiplier commuting with the dilation
+generator can produce a strong limit exactly when `|Y_a|` converges strongly
+in `L2`. This gives the precise next test for the normalized HP-95.182
+deficiency line. The actual moduli are not yet controlled because the
+projected-evaluator correction in `q_a` lacks a tail/frame bound. Details:
+`research/operators/HP95-205-mellin-phase-transport-criterion.md`.
 
-**Next:** close pure multiplicative dilations as a transport route and
-investigate a genuinely different domain-compatible construction.
+**Prior checkpoint — HP-95.204:** every multiplicative dilation sequence
+forces unit vectors in the transported `K0(a)` spaces weakly to zero.
+Details: `research/operators/HP95-204-all-dilation-transports-escape-weakly.md`.
+
+**Next:** determine whether the actual normalized projected-power Mellin
+moduli are Cauchy; then test domain and Green-form convergence if they are.
 
 ## Prior checkpoint — HP-95.203
 

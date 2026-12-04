@@ -177,6 +177,19 @@ projection consequence without claiming a quantitative rate. Next: seek a
 non-dilation transport that explicitly maps domains and Green forms.
 Details: `research/operators/HP95-204-all-dilation-transports-escape-weakly.md`.
 
+**HP-95.205 — Mellin spectral-phase transport:** For a normalized deficiency
+line `y_a`, commuting phase multipliers `m_a(A)` preserve the ambient
+dilation generator and each-scale Green form. A nonzero strong line limit is
+possible exactly when the Mellin spectral moduli `|FW y_a|` converge
+strongly. The general criterion is proved, but the actual moduli are
+unresolved because the projected-evaluator correction in `q_a` lacks a
+quantitative bound. Prerequisites: HP-95.182/.183/.186/.199/.204. Next derive
+or refute Cauchy convergence of the normalized moduli using the Fredholm and
+evaluator formulas. Acceptance: a rigorous estimate/counterexample for the
+actual `q_a`, not an abstract phase-selection argument. If convergence
+holds, separately prove full transported-domain and Green-form limits.
+Details: `research/operators/HP95-205-mellin-phase-transport-criterion.md`.
+
 **HP-95.203 — Collapse after support-normalizing dilation:** The unitary
 `D_(1/a)` fixes the physical support gap but sends the cosine-transform gap
 to `a^2`; the Mellin zero jets are unchanged. These transported spaces are

@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.205 — Mellin spectral-phase transport criterion
+
+For `y_a=q_a/||q_a||` from HP-95.182, write `Y_a=FW y_a` in the Mellin
+Fourier representation of the dilation generator. Any measurable phase
+multiplier `m_a(A)` is unitary, preserves `Dom(A)`, and carries the operator
+domain and Green form at each scale. Such multipliers can produce a nonzero
+strong defect-line limit if and only if `|Y_a|` converges strongly in `L2`.
+The exact proof and scope are in
+`research/operators/HP95-205-mellin-phase-transport-criterion.md`.
+
+The criterion is derived, but the actual normalized moduli are unresolved:
+HP-95.183/.186 express the vector using a Fredholm Sonine projection and an
+infinite projected-evaluator correction, for which no norm-tail/frame bound
+is known. Next test Cauchy convergence of those moduli. Even a positive
+answer would only converge one defect line; full domain, resolvent, and
+spectral correspondence remain separate obligations. Pure multiplicative
+dilations are closed by HP-95.204.
+
 ## HP-95.204 — Every multiplicative dilation sends the defect channel weakly to zero
 
 For arbitrary `a_n->1-`, positive dilation scales `c_n`, and unit vectors
