@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.206 — Endpoint collapse is insufficient for phase transport
+
+HP-95.199's nested strong-projection collapse does not determine whether
+the normalized deficiency line satisfies HP-95.205's Mellin-modulus Cauchy
+criterion. Two explicit orthonormal tail-space models give opposite
+outcomes: one has constant modulus removable by a spectral phase, and the
+other has disjoint moduli that no phase can make strongly convergent. Full
+countermodels and scope are in
+`research/operators/HP95-206-endpoint-collapse-does-not-control-phase-moduli.md`.
+
+This is a limitation on the inference, not a counterexample for `K0(a)`.
+It confirms that the actual projected-evaluator correction must be
+quantitatively controlled. Next seek a norm-tail or frame estimate for the
+infinite correction in HP-95.183/.186; finite Gram truncations alone do not
+pass acceptance.
+
 ## HP-95.205 — Mellin spectral-phase transport criterion
 
 For `y_a=q_a/||q_a||` from HP-95.182, write `Y_a=FW y_a` in the Mellin

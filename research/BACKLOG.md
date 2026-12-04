@@ -190,6 +190,16 @@ actual `q_a`, not an abstract phase-selection argument. If convergence
 holds, separately prove full transported-domain and Green-form limits.
 Details: `research/operators/HP95-205-mellin-phase-transport-criterion.md`.
 
+**HP-95.206 — Test the endpoint-collapse inference:** Strong collapse of
+nested subspace projections alone does not decide phase transport. Two
+orthonormal tail-space models demonstrate constant moduli that can be
+rephased and disjoint moduli that cannot. This is not an example in the
+actual Sonine/co-Poisson spaces. The next required input is a zeta-specific
+norm-tail/frame estimate for HP-95.183/.186's projected-evaluator correction.
+Acceptance: estimate or counterexample for the actual correction, not a
+generic Hilbert-space model. Details:
+`research/operators/HP95-206-endpoint-collapse-does-not-control-phase-moduli.md`.
+
 **HP-95.203 — Collapse after support-normalizing dilation:** The unitary
 `D_(1/a)` fixes the physical support gap but sends the cosine-transform gap
 to `a^2`; the Mellin zero jets are unchanged. These transported spaces are

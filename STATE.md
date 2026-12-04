@@ -1,21 +1,21 @@
 # Research state
 
-## Current checkpoint — HP-95.205
+## Current checkpoint — HP-95.206
 
-For unit vectors `y_a` with Mellin-Fourier representatives `Y_a`, a
-measurable unimodular spectral multiplier commuting with the dilation
-generator can produce a strong limit exactly when `|Y_a|` converges strongly
-in `L2`. This gives the precise next test for the normalized HP-95.182
-deficiency line. The actual moduli are not yet controlled because the
-projected-evaluator correction in `q_a` lacks a tail/frame bound. Details:
+Strong projection collapse of nested subspaces does not determine the
+normalized Mellin spectral modulus: orthonormal tail-space countermodels
+give both phase-correctable and phase-obstructed outcomes. Thus HP-95.199
+cannot settle HP-95.205 without zeta-specific estimates. Details:
+`research/operators/HP95-206-endpoint-collapse-does-not-control-phase-moduli.md`.
+
+**Prior checkpoint — HP-95.205:** phase-only strong convergence of the
+normalized deficiency line is equivalent to strong convergence of its
+Mellin spectral modulus. Details:
 `research/operators/HP95-205-mellin-phase-transport-criterion.md`.
 
-**Prior checkpoint — HP-95.204:** every multiplicative dilation sequence
-forces unit vectors in the transported `K0(a)` spaces weakly to zero.
-Details: `research/operators/HP95-204-all-dilation-transports-escape-weakly.md`.
-
-**Next:** determine whether the actual normalized projected-power Mellin
-moduli are Cauchy; then test domain and Green-form convergence if they are.
+**Next:** derive a norm-tail or frame estimate for the actual
+projected-evaluator correction in HP-95.183/.186, then apply the HP-95.205
+criterion to the normalized deficiency line.
 
 ## Prior checkpoint — HP-95.203
 
