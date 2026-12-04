@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.145 conditional spectral reduction
+
+Proved that if a single self-adjoint extension contains all value-evaluators
+as eigenvectors, their closed span reduces the operator and carries a
+pure-point restriction. The lemma does not establish inclusion or account
+for analytic zero multiplicities. Details:
+`research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
+
 ## 2026-12-03 — HP-95.144 kernel reduction
 
 Combined the exact evaluator Gram decomposition and Fredholm formulas with

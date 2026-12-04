@@ -13,6 +13,13 @@ zero-independent identity/asymptotic proving nonconstancy or a common
 parameter, and resolve simultaneous vanishing. Finite agreement is not
 spectral correspondence.
 
+**HP-95.145 multiplicity gate:** Conditional on a common extension
+parameter, identify whether the value-evaluator span equals Burnol's full
+evaluator subspace when zeros are multiple, and determine whether the
+restricted pure-point spectrum can encode analytic zero orders. The
+resolvent reduction alone sees only distinct value-evaluator vectors.
+Details: `research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
+
 **HP-95.143 criterion (derived):** The compression equation is automatic
 for each evaluator eigenvector; the remaining domain condition is scalar.
 Its parameter expression is reduced to the full evaluator-kernel derivative

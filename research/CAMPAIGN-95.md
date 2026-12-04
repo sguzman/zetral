@@ -2,6 +2,14 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.145 — Conditional reduction on the evaluator span
+
+The resolvent shows that if one `A_d` contains all value-evaluators as
+eigenvectors, their closed span reduces it and carries a pure-point
+self-adjoint restriction. This gives the spectral step conditional on the
+common-parameter gate, but does not encode analytic zero multiplicity.
+Full lemma: `research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
+
 ## HP-95.144 — Kernel form of the extension parameter
 
 HP-95.24–.26 express the HP-95.143 scalar condition as a logarithmic

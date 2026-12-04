@@ -1,5 +1,14 @@
 # Research state
 
+## HP-95.145 — Conditional spectral reduction (2026-12-03)
+
+If one self-adjoint `A_d` contains every value-evaluator as an eigenvector,
+the resolvent preserves their closed span, making it a reducing subspace
+with a pure-point self-adjoint restriction. This would force RH for the
+included zeros, but it does not encode analytic zero multiplicities, and no
+common parameter is known. Full lemma:
+`research/operators/HP95-145-resolvent-reduction-on-evaluator-span.md`.
+
 ## HP-95.144 — Kernel form of the extension parameter (2026-12-03)
 
 Combining HP-95.24–.26 with HP-95.143 expresses the forced extension
