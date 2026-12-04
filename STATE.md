@@ -1,6 +1,19 @@
 # Research state
 
-## Current checkpoint — HP-95.207
+## Current checkpoint — HP-95.208
+
+Gram orthogonalization decomposes the evaluator projection tail into exact
+nonnegative innovation energies. Finite partial sums rigorously lower-bound
+the tail and can falsify a proposed `N(a)` if an upper bound on `||q_a||` is
+known; they do not upper-bound the infinite remainder. The actual zeta-family
+tail and residual norm remain uncontrolled. Details:
+`research/operators/HP95-208-evaluator-tail-increment-test.md`.
+
+**Next:** determine whether HP-95.186 admits explicit target/evaluator Gram
+data and a useful rigorous bound on `||q_a||`; otherwise pivot to a distinct
+operator route instead of extending finite-block identities.
+
+## Prior checkpoint — HP-95.207
 
 For the HP-95.183 projected-evaluator correction, the normalized Mellin
 modulus error from truncating to N evaluators is at most

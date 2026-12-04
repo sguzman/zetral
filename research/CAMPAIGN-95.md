@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.208 — Exact evaluator increments as a one-sided tail test
+
+For the nested finite projected-evaluator spans, Gram orthogonalization
+decomposes the omitted projection energy exactly as
+`delta_(a,N)^2 = sum_(j>N) |<x_a,h_(a,j)>|^2/||h_(a,j)||^2`, where `h_(a,j)`
+is the innovation of evaluator `j` against its predecessors. Every finite
+partial sum is a lower bound and can falsify a proposed relative-tail cutoff
+if a suitable upper bound on `||q_a||` is known. No finite partial sum bounds
+the remaining tail from above. This does not supply the still-missing uniform
+estimate. Derivation and exact scope:
+`research/operators/HP95-208-evaluator-tail-increment-test.md`.
+
+**Next:** obtain explicit evaluator and target Gram data together with a
+rigorous bound on `||q_a||`; test a specific `N(a)` via the lower-bound
+criterion, or prove a full-family upper bound. If neither analytic input is
+available, pivot to a distinct operator-construction route rather than
+repeating finite Gram identities.
+
 ## HP-95.207 — Relative evaluator-tail criterion
 
 For finite projected-evaluator spans `G_(a,N) subset G_a`, the normalized
