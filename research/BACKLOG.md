@@ -13,20 +13,22 @@ Arb evaluation before asserting full image. Details:
 `research/operators/HP95-127-residue-domain-image-at-half.md`.
 
 - **Question/hypothesis:** determine the image of the remaining `R A_0k`
-  derivative coordinate and Green-boundary trace, then test the full
-  quotient defect.
+  residue coordinate at `a=1/2`; characterize the joint image with the
+  Green-boundary trace and test the full quotient defect.
 - **Prerequisites/dependencies:** HP-95.113, .118-.127; actual operator
   domain and weighted adjoint equations.
-- **Information gain/design:** exploit full surjectivity of `Rk` at
-  `a=1/2` if it is restored by a corrected certificate; meanwhile derive
-  the image criterion without assuming surjectivity and retain `K0`.
+- **Information gain/design:** HP-95.136 settles `R A_0(D_K)=P1`
+  generically when both parity projections survive. At `a=1/2`, use the
+  corrected Arb witness for `R(D_K)` and retain the `K0` Green residual in
+  the joint-image criterion.
 - **Acceptance/verification:** characterize the actual data image and prove
   full defect vanishing or produce an admissible pair with nonzero defect.
 
 **HP-95.128 central adjoint-mode exclusion (2026-12-03):** The known center
 evaluator is nonzero on `K0`, whereas `P_K(P1)` is orthogonal to `K0`; hence
 that adjoint mode cannot obstruct the projected derivative channel, at any
-`0<a<1`. Other even and odd modes remain open.
+`0<a<1`. HP-95.136 identifies it as the entire adjoint kernel, so no other
+even or odd adjoint-kernel modes remain to test.
 
 **HP-95.134 center-jet disposition (2026-12-03):** The full finite center
 Mellin-jet family is independent and forms an adjoint Jordan chain. Only
@@ -36,18 +38,19 @@ derivative is generalized, not a kernel mode. Details:
 
 **HP-95.135 finite-codimension reduction (2026-12-03):**
 `ker(S_K^*)` is parity-preservingly isomorphic to `ker(S_L^*)` through the
-invertible local-constant Riesz block. The remaining task is to characterize
-the larger-space adjoint kernel, especially its odd component. Proof:
-`research/operators/HP95-135-finite-codimension-adjoint-kernel-reduction.md`.
+invertible local-constant Riesz block. HP-95.136 now identifies both
+kernels as the central evaluation line and reduces the derivative-coordinate
+obstruction to the zero-projection residue directions. Proofs:
+`research/operators/HP95-135-finite-codimension-adjoint-kernel-reduction.md`,
+`research/operators/HP95-136-range-of-L-space-Euler-generator.md`.
 
-- **Question/hypothesis:** characterize the remaining `ker(S_K^*)`, with
-  special attention to odd parity, and decide whether it intersects
-  `P_K(P1)`.
+- **Question/hypothesis:** at `a=1/2`, does either parity line of `P1`
+  lie in `K_a^perp`, and what is the resulting derivative-coordinate image?
 - **Prerequisites/dependencies:** HP-95.121, .122, .127, .128, .133-.135;
   the weighted Mellin source equation and domain adjoint characterization.
-- **Information gain/design:** characterize the parity components of
-  `ker(S_L^*)` in the log-coordinate model, then transfer through HP-95.135.
-  Use the co-Poisson three-moment witness to remove the known central mode.
+- **Information gain/design:** use the corrected Arb Mellin witness for
+  strict upper bounds on `alpha_±`, then apply HP-95.136; retain the `K0`
+  Green form in the quotient-symmetry calculation.
 - **Acceptance/verification:** exact description of the relevant kernel
   components or a rigorous nonzero intersection witness, with domain
   regularity and completeness justified.

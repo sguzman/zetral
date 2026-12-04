@@ -1,5 +1,22 @@
 # Research state
 
+## HP-95.136 — Exact generator range and adjoint kernel (2026-12-03)
+
+For the dense restriction on `L_a`, `Ran(S_L)` equals the kernel of center
+Mellin evaluation. The converse is proved by dividing the log-Fourier
+transform by `tau`, then checking both local-constant conditions from the
+Euler ODE. Hence `ker(S_L^*)` is exactly the central-evaluator Riesz line.
+HP-95.135 transfers this to `K_a`; HP-95.121/.128 reduce the derivative
+boundary obstruction to `P1 intersect K_a^perp`, i.e. only parity lines
+with zero Sonine projection. Combining HP-95.131, the derivative coordinate
+is onto `P1` for an open dense, full-measure set of scales. The value at
+`a=1/2` remains open. Manual, conditional operator derivation; full proof:
+`research/operators/HP95-136-range-of-L-space-Euler-generator.md`.
+
+Next combine the generic derivative-coordinate result with the unresolved
+`K0` Green residual and rank-two quotient form; separately restore the
+corrected half-scale interval check when local Nix is available.
+
 ## HP-95.135 — Finite-codimension adjoint-kernel reduction (2026-12-03)
 
 For `S_L=A_0|_(Dom(A_0) intersect L_a)` and
@@ -11,8 +28,8 @@ parity-preserving isomorphism `ker(S_L^*) ≅ ker(S_K^*)`, all scales.
 This reduces but does not classify the kernel. Manual operator proof;
 full note: `research/operators/HP95-135-finite-codimension-adjoint-kernel-reduction.md`.
 
-Next characterize `ker(S_L^*)` in log coordinates or from the weighted
-Mellin source equation; transfer parity components via the isomorphism.
+HP-95.136 resolves this larger-space kernel exactly; the full quotient
+defect still includes the `K0` Green residual.
 
 ## HP-95.134 — Finite center-jet span in the adjoint kernel (2026-12-03)
 

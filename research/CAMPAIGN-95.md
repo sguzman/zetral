@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.136 — Exact range of the Euler generator on `L_a`
+
+The all-scale range of `S_L=A_0|_(Dom(A_0) intersect L_a)` is exactly the
+kernel of center Mellin evaluation. Sufficiency divides the log-Fourier
+transform by `tau`; the resulting `H1` vector solves the Euler equation,
+and the two local-constant conditions follow from the physical ODE and
+cosine anticommutation. Thus `ker(S_L^*)` is precisely the central
+evaluation line. HP-95.135 transfers it to `K_a`; using HP-95.128, the
+derivative-coordinate obstruction reduces to residue lines annihilated by
+`P_K`. HP-95.131 makes that coordinate onto `P1` for generic scales, but
+not yet at `a=1/2`. Manual conditional derivation:
+`research/operators/HP95-136-range-of-L-space-Euler-generator.md`.
+
+Next pair this generic coordinate result with the `K0` Green form and
+rank-two term in the full quotient defect.
+
 ## HP-95.135 — Reduce the adjoint kernel by the local-constant boundary map
 
 The adjoint kernel for the restriction to `K_a=ker Gamma` is exactly the
@@ -13,8 +29,8 @@ correction. This is all-scale and manual; it reduces but does not solve the
 kernel classification. Full proof:
 `research/operators/HP95-135-finite-codimension-adjoint-kernel-reduction.md`.
 
-Next solve or bound the parity components of `ker(S_L^*)` in the weighted
-Mellin/log-coordinate model.
+HP-95.136 resolves this larger-space kernel exactly; the quotient defect
+remains open.
 
 ## HP-95.134 — Center-jet span kernel classification
 
