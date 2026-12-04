@@ -15,24 +15,26 @@ subspace, not for arbitrary strong-dual nulls, and gives no step-profile or
 operator result. Full proof:
 `research/operators/HP03-62-tempered-null-strong-synthesis.md`.
 
-**Next investigation — non-tempered smooth null synthesis:** For the smooth
-null functions supplied by HP-03.62.168, determine whether any useful
-sub-double-exponential growth condition plus exact nullity implies strong
-approximation by finite divisor modes, or construct a counterexample.
-Prerequisites: HP-03.62.30–.34, .168, .170, .187, and .189. Experimental
-design: compare the analytic convolution strip and Fourier-boundary
-arguments in the growth classes already in HP-03.62.31/.32/.70 with the
-strong-dual mollification topology; explicitly test whether frequency
-cutoffs can be defined without a tempered Fourier transform. Attempt
-counterexamples from the known non-tempered zero-kernel carriers and audit
-whether they actually satisfy the full theta-null equation. Acceptance:
-a theorem for a stated growth class or an exact null counterexample outside
-the finite-mode closure, with continuity and topology proved. Verification:
-separate regularized/mollified approximations from finite exact-null sums;
-no RH, predual synthesis, or operator conclusion follows automatically.
-Expected information gain is high because this isolates the only remaining
-strong-dual synthesis class after HP-03.62.189; tractability is uncertain,
-so pivot if the growth methods fail to transfer.
+**Next investigation — faster-than-exponential smooth null synthesis:**
+HP-03.62.40 already proves strong-dual synthesis for continuous null
+features of at most exponential growth; HP-03.62.189 proves it for tempered
+distributions. For the smooth regularizations supplied by HP-03.62.168,
+determine whether a useful growth class strictly between exponential and
+double-exponential yields strong approximation by finite divisor modes, or
+construct an exact null counterexample. Prerequisites: HP-03.62.30–.34,
+.40, .168, .170, .187, and .189. Experimental design: compare the analytic
+convolution-strip and Fourier-boundary arguments in HP-03.62.31/.32/.70
+with the strong-dual mollification topology; test whether a Fourier cutoff
+or another spectral regularization exists without a tempered Fourier
+transform. Attempt counterexamples from existing non-tempered zero-kernel
+carriers and verify the full theta-null equation. Acceptance: a theorem for
+a stated faster-than-exponential growth class or an exact null
+counterexample outside the finite-mode closure, with continuity and
+topology proved. Verification must distinguish regularized approximations
+from finite exact-null sums; no RH or operator conclusion follows.
+Information gain is high because this isolates the growth gap after HP-03.62.40
+and .189; tractability is uncertain, so pivot if current tools do not
+transfer.
 
 **HP-03.62.188 — Polynomial zero-jet strong tails (proved under RH):**
 Bounded-order zero-jet sums with polynomially bounded coefficients have

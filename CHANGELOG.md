@@ -7,8 +7,9 @@ theta-null distribution is a strong `T_theta'` limit of finite exact
 zero-jet modes. Compact frequency cutoffs converge strongly in `S'`, and
 LF regularity transfers convergence to Zetral's test-space dual. This does
 not cover non-tempered nulls or establish predual synthesis, RH, or an
-operator correspondence. The active synthesis gap is now explicitly the
-non-tempered smooth nullspace.
+operator correspondence. Together with HP-03.62.40, this locates the
+remaining smooth synthesis gap in faster-than-exponential but
+sub-double-exponential growth.
 Details: `research/operators/HP03-62-tempered-null-strong-synthesis.md`.
 
 ## 2026-12-03 — HP-03.62.188 polynomial divisor-jet strong tails

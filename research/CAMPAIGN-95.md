@@ -12,9 +12,14 @@ smooth nullspace, quantitative cutoff profiles, predual synthesis, and
 operator correspondence open. Full proof and topology transfer:
 `research/operators/HP03-62-tempered-null-strong-synthesis.md`.
 
-**Next:** attack the remaining non-tempered smooth null solutions from
-HP-03.62.168, with an explicit growth class or a counterexample to strong
-divisor-mode approximation. The theorem above does not resolve this gate.
+Together with HP-03.62.40, which proves strong-dual synthesis for continuous
+null features of at most exponential growth, this leaves the smooth
+faster-than-every-exponential but sub-double-exponential regularizations
+from HP-03.62.168 outside the covered classes.
+
+**Next:** attack that precise growth gap, with a theorem for a stated class
+or an exact null counterexample to strong divisor-mode approximation. The
+tempered theorem above does not resolve it.
 
 ## HP-03.62.188 — Polynomial zero-jet profile and strong tails
 

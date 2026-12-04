@@ -11,10 +11,15 @@ It does not assume RH or control non-tempered null elements, step profiles,
 predual synthesis, or a spectral operator. Full argument:
 `research/operators/HP03-62-tempered-null-strong-synthesis.md`.
 
-**Next question:** determine whether the smooth non-tempered null functions
-left by HP-03.62.168 can be approximated strongly by finite divisor modes, or
-construct an exact null solution outside their strong closure. The remaining
-gap is now specifically non-tempered; do not infer an operator result.
+Combined with HP-03.62.40, which covers continuous null features of at most
+exponential growth in the same strong-dual topology, the unresolved regularized
+class is smooth null functions growing faster than every exponential but
+still sub-double-exponentially. HP-03.62.168 supplies such smooth
+regularizations but no divisor-mode approximation for them.
+
+**Next question:** determine whether that faster-than-exponential smooth
+null class is strongly approximated by finite divisor modes, or construct an
+exact null counterexample. Do not infer an operator result.
 
 ## HP-03.62.188 — Polynomial zero-jet profile and strong tails
 
