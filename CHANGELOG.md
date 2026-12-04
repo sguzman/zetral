@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.153 small-window pole obstruction
+
+Computed the endpoint-pole residue of `H_0` from the residue Riesz vector
+and used the small-window Fredholm expansion to prove it is nonzero for all
+sufficiently small scales. This rules out Burnol's Sonine quotient route
+there, but does not decide the zeta-zero divisor condition.
+Details: `research/operators/HP95-153-small-window-pole-obstruction.md`.
+
 ## 2026-12-03 — HP-95.152 explicit Fredholm formula for `H_0`
 
 Combined the center derivative of the full evaluator kernel with its

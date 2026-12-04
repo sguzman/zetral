@@ -6,6 +6,14 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.153 Sonine-class gate (small scales, negative):** The residue
+`Res_1 H_0` is nonzero for every sufficiently small `a`, by the asymptotic
+of `m_1'(1/2)+2m_1(1/2)`. So `H_0` is not an entire Sonine Mellin transform
+there, and Burnol's quotient proposition cannot apply. At moderate/large
+scales the residue may vanish; even then support conditions remain. Next
+prioritize direct divisor/Fredholm analysis. Details:
+`research/operators/HP95-153-small-window-pole-obstruction.md`.
+
 **HP-95.152 explicit `H_0` kernel/literature audit (derived):** The target
 is `2E_a'(1/2)A_a(s)` plus a rank-two Fredholm correction. Burnol's
 Theorem 7.7 and Remark 19 give the structure-function term compatible

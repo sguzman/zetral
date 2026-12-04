@@ -1,5 +1,15 @@
 # Research state
 
+## HP-95.153 — Small-window pole obstruction
+
+The pole residue satisfies `Res_(s=1)H_0=(1/2)overline(m_1'(1/2)+2m_1(1/2))`.
+HP-95.129/.26's small-window expansions give
+`m_1'+2m_1=-2G(1/2)a^(-1/2)[-log(a)+G'/G+4+O(a^5|log a|)]`, hence it is
+nonzero for all sufficiently small `a`. Thus `H_0` is not entire, and
+Burnol's Sonine quotient theorem is unavailable in this range. This does
+not refute its zero-divisor condition. Full proof:
+`research/operators/HP95-153-small-window-pole-obstruction.md`.
+
 ## HP-95.152 — Fredholm formula for `H_0`
 
 Using the rank-two Gram decomposition and `E_a=A_a-iB_a`, `H_0(s)` equals

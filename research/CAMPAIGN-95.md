@@ -2,6 +2,15 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.153 — Small-scale obstruction to the Sonine route
+
+The exact endpoint-pole coefficient of `H_0` is the Fredholm scalar
+`(1/2)overline(m_1'(1/2)+2m_1(1/2))`; its small-window asymptotic is
+nonzero due to the leading `-log(a)` term. Hence `H_0` is not a Sonine
+transform for all sufficiently small scales, though this does not decide
+the zero-divisor condition. Details:
+`research/operators/HP95-153-small-window-pole-obstruction.md`.
+
 ## HP-95.152 — Explicit kernel formula for `H_0`
 
 The center-kernel combination simplifies to `2E_a'(c)A_a(s)` plus the
