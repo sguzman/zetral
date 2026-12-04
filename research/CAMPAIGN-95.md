@@ -2,16 +2,16 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
-## HP-03.62.188 — Polynomial zero-mode profile and strong tails
+## HP-03.62.188 — Polynomial zero-jet profile and strong tails
 
-Under RH, the polynomially weighted real-zero evaluation families from
-HP-03.62.184 have fixed step order `d+2`, continuity profile
-`O_d(log(2/b))`, and finite divisor-mode truncations converging strongly in
-`T_theta'`. Consequently their compact-cutoff residuals vanish uniformly
-for `|t|<=kappa R`, each fixed `kappa<1`. This is divisor-supported and does
-not show that arbitrary theta-null functionals have such profiles or that
-dual null-mode approximation implies predual translate synthesis. Full
-derivation: `research/operators/HP03-62-polynomial-divisor-mode-strong-tail.md`.
+Under RH, bounded-order zero-jet sums with polynomially bounded
+coefficients have step order `d+2` and profile
+`O((log(2/b))^(J+1))`. Their finite divisor-jet truncations converge
+strongly in `T_theta'`, and their compact-cutoff residuals vanish uniformly
+for `|t|<=kappa R`, each fixed `kappa<1`. This remains a divisor-supported
+subclass; it neither controls arbitrary null functionals nor proves
+predual synthesis. Full derivation:
+`research/operators/HP03-62-polynomial-divisor-mode-strong-tail.md`.
 
 **Next question:** obtain a step-profile bound from the exact null equation
 for a general strong-dual null functional, or construct a null functional

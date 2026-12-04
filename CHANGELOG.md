@@ -1,10 +1,10 @@
 # Research history
 
-## 2026-12-03 — HP-03.62.188 polynomial divisor-mode strong tails
+## 2026-12-03 — HP-03.62.188 polynomial divisor-jet strong tails
 
-For RH-conditional polynomially weighted zero-measure functionals, derived
-an explicit `O(log(1/b))` step-continuity profile, proved finite exact-null
-mode truncations converge strongly, and applied HP-187 to obtain
+For RH-conditional bounded-order zero-jet sums with polynomially bounded
+coefficients, derived a polylogarithmic step profile, proved finite
+exact-null truncations converge strongly, and applied HP-187 to obtain
 expanding-window cutoff residual decay for every fixed `kappa<1`. This is a
 divisor-supported subclass result only; arbitrary null synthesis remains
 open.

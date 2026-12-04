@@ -1,14 +1,15 @@
 # Research state
 
-## HP-03.62.188 — Polynomial zero-mode profile and strong tails
+## HP-03.62.188 — Polynomial zero-jet profile and strong tails
 
-Under RH, polynomially weighted real-zero evaluation sums have fixed
-continuity order `d+2` and step constants `O_d(log(2/b))`. Their finite
-divisor-mode truncations converge strongly in `T_theta'`; applying HP-187
-then gives cutoff residuals tending to zero uniformly on every expanding
-window `|t|<=kappa R`, `kappa<1`. This is an explicit divisor-supported
-subclass, not a consequence of theta-nullness for arbitrary dual elements.
-It does not prove predual synthesis or operator correspondence. Full note:
+Under RH, bounded-order zero-jet sums with polynomially bounded
+coefficients have fixed continuity order `d+2` and step constants
+`O((log(2/b))^(J+1))`. Finite divisor-jet truncations converge strongly in
+`T_theta'`; their HP-187 cutoff residuals vanish uniformly on every
+expanding window `|t|<=kappa R`, `kappa<1`. This is an explicit
+divisor-supported subclass, not a consequence of theta-nullness for
+arbitrary dual elements. It does not prove predual synthesis or operator
+correspondence. Full note:
 `research/operators/HP03-62-polynomial-divisor-mode-strong-tail.md`.
 
 **Next question:** derive this step-profile control from the theta-null

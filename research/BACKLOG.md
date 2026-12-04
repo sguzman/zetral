@@ -6,13 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-03.62.188 — Polynomial zero-mode strong tails (proved under RH):** For
-the explicit divisor-supported functionals with coefficients
-`m_gamma(1+gamma^2)^(d/2)`, the step continuity order is `d+2`, constants
-grow only as `O_d(log(2/b))`, and finite divisor-mode truncations converge
-strongly. Thus HP-187's cutoff residual vanishes on `|t|<=kappa R` for
-every fixed `kappa<1`. This does not prove `N=S^perp` or apply to arbitrary
-null functionals. Full note:
+**HP-03.62.188 — Polynomial zero-jet strong tails (proved under RH):**
+Bounded-order zero-jet sums with polynomially bounded coefficients have
+fixed continuity order `d+2`, step profile
+`O((log(2/b))^(J+1))`, and finite divisor-jet truncations converging
+strongly. HP-187's cutoff residual therefore vanishes on `|t|<=kappa R`
+for every fixed `kappa<1`. This does not prove `N=S^perp` or apply to
+arbitrary null functionals. Full note:
 `research/operators/HP03-62-polynomial-divisor-mode-strong-tail.md`.
 
 **HP-95.157 polynomial-Hardy quotient bound (derived, conditional):** If
@@ -41,9 +41,10 @@ the cutoff estimate with explicit `C_b,N_b`; try to control it from the
 null equation and approximate-identity family. Falsification check: the
 ambient Gevrey functional `exp(exp(x))` has a direct order-zero continuity
 majorant at least `c sqrt(b) exp(1/(4b))`, but is not null, so it blocks
-topology-only claims without answering the constrained problem. Expected information gain: a
-global translate residual estimate usable in a tail-correction theorem, or
-a precise obstruction. Acceptance: theorem or counterexample in the exact
+topology-only claims without answering the constrained problem. Expected
+information gain: a global translate residual estimate usable in a
+tail-correction theorem, or a precise obstruction. Acceptance: theorem or
+counterexample in the exact
 strong-dual nullspace; compact-parameter convergence alone does not pass.
 Verification: audit step embeddings, derivative orders, and constants, and
 do not infer spectral synthesis or operator correspondence from the bound.
