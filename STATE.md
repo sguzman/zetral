@@ -6,10 +6,11 @@ The source annihilator equation also proves that `C=K_a∩P_a^perp` is
 generator-invariant on its own operator domain: `q_(A0c)=-i q_c'`, and a
 distribution vanishing on the source interval has derivative vanishing
 there. Together with HP-95.12 this makes both `K0` and `C` invariant
-individually. An explicit periodic-derivative counterexample shows this
-still does not imply domain splitting: two non-domain channel vectors can
-sum to a domain vector. Thus the actual Zetral Green-trace range remains
-the decision point. Details: `research/operators/HP95-175-invariant-channels-domain-coupling.md`.
+individually. A parity-compatible periodic-derivative counterexample shows
+this still does not imply domain splitting: two reflection-stable,
+non-domain channel vectors sum to an even domain vector. Thus the actual
+Zetral Green-trace range remains the decision point. Details:
+`research/operators/HP95-175-invariant-channels-domain-coupling.md`.
 
 ## Prior checkpoint — HP-95.174
 

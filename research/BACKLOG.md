@@ -8,8 +8,9 @@ analytic theorems and from any RH implication.
 
 **HP-95.175 — Invariant channels do not decide domain splitting:** The
 weighted source annihilator shows `C=K_a intersect P_a^perp` is invariant
-under `A0` on its domain, as is `K0`. A periodic derivative counterexample
-falsifies the general inference that such invariance forces a split domain.
+under `A0` on its domain, as is `K0`. A parity-compatible periodic
+derivative counterexample falsifies the inference that this forces a split
+domain, even when both channels and the coupled vector are parity-stable.
 The Zetral Green-trace range is still unknown. Full argument and negative
 control: `research/operators/HP95-175-invariant-channels-domain-coupling.md`.
 

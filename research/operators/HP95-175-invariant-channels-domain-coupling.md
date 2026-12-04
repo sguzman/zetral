@@ -42,29 +42,37 @@ Equation (1) does not imply
       = (Dom(A0) intersect K0) orthogonal-sum
         (Dom(A0) intersect C).
 
-For a concrete unbounded example, let `A=-i d/dx` on periodic `H^1(S^1)`.
-Take `M=L2((0,1/2))` and `N=L2((1/2,1))`, embedded as functions supported
-on their respective arcs. Both are closed orthogonal subspaces. The
-restrictions `A|_(Dom(A) intersect M)` and `A|_(Dom(A) intersect N)` leave
-their respective subspaces invariant: an `H^1` function supported on one
-arc has zero traces at its endpoints, and its derivative has the same
-support. But
+For a parity-compatible unbounded example, let `A=-i d/dx` on periodic
+`H^1(S^1)`, with reflection `J u(x)=u(1-x)` (coordinates modulo one).
+Then `J` is a unitary involution and `JA=-AJ`. Partition the circle into
+the reflection-invariant sets
 
-    f=1_(0,1/2) in M,       g=1_(1/2,1) in N
+    E=(0,1/4) union (3/4,1),       F=(1/4,3/4),
 
-are individually outside `H^1(S^1)`, while `f+g=1` is in
-`H^1(S^1)`. Thus the operator domain contains a coupled sum even though
-each channel is invariant on its own domain. This is a negative control
-against inferring splitting from the invariance identities alone; it is not
-a test vector for Zetral.
+and let `M=L2(E)`, `N=L2(F)` be the corresponding support subspaces. They
+are closed, orthogonal, and each is invariant under `J`. The restrictions
+`A|_(Dom(A) intersect M)` and `A|_(Dom(A) intersect N)` leave their
+respective subspaces invariant: a periodic `H^1` function supported on
+either set has zero traces at the set's boundary points, and its derivative
+has the same support. But
+
+    f=1_E in M,       g=1_F in N
+
+are individually outside `H^1(S^1)`, while `f+g=1` is in `H^1(S^1)`.
+Moreover `Jf=f`, `Jg=g`, so the coupled sum occurs wholly in the even
+parity sector. Thus even parity-stable orthogonal channels, each invariant
+on its individual operator domain, need not have a split sum domain. This
+is a negative control, not a test vector for Zetral.
 
 ## Consequences and limits
 
 - The exact HP-95 question is now the boundary trace range from HP-95.173,
   not whether either channel is separately invariant.
 - The abstract example has no zeta source model, local-constant constraints,
-  or cosine parity. It shows only that the proposed implication from
-  invariance to domain splitting is false in general.
+  and uses reflection parity only as an abstract analogue of cosine parity.
+  It shows that the proposed implication from channel invariance to domain
+  splitting is false even when the channels and coupled witness respect a
+  parity involution; it does not reproduce the zeta constraints.
 - The proof of (1) depends on the generic smooth-source density in HP-95.104
   as used in HP-95.174. It is not asserted at the half-scale until that
   density gate is resolved.
