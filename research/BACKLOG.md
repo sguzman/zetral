@@ -6,7 +6,27 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.144 extension spectral gate:** Analyze the logarithmic center
+**HP-95.146 common-parameter zero divisor:**
+
+- **Question / hypothesis:** Can the nonzero meromorphic combination `H_d`
+  in `research/operators/HP95-146-common-parameter-zero-divisor.md` vanish
+  at every zeta zero for any real `d`?
+- **Prerequisites:** HP-95.139, .143–.145; continuation and growth bounds for
+  the center-jet transforms; Littlewood's distinct-zero density theorem.
+- **Expected information gain:** A forced growth contradiction would rule
+  out the entire HP-95.142 extension family as a realization containing
+  all value-evaluators; a matching divisor identity would give the missing
+  inclusion criterion.
+- **Design / falsification:** First seek a rigorous finite-type or sharper
+  indicator bound for `H_d`; do not assume one from membership in `L_a`.
+  If unavailable, compare the exact Fredholm/de Branges expression against
+  the zeta divisor analytically. A finite zero sample can only falsify a
+  candidate parameter with certified mismatch, not prove commonality.
+- **Acceptance / verification:** Prove nonvanishing at at least one zero
+  for every admissible `d`, or prove an exact all-zero identity with domain
+  and multiplicity gates stated. Audit conjugations and the `F_0=0` case.
+
+**HP-95.144 kernel expression (derived):** Analyze the logarithmic center
 derivative of the full evaluator kernel in (4) of
 `research/operators/HP95-144-kernel-form-of-extension-parameter.md`. Seek a
 zero-independent identity/asymptotic proving nonconstancy or a common

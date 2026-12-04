@@ -95,6 +95,7 @@ This is a direct synthesis of HP-95.24–.26 and .143, with no novelty claim.
 It is manually derived, not Lean-checked or independently human-reviewed;
 it proves no zeta-evaluator inclusion, spectral completeness, or RH result.
 
-Next seek a zero-independent identity or asymptotic for (4) that forces
-nonconstancy or identifies a common value. In parallel, determine whether
-the simultaneous-vanishing case can occur from the same kernel formulas.
+HP-95.146 recasts commonality as the zero-divisor condition for a specific
+center-jet combination and shows it is nonzero at the center. The open gate
+is a growth/divisor theorem for that function; the finite-type shortcut
+cannot be assumed from general Sonine-space membership.

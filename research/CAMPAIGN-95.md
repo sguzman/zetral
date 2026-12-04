@@ -2,6 +2,15 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.146 — Common-parameter zero-divisor test
+
+On the critical line, the common-parameter condition is equivalent to the
+specific center-jet combination `H_d` vanishing at every zeta zero, while
+`H_d(1/2)=||y_0||^2>0`. A finite-type density contradiction would be useful,
+but no such growth bound is known and the ordinary Sonine class permits
+`T log T` zero density. Full note:
+`research/operators/HP95-146-common-parameter-zero-divisor.md`.
+
 ## HP-95.145 — Conditional reduction on the evaluator span
 
 The resolvent shows that if one `A_d` contains all value-evaluators as

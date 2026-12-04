@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.146 zero-divisor reformulation
+
+Converted the common extension-parameter requirement into vanishing of a
+specific center-jet combination at every zeta zero. It is nonzero at the
+center; the finite-type zero-density shortcut is unavailable without a
+growth theorem for this function. Details:
+`research/operators/HP95-146-common-parameter-zero-divisor.md`.
+
 ## 2026-12-03 — HP-95.145 conditional spectral reduction
 
 Proved that if a single self-adjoint extension contains all value-evaluators

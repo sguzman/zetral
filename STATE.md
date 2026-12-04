@@ -1,5 +1,14 @@
 # Research state
 
+## HP-95.146 — Common-parameter zero-divisor reformulation (2026-12-03)
+
+A common extension parameter on the critical line is equivalent to
+`H_d(rho)=0` at every zero, where
+`H_d(s)=(s-1/2)M(y_1;s)+(1+i d(s-1/2))M(y_0;s)`. It is nonzero at the
+center, but no finite-exponential-type bound is known; related Sonine spaces
+allow `T log T` zero density, so the density shortcut does not apply.
+Full analysis: `research/operators/HP95-146-common-parameter-zero-divisor.md`.
+
 ## HP-95.145 — Conditional spectral reduction (2026-12-03)
 
 If one self-adjoint `A_d` contains every value-evaluator as an eigenvector,
