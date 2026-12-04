@@ -1,5 +1,20 @@
 # Research state
 
+## HP-95.161 — Finite-codimension range reduction
+
+Eliminated HP-95.160's unrestricted auxiliary `h`: its `K_a` component is
+fixed, and the remaining correction lies in `K_a^perp`, a two-dimensional
+space. The full annihilator is equivalent to the exact affine range test
+`P_(J1)y in B*(w+K_a^perp)` with a uniquely determined center component;
+cosine parity reduces each sector to one-dimensional correction. The range
+is dense/nonclosed, so this is not solved by closure or approximate jets.
+No data-image or symmetry conclusion follows. Full derivation:
+`research/operators/HP95-161-finite-codimension-range-reduction.md`.
+
+**Next:** determine exact parity-sector membership in `B*(w+K_a^perp)` by
+Mellin or graph-norm methods; seek both an exact preimage and a separating
+obstruction. Then evaluate the Green form on the actual image.
+
 ## HP-95.160 — Full six-coordinate domain-image annihilator
 
 At generic scales, every functional on the HP-95.118 defect-data space is

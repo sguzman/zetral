@@ -15,6 +15,15 @@ solution. This characterizes the image but does not settle symmetry. Full
 question, dependencies, falsification and acceptance tests:
 `research/operators/HP95-160-full-defect-image-annihilator.md`.
 
+**HP-95.161 — Finite-codimension `B*` range reduction (derived):** Eliminating
+HP-95.160's `h` leaves an affine range membership `P_(J1)y in
+B*(w+K_a^perp)` with a uniquely determined center component. The correction
+space is two-dimensional, one dimension in each parity sector. Since
+`Ran(B*)` is dense and nonclosed, this does not decide membership. Next seek
+an exact Mellin preimage or graph-norm separator, then evaluate the Green
+form on the actual image. Full record:
+`research/operators/HP95-161-finite-codimension-range-reduction.md`.
+
 **HP-95.158 — Infinite quantum graph prior art (audited):** Egger–Steiner's
 zero-independent graph has `sqrt(-Delta)` eigenvalues `n` with multiplicity
 `d(n)`, giving spectral zeta `zeta(s)^2` and the correct leading

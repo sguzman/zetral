@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.161 — Finite-codimension reduction of the `B*` equations
+
+The `h` variable in HP-95.160 is fixed on `K_a` by the second equation;
+its only freedom is `v in K_a^perp`, which has dimension two and splits into
+one dimension per parity. Thus the annihilator test becomes exact membership
+in `B*(w+K_a^perp)` after removing the center component. This does not solve
+the nonclosed-range membership or determine quotient symmetry. Details and
+acceptance criteria: `research/operators/HP95-161-finite-codimension-range-reduction.md`.
+
+**Next:** derive exact parity-sector range membership or a graph-norm
+separating obstruction. Do not infer it from dense jet approximations.
+
 ## HP-95.160 — Full defect-data annihilator
 
 Extended HP-95.138's adjoint characterization to the whole six-coordinate

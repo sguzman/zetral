@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-04 — HP-95.161 finite-codimension reduction of the full annihilator
+
+Used the prescribed `K_a` component of the adjoint witness to eliminate the
+unrestricted vector `h` from HP-95.160. The remaining correction is in the
+two-dimensional local-constant complement; after parity, each sector has a
+one-dimensional correction to an exact `B*` range-membership problem. The
+range is dense and nonclosed, so this does not settle membership, image
+dimension, quotient symmetry, or RH. Details:
+`research/operators/HP95-161-finite-codimension-range-reduction.md`.
+
 ## 2026-12-04 — HP-95.160 full defect-data annihilator
 
 Extended the joint residue/derivative annihilator to include the two
