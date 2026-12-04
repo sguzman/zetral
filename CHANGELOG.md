@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-04 — HP-95.175 invariant channels and coupling counterexample
+
+Derived generic invariance of the evaluator channel from the source
+annihilator: `q_(A0c)=-i q_c'`. Falsified the shortcut from component
+invariance to domain splitting with a periodic derivative example where
+two non-domain channel vectors sum to a domain vector. This is a negative
+control, not a Zetral witness; the Green-trace range remains unknown.
+Details: `research/operators/HP95-175-invariant-channels-domain-coupling.md`.
+
 ## 2026-12-04 — HP-95.173/.174 domain trace and source formulation
 
 Used the generic finite-rank residue map to prove Hilbert density of the

@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.175 — Invariant channels and domain coupling
+
+The HP-95.174 distributional annihilator equation gives
+`q_(A0c)=-i q_c'`, so `C=K_a intersect P_a^perp` is invariant on
+`Dom(A0) intersect C` at the generic scales; `K0` is invariant by
+HP-95.12. This does not force the zero-residue domain to split. A periodic
+derivative example gives two invariant orthogonal channels with non-domain
+vectors whose sum is in the operator domain. The example is a negative
+control only, not a Zetral witness. The actual Green-trace range remains
+unknown. Full argument: `research/operators/HP95-175-invariant-channels-domain-coupling.md`.
+
+**Next:** compute HP-95.173's trace range in the weighted source model.
+Derive endpoint trace formulas from HP-95.174's annihilator and cancellation
+conditions; neither channel invariance nor an abstract analogy decides it.
+
 ## HP-95.174 — Weighted-frequency cancellation system
 
 In the generic Burnol source model, `K0` is represented by zero-moment
