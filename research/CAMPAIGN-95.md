@@ -16,6 +16,21 @@ This does not prove joint surjectivity or settle the Green boundary form.
 **Next:** analyze `Delta(1/2)` and the full HP-95.160 coupled annihilator.
 Retain the distinction between separate onto marginals and the joint map.
 
+## HP-95.167 — Derivative-marginal implication audited
+
+Rechecked HP-95.136's operator annihilator argument from the adjoint identity:
+the derivative-coordinate range has orthogonal complement
+`P1 intersect K_a^perp`. The center adjoint-kernel line cannot intersect
+`P_K(P1)` because it is nonzero on `K0`, while every vector in that projected
+residue plane is orthogonal to `K0`. Therefore `0<alpha_±<1` is sufficient
+for the derivative marginal to be onto, and HP-95.166 verifies that
+condition at `a=1/2`. This is a separate marginal result; the coupled map
+and Green boundary coordinate remain unresolved. Full scoped audit:
+`research/operators/HP95-167-derivative-marginal-audit.md`.
+
+**Next:** continue the HP-95.160 coupled annihilator, including the Green
+coordinate.
+
 ## HP-95.165 — Analytic exceptional-scale set
 
 The exterior cosine Mellin correction is a full Mellin transform minus a

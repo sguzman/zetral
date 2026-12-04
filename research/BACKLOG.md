@@ -42,6 +42,13 @@ and symmetry remain open. Next analyze `Delta(1/2)` and HP-95.160's coupled
 equations. Full evidence:
 `research/operators/HP95-166-half-scale-parity-projection-witness.md`.
 
+**HP-95.167 — Derivative marginal audit:** Independently rederived the
+annihilator identity behind HP-95.136 and verified that HP-95.166's
+inequalities make the derivative marginal onto at `a=1/2`, just as the
+zeroth-order residue marginal is onto. These separate results do not settle
+the coupled six-coordinate image or Green form. Full audit:
+`research/operators/HP95-167-derivative-marginal-audit.md`.
+
 **HP-95.163 — Center-mode annihilator test (conditional):** If
 `Q1 y0 in U=P_K(P1)`, the known center adjoint mode yields the nonzero
 Green class `[-Q0y0]` and a proper full data image. HP-95.128's

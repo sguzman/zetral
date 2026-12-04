@@ -1,5 +1,12 @@
 # Research history
 
+## 2026-12-04 — HP-95.167
+
+Audited the derivative-coordinate range obstruction and verified that the
+corrected half-scale parity enclosures also make this separate marginal onto.
+Joint surjectivity and the Green-coordinate question remain open. Full audit:
+`research/operators/HP95-167-derivative-marginal-audit.md`.
+
 ## 2026-12-04 — HP-95.166 corrected half-scale interval witness
 
 Reran the HP-95.124 Arb evaluator after correcting its `P0 q` Taylor-source

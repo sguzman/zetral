@@ -16,6 +16,22 @@ derivation/audit: `research/operators/HP95-166-half-scale-parity-projection-witn
 solve HP-95.160's coupled six-coordinate annihilator with the now-verified
 half-scale injectivity assumption. The quotient symmetry question remains.
 
+## HP-95.167 — Audit of the half-scale derivative marginal
+
+Independently rederived HP-95.136's annihilator identity for
+`R A_0(D_K)`: its orthogonal complement is exactly
+`P1 intersect K_a^perp`, because the only adjoint-kernel line is the center
+Mellin evaluator and that line has nonzero `K0` component, whereas
+`P_K(P1)` is orthogonal to `K0`. Thus the derivative marginal is onto iff
+both parity projections survive. HP-95.166 supplies `0<alpha_±(1/2)<1`, so
+the derivative marginal is indeed onto at the half-scale, independently of
+the zeroth-order residue marginal. This does not imply joint surjectivity or
+symmetry. The audit also removes stale contradictory half-scale statements
+from HP-95.136. Details: `research/operators/HP95-167-derivative-marginal-audit.md`.
+
+**Next:** solve the coupled HP-95.160 range equations, retaining the Green
+coordinate; the individual marginal gates are settled.
+
 ## HP-95.165 — Discrete exceptional scales for the center mode
 
 Rewrote Burnol's exterior Mellin correction as a full cosine Mellin

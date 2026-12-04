@@ -14,7 +14,7 @@ HP-95.121 and HP-95.128, the derivative-coordinate range obstruction is
 exactly `P1 intersect K_a^perp`; hence the derivative coordinate is onto
 `P1` at every scale where both parity residue projections into `K_a` are
 nonzero. HP-95.131 gives this for an open dense, full-measure set of scales;
-`a=1/2` still awaits the corrected interval computation.
+HP-95.166 verifies the condition at `a=1/2` as well.
 
 ## Log-coordinate inverse
 
@@ -104,8 +104,8 @@ complement of (3) in `P1`. It is all of `P1` iff neither parity line of
 `P1` is annihilated by `P_K`, equivalently iff both `alpha_±<1`. By HP-95.86
 the corresponding lower bounds `alpha_±>0` always hold; HP-95.131 proves
 the strict upper bounds generically. Thus the derivative-coordinate map is
-onto `P1` on an open dense, full-measure set of scales. The special scale
-`a=1/2` is not decided here.
+onto `P1` on an open dense, full-measure set of scales. HP-95.166 verifies
+both strict inequalities at `a=1/2`, so the same conclusion holds there.
 
 The same projection criterion also gives the zeroth-order residue image.
 By HP-95.114, `D_K` is dense in `K_a`; continuity of `R` and finite
@@ -119,8 +119,8 @@ Combined with (3), this gives the exact all-scale identities
 
 Thus both individual coordinates are onto `P1` exactly when neither
 parity line is annihilated by `P_K`, equivalently when both
-`alpha_±<1`. HP-95.131 proves this generically, but not at `a=1/2`. Equality
-of the two marginal images does not prove the joint map
+`alpha_±<1`. HP-95.131 proves this generically and HP-95.166 verifies it at
+`a=1/2`. Equality of the two marginal images does not prove the joint map
 `k -> (Rk, R A_0k)` is onto `P1 direct-sum P1`, nor does it dispose of the
 `K0` Green coordinate. The codimension of either marginal image in `P1`
 is exactly the number of parity lines with `alpha_±=1`.
