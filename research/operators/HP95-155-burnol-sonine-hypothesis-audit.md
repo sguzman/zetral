@@ -41,29 +41,40 @@ coordinates. It does not prove that this distribution is represented by an
 
 Under the unitary logarithmic-coordinate map
 `Y(x)=exp(x/2)y(exp(x))`, `E` acts as `d/dx`. Therefore the missing
-regularity is precisely whether the combination
+regularity can be stated more sharply. Set `Y_j(x)=exp(x/2)y_j(exp(x))`
+and `H=Y_0+Y_1'`, so the log-coordinate representative of `g_a` is
 
-    (d^2/dx^2 - 1/4)Y_0 + (d^3/dx^3 - (1/4)d/dx)Y_1
+    H'' - H/4.
 
-belongs to `L2(dx)`, with the cosine gap retained. The current repository
-proves only `Y_0,Y_1 in L2(dx)` and their local-constant/cosine conditions;
-it does not establish the required weak derivatives or cancellation in
-this combination. So the Burnol transfer is **not established**. This is a
-precise missing-hypothesis result, not a counterexample to `g_a in L2`.
+The Fourier multiplier of `d²/dx²-1/4` is `-(tau²+1/4)`, bounded away
+from zero. It is therefore an isomorphism from `H²(R)` onto `L²(R)`, and
+`g_a in L²(dt)` is equivalent to `H in H²(R)` (for this tempered `H`).
+Equivalently, with the unitary Fourier transform,
+
+    integral_R (tau²+1/4)² |Yhat_0(tau)+i tau Yhat_1(tau)|² d tau < infinity.
+
+This criterion permits cancellation between the two center jets; separate
+H³ regularity of `Y_1` is sufficient but not necessary. The repository
+currently proves only `Y_0,Y_1 in L²(dx)` and their local-constant/cosine
+conditions, not the displayed weighted estimate or its equivalent H²
+condition. Thus the Burnol transfer is **not established**. This is a
+precise missing-hypothesis result, not a counterexample to `g_a in L²`.
 
 ## Next bounded investigation
 
-- **Question:** do the center-jet Riesz vectors have enough logarithmic
-  Sobolev regularity for the displayed combination to lie in `L2`?
+- **Question:** does `H=Y_0+Y_1'` belong to `H²(R)` for the specific
+  center-jet Riesz vectors?
 - **Prerequisites:** explicit or weak formulations of the Riesz equations
   for `y_0,y_1`; control of the finite-cosine transform at the window
   boundary; a proof that any distributional endpoint terms cancel.
 - **Information gain:** if yes, Burnol's function-level zero-set results
   become available for `Q`; if no, this route needs a distributional
   extension and cannot cite Theorems 7.7–7.9 directly.
-- **Experiment/design:** derive the Euler-Sobolev regularity from the
-  HP-95.25 Fredholm representation and test endpoint jumps/derivatives
-  symbolically. Do not infer smoothness from interior analyticity alone.
+- **Experiment/design:** derive the weighted Fourier estimate from the
+  evaluator/Fredholm formulas, keeping the combination
+  `Yhat_0+i tau Yhat_1` intact so possible cancellation is retained; test
+  endpoint jumps/derivatives symbolically. Do not infer smoothness from
+  interior analyticity alone.
 - **Acceptance:** prove `g_a in K_b` for some `b`, or identify a nonzero
   singular endpoint term that rules out `L2`; otherwise retain the gate as
   unresolved. Any use of Burnol §7 must explicitly discharge its `L2`

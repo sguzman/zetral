@@ -4,8 +4,9 @@
 
 Checked Burnol §7's exact definition: its zero-set theorems assume Sonine
 functions in `union_a K_a subset L2`, so they do not directly apply to the
-distribution in HP-95.154. The missing regularity is stated in logarithmic
-coordinates; it remains unresolved, with no counterexample claimed.
+distribution in HP-95.154. The missing regularity is stated exactly in
+logarithmic coordinates as `Y_0+Y_1' in H²(R)`; it remains unresolved, with
+no counterexample claimed.
 Details: `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
 
 ## 2026-12-03 — HP-95.154 endpoint-cleared Sonine distribution

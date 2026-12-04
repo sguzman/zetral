@@ -8,8 +8,8 @@ analytic theorems and from any RH implication.
 
 **HP-95.155 Euler-Sobolev regularity gate (active):** Burnol's §7 zero-set
 theorems require a Sonine function in `union_a K_a subset L2`, while HP-95.154
-constructs only a finite-order Sonine distribution. In log coordinates the
-missing condition is `(d²-1/4)Y_0+(d³-d/4)Y_1 in L2`. Derive regularity from
+constructs only a finite-order Sonine distribution. In log coordinates its
+exact `L2` upgrade criterion is `Y_0+Y_1' in H²(R)`. Derive regularity from
 the Fredholm Riesz formulas and inspect window-edge terms. Accept only an
 `L2` upgrade, a verified singular obstruction, or a documented unresolved
 gap; do not invoke Burnol §7 otherwise. Details:

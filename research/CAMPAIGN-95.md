@@ -6,8 +6,8 @@ Date opened: 2026-11-27. Status: ACTIVE.
 
 Burnol's §7 defines its Sonine functions in `union_a K_a subset L2`; the
 Theorems 7.7–7.8 and Proposition 7.9 do not directly apply to the
-distribution in HP-95.154. In log coordinates the outstanding question is
-whether its third-order Euler derivative combination belongs to `L2`.
+distribution in HP-95.154. In log coordinates its exact `L2` upgrade
+criterion is `Y_0+Y_1' in H²(R)`; this regularity remains unresolved.
 Details and bounded follow-up:
 `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
 

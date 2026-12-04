@@ -5,10 +5,10 @@
 Burnol §7 defines a Sonine function as an element of `union_a K_a subset
 L2(0,infinity)` (2004, p. 86); Theorems 7.7–7.8 and Proposition 7.9
 therefore do not directly cover HP-95.154's distribution. In logarithmic
-coordinates the missing condition is the L2 membership of
-`(d²-1/4)Y_0+(d³-d/4)Y_1`; only `Y_0,Y_1 in L2` is established. No
-counterexample to that stronger membership is known. Full source audit and
-next regularity question:
+coordinates set `H=Y_0+Y_1'`; the exact upgrade criterion is `H in H²(R)`,
+equivalently `(tau²+1/4) H-hat(tau) in L2(d tau)`. Only
+`Y_0,Y_1 in L2` is established. No counterexample is known. Full source
+audit and criterion:
 `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
 
 ## HP-95.154 — Endpoint-cleared `H_0` is Sonine distribution
