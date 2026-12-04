@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-03 — HP-95.139 iterated Euler range filtration
+
+Iterated the exact HP-95.136 range theorem: the range of the `n`th power
+is the kernel of the first `n` center Mellin jets, a closed subspace of
+codimension `n`. Its adjoint has exactly the corresponding length-`n`
+generalized zero-kernel. This is conditional manual operator theory, not an
+extension or spectral correspondence. Details:
+`research/operators/HP95-139-range-filtration-and-adjoint-jets.md`.
+
 ## 2026-12-03 — HP-95.138 joint boundary-map annihilator
 
 Reduced the annihilator of the joint value/derivative residue map to an

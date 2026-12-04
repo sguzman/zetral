@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.139 — Iterated range and adjoint zero chain
+
+At every finite order, the range of `S_L^n` is exactly the common kernel
+of the first `n` center Mellin jets. Independence of those bounded
+functionals makes the range closed with codimension `n`; adjoint pairing
+then gives the exact identity
+`ker((S_L*)^n)=span{y_0,...,y_(n-1)}`. This completes the finite-order
+generalized zero-kernel classification on `L_a`, but does not identify the
+full adjoint domain or any nonzero spectral data. Full derivation:
+`research/operators/HP95-139-range-filtration-and-adjoint-jets.md`.
+
 ## HP-95.138 — Joint residue/derivative image criterion
 
 For the actual domain map `k -> (Rk, R A_0k)`, the orthogonal annihilator

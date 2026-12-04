@@ -6,6 +6,13 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.139 range filtration complete:** `Ran(S_L^n)` is the common kernel
+of the first `n` center Mellin jets, and the generalized adjoint zero-kernel
+has dimension exactly `n`. Next compare this filtration with the `K0`
+Green data and the projected-residue domain tests; do not infer extension
+domain membership. Details:
+`research/operators/HP95-139-range-filtration-and-adjoint-jets.md`.
+
 **HP-95.138 joint-map criterion:** The annihilator of
 `k -> (Rk,R A_0k)` is characterized by `S_K^*P_Kq=-P_Kp`. At generic
 scales either-axis obstructions are excluded; cosine parity reduces a

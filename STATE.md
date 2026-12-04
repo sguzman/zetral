@@ -1,5 +1,15 @@
 # Research state
 
+## HP-95.139 — Range powers and complete adjoint zero chain (2026-12-03)
+
+Iterating HP-95.136 gives `Ran(S_L^n)={g: M^(j)(g;1/2)=0, j<n}` at every
+finite order. The range is closed of codimension `n`; equivalently
+`ker((S_L*)^n)` is exactly the span of the first `n` center-jet Riesz
+vectors. This classifies the full generalized zero-kernel of `S_L*` at
+finite order, but says nothing about nonzero spectrum or extension-domain
+inclusion. Manual, conditional derivation:
+`research/operators/HP95-139-range-filtration-and-adjoint-jets.md`.
+
 ## HP-95.138 — Joint boundary-map annihilator (2026-12-03)
 
 The annihilator of `k -> (Rk, R A_0k)` is exactly the set of
