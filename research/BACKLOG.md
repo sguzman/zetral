@@ -31,9 +31,16 @@ the local profile. Details:
 **HP-95.178 — Localized exponential trace functional:** The parity Green
 coordinate is a nonzero constant times the bounded weighted-source
 extension of the `e^{-x}` moment on `T_a^{-1}P0(A0+i)D_E`; the other two
-local profile moments vanish on `K0`. Determine this functional's range and
-separately whether it equals ordinary `Fh(-i)` for rough sources. Details:
+local profile moments vanish on `K0`. The closed graph result HP-95.179
+identifies it with ordinary `Fh(-i)`. Determine this functional's range.
+Details:
 `research/operators/HP95-178-localized-exponential-trace-functional.md`.
+
+**HP-95.179 — Quantitative weighted-source embedding:** The closed graph
+theorem proves `||h||_2 <= C_a ||h||_(D_a)` at each fixed scale, but gives no
+constant. An explicit or uniform bound could enable rigorous off-axis
+moment estimates; test uniformity against frequency shifts near zeta zeros.
+Details: `research/operators/HP95-179-weighted-source-controls-L2.md`.
 
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,
 `K0` is the zero-moment source channel, while

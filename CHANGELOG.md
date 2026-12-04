@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.179 weighted-source `L2` embedding
+
+Applied the closed graph theorem to Zetral's complete weighted source space
+and its identity inclusion into `L2(I)`. This proves the HP-95.178
+off-axis exponential functional agrees with literal `Fh(-i)` for every
+source. The scale-dependent constant remains non-effective.
+Details: `research/operators/HP95-179-weighted-source-controls-L2.md`.
+
 ## 2026-12-04 — HP-95.178 localized exponential trace criterion
 
 Used the deficiency source's local ODE and the two zero moments to reduce

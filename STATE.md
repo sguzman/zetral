@@ -1,14 +1,28 @@
 # Research state
 
-## Current checkpoint — HP-95.178
+## Current checkpoint — HP-95.179
 
-The trace scalar also has a localized formula: it is a nonzero constant
-times the bounded weighted-source extension of `h↦∫h(x)e^{-x}dx`, applied
-to `T_a^{-1}P0(A0+i)k`. The ±i/2 moment terms vanish because this source is
-in `K0`. Whether the functional vanishes on that actual range remains open.
+The weighted source norm controls ordinary `L2(I)` by the closed graph
+theorem, so the bounded extension of the `e^{-x}` moment in HP-95.178
+coincides with literal `Fh(-i)` on every source. The constant is
+non-quantitative, and the moment's value on the actual projected generator
+range remains open. Details:
+`research/operators/HP95-179-weighted-source-controls-L2.md`.
+
+## Prior checkpoint — HP-95.178
+
+The trace scalar is a nonzero constant times the bounded weighted-source
+extension of `h↦∫h(x)e^{-x}dx`, applied to `T_a^{-1}P0(A0+i)k`. The ±i/2
+moment terms vanish because this source is in `K0`. The range remains open.
 Details: `research/operators/HP95-178-localized-exponential-trace-functional.md`.
 
 ## Prior checkpoint — HP-95.177
+
+The trace scalar is an absolutely convergent weighted-frequency pairing
+`(4 pi i)^(-1)∫(τ+i)H conjugate(C_+) dτ`, with `H` the actual coupled
+vector's Fourier transform and `C_+` the deficiency transform. Its local
+ODE alone does not determine the global transform. Details:
+`research/operators/HP95-177-weighted-frequency-trace-pairing.md`.
 
 ## Prior checkpoint — HP-95.176
 

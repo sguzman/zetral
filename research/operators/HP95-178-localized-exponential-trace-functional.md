@@ -72,8 +72,9 @@ use a graph-core approximation.
 ## Limits and next question
 
 - The functional `Lambda_-` is an extension defined in the weighted norm.
-  Identifying it with the literal exponential moment for all `D_a` sources
-  requires a separate continuity result for the inclusion into `L2(I)`.
+  HP-95.179 subsequently proves that the identity inclusion `D_a -> L2(I)`
+  is bounded, so this extension does equal the literal exponential moment
+  for every `D_a` source.
 - Formula (5) does not determine the range of
   `T_a^(-1)P0(A0+i)D_E`. The exact remaining task is to decide whether
   `Lambda_-` vanishes on this range, parity by parity.

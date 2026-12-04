@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.179 — Weighted source norm controls ordinary `L2`
+
+HP-95.14's onto isometry to closed `P_a` makes `D_a` complete in the
+weighted norm. The identity inclusion into `L2(I)` has closed graph because
+`Z` is nonzero almost everywhere. Thus the HP-95.178 extended
+`e^{-x}` functional equals the literal `Fh(-i)` for every `h in D_a`.
+The embedding constant is not quantified; the trace range remains open.
+Proof: `research/operators/HP95-179-weighted-source-controls-L2.md`.
+
+**Next:** return to whether this moment is nonzero on the actual projected
+generator-output range. Separately seek a quantitative fixed-scale
+embedding bound, without assuming a uniform lower bound for `|Z|`.
+
 ## HP-95.178 — Localized exponential trace functional
 
 The deficiency coordinate reduces to the bounded weighted-source extension
@@ -11,9 +24,8 @@ in `K0`. This avoids needing the deficiency transform globally, but the
 functional's range on actual domain vectors is still unknown. Full proof:
 `research/operators/HP95-178-localized-exponential-trace-functional.md`.
 
-**Next:** determine whether this bounded functional vanishes on the actual
-projected generator-output range; distinguish its weighted-norm extension
-from literal `Fh(-i)` on rough sources.
+**Next:** determine whether the now-identified literal moment `Fh(-i)`
+vanishes on the actual projected generator-output range.
 
 ## HP-95.177 — Weighted-frequency trace pairing
 
