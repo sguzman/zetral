@@ -2,10 +2,10 @@
 
 ## Current checkpoint — HP-95.181
 
-The generator links the two parity trace ranges: applying `A0` to any
-zero-residue domain vector with nonzero Green class produces an opposite-
-parity vector with nonzero Green class. Thus the trace ranges are either
-both zero or both full; one witness suffices to decide both. Whether any
+The full trace image is invariant under a boundary complex structure and
+cosine parity, so it is either zero or the entire two-dimensional Green
+quotient. Equivalently, one nonzero witness forces both parity lines to be
+full (applying `A0` produces the opposite-parity witness). Whether any
 witness exists is still open. Details:
 `research/operators/HP95-181-parity-paired-green-trace.md`.
 

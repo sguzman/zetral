@@ -53,6 +53,27 @@ generator relation proves the two outcomes are coupled:
        or
     (gamma(D_E)_+=B_{0,+} and gamma(D_E)_-=B_{0,-}).
 
+There is an equivalent whole-quotient formulation. In von Neumann
+coordinates define the linear map `G_B:B0->B0` by
+
+    G_B([y_+])=i[y_+],       G_B([y_-])=-i[y_-].
+
+Then `G_B^2=-I` and `J G_B=-G_B J`. Equation (1) and the deficiency
+decomposition give
+
+    gamma(A0 k)=G_B gamma(k)       for every k in D_E.       (3)
+
+Also `gamma(Jk)=J gamma(k)`, since `P0` commutes with cosine. Therefore
+`gamma(D_E)` is a complex subspace invariant under both `G_B` and `J`.
+The spectral projections of `G_B` split any nonzero invariant subspace
+into at least one deficiency line; applying `J` supplies the other line.
+Hence the total trace image has the sharper dichotomy
+
+    gamma(D_E)=0       or       gamma(D_E)=B0.               (4)
+
+In particular, if nonzero, both parity boundary lines occur in full. This
+also follows by applying `A0` to a witness as above.
+
 Thus the pure-Green branch of HP-95.170 can be decided by finding one
 parity witness; a witness automatically gives the other parity. If both
 parity traces vanish, both graph-slope conditions still require analysis.

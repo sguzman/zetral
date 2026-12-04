@@ -49,10 +49,11 @@ vanishes on the actual zero-residue domain is unresolved. Determine its
 range by exact source/domain analysis, not finite approximation. Details:
 `research/operators/HP95-180-half-plane-mellin-trace-criterion.md`.
 
-**HP-95.181 — Parity trace ranges are paired:** A nonzero Green trace in
-either parity forces one in the other by applying `A0`; therefore both
-parity ranges vanish or both are full. This reduces the existence search to
-one parity. The actual witness/vanishing question remains open. Details:
+**HP-95.181 — Trace image is zero or the full Green quotient:** The image
+is invariant under its boundary complex structure and cosine parity.
+Therefore it is zero or all of `B0`, and one witness forces both parity
+lines to be full. The actual witness/vanishing question remains open.
+Details:
 `research/operators/HP95-181-parity-paired-green-trace.md`.
 
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,

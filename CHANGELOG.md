@@ -2,10 +2,10 @@
 
 ## 2026-12-04 — HP-95.181 parity-paired Green trace ranges
 
-Proved that `A0` maps every nonzero pure-Green trace witness to an
-opposite-parity witness. Therefore the two parity trace ranges are either
-both zero or both full. This cuts the witness search in half but does not
-decide it. Details:
+Proved that the trace image is invariant under the boundary complex
+structure and cosine parity. It is therefore either zero or the full Green
+quotient; a nonzero witness forces both parity lines. The existence
+question remains open. Details:
 `research/operators/HP95-181-parity-paired-green-trace.md`.
 
 ## 2026-12-04 — HP-95.180 off-critical Mellin trace criterion
