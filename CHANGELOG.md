@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.177 weighted-frequency trace pairing
+
+Converted the deficiency-coordinate trace into an absolutely convergent
+Fourier integral on actual coupled domain vectors. The local deficiency
+ODE determines only local weighted-source data, leaving the global
+deficiency transform and trace range unresolved. Details:
+`research/operators/HP95-177-weighted-frequency-trace-pairing.md`.
+
 ## 2026-12-04 — HP-95.176 deficiency coordinates for the Green trace
 
 Applied the generic `(1,1)` deficiency-index result and von Neumann

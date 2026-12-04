@@ -21,6 +21,13 @@ zero-residue domain is unknown. Next derive the normalized deficiency
 representative in source coordinates and evaluate that scalar. Details:
 `research/operators/HP95-176-deficiency-coordinate-test-for-green-trace.md`.
 
+**HP-95.177 — Global deficiency transform in the trace pairing:** The
+actual trace coordinate is an absolutely convergent Fourier integral, but
+the local deficiency ODE does not determine the global transform in it.
+Next seek a weighted reproducing-kernel formula; do not infer its value from
+the local profile. Details:
+`research/operators/HP95-177-weighted-frequency-trace-pairing.md`.
+
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,
 `K0` is the zero-moment source channel, while
 `C=K_a intersect P_a^perp` is described by the distributional annihilator

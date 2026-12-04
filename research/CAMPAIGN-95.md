@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.177 — Weighted-frequency trace pairing
+
+For an actual zero-residue domain vector with total Fourier transform `H`,
+the plus Green coordinate is the convergent integral
+`(4 pi i)^(-1)∫(τ+i)H conjugate(C_+) dτ`. The local deficiency ODE fixes
+only the restriction of the weighted source to `I`; it does not provide the
+global `C_+` needed to decide nonvanishing. Full derivation:
+`research/operators/HP95-177-weighted-frequency-trace-pairing.md`.
+
+**Next:** seek an explicit weighted reproducing-kernel representation for
+the global deficiency source. Keep the local profile and global trace
+pairing distinct.
+
 ## HP-95.176 — Deficiency-coordinate test for the Green trace
 
 HP-95.117's generic indices `(1,1)` and von Neumann decomposition express

@@ -1,6 +1,15 @@
 # Research state
 
-## Current checkpoint — HP-95.176
+## Current checkpoint — HP-95.177
+
+The trace scalar is an absolutely convergent weighted-frequency pairing
+`(4 pi i)^(-1)∫(τ+i)H conjugate(C_+) dτ`, where `H` is the Fourier transform
+of the actual coupled domain vector and `C_+` is the deficiency vector's
+global transform. The local adjoint ODE determines only the weighted source
+on the source interval, not this global transform; the trace range remains
+open. Details: `research/operators/HP95-177-weighted-frequency-trace-pairing.md`.
+
+## Prior checkpoint — HP-95.176
 
 The generic Green trace has explicit deficiency coordinates. For unit
 `y_±∈ker(S0*∓i)`, its coefficients on `P0k` are
