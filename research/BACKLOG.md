@@ -105,13 +105,28 @@ every fixed `0<a<1`, canonical de Branges phase spectra have a positive
 linear excess over the total multiplicity-counted zeta zero count, ruling
 out exact spectral equality at those scales. This is specific to `B(E_a)`;
 it does not exclude `a=1`, variable scales, or other spaces. Next examine
-the scale-one phase congruence at each zeta ordinate. Prerequisites: Burnol
-Theorem 8, de Branges phase spectra, and Riemann–von Mangoldt.
+the scale-one phase congruence at each zeta ordinate. HP-95.196 completes
+that endpoint check under RH. Prerequisites: Burnol Theorem 8, de Branges
+phase spectra, and Riemann–von Mangoldt.
 Information gain: an unconditional counting obstruction for the fixed
 subunit scale family. Design: use the L1 structure-function tail and
 Riemann–Lebesgue, then compare counts with multiplicity. Acceptance: exact
 scale/sign conventions and a scope-limited no-go. No novelty claim.
 Details: `research/operators/HP95-195-burnol-scale-phase-density-obstruction.md`.
+
+**HP-95.196 — Scale-one phase equidistribution obstruction:** At `a=1`,
+the Burnol phase is `theta(T)+o(1)`. Exact spectral matching would force
+`exp(2i theta(gamma_n))` to converge to a constant; Arias de Reyna's
+unconditional `kappa=1` mean theorem instead has limit zero. Therefore no
+scale-one canonical extension matches the zeta ordinate set under RH, with
+no simplicity assumption. Together with HP-95.195, fixed `0<a<=1` is
+ruled out (unconditionally below one, RH-conditionally at one). Next test
+whether `a(T)->1` has a nontrivial operator limit. Prerequisites: Burnol
+Theorem 8, de Branges phase spectra, and Arias de Reyna Corollary 3.2.
+Information gain: closes the endpoint left by the phase-count argument.
+Design: compare the exact phase congruence with the normalized-zero
+exponential mean. Acceptance: preserve RH dependence and multiplicities.
+Details: `research/operators/HP95-196-scale-one-phase-equidistribution-obstruction.md`.
 
 **HP-95.194 — Negative-moment obstruction for fixed witnesses:** Published
 RH-conditional upper bounds for `sum |zeta'(rho)|^-2` apply to a separated

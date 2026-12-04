@@ -1,6 +1,23 @@
 # Research state
 
-## Current checkpoint — HP-95.195
+## Current checkpoint — HP-95.196
+
+At the endpoint `a=1`, the structure-function phase satisfies
+`phi_1(T)=theta(T)+o(1)`. An exact match of a fixed extension spectrum with
+the zeta ordinates would force `exp(2i theta(gamma_n))` to converge to a
+constant. Arias de Reyna's unconditional `kappa=1` mean theorem says its
+average tends to zero. Thus under RH no endpoint extension has exactly the
+zeta ordinate set; no simplicity assumption is needed. Together with
+HP-95.195 this closes fixed `0<a<=1` Burnol phase extensions (unconditionally
+for `a<1`, RH-conditionally for `a=1`). Details:
+`research/operators/HP95-196-scale-one-phase-equidistribution-obstruction.md`.
+
+**Next:** test whether a scale-dependent family `a(T)->1` can have a
+nontrivial self-adjoint operator limit, rather than merely erase the
+fixed-scale counting drift. Require convergence of spaces/operators, not
+just convergence of individual phase counts.
+
+## Prior checkpoint — HP-95.195
 
 Derived the phase of Burnol's Sonine de Branges structure function at fixed
 scale `0<a<1`: `phi_a(T)=theta(T)-T log(a)+o(1)`. Every canonical phase
@@ -27,9 +44,9 @@ fixed witness route does not produce a global frame bound. This is a
 conditional limitation of the method, not an obstruction to RH or to other
 operator constructions. Details: `research/operators/HP95-194-negative-moment-obstruction.md`.
 
-**Next:** leave the evaluator-frame route open but deprioritized; investigate
-whether the existing de Branges space yields any rigorous spectral
-correspondence with zeta zeros, and identify the exact missing identity.
+**Next:** the fixed-scale Burnol extension route is audited in HP-95.195/.196.
+Its only remaining scale-based possibility is a parameter-dependent limit;
+the evaluator-frame and weighted-source routes remain separate.
 
 ## Prior checkpoint — HP-95.193
 

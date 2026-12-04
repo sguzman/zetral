@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-04 — HP-95.196 scale-one phase obstruction
+
+Combined Burnol's endpoint phase `theta(T)+o(1)` with Arias de Reyna's
+vanishing exponential mean for normalized zeros. Under RH, this rules out
+exact spectrum matching for every fixed extension at `a=1`, without a
+simplicity assumption. Details:
+`research/operators/HP95-196-scale-one-phase-equidistribution-obstruction.md`.
+
 ## 2026-12-04 — HP-95.195 Burnol scale phase-count obstruction
 
 Derived a linear phase drift `-T log(a)` for Burnol's fixed-scale Sonine

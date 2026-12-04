@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.196 — Scale-one equidistribution obstruction
+
+At `a=1`, Burnol's structure-function phase is `theta(T)+o(1)`. If a
+fixed de Branges extension had exactly the zeta ordinates as spectrum, the
+normalized phases at all ordinates would converge modulo one to a constant.
+Arias de Reyna's unconditional `kappa=1` exponential mean tends to zero,
+contradicting that convergence under RH. This does not require simplicity.
+Together with HP-95.195, no fixed `0<a<=1` Burnol phase extension matches
+the zeta zero set (unconditionally below one, conditional on RH at one).
+Details: `research/operators/HP95-196-scale-one-phase-equidistribution-obstruction.md`.
+
+**Next:** investigate a scale-dependent limit `a(T)->1`; determine whether
+the de Branges spaces and their operators converge to a fixed operator.
+
 ## HP-95.195 — Fixed-scale Burnol phase-density obstruction
 
 Burnol's explicit structure function and Riemann–Lebesgue imply
@@ -13,9 +27,8 @@ Sonine de Branges family without RH or simplicity. It does not exclude
 `a=1`, variable-scale limits, or other spaces. Derivation and convention
 audit: `research/operators/HP95-195-burnol-scale-phase-density-obstruction.md`.
 
-**Next:** at `a=1`, derive the exact necessary phase congruence for matching
-zeta ordinates and determine what the structure-function formula proves
-beyond density agreement.
+**Next:** the endpoint phase congruence is tested in HP-95.196; any further
+Burnol spectral route must use variable scales or change the candidate space.
 
 ## HP-95.194 — Negative-moment obstruction for the fixed witness
 
