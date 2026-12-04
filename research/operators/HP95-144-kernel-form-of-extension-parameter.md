@@ -70,8 +70,8 @@ specified in HP-95.25–.26.
 For `rho=c+i gamma` on the critical line, `mu_rho=gamma`. HP-95.143's
 reality symmetry makes `Q_a(rho)` purely imaginary, so (3) is real. A
 single extension containing every critical-line evaluator would require
-the values in (3), computed from (4), to agree for all zeros and avoid the
-one singular parameter of HP-95.142. If `K_La(c,rho)=0`, the separate
+the values in (3), computed from (4), to agree for all zeros. HP-95.147
+shows every real parameter is admissible. If `K_La(c,rho)=0`, the separate
 condition is `D_c K_La(c,rho)=0`; no quotient is used.
 
 Equivalently, writing `Q_a(rho)=i q_a(rho)` with real `q_a(rho)`, a common

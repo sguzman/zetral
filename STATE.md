@@ -1,5 +1,14 @@
 # Research state
 
+## HP-95.147 — Injectivity of every inverse completion (2026-12-03)
+
+Since `Ran(B)=Dom(S_L)` is dense, `B^*` is injective; symmetry gives
+`C=B^*|_(J_1)` and `v=B^*e`. The kernel equation for `T_d` with nonzero
+`e`-coordinate would imply `B^*(h+e)=0` for `h in J_1`, impossible.
+Thus every real `d` is admissible. At `d=0`, `T_0(i y_0)=y_1`, so
+`A_(d=0)y_1=i y_0`. No zeta spectral correspondence follows.
+Full audit: `research/operators/HP95-147-all-parameter-injectivity.md`.
+
 ## HP-95.146 — Common-parameter zero-divisor reformulation (2026-12-03)
 
 A common extension parameter on the critical line is equivalent to
@@ -43,7 +52,7 @@ no spectral correspondence is established. Full criterion:
 
 The bounded inverse `B=S_L^(-1)` on `J_1=y_0^perp` is symmetric. Completing
 its compression to a bounded self-adjoint block `T_d` on `L_a` gives an
-injective operator for every real parameter except at most one. Its inverse
+injective operator for every real parameter by HP-95.147. Its inverse
 is a self-adjoint extension `A_d` of `S_L`; this yields a continuum of such
 extensions. No nontrivial-zero evaluator is known to lie in any `Dom(A_d)`,
 so there is no spectral correspondence yet. Full construction:

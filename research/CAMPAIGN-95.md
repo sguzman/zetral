@@ -2,6 +2,15 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.147 — All-parameter injectivity audit
+
+The coupling vector `v=B^*e` is not in `Ran(C)`, because
+`C=B^*|_(J_1)`, `B^*` is injective, and `e` is orthogonal to `J_1`.
+Therefore no block kernel can occur for any real `d`; every inverse
+completion gives a self-adjoint extension. The same identities give
+`T_0(i y_0)=y_1` and `A_(d=0)y_1=i y_0`. Full proof:
+`research/operators/HP95-147-all-parameter-injectivity.md`.
+
 ## HP-95.146 — Common-parameter zero-divisor test
 
 On the critical line, the common-parameter condition is equivalent to the
@@ -43,12 +52,11 @@ supplies extensions but not spectral correspondence. Full test:
 
 ## HP-95.142 — Self-adjoint extensions by inverse completion
 
-The bounded symmetric inverse on the center-evaluation kernel has a
-one-parameter family of bounded self-adjoint completions. Except for at
-most one parameter, each completion is injective and its inverse is a
-self-adjoint extension of `S_L`. This is an operator realization, not a
-Hilbert–Pólya correspondence: evaluator-domain inclusion and spectral
-completeness are open. Full proof:
+The bounded symmetric inverse on the center-evaluation kernel has bounded
+self-adjoint completions for every real parameter, and HP-95.147 proves
+each is injective. Their inverses extend `S_L`; this is not a
+Hilbert–Pólya correspondence because evaluator inclusion and spectral
+completeness remain open. Full proof:
 `research/operators/HP95-142-self-adjoint-extension-by-inverse-completion.md`.
 
 ## HP-95.141 — Inverse-adjoint domain model

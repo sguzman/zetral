@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-03 — HP-95.147 all-parameter extension audit
+
+Strengthened HP-95.142: injectivity of `B^*` shows the coupling vector is
+outside the compression range, so every real completion parameter is
+admissible. The zero-parameter extension contains the first center jet in
+its domain and maps it to `i y_0`. Details:
+`research/operators/HP95-147-all-parameter-injectivity.md`.
+
 ## 2026-12-03 — HP-95.146 zero-divisor reformulation
 
 Converted the common extension-parameter requirement into vanishing of a
@@ -37,8 +45,8 @@ unevaluated. No spectral correspondence is established. Details:
 ## 2026-12-03 — HP-95.142 self-adjoint extension family
 
 Completed the bounded inverse of `S_L` to a one-parameter family of bounded
-self-adjoint operators; for all but at most one parameter, their inverses
-are self-adjoint extensions of `S_L`. The family has no established zeta
+self-adjoint operators; the later HP-95.147 audit proves every real
+parameter yields a self-adjoint extension of `S_L`. The family has no established zeta
 eigenvalue correspondence or completeness result. Details:
 `research/operators/HP95-142-self-adjoint-extension-by-inverse-completion.md`.
 

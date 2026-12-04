@@ -86,8 +86,8 @@ cosine-even, while its first jet `y_1` is real and cosine-odd. Reality and
 the Mellin functional equation make `M(y_0;rho)` real and
 `M(y_1;rho)` purely imaginary. Thus `d_rho` in (4) is real automatically;
 each such zero determines a real parameter. A single extension retains all
-these evaluators only if these parameters agree for every zero and avoid
-the at-most-one singular value excluded in HP-95.142. If
+these evaluators only if these parameters agree for every zero. HP-95.147
+proves every real parameter in the HP-95.142 family is admissible. If
 `M(y_0;rho)=0`, inclusion instead requires `M(y_1;rho)=0` as well.
 
 For an off-critical-line zero, `mu_rho` is nonreal. Since the eigenvalue of

@@ -1,8 +1,9 @@
 # HP-95.142 — Self-adjoint extensions from bounded completions of the inverse
 
-Date: 2026-12-03. Status: exact construction of a continuum of injective
-self-adjoint extensions of `S_L`, conditional on HP-95.136. No zeta spectral
-correspondence is established.
+Date: 2026-12-03. Status: exact construction of a real one-parameter family
+of injective self-adjoint extensions of `S_L`, conditional on HP-95.136
+and the injectivity refinement HP-95.147. No zeta spectral correspondence
+is established.
 
 ## Input operator and bounded inverse
 
@@ -40,22 +41,11 @@ so it extends `B`.
 
 ## Injectivity and inversion
 
-Suppose `T_d(g+c e)=0`. If `c=0`, then
-`Bg=Cg+<g,v>e=0`; injectivity of `B` gives `g=0`. If `c!=0`, set
-`h=g/c`. The kernel equations become
+HP-95.147 sharpens the injectivity argument: `T_d` is injective for every
+real `d`, not merely all but at most one. The proof uses injectivity of
+`B^*` and the identities `C=B^*|_(J_1)`, `v=B^*e`; see the audit there.
 
-    C h=-v,       <h,v>+d=0.                                 (2)
-
-The first equation has either no solution or an affine family `h_0+ker C`.
-If `Ch_0=-v` and `k in ker C`, self-adjointness gives
-`<k,v>=-<k,Ch_0>=-<Ck,h_0>=0`. Then
-`Bk=Ck+<k,v>e=0`, so injectivity of `B` forces `k=0`. Thus the solution
-of the first equation, when it exists, is unique. Moreover
-`<h_0,v>=-<h_0,Ch_0>` is real. Consequently (2) makes `T_d` noninjective
-for at most the single real value `d=-<h_0,v>`; for every other real `d`,
-`T_d` is injective.
-
-For any such `d`, bounded self-adjointness and injectivity imply
+For every real `d`, bounded self-adjointness and injectivity imply
 `Ran(T_d)` is dense. Its inverse
 
     A_d=T_d^(-1),       Dom(A_d)=Ran(T_d),
@@ -65,11 +55,18 @@ is a densely defined self-adjoint operator. It extends `S_L`: if
 `f in Dom(A_d)` and `A_d f=g=S_L f`. Distinct allowed parameters give
 distinct extensions because their bounded inverses `T_d` differ.
 
-This constructs a continuum of self-adjoint extensions without assuming a
-graph-core approximation or computing deficiency vectors. In particular,
-these extensions are invertible with bounded inverse `T_d`; zero remains
-outside their spectrum, even though it is a residual spectral point of
-`S_L`.
+This constructs a real one-parameter family of self-adjoint extensions
+without assuming a graph-core approximation or computing deficiency
+vectors. In particular, these extensions are invertible with bounded
+inverse `T_d`; zero remains outside their spectrum, even though it is a
+residual spectral point of `S_L`.
+
+The distinguished extension `A_(d=0)` also contains the first center jet in
+its domain: HP-95.141 gives `B^*y_0=-i y_1`, so
+`T_0(i y_0)=y_1` and `A_(d=0)y_1=i y_0`. The vector `y_0` itself is not in
+the extension domain, since it lies in `ker(S_L^*)` but `A_(d=0)` is
+injective. This is a domain fact about the center jet, not a zeta-zero
+correspondence.
 
 ## Relation to the Hilbert–Pólya objective and limits
 
@@ -85,7 +82,6 @@ eigenvector data.
 ## Verification status
 
 The proof is a block-operator construction from HP-95.136 and the symmetric
-identity for the inverse. The kernel calculation covers both `c=0` and
-`c!=0`, and rules out at most one parameter. It is manual, not Lean-checked
-or independently human-reviewed; no numerical data or literature novelty
-claim is used.
+identity for the inverse; the all-parameter injectivity refinement is
+proved in HP-95.147. It is manual, not Lean-checked or independently
+human-reviewed; no numerical data or literature novelty claim is used.

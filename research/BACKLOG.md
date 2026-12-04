@@ -6,6 +6,14 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.147 injectivity refinement (proved):** Every real `d` in the
+inverse-completion family is admissible because `B^*` is injective and
+`v=B^*e` is outside `Ran(C)`. This removes the former exceptional-parameter
+condition from HP-95.143–.146. The `d=0` extension also contains `y_1` with
+image `i y_0`. Follow up by checking whether this center-jet boundary fact
+constrains the common-parameter zero divisor. Details:
+`research/operators/HP95-147-all-parameter-injectivity.md`.
+
 **HP-95.146 common-parameter zero divisor:**
 
 - **Question / hypothesis:** Can the nonzero meromorphic combination `H_d`
