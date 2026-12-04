@@ -1,5 +1,22 @@
 # Research state
 
+## HP-95.159 — Zero-dependent theta-pair operator audit
+
+For Hedenmalm's finite theta solutions, the pair identity descends to a
+dense symmetric operator on the closure of `L(V)`. The transformed vectors
+`Lu_alpha` are linearly independent and nonzero. Consequently a positive
+pair form forces every zero parameter real; conversely, assuming RH, one
+can orthogonalize these vectors by a deliberately zero-dependent norm and
+obtain a self-adjoint diagonal operator. Thus an unspecified positive form
+is equivalent to RH, not an independent proof. The artificial model does
+not encode analytic multiplicity and is not zero-independent. Full audit:
+`research/operators/HP95-159-operator-realization-of-theta-pair.md`.
+
+**Next:** continue HP-95.20's Burnol quotient defect with a domain-valid
+cross-parity test or a new argument for its finite-dimensional domain
+image. In parallel, seek a theta-derived norm specified without zero data;
+the artificial diagonal norm is not an acceptable HP construction.
+
 ## HP-95.158 — Infinite-graph spectral-zeta prior art
 
 Inspected Egger–Steiner's zero-independent infinite quantum graph: its

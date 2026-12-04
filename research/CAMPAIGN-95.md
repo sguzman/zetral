@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.159 — Zero-dependent theta-pair operator audit
+
+The pair identity descends to a symmetric operator on the closure of the
+transformed finite-solution span. The vectors `Lu_alpha` are nonzero and
+linearly independent. Any positive pair form forces all zero parameters
+real; conversely, under RH an arbitrary positive form can be manufactured
+by orthogonalizing the zero-indexed vectors, yielding a diagonal
+self-adjoint operator. This converse is circular, is not a zero-independent
+construction, and does not encode analytic multiplicity. Full derivation
+and bounded backlog:
+`research/operators/HP95-159-operator-realization-of-theta-pair.md`.
+
 ## HP-95.158 — Infinite quantum graph prior-art audit
 
 Egger–Steiner's zero-independent infinite quantum graph has square-root

@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-04 — HP-95.159 zero-dependent theta-pair operator audit
+
+Showed the pair identity descends to a symmetric operator and that the
+transformed zero solutions are linearly independent. An arbitrary positive
+pair form exists exactly under RH: assuming RH, it can be manufactured by
+orthogonalizing the zero-indexed vectors. This is circular and does not give
+a zero-independent operator; multiplicities also remain unencoded. Details:
+`research/operators/HP95-159-operator-realization-of-theta-pair.md`.
+
 ## 2026-12-04 — HP-95.158 infinite quantum graph prior-art audit
 
 Inspected Egger–Steiner's established infinite quantum graph. Its

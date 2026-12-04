@@ -16,6 +16,16 @@ law or spectral-zeta zeros is insufficient. Continue HP-95.20; any new
 operator must give a two-way eigenvalue correspondence. Full audit:
 `research/operators/HP95-158-infinite-quantum-graph-prior-art.md`.
 
+**HP-95.159 — Theta pair form audit:** The pair identity induces a symmetric
+operator on `closure(L(V))`; the `Lu_alpha` are linearly independent. An
+unspecified positive pair form exists iff RH: under RH, zero-dependent
+orthogonalization constructs one and a diagonal self-adjoint operator. This
+is circular, has no analytic multiplicity, and is not a zero-independent
+HP construction. Next specify a theta-derived norm without zero data and
+test its Gram positivity and domains. Keep HP-95.20 separate. Full record
+and acceptance criteria:
+`research/operators/HP95-159-operator-realization-of-theta-pair.md`.
+
 **HP-03.62.194 — Complex zero-jet profile (proved, unconditional):** For
 strongly convergent ordered exact zero-jet series of bounded order over the
 full Xi divisor, HP-03.62.136 supplies polynomial coefficient growth and the
