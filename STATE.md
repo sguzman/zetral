@@ -11,8 +11,11 @@ sums do not upper-bound the infinite remainder. Details:
 `research/operators/HP95-208-evaluator-tail-increment-test.md`.
 
 **Next:** determine whether explicit evaluator/target Gram enclosures cross
-the finite-scale falsification threshold; for endpoint progress, derive a
-rate for `||q_a||` or pivot to a distinct operator route.
+the finite-scale falsification threshold. Repository inventory found no
+persisted projected-zero evaluator Gram/target blocks to test, and the
+available HP-95.124/166 computations concern residue witnesses instead.
+Without new evaluator formulas or a rate for `||q_a||`, pivot to the actual
+domain-trace question HP-95.180/.174 rather than extend finite Gram algebra.
 
 ## Prior checkpoint — HP-95.207
 

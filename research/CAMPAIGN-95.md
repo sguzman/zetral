@@ -16,9 +16,11 @@ and uniform estimate remain open. Derivation and exact scope:
 `research/operators/HP95-208-evaluator-tail-increment-test.md`.
 
 **Next:** check whether explicit evaluator/target Gram enclosures cross the
-finite-scale threshold; for endpoint progress, derive a rate for `||q_a||`
-or pivot to a distinct operator-construction route rather than repeating
-finite Gram identities.
+finite-scale threshold only if actual projected-zero Gram data are produced;
+the repository currently has residue-witness computations, not those data.
+Otherwise pursue HP-95.180/.174's actual domain-trace range and its exact
+weighted-frequency cancellation condition; return to endpoint evaluator
+tails only when a new analytic input is available.
 
 ## HP-95.207 — Relative evaluator-tail criterion
 
