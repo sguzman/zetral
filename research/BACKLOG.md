@@ -6,6 +6,16 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.158 — Infinite quantum graph prior art (audited):** Egger–Steiner's
+zero-independent graph has `sqrt(-Delta)` eigenvalues `n` with multiplicity
+`d(n)`, giving spectral zeta `zeta(s)^2` and the correct leading
+multiplicity-counting order. Its distinct eigenvalue support is only `O(T)`,
+so it cannot match the distinct zeta zeros under an affine map. Do not pursue
+this as a new Zetral construction; it shows why matching the total counting
+law or spectral-zeta zeros is insufficient. Continue HP-95.20; any new
+operator must give a two-way eigenvalue correspondence. Full audit:
+`research/operators/HP95-158-infinite-quantum-graph-prior-art.md`.
+
 **HP-03.62.194 — Complex zero-jet profile (proved, unconditional):** For
 strongly convergent ordered exact zero-jet series of bounded order over the
 full Xi divisor, HP-03.62.136 supplies polynomial coefficient growth and the

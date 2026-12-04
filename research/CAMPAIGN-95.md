@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.158 — Infinite quantum graph prior-art audit
+
+Egger–Steiner's zero-independent infinite quantum graph has square-root
+eigenvalues `n` with divisor multiplicity `d(n)`, hence spectral zeta
+`zeta(s)^2` and a multiplicity-counting `T log T` law. The operator-eigenvalue
+support is the integers, only `O(T)` distinct points, so HP-95.112 rules out
+matching the distinct zeta zeros by an affine rescaling. The graph encodes
+zeros through its spectral zeta, not as operator eigenvalues. This is
+established prior art, not a new Zetral operator. Full audit:
+`research/operators/HP95-158-infinite-quantum-graph-prior-art.md`.
+
 ## HP-03.62.194 — Unconditional complex zero-jet profiles
 
 For strongly convergent ordered zero-jet series of uniformly bounded order

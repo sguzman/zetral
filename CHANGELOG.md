@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-04 — HP-95.158 infinite quantum graph prior-art audit
+
+Inspected Egger–Steiner's established infinite quantum graph. Its
+square-root spectrum has divisor multiplicities and spectral zeta
+`zeta(s)^2`, matching the zero divisor through the operator's zeta function
+and matching the leading multiplicity-counting density. Its distinct
+eigenvalue support remains a lattice of size `O(T)`, so it is not a
+Hilbert–Pólya realization of the Riemann zero ordinates. This closes the
+simple infinite-channel density-match idea as a new Zetral construction.
+Details: `research/operators/HP95-158-infinite-quantum-graph-prior-art.md`.
+
 ## 2026-12-04 — HP-03.62.194 complex zero-jet profiles without RH
 
 Extended the polynomially bounded, bounded-order divisor-jet cutoff result

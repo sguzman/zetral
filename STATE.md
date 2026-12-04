@@ -1,5 +1,20 @@
 # Research state
 
+## HP-95.158 — Infinite-graph spectral-zeta prior art
+
+Inspected Egger–Steiner's zero-independent infinite quantum graph: its
+square-root eigenvalues are the integers with divisor multiplicity, so its
+spectral zeta is `zeta(s)^2` and its multiplicity-counting law has the
+Riemann `T log T` leading order. The distinct eigenvalue support is only
+`O(T)`, so HP-95.112's Littlewood obstruction rules out matching the distinct
+zeta zeros under a fixed affine map. This is prior art for density and
+spectral-zeta encoding, not a Hilbert–Pólya operator for zero ordinates. Full
+audit: `research/operators/HP95-158-infinite-quantum-graph-prior-art.md`.
+
+**Next:** continue HP-95.20's actual quotient-defect investigation; any
+operator alternative must meet the distinct-support and two-way
+correspondence requirements.
+
 ## HP-03.62.194 — Unconditional complex zero-jet profiles
 
 For strongly convergent ordered zero-jet series of uniformly bounded order
