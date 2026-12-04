@@ -99,6 +99,20 @@ Acceptance: rigorous blockwise normalized witness/frame bound or a
 rigorous obstruction, with multiplicity cases addressed separately.
 Details: `research/operators/HP95-193-critical-line-evaluator-scale.md`.
 
+**HP-95.194 — Negative-moment obstruction for fixed witnesses:** Published
+RH-conditional upper bounds for `sum |zeta'(rho)|^-2` apply to a separated
+subfamily, and the HP-95.193 product still gives a growing dyadic sum even
+under an optimistic `M=2+epsilon` source estimate. Full-family upper bounds
+are unavailable under RH and simplicity alone. This closes one proposed
+route, not the frame question. Next test scale-dependent phase density in
+the Burnol Sonine de Branges space before pursuing any spectral match.
+Prerequisites: HP-95.193 and Bui–Florea–Milinovich (2024), Theorem 1.1.
+Information gain: distinguishes a valid separated-family conditional
+bound from a full-spectrum claim. Design: audit the moment theorem and
+combine exact dyadic exponents, retaining close-pair cases. Acceptance:
+explicit hypotheses and scope; no full-frame claim from subfamily data.
+Details: `research/operators/HP95-194-negative-moment-obstruction.md`.
+
 **HP-95.192 — Off-critical evaluator norm bound (closed):** Support and
 Mellin Cauchy give explicit evaluator-norm bounds for `Re(rho)!=1/2`; these
 diverge on the critical line. HP-95.193 supplies the separate critical-line

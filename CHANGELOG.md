@@ -1,5 +1,12 @@
 # Research history
 
+## 2026-12-04 — HP-95.194 fixed-witness negative-moment audit
+
+Applied the RH-conditional reciprocal-derivative moment bound on separated
+zeros to HP-95.193. Even an optimistic source-norm exponent leaves a growing
+dyadic sum; close-pair zeros are not covered, so this does not yield a global
+frame bound. Details: `research/operators/HP95-194-negative-moment-obstruction.md`.
+
 ## 2026-12-04 — HP-95.193 critical-line evaluator scale
 
 Used Burnol's de Branges kernel and explicit structure function to bound

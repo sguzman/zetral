@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.194 — Negative-moment obstruction for the fixed witness
+
+The published RH-conditional upper bound for reciprocal `zeta'` moments
+applies to a well-separated subfamily. Combined with HP-95.193, even an
+optimistic Lindelof-scale source norm leaves a dyadic normalized-witness
+sum of order `T^(1/2+epsilon)`; close-pair zeros also remain uncovered.
+This falsifies the proposed inference that current negative-moment bounds
+close the fixed-witness global frame criterion. It does not rule out other
+witnesses or operator models. Full source audit and exponent calculation:
+`research/operators/HP95-194-negative-moment-obstruction.md`.
+
+**Next:** investigate a qualitatively different operator route: whether the
+existing de Branges space has a spectral correspondence with zeta zeros,
+and state exactly what identity would be required. Keep evaluator-frame
+optimization as an open alternate route.
+
 ## HP-95.193 — Critical-line evaluator scale
 
 Burnol's de Branges kernel gives the exact critical-line diagonal
@@ -11,9 +27,8 @@ HP-95.189 witness cancels the Gamma exponential in the normalized dual
 norm, leaving zeta-derivative control unresolved. Derivation:
 `research/operators/HP95-193-critical-line-evaluator-scale.md`.
 
-**Next:** make `C_a` effective through the finite-cosine Fredholm
-resolvents, and investigate the weighted reciprocal derivative term,
-including multiplicity jets.
+**Next:** the derivative-weighted route is audited in HP-95.194. Effective
+`C_a`, optimized profiles and multiplicity jets remain open subproblems.
 
 ## HP-95.192 — Off-critical evaluator norm bound
 

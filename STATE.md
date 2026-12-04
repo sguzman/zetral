@@ -1,6 +1,21 @@
 # Research state
 
-## Current checkpoint — HP-95.193
+## Current checkpoint — HP-95.194
+
+Audited known reciprocal-`zeta'` moment bounds against the HP-95.193
+scale-invariant witness criterion. Under RH, the published `J_-1` upper
+bound for well-separated zeros yields a dyadic contribution
+`O(T^(2M-7/2+epsilon))`; even the optimistic `M=2+epsilon` source estimate
+leaves `O(T^(1/2+epsilon))`, and close-pair zeros are not covered. Thus this
+fixed witness route does not produce a global frame bound. This is a
+conditional limitation of the method, not an obstruction to RH or to other
+operator constructions. Details: `research/operators/HP95-194-negative-moment-obstruction.md`.
+
+**Next:** leave the evaluator-frame route open but deprioritized; investigate
+whether the existing de Branges space yields any rigorous spectral
+correspondence with zeta zeros, and identify the exact missing identity.
+
+## Prior checkpoint — HP-95.193
 
 Burnol's de Branges diagonal gives `d_rho^2=Im(E_a(rho)^2)/gamma` on
 the critical line. Absolute convergence of the explicit structure function
