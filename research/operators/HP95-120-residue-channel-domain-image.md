@@ -6,9 +6,8 @@ data map, `Rk`, fill `P1` exactly if and only if
 density of `D_K=Dom(A_0) intersect K_a`. The compression has eigenvalue
 one exactly when this image fails to be all of `P1`. HP-95.131 and .136
 show the image is all of `P1` on an open dense, full-measure set of scales.
-At `a=1/2`, HP-95.127's proposed exclusion of eigenvalue one is on hold
-because its HP-95.125 numerical premise was withdrawn after a source sign
-error; the image dimension there remains open.
+HP-95.166's corrected Arb witness now excludes eigenvalue one in both parity
+sectors at `a=1/2`, so this coordinate image is also all of `P1` there.
 
 ## Domain density transfers to the finite channel
 
@@ -84,12 +83,10 @@ For a basis `beta_0,beta_1` of `J` consisting of the two local-constant
 Riesz vectors, the entries of `C` are computed from pairings of
 `P_P beta_j` with `beta_i`; equivalently (4) requires the Gram matrix of
 their projections into `Y`. HP-95.25 gives the residue Gram matrix in
-`L_a`, but not these projections. HP-95.125's proposed strict upper bounds
-at `a=1/2` are withdrawn: its source polynomial had the wrong Taylor sign,
-and the corrected interval run has not been completed. HP-95.86 proves
-`alpha_±>0` at every scale, but does not prove `alpha_±<1` at `a=1/2`.
+`L_a`, but not these projections. HP-95.86 proves `alpha_±>0` at every
+scale; HP-95.166's corrected Arb values prove `alpha_±<1` at `a=1/2`.
 By HP-95.131 and HP-95.136, `R(D_K)=P1` for an open dense, full-measure
-set of scales; the half-scale rank remains undetermined.
+set of scales, and HP-95.166 verifies the half-scale as well.
 
 ## Scope and next step
 

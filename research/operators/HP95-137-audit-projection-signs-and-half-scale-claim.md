@@ -1,8 +1,8 @@
 # HP-95.137 — Audit of projection logic, residue signs, and the half-scale claim
 
 Date: 2026-12-03. Status: repository-level independent consistency audit;
-one stale half-scale assertion corrected. No new operator theorem or
-numerical result is claimed.
+one stale half-scale assertion corrected. HP-95.166 later resolved the
+half-scale projection gate with a corrected interval computation.
 
 ## Findings
 
@@ -30,9 +30,8 @@ numerical result is claimed.
 
 4. **Stale claim corrected.** HP-95.120 still attributed
    `0<alpha_±<1` at `a=1/2` to HP-95.125. That is invalid because the
-   recorded computation used a wrong Taylor sign and is withdrawn. The
-   note now states only `alpha_±>0` at all scales and the generic strict
-   upper bound from HP-95.131/.136; the half-scale rank remains unknown.
+   recorded computation used a wrong Taylor sign and is withdrawn. HP-95.166
+   reran the corrected evaluator and established `0<alpha_±<1` at `a=1/2`.
 
 ## Verification and limits
 
@@ -42,5 +41,6 @@ directly against the residue definitions in HP-95.25 and the local-constant
 definitions in HP-95.89, .123, and .131. The analytic-argument scope is
 checked against HP-95.129 and .131. This is a manual audit of repository
 derivations, not an independent reconstruction of Burnol's proofs, a Lean
-check, a corrected Arb run, or human review. Primary-source references and
-the withdrawn raw computation remain documented in HP-95.124 and .125.
+check or independent human review. Primary-source references and the
+withdrawn raw computation remain documented in HP-95.124 and .125; the
+corrected run is persisted in HP-95.166.

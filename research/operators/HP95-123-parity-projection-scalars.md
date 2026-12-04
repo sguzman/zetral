@@ -60,21 +60,19 @@ adjoint-kernel vector.
 HP-95.25 supplies a convergent Fredholm formula for the Gram matrix of its
 residue vectors `b_1=-beta_1,b_0=beta_0`; changing this one coordinate sign
 gives an exact norm-convergent representation for `||beta_±||^2`.
-HP-95.89 gives `||r_±||^2=d±c`, but the numerical values of the
-Fredholm/projection quantities `d,c` remain unevaluated. HP-95.125's
-proposed `alpha_±<1` bounds at `a=1/2` are withdrawn pending a corrected
-evaluator run. Thus whether `P_Kr_±` is nonzero at this scale, and whether
-either vector lies in
-`ker(S_K^*)` remains open.
+HP-95.89 gives `||r_±||^2=d±c`, but the Fredholm/projection quantities
+`d,c` remain unevaluated. HP-95.166's corrected Arb witness establishes
+`0<alpha_±(1/2)<1`, hence both `P_Kr_±` are nonzero at this scale. Whether
+either vector lies in `ker(S_K^*)` remains open.
 
 ## Verification and next step
 
 The formula is finite-dimensional orthogonal projection using the exact
 Riesz representation of `ker Gamma`; equations (1)–(2) are direct inner
 product calculations. This is a manual derivation from HP-95.25, .87,
-.89, .120-.122. The historical HP-95.125 interval upper bound is withdrawn;
-no exact ratio values, Lean proof, independent
-human review, self-adjointness, or spectral correspondence are claimed.
+.89, .120-.122. HP-95.166 supplies corrected interval witnesses, not exact
+ratio values. No Lean proof, independent human review, self-adjointness, or
+spectral correspondence is claimed.
 
 Burnol's notation matters for the open scalar test: Proposition 2.2 defines
 the zero evaluators `Y^a_{rho,k}` in `L_a`, while the `Z^a_{rho,k}` in

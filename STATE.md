@@ -1,5 +1,21 @@
 # Research state
 
+## HP-95.166 — Half-scale parity projections verified
+
+Corrected the HP-95.124 Arb source normalization, removed a duplicate Arb
+cleanup, audited the centered Taylor coefficients and Fredholm/Mellin tail
+bounds, then reran in the pinned local `.#hp03` shell. Both parity
+evaluations at the first certified critical-line zero exclude zero, proving
+`0<alpha_±(1/2)<1`. Therefore each separate residue marginal maps onto
+`P1` at `a=1/2`; this does not prove the joint map onto or settle the
+`K0` Green obstruction. Exact output:
+`experiments/results/hp95-166-corrected-half-scale-witness.txt`;
+derivation/audit: `research/operators/HP95-166-half-scale-parity-projection-witness.md`.
+
+**Next:** evaluate the center determinant `Delta(1/2)` if tractable, and
+solve HP-95.160's coupled six-coordinate annihilator with the now-verified
+half-scale injectivity assumption. The quotient symmetry question remains.
+
 ## HP-95.165 — Discrete exceptional scales for the center mode
 
 Rewrote Burnol's exterior Mellin correction as a full cosine Mellin
@@ -11,9 +27,8 @@ zeros are discrete. Center-mode membership is confined to this
 measure-zero exceptional set. The scale `a=1/2` and all other adjoint modes
 remain unresolved. Full proof: `research/operators/HP95-165-analytic-exception-set.md`.
 
-**Next:** evaluate `Delta(1/2)` with a rigorous Fredholm enclosure or exact
-inequality, while solving HP-95.160's full annihilator equations in parallel.
-Do not turn the one-mode result into a symmetry conclusion.
+**Disposition:** the half-scale marginal projection prerequisite is now
+verified in HP-95.166. `Delta(1/2)` and the full annihilator remain open.
 
 ## HP-95.164 — Small-window exclusion of the center-mode candidate
 
@@ -459,7 +474,8 @@ Independent consistency review confirms HP-95.124's reversed-complement
 correction, the `b_1=-beta_1`, `b_0=beta_0` residue-sign conversion, and
 HP-95.131's distinct small-window analytic route to generic nonvanishing.
 It found and corrected a stale HP-95.120 claim that withdrawn HP-95.125
-proved `alpha_±<1` at `a=1/2`. The half-scale rank remains open. Audit:
+proved `alpha_±<1` at `a=1/2`. HP-95.166 later resolved that rank question
+with corrected Arb enclosures. Audit:
 `research/operators/HP95-137-audit-projection-signs-and-half-scale-claim.md`.
 
 ## HP-95.136 — Exact generator range and adjoint kernel (2026-12-03)
@@ -473,14 +489,14 @@ boundary obstruction to `P1 intersect K_a^perp`, i.e. only parity lines
 with zero Sonine projection. By density of `D_K` and finite dimensionality,
 the residue coordinate `R(D_K)` has the same obstruction. Combining
 HP-95.131, both individual boundary coordinates are onto `P1` for an open
-dense, full-measure set of scales. Their joint image and the `K0` Green
-coordinate are unresolved; the value at `a=1/2` also remains open. Manual,
+dense, full-measure set of scales; HP-95.166 verifies them at `a=1/2` too.
+Their joint image and the `K0` Green coordinate are unresolved. Manual,
 conditional operator derivation; full proof:
 `research/operators/HP95-136-range-of-L-space-Euler-generator.md`.
 
-Next combine the generic derivative-coordinate result with the unresolved
-`K0` Green residual and rank-two quotient form; separately restore the
-corrected half-scale interval check when local Nix is available.
+Next combine the derivative-coordinate result with the unresolved `K0`
+Green residual and rank-two quotient form. The half-scale marginal gate is
+already verified; do not conflate it with joint surjectivity.
 
 ## HP-95.135 — Finite-codimension adjoint-kernel reduction (2026-12-03)
 
@@ -627,41 +643,39 @@ Independent source review found `build_r` used the wrong sign for every
 nonconstant Taylor coefficient: it generated `-P0 q` instead of `P0 q`.
 The source's t^2 coefficient is corrected, but the pinned `.#hp03` shell
 could not start because this session could not connect to the Nix daemon.
-Thus the recorded HP-95.125 Arb outputs are withdrawn pending a corrected
-local run. Conclusions depending on `alpha_±<1`, including HP-95.127's
-`R(D_K)=P1` at `a=1/2`, are not currently established. The structural
-`alpha_±>0` result from HP-95.86 and HP-95.128 are unaffected. Details and
-historical output: `experiments/results/hp95-125-parity-projection-witness.txt`.
+Thus the recorded HP-95.125 Arb outputs remain withdrawn. HP-95.166 supplies
+the corrected local run and proves `alpha_±<1`, including
+`R(D_K)=P1` at `a=1/2`. The structural `alpha_±>0` result from HP-95.86 and
+HP-95.128 are unaffected. Details and historical output:
+`experiments/results/hp95-125-parity-projection-witness.txt`.
 
-Next rerun the corrected evaluator in `.#hp03`; only then restore dependent
-claims. Do not use GitHub Actions.
+The corrected evaluator and dependent half-scale marginal claims are
+recorded in HP-95.166. Do not conflate these marginal results with joint
+surjectivity or quotient symmetry.
 
-## Latest residue-channel domain image — HP-95.127 (2026-12-03; on hold)
+## HP-95.127 — Residue-channel domain image (resolved by HP-95.166)
 
 At `a=1/2`, HP-95.120's compression has eigenvalues `alpha_±`. HP-95.86
-gives `alpha_±>0`; the proposed HP-95.125 upper bound is on hold after an
-evaluator sign error. Consequently `R(D_K)=P1` is not currently established.
-This does not decide
-the derivative-coordinate image, full quotient symmetry, or spectral
-correspondence. Proof: `research/operators/HP95-127-residue-domain-image-at-half.md`.
+gives `alpha_±>0`; HP-95.166's corrected upper bounds give
+`R(D_K)=P1` at `a=1/2`. This does not decide the joint derivative-coordinate
+image, full quotient symmetry, or spectral correspondence. Proof:
+`research/operators/HP95-127-residue-domain-image-at-half.md`.
 
 Next characterize `R A_0(D_K)` and the Green-boundary trace while retaining
 the `K0` residual from HP-95.113.
 
-## Parity projection scalars — HP-95.125 (2026-12-03; withdrawn pending rerun)
+## Parity projection scalars — HP-95.125 original output (withdrawn)
 
 HP-95.86 structurally proves `P_(P_a)beta_± != 0` for both parities at
 every `0<a<1`, because the local-constant map restricted to `P_a` is onto.
 At `a=1/2`, the recorded 192-bit Arb evaluation used a source polynomial
-with the wrong overall sign relative to the HP-95.26 Fredholm expression.
-Its output is withdrawn pending rerun and does not currently prove
-`beta_± notin P_a` or `alpha_±<1`. Therefore `P_K r_± != 0` at this scale
-is also unestablished. The historical command and enclosures are in
-`experiments/results/hp95-125-parity-projection-witness.txt`; the C evaluator
-is `experiments/hp95-124-fredholm-witness.c`. A parity check caught and
-corrected a residue/Riesz sign mismatch. Whether those vectors lie in
-`ker(S_K^*)`,
-quotient symmetry and spectral correspondence remain unresolved.
+with the wrong overall sign relative to the HP-95.26 Fredholm expression;
+that output remains withdrawn. HP-95.166's corrected run proves
+`alpha_±<1` and `P_K r_± != 0` at this scale. Whether those vectors lie in
+`ker(S_K^*)`, quotient symmetry and spectral correspondence remain
+unresolved. The historical command and enclosures are in
+`experiments/results/hp95-125-parity-projection-witness.txt`; the corrected
+record is HP-95.166.
 
 Next test the explicit nonzero `P_K r_±` vectors against `ker(S_K^*)`, and
 continue the independent operator-domain symmetry analysis.
@@ -670,9 +684,8 @@ continue the independent operator-domain symmetry analysis.
 
 The prior proposed criterion was invalid in its implication from a
 nonzero Mellin value to nonzero projection (that fact instead follows from
-HP-95.86). Its separate proposed inference from the recorded nonzero
-zero-jet evaluation to `alpha_±<1` is also on hold after the evaluator sign
-error found in HP-95.125. Details:
+HP-95.86). The separate inference from a nonzero zero-jet evaluation to
+`alpha_±<1` is valid; HP-95.166 supplies corrected evaluations. Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
 Test the nonzero `P_K r_±` vectors against `ker(S_K^*)`; comparison-zero
@@ -684,9 +697,9 @@ Each parity projection of the two-dimensional residue channel into `K_a`
 is `P_K r_±=r_±-alpha_±beta_±`, with
 `alpha_±=||r_±||²/||beta_±||² in (0,1]`. It vanishes exactly when
 `alpha_±=1`, the parity-specific eigenvalue-one case of HP-95.120. At
-`a=1/2`, the proposed strict upper bound is on hold after the HP-95.125
-audit, so nonvanishing of these K projections at this scale is not
-established. Exact ratios and adjoint-kernel membership remain unknown.
+`a=1/2`, HP-95.166 establishes the strict upper bounds and nonvanishing of
+both `K_a` projections. Exact ratios and adjoint-kernel membership remain
+unknown.
 Details:
 `research/operators/HP95-123-parity-projection-scalars.md`.
 
@@ -722,8 +735,8 @@ The residue coordinate `Rk` fills the two-dimensional channel `P1` on
 `D_K=Dom(A_0) intersect K_a` exactly when
 `P1 intersect K_a^perp={0}`. By HP-95.114 density, this is equivalent to
 the two-dimensional compression `C=P_(K_a^perp) P_(P_a)|_(K_a^perp)`
-having no eigenvalue one. HP-95.127's proposed proof at `a=1/2` is on hold
-pending corrected HP-95.125 verification; the image dimension remains open.
+having no eigenvalue one. HP-95.166 verifies this at `a=1/2`, so the image
+dimension there is two.
 Details:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 

@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-04 — HP-95.166 corrected half-scale interval witness
+
+Reran the HP-95.124 Arb evaluator after correcting its `P0 q` Taylor-source
+sign. The two first-zero parity Mellin enclosures at `a=1/2` exclude zero;
+combined with HP-95.86, this proves `0<alpha_±<1` and both separate residue
+marginal maps onto `P1` at the half-scale. The source audit also found and
+removed a duplicate Arb cleanup before the successful rerun. The original
+HP-95.125 output remains withdrawn as historical provenance. Full output:
+`experiments/results/hp95-166-corrected-half-scale-witness.txt`; proof/audit:
+`research/operators/HP95-166-half-scale-parity-projection-witness.md`.
+No joint-map surjectivity, Green-form symmetry, Hilbert–Pólya correspondence,
+or RH conclusion follows.
+
 ## 2026-12-04 — HP-95.165 analytic exceptional-scale theorem
 
 Proved real-analytic dependence of the exact two-zero center-mode determinant

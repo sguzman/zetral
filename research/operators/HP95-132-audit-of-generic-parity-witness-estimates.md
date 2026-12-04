@@ -85,8 +85,7 @@ This is a direct hand derivation from the formulas in HP-95.26, HP-95.129,
 and HP-95.131; it is not Lean-checked or computer-assisted. The selected
 external zero is supported by the repository's 128-bit Arb Hardy-Z endpoint
 sign-change and derivative enclosure record in
-`experiments/results/hp95-124-first-zero-local.txt`. The local `.#hp03`
-Nix-daemon blocker still prevents the corrected half-scale Arb evaluation;
-this note supplies no replacement numerical evidence. The next discriminating
-test remains a corrected interval evaluation at `a=1/2`, followed by a
-separate parity adjoint-kernel analysis.
+`experiments/results/hp95-124-first-zero-local.txt`. The corrected half-scale
+evaluation was later completed in HP-95.166 after the sandboxed Nix command
+failed and an approved host rerun succeeded. The separate parity
+adjoint-kernel analysis remains open.

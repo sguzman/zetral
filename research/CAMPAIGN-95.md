@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.166 — Corrected half-scale parity-projection certificate
+
+The corrected local Arb evaluator encloses both parity Mellin values at
+`a=1/2` away from zero. Combined with HP-95.86, this proves
+`0<alpha_±<1` there, so both individual residue marginal maps are onto
+`P1` at the distinguished scale. The old HP-95.125 output remains withdrawn;
+the post-fix output and source-level audit are persisted in
+`experiments/results/hp95-166-corrected-half-scale-witness.txt` and
+`research/operators/HP95-166-half-scale-parity-projection-witness.md`.
+This does not prove joint surjectivity or settle the Green boundary form.
+
+**Next:** analyze `Delta(1/2)` and the full HP-95.160 coupled annihilator.
+Retain the distinction between separate onto marginals and the joint map.
+
 ## HP-95.165 — Analytic exceptional-scale set
 
 The exterior cosine Mellin correction is a full Mellin transform minus a
@@ -27,7 +41,8 @@ survives with the extreme frequency now the largest. Full record:
 `research/operators/HP95-164-small-window-center-mode-determinant.md`.
 
 **Disposition:** real-analytic dependence and the discrete exceptional-set
-conclusion are proved in HP-95.165. The half-scale remains unresolved.
+conclusion are proved in HP-95.165. HP-95.166 separately resolves the
+half-scale marginal projection gate; the determinant remains unevaluated.
 
 ## HP-95.163 — Center-mode candidate for a nonzero annihilator
 
@@ -484,13 +499,14 @@ bounds are `8 pi^2 a^5/(sqrt(5)(1-Re(s)))` for `Lambda_s C_a` and
 `(8/15) pi^4 a^9` in sup norm for the source remainder. This verifies the
 critical-line `O(a^(9/2))` corrections and phase-selected nonidentity
 argument by hand; it is not formalized or computer-assisted. Exact
-exceptional scales and the value at `a=1/2` remain unknown. Full audit:
+exceptional scales were later restricted by HP-95.165, and HP-95.166
+resolved the half-scale parity witness. Full audit:
 `research/operators/HP95-132-audit-of-generic-parity-witness-estimates.md`.
 
 The pinned `.#hp03` retry could not reach compilation because the Lix daemon
-socket is unavailable. Resume the corrected half-scale interval calculation
-when local Nix works, and continue the independent parity adjoint-kernel
-analysis in the meantime.
+socket was unavailable; HP-95.166 later completed the corrected local run
+after an approved host rerun. The independent parity adjoint-kernel analysis
+remains active.
 
 ## HP-95.131 — Generic parity projection nonvanishing (2026-12-03)
 
@@ -557,59 +573,60 @@ Proof: `research/operators/HP95-128-center-mode-excluded-from-projected-channel.
 
 Next characterize other vectors in `ker(S_K^*)`, particularly its odd part.
 
-## HP-95.127 — Full residue-coordinate image at `a=1/2` (2026-12-03; on hold)
+## HP-95.127 — Full residue-coordinate image at `a=1/2` (resolved by HP-95.166)
 
 The two-by-two compression in HP-95.120 is diagonal in parity with
-eigenvalues `alpha_±`. HP-95.86 gives strict positivity. HP-95.125's
-proposed strict upper bounds are on hold after a sign error was found in
-the evaluator source; therefore `R(D_K)=P1` at this scale is not currently
-established. The conditional argument and limitations are in
+eigenvalues `alpha_±`. HP-95.86 gives strict positivity, and HP-95.166's
+corrected Arb evaluation gives strict upper bounds. Therefore
+`R(D_K)=P1` at this scale. The joint derivative map and Green-boundary
+coordinate remain unresolved. The argument is in
 `research/operators/HP95-127-residue-domain-image-at-half.md`.
 
 Next characterize the derivative coordinate `R A_0(D_K)` and the Green
 boundary trace, preserving the `K0` residual.
 
-## HP-95.124 — Audit of finite projection witness (2026-12-03)
+## HP-95.124 — Audit of finite projection witness (2026-12-03; completed by HP-95.166)
 
 The proposed implication from a nonzero Mellin zero-jet value to nonzero
 co-Poisson projection was invalid. HP-95.86 independently proves both
-parity projections into `P_a` are nonzero at every scale. The earlier
-HP-95.125 values are withdrawn pending a corrected rerun, so `alpha_±<1`
-and nonzero `K_a` projections at this scale are not established. The first
+parity projections into `P_a` are nonzero at every scale. The old HP-95.125
+values remain withdrawn, but HP-95.166's corrected rerun establishes
+`alpha_±<1` and nonzero `K_a` projections at this scale. The first
 comparison zero is
 locally isolated with FLINT/Arb; see
 `experiments/results/hp95-124-first-zero-local.txt` and
 `experiments/results/hp95-125-parity-projection-witness.txt`. Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
-After corrected HP-95.125 verification, test any resulting nonzero `K_a`
-vectors against `ker(S_K^*)`; do not infer quotient symmetry or spectral
-correspondence.
+Next test these nonzero `K_a` vectors against `ker(S_K^*)`; do not infer
+quotient symmetry or spectral correspondence.
 
-## HP-95.125 — First-zero parity scalar bounds (2026-12-03; withdrawn pending rerun)
+## HP-95.125 — First-zero parity scalar bounds (2026-12-03; original run withdrawn)
 
-The earlier recorded Arb outputs are withdrawn: an independent audit found
-that the evaluator generated `-P0 q` rather than `P0 q`. The source sign is
-corrected, but the pinned local Nix shell was unavailable, so no corrected
-run has verified the proposed `alpha_±<1` bounds. HP-95.86 still proves
-`alpha_±>0` structurally at every scale. Historical output and audit status:
+The earlier recorded Arb outputs remain withdrawn: an independent audit
+found that the evaluator generated `-P0 q` rather than `P0 q`. The corrected
+source was rerun successfully in HP-95.166, verifying the strict upper
+bounds at `a=1/2`; HP-95.86 supplies `alpha_±>0` at every scale. Historical
+output and audit status:
 `experiments/results/hp95-125-parity-projection-witness.txt`.
 
-Next rerun the corrected evaluator locally; defer dependent claims until
-that verification succeeds.
+Use HP-95.166 for accepted corrected evidence; retain this entry as the
+disposition of the original failed run.
+
+The corrected evaluator is verified in HP-95.166; continue with the joint
+annihilator and Green-coordinate questions.
 
 ## HP-95.123 — Parity projection scalars (2026-12-03)
 
 The projected residue generators have exact formulas
 `P_Kr_±=r_±-alpha_±beta_±`, where
 `alpha_±=||r_±||²/||beta_±||²`. Vanishing is equivalent to the corresponding
-eigenvalue-one case in HP-95.120. At `a=1/2`, the strict upper bound is on
-hold pending a corrected HP-95.125 run; exact values and adjoint-kernel
-membership remain open. Details:
+eigenvalue-one case in HP-95.120. HP-95.166 establishes strict upper bounds
+at `a=1/2`; exact values and adjoint-kernel membership remain open. Details:
 `research/operators/HP95-123-parity-projection-scalars.md`.
 
-Rerun the corrected evaluator, then test nonzero parity vectors against
-`ker(S_K^*)` if strict upper bounds are restored.
+Test the certified nonzero parity vectors against `ker(S_K^*)` and continue
+the full coupled annihilator analysis.
 
 ## HP-95.122 — Parity localization of the derivative obstruction (2026-12-03)
 

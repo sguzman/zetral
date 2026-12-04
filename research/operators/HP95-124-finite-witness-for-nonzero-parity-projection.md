@@ -1,11 +1,25 @@
 # HP-95.124 — Audit of a finite projection witness
 
-Date: 2026-12-03. Status: the proposed finite-witness implication to
-nonzero projection was invalid, but HP-95.86 independently proves that
-both parity Riesz vectors have nonzero projections into `P_a` for every
-`0<a<1`. The earlier Arb values were later withdrawn after the evaluator
-source audit found a Taylor sign error. The proposed `alpha_±<1` bound and
-the resulting nonzero projections into `K_a` at `a=1/2` remain pending.
+Date: 2026-12-03; updated 2026-12-04. The original finite-witness inference
+and its first Arb output were invalidated by a Taylor-source sign error.
+HP-95.166 records a corrected, audited Arb rerun: both parity evaluations
+exclude zero at `a=1/2`, establishing `0<alpha_±<1` and nonzero projections
+into `K_a` at that scale. The historical incorrect output below is retained
+only as provenance.
+
+## Corrected rerun
+
+The source correction and exact post-fix output are recorded in
+`research/operators/HP95-166-half-scale-parity-projection-witness.md` and
+`experiments/results/hp95-166-corrected-half-scale-witness.txt`. The
+corrected enclosures are
+
+    F_+(1/2,rho_1) = -3.060681263700388619689139300924e-6 +/- 2.78e-37
+    F_-(1/2,rho_1) = -4.46362171905349802168062379086e-7 i +/- 6.46e-37
+
+with additional Arb radii in the complex components; both balls exclude
+zero. This resolves the half-scale nonvanishing gate only. It gives no
+joint-map surjectivity or quotient-symmetry conclusion.
 
 ## Correct orthogonal-complement logic
 
@@ -30,7 +44,7 @@ the map `P_a -> C^2`, `f -> (c_f,c_(F_+f))`, is onto. Its two restricted
 functionals and every nonzero parity combination are therefore nonzero;
 their Riesz vectors are `P_(P_a)beta_±`. Hence `alpha_±>0` for all scales.
 The earlier HP-95.125 output proposed `alpha_±<1` at `a=1/2`, but that
-output is withdrawn pending a corrected run. In HP-95.123,
+output is withdrawn and superseded by HP-95.166's corrected run. In HP-95.123,
 `alpha_±=1` is equivalent to `P_(P_a)beta_±=beta_±`, hence to
 `beta_± in P_a`, which requires all zero-jet evaluations to vanish. The
 opposite endpoint `P_(P_a)beta_±=0` requires membership in the closed span

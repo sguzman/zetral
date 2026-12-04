@@ -33,6 +33,15 @@ annihilator or symmetry conclusion follows. Next enclose `Delta(1/2)` and
 continue HP-95.160 independently. Full proof:
 `research/operators/HP95-165-analytic-exception-set.md`.
 
+**HP-95.166 — Half-scale parity projection certificate (verified within
+scope):** Corrected Arb intervals for both parity Mellin values exclude zero
+at `a=1/2`; with HP-95.86 this gives `0<alpha_±<1` and both separate
+residue marginals onto `P1`. This repairs the old withdrawn HP-95.125
+numerical premise. The joint residue/derivative image, Green coordinate,
+and symmetry remain open. Next analyze `Delta(1/2)` and HP-95.160's coupled
+equations. Full evidence:
+`research/operators/HP95-166-half-scale-parity-projection-witness.md`.
+
 **HP-95.163 — Center-mode annihilator test (conditional):** If
 `Q1 y0 in U=P_K(P1)`, the known center adjoint mode yields the nonzero
 Green class `[-Q0y0]` and a proper full data image. HP-95.128's
@@ -354,10 +363,11 @@ HP-95.120 assertion crediting the withdrawn HP-95.125 values with proving
 `alpha_±<1` at `a=1/2` was corrected. See
 `research/operators/HP95-137-audit-projection-signs-and-half-scale-claim.md`.
 
-**HP-95.127 residue-channel domain image (ON HOLD, 2026-12-03):** The
-claimed `R(D_K)=P1` at `a=1/2` depends on HP-95.125, whose evaluator had a
-Taylor sign error. Only `alpha_±>0` is currently established; rerun corrected
-Arb evaluation before asserting full image. Details:
+**HP-95.127 residue-channel domain image (half-scale marginals resolved by
+HP-95.166):** The corrected Arb evaluation establishes
+`0<alpha_±(1/2)<1`, so each separate `P1` residue marginal is onto at
+`a=1/2`. The joint residue/derivative image and Green coordinate remain
+open. Details:
 `research/operators/HP95-127-residue-domain-image-at-half.md`.
 
 - **Question/hypothesis:** determine the image of the remaining `R A_0k`
@@ -403,10 +413,11 @@ obstruction to the zero-projection residue directions. Proofs:
   components or a rigorous nonzero intersection witness, with domain
   regularity and completeness justified.
 
-**HP-95.125 parity Mellin values (WITHDRAWN pending rerun, 2026-12-03):**
+**HP-95.125 parity Mellin values (original run withdrawn; corrected in
+HP-95.166):**
 The recorded Arb values used `-P0 q` rather than `P0 q`; they are retained
-as historical output only. Correct the run before asserting `alpha_±<1`.
-HP-95.86 still proves `alpha_±>0` at every scale. Details:
+as historical output only. The corrected run in HP-95.166 establishes
+`alpha_±<1` at `a=1/2`; HP-95.86 proves `alpha_±>0` at every scale. Details:
 `experiments/results/hp95-125-parity-projection-witness.txt`.
 
 **Literature context (2026-12-03; no campaign activated):** The Lean FRO and
@@ -424,7 +435,7 @@ known. Details and primary sources:
   channel.
 - **Prerequisites/dependencies:** HP-95.86, .121-.125; weighted
   source-domain adjoint equation and parity decomposition.
-- **Information gain/design:** after a corrected rerun establishes
+- **Information gain/design:** using HP-95.166's established
   `0<alpha_±<1` at `a=1/2`, obtain the
   explicit nonzero `P_Kr_±`. HP-95.128 eliminates the known center mode;
   characterize any remaining even modes and solve the odd adjoint equation.
@@ -434,8 +445,8 @@ known. Details and primary sources:
 
 **HP-95.126 parameter-dependent projection / small-window asymptotics
 (active analytic subtask):** HP-95.86 proves `alpha_±(a)>0` for every
-scale. HP-95.125's proposed strict upper bound at `a=1/2` is withdrawn
-pending a corrected evaluator. HP-95.129 proves analytic dependence and a
+scale. HP-95.125's original strict-upper-bound output is withdrawn; HP-95.166
+provides the corrected half-scale result. HP-95.129 proves analytic dependence and a
 small-window asymptotic for the HP-95.25 compact compression, but not for
 the full projection onto `P_a=Y_a^perp`. Can a fixed-space representation
 of `Y_a` establish generic `alpha_±(a)<1`, or can direct small-window
@@ -445,8 +456,8 @@ distance estimates do so?
   rigorously verified critical-line zero as an external witness.
 - **Information gain/design:** HP-95.131 bypasses projection-family
   regularity for generic nonvanishing using the analytic Mellin witness.
-  Determine the exact exceptional set through direct bounds or evaluate its
-  membership at `a=1/2`; retain the corrected local Arb route.
+  Determine the exact exceptional set through direct bounds beyond the
+  half-scale result already established by HP-95.166.
 - **Acceptance/verification:** generic-scale nonvanishing is established
   conditionally on the recorded critical-line zero. Remaining acceptance
   is exact classification or rigorous exclusion of exceptional scales of
@@ -467,18 +478,19 @@ that actually need bounds.
 HP-95.131 bypasses projection-family regularity: for one verified critical-
 line zero, the explicit Mellin witness is analytic and not identically zero
 in each parity, so `alpha_±(a)<1` off a discrete exceptional set. This
-settles generic-scale nonvanishing, but not the half-scale value or the
-exceptional scales. HP-95.132 independently audits the Mellin bounds and
+settles generic-scale nonvanishing; HP-95.166 separately settles the
+half-scale value, but other exceptional scales remain unclassified.
+HP-95.132 independently audits the Mellin bounds and
 phase argument with explicit constants. A single witness only bounds the
 true `alpha_±=1` sets by discrete supersets; it cannot classify those sets.
-Prioritize the corrected `a=1/2` interval computation when local Nix is
-available, and meanwhile characterize parity components of `ker(S_K^*)`.
+Continue by characterizing parity components of `ker(S_K^*)` and the coupled
+annihilator; do not infer these from the marginal projection results.
 
-**HP-95.124 finite witness criterion (2026-12-03; numerical application on hold):** By
-  `P_a=Y_a^perp`, the zero values for every jet characterize membership of
-  `beta_±` in `P_a`; a corrected nonzero value would prove `alpha_±<1`, but by itself
-  does not prove `alpha_±>0`. HP-95.86 supplies the independent strict
-  lower bound through surjectivity of the local-constant map on `P_a`.
+**HP-95.124 finite witness criterion (corrected numerical application in
+HP-95.166):** By `P_a=Y_a^perp`, the zero values for every jet characterize
+membership of `beta_±` in `P_a`; the corrected nonzero values prove
+`alpha_±<1` at `a=1/2`. HP-95.86 supplies the independent strict lower
+bound through surjectivity of the local-constant map on `P_a`.
 Details:
 `research/operators/HP95-124-finite-witness-for-nonzero-parity-projection.md`.
 
@@ -488,31 +500,31 @@ Details:
 - **Prerequisites/dependencies:** HP-95.26, .123-.124; an isolating
   interval for a zero (now locally verified for the first zero) and
   rigorous Fredholm-series arithmetic with tails.
-- **Information gain/design:** interval-evaluate the HP-95.26 expression
-  at one zero; a result excluding zero settles `alpha_±<1` for that parity.
+- **Information gain/design:** HP-95.166 interval-evaluates the HP-95.26
+  expression at one zero and excludes zero for both parities at `a=1/2`.
   Combined with HP-95.86 this gives `0<alpha_±<1` and nonzero projection
   into `K_a`.
   Use the zero only as an external comparison point, not as construction
   data. Local root evidence:
   `experiments/results/hp95-124-first-zero-local.txt`.
-- **Acceptance/verification:** pending: corrected reproducible enclosures
-  must exclude zero before inferring `alpha_±<1` at `a=1/2`.
+- **Acceptance/verification:** corrected reproducible enclosures exclude
+  zero at `a=1/2` (HP-95.166); do not infer joint surjectivity or symmetry.
 
 **HP-95.123 parity projection formula (2026-12-03):** For the local-
 constant Riesz vectors `beta_±=(beta_1±beta_0)/sqrt(2)` and
 `r_±=P_(P_a)beta_±`,
 `P_Kr_±=r_±-alpha_±beta_±`, where
 `alpha_±=||r_±||²/||beta_±||²`. Zero projection into `K_a` is exactly
-`alpha_±=1`; nonzero at `a=1/2` is pending the corrected HP-95.125 run.
+`alpha_±=1`; HP-95.166 proves both projections nonzero at `a=1/2`.
 Details:
 `research/operators/HP95-123-parity-projection-scalars.md`.
 
-- **Question/hypothesis:** evaluate the exact ratios and determine whether
-  either nonzero projected line lies in `ker(S_K^*)`.
+- **Question/hypothesis:** determine whether either nonzero projected line
+  lies in `ker(S_K^*)`.
 - **Prerequisites/dependencies:** HP-95.25, .87, .89, .120-.123; weighted
   source-domain adjoint equation.
-- **Information gain/design:** first restore the strict upper bounds at
-  `a=1/2`; then solve the parity adjoint test for any nonzero `P_Kr_±`.
+- **Information gain/design:** use the now-certified nonzero `P_Kr_±` to
+  solve the parity adjoint test.
 - **Acceptance/verification:** rigorous scalar bounds/equalities with tail
   control, plus an exact adjoint-domain argument for nonzero projections.
   Do not treat positivity of the Gram matrix as a value for either ratio.
@@ -558,8 +570,8 @@ Details: `research/operators/HP95-121-derivative-channel-range.md`.
 Sonine operator domain fills `P1` iff the compression
 `P_(K_a^perp)P_(P_a)|_(K_a^perp)` has no eigenvalue one. HP-95.127 proves
 this criterion, and HP-95.131/.136 establish full image on an open dense,
-full-measure set of scales. Its proposed `a=1/2` application is on hold
-pending a corrected HP-95.125 run. Details:
+full-measure set of scales. HP-95.166 verifies the criterion at `a=1/2` as
+well. Details:
 `research/operators/HP95-120-residue-channel-domain-image.md`.
 
 - **Question/hypothesis:** does this positive contraction have eigenvalue

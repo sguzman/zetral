@@ -67,8 +67,9 @@ notes do not yet establish either domain membership or image condition.
 The criterion characterizes only `(Rk, R A_0k)`. It does not include the
 `[P0k]` Green-boundary coordinate in HP-95.118, prove vanishing of the full
 quotient defect, or establish self-adjointness or spectral correspondence.
-At `a=1/2`, injectivity of `P_K|P1` remains unverified because the corrected
-HP-95.125 interval computation has not been run.
+HP-95.166 now verifies injectivity of `P_K|P1` at `a=1/2`; a remaining
+joint obstruction would still have to couple the two residue coordinates,
+and the Green-coordinate equation remains to be included.
 
 ## Falsification and verification status
 

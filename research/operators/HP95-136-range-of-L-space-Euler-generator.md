@@ -135,13 +135,15 @@ is exactly the number of parity lines with `alpha_±=1`.
 - `S_L` and `S_K` have dense domains by HP-95.18 and .114. The range
   identity therefore determines their adjoint kernels through the exact
   Hilbert-space orthogonal-complement relation.
-- This does not resolve the quotient's full sesquilinear defect: the `K0`
-  Green residual in HP-95.113 remains. It also does not decide the
-  half-scale `alpha_±`, self-adjointness, spectral correspondence, or RH.
+- At `a=1/2`, HP-95.166 now establishes `0<alpha_±<1`, so both individual
+  residue coordinates are onto `P1` there as well as generically. The joint
+  map and `K0` Green residual in HP-95.113 remain unresolved; no
+  self-adjointness, spectral correspondence, or RH conclusion follows.
 
 Next combine (3) with the actual `K0` Green boundary data and rank-two term
-to test the quotient defect on genuine cross-parity domain vectors. Separately
-resume the corrected `a=1/2` interval calculation when local Nix works.
+to test the quotient defect on genuine cross-parity domain vectors. The
+half-scale marginal projection gate is resolved by HP-95.166; the joint
+image and Green defect remain open.
 
 This is a manual operator proof, not Lean-checked or independently
 human-reviewed. Inputs: HP-95.12, .18, .86, .99, .113, .114, .121, .128,

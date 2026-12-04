@@ -1,0 +1,38 @@
+HP-95.166 corrected half-scale parity projection witness
+Date: 2026-12-04
+
+Environment: pinned local Nix flake shell .#hp03; GCC 14.3.0 was reported by
+the shell. The sandboxed Nix invocation could not reach the Lix daemon; the
+same authorized local command was run outside the sandbox. No GitHub Actions
+job was used. The flake lock pins nixpkgs revision
+ac62194c3917d5f474c1a844b6fd6da2db95077d. The current FLINT package version
+was not separately printed in this run.
+
+Command:
+nix develop .#hp03 -c bash -c "gcc -O2 -std=c11 -Wall -Wextra -Werror -DKERNEL_DEG=16 -DNEUMANN_TERMS=22 -DKERNEL_TAIL_CUTOFF=48 experiments/hp95-124-fredholm-witness.c -o /tmp/zetral-hp95-124-refined-audit $(pkg-config --cflags --libs flint) && /tmp/zetral-hp95-124-refined-audit"
+
+After the source-level audit found and fixed a duplicate arb_clear(invsqrt_a),
+the program compiled with -Werror, exited 0, and produced:
+
+first zeta-zero enclosure: 0.50000000000000000000000000000000000 + [14.134725141734693790457251983562470 +/- 2.71e-34]*I
+kernel operator bound Q: [0.1289238228060723 +/- 4.82e-17]
+kernel tail epsilon: [2.1611797e-34 +/- 2.08e-42]
+analytic error bound for each parity value: [2.4913975e-37 +/- 3.99e-46]
+certified even local-constant Riesz value: [-3.060681263700388619689139300924e-6 +/- 2.78e-37] + [+/- 2.50e-37]*I
+certified odd local-constant Riesz value: [+/- 2.50e-37] + [-4.46362171905349802168062379086e-7 +/- 6.46e-37]*I
+contains zero: plus=0 minus=0
+
+Both Arb enclosures exclude zero. HP-95.86 gives alpha_±>0 at every scale;
+these nonzero evaluations imply alpha_±<1 at a=1/2. Hence 0<alpha_±<1,
+and HP-95.123 gives P_K r_± != 0 for both parity lines at this scale.
+HP-95.136 then makes the separate derivative-coordinate map onto P1.
+
+Source-level verification: the corrected Taylor source has the q(t)
+coefficient (-1)^j 2 sqrt(a)(2 pi a)^(2j)/(2j+1)! with its constant reset
+to make the mean zero; the C-series coefficients and centered monomial
+norms match the finite-cosine compression; the geometric kernel/source,
+Mellin smoothing, tail-operator, and Neumann remainder bounds in the C
+program were checked against HP-95.25/.26. This is not an independent second
+implementation, Lean proof, human review, proof of quotient symmetry, or
+Hilbert-Polya correspondence. It does not evaluate Delta(1/2) or decide the
+full six-coordinate annihilator.

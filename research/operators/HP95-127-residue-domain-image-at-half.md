@@ -1,12 +1,11 @@
 # HP-95.127 — Full residue-coordinate image at `a=1/2`
 
-Date: 2026-12-03. Status: ON HOLD pending corrected numerical verification.
-The claim that `R(D_K)=P1` at `a=1/2` would follow from HP-95.86,
-HP-95.120, HP-95.123 and strict inequality `alpha_±<1`. The HP-95.125
-evaluator was found to compute the opposite sign of its stated source
-polynomial; those enclosures are withdrawn pending a corrected run. Only
-`alpha_±>0` is currently established here. The derivative coordinate and
-quotient Green form remain unresolved.
+Date: 2026-12-03; updated 2026-12-04. Status: half-scale residue image
+verified. The original HP-95.125 evaluator output is withdrawn because its
+source polynomial had the wrong sign. HP-95.166 reran the corrected Arb
+calculation and established `0<alpha_±<1`; therefore `R(D_K)=P1` at
+`a=1/2`. The joint derivative image and quotient Green form remain
+unresolved.
 
 ## Compression eigenvalues are the parity scalars
 
@@ -36,36 +35,29 @@ exactly `alpha_+` and `alpha_-`.
 
 ## Strict exclusion of eigenvalue one
 
-The withdrawn HP-95.125 output had claimed a nonzero first-zero Mellin value
-for each parity at `a=1/2`. A corrected certified nonzero value would show
-`beta_± notin P_a`. For an orthogonal projection,
-`||P_P beta_±||=||beta_±||` holds exactly when `beta_± in P_a`; hence it
-would imply `alpha_±<1` at this scale. HP-95.86 gives `alpha_±>0`, but the
-strict upper bounds are currently unverified, so the compression eigenvalues
-are only known to satisfy
+The withdrawn HP-95.125 output is superseded by HP-95.166's corrected
+certified values at `a=1/2`. Both parity Mellin evaluations exclude zero,
+so `beta_± notin P_a`. For an orthogonal projection,
+`||P_P beta_±||=||beta_±||` holds exactly when `beta_± in P_a`; hence
+`alpha_±<1`. HP-95.86 gives the strict lower bounds `alpha_±>0`. Thus
 
     0 < alpha_± < 1.
 
-If both upper bounds are restored, `1` is absent from the spectrum of `C`.
-Then HP-95.120 gives
+The eigenvalue `1` is absent from the spectrum of `C`, and HP-95.120 gives
 
     R(D_K)=R(K_a)=P1,     dim P1=2.
 
-This is a conditional qualitative conclusion; the historical interval
-computation is withdrawn and does not provide accepted enclosures.
+The exact interval output and command are persisted in HP-95.166's result
+artifact. This settles the residue-coordinate image, not the coupled
+derivative or Green coordinates.
 
 ## Scope and next step
 
-The residue coordinate would be onto at `a=1/2` if the strict upper bounds
-were re-established. This would not make the full derivative-channel map
-onto: HP-95.121 says its orthogonal
-complement is determined by whether `P_K(P1)` meets `ker(S_K^*)`. The
-vectors `P_Kr_±` would be nonzero if `alpha_±<1`; that premise and their
-adjoint-kernel membership are unresolved. The separate quotient symmetry
-test still includes HP-95.113's `K0` residual and the Green boundary form.
-
-The conditional Hilbert-space deduction is exact, but its numerical premise
-is not verified. Historical output is retained with its withdrawal notice
-in `experiments/results/hp95-125-parity-projection-witness.txt`. No Lean proof,
-independent human audit, self-adjoint operator, spectral correspondence,
-or RH conclusion is claimed.
+The derivative-channel map is also onto `P1` individually at this scale by
+HP-95.136, since both projected residue lines are nonzero. This does not
+make the joint map onto: HP-95.138 leaves a possible coupled annihilator,
+and HP-95.118's `K0` Green residual and Green form remain. The historical
+output stays withdrawn in
+`experiments/results/hp95-125-parity-projection-witness.txt`; corrected
+evidence is in HP-95.166. No Lean proof, independent human review,
+self-adjoint operator, spectral correspondence, or RH conclusion is claimed.

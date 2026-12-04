@@ -563,7 +563,7 @@ static void print_parity_values(const acb_t rho, arb_srcptr e, arb_srcptr x,
     acb_clear(root2); acb_clear(temp); acb_clear(m1); acb_clear(m0);
     acb_clear(mcx_ref); acb_clear(mcx_rho); acb_clear(mx_ref);
     acb_clear(mx_rho); acb_clear(me_ref); acb_clear(me_rho);
-    acb_clear(one_minus); arb_clear(invsqrt_a);
+    acb_clear(one_minus);
 }
 
 int main(void)
