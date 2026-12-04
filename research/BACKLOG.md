@@ -6,19 +6,20 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.155 Euler-Sobolev regularity gate (active):** Burnol's §7 zero-set
-theorems require a Sonine function in `union_a K_a subset L2`, while HP-95.154
-constructs only a finite-order Sonine distribution. In log coordinates its
-exact `L2` upgrade criterion is `Y_0+Y_1' in H²(R)`. Derive regularity from
-the Fredholm Riesz formulas and inspect window-edge terms. Accept only an
-`L2` upgrade, a verified singular obstruction, or a documented unresolved
-gap; do not invoke Burnol §7 otherwise. Details:
+**HP-95.156 distributional zero-growth extension (active):** HP-95.155
+proves the endpoint-cleared Sonine distribution is not `L2`, so Burnol §7's
+function-level results do not apply. Inspect Theorem 7.7's proof for a
+finite-order distribution extension and derive the required growth from the
+HP-95 evaluator/Fredholm formulas. Accept only a proved theorem with all
+hypotheses checked, or a precise obstruction; do not transfer conclusions
+from the `L2` theorem. Details:
 `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
 
 **HP-95.154 distribution-level Sonine bridge (proved):**
 `s(s-1)H_0(s)` is the Mellin transform of the Sonine distribution
-`(E^2-1/4)(y_0+E y_1)`, with the same nontrivial zero divisor. Determine
-whether it can be upgraded to an `L^2` Sonine vector. Details:
+`(E^2-1/4)(y_0+E y_1)`, with the same nontrivial zero divisor; HP-95.155
+proves it is not `L2`. A distribution-level zero-set implication remains
+open. Details:
 `research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
 
 **HP-95.153 endpoint-pole fact (small scales):** The residue `Res_1 H_0`

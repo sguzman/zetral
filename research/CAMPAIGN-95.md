@@ -4,11 +4,10 @@ Date opened: 2026-11-27. Status: ACTIVE.
 
 ## HP-95.155 — Burnol hypothesis audit
 
-Burnol's §7 defines its Sonine functions in `union_a K_a subset L2`; the
-Theorems 7.7–7.8 and Proposition 7.9 do not directly apply to the
-distribution in HP-95.154. In log coordinates its exact `L2` upgrade
-criterion is `Y_0+Y_1' in H²(R)`; this regularity remains unresolved.
-Details and bounded follow-up:
+Burnol's §7 theorems require an `L2` Sonine function. HP-95.155 proves the
+distribution in HP-95.154 is not L2 at any scale, using the center-jet
+adjoint relation and ambient generator domain. Next investigate a
+distribution-level growth theorem; details:
 `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
 
 ## HP-95.154 — Polynomially cleared Sonine distribution
@@ -16,8 +15,8 @@ Details and bounded follow-up:
 The endpoint poles in `H_0` are removed by `s(s-1)`, which corresponds to
 `D=E^2-1/4`. Applying `D` to `y_0+E y_1` kills its local constants and
 commutes with cosine, producing a cosine-even Sonine distribution with the
-same nontrivial zero divisor. Burnol's §7 theorems require an `L2` function;
-HP-95.155 audits this gap. Details:
+same nontrivial zero divisor, but the distribution is not itself `L2`
+(HP-95.155), so Burnol's §7 theorems do not apply directly. Details:
 `research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
 
 ## HP-95.153 — Small-scale obstruction to the Sonine route

@@ -1,7 +1,8 @@
-# HP-95.155 — Burnol's zero-set theorems require an L2 Sonine function
+# HP-95.155 — The endpoint-cleared distribution is not an L2 Sonine function
 
-Date: 2026-12-03. Status: primary-source hypothesis audit complete; the
-transfer to the HP-95.154 distribution is not justified by Burnol §7.
+Date: 2026-12-03. Status: exact all-scale obstruction to the L2 upgrade,
+conditional only on the recorded HP-95.12, .136, and .139 operator facts.
+Burnol's §7 zero-set theorems therefore cannot be applied directly.
 
 ## Question
 
@@ -30,7 +31,7 @@ square-integrable even Sonine function. This confirms that an `L2` function
 is part of the theorem's application, rather than an optional presentation
 of its hypotheses.
 
-## What HP-95.154 establishes and what remains
+## Exact failure of the L2 upgrade
 
 HP-95.154 proves `g_a` is a distribution annihilated on `(0,a)` together
 with its cosine transform, and that its completed Mellin transform is the
@@ -53,38 +54,57 @@ Equivalently, with the unitary Fourier transform,
 
     integral_R (tau²+1/4)² |Yhat_0(tau)+i tau Yhat_1(tau)|² d tau < infinity.
 
-This criterion permits cancellation between the two center jets; separate
-H³ regularity of `Y_1` is sufficient but not necessary. The repository
-currently proves only `Y_0,Y_1 in L²(dx)` and their local-constant/cosine
-conditions, not the displayed weighted estimate or its equivalent H²
-condition. Thus the Burnol transfer is **not established**. This is a
-precise missing-hypothesis result, not a counterexample to `g_a in L²`.
+Assume for contradiction that `g_a in L2(dt)`. The Fourier multiplier
+above then gives `H in H²(R)`, so `h=y_0+E y_1` is an L² function. The
+distributional local-constant and cosine identities from HP-95.154 show
+that `h` and `F_+h` are constant on `(0,a)`, hence `h in L_a`. Therefore
+`E y_1=h-y_0` is also in `L_a subset L2`. Since `y_1 in L2`, the
+log-coordinate characterization of the ambient generator domain gives
+`y_1 in Dom(A_0)`.
+
+For every `f in Dom(S_L)=Dom(A_0) intersect L_a`, ambient self-adjointness
+and the adjoint-chain identity from HP-95.139 give
+
+    <f,A_0 y_1> = <A_0 f,y_1>
+                 = <f,S_L^* y_1>
+                 = <f,i y_0>.
+
+Both `A_0 y_1` and `i y_0` belong to `L_a`, and `Dom(S_L)` is dense in
+`L_a`; hence `A_0 y_1=i y_0`. With `A_0=-iE`, this says `E y_1=-y_0`,
+so `h=y_0+E y_1=0`. But its completed Mellin value at the center is
+
+    M(h;1/2)=M(y_0;1/2)=||y_0||² > 0,
+
+a contradiction. Thus `h notin L2`, and ellipticity of
+`d²/dx²-1/4` also implies `g_a notin L2(dt)`. This holds at every scale
+where the HP-95 operator identities hold. In particular, no `K_b` upgrade
+is possible. The failure is proved; it is not a failure of the support
+identities in HP-95.154.
 
 ## Next bounded investigation
 
-- **Question:** does `H=Y_0+Y_1'` belong to `H²(R)` for the specific
-  center-jet Riesz vectors?
+- **Question:** can Burnol's refined-order or zero-set arguments be extended
+  from `L2` Sonine functions to this specific non-L2 Sonine distribution?
 - **Prerequisites:** explicit or weak formulations of the Riesz equations
   for `y_0,y_1`; control of the finite-cosine transform at the window
   boundary; a proof that any distributional endpoint terms cancel.
-- **Information gain:** if yes, Burnol's function-level zero-set results
-  become available for `Q`; if no, this route needs a distributional
-  extension and cannot cite Theorems 7.7–7.9 directly.
-- **Experiment/design:** derive the weighted Fourier estimate from the
-  evaluator/Fredholm formulas, keeping the combination
-  `Yhat_0+i tau Yhat_1` intact so possible cancellation is retained; test
-  endpoint jumps/derivatives symbolically. Do not infer smoothness from
-  interior analyticity alone.
-- **Acceptance:** prove `g_a in K_b` for some `b`, or identify a nonzero
-  singular endpoint term that rules out `L2`; otherwise retain the gate as
-  unresolved. Any use of Burnol §7 must explicitly discharge its `L2`
-  hypothesis.
+- **Information gain:** a valid extension could yield a support/zero-set
+  constraint on `H_0`; a proof that the distribution class is outside the
+  theorem's growth assumptions would close this transfer route.
+- **Experiment/design:** inspect the proof of Burnol Theorem 7.7 and isolate
+  exactly where `L2` and Hardy-space membership enter; derive replacement
+  growth bounds for the HP-95 Mellin transform from its evaluator/Fredholm
+  formulas. Keep this distinct from any `L2` theorem.
+- **Acceptance:** prove a distribution-level replacement with explicit
+  growth hypotheses that `g_a` satisfies, or record a precise incompatibility
+  that rules out the transfer. Do not invoke Burnol §7 as written.
 
 ## Verification and scope
 
-This is a primary-source hypothesis audit plus a coordinate calculation.
-The source was the journal PDF, §7 definition and Theorems 7.7–7.9, pp.
-86, 90–91. No zero-set consequence, support threshold, RH result, Lean
-proof, numerical result, or independent human verification is claimed.
+This combines a primary-source hypothesis audit with a contradiction using
+the recorded dense-domain and adjoint-chain identities. It is a manual
+operator proof, not Lean-checked or independently human-reviewed. No
+zero-set consequence, support threshold, RH result, or numerical result is
+claimed.
 
 Source: [Burnol, journal PDF](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf).

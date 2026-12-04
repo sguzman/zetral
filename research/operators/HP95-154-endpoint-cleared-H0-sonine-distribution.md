@@ -5,10 +5,10 @@ Date: 2026-12-03. Status: exact distributional construction at every
 all sufficiently small scales, `Q(s)=s(s-1)H_0(s)` is the completed
 Mellin transform of a nonzero cosine-even Sonine distribution. This preserves
 every nontrivial zero and gives a candidate for a distributional extension
-of Sonine zero-set theory. Burnol's Theorems 7.7–7.9 do not directly apply:
-his §7 defines a Sonine function as an element of `union_a K_a`, a subspace
-of `L2(0,infinity)`. Whether `g_a` has that stronger regularity is
-unresolved. It does not establish a zeta-zero correspondence.
+of Sonine zero-set theory. HP-95.155 proves `g_a` is not in `L2`, so Burnol's
+Theorems 7.7–7.9 do not directly apply: §7 defines a Sonine function as an
+element of `union_a K_a subset L2(0,infinity)`. A distribution-level
+extension is needed. This does not establish a zeta-zero correspondence.
 
 ## Differential operator that clears local constants
 
@@ -61,15 +61,9 @@ every nontrivial zeta zero, since `s(s-1)` has no zero there.
 
 The small-scale poles of `H_0` do not prevent the endpoint-cleared
 function `Q` from having the same nontrivial zero divisor. Burnol's §7
-explicitly defines a “Sonine function” as an element of
-`union_a K_a subset L2(0,infinity)` (p. 86); Theorem 7.7 assumes such a
-function, and Proposition 7.9 assumes two such functions (pp. 90–91).
-Remark 19's reference to distributions with the Sonine property does not
-alter these hypotheses. Thus these results cannot yet be invoked for `g_a`.
-The next question is whether the specific center-jet Riesz vectors have
-enough Euler regularity for `g_a in L2`; if not, a separate distributional
-growth theorem would be needed. No zero-count or support-threshold
-conclusion is imported.
+results cannot be invoked for `g_a`: HP-95.155 proves it is not an `L2`
+function. The next question is whether a distribution-level growth theorem
+can replace them. No zero-count or support-threshold conclusion is imported.
 
 ## Verification and scope
 
@@ -86,9 +80,9 @@ conclusion is imported.
 
 ## Backlog
 
-- **Question:** can the HP-95 center-jet construction prove `g_a in L2`?
-  If not, can the refined-order growth argument be extended rigorously to
-  this finite-order distribution class? Can its support edge be determined?
+- **Question:** can the refined-order growth argument be extended
+  rigorously to this non-`L2` distribution class? Can its support edge be
+  determined? HP-95.155 rules out an `L2` upgrade.
 - **Information gain:** an affirmative answer would place the `H_0`
   divisor condition inside an established support/zero-set framework;
   a mismatch would rule out that transfer without affecting the bounded
@@ -96,7 +90,7 @@ conclusion is imported.
 - **Design:** inspect exact hypotheses in Burnol 2004 §§6–7; independently
   bound regularity of `Dy_0+DEy_1` near `a` and infinity; try to identify
   its support edge. Keep the `L^2` and distribution settings separate.
-- **Acceptance:** prove `g_a in K_b` for some `b`, or formulate and prove a
-  distribution-level replacement with precise growth hypotheses, or record
-  a concrete regularity obstruction for this construction. No theorem may
-  be imported from Burnol §7 without its `L2` condition.
+- **Acceptance:** formulate and prove a distribution-level replacement with
+  precise growth hypotheses that this `g_a` satisfies, or record a concrete
+  obstruction to such a transfer. No theorem may be imported from Burnol §7
+  without its `L2` condition.

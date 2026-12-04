@@ -3,12 +3,12 @@
 ## HP-95.155 — Burnol Sonine hypothesis audit
 
 Burnol §7 defines a Sonine function as an element of `union_a K_a subset
-L2(0,infinity)` (2004, p. 86); Theorems 7.7–7.8 and Proposition 7.9
-therefore do not directly cover HP-95.154's distribution. In logarithmic
-coordinates set `H=Y_0+Y_1'`; the exact upgrade criterion is `H in H²(R)`,
-equivalently `(tau²+1/4) H-hat(tau) in L2(d tau)`. Only
-`Y_0,Y_1 in L2` is established. No counterexample is known. Full source
-audit and criterion:
+L2(0,infinity)` (2004, p. 86). The HP-95.154 distribution is proved not to
+be L2: if it were, ellipticity gives `H=y_0+E y_1 in H²` in log
+coordinates; then `y_1 in Dom(A_0)`, and density plus `S_L^*y_1=i y_0`
+forces `H=0`, contradicting `M(H;1/2)=||y_0||²`. Thus Burnol's §7 theorems
+cannot apply directly at any scale. Full proof and next distribution-growth
+question:
 `research/operators/HP95-155-burnol-sonine-hypothesis-audit.md`.
 
 ## HP-95.154 — Endpoint-cleared `H_0` is Sonine distribution
@@ -17,9 +17,9 @@ With `E=t d/dt+1/2` and `D=E^2-1/4`, `Q(s)=s(s-1)H_0(s)` is the
 completed Mellin transform of the nonzero cosine-even Sonine distribution
 `D y_0 + D E y_1`. The operator kills local constants and commutes with
 cosine, so both open support windows vanish. This preserves the nontrivial
-zero divisor. Burnol's §7 theorems require an `L2` Sonine function, so their
-application remains unavailable unless the regularity gate in HP-95.155 is
-resolved.
+zero divisor. Burnol's §7 theorems require an `L2` Sonine function, and
+HP-95.155 proves this distribution is not L2; a distribution-level
+extension would be needed.
 Full construction:
 `research/operators/HP95-154-endpoint-cleared-H0-sonine-distribution.md`.
 
