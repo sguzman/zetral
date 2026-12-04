@@ -57,11 +57,20 @@ captured-energy totals when computing an individual increment. Exact or
 interval arithmetic must preserve the sign of this Schur complement and
 enclose the target pairing before (3) is used numerically.
 
-The ratio in (3) still contains the actual full residual norm `Q`, which is
-not known from a finite Gram block. Therefore this is an analytic identity
-and a design for falsifying candidate cutoffs once a rigorous upper bound on
-`Q` is available; it does not by itself provide that bound. It also does not
-imply slow convergence for the actual evaluator system.
+The ratio in (3) contains the actual full residual norm `Q`, which is not
+known from a finite Gram block. There is a simple universal upper bound:
+orthogonal projections are contractions, so
+
+    Q=||Pi0 phi_a|| <= ||phi_a|| = 1/(sqrt(2) a).
+
+Consequently, a certified finite partial sum `S_(N,M)=sum_(N<j<=M)e_j`
+with `S_(N,M)>epsilon^2/(2a^2)` proves
+`delta_N/Q>epsilon` and falsifies that cutoff's claimed relative error at
+this scale. This gives an explicit, though potentially weak, finite-a test
+without evaluating `Q`. It does not yield an endpoint obstruction:
+HP-95.199 proves `Q_a -> 0` but gives no rate, while this contraction bound
+does not decay as `a -> 1-`. It also does not imply slow convergence for the
+actual evaluator system.
 
 ## Independent derivation and scope
 
@@ -82,19 +91,20 @@ convergence, and spectral correspondence all remain open.
 - **Question:** Can an explicit family of projected evaluators produce a
   lower bound from (3) that rules out any proposed `N(a)` on a sequence
   `a -> 1-`, or can a global innovation upper bound be proved?
-- **Prerequisites:** HP-95.183, HP-95.186, HP-95.207; explicit evaluator
-  enumeration, rigorous Gram/target enclosures, and a bound for `Q_a` in the
-  direction appropriate to the proposed test.
+- **Prerequisites:** HP-95.183, HP-95.186, HP-95.199, HP-95.207; explicit
+  evaluator enumeration and rigorous Gram/target enclosures. Endpoint claims
+  require a rate-bearing improvement to the contraction bound for `Q_a`.
 - **Expected information gain:** A lower bound would falsify an overly
   optimistic truncation schedule; a global upper bound would advance the
   normalized-defect transport criterion.
 - **Experimental design:** Derive the innovation from a finite Gram Schur
-  complement and target residual pairing; use directed interval arithmetic
-  only after a proof-level `Q_a` bound is available. Retain individual
-  innovations and enclosures, not only captured-energy differences.
-- **Dependencies:** Evaluator spacing/conditioning and quantitative control
-  of the full residual norm. No local numerical computation is needed before
-  these analytic inputs are obtained.
+  complement and target residual pairing; first compare it with the explicit
+  threshold `epsilon^2/(2a^2)`. Endpoint claims require a sharper,
+  rate-bearing `Q_a` enclosure. Retain individual innovations and enclosures,
+  not only captured-energy differences.
+- **Dependencies:** Evaluator spacing/conditioning and, for endpoint claims,
+  quantitative control of the full residual norm. The contraction bound
+  alone cannot support an endpoint conclusion.
 - **Acceptance:** A rigorously verified sequence violating a specified
   cutoff, or a full-family upper bound tending to zero for the relative tail.
   A finite block alone cannot certify the latter.

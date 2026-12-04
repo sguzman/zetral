@@ -3,15 +3,16 @@
 ## Current checkpoint — HP-95.208
 
 Gram orthogonalization decomposes the evaluator projection tail into exact
-nonnegative innovation energies. Finite partial sums rigorously lower-bound
-the tail and can falsify a proposed `N(a)` if an upper bound on `||q_a||` is
-known; they do not upper-bound the infinite remainder. The actual zeta-family
-tail and residual norm remain uncontrolled. Details:
+nonnegative innovation energies. Contractivity gives `||q_a|| <=
+1/(sqrt(2) a)`, so a certified partial sum above `epsilon^2/(2a^2)` falsifies
+relative error `epsilon` at that scale. This bound does not decay at the
+endpoint; HP-95.199 gives only qualitative `||q_a|| -> 0`. Finite partial
+sums do not upper-bound the infinite remainder. Details:
 `research/operators/HP95-208-evaluator-tail-increment-test.md`.
 
-**Next:** determine whether HP-95.186 admits explicit target/evaluator Gram
-data and a useful rigorous bound on `||q_a||`; otherwise pivot to a distinct
-operator route instead of extending finite-block identities.
+**Next:** determine whether explicit evaluator/target Gram enclosures cross
+the finite-scale falsification threshold; for endpoint progress, derive a
+rate for `||q_a||` or pivot to a distinct operator route.
 
 ## Prior checkpoint — HP-95.207
 

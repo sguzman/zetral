@@ -8,17 +8,17 @@ For the nested finite projected-evaluator spans, Gram orthogonalization
 decomposes the omitted projection energy exactly as
 `delta_(a,N)^2 = sum_(j>N) |<x_a,h_(a,j)>|^2/||h_(a,j)||^2`, where `h_(a,j)`
 is the innovation of evaluator `j` against its predecessors. Every finite
-partial sum is a lower bound and can falsify a proposed relative-tail cutoff
-if a suitable upper bound on `||q_a||` is known. No finite partial sum bounds
-the remaining tail from above. This does not supply the still-missing uniform
-estimate. Derivation and exact scope:
+partial sum is a lower bound. Since `||q_a|| <= ||phi_a||=1/(sqrt(2)a)`, a
+certified partial sum above `epsilon^2/(2a^2)` falsifies relative error
+`epsilon` at that scale. This coarse bound does not decay at `a=1`, and no
+finite partial sum bounds the remaining tail from above. The endpoint rate
+and uniform estimate remain open. Derivation and exact scope:
 `research/operators/HP95-208-evaluator-tail-increment-test.md`.
 
-**Next:** obtain explicit evaluator and target Gram data together with a
-rigorous bound on `||q_a||`; test a specific `N(a)` via the lower-bound
-criterion, or prove a full-family upper bound. If neither analytic input is
-available, pivot to a distinct operator-construction route rather than
-repeating finite Gram identities.
+**Next:** check whether explicit evaluator/target Gram enclosures cross the
+finite-scale threshold; for endpoint progress, derive a rate for `||q_a||`
+or pivot to a distinct operator-construction route rather than repeating
+finite Gram identities.
 
 ## HP-95.207 — Relative evaluator-tail criterion
 
