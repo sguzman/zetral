@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-04 — HP-95.182 projected power deficiency vector
+
+Identified the generic `+i` deficiency vector of the zero-residue
+restriction as the normalized orthogonal projection of
+`1_(a,∞)t^(-3/2)` onto `K0`. This converts its source evaluation
+description into an ambient Hilbert-space projection, still unevaluated.
+Corrected HP-95.180's nonzero-trace equivalence to require parity-pure
+vectors when testing a single deficiency coordinate. Details:
+`research/operators/HP95-182-projected-power-deficiency-vector.md`.
+
 ## 2026-12-04 — HP-95.181 parity-paired Green trace ranges
 
 Proved that the trace image is invariant under the boundary complex

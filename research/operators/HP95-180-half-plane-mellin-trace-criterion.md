@@ -58,10 +58,16 @@ nonzero coefficient of `exp(-x)` in the local source profile of a unit
     c_+(k) = conjugate(a0)/(2i zeta(3/2))
                integral_0^infinity v(t)t^(-3/2)dt.           (3)
 
-Thus, on the generic set,
+Thus, on the generic set and for a vector `k` of definite cosine parity,
 
     gamma(k) != 0  iff  integral_0^infinity
                           [P0(A0+i)k](t)t^(-3/2)dt != 0.    (4)
+
+For a general vector with both parities, (3) tests only its `+i`
+deficiency coordinate; the Green class could be nonzero solely through its
+`-i` coordinate. By decomposing into cosine parities, existence of any
+pure-Green witness is nevertheless equivalent to existence of a
+parity-pure witness with nonzero integral in (4).
 
 No weighted-source extension or global deficiency transform appears in
 (4). The test uses an actual `k` in the operator domain. A nonzero value

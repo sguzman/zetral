@@ -56,6 +56,12 @@ lines to be full. The actual witness/vanishing question remains open.
 Details:
 `research/operators/HP95-181-parity-paired-green-trace.md`.
 
+**HP-95.182 — Projected power deficiency vector:** The `+i` deficiency
+line of `S0` is spanned by the ambient projection onto `K0` of
+`1_(a,∞)t^(-3/2)`. Its explicit projection and norm are not known. Compute
+it through the Sonine/Fredholm model and evaluate the trace range. Details:
+`research/operators/HP95-182-projected-power-deficiency-vector.md`.
+
 **HP-95.174 — Weighted-frequency cancellation system:** Generically,
 `K0` is the zero-moment source channel, while
 `C=K_a intersect P_a^perp` is described by the distributional annihilator

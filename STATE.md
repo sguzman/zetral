@@ -1,6 +1,15 @@
 # Research state
 
-## Current checkpoint — HP-95.181
+## Current checkpoint — HP-95.182
+
+The generic `+i` deficiency vector of `S0` is exactly the normalized
+ambient projection of `1_(a,∞)t^(-3/2)` onto `K0`. Integration by parts
+shows this projection is a deficiency vector, and the `s=3/2` Mellin
+identity makes it nonzero. The projection is not evaluated, and the trace
+range remains open. Details:
+`research/operators/HP95-182-projected-power-deficiency-vector.md`.
+
+## Prior checkpoint — HP-95.181
 
 The full trace image is invariant under a boundary complex structure and
 cosine parity, so it is either zero or the entire two-dimensional Green

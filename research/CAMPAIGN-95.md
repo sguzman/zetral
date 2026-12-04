@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.182 — Projected power-function deficiency vector
+
+For generic `a`, the `+i` deficiency vector of `S0` is spanned by the
+ambient projection onto `K0` of `1_(a,∞)t^(-3/2)`. The proof uses the
+Mellin eigenrelation at `s=3/2`, endpoint control from the graph domain, and
+HP-95.180 to prove the projection is nonzero. The projection norm and
+trace range remain unknown. Details:
+`research/operators/HP95-182-projected-power-deficiency-vector.md`.
+
+**Next:** compute or bound this projection using the Sonine/Fredholm
+representation, then test the HP-95.180 Mellin functional on the actual
+projected generator range. In HP-95.180, the pointwise nonzero-trace
+equivalence applies to parity-pure vectors; a mixed-parity vector's scalar
+tests only its `+i` boundary coordinate.
+
 ## HP-95.181 — Parity-paired Green traces
 
 The adjoint projection identity gives
@@ -19,8 +34,9 @@ if it succeeds, apply `A0` and verify the opposite-parity partner.
 For a zero-moment co-Poisson source, the exponential source moment at
 `-i` equals the ordinary Mellin transform of its image at `s=3/2`, divided
 by `zeta(3/2)`. Therefore the Green trace is nonzero exactly when
-`∫[P0(A0+i)k](t)t^(-3/2)dt` is nonzero. Absolute convergence is proved;
-the value on the actual domain range remains open. Full argument:
+`∫[P0(A0+i)k](t)t^(-3/2)dt` is nonzero for a parity-pure `k`; for a
+mixed vector it tests only the `+i` coordinate. Absolute convergence is
+proved; the value on the actual domain range remains open. Full argument:
 `research/operators/HP95-180-half-plane-mellin-trace-criterion.md`.
 
 **Next:** determine whether this Mellin functional vanishes on
