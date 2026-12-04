@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-04 — HP-95.160 full defect-data annihilator
+
+Extended the joint residue/derivative annihilator to include the two
+Green-boundary coordinates of the quotient defect. The actual six-coordinate
+domain image is full exactly when a specified coupled adjoint equation has
+only the zero solution; HP-95.140/.141 and cosine parity reduce it to two
+bounded inverse-adjoint range equations. This criterion is unsolved and
+gives no symmetry conclusion. Details:
+`research/operators/HP95-160-full-defect-image-annihilator.md`.
+
 ## 2026-12-04 — HP-95.159 zero-dependent theta-pair operator audit
 
 Showed the pair identity descends to a symmetric operator and that the

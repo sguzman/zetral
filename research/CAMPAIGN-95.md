@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.160 — Full defect-data annihilator
+
+Extended HP-95.138's adjoint characterization to the whole six-coordinate
+data map in HP-95.118. Every annihilating functional is represented by a
+Green-boundary class `b` and residue vectors `p,q`, and the exact criterion
+is `P_K(q-b) in Dom(S_K*)` with
+`S_K*P_K(q-b)=-P_K(S0*b+p)`. HP-95.140/.141 convert this to two coupled
+bounded inverse-adjoint range equations after cosine parity. The system
+remains unsolved, so the actual image and quotient symmetry remain open.
+Full derivation:
+`research/operators/HP95-160-full-defect-image-annihilator.md`.
+
 ## HP-95.159 — Zero-dependent theta-pair operator audit
 
 The pair identity descends to a symmetric operator on the closure of the

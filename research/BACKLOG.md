@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.160 — Full defect-domain annihilator (derived):** The full six-
+coordinate image from HP-95.118 has an exact coupled adjoint annihilator
+equation including the `K0` Green term; setting that coordinate to zero
+recovers HP-95.138. HP-95.140/.141 plus parity split the condition into two
+bounded inverse-adjoint range equations. Next solve or construct a nonzero
+solution. This characterizes the image but does not settle symmetry. Full
+question, dependencies, falsification and acceptance tests:
+`research/operators/HP95-160-full-defect-image-annihilator.md`.
+
 **HP-95.158 — Infinite quantum graph prior art (audited):** Egger–Steiner's
 zero-independent graph has `sqrt(-Delta)` eigenvalues `n` with multiplicity
 `d(n)`, giving spectral zeta `zeta(s)^2` and the correct leading

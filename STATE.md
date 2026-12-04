@@ -1,5 +1,20 @@
 # Research state
 
+## HP-95.160 — Full six-coordinate domain-image annihilator
+
+At generic scales, every functional on the HP-95.118 defect-data space is
+represented by a Green-boundary class and two `P1` vectors. The annihilator
+condition is `P_K(q-b) in Dom(S_K*)` and
+`S_K*P_K(q-b)=-P_K(S0*b+p)`. HP-95.140/.141 rewrite this as a bounded
+`B*` range equation; cosine parity splits it into two coupled equations.
+The `ell=0` case recovers HP-95.138. The system is exact but unsolved, so it
+does not decide quotient symmetry. Full derivation and acceptance criteria:
+`research/operators/HP95-160-full-defect-image-annihilator.md`.
+
+**Next:** solve or exhibit a nonzero solution of HP-95.160's two parity
+equations for `B*`, then evaluate the full defect only on the resulting
+actual domain-data image.
+
 ## HP-95.159 — Zero-dependent theta-pair operator audit
 
 For Hedenmalm's finite theta solutions, the pair identity descends to a
