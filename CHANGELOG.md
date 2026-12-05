@@ -4,12 +4,13 @@
 
 Using the dense symmetric restriction on `K_a`, proved that every projected
 zero-evaluator is an adjoint eigenvector with eigenvalue
-`i(conjugate(rho)-1/2)`. If the vector itself belongs to the generator
-domain, symmetry forces that eigenvalue real, so the zero lies on the
-critical line. This is a conditional implication, not RH or a proof of
-evaluator-domain membership. Also clarified HP-95.227's domain test: the
-graph norm uses the bare unitary Mellin transform, not the completed one;
-the exclusion of `zeta(s)/(s-rho)` remains valid. See
+`i(conjugate(rho)-1/2)`. If it belonged to the generator domain, it would
+be an eigenvector of the ambient frequency multiplication operator, which
+has empty point spectrum. Burnol's minimality ensures the vectors are
+nonzero, so every individual projected evaluator lies outside the domain.
+This leaves graph-regular combinations open. Also clarified HP-95.227's
+domain test: the graph norm uses the bare unitary Mellin transform, not the
+completed one; the exclusion of `zeta(s)/(s-rho)` remains valid. See
 `research/operators/HP95-228-projected-evaluator-domain-forces-critical-line.md`.
 
 ## 2026-12-05 — HP-95.227 direct dual-evaluator domain obstruction

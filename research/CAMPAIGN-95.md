@@ -2,15 +2,16 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
-## HP-95.228 — Projected evaluator domain membership forces critical-line location
+## HP-95.228 — Individual projected evaluators are outside the generator domain
 
 For the dense symmetric restriction `S_K=A_0|_(Dom(A_0) intersect K_a)`,
 the projected evaluator `Z^a_(rho,0)` lies in `Dom(S_K^*)` with eigenvalue
-`i(conjugate(rho)-1/2)`. If that same vector lies in `Dom(S_K)`, symmetry
-forces the eigenvalue to be real and hence `Re(rho)=1/2`. This gives an
-all-scale conditional obstruction but establishes no evaluator domain
-membership and no RH result. It redirects regularization efforts toward
-linear combinations and the `C_a` component. Details:
+`i(conjugate(rho)-1/2)`. If that vector lay in `Dom(S_K)`, it would be an
+eigenvector of the ambient generator, which is multiplication by `tau` and
+has empty point spectrum. Burnol's minimality ensures the evaluator vector
+is nonzero, so every individual projected evaluator is outside `Dom(A_0)`
+for every `0<a<1`. This does not exclude graph-regular combinations and
+does not decide the `C_a` affine intersection. Details:
 `research/operators/HP95-228-projected-evaluator-domain-forces-critical-line.md`.
 
 ## HP-95.227 — Direct dual-evaluator domain obstruction
@@ -19,9 +20,12 @@ For each simple zero, Burnol's explicit dual vector with Mellin transform
 `zeta(s)/(s-rho)` at `a=1` is not in the generator domain: multiplying by
 `s-1/2` leaves a factor asymptotic in modulus to one, while the critical-line
 zeta function is not square-integrable by its classical second moment. This
-does not decide the projected `Z^a_(rho,k)` vectors or the `a<1` channel.
-Next inspect the explicit de Branges kernel and its rank-two projection
-correction for the required weighted L2 bound. Details:
+does not address the different projected `Z^a_(rho,k)` vectors; HP-95.228
+excludes each such vector separately. Next seek finite combinations whose
+de Branges-kernel tails cancel in the weighted L2 norm, while tracking the
+rank-two projection correction and the
+actual `C_a`/annihilator constraints. Individual projected kernels are
+excluded from the domain by HP-95.228. Details:
 `research/operators/HP95-227-dual-evaluator-domain-obstruction.md`.
 
 ## HP-95.226 — Graph-domain slice negative control

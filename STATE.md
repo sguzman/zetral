@@ -16,14 +16,15 @@ only needs pointwise nonvanishing. Details:
 
 ## Current checkpoint — HP-95.228 / Campaign XCV
 
-**Latest result:** HP-95.228 proves that membership of an individual
-projected zero-evaluator in `Dom(A_0)` forces its zero onto the critical
-line. The evaluator is an adjoint eigenvector of the dense symmetric
-restriction on `K_a`; if also in the operator domain its eigenvalue must be
-real. The premise has not been proved, so this is a conditional obstruction,
-not RH. HP-95.227 separately shows that for each simple zero the explicit
-Burnol dual evaluator `zeta(s)/(s-rho)` at `a=1` is outside the generator
-domain: the bare Mellin domain weight is asymptotically neutral and leaves the
+**Latest result:** HP-95.228 proves every individual projected
+zero-evaluator lies outside `Dom(A_0)`. It is an adjoint eigenvector of the
+dense symmetric restriction on `K_a`; if it were in the domain, it would
+be an eigenvector of ambient frequency multiplication, which has empty
+point spectrum. Burnol's minimality ensures it is nonzero. This leaves
+graph-regular combinations open. HP-95.227 separately shows that for each
+simple zero, Burnol's explicit dual evaluator `zeta(s)/(s-rho)` at `a=1`
+is outside the generator domain: the bare Mellin domain weight is
+asymptotically neutral and leaves the
 non-square-integrable critical-line zeta function. This excludes that
 unprojected candidate family only. HP-95.226 gives an explicit,
 parity-stable infinite-dimensional closed subspace for a multiplication

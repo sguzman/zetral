@@ -6,32 +6,29 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.228 — Regularity of projected evaluator combinations:** Each
-individual projected evaluator is an adjoint eigenvector of the dense
-symmetric Sonine generator; its membership in the generator domain would
-force its zero onto the critical line. HP-95.228 proves this implication,
-not the premise. Next determine whether combinations can lie in the domain
-without assuming RH, and whether their `C_a` component meets the affine
-endpoint-tail constraint. Prerequisites: HP-95.114, .12, .172, .183, .220,
-.228. Information gain: a domain-regular combination in the required
-channel advances the Green witness; a nonexistence result identifies the
-obstruction. Design: use the explicit de Branges kernel plus the finite-rank
-correction, then impose the annihilator and paired Hardy constraints.
-Acceptance: exact graph-domain membership and affine constraints, or a
-rigorous obstruction. Individual-evaluator regularity cannot be assumed.
+**HP-95.228 — Graph-regular evaluator combinations:** Every individual
+projected zero-evaluator is an adjoint eigenvector but is outside the
+generator domain, since the ambient generator has empty point spectrum.
+Combinations may still be domain vectors. Determine whether combinations
+can meet the domain without assuming RH, and whether their `C_a` component
+meets the affine endpoint-tail constraint. Prerequisites: HP-95.12, .24,
+.114, .172, .183, .187, .220, .222, .227, .228. Information gain: a
+domain-regular combination in the required channel advances the Green
+witness; a nonexistence result identifies the obstruction. Design: use the
+explicit de Branges kernel plus
+the finite-rank correction, then impose the annihilator and paired Hardy
+constraints. Acceptance: exact graph-domain membership and affine
+constraints, or a rigorous obstruction. Individual evaluator regularity is
+now ruled out; do not assume a finite-combination conclusion.
 
-**HP-95.227 — Projected-evaluator graph norm:** The direct dual vector
+**HP-95.227 — Direct dual-evaluator obstruction:** The explicit dual vector
 `zeta(s)/(s-rho)` fails the generator-domain test for every simple zero at
-`a=1`, by the Hardy–Littlewood second moment; this is not the projected
-evaluator and does not decide `C_a`. Next evaluate the weighted boundary
-norm `integral tau^2 |K_Ea(rho,1/2+i tau)|^2 d tau` and the finite-rank
-`L_a/K_a` correction. Prerequisites: HP-95.24, .187, .222 and Burnol's
-de Branges kernel formula. Information gain: finiteness supplies a family
-of regularized candidates; divergence rules out this direct route. Design:
-derive large-|tau| asymptotics from the explicit structure function and
-Fredholm representation, retaining the rank-two term. Acceptance: a
-rigorous weighted-L2 conclusion for at least one evaluator or a proof of
-divergence; numerical truncations alone do not pass.
+`a=1`, by the Hardy–Littlewood second moment. HP-95.228 independently
+excludes individual projected evaluators at `0<a<1` by the empty point
+spectrum of the ambient generator. The productive continuation is now
+finite combinations, where high-frequency cancellation may occur; see
+HP-95.228. Do not repeat single-vector asymptotic analysis as a route to
+regularity.
 
 **HP-95.220 / .226 — Actual graph-domain affine intersection:** The target
 remains to decide `ker(Atilde_L) intersect (v0+H0^1(0,infinity))` at a common

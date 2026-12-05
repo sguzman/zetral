@@ -1,7 +1,8 @@
 # HP-95.227 — Simple-zero dual evaluators fail the generator-domain test
 
-Date: 2026-12-05. Status: rigorous exclusion of one explicit candidate
-family; the projected Burnol evaluators and the actual channel remain open.
+Date: 2026-12-05. Status: rigorous exclusion of the explicit dual family;
+HP-95.228 separately excludes individual projected evaluators. The channel
+and graph-regular combinations remain open.
 
 ## Question
 
@@ -52,9 +53,9 @@ The conclusion holds for every simple zero and needs no RH assumption.
 
 - Burnol's dual-system formula applies at `a=1`; the conclusion directly
   excludes those explicit dual vectors from the generator domain there.
-- It does not establish nonmembership of the projected evaluators
-  `Z^a_(rho,k)` in `Dom(A0)`. They are different vectors, and projections
-  can change high-frequency tails.
+- It does not by itself establish nonmembership of the projected evaluators
+  `Z^a_(rho,k)`; HP-95.228 proves that separate conclusion by the adjoint
+  eigenvector and empty-point-spectrum argument. They are different vectors.
 - It does not exclude graph-regular finite or infinite combinations after
   projection, nor does it decide `C_a intersect Dom(conjugate(Z) multiplier)`
   for `0<a<1`.
@@ -78,9 +79,8 @@ derivation, not Lean-checked or independently human-reviewed.
 
 ## Next investigation
 
-Test the projected evaluator kernels themselves using the explicit
-de Branges kernel of HP-95.24: determine whether
-`tau K_Ea(rho,1/2+i tau)` belongs to `L2(d tau)` for any zero parameter,
-and track the rank-two `L_a/K_a` projection correction. If that route does
-not yield a graph-domain vector, return to the coupled Hardy/annihilator
-construction in HP-95.222 rather than substituting the dual family.
+Test finite combinations of projected evaluator kernels using the explicit
+de Branges formula of HP-95.24. Individual kernels are outside the domain
+by HP-95.228, but their high-frequency tails may cancel. Track the rank-two
+`L_a/K_a` correction and impose the actual `C_a` and paired
+Hardy/annihilator constraints from HP-95.222.
