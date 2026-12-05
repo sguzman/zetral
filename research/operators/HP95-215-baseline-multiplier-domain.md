@@ -66,9 +66,7 @@ and restriction to `(0,2L)` is meaningful in `L2`.
   moment and convexity estimates, not a Lean proof or independent human
   review. No novelty claim is made.
 
-## Next question
-
-Compute or characterize the exact `L2(0,2L)` restriction of
-`F^(-1)[conjugate(Z)G0]`, then determine whether an `H0^1` perturbation
-from HP-95.214 can cancel it while also satisfying `c in K_a`. Any proposed
-perturbation must separately pass the zeta multiplier-domain check.
+HP-95.216 extends this multiplier-domain check to every `H0^1` perturbation
+and proves the resulting interval correction map is compact. The unresolved
+question is exact membership of the baseline defect in that map's range,
+with the Sonine constraint retained.

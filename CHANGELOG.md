@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — HP-95.216 compact annihilator correction map
+
+The convexity estimate and the `H0^1` Fourier derivative bound imply every
+Sobolev perturbation lies in the `L2` domain of multiplication by
+`conjugate(Z)`. Its inverse transform is bounded in `H^(1/2)(R)`, so
+restriction to the finite annihilator interval defines a compact linear map
+to `L2(0,2L)`. Its range is meagre, but exact membership of the specific
+baseline defect is unresolved, and the Sonine constraint remains. Details:
+`research/operators/HP95-216-compact-annihilator-correction-map.md`.
+
 ## 2026-12-05 — HP-95.215 baseline zeta multiplier domain
 
 Proved the explicit HP-95.213 Hardy tail has

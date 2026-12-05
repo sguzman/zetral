@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.216 — Compact interval annihilator correction map
+
+For each `h in H0^1(0,infinity)`, the convexity estimate
+`|Z(tau)|<=C(1+|tau|)^(3/8)` and Plancherel show
+`Fourier^(-1)[conjugate(Z)Fourier(h)]` is bounded in `H^(1/2)(R)` by
+`||h||_(H1)`. Restriction to `(0,2L)` is compact by Rellich. Thus the exact
+annihilator correction is a compact-map range problem on the affine class;
+its range is meagre in `L2(0,2L)`, but this says nothing decisive about the
+specific baseline defect. The multiplier is defined throughout the class.
+The Sonine intersection and exact range membership remain open. Details:
+`research/operators/HP95-216-compact-annihilator-correction-map.md`.
+
+**Next:** decide if the specific baseline defect lies in this compact range
+after imposing `c in K_a`; seek an exact range annihilator or preimage.
+
 ## HP-95.215 — Baseline zeta multiplier domain
 
 For the explicit HP-95.213 solution, expand
@@ -14,9 +29,9 @@ baseline: the interval annihilator, Sonine membership, and full domain are
 still open. Details:
 `research/operators/HP95-215-baseline-multiplier-domain.md`.
 
-**Next:** determine the interval restriction of this baseline defect and
-test if a multiplier-domain-safe `H0^1` perturbation can cancel it while
-remaining in `K_a`.
+**Resolved extension:** HP-95.216 proves the multiplier is defined for all
+`H0^1` perturbations and the interval correction map is compact. Exact range
+membership remains open.
 
 ## HP-95.214 — Affine Hardy–Sobolev solution class
 
@@ -25,14 +40,14 @@ Hardy solution of `tau G+F in L2(R)` is exactly
 `G0+Fourier(H0^1(0,infinity))`. The difference has `tau H in L2`, which under
 inverse Fourier transform is precisely an H1 zero extension and hence a
 zero-trace half-line function. This identifies the full regular freedom
-available to meet further constraints. The baseline multiplier is in `L2`
-by HP-95.215; the perturbation multiplier domain, annihilator and Sonine
-conditions are not shown. Details:
+available to meet further constraints. HP-95.215–.216 show the multiplier
+is defined across the affine class; the annihilator range and Sonine
+conditions are not solved. Details:
 `research/operators/HP95-214-affine-hardy-cancellation-class.md`.
 
-**Next:** analyze the annihilator map on this affine class. HP-95.215 shows
-the baseline product is in `L2`; the multiplier domain of perturbations
-and the Sonine intersection remain open.
+**Next:** solve the annihilator range equation on this affine class. HP-95.216
+proves the interval correction map is compact; the specific range and
+Sonine intersection remain open.
 
 ## HP-95.213 — Support-only Hardy cancellation
 

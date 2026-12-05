@@ -53,10 +53,10 @@ in this class that cancels the baseline annihilator, or prove that the
 required correction is outside the range of this Sobolev perturbation
 operator. The Sonine condition `c in K_a` can shrink this class further.
 
-This last range formulation is conditional on the zeta multiplier being
-defined for the baseline and perturbation. HP-95.215 now proves
-`conjugate(Z)G0 in L2`; the multiplier domain of perturbations and an
-equation solving the interval annihilator remain open.
+HP-95.215 proves `conjugate(Z)G0 in L2`, and HP-95.216 proves that every
+`H0^1` perturbation also lies in the multiplier domain. Thus the multiplier
+is defined throughout this affine class; the specific equation solving the
+interval annihilator remains open.
 
 ## Falsification and scope
 
@@ -73,8 +73,7 @@ equation solving the interval annihilator remain open.
 
 ## Next question
 
-Characterize the domain of the multiplier `conjugate(Z)` on the affine
-class in the preceding paragraph, and determine whether its annihilator map
-has the specific negative of the baseline restriction as a range value on
-`(0,2L)`. Keep the Sonine restriction in the same range problem; do not
-infer solvability from density or approximate cancellation.
+Determine whether the compact interval map in HP-95.216 takes the specific
+negative of the baseline restriction as a range value on `(0,2L)`. Keep the
+Sonine restriction in the same range problem; do not infer solvability from
+density or approximate cancellation.

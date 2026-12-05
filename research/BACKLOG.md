@@ -6,6 +6,20 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.216 — Specific defect in the compact correction range:** For fixed
+`L`, the perturbation map from `H0^1(0,infinity)` to `L2(0,2L)` is compact,
+and its range is meagre. The exact equation asks whether the HP-95.215
+baseline defect lies in that range after intersecting with the Sonine
+constraint. Prerequisites: HP-95.14/.174/.212–.216. Expected information
+gain: an exact preimage yields a candidate coupled channel; a range
+annihilator rules out this endpoint branch. Design: characterize the
+particular baseline defect and search for an exact range identity or
+orthogonality obstruction. Dependencies: Fourier conventions, convexity,
+Sonine Fredholm data. Acceptance: an exact preimage or rigorous nonmembership
+proof under the full constraint; compactness and finite projection do not
+decide membership. Details:
+`research/operators/HP95-216-compact-annihilator-correction-map.md`.
+
 **HP-95.215 — Baseline annihilator defect and correction range:** The
 canonical HP-95.213 tail satisfies `conjugate(Z)G0 in L2(R)` by the
 classical fourth-moment estimate, so its annihilator defect on `(0,2L)` is
@@ -18,6 +32,7 @@ then characterize the weighted `H0^1` multiplier domain and restricted
 Sonine range. Dependencies: exact Fourier convention, Ingham fourth moment,
 Sonine Fredholm data. Acceptance: exact domain vector or rigorous range
 obstruction, independently checked; finite projections alone do not pass.
+HP-95.216 extends the multiplier-domain result to the entire affine class.
 Details: `research/operators/HP95-215-baseline-multiplier-domain.md`.
 
 **HP-95.214 — Annihilator range on the affine Sobolev class:** All
@@ -31,7 +46,8 @@ exact preimage gives the missing channel correction; a range obstruction
 could prove separate domain regularity. Design: characterize the domain of
 the zeta multiplier first, then study the interval restriction map on the
 Sobolev perturbations, seeking counterexamples to any automatic range claim.
-HP-95.215 verifies the baseline product but not perturbation products.
+HP-95.216 shows all perturbation products lie in `L2`, and the interval map
+is compact; its exact range remains unresolved.
 Dependencies: Sonine Fredholm characterization and HP-95.174 domain
 equivalences. Acceptance: an actual admissible domain vector or a theorem
 forcing separate regularity, independently checked. Approximate
