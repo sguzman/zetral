@@ -20,6 +20,9 @@ Latest operator subresult: HP-95.209 identifies the exact high-frequency
 tail an orthogonal-channel vector must cancel for a smooth source with
 nonzero endpoint values. It does not decide whether the annihilator
 constraint permits that tail; continue with the exact coupled equation.
+HP-95.210 reduces universal trace vanishing to the adjoint identity
+`T0^* q_a=i q_a` for the projected power deficiency vector. This is exact
+but unresolved; same-space extension results do not apply automatically.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 

@@ -2,6 +2,12 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.210 — Adjoint-eigenvector criterion for trace vanishing
+
+Let `T0=A0|D_E` act on `E0=K0 orthogonal-sum C`, and let `q_a=P0(1_(a,infinity)t^(-3/2))`, the nonzero `+i` deficiency vector of the smaller `K0` restriction `S0`. The Mellin trace on `P0(A0+i)D_E` vanishes identically iff `q_a in Dom(T0^*)` and `T0^*q_a=i q_a`. This is an exact reformulation of the range question, not its solution. Crucially, `S0` acts on `K0` and need not be dense when viewed on `E0`; standard extension theorems do not apply automatically. Details: `research/operators/HP95-210-trace-as-adjoint-eigenvector-survival.md`.
+
+**Next:** use the weighted-source/annihilator model to prove or disprove this specific adjoint identity with an actual domain vector.
+
 ## HP-95.209 — Endpoint-forced cancellation tail
 
 For a smooth zero-extended source on `(-L,L)`, integration by parts gives

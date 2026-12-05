@@ -6,6 +6,20 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.210 — Does the projected power vector survive in the larger
+adjoint?** For `T0=A0|D_E` on `E0`, the actual Mellin trace vanishes on its
+projected generator range exactly iff the `+i` deficiency representative
+`q_a=P0(1_(a,infinity)t^(-3/2))` belongs to `Dom(T0^*)` with
+`T0^*q_a=i q_a`. This is the strongest exact operator-side reduction so
+far, but remains equivalent to the Green-trace question. Prerequisites:
+HP-95.173/.176/.180/.182. Information gain: deciding this adjoint-domain
+test settles the trace branch and selects either domain splitting or the
+remaining slope condition. Design: evaluate the adjoint identity on the
+exact source/annihilator characterization; require an actual vector or a
+universal bound. Caveat: `S0` is on `K0` and need not be dense on `E0`, so
+ordinary same-space extension theorems cannot be invoked. Details:
+`research/operators/HP95-210-trace-as-adjoint-eigenvector-survival.md`.
+
 **HP-95.209 — Exact endpoint-forced cancellation tail:** For a smooth
 zero-extended source with endpoint values `alpha,beta`, the source transform
 has boundary term `B_L/(i tau)`. The coupled generator-domain condition

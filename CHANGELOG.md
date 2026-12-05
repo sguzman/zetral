@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — HP-95.210 adjoint criterion for trace vanishing
+
+Rewrote universal vanishing of the projected Mellin trace as the exact
+condition that the projected power deficiency vector belongs to
+`Dom(T0^*)` with eigenvalue `+i` for the larger zero-residue operator. The
+criterion is unresolved and does not invoke a same-space extension theorem,
+since the smaller restriction's domain need not be dense in the larger
+space. Details: `research/operators/HP95-210-trace-as-adjoint-eigenvector-survival.md`.
+
 ## 2026-12-05 — HP-95.209 endpoint-forced cancellation tail
 
 For smooth compact-interval source profiles, derived the endpoint Fourier
