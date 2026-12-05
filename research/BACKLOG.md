@@ -14,6 +14,14 @@ kernel of dimension at least `N-4`; Burnol minimality makes its image
 injective. This still does not decide the endpoint-tail affine intersection.
 Details: `research/operators/HP95-231-infinite-dimensional-graph-domain-channel.md`.
 
+**HP-95.232 — Paired homogeneous kernel dimension (completed):** At the
+common generic scales in HP-95.223, the HP-95.222 unitary channel
+identification carries `C_a intersect Dom(A_0)` onto
+`ker(Atilde_L)`. Hence that exact kernel is infinite-dimensional. This
+removes its triviality or finite dimension as an obstruction but says
+nothing about intersection with `v0+H0^1`. Details:
+`research/operators/HP95-232-paired-homogeneous-kernel-infinite-dimensional.md`.
+
 **HP-95.230 — Hermitian kernel orientation audit (completed):** The
 disposition table covers every direct Burnol-kernel spelling in the operator
 notes. HP-95.100's rational-function nonvanishing proof had cited the wrong
@@ -63,9 +71,10 @@ regularity.
 
 **HP-95.220 / .226 — Actual graph-domain affine intersection:** The target
 remains to decide `ker(Atilde_L) intersect (v0+H0^1(0,infinity))` at a common
-generic scale. HP-95.225 rules out a trivial or finite-dimensional abstract
-`C_a`; HP-95.226 shows infinite dimension and parity alone give no
-multiplier-domain regularity. Next derive consequences from the actual paired
+generic scale. HP-95.231 proves the multiplier-domain part is
+infinite-dimensional; HP-95.232 identifies it with the paired homogeneous
+kernel on common generic scales. HP-95.226 still rules out inferring affine
+intersection from dimension alone. Next derive consequences from the actual paired
 Hardy conditions and `q_c=0` on `I`. Prerequisites: HP-95.212–.225.
 Information gain: an exact graph-regular element yields the conditional
 pure-Green transfer in HP-95.224; a zeta-specific obstruction closes this
@@ -92,8 +101,9 @@ intersection. Acceptance: exhibit a rigorously verified element of the
 intersection or prove it empty. HP-95.224 shows an exact nonzero-endpoint
 solution at a common generic scale automatically supplies the source and
 parity gates and yields a pure-Green witness. Preserve the known closure
-result. The multiplier-domain slice is infinite-dimensional by HP-95.231;
-the affine intersection remains undecided.
+result. HP-95.232 further shows the homogeneous kernel is infinite-
+dimensional at common generic scales; the affine intersection remains
+undecided.
 
 **HP-95.225 — Infinite-dimensional evaluator-orthogonal channel:** Burnol's
 infinite minimal projected-evaluator family spans `K0^perp` in `K_a`;

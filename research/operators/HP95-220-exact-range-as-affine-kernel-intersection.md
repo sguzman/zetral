@@ -51,14 +51,18 @@ zero-annihilator, two-channel Sonine class in this multiplier graph domain.
 Equation (1) replaces exact target membership by an affine intersection
 problem for an explicit homogeneous channel space. HP-95.219 shows the
 distance of `v0+H0^1` to `K_L` is zero in the output seminorm induced by
-`Atilde_L`; it does not show that the intersection is nonempty. No
-nontriviality, dimension, or trace theorem for `K_L` is proved here. The
-source moments, parity, separate operator domains, full generator domain,
-and spectral correspondence remain additional gates. This is a manual
-functional-analytic reduction, not a Lean proof, independent human review,
-operator construction, or RH result. No novelty claim is made.
+`Atilde_L`; it does not show that the intersection is nonempty. HP-95.222
+identifies `K_L` at common generic scales with the multiplier-domain part of
+`C_a`, and HP-95.231 proves that part is infinite-dimensional. Consequently
+HP-95.232 proves `K_L` itself is infinite-dimensional on those scales. This
+removes triviality or finite dimension of the homogeneous kernel as an
+obstruction, but gives no intersection with the particular affine translate.
+The source moments, parity, separate operator domains, full generator
+domain, and spectral correspondence remain additional gates. This is a
+manual functional-analytic reduction, not a Lean proof, independent human
+review, operator construction, or RH result. No novelty claim is made.
 
-**Next:** characterize `K_L` sufficiently to decide the affine intersection
-in (1), first at a generic scale where the HP-95.212 annihilator equivalence
-holds. Try a homogeneous-kernel existence construction and a counterexample
-or uniqueness route; retain all HP-95.174 conditions for any positive result.
+**Next:** decide whether the specific `v0` lies in `K_L+H0^1` at a common
+generic scale. Kernel nontriviality is settled by HP-95.232; seek a trace or
+quotient-range criterion, or prove a genuine affine nonintersection. Retain
+all HP-95.174 conditions for any positive result.

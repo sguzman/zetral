@@ -14,7 +14,7 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.231 / Campaign XCV
+## Current checkpoint — HP-95.232 / Campaign XCV
 
 **Latest result:** The HP-95.230 audit corrected HP-95.100's use of the
 analytic kernel diagonal as an evaluator norm; its rational-function
@@ -27,8 +27,13 @@ for finite evaluator sums, at most two further constraints to remove
 `U_a`, and minimality for injectivity. It is a manual argument, not
 Lean-checked or independently human-reviewed. This is a linear homogeneous
 slice result; it does not decide the prescribed endpoint-tail affine
-intersection. Details: `research/operators/HP95-230-hermitian-kernel-orientation-downstream-audit.md`
-and `research/operators/HP95-231-infinite-dimensional-graph-domain-channel.md`.
+intersection. At common generic scales, HP-95.222 identifies the paired
+map's homogeneous kernel with this multiplier-domain channel; HP-95.232
+therefore proves `ker(Atilde_L)` is infinite-dimensional there. This still
+does not settle intersection with `v0+H0^1`. Details:
+`research/operators/HP95-230-hermitian-kernel-orientation-downstream-audit.md`,
+`research/operators/HP95-231-infinite-dimensional-graph-domain-channel.md`,
+and `research/operators/HP95-232-paired-homogeneous-kernel-infinite-dimensional.md`.
 
 **Next:** analyze the actual affine endpoint-tail intersection using this
 infinite-dimensional graph-domain slice, without inferring intersection

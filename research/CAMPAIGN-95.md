@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.232 — Infinite-dimensional paired homogeneous kernel
+
+At common generic scales, HP-95.222 identifies `ker(Atilde_L)` unitarily
+with the multiplier-domain part of `C_a`; HP-95.231 proves this part
+infinite-dimensional. Hence the exact homogeneous kernel is
+infinite-dimensional on that generic set. This removes zero/finite
+dimension as an obstruction but does not imply intersection with the affine
+endpoint-tail class. Manual composition; no Lean or independent human
+review. Details:
+`research/operators/HP95-232-paired-homogeneous-kernel-infinite-dimensional.md`.
+
 ## HP-95.231 — Infinite-dimensional graph-domain channel
 
 For every `0<a<1`, `C_a intersect Dom(A_0)` is infinite-dimensional. On any
