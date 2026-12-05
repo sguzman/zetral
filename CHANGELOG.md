@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — LXXVI independent even-block audit
+
+Added a local FLINT/Arb evaluation of the original-form `G_22` entry and
+combined it with the independent `G_00/G_02` intervals using directed MPFR
+arithmetic. The even `(0,2)` principal block has determinant lower bound
+`5.839016168591213307410054193893780614259e-7` at `h=251/100`. The failed
+first endpoint-derivative implementation and correction are documented.
+This finite block result does not establish full-form positivity or RH.
+Details: `research/positivity/U76-20-independent-arb-even-2x2.md`.
+
 ## 2026-12-04 — HP-95.204 all dilation transports escape weakly
 
 Proved that every multiplicative-dilation transport of `K0(a)` has

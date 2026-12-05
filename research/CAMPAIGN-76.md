@@ -42,9 +42,9 @@ discrepancy; byte replay of the current generator is not acceptance.
 2. Evaluate the 52-by-52 even and odd forms independently, including the
    archimedean, prime-power, pole, endpoint, and infinite-tail terms. Use exact
    rational arithmetic where available and outward-rounded intervals for
-   transcendental integrals. Run this on free GitHub Actions runners through
-   the locked Nix environment; do not download large certificate datasets
-   locally.
+   transcendental integrals. The active owner override requires local execution
+   in pinned `nix develop .#hp03`; do not use GitHub Actions for development,
+   compilation, smoke checks, or mathematical verification.
 3. Start with small principal blocks and simple rational test vectors so sign
    and factor-of-two mistakes surface before the full computation. Compare each
    independent interval against the corresponding stored enclosure and try
@@ -540,3 +540,23 @@ This verifies a second entry, not a principal-block determinant. **Next:**
 independently evaluate `G_22`, combine `G_00/G_02/G_22` by exact interval
 arithmetic, and audit the positive 2-by-2 determinant before increasing the
 block size. No full 52-dimensional positivity or RH claim follows.
+
+## U76-20 independent Arb even-block audit — 2026-12-05
+
+The separate FLINT/Arb program `experiments/u76-even-2x2-arb-audit.c`
+encloses both `G_02` and `G_22` in their exact stored compressed comparators.
+Combining these intervals with U76-18's direct MPFR/GMP `G_00` interval and
+using directed MPFR arithmetic gives the even `(0,2)` determinant enclosure
+`[5.839016168591213307410054193893780614259e-7,
+5.839016168591213307410054193893780614260e-7]`. The G22 implementation
+initially failed because its exponential endpoint derivative used `2^-n`
+with the wrong direction; endpoint diagnostics identified the error and the
+corrected computation passes. Local pinned-shell command, hashes, formulas,
+and limitations are in `research/positivity/U76-20-independent-arb-even-2x2.md`;
+raw output is `experiments/results/u76-even-2x2-arb-audit.txt`.
+
+This independently certifies one finite principal block under the recorded
+entry identities. It does not independently prove the full source-form map,
+the two 52-dimensional matrices, or positivity for a range of windows. The
+next work batch pivots to the already-prioritized B1 analytic tail question;
+Campaign LXXVI remains active and incomplete.

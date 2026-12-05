@@ -1,6 +1,6 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-12-04. This is a prioritized queue, not a claim that any open
+Updated: 2026-12-05. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
@@ -4162,6 +4162,17 @@ prime-power factor on `log(q)`, and the corrected source and run pass. This
 checks the second entry only. Next evaluate `G_22`, then certify the even
 2-by-2 determinant from the three independent entry intervals. Details:
 `research/positivity/U76-19-independent-arb-g02.md`.
+
+**Progress (2026-12-05, U76-20):** A separate FLINT/Arb program encloses the
+direct `G_22` entry inside its exact stored comparator. Combined with the
+U76-18 direct `G_00` and U76-19 direct `G_02` intervals, directed MPFR
+arithmetic certifies the even `(0,2)` principal determinant above
+`5.839016168591213307410054193893780614259e-7`. The endpoint derivative
+factor error in the first G22 implementation was caught and fixed. This is
+one finite block under the recorded source identities; full-matrix positivity
+and the complete source-form map remain open. Next return to B1's
+cancellation-aware analytic tail question rather than extending entries
+indefinitely. Details: `research/positivity/U76-20-independent-arb-even-2x2.md`.
 
 ### B1 — Analytical extension beyond finite cutoffs
 
