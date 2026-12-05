@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.212 — Half-line Hardy normalization
+
+Translate `I=(-L,L)` by `L`: the source becomes `g` on `(0,2L)`, and the
+shifted complementary transform `G=exp(-iLtau)C_c` is the lower-Hardy
+boundary of the log-coordinate channel supported on the positive half-line.
+The annihilator interval becomes `(0,2L)`, while the coupled domain
+condition remains `tau[Z Fg+G] in L2`. For smooth endpoint data, the exact
+high-frequency defect is
+`tau G+Z(alpha-beta exp(-2iLtau))/i in L2`. This is an equivalent
+coordinate model only; the Sonine constraint `c in K_a` remains essential.
+Details: `research/operators/HP95-212-half-line-hardy-normalization.md`.
+
+**Next:** determine whether the lower-Hardy support condition permits the
+required tail, then impose the exact annihilator and Sonine constraints.
+
 ## HP-95.211 — Trace carried by the complementary-channel output
 
 On the generic zero-residue domain, integration by parts gives

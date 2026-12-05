@@ -6,6 +6,20 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.212 — Half-line Wiener–Hopf test:** Translation by the support edge
+puts the source and annihilator gap on `(0,2L)`. The shifted channel
+transform `G` is lower-Hardy, the annihilator is
+`F^(-1)[conjugate(Z)G]=0` on that interval, and smooth endpoint data impose
+`tau G+Z(alpha-beta exp(-2iLtau))/i in L2` at high frequencies. This is an
+exact reformulation, not a solution; `c in K_a` remains an independent
+constraint. Prerequisites: HP-95.14/.174/.209. Information gain: a Hardy or
+Wiener–Hopf obstruction could eliminate the coupled endpoint branch, while
+an exact admissible factor would supply the missing channel tail. Design:
+first test Hardy quotient membership, then impose the interval annihilator
+and Sonine condition. Acceptance: exact obstruction or admissible pair;
+do not infer existence from Hardy membership alone. Details:
+`research/operators/HP95-212-half-line-hardy-normalization.md`.
+
 **HP-95.211 — Complementary-channel moment range:** For every actual
 `k in D_E`, `ell((A0+i)k)=0` by the support-gap integration by parts.
 Therefore HP-95.180's Green trace equals a nonzero constant times

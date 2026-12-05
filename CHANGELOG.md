@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — HP-95.212 half-line Hardy normalization
+
+Translated the source and complementary channel by the support edge. The
+source and annihilator gaps now share `(0,2L)`, the channel transform is a
+lower-Hardy boundary, and the coupled operator condition retains the exact
+endpoint cancellation term. This is a coordinate reformulation; the
+annihilator and Sonine constraints remain unresolved. Details:
+`research/operators/HP95-212-half-line-hardy-normalization.md`.
+
 ## 2026-12-05 — HP-95.211 complementary-channel trace identity
 
 Extended the support-gap integration-by-parts identity from the `K0`

@@ -26,6 +26,9 @@ but unresolved; same-space extension results do not apply automatically.
 HP-95.211 identifies the same trace as `-ell(P_C(A0+i)k)`, using the
 vanishing Mellin moment of the full output. Next characterize this actual
 complementary-channel range under HP-95.174's annihilator equation.
+HP-95.212 translates that coupled system to a half-line Hardy model with
+both the source interval and annihilator gap on `(0,2L)`; the Sonine
+constraint remains. Test exact Hardy/Wiener–Hopf compatibility next.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 
