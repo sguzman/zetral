@@ -12,7 +12,9 @@ has boundary term `B_L/(i tau)`. The coupled generator-domain condition
 therefore requires `tau C_c + Z B_L/i` to be square integrable at high
 frequency. This isolates the precise tail the orthogonal channel must
 provide but does not show it satisfies the annihilator constraint or
-construct a pair. Priority: high, because it directly sharpens the actual
+construct a pair. HP-95.83/.84 show the uncoupled fixed-radius obstruction
+already covers all radii except a dimension-zero set of irrational
+`exp(2L)` values. Priority: high, because it directly sharpens the actual
 Green-trace question. Prerequisites: HP-95.14/.79/.80/.174. Design: combine
 the tail with `F^{-1}[conjugate(Z) C_c]|_I=0`; seek a multiplier/support
 obstruction or exact admissible pair. Acceptance: resolve existence for at

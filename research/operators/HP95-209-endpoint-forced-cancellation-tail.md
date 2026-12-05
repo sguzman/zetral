@@ -57,9 +57,12 @@ full condition (4) in HP-95.174 for this smooth source class.
   distributional annihilator equation, or lies outside `Dom(A0)`.
 - For `c=0`, the condition reduces to `Z B_L in L2`. HP-95.79 proves its
   failure when `|alpha| != |beta|`; HP-95.80 proves failure for every
-  nonzero endpoint pair for almost every `L`. At a possible exceptional
-  radius with equal nonzero endpoint magnitudes, this note adds no
-  conclusion about the fixed-frequency twisted second moment.
+  nonzero endpoint pair for almost every `L`; HP-95.84/.85 independently
+  settle the countable resonant family `2L=log(p/q)` for coprime `p>q`.
+  HP-95.83 refines the general exceptional set to Hausdorff dimension
+  zero. Any possible remaining exceptions after HP-95.84 have irrational
+  `exp(2L)`. This note adds no conclusion about those fixed-frequency
+  twisted moments.
 - The condition does not decide whether a successful cancellation forces
   `h` back into `H^1_0` or forces `c` into `Dom(A0)`. The actual Green-trace
   range and Hilbert–Pólya correspondence remain open.
