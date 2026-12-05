@@ -560,3 +560,21 @@ entry identities. It does not independently prove the full source-form map,
 the two 52-dimensional matrices, or positivity for a range of windows. The
 next work batch pivots to the already-prioritized B1 analytic tail question;
 Campaign LXXVI remains active and incomplete.
+
+## U76-21 independent Arb odd-block audit — 2026-12-05
+
+The separate C/FLINT/Arb program experiments/u76-odd-2x2-arb-audit.c
+directly evaluates the original arithmetic entries G_11, G_13, and G_33
+at h=251/100. At 256 bits and endpoint order N=900, all three outward
+intervals lie inside the exact stored odd (1,3) comparator intervals at
+scale 10^66; the independently combined Arb determinant lower endpoint is
+positive, approximately 1.71252336547e-6. The first order-260 run was too
+wide to decide containment; increasing to order 900 resolved the width
+issue, with no formula discrepancy. Full formulas, intervals, command,
+hashes, and limits: research/positivity/U76-21-independent-arb-odd-2x2.md.
+
+This completes an independent arithmetic check of the odd (1,3) block,
+not the 52-dimensional odd matrix. U76-02/U76-03 remain open. Next derive a
+tail evaluator that remains sharply certified when the frequency exceeds
+the first omitted Laplace rate, then use it to extend direct source-form
+entries and test the full stored matrix map.

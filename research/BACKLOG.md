@@ -6,6 +6,14 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**U76-21 — Independent odd (1,3) block (completed):** Direct 256-bit
+FLINT/Arb intervals for G_11, G_13, and G_33 are contained in their exact
+stored comparator intervals; the determinant lower bound is
+1.71252336547...e-6. This is a fixed 2x2 block only. Next derive a
+high-frequency stable Laplace-tail evaluator and attempt the complete
+52x52 source-form map. Details:
+research/positivity/U76-21-independent-arb-odd-2x2.md.
+
 **HP-95.240 — Quantitative paired soft-mode decay (completed):** The
 normalized compactly supported modulations have first output
 O(T^(-5/8)) under the existing zeta(1/2+i tau)=O((1+|tau|)^(3/8)) bound,

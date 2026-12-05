@@ -11,7 +11,18 @@ parked; this does not solve Zetral's Hilbert–Pólya construction problem.
 Evidence and careful status distinctions:
 literature/rh-lean-proof-watch-2026-12-05.md.
 
-## Current checkpoint — HP-95.240 / Campaign XCV
+## Current checkpoint — U76-21 / Campaign LXXVI
+
+An independent 256-bit FLINT/Arb implementation evaluates the original-form
+odd (1,3) block at h=251/100; all entries G_11, G_13, G_33 are contained
+in their exact stored comparator intervals, and the determinant lower
+bound is 1.71252336547124569886409793881043991878000494680853804944120428388839290487094e-6.
+This advances the low-block audit only. Full even and odd 52-dimensional
+source-form reconstruction and positivity remain unverified. Next derive a
+high-frequency stable, certified Laplace-tail evaluator. Details:
+research/positivity/U76-21-independent-arb-odd-2x2.md.
+
+## Prior checkpoint — HP-95.240 / Campaign XCV
 
 The HP-95.239 high-frequency approximate-kernel sequence admits a direct
 quantitative estimate: under the recorded zeta growth bound

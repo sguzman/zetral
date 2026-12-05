@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-05 — U76-21 independent odd-block Arb audit
+
+Independently evaluated the original-form odd (1,3) block at h=251/100
+with FLINT/Arb. All three entries lie inside their exact stored comparator
+intervals, and an Arb determinant enclosure is strictly positive. This is a
+finite block result, not the 52-dimensional audit. Details:
+research/positivity/U76-21-independent-arb-odd-2x2.md.
+
 ## 2026-12-05 — External RH formal-proof literature watch
 
 Recorded the Alpöge/Claude RH and Dirichlet-GRH Lean release, independent
