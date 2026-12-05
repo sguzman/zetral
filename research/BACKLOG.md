@@ -6,6 +6,19 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.220 / .226 — Actual graph-domain affine intersection:** The target
+remains to decide `ker(Atilde_L) intersect (v0+H0^1(0,infinity))` at a common
+generic scale. HP-95.225 rules out a trivial or finite-dimensional abstract
+`C_a`; HP-95.226 shows infinite dimension and parity alone give no
+multiplier-domain regularity. Next derive consequences from the actual paired
+Hardy conditions and `q_c=0` on `I`. Prerequisites: HP-95.212–.225.
+Information gain: an exact graph-regular element yields the conditional
+pure-Green transfer in HP-95.224; a zeta-specific obstruction closes this
+paired route. Design: analyze the coupled support and annihilator constraints,
+not dimension-only density. Acceptance: exact endpoint-tail membership or
+nonmembership, with graph-domain verification. Preserve the distinction
+between the abstract negative control and the actual `C_a`.
+
 **HP-95.220 — Homogeneous kernel and affine intersection:** Exact range
 membership is equivalent to nonemptiness of
 `ker(Atilde_L) intersect (v0+H0^1(0,infinity))`, where the kernel is the

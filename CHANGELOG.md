@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-05 — HP-95.226 graph-domain negative control
+
+Constructed a parity-stable infinite-dimensional closed subspace for the
+frequency multiplication operator whose intersection with its graph domain
+is trivial. This falsifies dimension-only and parity-only regularization
+arguments for HP-95.225, but does not model or decide the actual
+zeta-constrained channel. Updated the active backlog to require a
+zeta-specific construction or obstruction. No operator or spectral
+correspondence was established. See
+`research/operators/HP95-226-graph-domain-slice-negative-control.md`.
+
 ## 2026-12-05 — HP-95.225 infinite-dimensional evaluator-orthogonal channel
 
 Combined Burnol's minimality theorem for projected zero evaluators with the

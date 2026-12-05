@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.226 — Graph-domain slice negative control
+
+An explicit even infinite-dimensional closed subspace for the multiplication
+operator on `L2(R)` has trivial intersection with its graph domain. This
+confirms that neither HP-95.225's infinite dimension nor parity symmetry
+implies multiplier regularity. The construction is abstract and says nothing
+decisive about the actual zeta-constrained channel. Next, exploit the actual
+two Hardy conditions and interval annihilator in HP-95.217/.222 to construct
+a graph-regular element or derive a zeta-specific obstruction. Details:
+`research/operators/HP95-226-graph-domain-slice-negative-control.md`.
+
 ## HP-95.225 — Infinite dimension of the evaluator-orthogonal channel
 
 Burnol's projected zero-evaluator family is an infinite minimal system in

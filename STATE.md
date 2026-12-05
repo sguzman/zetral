@@ -14,7 +14,13 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.225 / Campaign XCV
+## Current checkpoint — HP-95.226 / Campaign XCV
+
+**Latest result:** HP-95.226 gives an explicit parity-stable infinite-
+dimensional closed subspace of a multiplication operator's Hilbert space
+whose intersection with the operator domain is `{0}`. This falsifies the
+dimension-only regularization inference; it is an abstract negative control,
+not a result about `C_a`.
 
 **Next:** continue the HP-95 operator route toward the actual Green-trace
 range, retaining its domain and spectral-correspondence gaps. HP-95.213
@@ -49,7 +55,9 @@ Exact paired membership remains unresolved. HP-95.223 proves the source-
 density and parity hypotheses hold simultaneously on a dense, full-measure
 set, without excluding any particular parameter. These transfer conclusions
 are conditional; no actual witness, operator, or spectral correspondence
-has been constructed.
+has been constructed. HP-95.226 shows abstract infinite dimension and
+parity symmetry cannot by themselves imply a nontrivial multiplier-domain
+slice; the actual zeta-constrained intersection remains the target.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 
