@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — HP-95.219 approximate solvability of the paired constraints
+
+Proved that the HP-95.217 baseline target lies in the norm closure of the
+paired range. Right translations and smooth mollification preserve positive
+support and converge in both `L2` and the zeta-multiplier graph norm, so the
+target has `H0^1` approximate preimages. Exact range membership and all
+source, parity, and generator-domain gates remain unresolved. See
+`research/operators/HP95-219-paired-target-is-in-range-closure.md`.
+
 ## 2026-12-05 — HP-95.218 paired-range adjoint criterion
 
 Derived the adjoint-kernel test for the paired Hardy/annihilator map as a

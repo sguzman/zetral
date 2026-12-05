@@ -14,7 +14,7 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.218 / Campaign XCV
+## Current checkpoint — HP-95.219 / Campaign XCV
 
 **Next:** continue the HP-95 operator route toward the actual Green-trace
 range, retaining its domain and spectral-correspondence gaps. HP-95.213
@@ -25,17 +25,20 @@ canonical `G0` lies in the `L2` multiplier domain by Ingham's fourth
 moment. HP-95.216 extends this to all Sobolev perturbations and proves the
 interval annihilator correction map is compact. HP-95.217 expresses the
 Sonine condition as a second shifted Hardy projection, giving an exact
-paired range equation for the specific baseline targets. Its range remains
-unresolved; compactness alone gives no answer. HP-95.218 characterizes the
-paired map's adjoint kernel by distributional support of
+paired range equation for the specific baseline targets. HP-95.218
+characterizes the paired map's adjoint kernel by distributional support of
 `Z Fourier(phi_0)+2 pi J_L psi` in `(-infinity,0]`, with the factor `2 pi`
-fixed by the Fourier normalization. A nonzero target pairing would exclude
-even approximate solutions; vanishing pairings imply only membership in the
-range closure. Pure Sonine-side adjoint nulls pair to zero, so an obstruction
-must couple both components. No such pair or target decision is known.
-HP-95.210's adjoint criterion and HP-95.211's complementary-channel Mellin
-identity remain equivalent exact formulations of the unresolved trace range.
-No operator or spectral correspondence has been constructed.
+fixed by the Fourier normalization. HP-95.219 proves the specific paired
+target lies in the norm closure of the range: support-preserving translation
+and mollification approximate the baseline inverse transform in both `L2`
+and the zeta-multiplier graph norm. Exact range membership is still
+unresolved; boundedness of the approximants in `H0^1` is not established.
+Source moments,
+parity, separate operator domains, and the full generator domain also remain
+unchecked. HP-95.210's adjoint criterion and HP-95.211's complementary-
+channel Mellin identity remain equivalent formulations of the broader
+unresolved Green-trace range. No operator or spectral correspondence has
+been constructed.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 

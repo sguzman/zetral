@@ -2,20 +2,38 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.219 — Paired target is in the range closure
+
+The HP-95.217 target is the negative of the paired map applied formally to
+the inverse transform `v0` of the HP-95.213 baseline. Although `v0` need not
+lie in `H0^1`, shifting it right and convolving with shrinking smooth kernels
+produces `H0^1` approximants converging in `L2` and in the graph norm of the
+zeta multiplier, using HP-95.215's `ZG0 in L2`. Hence the target belongs to
+the norm closure of the paired range. This proves approximate solvability
+only; it gives neither an exact preimage nor the remaining HP-95.174 source,
+parity, and operator-domain conditions. Details:
+`research/operators/HP95-219-paired-target-is-in-range-closure.md`.
+
+**Next:** resolve exact membership in the paired range. In particular,
+determine whether an exact preimage can satisfy the boundary trace and the
+remaining HP-95.174 conditions; do not infer exact solvability from the
+graph-norm approximation.
+
 ## HP-95.218 — Distributional adjoint test for the paired range
 
 For the HP-95.217 paired map, `(phi, psi)` is in the adjoint kernel exactly
 when the inverse Fourier distribution of `Z Fourier(phi_0)+2 pi J_L psi` is
-supported in `(-infinity,0]`. The target pairing is an exact criterion for
-membership in the range closure; a nonzero pairing rules out approximate
-solutions, while universal vanishing does not establish exact solvability.
-Pure Sonine-side adjoint nulls pair to zero, so any obstruction must couple
-the two channels. No coupled null or target membership decision is known.
+supported in `(-infinity,0]`. The target pairing is the exact Hilbert-space
+criterion for membership in the range closure; a nonzero pairing would rule
+out approximate solutions. HP-95.219 proves this target is in the range
+closure by a direct graph-norm approximation. Exact range membership remains
+open.
 Details: `research/operators/HP95-218-adjoint-test-for-paired-range.md`.
 
-**Next:** seek a coupled adjoint-null pair with nonzero target pairing, or
-prove all such pairings vanish; if they vanish, investigate exact range
-membership separately and retain source, parity, and generator-domain gates.
+**Resolved in HP-95.219:** the target belongs to the range closure by a direct
+graph-norm approximation. The distributional support criterion remains an
+exact independent description of the adjoint kernel, but no longer needs to
+be used to decide closure membership. Exact range membership remains open.
 
 ## HP-95.217 — Sonine as a second shifted Hardy condition
 
@@ -30,9 +48,9 @@ reformulation and keeps the remaining HP-95.174 source/domain gates
 separate. Details:
 `research/operators/HP95-217-sonine-as-second-hardy-condition.md`.
 
-**Next:** investigate exact range membership of the specific target pair;
-derive an adjoint obstruction or construct a verified preimage, then check
-the independent source, parity, and full generator-domain conditions.
+**Resolved in HP-95.219:** the specific target is in the paired range
+closure. Exact range membership and the independent source, parity, and full
+generator-domain conditions remain open.
 
 ## HP-95.216 — Compact interval annihilator correction map
 

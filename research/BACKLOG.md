@@ -6,38 +6,49 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.218 — Coupled adjoint obstruction for the paired target:** Solve the
-distributional support equation `supp F^{-1}(Z Fourier(phi_0)+2 pi J_L psi)
-subset (-infinity,0]` with `phi != 0`, then evaluate the HP-95.217 target
-pairing. Existing evidence is the exact adjoint characterization and the
-negative result that `phi=0` adjoint nulls pair orthogonally with the lower
-Hardy baseline. Hypothesis to test: a coupled null with nonzero target pairing
-may rule out even approximate cancellation. Prerequisites: HP-95.215's
-multiplier domain and HP-95.217's paired map and Fourier conventions.
-Expected information gain: one such pair proves nonmembership in the range
-closure; proving all pairings vanish proves closure membership only.
-Design: derive necessary support/Hardy constraints and try explicit analytic
-ansätze; numerical exploration may suggest candidates but cannot certify one.
-Dependencies: HP-95.217/.218. Acceptance: rigorously verify a coupled null and
-convergent nonzero pairing, or prove all target pairings vanish. Exact range
-membership remains a separate question. Record failed ansätze and audit
-conjugation and `2 pi` normalization.
+**HP-95.219 — Exact paired-range membership:** HP-95.219 proves the specific
+target lies in the norm closure of the paired range by translating and
+mollifying the inverse transform of the baseline in the zeta-multiplier
+graph norm. The exact question is whether `y_L` belongs to `Ran(A_L)`, and
+whether any preimage passes the HP-95.174 source, parity, and full-domain
+gates. Hypothesis to test: the boundary trace obstruction to `H0^1` membership
+may prevent exact range membership, or the paired constraints may admit a
+different exact preimage. Prerequisites: HP-95.213–.219, especially the
+multiplier graph bound and the exact paired operator. Expected information
+gain: an exact preimage advances the candidate Green-trace construction; a
+range obstruction closes this endpoint-tail branch at the paired level.
+Design: analyze the kernel and range of `A_L` with the trace-zero domain,
+using HP-95.218's adjoint characterization only for closure-level checks;
+seek exact analytic preimages or a range obstruction. Numerical work can
+suggest forms but cannot certify exact membership. Dependencies:
+HP-95.217–.219 and HP-95.174. Acceptance: a verified `u in H0^1` with
+`A_Lu=y_L`, or a proof of nonmembership. Preserve the proved closure result;
+do not treat it as exact solvability.
 
-**HP-95.217 — Paired Hardy/annihilator target range:** In shifted half-line
+**HP-95.218 — Distributional adjoint characterization (support result):**
+The adjoint kernel is exactly described by the distributional support test
+in `research/operators/HP95-218-adjoint-test-for-paired-range.md`. The
+uncoupled `phi=0` case cannot obstruct the target. HP-95.219 independently
+shows that no adjoint obstruction separates this target from the range
+closure, without requiring a distributional Hardy inner product. Retain this
+criterion for other targets and for auditing normalization; do not repeat it
+as the current closure question.
+
+**Resolved closure question — HP-95.217/219:** In shifted half-line
 coordinates, `c in K_a` requires both `G` and
 `J_LG=exp(-2iLtau)chi(1/2-i tau)G(-tau)` to be lower-Hardy. For the
 HP-95.213–.214 affine tail class, the generic-scale annihilator and Sonine
 conditions give the target pair
-`(-r0,-Pi_+J_LG0)` in the range of
-`u |-> (T_Lu,Pi_+J_L Fourier(u))`. Question: is that exact target in the
-paired range, and can a preimage also pass the remaining HP-95.174 gates?
-Prerequisites: HP-95.14/.174/.212–.217 and Burnol's cosine/Mellin identity.
-Information gain: an exact preimage yields a Sonine annihilator channel; a
-separating adjoint functional rules out this endpoint branch. Design: derive
-the paired adjoint/range conditions with exact Fourier phases, then seek
-either an exact functional or preimage. Dependencies: multiplier bounds,
-cosine transform, Sonine Fredholm structure. Acceptance: solve the specific
-range equation exactly and verify all source/domain conditions, or prove
+`(-r0,-Pi_+J_LG0)` in the range closure of
+`u |-> (T_Lu,Pi_+J_L Fourier(u))`, by the support-preserving graph-norm
+approximation in HP-95.219. Exact membership and the HP-95.174 gates remain
+open. Prerequisites for the remaining question: HP-95.14/.174/.212–.219 and
+Burnol's cosine/Mellin identity. Information gain: an exact preimage yields
+a candidate coupled channel; an exact range obstruction closes this branch
+at the paired level. Design: analyze the trace-zero domain and seek an exact
+preimage or range obstruction. Dependencies: multiplier bounds, cosine
+transform, Sonine Fredholm structure. Acceptance: solve the specific range
+equation exactly and verify all source/domain conditions, or prove
 nonmembership. Details:
 `research/operators/HP95-217-sonine-as-second-hardy-condition.md`.
 
@@ -45,7 +56,9 @@ nonmembership. Details:
 `L`, the perturbation map from `H0^1(0,infinity)` to `L2(0,2L)` is compact,
 and its range is meagre. The exact equation asks whether the HP-95.215
 baseline defect lies in that range after intersecting with the Sonine
-constraint. Prerequisites: HP-95.14/.174/.212–.216. Expected information
+constraint. HP-95.219 proves the paired target is in the range closure, but
+not in the exact range. Prerequisites: HP-95.14/.174/.212–.216. Expected
+information
 gain: an exact preimage yields a candidate coupled channel; a range
 annihilator rules out this endpoint branch. Design: characterize the
 particular baseline defect and search for an exact range identity or
@@ -82,7 +95,8 @@ could prove separate domain regularity. Design: characterize the domain of
 the paired map in HP-95.217, with its compact annihilator component, and seek
 an exact target preimage or separating functional. HP-95.216 shows all
 perturbation products lie in `L2`; HP-95.217 supplies the exact second
-Hardy condition. The specific paired range remains unresolved.
+Hardy condition. The specific paired target is in the range closure by
+HP-95.219; exact range membership remains unresolved.
 Dependencies: Sonine Fredholm characterization and HP-95.174 domain
 equivalences. Acceptance: an actual admissible domain vector or a theorem
 forcing separate regularity, independently checked. Approximate
@@ -96,7 +110,8 @@ Question: does the prescribed Hardy tail exist? Yes, as proved in HP-95.213.
 It remains necessary to impose the interval annihilator and `c in K_a`.
 HP-95.215/.216 prove the zeta multiplier is `L2` on the entire affine class;
 HP-95.217 writes the remaining Sonine condition as a second Hardy
-projection. The paired range remains unresolved. Details and limitations:
+projection. The paired target is in the range closure by HP-95.219; exact
+range membership remains unresolved. Details and limitations:
 `research/operators/HP95-213-support-only-hardy-tail-is-solvable.md`.
 
 **HP-95.212 — Half-line Wiener–Hopf test:** Translation by the support edge
