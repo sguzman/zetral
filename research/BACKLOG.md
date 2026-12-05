@@ -6,6 +6,31 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**U76-24 — Certified diagonal kernel tail (completed):** A closed form for
+M_n(a) yields three Hurwitz-zeta power tails plus exponential corrections.
+The r=1 zeta poles cancel symbolically; the corrected implementation
+overlaps the order-900 endpoint expansion at n=1,2,3 and returns finite
+intervals through n=103. This is a scalar kernel result, not a Gram entry.
+Next assemble both stable tails in a larger original-form block. Details:
+research/positivity/U76-24-certified-diagonal-tail.md.
+
+**U76-23 — G13 split-tail substitution (completed):** Replacing the audited
+odd entry's endpoint-IBP Q1/Q3 kernel sums with the new split-tail intervals
+keeps G13 inside its exact stored comparator. The remaining archimedean,
+prime, and entry assembly are inherited, so this is specifically a kernel
+substitution audit. Next extend to a larger block; diagonal tails still need
+a separate stable formula. U76-24 supplies that formula; the next step is to
+extend both evaluators to a larger block. Details:
+research/positivity/U76-23-g13-split-tail-substitution.md.
+
+**U76-22 — Certified sine-Laplace split tail (completed):** At h=251/100,
+the 256-bit accelerated intervals overlap a distinct endpoint-IBP expansion
+for n=1,2,3 and tightly enclose n=101. This validates one scalar kernel
+component only. U76-23 subsequently substitutes it into G_13 with no
+discrepancy. Next extend it to a larger block and combine with the stable
+diagonal tail from U76-24. Details:
+research/positivity/U76-22-certified-sine-laplace-tail.md.
+
 **U76-21 — Independent odd (1,3) block (completed):** Direct 256-bit
 FLINT/Arb intervals for G_11, G_13, and G_33 are contained in their exact
 stored comparator intervals; the determinant lower bound is

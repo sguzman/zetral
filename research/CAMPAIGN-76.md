@@ -578,3 +578,55 @@ not the 52-dimensional odd matrix. U76-02/U76-03 remain open. Next derive a
 tail evaluator that remains sharply certified when the frequency exceeds
 the first omitted Laplace rate, then use it to extend direct source-form
 entries and test the full stored matrix map.
+
+## U76-22 certified sine-Laplace split tail — 2026-12-05
+
+Implemented `experiments/u76-sine-laplace-tail-audit.c`. The tail is split
+at J=2n: a 100-term alternating expansion of the non-exponential part is
+summed with Hurwitz zeta, 40 exponential endpoint terms are evaluated
+explicitly, and the residual endpoint tail is geometrically bounded. A
+separate endpoint-IBP expansion overlaps for n=1,2,3; the accelerated path
+also encloses n=101 tightly. Both are outward-rounded 256-bit Arb
+calculations in the pinned local `.#hp03` shell. The source and raw output
+hashes and exact command are in
+`research/positivity/U76-22-certified-sine-laplace-tail.md`.
+
+This is not yet a Gram entry or a matrix result. The immediate next check is
+to replace the odd off-diagonal entry's long endpoint expansion by this
+evaluator and compare with the independently certified G_13 interval. Then
+extend the principal block and separately stabilize the diagonal kernel.
+Full 52-by-52 original-form reconstruction remains incomplete.
+
+## U76-23 G13 split-tail substitution — 2026-12-05
+
+Replaced the endpoint-IBP Q1/Q3 sine-Laplace terms in the previously audited
+odd G13 entry by the accelerated split-tail intervals. This is implemented
+as an exact correction to the source-form G13 baseline,
+`G13_split=G13_IBP+c1(Q1_IBP-Q1_split)+c3(Q3_IBP-Q3_split)`; hence the
+archimedean and prime assembly is inherited, rather than independently
+rebuilt. Both scalar interval pairs overlap and the substituted G13 interval
+remains inside the stored exact comparator. The executable, command, raw
+output and hashes are in
+`research/positivity/U76-23-g13-split-tail-substitution.md`.
+
+No discrepancy was found for this one-entry kernel substitution. Next extend
+to additional off-diagonal entries and investigate the diagonal tail
+separately. Full 52-dimensional matrices and their positivity remain
+unverified.
+
+## U76-24 stable diagonal kernel tail — 2026-12-05
+
+The diagonal integrand was reduced to an exact rational/exponential formula
+for M_n(a), then split at J=2n. The three algebraic power series are summed
+using Hurwitz zeta; the r=1 poles cancel symbolically before evaluation.
+Forty endpoint corrections are explicit and the remainder is geometrically
+bounded. Arb intervals overlap the independent order-900 endpoint-IBP tail
+for n=1,2,3, and finite intervals are obtained at n=101 and 103. The first
+implementation, which evaluated the uncanceled pole terms separately,
+returned NaNs; it was rejected, corrected, and recorded. Command, formulas,
+intervals and hashes: `research/positivity/U76-24-certified-diagonal-tail.md`.
+
+This provides a second stable scalar kernel evaluator, not a full diagonal
+entry or matrix certificate. Next combine it with the off-diagonal
+split-tail evaluator in a larger original-form block and adversarially check
+entrywise against stored exact comparators. Campaign LXXVI stays active.

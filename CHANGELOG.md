@@ -1,5 +1,32 @@
 # Research history
 
+## 2026-12-05 — U76-24 stable diagonal kernel tail
+
+Derived an exact diagonal M_n(a) identity and certified its high-frequency
+tail with Hurwitz-zeta sums and explicit exponential corrections. A first
+attempt exposed the r=1 Hurwitz-zeta pole; the exact algebraic cancellation
+is now performed before evaluation. Stable and endpoint-IBP intervals
+overlap at n=1,2,3; finite enclosures extend through n=103. No Gram matrix
+or positivity claim follows yet. Details:
+research/positivity/U76-24-certified-diagonal-tail.md.
+
+## 2026-12-05 — U76-23 G13 split-tail substitution
+
+Substituted the accelerated sine-Laplace sums into the odd original-form
+G13 kernel. The low-mode intervals overlap the endpoint-IBP values and the
+corrected G13 enclosure remains inside the stored exact comparator. Other
+entry components are inherited from the previous direct evaluator; this is
+not a fresh full-entry assembly. Details and hashes:
+research/positivity/U76-23-g13-split-tail-substitution.md.
+
+## 2026-12-05 — U76-22 certified sine-Laplace split tail
+
+Added a local FLINT/Arb evaluator using Hurwitz-zeta power tails and explicit
+endpoint corrections. It agrees by interval overlap with an endpoint-IBP
+expansion for n=1,2,3 and gives a tight n=101 enclosure. This is only a
+certified scalar component, not a new Gram entry or positivity result.
+Details and hashes: research/positivity/U76-22-certified-sine-laplace-tail.md.
+
 ## 2026-12-05 — U76-21 independent odd-block Arb audit
 
 Independently evaluated the original-form odd (1,3) block at h=251/100

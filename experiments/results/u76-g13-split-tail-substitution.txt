@@ -1,0 +1,6 @@
+G13 split-tail substitution; precision 256; K=100; N=900
+Q1 independent expansions overlap: true
+Q3 independent expansions overlap: true
+G13 split-tail enclosure lower = 7.04096316781402954113997368399403632335692314192167773735405032299110540173180e-2
+G13 split-tail enclosure upper = 7.04096316781402954113997368399403632335692314192167773735405032299110615189813e-2
+G13 split-tail contained in stored exact comparator: true

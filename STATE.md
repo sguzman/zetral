@@ -11,7 +11,40 @@ parked; this does not solve Zetral's Hilbert–Pólya construction problem.
 Evidence and careful status distinctions:
 literature/rh-lean-proof-watch-2026-12-05.md.
 
-## Current checkpoint — U76-21 / Campaign LXXVI
+## Current checkpoint — U76-24 / Campaign LXXVI
+
+Derived and implemented a stable expansion for the diagonal M_n(a) tail.
+The apparent r=1 Hurwitz-zeta poles cancel exactly between the first and
+third algebraic series; the code applies that cancellation before interval
+evaluation and rejects nonfinite output. At 256 bits the stable and order-
+900 endpoint-IBP intervals overlap for n=1,2,3; finite tight intervals were
+also computed for n=101,103. This is still only a scalar kernel component.
+Next assemble both stable kernel evaluators into larger source-form blocks.
+Details and preserved initial failed run: research/positivity/U76-24-certified-diagonal-tail.md.
+
+## Prior checkpoint — U76-23 / Campaign LXXVI
+
+The split-tail scalar evaluator was substituted into the odd original-form
+G_13 kernel. Its Q_1/Q_3 intervals overlap the independent endpoint-IBP
+values, and the resulting G_13 interval is contained in the stored exact
+comparator. The archimedean/prime/form assembly is inherited from the prior
+direct G_13 evaluator, so this is a controlled kernel substitution, not a
+fresh full-entry derivation. Next test a larger block and stabilize the
+diagonal tail. Details and hashes:
+research/positivity/U76-23-g13-split-tail-substitution.md.
+
+## Prior checkpoint — U76-22 / Campaign LXXVI
+
+The split-tail evaluator for the scalar sine-Laplace series now uses a
+Hurwitz-zeta power tail plus 40 explicit exponential endpoint corrections
+and a geometric remainder. At h=251/100 its 256-bit intervals overlap an
+independent endpoint-IBP expansion for n=1,2,3; it also gives a tight
+enclosure at n=101. This is an evaluator component only: no new Gram entry
+or positivity claim. Next substitute it into original-form off-diagonal
+entries, compare G_13, then extend the principal block. Details, command,
+hashes and raw output: research/positivity/U76-22-certified-sine-laplace-tail.md.
+
+## Prior checkpoint — U76-21 / Campaign LXXVI
 
 An independent 256-bit FLINT/Arb implementation evaluates the original-form
 odd (1,3) block at h=251/100; all entries G_11, G_13, G_33 are contained
