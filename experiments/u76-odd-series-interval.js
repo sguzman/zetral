@@ -1,5 +1,5 @@
 // Rigorous fixed-point interval evaluation of the independent G_00 identity.
-// All interval endpoints are integer multiples of 10^-70, rounded outward.
+// All interval endpoints are integer multiples of 10^-200, rounded outward.
 const fs = require("node:fs");
 const Q = 10n ** 200n;
 const ZERO = [0n, 0n];

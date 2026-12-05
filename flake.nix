@@ -16,6 +16,7 @@
         hp03 = pkgs.mkShell {
           packages = [
             pkgs.gcc
+            pkgs.nodejs_22
             pkgs.pkg-config
             (pkgs.flint3.override {
               withBlas = false;

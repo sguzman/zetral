@@ -4750,3 +4750,14 @@ still requires an actual Hilbert realization; Shi's zero-side reconstruction
 uses ordinates as inputs and leaves the prime-to-zero transfer theorem open.
 Neither changes the current Campaign 95 bottleneck. Record:
 `research/discovery/2026-12-03-hilbert-polya-literature-refresh.md`.
+
+## 2026-12-04 — LXXVI U76-17/18 independent scalar audit
+
+Audited the JavaScript fixed-point interval primitives and reproduced its
+200-digit output in local `.#hp03` after pinning Node 22 in that shell. Then
+independently implemented the original-form constant entry `G_00` with
+256-bit directed MPFR arithmetic and exact GMP Catalan sums. The resulting
+interval lies inside the stored compressed comparator. This verifies one
+entry only; source-form 52-by-52 positivity remains open. Details:
+`research/positivity/U76-17-fixed-point-primitives-and-local-replay.md` and
+`research/positivity/U76-18-independent-mpfr-g00.md`.

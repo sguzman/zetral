@@ -472,3 +472,49 @@ root plus the adjacent-integer endpoint encloses each `Q sqrt(q)` exactly.
 Details: `research/positivity/U76-16-pi-and-square-root-primitives.md`.
 This is a mathematical source audit, not an independent implementation or
 full entry verification.
+
+## U76-17 fixed-point primitive audit and pinned local replay — 2026-12-04
+
+Manually checked the signed floor/ceiling rules, rational conversion,
+four-corner multiplication/division, monotone log/exp endpoint propagation,
+alternating arctangent/exponential bounds, positive atanh remainder, and
+integer-square-root enclosure in `experiments/u76-odd-series-interval.js`.
+The pinned `.#hp03` shell initially lacked Node, so `flake.nix` now includes
+`pkgs.nodejs_22`; the replay used Nix-store Node 22.20.0 and GCC 14.3.0. The
+script header's stale `10^-70` precision comment was corrected to `10^-200`.
+
+The full 200-digit replay reproduced the stored JSON exactly after canonical
+JSON normalization (SHA-256
+`16e7d0c3a9f01e78b15b4a3cc1acbe0dff1cb362148317bf1cc2f45561a34ca0`). Its
+direct `G_00`, `G_11`, `G_02`, and `G_22` intervals remain contained in the
+stored shared compressed comparisons. The shell emitted an OpenSSL
+certificate-directory warning, but the offline calculation completed and
+the JSON parsed; this replay is not an independent implementation. Full
+details and limits are in
+`research/positivity/U76-17-fixed-point-primitives-and-local-replay.md`.
+
+**Next:** independently implement one direct `G_00` calculation in a
+different arithmetic path, with explicit interval bounds, or preserve a
+resource-based failure receipt if that cannot be done locally. Do not count
+the same-code replay as source-form acceptance; full even and odd 52-by-52
+positivity remains the LXXVI gate.
+
+## U76-18 independent MPFR/GMP evaluation of `G_00` — 2026-12-04
+
+Implemented `experiments/u76-g00-mpfr-audit.c` as a separate directed-MPFR
+interval calculation with exact GMP rational Catalan Euler-transform terms.
+At 256-bit precision it encloses the original arithmetic-form `G_00` at
+`h=251/100` in
+`[0.03901061288309636302351041827662418531294021901102620835394688011551317764249891184,
+  0.03901061288309636302351041827662418531294021901102620835394688011551328928650961369]`.
+This lies inside the exact `10^66` shared compressed interval; the comparator
+endpoints are rounded inward before the containment test. The calculation
+uses MPFR 4.2.2/GMP 6.3.0 in local `.#hp03`; no CI or external data was used.
+Exact derivation, reproduction and scope:
+`research/positivity/U76-18-independent-mpfr-g00.md`; raw output:
+`experiments/results/u76-g00-mpfr-audit.txt`.
+
+This independently verifies one entry only. It does not certify the source
+derivations, a 2-by-2 principal block, either full 52-by-52 parity matrix, or
+RH. **Next:** port direct-form off-diagonal entries to the MPFR/GMP path and
+cross-check a small principal block before scaling.

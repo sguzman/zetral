@@ -4141,6 +4141,20 @@ sum were checked at source level. No independent complete scalar evaluation
 has been made. See
 `research/positivity/U76-16-pi-and-square-root-primitives.md`.
 
+**Progress (2026-12-04, U76-17):** The signed fixed-point rounding,
+four-corner interval operations and monotone elementary-function propagation
+were source-audited; the 200-digit JavaScript result replayed in pinned local
+`.#hp03` after adding Node 22 to that shell. This is same-code reproduction,
+not independent arithmetic. Details:
+`research/positivity/U76-17-fixed-point-primitives-and-local-replay.md`.
+
+**Progress (2026-12-04, U76-18):** A separate C/MPFR/GMP program independently
+encloses the original-form `G_00` entry at `h=251/100` inside the stored
+compressed interval. It verifies one entry only. Next port off-diagonal
+entries through this path and cross-check a small principal block; only then
+consider scaling further. Details:
+`research/positivity/U76-18-independent-mpfr-g00.md`.
+
 ### B1 — Analytical extension beyond finite cutoffs
 
 - **Question / hypothesis:** Can the certified finite quadratic-form positivity

@@ -1,6 +1,26 @@
 # Research state
 
-## Current checkpoint — HP-95.208
+## Current checkpoint — U76-18 / Campaign LXXVI
+
+An independent 256-bit MPFR/GMP calculation of the original-form constant
+entry `G_00` at `h=251/100` lies inside the exact stored compressed interval.
+This is a one-entry cross-check; it does not verify the source derivations or
+the full 52-by-52 even/odd matrices. Details:
+`research/positivity/U76-18-independent-mpfr-g00.md`.
+
+**Next:** implement the direct off-diagonal entries in the independent MPFR
+path and cross-check a small principal block before scaling. LXXVI still
+needs the original-form 52-dimensional even and odd audit or a reproducible
+discrepancy.
+
+## Prior checkpoint — U76-17
+
+The source audit of fixed-point primitives and pinned local replay are
+recorded in `research/positivity/U76-17-fixed-point-primitives-and-local-replay.md`.
+The replay reproduced the existing JavaScript output but was not an
+independent implementation.
+
+## Parallel active checkpoint — HP-95.208
 
 Gram orthogonalization decomposes the evaluator projection tail into exact
 nonnegative innovation energies. Contractivity gives `||q_a|| <=
@@ -10,12 +30,9 @@ endpoint; HP-95.199 gives only qualitative `||q_a|| -> 0`. Finite partial
 sums do not upper-bound the infinite remainder. Details:
 `research/operators/HP95-208-evaluator-tail-increment-test.md`.
 
-**Next:** determine whether explicit evaluator/target Gram enclosures cross
-the finite-scale falsification threshold. Repository inventory found no
-persisted projected-zero evaluator Gram/target blocks to test, and the
-available HP-95.124/166 computations concern residue witnesses instead.
-Without new evaluator formulas or a rate for `||q_a||`, pivot to the actual
-domain-trace question HP-95.180/.174 rather than extend finite Gram algebra.
+**Next:** pursue the actual domain-trace question HP-95.180/.174 and its
+weighted-frequency cancellation criterion; projected-zero Gram blocks and
+an endpoint evaluator-tail rate remain unavailable.
 
 ## Prior checkpoint — HP-95.207
 
@@ -4766,7 +4783,7 @@ Date: 2026-11-27 UTC.
 Closed bounded campaign: LXXXV, Hermite de Branges spaces and Weil compression; see `research/CAMPAIGN-85.md`. B3-05 excludes direct use of Goncalves–Littmann's standard bounded-derivative higher-jet theorem on all zeta ordinates: its hypotheses force uniform node separation, while Selberg's odd-multiplicity count recalled by Heath-Brown gives `#(Gamma∩[0,T]) >= c T log T`. This does not rule out nonuniform interpolation or another completion. LXXXIV closed within stated scope: B3-04 proves derivative-sample unboundedness is invariant under equivalent renorming of the RH-conditional Weil completion, and identifies the new inverse-compression identity required by any genuinely different completion. Established Hermite interpolation in `H(E^2)` is relevant prior art but supplies no zeta-specific Weil compression. LXXXIII closed within stated scope: B1-17 derives `RH iff sup_h c_h<∞` by Laplace-transform pole detection; B1-18 and B1-19 identify the multiplier's exponential type with `Theta−1/2`, where `Theta=sup Re(rho)`. This is an RH-equivalent criterion and classical zero-abscissa mechanism, not an RH proof or novelty claim. LXXXII closed within structural scope: B1-16 gives the exact phase-orbit criterion for packet liminf; the actual value remains tied to unproved zero-ordinate relations. LXXX closed within scope: B1-12 proves `c_h=O_η(1)` uniformly under RH; B1-13 proves positive limsup; B1-14 bounds the fixed-profile full form. LXXXI closed within scope: B1-15 proves a nonzero zero-residue coefficient survives in the full direct form for a chosen profile, conditional on RH; Suzuki's spectral formula cross-checks it and gives nonnegativity under RH. No full-space coercivity follows. The contour and sampling derivations are manual and have not been machine-checked. Campaign LXXVIII's distinct-spectrum and derivative-sample audit is closed within scope in `research/CAMPAIGN-78-CLOSURE.md`; broader Hilbert–Pólya construction remains open.
 Latest LXXVII audits: RHA-03 checks zero-exclusion residue signs and Landau application; RHA-04 checks twist-selection exponents conditional on analytic inputs; RHA-05 reduces parameter dominance to scalar inequalities for `L=log b>100`; RHA-06 audits the short-span to ramified-range reduction; RHA-07 derives the short-basis constant from weak transference; RHA-08 checks the prime-remainder transform and residue normalization. All are scoped manual source audits, not Lean rebuilds. B1-09 shows the local form domain has logarithmic Fourier regularity, not H1, and gives an unconditional PNT-based `o(exp(h/2))` endpoint estimate in that norm. B1-10 derives an exact signed multiplier and, conditionally on RH, an `O(h²)` bound relative to an H^(1/2)-type profile norm. B1-11–20 establish RH-conditional first-prime multiplier boundedness/non-decay, packet oscillation, phase-orbit liminf structure, an RH-equivalent uniform-dual criterion, its matching zero-abscissa growth rate, and a uniform H^log-dual estimate for the first-prime residual. No RH proof, zero-ordinate independence, or full-form coercivity is claimed. B5-14/B5-15 establish a common endpoint strong-resolvent limit only for normalized Clark models; the exponential spectral layer is not controlled uniformly and Suzuki's original arithmetic Hamiltonian is not identified.
 RHA-04's square/nonsquare majorants, summability, `u≥1/T` exponent budget, and per-zero three-lines exponent contradiction remain conditional on pinned Pólya–Vinogradov, Gaussian/Mellin, functional-equation, and three-lines inputs. RHA-06/07 validate the short-span-to-ramified-range and geometry-of-numbers constant reductions, conditional on trace/codifferent and transference lemmas. RHA-08's transform relies on Euler products, partial summation, Dirichlet nonvanishing on `Re(s)≥1`, and logarithmic-derivative residue theory. None is a Lean rebuild. B1-10 and B1-11's stronger multiplier bounds assume RH and control only the first-prime endpoint component; they do not imply positivity.
-Active portfolio: XCIII/HP-01 audits the RH-independent arithmetic-to-spectrum transfer; the broader B1 analytical extension and LXXVI original-form positivity audit remain open. LXXVII's manual audit is scoped and incomplete; no Zetral Lean replay or full independent proof audit has been made. RHA-01–08 remain scoped manual audits, not a Lean rebuild. LXXVI's run 45912557912 certifies a positive determinant for one even 2x2 principal block at h=2.51, not full-form positivity or a complete source-form map. B1-01–24 contain local RKHS targets, endpoint estimates, packet oscillation and RH-equivalent criteria; they do not provide RH-independent full-form coercivity. The broader Hilbert–Pólya construction remains open. External checkers now report completed verification suites for the original and shortened Lean RH artifacts, as recorded in `literature/rh-2026-verification.md`; Zetral has not replayed either.
+Active portfolio: XCIII/HP-01 audits the RH-independent arithmetic-to-spectrum transfer; the broader B1 analytical extension and LXXVI original-form positivity audit remain open. LXXVI is at U76-18: an independent MPFR/GMP calculation confirms one original-form `G_00` entry against the compressed comparator; full 52-dimensional positivity remains unverified. LXXVII's manual audit is scoped and incomplete; no Zetral Lean replay or full independent proof audit has been made. RHA-01–08 remain scoped manual audits, not a Lean rebuild. LXXVI's run 45912557912 certifies a positive determinant for one even 2x2 principal block at h=2.51, not full-form positivity or a complete source-form map. B1-01–24 contain local RKHS targets, endpoint estimates, packet oscillation and RH-equivalent criteria; they do not provide RH-independent full-form coercivity. The broader Hilbert–Pólya construction remains open. External checkers now report completed verification suites for the original and shortened Lean RH artifacts, as recorded in `literature/rh-2026-verification.md`; Zetral has not replayed either.
 
 ## U76-09 latest mathematical checkpoint — 2026-11-26
 
