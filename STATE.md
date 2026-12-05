@@ -16,6 +16,10 @@ only needs pointwise nonvanishing. Details:
 
 **Next:** return to the operator route: resolve the actual Green-trace range
 in HP-95.180/.174, with the domain and spectral-correspondence gaps explicit.
+Latest operator subresult: HP-95.209 identifies the exact high-frequency
+tail an orthogonal-channel vector must cancel for a smooth source with
+nonzero endpoint values. It does not decide whether the annihilator
+constraint permits that tail; continue with the exact coupled equation.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 
@@ -30,7 +34,7 @@ proof of RH or machine checked. Details:
 `research/CAMPAIGN-96.md`.
 
 **Next:** Campaign XCVII studies quantitative finite-height versions of the
-the Baire nonvanishing profile and tests whether they add anything beyond
+Baire nonvanishing profile and tests whether they add anything beyond
 finite verification. The all-zeros step remains essential to B1-24. This
 follow-up is completed at its stated finite-height scope in B1-26.
 

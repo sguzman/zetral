@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — HP-95.209 endpoint-forced cancellation tail
+
+For smooth compact-interval source profiles, derived the endpoint Fourier
+term and proved the HP-95.174 coupled domain test is equivalent to an exact
+L2 cancellation condition on the orthogonal-channel frequency tail. This
+sharpens the operator bottleneck but constructs no candidate channel vector
+and leaves the Green-trace range open. Details:
+`research/operators/HP95-209-endpoint-forced-cancellation-tail.md`.
+
 ## 2026-12-05 — B1-26 finite-height profile bounds
 
 Constructed a zero-independent positive smooth profile with explicit

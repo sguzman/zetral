@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.209 — Endpoint-forced cancellation tail
+
+For a smooth zero-extended source on `(-L,L)`, integration by parts gives
+`Fh(tau)=B_L(tau)/(i tau)+O_h(tau^-2)`, with
+`B_L=alpha exp(iLtau)-beta exp(-iLtau)`. Since `Z(tau)/tau` is square
+integrable by the standard critical-line pointwise bound, the coupled
+domain condition in HP-95.174 is equivalent at high frequencies to
+`tau C_c + Z B_L/i in L2`. Thus any endpoint-bearing source requires a
+matching tail from the orthogonal channel. This does not construct an
+admissible `c` or settle the Green-trace range. Full derivation and scope:
+`research/operators/HP95-209-endpoint-forced-cancellation-tail.md`.
+
+**Next:** test whether the exact annihilator equation for `C_c` allows this
+tail while keeping `c` outside `Dom(A0)`, or forces separate regularity.
+Approximate cancellation is insufficient.
+
 ## HP-95.208 — Exact evaluator increments as a one-sided tail test
 
 For the nested finite projected-evaluator spans, Gram orthogonalization
