@@ -56,15 +56,18 @@ zero-evaluator Gram matrix in `L_a` and the evaluator Gram matrix in `K_a`.
 
 The completed Mellin transforms of `K_a` form Burnol's de Branges Sonine
 space `S_a`. Burnol's 2002 note gives its structure function `E_a` and the
-bilinear evaluator kernel (his equation (1)); the parameters match
+analytic two-variable de Branges kernel (his equation (1)); the parameters match
 `lambda=a` because both papers use the cosine transform with kernel
-`2 cos(2 pi t u)`. Write `X_w` for Burnol's bilinear evaluator representer,
-so `[F,X_w]=F(w)`. Under our linear-first Hermitian convention the Riesz
-vector is `z_w=conjugate(X_w)`. The Sonine space has real structure, hence
-`X_(conjugate(w))=conjugate(X_w)`. Burnol's kernel `K(z_1,z_2)` is the
-evaluation of `X_(conjugate(z_1))` at `z_2`; therefore
+`2 cos(2 pi t u)`. Burnol states that `K(z_1,z_2)` as a function of `z_2`
+is the Hermitian evaluator at `conjugate(z_1)`. Therefore the linear-first
+Hermitian Riesz vector `z_rho` for evaluation at `rho` has completed Mellin
+transform
 
-    <z_rho,z_sigma>_(K_a) = K_Ea(rho,sigma).
+    M(z_rho)(s) = K_Ea(conjugate(rho),s),
+
+and the Gram entry is
+
+    <z_rho,z_sigma>_(K_a) = K_Ea(conjugate(rho),sigma).
 
 In Burnol's notation the kernel is
 
@@ -94,14 +97,15 @@ integral for `Re(w)>0` and identifies the resulting `B(E_a)` isometrically
 with the completed Mellin transforms of `K_a`. This makes `K_Ea` explicit
 in terms of two norm-convergent finite-interval Fredholm resolvents.
 
-This fixes the argument order and conjugation. Burnol's kernel normalization
-matches the inherited `L^2(dt)` norm via the Mellin isometry and the line
-measure `|ds|/(2 pi)`.
+This fixes the argument order and conjugation. In particular, the analytic
+Burnol kernel cannot be inserted with an unconjugated first argument into a
+Hermitian Gram matrix. Its normalization matches the inherited `L^2(dt)`
+norm in the completed Mellin model and the line measure `|ds|/(2 pi)`.
 
 Combining (1) and (2) gives the exact HP-95.23 Gram identity
 
     G_La(rho,sigma)
-      = K_Ea(rho,sigma)
+      = K_Ea(conjugate(rho),sigma)
         + overline{m(rho)}^T G^(-1) m(sigma).                  (3)
 
 Here `K_Ea` is the explicit de Branges Sonine evaluator kernel; the second
@@ -112,6 +116,13 @@ by this rank-two term. Establishing impossibility or actual cancellation is
 the next falsification/compatibility test.
 
 ## Verification and limits
+
+**Orientation correction (2026-12-05):** the original version omitted the
+conjugate in the first argument of the Hermitian evaluator Gram kernel.
+The de Branges term in (3) is `K_Ea(conjugate(rho),sigma)`; the
+rank-two projection correction is unchanged. Downstream formulas that used
+`K_Ea(rho,sigma)` as a Hermitian Gram entry need an explicit audit. This
+correction is recorded because the first version was already committed.
 
 The codimension-two fact and the projection relation are Burnol 2004,
 Propositions 2.2 and 4.5 and the paragraph defining the `Z` evaluators.

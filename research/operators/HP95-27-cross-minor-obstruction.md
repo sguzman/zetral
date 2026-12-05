@@ -12,7 +12,7 @@ self-adjoint. Then for any two triples of pairwise distinct nontrivial
 zeta zeros `rho_1,rho_2,rho_3` and `sigma_1,sigma_2,sigma_3`, with the two
 triples disjoint, one has
 
-    det [ K_Ea(rho_i,sigma_j) ]_(1<=i,j<=3) = 0.               (1)
+    det [ K_Ea(conjugate(rho_i),sigma_j) ]_(1<=i,j<=3) = 0.  (1)
 
 This is a necessary condition for this particular quotient candidate, not
 for Hilbert–Pólya constructions in general.
@@ -24,7 +24,7 @@ corresponding distinct evaluator eigenvectors are orthogonal by HP-95.23.
 Since the triples are disjoint, every cross entry of their `L_a` evaluator
 Gram matrix is zero. HP-95.24 gives
 
-    K_Ea(rho_i,sigma_j)
+    K_Ea(conjugate(rho_i),sigma_j)
       = - conjugate(m(rho_i))^T G^(-1) m(sigma_j).
 
 The right-hand 3-by-3 matrix factors as a 3-by-2 matrix times a 2-by-3
@@ -44,17 +44,30 @@ Under the same conditional RH premise, take positive ordinates
 has real symmetry `E_a(conjugate(w))=conjugate(E_a(w))`, so the kernel
 formula in HP-95.24 simplifies to
 
-    K_Ea(rho_i,sigma_j)
-      = 2 Im(E_a(rho_i) E_a(sigma_j))/(gamma_i+delta_j).       (2)
+    K_Ea(conjugate(rho_i),sigma_j)
+      = 2 Im(conjugate(E_a(rho_i)) E_a(sigma_j))
+          /(delta_j-gamma_i).                                  (2)
 
-All denominators are strictly positive. Thus a candidate cross-minor is a
-real determinant with no near-pole ambiguity. Writing
+The denominators are nonzero because the triples are disjoint, but their
+signs need not agree and they can be small. Writing
 `E_a(rho_i)=R_i exp(i theta_i)` and
 `E_a(sigma_j)=S_j exp(i phi_j)` makes its numerator
-`2 R_i S_j sin(theta_i+phi_j)`. The Cauchy denominator still matters:
+`2 R_i S_j sin(phi_j-theta_i)`. The denominator still matters:
 this numerator's separable trigonometric form alone does not bound the
 matrix rank and does not prove nonvanishing. Equation (2) is a stable target
 for interval evaluation, not a proof that any determinant is nonzero.
+
+For comparison with analytic-kernel minors, under RH choose row evaluators
+`eta_i=conjugate(rho_i)=1/2-i gamma_i` and positive column zeros
+`sigma_j=1/2+i delta_j`. Then the corrected Hermitian entry is
+`K_Ea(conjugate(eta_i),sigma_j)=K_Ea(rho_i,sigma_j)`, and (2) becomes
+
+    2 Im(E_a(rho_i)E_a(sigma_j))/(gamma_i+delta_j).
+
+This sum-phase formula is for the analytic kernel sampled at the original
+positive row zeros, obtained by using conjugate row evaluators in the
+Hermitian Gram condition. It is distinct from (2) with positive row
+evaluators, whose denominator is `delta_j-gamma_i`.
 
 ## What the test does and does not establish
 

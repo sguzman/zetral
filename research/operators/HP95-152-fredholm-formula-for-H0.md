@@ -16,7 +16,8 @@ identifies
 where `D_c` is the real derivative in the first evaluator parameter. The
 rank-two decomposition of HP-95.24 is
 
-    K_La(t,s)=K_Ea(t,s)+overline(m(t))^T G^(-1)m(s),             (1)
+    K_La(t,s)=K_Ea(conjugate(t),s)
+                 +overline(m(t))^T G^(-1)m(s),                   (1)
 
 with residue Gram matrix `G`, residue value vector `m`, and Sonine
 de Branges structure function `E=E_a`.

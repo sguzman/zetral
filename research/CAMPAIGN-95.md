@@ -2,23 +2,49 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
-## HP-95.229 — No finite projected-evaluator combination enters the domain
+## HP-95.231 — Infinite-dimensional graph-domain channel
 
-For every `0<a<1`, the finite linear span of Burnol's projected zero
-evaluators intersects `Dom(A_0)` only at zero. A hypothetical domain vector
-forces the rational identity `E_a(s)A(s)=E_a(1-s)B(s)`, with rational `A`
-and `B`. The de Branges/model-space correspondence and the infinite
-dimension of `K_a` rule out a rational inner quotient; residues at the
-distinct evaluator poles then force every coefficient to vanish. This is a
-manual proof checked against Burnol's primary kernel and Hardy-space
-conventions; it is not Lean-checked or independently human-reviewed. It
-uses no RH or zero-simplicity hypothesis. Details:
-`research/operators/HP95-229-no-finite-evaluator-combination-enters-domain.md`.
+For every `0<a<1`, `C_a intersect Dom(A_0)` is infinite-dimensional. On any
+`N` distinct projected evaluators, HP-95.229 imposes two domain equations
+and orthogonality to `U_a` imposes at most two more. Rank-nullity leaves at
+least `N-4` coefficient degrees of freedom, and Burnol minimality makes
+their map into finite evaluator sums injective. This is stronger than the
+five-evaluator nonzero consequence, but does not imply intersection with
+the prescribed endpoint-tail affine class. Manual proof; not Lean-checked
+or independently human-reviewed. Details:
+`research/operators/HP95-231-infinite-dimensional-graph-domain-channel.md`.
 
-**Next:** derive a necessary and sufficient graph-convergence criterion for
-infinite evaluator series and determine whether any such limit can lie in
-`C_a` while satisfying the paired Hardy and endpoint-tail constraints.
-Infinite-series membership remains open.
+## HP-95.230 — Downstream Hermitian-kernel orientation audit
+
+The direct Burnol-kernel uses are classified in the disposition table.
+HP-95.100's argument used the analytic diagonal as a Hermitian norm and is
+corrected: the rational-function nonvanishing follows from the Hermitian
+diagonal plus minimality. HP-95.193/.194 remain withdrawn. The center-real
+kernel formulas and the separate Suzuki kernel check are unaffected.
+Details: `research/operators/HP95-230-hermitian-kernel-orientation-downstream-audit.md`.
+
+**Next:** investigate the actual endpoint-tail affine intersection using
+HP-95.231's graph-domain slice; no dimension-only inference is permitted.
+
+## HP-95.229 — Finite evaluator combinations give graph-domain vectors
+
+After correcting the Hermitian kernel orientation, a finite combination
+`v=sum c_rho Z^a_(rho,0)` lies in `Dom(A_0)` exactly when
+`sum c_rho E_a(conjugate(rho))=sum c_rho E_a(1-conjugate(rho))=0`.
+The sufficiency follows by dividing the completed Mellin identity by its
+nonzero Gamma completion factor and applying bare Mellin Plancherel to the
+resulting multiplier. Any three distinct zero evaluators give a nonzero
+solution. Imposing up to two additional orthogonality conditions to `U_a`
+shows that five evaluators give a nonzero vector in
+`C_a intersect Dom(A_0)` for every `0<a<1`. This is a manual argument, not
+Lean-checked or independently human-reviewed. It does not satisfy the
+endpoint-tail affine data. The initial version omitted a conjugate in the
+kernel argument and is superseded by the corrected note:
+`research/operators/HP95-229-finite-evaluator-combinations-are-domain-regular.md`.
+
+HP-95.231 upgrades the nonzero conclusion to an infinite-dimensional
+graph-domain slice, and HP-95.230 completes the direct-kernel convention
+audit. The endpoint-tail affine intersection is the active next question.
 
 ## HP-95.228 — Individual projected evaluators are outside the generator domain
 
@@ -68,9 +94,10 @@ Hilbert channel only; it gives no multiplier-graph regularity, endpoint-tail
 intersection, or Green witness. Details:
 `research/operators/HP95-225-infinite-dimensional-evaluator-orthogonal-channel.md`.
 
-**Next:** determine whether the multiplier-domain slice of `C_a` is rich
-enough to meet the prescribed endpoint-tail affine class. Do not infer this
-from infinite Hilbert-space dimension.
+HP-95.231 now proves that the multiplier-domain slice of `C_a` is
+infinite-dimensional, using finite evaluator combinations rather than the
+abstract dimension result alone. The prescribed endpoint-tail affine class
+remains untested; do not infer intersection from dimension.
 
 ## HP-95.224 — Conditional source and parity transfer
 
@@ -524,13 +551,11 @@ Burnol spectral route must use variable scales or change the candidate space.
 
 ## HP-95.194 — Negative-moment obstruction for the fixed witness
 
-The published RH-conditional upper bound for reciprocal `zeta'` moments
-applies to a well-separated subfamily. Combined with HP-95.193, even an
-optimistic Lindelof-scale source norm leaves a dyadic normalized-witness
-sum of order `T^(1/2+epsilon)`; close-pair zeros also remain uncovered.
-This falsifies the proposed inference that current negative-moment bounds
-close the fixed-witness global frame criterion. It does not rule out other
-witnesses or operator models. Full source audit and exponent calculation:
+DEPENDENCY WITHDRAWN: HP-95.193's evaluator-norm estimate used the wrong
+Hermitian kernel diagonal, so its combination with the published
+RH-conditional reciprocal-`zeta'` moment bound is not currently established.
+The published moment theorem remains valid for its well-separated
+subfamily. Full audit and conditional calculation:
 `research/operators/HP95-194-negative-moment-obstruction.md`.
 
 **Next:** test the scale-one endpoint after the subunit-scale phase-count
@@ -539,15 +564,14 @@ domain questions as separate operator routes.
 
 ## HP-95.193 — Critical-line evaluator scale
 
-Burnol's de Branges kernel gives the exact critical-line diagonal
-`d_rho^2=Im(E_a(rho)^2)/gamma`. The explicit structure function bounds it
-by `C_a |gamma|^(-3/2)e^(-pi|gamma|/2)`. Combining with the corrected
-HP-95.189 witness cancels the Gamma exponential in the normalized dual
-norm, leaving zeta-derivative control unresolved. Derivation:
+WITHDRAWN pending rederivation: the displayed `K_Ea(rho,rho)` was the
+analytic kernel, not the Hermitian norm kernel. The evaluator norm and
+normalized-witness estimates are not established. Details:
 `research/operators/HP95-193-critical-line-evaluator-scale.md`.
 
-**Next:** the derivative-weighted route is audited in HP-95.194. Effective
-`C_a`, optimized profiles and multiplicity jets remain open subproblems.
+HP-95.194's norm/moment combination is also pending because it depends on
+this estimate. Recompute the proper Hermitian diagonal before using either
+result.
 
 ## HP-95.192 — Off-critical evaluator norm bound
 
@@ -1925,9 +1949,11 @@ Current priority is the direct HP-95.20 quotient-domain defect.
 
 ## HP-95.97 — Audit of a zero-density shortcut for the rank-two minor
 
-The determinant in HP-95.39, with two zero rows fixed and the third row
-variable, is a Sonine-space element which essential self-adjointness would
-force to vanish at all but finitely many zeta zeros. This does not force
+After correcting HP-95.24's Hermitian orientation, the determinant uses
+rows `K_Ea(conjugate(rho),sigma)`. Reparameterizing its row variable by
+`z=conjugate(rho)` still gives a Sonine-space element which essential
+self-adjointness would force to vanish at all but finitely many zeta zeros.
+This does not force
 identical vanishing: Burnol's Theorem 7.7 allows nonzero Sonine transforms
 the same principal `T log T` zero-density scale, and Proposition 7.9 only
 gives finite exponential type for a quotient under a zero-set inclusion.
@@ -2950,9 +2976,12 @@ Full proof and limits: `research/operators/HP95-27-cross-minor-obstruction.md`.
 Manual rank argument from HP-95.23/.24; no Lean, numerical computation,
 independent review or novelty claim. Next produce rigorous enclosures for one
 cross-minor or derive analytic nonvanishing from the de Branges kernel. Under
-the conditional RH premise, the kernel entries reduce to the real expression
-`2 Im(E_a(rho_i)E_a(sigma_j))/(gamma_i+delta_j)` for positive ordinates;
-this helps interval evaluation but does not establish nonvanishing.
+the conditional RH premise, the Hermitian entries are
+`K_Ea(conjugate(rho_i),sigma_j)` and reduce to
+`2 Im(conjugate(E_a(rho_i))E_a(sigma_j))/(delta_j-gamma_i)`. The
+denominators are nonzero for disjoint triples but can have either sign and
+can be small. The earlier sum-phase formula is withdrawn; see the corrected
+HP-95.27 note.
 
 ## HP-95.26 — Mellin value vectors via Fredholm series (2026-12-02)
 
@@ -2991,11 +3020,12 @@ test next.
 
 Burnol's `Z^a_rho` evaluator in `K_a` is the orthogonal projection of the
 `Y^a_rho` evaluator in `L_a`, and `dim(L_a/K_a)=2`. The exact Gram identity
-is `G_La(rho,sigma)=K_Ea(rho,sigma)+overline(m(rho))^T G^(-1)m(sigma)`,
+is `G_La(rho,sigma)=K_Ea(conjugate(rho),sigma)+overline(m(rho))^T G^(-1)m(sigma)`,
 where `K_Ea` is Burnol's de Branges Sonine kernel, and `G` and `m(rho)` are
 the residue-evaluator Gram matrix and values at 0 and 1. The bilinear-to-
-Hermitian kernel convention is derived. The finite terms remain unevaluated;
-no nonorthogonality result follows yet. Full derivation and sources:
+Hermitian kernel convention requires conjugating the first argument. The
+initial formula omitted this conjugate and is superseded. The finite terms
+remain unevaluated; no nonorthogonality result follows yet. Full derivation and sources:
 `research/operators/HP95-24-rank_two_gram_decomposition.md`.
 
 The rank-two identity and kernel translation are direct deductions from the

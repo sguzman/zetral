@@ -78,8 +78,11 @@ Choose any two disjoint triples of distinct positive ordinates
 and pairwise distinct within each triple.
 
 Let `rho_i=1/2+i gamma_i`, `sigma_j=1/2+i delta_j`,
-`c_i=g(rho_i)`, and `d_j=g(sigma_j)`. Real symmetry of `E_a` and the
-critical-line kernel formula (2) of HP-95.27, together with (1), give
+`c_i=g(rho_i)`, and `d_j=g(sigma_j)`. Apply the corrected Hermitian
+cross-minor condition in HP-95.27 to the row triple
+`conjugate(rho_i)` and column triple `sigma_j`; both are zeta-zero triples
+and are disjoint. Its entries are then the analytic-kernel values
+`K_Ea(rho_i,sigma_j)`. Real symmetry of `E_a` gives
 
     K_Ea(rho_i,sigma_j) = Q_ij(L) + O(a),
     L=log(1/a),

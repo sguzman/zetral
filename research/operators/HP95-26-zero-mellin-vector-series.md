@@ -91,7 +91,8 @@ HP-95.25 into HP-95.24 makes each individual Gram entry reducible to the
 explicit de Branges kernel plus convergent finite-interval Fredholm series.
 The essential-self-adjointness condition would require
 
-    K_Ea(rho,sigma) + conjugate(m(rho))^T G^(-1)m(sigma) = 0
+    K_Ea(conjugate(rho),sigma)
+      + conjugate(m(rho))^T G^(-1)m(sigma) = 0
 
 for every pair of distinct zeros. No analytic proof or counterexample for
 this infinite family is obtained here.

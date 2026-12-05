@@ -1,7 +1,10 @@
 # HP-95.194 — Zeta derivative moments do not close the fixed-witness frame bound
 
-Date: 2026-12-04. Status: rigorous conditional estimate on a separated
-subfamily; the all-zero frame question remains open.
+Date: 2026-12-04. Status: DEPENDENCY WITHDRAWN pending rederivation of
+HP-95.193 after the 2026-12-05 Hermitian-kernel orientation audit. The
+published negative-moment estimate is independent and remains valid as
+stated, but deductions (1)–(3) rely on the withdrawn HP-95.193 norm bound
+and are not currently established.
 
 ## Question
 

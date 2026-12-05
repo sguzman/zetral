@@ -14,7 +14,8 @@ evaluation `M(f;s)=<f,w_s>` on `L_a`, and set
 Use HP-95.24's rank-two decomposition, with its stated bilinear-to-Hermitian
 argument convention:
 
-    K_La(s,t)=K_Ea(s,t)+overline(m(s))^T G^(-1)m(t),             (1)
+    K_La(s,t)=K_Ea(conjugate(s),t)
+                 +overline(m(s))^T G^(-1)m(t),                  (1)
 
 where `G` is the residue-vector Gram matrix, `m_j(s)=M(b_j;s)`, and
 `K_Ea` is the Sonine de Branges evaluator kernel. HP-95.25 and HP-95.26

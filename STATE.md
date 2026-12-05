@@ -14,23 +14,36 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.229 / Campaign XCV
+## Current checkpoint — HP-95.231 / Campaign XCV
 
-**Latest result:** HP-95.229 manually proves that no nonzero finite linear
-combination of Burnol's projected zero evaluators lies in `Dom(A_0)`, at any
-`0<a<1`. If a finite sum were in the domain, its Mellin transform and the
-de Branges kernel would force `E_a(1-s)/E_a(s)` to be rational; the
-infinite-dimensional Sonine space rules that out, and residues then force
-all coefficients to vanish. The proof was checked against Burnol's kernel
-orientation and de Branges Hardy-space convention. It is not Lean-checked
-or independently human-reviewed and does not exclude infinite series.
-Details: `research/operators/HP95-229-no-finite-evaluator-combination-enters-domain.md`.
+**Latest result:** The HP-95.230 audit corrected HP-95.100's use of the
+analytic kernel diagonal as an evaluator norm; its rational-function
+nonvanishing argument survives by Burnol minimality and kernel-section
+nonvanishing. All direct Burnol-kernel uses were classified, and the
+withdrawal of HP-95.193/.194 remains in force. Then rank-nullity upgraded
+HP-95.229: for every `0<a<1`, `C_a intersect Dom(A_0)` is
+infinite-dimensional. The proof uses the exact two-constraint criterion
+for finite evaluator sums, at most two further constraints to remove
+`U_a`, and minimality for injectivity. It is a manual argument, not
+Lean-checked or independently human-reviewed. This is a linear homogeneous
+slice result; it does not decide the prescribed endpoint-tail affine
+intersection. Details: `research/operators/HP95-230-hermitian-kernel-orientation-downstream-audit.md`
+and `research/operators/HP95-231-infinite-dimensional-graph-domain-channel.md`.
 
-**Next:** characterize infinite evaluator-series convergence in the
-generator graph norm, then test the actual `C_a` and endpoint-tail affine
-constraints. Finite sums cannot provide a domain vector; no conclusion
-about infinite-series existence, a Green witness, self-adjointness, spectral
-correspondence, or RH follows.
+**Next:** analyze the actual affine endpoint-tail intersection using this
+infinite-dimensional graph-domain slice, without inferring intersection
+from dimension alone. No Green witness, self-adjoint operator, spectral
+correspondence, or RH conclusion is established.
+
+## Prior checkpoint — HP-95.229 / Campaign XCV
+
+Corrected HP-95.229 derives the exact two-value criterion for finite
+combinations of `k=0` projected evaluators to lie in `Dom(A_0)`; three give
+a nonzero domain vector and five give one in `C_a intersect Dom(A_0)`.
+The initial version omitted conjugation in Burnol's Hermitian kernel and is
+superseded in the corrected artifact. HP-95.231 strengthens the conclusion
+to an infinite-dimensional slice. The endpoint-tail affine condition
+remains open.
 
 ## Prior checkpoint — HP-95.228 / Campaign XCV
 
@@ -3016,10 +3029,11 @@ independent human review, novelty claim or RH result. The Mellin values
 
 Combined Burnol's orthogonal evaluator projection with `dim(L_a/K_a)=2`.
 The exact Gram identity is
-`G_La(rho,sigma)=K_Ea(rho,sigma)+overline(m(rho))^T G^(-1)m(sigma)`,
+`G_La(rho,sigma)=K_Ea(conjugate(rho),sigma)+overline(m(rho))^T G^(-1)m(sigma)`,
 where `K_Ea` is the explicit de Branges kernel and `G` is the 2x2 Gram
 matrix of residue evaluators at 0 and 1. The bilinear-to-Hermitian argument
-order and Mellin normalization are derived. The finite matrix and value
+order requires conjugating the first kernel argument; this was corrected in
+the 2026-12-05 audit. The finite matrix and value
 vectors remain unevaluated; no off-diagonal entry has been proved nonzero.
 Full note:
 `research/operators/HP95-24-rank_two_gram_decomposition.md`.

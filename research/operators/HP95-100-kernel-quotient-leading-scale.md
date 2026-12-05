@@ -29,10 +29,13 @@ Then exactly
 
 For a triple of nontrivial zeta zeros on the critical line, HP-95.99
 guarantees the evaluation vectors are nonzero (Burnol 2004, Theorem 3.2,
-also proves finite minimality for `a<1`). The diagonal kernel is their
-positive squared norm;
-since `sigma_j+sigma_j-1=2i Im(sigma_j) != 0`, this also shows
-`E_a(sigma_j) != 0`, and reality gives `E_a(1-sigma_j) != 0`. The poles
+also proves finite minimality for `a<1`). The Hermitian squared norm is
+`K_Ea(conjugate(sigma_j),sigma_j)>0`; it is not the analytic diagonal
+`K_Ea(sigma_j,sigma_j)`. If `E_a(sigma_j)=0`, the critical-line real
+symmetry gives `E_a(1-sigma_j)=0` as well. The analytic kernel section
+`K_Ea(1-sigma_j,.)` would then vanish identically, making the Hermitian
+evaluation vector at `sigma_j` zero, a contradiction. Thus both
+`E_a(sigma_j)` and `E_a(1-sigma_j)` are nonzero. The poles
 `1-sigma_j` are distinct. Hence, for any nonzero coefficient vector, both
 `R_+` and `R_-` are nonzero proper rational functions. Each has a Laurent
 expansion at infinity `alpha s^(-m) + O(s^(-m-1))`, with `alpha != 0` and
@@ -97,6 +100,9 @@ coefficient or phase estimate.
   the Riemann zeta function,” J. Théor. Nombres Bordeaux 16 (2004),
   Theorem 3.2. [Primary source](https://numdam.org/articles/10.5802/jtnb.434/).
 - The kernel decomposition is exact algebra from Burnol's equation (1).
+- The nonvanishing of `E_a(sigma_j)` uses the Hermitian kernel orientation
+  and nonzero evaluator vector, not the analytic diagonal. This was
+  corrected in the 2026-12-05 downstream orientation audit.
 - The `O(1/s)` estimate uses only boundedness of the displayed real-axis
   functions and an elementary integral bound. No asymptotic for
   `E_a(1-s)/E_a(s)` beyond the Hermite–Biehler bound is claimed.

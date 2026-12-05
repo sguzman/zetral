@@ -1,17 +1,37 @@
 # Research history
 
-## 2026-12-05 — HP-95.229 finite evaluator-span exclusion
+## 2026-12-05 — HP-95.230/231 kernel audit and graph-domain slice
 
-Derived a manual all-scale obstruction: the finite linear span of Burnol's
-projected zero evaluators intersects the frequency-generator domain only at
-zero, for every `0<a<1`. The proof reduces a hypothetical domain vector to a
-rational identity for the Sonine inner function, contradicts the
-infinite-dimensional de Branges model space, and uses residues to eliminate
-all coefficients. Burnol's primary kernel orientation and Hardy-space
-convention were checked independently. Infinite series, the endpoint-tail
-intersection, a Hilbert–Pólya operator and spectral correspondence remain
-open; this is not Lean-checked or human-reviewed. See
-`research/operators/HP95-229-no-finite-evaluator-combination-enters-domain.md`.
+Completed a repository-wide audit of direct Burnol-kernel uses. Corrected
+HP-95.100, whose prior nonvanishing argument treated the analytic diagonal
+as a Hermitian evaluator norm; the conclusion follows instead from the
+correct Hermitian diagonal and Burnol minimality. HP-95.193/.194 remain
+withdrawn, while the other direct uses were classified as corrected Gram
+entries, analytic sections, real-center formulas, or a separate Suzuki
+kernel. Then finite rank-nullity upgraded HP-95.229: for every `0<a<1`,
+`C_a intersect Dom(A_0)` is infinite-dimensional. Neither result solves the
+endpoint-tail affine intersection. Manual derivations only; no Lean or
+independent human verification. Details are in the HP-95.230 and .231 notes.
+
+## 2026-12-05 — HP-95.229 corrected finite evaluator domain criterion
+
+An independent convention audit found that the Hermitian reproducing kernel
+uses Burnol's analytic kernel with the conjugate evaluator parameter in its
+first argument. Correcting this in HP-95.229 gives an exact two-constraint
+criterion for finite `k=0` evaluator sums to lie in `Dom(A_0)`. Three
+distinct zero evaluators yield a nonzero domain vector; five, with up to two
+additional orthogonality constraints, yield a nonzero element of
+`C_a intersect Dom(A_0)` for every `0<a<1`. This manual result does not
+solve the endpoint-tail affine problem and is not Lean-checked or
+independently human-reviewed. The initial, incorrect exclusion claim is
+superseded and preserved as a correction note in
+`research/operators/HP95-229-finite-evaluator-combinations-are-domain-regular.md`.
+HP-95.24 has been corrected, and a broader dependent-formula audit is
+prioritized as HP-95.230. The pass corrected the Gram formulas in
+HP-95.26/.27/.39/.97/.98; the center-parameter expressions in .144/.152
+are unchanged. HP-95.193's norm estimate and the dependent .194 calculation
+are withdrawn pending rederivation. The endpoint-tail affine intersection
+is still open.
 
 ## 2026-12-05 — HP-95.228 projected evaluator adjoint obstruction
 

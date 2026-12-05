@@ -6,27 +6,45 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.229 — Infinite evaluator-series graph criterion:** HP-95.228
-excludes individual projected evaluators, and HP-95.229 proves that every
-nonzero finite combination is also outside `Dom(A_0)`. Determine necessary
-and sufficient conditions for an infinite series of these adjoint
-eigenvectors to converge in the generator graph norm, and test whether a
-limit can lie in `C_a` and satisfy the endpoint-tail affine constraint.
-Prerequisites: HP-95.12, .24, .114, .172, .183, .187, .220, .222, .227–.229;
-Burnol's minimal but non-complete projected-evaluator system. Expected
-information gain: a graph-convergent series satisfying all channel
-constraints supplies the missing exact-range candidate; an obstruction
-identifies why this operator route fails. Design: establish convergence
-criteria from the adjoint eigenvalue relation and the explicit kernel,
-including finite-rank projection terms, then impose the annihilator and
-paired Hardy constraints. Falsification: test the proposed criterion on
-finite truncations and abstract multiplication-operator counterexamples;
-do not infer infinite convergence from finite cancellation. Acceptance:
-proved graph convergence and affine membership, or a rigorous
-nonexistence/necessary-condition theorem. Verification: independently check
-kernel orientation, coefficient conventions and every source theorem;
-finite numerical evidence is diagnostic only. Current evidence proves
-finite-support exclusion and leaves all infinite-series claims open.
+**HP-95.231 — Infinite-dimensional graph-domain slice (completed):** For
+every `0<a<1`, `C_a intersect Dom(A_0)` is infinite-dimensional. On any
+finite set of `N` distinct `k=0` evaluators, the exact HP-95.229 domain
+criterion and at most two constraints removing `U_a` give a coefficient
+kernel of dimension at least `N-4`; Burnol minimality makes its image
+injective. This still does not decide the endpoint-tail affine intersection.
+Details: `research/operators/HP95-231-infinite-dimensional-graph-domain-channel.md`.
+
+**HP-95.230 — Hermitian kernel orientation audit (completed):** The
+disposition table covers every direct Burnol-kernel spelling in the operator
+notes. HP-95.100's rational-function nonvanishing proof had cited the wrong
+diagonal as an evaluator norm; it is corrected using
+`K_Ea(conjugate(sigma),sigma)>0` and minimality. HP-95.193/.194 remain
+withdrawn. HP-95.186's projection formula, .187's minimality argument,
+.144/.152's real-center formulas, and .164/.165's real-center determinants
+are unaffected. Details:
+`research/operators/HP95-230-hermitian-kernel-orientation-downstream-audit.md`.
+
+**HP-95.220 / .226 — Actual graph-domain affine intersection:** This is the
+highest-priority open question: decide
+`ker(Atilde_L) intersect (v0+H0^1(0,infinity))` at a common generic scale.
+HP-95.231 proves the homogeneous `C_a` multiplier-domain slice is
+infinite-dimensional, but HP-95.226 shows dimension alone cannot imply
+affine intersection. Derive a trace/range principle from the paired Hardy
+conditions or construct the exact affine element; preserve graph-domain
+verification and all source, parity, and summed-domain gates.
+
+**HP-95.229 — Finite evaluator graph-domain criterion (completed):** For
+`v=sum c_rho Z^a_(rho,0)`, membership in `Dom(A_0)` is equivalent to the two
+linear conditions `sum c_rho E_a(conjugate(rho))=0` and
+`sum c_rho E_a(1-conjugate(rho))=0`. Hence three distinct zero evaluators
+give a nonzero domain vector. Adding at most two orthogonality constraints
+to `U_a` shows that five give a nonzero vector in
+`C_a intersect Dom(A_0)` for every `0<a<1`; HP-95.231 strengthens this to
+an infinite-dimensional intersection. The first version's opposite
+exclusion claim was invalid due to missing conjugation; the correction and
+derivation are in
+`research/operators/HP95-229-finite-evaluator-combinations-are-domain-regular.md`.
+The prescribed endpoint-tail affine condition remains open.
 
 **HP-95.228 — Individual projected evaluator domain obstruction
 (completed):** Each evaluator is an adjoint eigenvector of the dense
@@ -74,16 +92,16 @@ intersection. Acceptance: exhibit a rigorously verified element of the
 intersection or prove it empty. HP-95.224 shows an exact nonzero-endpoint
 solution at a common generic scale automatically supplies the source and
 parity gates and yields a pure-Green witness. Preserve the known closure
-result. HP-95.225 proves `C_a` is infinite-dimensional, but the
-multiplier-domain slice and affine intersection remain undecided.
+result. The multiplier-domain slice is infinite-dimensional by HP-95.231;
+the affine intersection remains undecided.
 
 **HP-95.225 — Infinite-dimensional evaluator-orthogonal channel:** Burnol's
 infinite minimal projected-evaluator family spans `K0^perp` in `K_a`;
 HP-95.183 identifies this with `C_a orthogonal-sum U_a`, and HP-95.87/.172
 bound `dim(U_a)<=2`. Hence `C_a=K_a intersect P_a^perp` is infinite-
 dimensional for all `0<a<1`. This rules out a trivial abstract channel, but
-does not show `C_a` intersects the multiplier graph domain or endpoint-tail
-affine class. Details:
+does not by itself show that the multiplier graph domain or endpoint-tail
+affine class intersects it; HP-95.231 supplies the former. Details:
 `research/operators/HP95-225-infinite-dimensional-evaluator-orthogonal-channel.md`.
 
 **HP-95.224 — Conditional transfer to a pure-Green witness:** Constructed
@@ -358,19 +376,21 @@ with evaluator norms. Independently check support and Gamma tails; raw
 witness growth is insufficient. Details:
 `research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
 
-**HP-95.193 — Effective critical-line frame bound:** The de Branges
-diagonal and absolute structure-function integral give an exponential
-evaluator-norm upper bound. Paired with HP-95.189, Gamma scales cancel and
-leave polynomial growth times `1/|zeta'(rho)|`. Can the Fredholm equations
-bound `C_a` effectively and can reciprocal derivatives be controlled?
-Prerequisites: HP-95.188/.189/.191/.192, HP-95.24, Burnol Theorem 8.
+**HP-95.193 / .194 — Critical-line evaluator scale (reopened):** The
+previous diagonal `K_Ea(rho,rho)` was not the Hermitian norm kernel; the
+norm and normalized-witness bounds are withdrawn. Recompute the diagonal
+from `K_Ea(conjugate(rho),rho)` by taking its removable limit, then redo
+the absolute structure-function estimate and the conditional
+negative-moment calculation. Prerequisites: HP-95.24, .188/.189/.191/.192,
+Burnol Theorem 8, and the Hermitian reproducing-kernel convention.
 Information gain: the first scale-invariant critical-line estimate or a
 derivative-based obstruction. Design: derive resolvent norms, then combine
 with zero derivative bounds; finite samples are diagnostic only.
 Dependencies: finite-cosine resolvent and zeta derivative estimates.
 Acceptance: rigorous blockwise normalized witness/frame bound or a
 rigorous obstruction, with multiplicity cases addressed separately.
-Details: `research/operators/HP95-193-critical-line-evaluator-scale.md`.
+Details: `research/operators/HP95-193-critical-line-evaluator-scale.md` and
+`research/operators/HP95-194-negative-moment-obstruction.md`.
 
 **HP-95.195 — Burnol scale phase-density obstruction:** The explicit
 Sonine structure function gives `phi_a(T)=theta(T)-T log(a)+o(1)`. For
@@ -2385,7 +2405,7 @@ explicit `E_a` kernel and the HP-95.25 residue Gram matrix; seek a rigorous
 nonzero off-diagonal entry or prove rank-two cancellation impossible. See
 `research/operators/HP95-26-zero-mellin-vector-series.md`.
 HP-95.24 gives the exact identity
-`G_La(rho,sigma)=K_Ea(rho,sigma)+overline(m(rho))^T G^(-1)m(sigma)`, where
+`G_La(rho,sigma)=K_Ea(conjugate(rho),sigma)+overline(m(rho))^T G^(-1)m(sigma)`, where
 `G` is represented by the convergent operator series. The Sonine structure
 function is given by Burnol's explicit finite-interval formula; test whether
 the rank-two term can cancel all

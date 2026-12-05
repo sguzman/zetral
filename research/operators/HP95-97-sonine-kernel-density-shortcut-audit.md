@@ -1,7 +1,7 @@
 # HP-95.97 — Zero density does not force the rank-two kernel minor to vanish identically
 
-Date: 2026-12-03. Status: rigorous obstruction to one proposed proof
-shortcut; the Burnol quotient operator remains unresolved.
+Date: 2026-12-03. Status: rigorous obstruction to a zero-density shortcut,
+with the Hermitian row orientation corrected on 2026-12-05.
 
 ## Question
 
@@ -13,24 +13,25 @@ function has only `O(T)` zeros while the zeta zeros number on the order of
 ## Conditional determinant reduction
 
 Assume the Burnol quotient operator is essentially self-adjoint. Fix two
-distinct zero ordinates `rho_1,rho_2` and a disjoint triple
-`sigma_1,sigma_2,sigma_3`. HP-95.39 implies that for every other zero
-ordinate `rho`,
+distinct zero ordinates `rho_1,rho_2` and a triple
+`sigma_1,sigma_2,sigma_3` disjoint from
+`{rho_1,rho_2,conjugate(rho_1),conjugate(rho_2)}`. Write
+`S={sigma_1,sigma_2,sigma_3}`. HP-95.39 implies, for every zero `rho`
+outside `S union conjugate(S)`,
 
-    D(rho)=det [ K_Ea(rho_i,sigma_j) ]_(i=1..3,j=1..3) = 0,
+    D(rho)=det [ K_Ea(conjugate(rho_i),sigma_j) ]_(i=1..3,j=1..3) = 0,
 
-where `rho_3=rho`. As a function of the third row variable,
+where `rho_3=rho`. As a function of the Hermitian-kernel row parameter,
 
-    D(z)=det [ K_Ea(rho_1,sigma_j);
-                K_Ea(rho_2,sigma_j);
+    D(z)=det [ K_Ea(conjugate(rho_1),sigma_j);
+                K_Ea(conjugate(rho_2),sigma_j);
                 K_Ea(z,sigma_j) ]_(j=1..3)
 
-is an entire linear combination of the three kernel sections
-`K_Ea(z,sigma_j)`. Under the Sonine de Branges identification in
-HP-95.24, it is therefore an element of the completed Mellin-transform
-space of `K_a`. Essential self-adjointness would force it to vanish at all
-zeta zeros outside at most the fixed triple, with the two repeated-row
-values already zero.
+is an entire linear combination of the de Branges kernel sections
+`K_Ea(z,sigma_j)`, hence belongs to the completed Mellin-transform space of
+`K_a`. The determinant condition forces `D(conjugate(rho))=0` for every
+such `rho`. Since `S union conjugate(S)` is conjugation-invariant, its zero
+set contains all but finitely many zeta zeros.
 
 This is a useful reformulation: the putative operator would produce a
 Sonine-space element with a highly prescribed zero set. It is not yet a

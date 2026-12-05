@@ -15,7 +15,7 @@ Let `rho_1,rho_2,rho_3` and `sigma_1,sigma_2,sigma_3` be two disjoint
 triples of distinct nontrivial zeta zeros. If the Burnol quotient operator
 is essentially self-adjoint, then
 
-    det [ K_Ea(rho_i,sigma_j) ]_(1<=i,j<=3) = 0.             (1)
+    det [ K_Ea(conjugate(rho_i),sigma_j) ]_(1<=i,j<=3) = 0.  (1)
 
 Here `K_Ea` is the Sonine de Branges evaluation kernel from HP-95.24.
 Consequently, one rigorously certified nonzero determinant for any such
@@ -31,12 +31,13 @@ of the closure forces the corresponding evaluator vectors `y_rho` to be
 pairwise orthogonal. HP-95.24 gives
 
     <y_rho,y_sigma>_(L_a)
-      = K_Ea(rho,sigma)
+      = K_Ea(conjugate(rho),sigma)
         + conjugate(m(rho))^T G^(-1)m(sigma),
 
 where `G` is the 2-by-2 residue-evaluator Gram matrix and each `m(rho)` is
 a two-component vector. On disjoint triples, every left-hand entry is
-zero. Therefore the 3-by-3 matrix with entries `K_Ea(rho_i,sigma_j)` is
+zero. Therefore the 3-by-3 matrix with entries
+`K_Ea(conjugate(rho_i),sigma_j)` is
 the negative of the matrix
 
     [ conjugate(m(rho_i))^T ]_(i=1..3) G^(-1)
