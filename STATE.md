@@ -14,7 +14,18 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.236 / Campaign XCV
+## Current checkpoint — HP-95.237 / Campaign XCV
+
+For the HP-95.236 gamma-phase Toeplitz symbol, logarithmic differentiation
+and the trigamma series show that the phase derivative is strictly
+increasing on positive frequencies, begins negative, and tends to infinity.
+It has a unique positive stationary point `tau_L`, with
+`tau_L=2pi/a^2 (1+O(a^4))` as `a=exp(-L)->0`; symmetry gives the negative
+counterpart. This isolates a candidate scale for local defect estimates,
+but proves no range or Fredholm result. Details:
+`research/operators/HP95-237-unique-stationary-frequency.md`.
+
+## Prior checkpoint — HP-95.236 / Campaign XCV
 
 HP-95.217's second channel is the Toeplitz compression
 `T_(m_L)h=Pi_+(m_L h)` on reflected upper-Hardy data, with unimodular symbol

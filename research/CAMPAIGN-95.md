@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.237 — Unique stationary frequency of the gamma symbol
+
+For the HP-95.236 Toeplitz symbol, the phase derivative is
+`Re psi(1/4+i tau/2)-log(pi)-2L`. The trigamma series proves this is
+strictly increasing for positive `tau`; it starts negative and tends to
+infinity. Thus there is a unique positive stationary frequency, with
+`tau_L~2pi/a^2` for `a=exp(-L)->0`, plus its negative counterpart. This
+sets a possible wave-packet scale but gives no norm or range estimate.
+Manual derivation from DLMF gamma-function formulas. Details:
+`research/operators/HP95-237-unique-stationary-frequency.md`.
+
 ## HP-95.236 — Toeplitz representation of the Sonine channel
 
 The second component of `A_L` is a Toeplitz compression with unimodular

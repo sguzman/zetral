@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — HP-95.237 gamma-phase stationary scale
+
+Differentiated the gamma-ratio symbol's phase and used the trigamma series
+to prove a unique positive stationary frequency
+`tau_L=2pi/a^2 (1+O(a^4))` as the Sonine scale `a` tends to zero, together
+with the symmetric negative point. This identifies a possible packet scale
+for Toeplitz defect estimates but gives no range or Fredholm result. Manual
+derivation using NIST DLMF formulas. Details:
+`research/operators/HP95-237-unique-stationary-frequency.md`.
+
 ## 2026-12-05 — HP-95.236 Toeplitz form of the shifted Sonine channel
 
 Recast the second paired channel as a Toeplitz compression with a

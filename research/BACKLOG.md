@@ -6,6 +6,14 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.237 — Unique gamma-phase stationary scale (completed):** The
+Toeplitz symbol phase derivative is strictly increasing on positive
+frequencies and has a unique zero `tau_L~2pi/a^2` at small Sonine scale
+`a=exp(-L)`. This provides a localized frequency for future defect-space
+analysis but no range conclusion. Next test scale-localized packets on the
+reflected Sobolev domain and couple them to the compact interval channel.
+Details: `research/operators/HP95-237-unique-stationary-frequency.md`.
+
 **HP-95.236 — Toeplitz form and Fredholm-route limitation (completed):**
 The shifted Sonine component is `T_(m_L)h=Pi_+(m_L h)` on reflected
 upper-Hardy data with unimodular gamma-phase symbol. Its phase has no limit
