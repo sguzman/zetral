@@ -1,29 +1,35 @@
-# HP-95.221 — The zero-trace Sobolev domain is a core for the half-line multiplier
+# HP-95.221 — A graph-core theorem for sub-first-order Fourier multipliers
 
-Date: 2026-12-05. Status: exact graph-core theorem for the zeta multiplier;
-no exact paired-range conclusion beyond closure of images.
+Date: 2026-12-05. Status: exact graph-core theorem for multipliers of order
+at most one, applied to the zeta multiplier; no exact paired-range
+conclusion beyond closure of images.
 
 ## Theorem
 
-Let `Z(tau)=zeta(1/2+i tau)` and define
+Let `m:R->C` be measurable and satisfy, for some `0<=s<=1`,
 
-    X = {f in L2(0,infinity): Z Fourier(f) in L2(R)},
+    |m(tau)| <= C(1+|tau|)^s.
+
+Define
+
+    X_m = {f in L2(0,infinity): m Fourier(f) in L2(R)},
 
 where functions are extended by zero to `(-infinity,0)` and
-`Fourier(f)(tau)=integral f(x)exp(-i tau x)dx`. Equip `X` with graph norm
+`Fourier(f)(tau)=integral f(x)exp(-i tau x)dx`. Equip `X_m` with graph norm
 
-    ||f||_X = ||f||_2 + ||Z Fourier(f)||_2.
+    ||f||_(X_m) = ||f||_2 + ||m Fourier(f)||_2.
 
-Then `H0^1(0,infinity)` is dense in `X` in this graph norm.
+Then `H0^1(0,infinity)` is dense in `X_m` in this graph norm. In particular,
+this holds for `m=Z`, `Z(tau)=zeta(1/2+i tau)`, using the critical-line
+convexity bound with `s=3/8`.
 
 ## Proof
 
-First, HP-95.216's critical-line bound
-`|Z(tau)|<=C(1+|tau|)^(3/8)` and Plancherel imply
-`H0^1(0,infinity) subset X`, because the Sobolev derivative controls
+First, the growth hypothesis and Plancherel imply
+`H0^1(0,infinity) subset X_m`, because the Sobolev derivative controls
 `(1+|tau|) Fourier(f)` in `L2`.
 
-Now take any `f in X`. Choose a nonnegative
+Now take any `f in X_m`. Choose a nonnegative
 `rho in C_c^infinity(-1,1)` with integral one. Set
 `epsilon_n=1/n`, `delta_n=1/n^2` for `n>=2`, and
 
@@ -43,13 +49,13 @@ Its Fourier transform is
 
 The two scalar factors have modulus at most one and converge pointwise to
 one. Dominated convergence with `|Fourier(f)|^2` gives convergence in
-`L2`; dominated convergence with `|Z Fourier(f)|^2` gives convergence of
-the multiplier terms. Thus `||f_n-f||_X -> 0`.
+`L2`; dominated convergence with `|m Fourier(f)|^2` gives convergence of
+the multiplier terms. Thus `||f_n-f||_(X_m) -> 0`.
 
 ## Consequence for the paired map
 
-For any fixed `L`, HP-95.220's graph-domain map `Atilde_L` is bounded on
-`X`. Therefore
+For `m=Z`, HP-95.220's graph-domain map `Atilde_L` is bounded on `X_Z`.
+Therefore
 
     closure(Ran(A_L)) = closure(Ran(Atilde_L)),
 

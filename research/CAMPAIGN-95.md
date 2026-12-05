@@ -4,9 +4,10 @@ Date opened: 2026-11-27. Status: ACTIVE.
 
 ## HP-95.221 — Half-line multiplier graph core
 
-`H0^1(0,infinity)` is dense in the graph domain
-`X={f in L2(0,infinity): Z Fourier(f) in L2}`. Right translation followed
-by smooth convolution preserves support away from zero and converges in both
+For any measurable Fourier multiplier of growth order at most one,
+`H0^1(0,infinity)` is dense in its half-line graph domain. Applied to
+`Z(tau)=zeta(1/2+i tau)` with the `3/8` convexity exponent, right translation
+and smooth convolution preserve support away from zero and converge in both
 the `L2` and zeta-multiplier terms. Consequently the closure of the paired
 map's range is unchanged when its domain is extended from `H0^1` to `X`.
 This gives no closed-range or exact membership result and does not settle the

@@ -2,10 +2,12 @@
 
 ## 2026-12-05 — HP-95.221 half-line multiplier graph core
 
-Proved that `H0^1(0,infinity)` is graph-norm dense in the full half-line
-zeta-multiplier domain by inward translation and smooth convolution. The
-paired map's range closure is therefore the same on the restricted and
-extended domains. This gives no exact range or kernel-intersection result.
+Proved that `H0^1(0,infinity)` is graph-norm dense for any measurable
+Fourier multiplier of growth order at most one, by inward translation and
+smooth convolution. The zeta multiplier satisfies the hypothesis with
+growth exponent `3/8`; the paired map's range closure is therefore the same
+on the restricted and extended domains. This gives no exact range or
+kernel-intersection result.
 See `research/operators/HP95-221-halfline-multiplier-graph-core.md`.
 
 ## 2026-12-05 — HP-95.220 exact-range kernel reduction
