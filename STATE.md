@@ -14,7 +14,18 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.238 / Campaign XCV
+## Current checkpoint — HP-95.239 / Campaign XCV
+
+For every fixed `L`, compactly supported modulations normalized in `H0^1`
+give a weakly null unit sequence `u_T` with `A_L u_T -> 0`: compactness
+handles the interval component, while the Hardy component is
+`O(T^-1)`. If `ker(A_L)` is finite-dimensional this would imply nonclosed
+range; at common generic scales HP-95.232 gives infinite kernel, so no such
+conclusion follows there. The sequence does not decide membership of the
+specific target. Details:
+`research/operators/HP95-239-high-frequency-soft-modes.md`.
+
+## Prior checkpoint — HP-95.238 / Campaign XCV
 
 For the full Hardy-space Toeplitz compression `T_(m_L)`, normalized
 rational Hardy packets centered at `T_n->infinity` with width

@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — HP-95.239 high-frequency soft modes of the paired map
+
+Built weakly null unit vectors in the `H0^1` domain whose paired outputs
+tend to zero: the interval channel is compact and the Hardy channel is
+bounded by the inputs' `O(T^-1)` `L2` norms. This rules out a coercive lower
+bound and conditionally rules out closed range if the kernel is finite-
+dimensional. Generic scales have infinite-dimensional kernel, so their
+range status remains undecided. The specific target is not resolved.
+Details: `research/operators/HP95-239-high-frequency-soft-modes.md`.
+
 ## 2026-12-05 — HP-95.238 non-Fredholm spectrum of the full Toeplitz channel
 
 Constructed weakly-null rational Hardy packets that are approximate

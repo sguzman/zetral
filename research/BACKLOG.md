@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.239 — Paired high-frequency soft modes (completed):** For every
+fixed scale, a weakly null unit sequence in `H0^1` is mapped to zero by
+`A_L`, using compactness of the interval channel and the `O(T^-1)` Hardy
+output. This rules out full-domain coercivity and gives a conditional
+nonclosed-range test only when the kernel is finite-dimensional. At generic
+scales the kernel is infinite-dimensional, so test distance of these modes
+to the kernel before drawing range conclusions. Details:
+`research/operators/HP95-239-high-frequency-soft-modes.md`.
+
 **HP-95.238 — Full Hardy Toeplitz non-Fredholm obstruction (completed):**
 Weakly-null rational Hardy packets give approximate eigenvectors at each
 unit-circle parameter, so the unconstrained Toeplitz compression is not

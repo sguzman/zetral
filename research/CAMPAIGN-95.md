@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.239 — High-frequency soft modes of the paired map
+
+For any fixed scale, compactly supported modulations normalized in `H0^1`
+are weakly null and sent to zero by `A_L`: the first channel is compact,
+and the second has norm at most the Fourier `L2` norm, which is `O(T^-1)`.
+This excludes coercivity on the full domain. It implies nonclosed range
+conditionally if the kernel is finite-dimensional; at common generic scales
+the kernel is infinite-dimensional and the argument is inconclusive. The
+specific target's exact membership is unchanged. Details:
+`research/operators/HP95-239-high-frequency-soft-modes.md`.
+
 ## HP-95.238 — Weakly null approximate eigenvectors for the full Toeplitz channel
 
 For every unit-modulus `lambda`, rational upper-Hardy packets centered at
