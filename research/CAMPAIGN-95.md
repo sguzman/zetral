@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.225 — Infinite dimension of the evaluator-orthogonal channel
+
+Burnol's projected zero-evaluator family is an infinite minimal system in
+`K_a` for every `0<a<1`. HP-95.183 identifies its closed span as
+`K0^perp=C_a orthogonal-sum U_a`, while HP-95.87/.172 give
+`dim(U_a)<=2`. Therefore `C_a=K_a intersect P_a^perp` is infinite-
+dimensional at every such scale. The conclusion concerns the abstract
+Hilbert channel only; it gives no multiplier-graph regularity, endpoint-tail
+intersection, or Green witness. Details:
+`research/operators/HP95-225-infinite-dimensional-evaluator-orthogonal-channel.md`.
+
+**Next:** determine whether the multiplier-domain slice of `C_a` is rich
+enough to meet the prescribed endpoint-tail affine class. Do not infer this
+from infinite Hilbert-space dimension.
+
 ## HP-95.224 — Conditional source and parity transfer
 
 For any nonzero endpoint pair, construct a smooth source with those endpoint
@@ -14,10 +29,11 @@ HP-95.172 decomposition. This is conditional: HP-95.219/.221 approximate
 preimages do not suffice, and exact paired membership remains open. Details:
 `research/operators/HP95-224-source-and-parity-transfer.md`.
 
-**Next:** continue the exact affine intersection with the multiplier-domain
-slice of `C_a`; a single exact nonzero endpoint solution on the common
-generic set would settle the source/parity transfer and establish a
-pure-Green domain witness.
+**Resolved structural prerequisite in HP-95.225:** `C_a` is
+infinite-dimensional, so the remaining question is its intersection with the
+zeta-multiplier graph domain and the prescribed endpoint-tail affine class.
+An exact nonzero-endpoint solution on the common generic set would, by
+HP-95.224, establish a pure-Green domain witness.
 
 ## HP-95.223 — Common generic-scale set audit
 

@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-05 — HP-95.225 infinite-dimensional evaluator-orthogonal channel
+
+Combined Burnol's minimality theorem for projected zero evaluators with the
+existing orthogonal channel decomposition and rank-two bound to prove
+`C_a=K_a intersect P_a^perp` is infinite-dimensional for every `0<a<1`.
+This does not establish graph-domain or endpoint-tail membership. See
+`research/operators/HP95-225-infinite-dimensional-evaluator-orthogonal-channel.md`.
+
 ## 2026-12-05 — HP-95.224 conditional source/parity transfer
 
 Proved that any exact nonzero-endpoint paired solution at a common generic

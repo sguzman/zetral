@@ -14,7 +14,7 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.224 / Campaign XCV
+## Current checkpoint — HP-95.225 / Campaign XCV
 
 **Next:** continue the HP-95 operator route toward the actual Green-trace
 range, retaining its domain and spectral-correspondence gaps. HP-95.213
@@ -37,14 +37,19 @@ extension. HP-95.220 reduces exact membership to an affine intersection with
 the homogeneous kernel; HP-95.222 identifies that kernel at generic scales
 with the multiplier-domain part of the evaluator-orthogonal Sonine channel
 `C_a=K_a intersect P_a^perp`. The prescribed endpoint-tail intersection is
-undetermined. HP-95.224 proves that any exact nonzero-endpoint solution at
-a common generic scale can be paired with a smooth zero-moment source and
-projected to a pure-Green parity witness with the required summed-domain
-cancellation. Exact paired membership remains unresolved. HP-95.223 proves
-the source-density and parity hypotheses hold
-simultaneously on a dense, full-measure set, without excluding any particular
-parameter. These transfer conclusions are conditional; no actual witness,
-operator, or spectral correspondence has been constructed.
+undetermined. HP-95.225 proves the abstract evaluator-orthogonal Sonine
+channel `C_a=K_a intersect P_a^perp` is infinite-dimensional for every
+`0<a<1`, by combining Burnol's minimal projected-evaluator system with
+HP-95.183's channel decomposition and HP-95.87's rank-two bound. This does
+not prove its zeta-multiplier slice meets the endpoint-tail affine class.
+HP-95.224 proves that any exact nonzero-endpoint solution at a common generic
+scale can be paired with a smooth zero-moment source and projected to a
+pure-Green parity witness with the required summed-domain cancellation.
+Exact paired membership remains unresolved. HP-95.223 proves the source-
+density and parity hypotheses hold simultaneously on a dense, full-measure
+set, without excluding any particular parameter. These transfer conclusions
+are conditional; no actual witness, operator, or spectral correspondence
+has been constructed.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 

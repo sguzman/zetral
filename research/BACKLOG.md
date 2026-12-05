@@ -24,7 +24,17 @@ intersection. Acceptance: exhibit a rigorously verified element of the
 intersection or prove it empty. HP-95.224 shows an exact nonzero-endpoint
 solution at a common generic scale automatically supplies the source and
 parity gates and yields a pure-Green witness. Preserve the known closure
-result.
+result. HP-95.225 proves `C_a` is infinite-dimensional, but the
+multiplier-domain slice and affine intersection remain undecided.
+
+**HP-95.225 — Infinite-dimensional evaluator-orthogonal channel:** Burnol's
+infinite minimal projected-evaluator family spans `K0^perp` in `K_a`;
+HP-95.183 identifies this with `C_a orthogonal-sum U_a`, and HP-95.87/.172
+bound `dim(U_a)<=2`. Hence `C_a=K_a intersect P_a^perp` is infinite-
+dimensional for all `0<a<1`. This rules out a trivial abstract channel, but
+does not show `C_a` intersects the multiplier graph domain or endpoint-tail
+affine class. Details:
+`research/operators/HP95-225-infinite-dimensional-evaluator-orthogonal-channel.md`.
 
 **HP-95.224 — Conditional transfer to a pure-Green witness:** Constructed
 smooth sources with arbitrary nonzero endpoint pairs and both zero moments;
