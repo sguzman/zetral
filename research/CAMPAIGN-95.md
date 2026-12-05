@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.221 — Half-line multiplier graph core
+
+`H0^1(0,infinity)` is dense in the graph domain
+`X={f in L2(0,infinity): Z Fourier(f) in L2}`. Right translation followed
+by smooth convolution preserves support away from zero and converges in both
+the `L2` and zeta-multiplier terms. Consequently the closure of the paired
+map's range is unchanged when its domain is extended from `H0^1` to `X`.
+This gives no closed-range or exact membership result and does not settle the
+affine homogeneous-kernel intersection. Details:
+`research/operators/HP95-221-halfline-multiplier-graph-core.md`.
+
+**Next:** characterize the exact homogeneous kernel and decide the HP-95.220
+affine intersection; graph-core density does not imply density inside that
+kernel.
+
 ## HP-95.220 — Exact range as an affine homogeneous-kernel problem
 
 Extend the paired map to `X_L={f in L2(0,infinity): Z Fourier(f) in L2}`.
@@ -13,9 +28,10 @@ functions in the multiplier graph domain. HP-95.219 gives zero output
 distance but does not prove this affine intersection is nonempty. Details:
 `research/operators/HP95-220-exact-range-as-affine-kernel-intersection.md`.
 
-**Next:** characterize this homogeneous kernel enough to decide the affine
-intersection at a generic scale; any positive result must still pass the
-HP-95.174 source, parity, and full-domain gates.
+**Resolved formulation in HP-95.221:** the restricted and extended maps have
+the same range closure. The exact affine intersection with the homogeneous
+kernel remains open; any positive result must still pass the HP-95.174 source,
+parity, and full-domain gates.
 
 ## HP-95.219 — Paired target is in the range closure
 

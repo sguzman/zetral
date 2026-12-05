@@ -24,6 +24,14 @@ intersection. Acceptance: exhibit a rigorously verified element of the
 intersection or prove it empty, then check HP-95.174 gates for a positive
 result. Preserve the known closure result.
 
+**HP-95.221 — Graph core for the paired multiplier:** Completed theorem:
+`H0^1(0,infinity)` is graph-norm dense in
+`X={f in L2(0,infinity): Z Fourier(f) in L2}`. Thus restricting the paired
+map to `H0^1` does not change the closure of its range. This independently
+explains HP-95.219's approximate solvability but does not imply exact range
+membership or density inside the homogeneous kernel. Details:
+`research/operators/HP95-221-halfline-multiplier-graph-core.md`.
+
 **HP-95.219 — Approximate paired-range membership:** HP-95.219 proves the
 specific target lies in the norm closure of the paired range by translating and
 mollifying the inverse transform of the baseline in the zeta-multiplier
