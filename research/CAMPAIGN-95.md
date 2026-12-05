@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.223 — Common generic-scale set audit
+
+The source-density hypothesis from HP-95.104 and the open-dense,
+full-measure parity-survival set from HP-95.131/.136 have a common dense,
+full-measure intersection: remove HP-95.104's at-most-countable exceptional
+set from the latter. Thus HP-95.222's generic-scale identification is
+nonvacuous. This does not identify the exceptional set or certify any
+prescribed parameter. Details:
+`research/operators/HP95-223-common-generic-scale-set.md`.
+
+**Next:** pursue the affine intersection inside the multiplier-domain part
+of `C_a`; generic existence of a scale does not supply an intersection
+element.
+
 ## HP-95.222 — Homogeneous kernel as the evaluator-orthogonal Sonine channel
 
 At the generic scales of HP-95.174, the graph-domain homogeneous kernel from
@@ -14,9 +28,10 @@ This does not solve the intersection or the separate `K0` plus `C_a`
 generator-domain cancellation required by HP-95.172/.174. Details:
 `research/operators/HP95-222-kernel-as-evaluator-orthogonal-sonine-channel.md`.
 
-**Next:** test exact endpoint-tail membership in the multiplier-domain part
-of `C_a` at a generic scale, then address the independent summed-domain
-cancellation if an element exists.
+**Resolved prerequisite in HP-95.223:** the generic set where the source and
+parity hypotheses both hold is dense and full measure. Exact endpoint-tail
+membership in the multiplier-domain part of `C_a` and the independent
+summed-domain cancellation remain open.
 
 ## HP-95.221 — Half-line multiplier graph core
 

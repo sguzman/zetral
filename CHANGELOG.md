@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-05 — HP-95.223 common generic-scale audit
+
+Intersected the complement of HP-95.104's countable exceptional set with
+the HP-95.131/.136 open-dense, full-measure parity set. The common set is
+dense, full measure, and nonempty, verifying the generic hypothesis for the
+HP-95.222 channel identification without excluding any named scale. See
+`research/operators/HP95-223-common-generic-scale-set.md`.
+
 ## 2026-12-05 — HP-95.222 identification with the evaluator-orthogonal channel
 
 At the generic scales in HP-95.174, identified the paired homogeneous kernel

@@ -38,7 +38,9 @@ the homogeneous kernel; HP-95.222 identifies that kernel at generic scales
 with the multiplier-domain part of the evaluator-orthogonal Sonine channel
 `C_a=K_a intersect P_a^perp`. The prescribed endpoint-tail intersection is
 undetermined. Even an exact `C_a` element still needs the `K0` source and
-summed generator-domain cancellation from HP-95.172/.174. Source moments,
+summed generator-domain cancellation from HP-95.172/.174. HP-95.223 proves
+the source-density and parity hypotheses hold simultaneously on a dense,
+full-measure set, without excluding any particular parameter. Source moments,
 parity, separate operator domains, and the full generator domain remain
 unchecked. No operator or spectral correspondence has been constructed.
 

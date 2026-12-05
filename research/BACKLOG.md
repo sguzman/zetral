@@ -38,6 +38,13 @@ Acceptance: prove membership or nonmembership without numerical inference,
 then separately check the HP-95.172/.174 `K0` plus `C_a` domain cancellation.
 Details: `research/operators/HP95-222-kernel-as-evaluator-orthogonal-sonine-channel.md`.
 
+**HP-95.223 — Common generic-scale prerequisite:** Verified that the
+HP-95.104 source-density set (complement of an at-most-countable exceptional
+set) intersects the HP-95.131/.136 open-dense, full-measure parity set in a
+dense, full-measure set. This confirms HP-95.222's generic hypothesis is
+nonvacuous, but does not decide any named scale or the affine intersection.
+Details: `research/operators/HP95-223-common-generic-scale-set.md`.
+
 **HP-95.221 — Graph core for the paired multiplier:** Completed theorem:
 For any measurable Fourier multiplier of growth order at most one,
 `H0^1(0,infinity)` is graph-norm dense in its half-line graph domain. The
