@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.228 — Projected evaluator domain membership forces critical-line location
+
+For the dense symmetric restriction `S_K=A_0|_(Dom(A_0) intersect K_a)`,
+the projected evaluator `Z^a_(rho,0)` lies in `Dom(S_K^*)` with eigenvalue
+`i(conjugate(rho)-1/2)`. If that same vector lies in `Dom(S_K)`, symmetry
+forces the eigenvalue to be real and hence `Re(rho)=1/2`. This gives an
+all-scale conditional obstruction but establishes no evaluator domain
+membership and no RH result. It redirects regularization efforts toward
+linear combinations and the `C_a` component. Details:
+`research/operators/HP95-228-projected-evaluator-domain-forces-critical-line.md`.
+
 ## HP-95.227 — Direct dual-evaluator domain obstruction
 
 For each simple zero, Burnol's explicit dual vector with Mellin transform

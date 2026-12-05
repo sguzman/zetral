@@ -11,14 +11,26 @@ frequency generator used in HP-95.222?
 
 ## Domain test
 
-In log coordinates the generator multiplier is `tau`. With the repository's
-right Mellin convention, HP-95.19 records
+In log coordinates the generator multiplier is `tau`. The **bare** right
+Mellin transform
 
-    M(A0 f)(s) = -i(s-1/2) M(f)(s),  s=1/2+i tau.
+    f_hat(s) = integral_0^infinity f(t) t^(-s) dt,
+    s=1/2+i tau,
 
-Thus `f in Dom(A0)` requires `(s-1/2)M(f)(s)` to be square-integrable on
-the critical line. For a simple zero `rho`, Burnol's dual vector at `a=1`
-has Mellin transform, up to a nonzero constant,
+is the unitary log-coordinate transform, up to its fixed normalization.
+Therefore the ambient graph-domain condition is
+
+    f in Dom(A0) iff (s-1/2) f_hat(s) is in L2(d tau).
+
+Integration by parts in the bare transform gives
+
+    (A0 f)_hat(s) = -i(s-1/2) f_hat(s).
+
+HP-95.19 also records this multiplier identity for the completed transform,
+but the graph norm here is the bare-transform `L2` norm; a completed
+transform cannot be substituted into this domain test. For a simple zero
+`rho`, Burnol's dual vector at `a=1` has **bare** right Mellin transform,
+up to a nonzero constant,
 
     F_rho(s) = zeta(s)/(s-rho).
 
@@ -51,7 +63,8 @@ The conclusion holds for every simple zero and needs no RH assumption.
 
 ## Verification and sources
 
-HP-95.19 gives the generator/Mellin multiplier with its convention. Burnol's
+The unitary log transform gives the bare-Mellin graph test directly;
+HP-95.19 supplies the compatible generator identity. Burnol's
 Theorem 3.3 identifies the inverse-Mellin dual system at `a=1`, and his
 Theorem 2.1/Proposition 2.2 gives the Mellin evaluator framework. The
 Hardy–Littlewood second moment is classical; see the original

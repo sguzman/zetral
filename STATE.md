@@ -14,18 +14,23 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.227 / Campaign XCV
+## Current checkpoint — HP-95.228 / Campaign XCV
 
-**Latest result:** HP-95.227 shows that for each simple zero the explicit
+**Latest result:** HP-95.228 proves that membership of an individual
+projected zero-evaluator in `Dom(A_0)` forces its zero onto the critical
+line. The evaluator is an adjoint eigenvector of the dense symmetric
+restriction on `K_a`; if also in the operator domain its eigenvalue must be
+real. The premise has not been proved, so this is a conditional obstruction,
+not RH. HP-95.227 separately shows that for each simple zero the explicit
 Burnol dual evaluator `zeta(s)/(s-rho)` at `a=1` is outside the generator
-domain: the Mellin domain weight is asymptotically neutral and leaves the
+domain: the bare Mellin domain weight is asymptotically neutral and leaves the
 non-square-integrable critical-line zeta function. This excludes that
-unprojected candidate family only; it says nothing decisive about projected
-evaluators or the actual `C_a` channel. HP-95.226 gives an explicit,
+unprojected candidate family only. HP-95.226 gives an explicit,
 parity-stable infinite-dimensional closed subspace for a multiplication
 operator whose intersection with the operator domain is `{0}`. This
 falsifies the dimension-only regularization inference; it is an abstract
-negative control, not a result about `C_a`.
+negative control, not a result about `C_a`. The actual graph-domain slice
+and affine intersection remain unresolved.
 
 **Next:** continue the HP-95 operator route toward the actual Green-trace
 range, retaining its domain and spectral-correspondence gaps. HP-95.213

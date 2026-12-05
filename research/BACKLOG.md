@@ -6,6 +6,20 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.228 — Regularity of projected evaluator combinations:** Each
+individual projected evaluator is an adjoint eigenvector of the dense
+symmetric Sonine generator; its membership in the generator domain would
+force its zero onto the critical line. HP-95.228 proves this implication,
+not the premise. Next determine whether combinations can lie in the domain
+without assuming RH, and whether their `C_a` component meets the affine
+endpoint-tail constraint. Prerequisites: HP-95.114, .12, .172, .183, .220,
+.228. Information gain: a domain-regular combination in the required
+channel advances the Green witness; a nonexistence result identifies the
+obstruction. Design: use the explicit de Branges kernel plus the finite-rank
+correction, then impose the annihilator and paired Hardy constraints.
+Acceptance: exact graph-domain membership and affine constraints, or a
+rigorous obstruction. Individual-evaluator regularity cannot be assumed.
+
 **HP-95.227 — Projected-evaluator graph norm:** The direct dual vector
 `zeta(s)/(s-rho)` fails the generator-domain test for every simple zero at
 `a=1`, by the Hardy–Littlewood second moment; this is not the projected
