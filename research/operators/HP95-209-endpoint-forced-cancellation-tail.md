@@ -75,6 +75,13 @@ noncancellation assumption is used. This is a manual analytic derivation,
 not a Lean proof or independent human review. No numerical evidence or
 novelty claim is made.
 
+A possible sign-based shortcut was also checked and rejected: the vector
+`k` in HP-95.174 lies in the larger domain `D_E`, whereas `S0` acts only on
+`K0`. Therefore `P0(A0+i)k` is not generally in `Ran(S0+i)`, and the
+orthogonality of that range to `ker(S0^*-i)` does not force the trace scalar
+to vanish. This is the domain coupling under investigation, not a sign
+contradiction.
+
 ## Next question
 
 Determine whether the exact annihilator constraint
