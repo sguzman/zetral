@@ -2,6 +2,18 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.238 — Weakly null approximate eigenvectors for the full Toeplitz channel
+
+For every unit-modulus `lambda`, rational upper-Hardy packets centered at
+increasing frequencies and narrowed according to the gamma-phase slope give
+a weakly-null approximate eigenvector sequence for `T_(m_L)-lambda I`.
+Hence the full Hardy-space Toeplitz compression is non-Fredholm on the unit
+circle. The packets lie individually in the reflected `H0^1` class, but
+their Sobolev norms grow like their center frequencies, and the coupled
+interval channel is uncontrolled. This does not imply non-Fredholmness or
+range failure for `A_L`. Manual estimate; details:
+`research/operators/HP95-238-essential-toeplitz-spectrum.md`.
+
 ## HP-95.237 — Unique stationary frequency of the gamma symbol
 
 For the HP-95.236 Toeplitz symbol, the phase derivative is

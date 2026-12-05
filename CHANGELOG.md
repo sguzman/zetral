@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — HP-95.238 non-Fredholm spectrum of the full Toeplitz channel
+
+Constructed weakly-null rational Hardy packets that are approximate
+eigenvectors of the shifted Sonine Toeplitz compression at every point of
+the unit circle. This proves the full Hardy-space Toeplitz operator is not
+Fredholm there. The packet Sobolev norms grow and the compact interval
+channel is not controlled, so this says nothing decisive about the paired
+map's exact range. Manual estimate; no operator construction. Details:
+`research/operators/HP95-238-essential-toeplitz-spectrum.md`.
+
 ## 2026-12-05 — HP-95.237 gamma-phase stationary scale
 
 Differentiated the gamma-ratio symbol's phase and used the trigamma series

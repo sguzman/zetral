@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.238 — Full Hardy Toeplitz non-Fredholm obstruction (completed):**
+Weakly-null rational Hardy packets give approximate eigenvectors at each
+unit-circle parameter, so the unconstrained Toeplitz compression is not
+Fredholm there. Their `H0^1` norms diverge, and the paired map's interval
+channel is uncontrolled; no conclusion for the exact range follows. Next
+study the first-channel asymptotics on these packets with the Sobolev norm
+retained. Details:
+`research/operators/HP95-238-essential-toeplitz-spectrum.md`.
+
 **HP-95.237 — Unique gamma-phase stationary scale (completed):** The
 Toeplitz symbol phase derivative is strictly increasing on positive
 frequencies and has a unique zero `tau_L~2pi/a^2` at small Sonine scale

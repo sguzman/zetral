@@ -14,7 +14,18 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.237 / Campaign XCV
+## Current checkpoint — HP-95.238 / Campaign XCV
+
+For the full Hardy-space Toeplitz compression `T_(m_L)`, normalized
+rational Hardy packets centered at `T_n->infinity` with width
+`b_n=theta_L'(T_n)^(-2)` become weakly null approximate eigenvectors at
+every `|lambda|=1`. Thus `T_(m_L)-lambda I` is not Fredholm on the full
+Hardy space. Their reflected `H0^1` norms grow like `T_n`, and the coupled
+compact interval channel is uncontrolled; this is not a conclusion about
+`A_L` or its exact range. Details:
+`research/operators/HP95-238-essential-toeplitz-spectrum.md`.
+
+## Prior checkpoint — HP-95.237 / Campaign XCV
 
 For the HP-95.236 gamma-phase Toeplitz symbol, logarithmic differentiation
 and the trigamma series show that the phase derivative is strictly
