@@ -1,7 +1,7 @@
 # HP-95.218 — Distributional adjoint test for the paired range
 
 Date: 2026-12-05. Status: exact characterization of the annihilator of the
-paired map's range closure; no target membership decision.
+paired map's range closure; exact range membership remains undecided.
 
 ## Question
 

@@ -11,9 +11,9 @@ target lies in the norm closure of the paired range by translating and
 mollifying the inverse transform of the baseline in the zeta-multiplier
 graph norm. The exact question is whether `y_L` belongs to `Ran(A_L)`, and
 whether any preimage passes the HP-95.174 source, parity, and full-domain
-gates. Hypothesis to test: the boundary trace obstruction to `H0^1` membership
-may prevent exact range membership, or the paired constraints may admit a
-different exact preimage. Prerequisites: HP-95.213–.219, especially the
+gates. Hypothesis to test: the target may fail exact range membership because
+of the coupled range geometry despite closure membership, or the constraints
+may admit a nontrivial exact preimage. Prerequisites: HP-95.213–.219, especially the
 multiplier graph bound and the exact paired operator. Expected information
 gain: an exact preimage advances the candidate Green-trace construction; a
 range obstruction closes this endpoint-tail branch at the paired level.

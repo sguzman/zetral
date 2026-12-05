@@ -15,9 +15,9 @@ parity, and operator-domain conditions. Details:
 `research/operators/HP95-219-paired-target-is-in-range-closure.md`.
 
 **Next:** resolve exact membership in the paired range. In particular,
-determine whether an exact preimage can satisfy the boundary trace and the
-remaining HP-95.174 conditions; do not infer exact solvability from the
-graph-norm approximation.
+determine whether an exact preimage exists through the coupled range
+geometry, then check the remaining HP-95.174 conditions; do not infer exact
+solvability from the graph-norm approximation.
 
 ## HP-95.218 — Distributional adjoint test for the paired range
 

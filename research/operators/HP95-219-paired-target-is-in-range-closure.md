@@ -63,8 +63,8 @@ It is an independent direct range-closure argument.
 ## Limits and next question
 
 The sequence only proves approximate solvability. It gives no convergence
-in `H0^1` norm and no exact `u` with `A_Lu=y_L`; the boundary layer near zero
-is precisely why graph-norm density is weaker than domain-norm density.
+in `H0^1` norm and no exact `u` with `A_Lu=y_L`; graph-norm convergence of
+the outputs does not imply convergence in the domain norm.
 The actual Sonine/annihilator conditions may therefore remain unsolved by
 this result. The source moment, parity, separate operator-domain, and full
 generator-domain conditions from HP-95.174 are not addressed. No operator,
