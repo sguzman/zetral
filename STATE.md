@@ -25,7 +25,7 @@ that each positive-tolerance feasible set is nonempty. Its support-preserving
 mollifier has `H0^1` cost `O(delta^-1)` and a low-frequency plus `L2`-tail
 error bound in terms of `G0` and `conjugate(Z) G0`. Classical zeta second/fourth
 moments further give the nondecisive upper bound
-`kappa_L(eta)=O(eta^-3 log^6(2/eta))`; this does not imply growth of the
+`kappa_L(eta)=O(eta^-3 log^4(2/eta))`; this does not imply growth of the
 true minimum cost. At
 common generic scales, any exact solution set retains the infinite-dimensional
 homogeneous freedom from HP-95.232. Details:

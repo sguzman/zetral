@@ -102,12 +102,12 @@ fourth-moment source used in HP-95.215 is Ivić, [*Topics in Recent
 Zeta-Function Theory*, Chapter 5, Theorem 5.1](https://bibliotheque.imo.universite-paris-saclay.fr/media/filer_public/86/6d/866d1cf0-a942-4f8a-9d30-7cb3b03e1b1c/i_ivic-66.pdf#page=92).
 
 Substitute these tails into the envelope above and choose
-`R` of order `eta^(-2) log^6(2/eta)`, then choose `epsilon=2delta` with
+`R` of order `eta^(-2) log^4(2/eta)`, then choose `epsilon=2delta` with
 `delta` a sufficiently small constant times `eta/R`. For all sufficiently
 small `eta>0`, this gives a feasible correction with error at most eta and
 Sobolev norm
 
-    kappa_L(eta) <= C_(L,alpha,beta) eta^(-3) log^6(2/eta).
+    kappa_L(eta) <= C_(L,alpha,beta) eta^(-3) log^4(2/eta).
 
 The implicit constant can depend on the fixed nonzero endpoint data and on
 the chosen mollifier. This is an explicit approximate-range cost upper
@@ -130,7 +130,7 @@ No novelty claim is made.
 
 ## Next investigation
 
-Improve the `eta^(-3) log^6(2/eta)` approximate-cost upper bound using the
+Improve the `eta^(-3) log^4(2/eta)` approximate-cost upper bound using the
 coupled output channels, and seek an independent lower bound for
 `kappa_L(eta)`. Only bounded cost proves exact membership; only a divergent
 lower bound proves nonmembership. Retain all source, Sonine, parity, and

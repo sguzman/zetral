@@ -14,7 +14,7 @@ only feasibility at each positive tolerance, not a uniform cost bound. The
 support-preserving mollifier has `O(delta^-1)` Sobolev cost and a rigorous
 low-frequency plus `L2`-tail error envelope for `G0` and `conjugate(Z) G0`. Classical
 second/fourth moments yield the nondecisive upper bound
-`kappa_L(eta)=O(eta^-3 log^6(2/eta))`. Actual target behavior is unresolved.
+`kappa_L(eta)=O(eta^-3 log^4(2/eta))`. Actual target behavior is unresolved.
 Manual analysis. Full proof and envelope:
 `research/operators/HP95-234-quantitative-exact-range-criterion.md`.
 

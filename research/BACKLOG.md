@@ -13,7 +13,7 @@ tolerance. The existing HP-95.219 approximation proves finite cost at each
 positive tolerance only; the limiting behavior remains unknown. Its
 mollifier has `O(delta^-1)` Sobolev cost and an error envelope involving
 tails of `G0` and `conjugate(Z) G0`. Classical second/fourth moments give the
-nondecisive upper bound `kappa_L(eta)=O(eta^-3 log^6(2/eta))`; seek a
+nondecisive upper bound `kappa_L(eta)=O(eta^-3 log^4(2/eta))`; seek a
 bounded-cost construction or a rigorous divergent lower bound. Numerical
 curves are diagnostic only. Details:
 `research/operators/HP95-234-quantitative-exact-range-criterion.md`.

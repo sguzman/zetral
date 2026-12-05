@@ -10,7 +10,7 @@ approximate-solvability result into a precise quantitative dichotomy, but
 does not decide which side the actual target satisfies. HP-95.219's
 mollifier has `O(delta^-1)` Sobolev cost with an explicit error envelope in
 terms of low-frequency error and `L2` tails of `G0` and `conjugate(Z) G0`. Classical
-second/fourth moments yield `kappa_L(eta)=O(eta^-3 log^6(2/eta))`, an upper
+second/fourth moments yield `kappa_L(eta)=O(eta^-3 log^4(2/eta))`, an upper
 bound that does not decide exact membership. No numerical verification,
 Lean proof, operator construction, spectral correspondence, or RH result.
 Details:
