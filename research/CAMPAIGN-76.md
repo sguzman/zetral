@@ -518,3 +518,25 @@ This independently verifies one entry only. It does not certify the source
 derivations, a 2-by-2 principal block, either full 52-by-52 parity matrix, or
 RH. **Next:** port direct-form off-diagonal entries to the MPFR/GMP path and
 cross-check a small principal block before scaling.
+
+## U76-19 independent Arb evaluation of `G_02` — 2026-12-04
+
+The separate FLINT/Arb program `experiments/u76-g02-arb-audit.c` evaluates
+the direct `G_02` endpoint expansion at 256-bit precision. Its full interval
+is contained in the exact stored compressed comparator after the rational
+comparator endpoints are rounded inward. The eight prime-power components
+also match the stored direct-form component output at displayed precision.
+The source formula and tail bounds follow the U76-08 analytic reduction;
+this calculation does not independently prove that reduction.
+
+The first code attempt failed containment because the prime-power exponent
+was applied twice to `log(q)`. Component-level inspection isolated and fixed
+that implementation error; the corrected interval passes. This is preserved
+as a failed diagnostic, not a mathematical discrepancy. Reproduction, raw
+output and hashes are recorded in `research/positivity/U76-19-independent-arb-g02.md`
+and `experiments/results/u76-g02-arb-audit.txt`.
+
+This verifies a second entry, not a principal-block determinant. **Next:**
+independently evaluate `G_22`, combine `G_00/G_02/G_22` by exact interval
+arithmetic, and audit the positive 2-by-2 determinant before increasing the
+block size. No full 52-dimensional positivity or RH claim follows.

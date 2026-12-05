@@ -4761,3 +4761,13 @@ interval lies inside the stored compressed comparator. This verifies one
 entry only; source-form 52-by-52 positivity remains open. Details:
 `research/positivity/U76-17-fixed-point-primitives-and-local-replay.md` and
 `research/positivity/U76-18-independent-mpfr-g00.md`.
+
+## 2026-12-04 — LXXVI U76-19 independent off-diagonal entry
+
+Added a separate FLINT/Arb ball-arithmetic evaluation of the direct `G_02`
+entry. Its interval lies inside the exact stored compressed comparator. A
+first failed implementation exposed a duplicated prime-power factor in the
+`log(q)` argument; the corrected implementation passes. This is a second
+entry check, not a verified principal-block determinant. Full details and raw
+output are in `research/positivity/U76-19-independent-arb-g02.md` and
+`experiments/results/u76-g02-arb-audit.txt`.

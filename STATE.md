@@ -1,17 +1,21 @@
 # Research state
 
-## Current checkpoint — U76-18 / Campaign LXXVI
+## Current checkpoint — U76-19 / Campaign LXXVI
 
-An independent 256-bit MPFR/GMP calculation of the original-form constant
-entry `G_00` at `h=251/100` lies inside the exact stored compressed interval.
-This is a one-entry cross-check; it does not verify the source derivations or
-the full 52-by-52 even/odd matrices. Details:
-`research/positivity/U76-18-independent-mpfr-g00.md`.
+Independent local interval implementations now enclose two original-form
+entries at `h=251/100`: `G_00` via 256-bit MPFR/GMP and `G_02` via 256-bit
+FLINT/Arb. Both lie inside their exact stored compressed comparators. The
+second calculation caught and corrected a duplicated prime-power logarithm
+factor in its first implementation. These checks rely on the recorded source
+formula reductions and do not verify a principal-block determinant or the
+full 52-by-52 even/odd matrices. Details:
+`research/positivity/U76-18-independent-mpfr-g00.md` and
+`research/positivity/U76-19-independent-arb-g02.md`.
 
-**Next:** implement the direct off-diagonal entries in the independent MPFR
-path and cross-check a small principal block before scaling. LXXVI still
-needs the original-form 52-dimensional even and odd audit or a reproducible
-discrepancy.
+**Next:** independently evaluate `G_22`, then combine `G_00/G_02/G_22` into
+an exact interval determinant check for the even 2-by-2 block. The campaign
+still needs the original-form 52-dimensional even and odd audit or a
+reproducible discrepancy.
 
 ## Prior checkpoint — U76-17
 

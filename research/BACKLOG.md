@@ -4155,6 +4155,14 @@ entries through this path and cross-check a small principal block; only then
 consider scaling further. Details:
 `research/positivity/U76-18-independent-mpfr-g00.md`.
 
+**Progress (2026-12-04, U76-19):** A separate FLINT/Arb ball-arithmetic
+program encloses direct `G_02` inside the stored compressed interval. The
+first prime-sum implementation failed; component diagnosis found a duplicated
+prime-power factor on `log(q)`, and the corrected source and run pass. This
+checks the second entry only. Next evaluate `G_22`, then certify the even
+2-by-2 determinant from the three independent entry intervals. Details:
+`research/positivity/U76-19-independent-arb-g02.md`.
+
 ### B1 — Analytical extension beyond finite cutoffs
 
 - **Question / hypothesis:** Can the certified finite quadratic-form positivity
