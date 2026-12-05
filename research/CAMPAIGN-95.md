@@ -2,6 +2,24 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.229 — No finite projected-evaluator combination enters the domain
+
+For every `0<a<1`, the finite linear span of Burnol's projected zero
+evaluators intersects `Dom(A_0)` only at zero. A hypothetical domain vector
+forces the rational identity `E_a(s)A(s)=E_a(1-s)B(s)`, with rational `A`
+and `B`. The de Branges/model-space correspondence and the infinite
+dimension of `K_a` rule out a rational inner quotient; residues at the
+distinct evaluator poles then force every coefficient to vanish. This is a
+manual proof checked against Burnol's primary kernel and Hardy-space
+conventions; it is not Lean-checked or independently human-reviewed. It
+uses no RH or zero-simplicity hypothesis. Details:
+`research/operators/HP95-229-no-finite-evaluator-combination-enters-domain.md`.
+
+**Next:** derive a necessary and sufficient graph-convergence criterion for
+infinite evaluator series and determine whether any such limit can lie in
+`C_a` while satisfying the paired Hardy and endpoint-tail constraints.
+Infinite-series membership remains open.
+
 ## HP-95.228 — Individual projected evaluators are outside the generator domain
 
 For the dense symmetric restriction `S_K=A_0|_(Dom(A_0) intersect K_a)`,

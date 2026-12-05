@@ -6,20 +6,33 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.228 — Graph-regular evaluator combinations:** Every individual
-projected zero-evaluator is an adjoint eigenvector but is outside the
-generator domain, since the ambient generator has empty point spectrum.
-Combinations may still be domain vectors. Determine whether combinations
-can meet the domain without assuming RH, and whether their `C_a` component
-meets the affine endpoint-tail constraint. Prerequisites: HP-95.12, .24,
-.114, .172, .183, .187, .220, .222, .227, .228. Information gain: a
-domain-regular combination in the required channel advances the Green
-witness; a nonexistence result identifies the obstruction. Design: use the
-explicit de Branges kernel plus
-the finite-rank correction, then impose the annihilator and paired Hardy
-constraints. Acceptance: exact graph-domain membership and affine
-constraints, or a rigorous obstruction. Individual evaluator regularity is
-now ruled out; do not assume a finite-combination conclusion.
+**HP-95.229 — Infinite evaluator-series graph criterion:** HP-95.228
+excludes individual projected evaluators, and HP-95.229 proves that every
+nonzero finite combination is also outside `Dom(A_0)`. Determine necessary
+and sufficient conditions for an infinite series of these adjoint
+eigenvectors to converge in the generator graph norm, and test whether a
+limit can lie in `C_a` and satisfy the endpoint-tail affine constraint.
+Prerequisites: HP-95.12, .24, .114, .172, .183, .187, .220, .222, .227–.229;
+Burnol's minimal but non-complete projected-evaluator system. Expected
+information gain: a graph-convergent series satisfying all channel
+constraints supplies the missing exact-range candidate; an obstruction
+identifies why this operator route fails. Design: establish convergence
+criteria from the adjoint eigenvalue relation and the explicit kernel,
+including finite-rank projection terms, then impose the annihilator and
+paired Hardy constraints. Falsification: test the proposed criterion on
+finite truncations and abstract multiplication-operator counterexamples;
+do not infer infinite convergence from finite cancellation. Acceptance:
+proved graph convergence and affine membership, or a rigorous
+nonexistence/necessary-condition theorem. Verification: independently check
+kernel orientation, coefficient conventions and every source theorem;
+finite numerical evidence is diagnostic only. Current evidence proves
+finite-support exclusion and leaves all infinite-series claims open.
+
+**HP-95.228 — Individual projected evaluator domain obstruction
+(completed):** Each evaluator is an adjoint eigenvector of the dense
+symmetric restriction, while the ambient frequency multiplier has empty
+point spectrum. Burnol's minimality ensures nonzeroness. Details:
+`research/operators/HP95-228-projected-evaluator-domain-forces-critical-line.md`.
 
 **HP-95.227 — Direct dual-evaluator obstruction:** The explicit dual vector
 `zeta(s)/(s-rho)` fails the generator-domain test for every simple zero at

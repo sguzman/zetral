@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-05 — HP-95.229 finite evaluator-span exclusion
+
+Derived a manual all-scale obstruction: the finite linear span of Burnol's
+projected zero evaluators intersects the frequency-generator domain only at
+zero, for every `0<a<1`. The proof reduces a hypothetical domain vector to a
+rational identity for the Sonine inner function, contradicts the
+infinite-dimensional de Branges model space, and uses residues to eliminate
+all coefficients. Burnol's primary kernel orientation and Hardy-space
+convention were checked independently. Infinite series, the endpoint-tail
+intersection, a Hilbert–Pólya operator and spectral correspondence remain
+open; this is not Lean-checked or human-reviewed. See
+`research/operators/HP95-229-no-finite-evaluator-combination-enters-domain.md`.
+
 ## 2026-12-05 — HP-95.228 projected evaluator adjoint obstruction
 
 Using the dense symmetric restriction on `K_a`, proved that every projected

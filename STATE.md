@@ -14,7 +14,25 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.228 / Campaign XCV
+## Current checkpoint — HP-95.229 / Campaign XCV
+
+**Latest result:** HP-95.229 manually proves that no nonzero finite linear
+combination of Burnol's projected zero evaluators lies in `Dom(A_0)`, at any
+`0<a<1`. If a finite sum were in the domain, its Mellin transform and the
+de Branges kernel would force `E_a(1-s)/E_a(s)` to be rational; the
+infinite-dimensional Sonine space rules that out, and residues then force
+all coefficients to vanish. The proof was checked against Burnol's kernel
+orientation and de Branges Hardy-space convention. It is not Lean-checked
+or independently human-reviewed and does not exclude infinite series.
+Details: `research/operators/HP95-229-no-finite-evaluator-combination-enters-domain.md`.
+
+**Next:** characterize infinite evaluator-series convergence in the
+generator graph norm, then test the actual `C_a` and endpoint-tail affine
+constraints. Finite sums cannot provide a domain vector; no conclusion
+about infinite-series existence, a Green witness, self-adjointness, spectral
+correspondence, or RH follows.
+
+## Prior checkpoint — HP-95.228 / Campaign XCV
 
 **Latest result:** HP-95.228 proves every individual projected
 zero-evaluator lies outside `Dom(A_0)`. It is an adjoint eigenvector of the
