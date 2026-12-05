@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — HP-95.217 Sonine support as a second Hardy condition
+
+Translated both physical and cosine-transform support gaps to the positive
+half-line. Burnol's cosine/Mellin relation gives the exact shifted operator
+`J_LG=exp(-2iLtau)chi(1/2-i tau)G(-tau)`, so `c in K_a` is equivalent to
+both `G` and `J_LG` being lower-Hardy. On the endpoint-tail affine class,
+the generic-scale annihilator and Sonine constraints form one paired range
+equation; no range solution or operator witness is obtained. Details:
+`research/operators/HP95-217-sonine-as-second-hardy-condition.md`.
+
 ## 2026-12-05 — HP-95.216 compact annihilator correction map
 
 The convexity estimate and the `H0^1` Fourier derivative bound imply every

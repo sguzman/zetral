@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.217 — Sonine as a second shifted Hardy condition
+
+Under the half-line normalization, `c in K_a` is exactly the pair of
+lower-Hardy support conditions `G in H2(C_-)` and
+`J_LG=exp(-2iLtau)chi(1/2-i tau)G(-tau) in H2(C_-)`. For the affine tail
+class `G=G0+Fourier(u)`, the generic-scale annihilator and Sonine conditions
+become one simultaneous bounded-map range equation in
+`L2(0,2L) direct-sum H2_+`. The first component is HP-95.216's compact
+map; no closed-range or solvability result follows. This is an exact
+reformulation and keeps the remaining HP-95.174 source/domain gates
+separate. Details:
+`research/operators/HP95-217-sonine-as-second-hardy-condition.md`.
+
+**Next:** investigate exact range membership of the specific target pair;
+derive an adjoint obstruction or construct a verified preimage, then check
+the independent source, parity, and full generator-domain conditions.
+
 ## HP-95.216 — Compact interval annihilator correction map
 
 For each `h in H0^1(0,infinity)`, the convexity estimate
@@ -14,8 +31,9 @@ specific baseline defect. The multiplier is defined throughout the class.
 The Sonine intersection and exact range membership remain open. Details:
 `research/operators/HP95-216-compact-annihilator-correction-map.md`.
 
-**Next:** decide if the specific baseline defect lies in this compact range
-after imposing `c in K_a`; seek an exact range annihilator or preimage.
+**Resolved formulation:** HP-95.217 writes `c in K_a` as a second Hardy
+projection condition and combines it with this compact correction map.
+Exact membership in the paired range remains open.
 
 ## HP-95.215 — Baseline zeta multiplier domain
 

@@ -14,7 +14,7 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.216 / Campaign XCV
+## Current checkpoint — HP-95.217 / Campaign XCV
 
 **Next:** continue the HP-95 operator route toward the actual Green-trace
 range, retaining its domain and spectral-correspondence gaps. HP-95.213
@@ -23,9 +23,10 @@ for every endpoint pair in the support-only model; HP-95.214 classifies all
 such solutions as `G0+Fourier(H0^1(0,infinity))`. HP-95.215 proves the
 canonical `G0` lies in the `L2` multiplier domain by Ingham's fourth
 moment. HP-95.216 extends this to all Sobolev perturbations and proves the
-interval annihilator correction map is compact. The next question is exact
-range membership of the specific baseline defect after imposing `c in K_a`;
-compactness alone gives no answer. HP-95.210's adjoint
+interval annihilator correction map is compact. HP-95.217 expresses the
+Sonine condition as a second shifted Hardy projection, giving an exact
+paired range equation for the specific baseline targets. Its range remains
+unresolved; compactness alone gives no answer. HP-95.210's adjoint
 criterion and HP-95.211's
 complementary-channel Mellin identity remain equivalent exact formulations
 of the unresolved trace range. No operator or spectral correspondence has

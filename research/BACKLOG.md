@@ -6,6 +6,24 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.217 — Paired Hardy/annihilator target range:** In shifted half-line
+coordinates, `c in K_a` requires both `G` and
+`J_LG=exp(-2iLtau)chi(1/2-i tau)G(-tau)` to be lower-Hardy. For the
+HP-95.213–.214 affine tail class, the generic-scale annihilator and Sonine
+conditions give the target pair
+`(-r0,-Pi_+J_LG0)` in the range of
+`u |-> (T_Lu,Pi_+J_L Fourier(u))`. Question: is that exact target in the
+paired range, and can a preimage also pass the remaining HP-95.174 gates?
+Prerequisites: HP-95.14/.174/.212–.217 and Burnol's cosine/Mellin identity.
+Information gain: an exact preimage yields a Sonine annihilator channel; a
+separating adjoint functional rules out this endpoint branch. Design: derive
+the paired adjoint/range conditions with exact Fourier phases, then seek
+either an exact functional or preimage. Dependencies: multiplier bounds,
+cosine transform, Sonine Fredholm structure. Acceptance: solve the specific
+range equation exactly and verify all source/domain conditions, or prove
+nonmembership. Details:
+`research/operators/HP95-217-sonine-as-second-hardy-condition.md`.
+
 **HP-95.216 — Specific defect in the compact correction range:** For fixed
 `L`, the perturbation map from `H0^1(0,infinity)` to `L2(0,2L)` is compact,
 and its range is meagre. The exact equation asks whether the HP-95.215
@@ -41,13 +59,13 @@ exact Fourier/Sobolev classification in
 `research/operators/HP95-214-affine-hardy-cancellation-class.md`.
 Question: does the interval annihilator have the required range on this
 affine class after intersecting with the Sonine condition `c in K_a`?
-Prerequisites: HP-95.14/.174/.212/.213/.214. Expected information gain: an
+Prerequisites: HP-95.14/.174/.212–.217. Expected information gain: an
 exact preimage gives the missing channel correction; a range obstruction
 could prove separate domain regularity. Design: characterize the domain of
-the zeta multiplier first, then study the interval restriction map on the
-Sobolev perturbations, seeking counterexamples to any automatic range claim.
-HP-95.216 shows all perturbation products lie in `L2`, and the interval map
-is compact; its exact range remains unresolved.
+the paired map in HP-95.217, with its compact annihilator component, and seek
+an exact target preimage or separating functional. HP-95.216 shows all
+perturbation products lie in `L2`; HP-95.217 supplies the exact second
+Hardy condition. The specific paired range remains unresolved.
 Dependencies: Sonine Fredholm characterization and HP-95.174 domain
 equivalences. Acceptance: an actual admissible domain vector or a theorem
 forcing separate regularity, independently checked. Approximate
@@ -59,7 +77,9 @@ subtracted construction in
 `research/operators/HP95-213-support-only-hardy-tail-is-solvable.md`.
 Question: does the prescribed Hardy tail exist? Yes, as proved in HP-95.213.
 It remains necessary to impose the interval annihilator and `c in K_a`.
-The admissible multiplier domain is not yet known. Details and limitations:
+HP-95.215/.216 prove the zeta multiplier is `L2` on the entire affine class;
+HP-95.217 writes the remaining Sonine condition as a second Hardy
+projection. The paired range remains unresolved. Details and limitations:
 `research/operators/HP95-213-support-only-hardy-tail-is-solvable.md`.
 
 **HP-95.212 — Half-line Wiener–Hopf test:** Translation by the support edge
