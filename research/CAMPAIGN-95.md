@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.234 — Quantitative criterion for exact paired range membership
+
+Define `kappa_L(epsilon)` as the least `H0^1` norm of a correction whose
+paired output is within epsilon of the HP-95.217 target. Exact membership in
+`Ran(A_L)` is equivalent to bounded correction cost as epsilon tends to
+zero: a bounded sequence of approximate corrections has a weakly convergent
+subsequence, and boundedness of `A_L` identifies its limit as an exact
+preimage. If there is no exact preimage, the cost diverges. HP-95.219 proves
+only feasibility at each positive tolerance, not a uniform cost bound. The
+support-preserving mollifier has `O(delta^-1)` Sobolev cost and a rigorous
+low-frequency plus `L2`-tail error envelope for `G0` and `conjugate(Z) G0`. Classical
+second/fourth moments yield the nondecisive upper bound
+`kappa_L(eta)=O(eta^-3 log^6(2/eta))`. Actual target behavior is unresolved.
+Manual analysis. Full proof and envelope:
+`research/operators/HP95-234-quantitative-exact-range-criterion.md`.
+
 ## HP-95.233 — Corrected critical-line evaluator scale
 
 The Hermitian diagonal is the derivative limit
@@ -50,8 +66,10 @@ and replaced by the corrected estimate in HP-95.233. The center-real
 kernel formulas and the separate Suzuki kernel check are unaffected.
 Details: `research/operators/HP95-230-hermitian-kernel-orientation-downstream-audit.md`.
 
-**Next:** investigate the actual endpoint-tail affine intersection using
-HP-95.231's graph-domain slice; no dimension-only inference is permitted.
+**Next:** determine the small-error behavior of `kappa_L(epsilon)`, starting
+with Sobolev costs of HP-95.219's approximants and seeking a bounded-cost
+construction or a divergent lower bound. No discretized curve alone can
+decide the limit, and no dimension-only inference is permitted.
 
 ## HP-95.229 — Finite evaluator combinations give graph-domain vectors
 

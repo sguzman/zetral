@@ -6,6 +6,18 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.234 — Bounded-correction exact-range criterion (completed):** For
+the HP-95.217 target, exact paired range membership is equivalent to
+boundedness near zero of the least `H0^1` norm needed to reach a given output
+tolerance. The existing HP-95.219 approximation proves finite cost at each
+positive tolerance only; the limiting behavior remains unknown. Its
+mollifier has `O(delta^-1)` Sobolev cost and an error envelope involving
+tails of `G0` and `conjugate(Z) G0`. Classical second/fourth moments give the
+nondecisive upper bound `kappa_L(eta)=O(eta^-3 log^6(2/eta))`; seek a
+bounded-cost construction or a rigorous divergent lower bound. Numerical
+curves are diagnostic only. Details:
+`research/operators/HP95-234-quantitative-exact-range-criterion.md`.
+
 **HP-95.231 — Infinite-dimensional graph-domain slice (completed):** For
 every `0<a<1`, `C_a intersect Dom(A_0)` is infinite-dimensional. On any
 finite set of `N` distinct `k=0` evaluators, the exact HP-95.229 domain

@@ -1,5 +1,21 @@
 # Research history
 
+## 2026-12-05 — HP-95.234 bounded-cost criterion for exact range
+
+For the paired endpoint-tail target, defined the minimal `H0^1` correction
+cost at output tolerance epsilon and proved that exact range membership is
+equivalent to bounded cost as epsilon tends to zero. The proof uses weak
+compactness and boundedness of the paired map. This sharpens HP-95.219's
+approximate-solvability result into a precise quantitative dichotomy, but
+does not decide which side the actual target satisfies. HP-95.219's
+mollifier has `O(delta^-1)` Sobolev cost with an explicit error envelope in
+terms of low-frequency error and `L2` tails of `G0` and `conjugate(Z) G0`. Classical
+second/fourth moments yield `kappa_L(eta)=O(eta^-3 log^6(2/eta))`, an upper
+bound that does not decide exact membership. No numerical verification,
+Lean proof, operator construction, spectral correspondence, or RH result.
+Details:
+`research/operators/HP95-234-quantitative-exact-range-criterion.md`.
+
 ## 2026-12-05 — HP-95.233 corrected critical-line norm
 
 Recomputed the Hermitian norm of a critical-line evaluator as the removable

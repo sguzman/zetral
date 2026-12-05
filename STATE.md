@@ -14,7 +14,24 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.233 / Campaign XCV
+## Current checkpoint — HP-95.234 / Campaign XCV
+
+For the exact paired target `y_L` and the HP-95.217 map
+`A_L:H0^1 -> L2(0,2L) direct-sum H2_+`, define the least `H0^1` norm
+`kappa_L(epsilon)` among corrections with output error at most epsilon.
+HP-95.234 proves exact range membership iff these costs remain bounded as
+epsilon tends to zero; otherwise they diverge. HP-95.219 only establishes
+that each positive-tolerance feasible set is nonempty. Its support-preserving
+mollifier has `H0^1` cost `O(delta^-1)` and a low-frequency plus `L2`-tail
+error bound in terms of `G0` and `conjugate(Z) G0`. Classical zeta second/fourth
+moments further give the nondecisive upper bound
+`kappa_L(eta)=O(eta^-3 log^6(2/eta))`; this does not imply growth of the
+true minimum cost. At
+common generic scales, any exact solution set retains the infinite-dimensional
+homogeneous freedom from HP-95.232. Details:
+`research/operators/HP95-234-quantitative-exact-range-criterion.md`.
+
+## Prior checkpoint — HP-95.233 / Campaign XCV
 
 **Latest result:** The HP-95.230 audit corrected HP-95.100's use of the
 analytic kernel diagonal as an evaluator norm; its rational-function
