@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — HP-95.235 spectral criterion for exact paired range
+
+Reformulated exact paired-range membership using the spectral measure of
+the positive auxiliary operator `A_L A_L*`: the target is in the range iff
+its inverse first spectral moment at zero is finite. Derived exact Tikhonov
+correction and residual formulas. This is a range diagnostic only; the
+target measure near zero is unknown, and `A_L A_L*` is not a proposed
+Hilbert–Pólya operator. Manual standard functional analysis, no RH result.
+Details: `research/operators/HP95-235-resolvent-spectral-range-criterion.md`.
+
 ## 2026-12-05 — HP-95.234 bounded-cost criterion for exact range
 
 For the paired endpoint-tail target, defined the minimal `H0^1` correction

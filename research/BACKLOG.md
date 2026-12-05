@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.235 — Resolvent spectral range criterion (completed):** For
+`B_L=A_LA_L*` and the paired target's spectral measure `mu_y`, exact range
+membership is equivalent to finiteness of `integral t^-1 d mu_y(t)` near
+zero. Tikhonov corrections and residuals have exact resolvent formulas.
+Next estimate the target's small-spectrum mass through the compact first
+channel and shifted Hardy projection. `B_L` is an auxiliary range operator,
+not a Hilbert–Pólya construction. Details:
+`research/operators/HP95-235-resolvent-spectral-range-criterion.md`.
+
 **HP-95.234 — Bounded-correction exact-range criterion (completed):** For
 the HP-95.217 target, exact paired range membership is equivalent to
 boundedness near zero of the least `H0^1` norm needed to reach a given output

@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.235 — Resolvent spectral criterion for exact range
+
+With `B_L=A_L A_L*` and target spectral measure `mu_y`, exact paired range
+membership is equivalent to finiteness of
+`integral t^-1 d mu_y(t)` near zero. The Tikhonov correction and residual
+have exact resolvent formulas, giving a spectral version of HP-95.234's
+bounded-cost criterion. The target's small-spectrum mass is unknown. This
+auxiliary positive operator is not a Hilbert–Pólya candidate. Manual standard
+functional analysis; no exact preimage. Details:
+`research/operators/HP95-235-resolvent-spectral-range-criterion.md`.
+
 ## HP-95.234 — Quantitative criterion for exact paired range membership
 
 Define `kappa_L(epsilon)` as the least `H0^1` norm of a correction whose

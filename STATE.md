@@ -14,7 +14,19 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.234 / Campaign XCV
+## Current checkpoint — HP-95.235 / Campaign XCV
+
+For `A_L:H0^1 -> L2(0,2L) direct-sum H2_+`, let `B_L=A_L A_L*` and
+`mu_y` be the spectral measure of the exact paired target `y_L`. By polar
+decomposition and the spectral theorem, `y_L` is in the exact range iff
+`integral_(0,||B_L||] t^-1 d mu_y(t)` is finite. Tikhonov corrections have
+norm square `integral t/(t+lambda)^2 d mu_y` and residual square
+`integral lambda^2/(t+lambda)^2 d mu_y`. This isolates the unresolved
+small-spectrum target mass, but no such estimate or preimage is known.
+`B_L` is only an auxiliary range diagnostic, not a Hilbert–Pólya operator.
+Details: `research/operators/HP95-235-resolvent-spectral-range-criterion.md`.
+
+## Prior checkpoint — HP-95.234 / Campaign XCV
 
 For the exact paired target `y_L` and the HP-95.217 map
 `A_L:H0^1 -> L2(0,2L) direct-sum H2_+`, define the least `H0^1` norm
