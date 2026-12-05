@@ -4411,6 +4411,28 @@ Campaign file: `research/CAMPAIGN-92.md`.
 
 **Result (2026-11-27):** For any fixed `L0>0`, fixed-width packet positivity is equivalent to RH. Under a hypothetical off-line zero, a Baire-generic arbitrary real profile supported in `[-d,d]`, `d<L0/2`, has transform nonzero at every reflected centered zero. Its fixed reflected packet profile converts all separations `H=L0+t` to translates of `h+tau_t Rh`. Positivity makes the cross-term-plus-constant nonnegative; its Laplace transform has poles at every centered zero and finite abscissa equal to `sup Re(rho-1/2)`. The elementary Landau singularity argument contradicts regularity at that positive real abscissa. Manual proof only; no novelty claim, RH proof, or machine check. Full derivation: `research/positivity/B1-24-fixed-width-positivity-RH-criterion.md`.
 
+### B1-25 / XCVI — Audit the Landau edge step (closed at audit scope)
+
+- **Question:** Does the B1-24 converse remain valid when the supremum of centered zero real parts is not attained and no pole lies at the real supremum?
+- **Prerequisites:** B1-24 zero-side Weil form and packet identity; classical zero count; Danesh arXiv:2611.10726v1 for related one-sided Laplace-pole context.
+- **Expected information gain:** A defect would invalidate the fixed-width criterion; a pass makes its dependence on the infinite zero set and nonnegative-transform theorem explicit.
+- **Design / falsification:** Independently check Baire nonvanishing, support/normalization, reflection and translation, conjugate pairing, multiplicity, transform interchange, normal convergence, equality of abscissa and supremum, and analyticity at the real edge. Try nonattained-edge and pole-cancellation counterexamples.
+- **Dependencies:** The unconditional zero-side Weil representation, its standard zero-count bound, compact smooth support, and absence of real nontrivial zeros.
+- **Acceptance:** Complete the converse without a rightmost zero; justify a finite abscissa, all analytic continuation steps, and the real-axis singularity. Label the audit as manual and conditional on cited formulas.
+- **Verification:** Independent line-by-line derivation and comparison with the primary Danesh source; no numerical computation is relevant.
+
+**Result (2026-12-05):** The proof chain passes. Genuine nonzero poles rule out abscissa `-infinity`; poles with real parts approaching the supremum force the abscissa to equal it even when unattained. Normal convergence makes the meromorphic series regular at the positive real supremum, contradicting the nonnegative Laplace singularity principle. No gap was found. The explicit finite-abscissa justification is an expository strengthening, not a new theorem. Details: `research/positivity/B1-25-landau-edge-audit.md` and `research/CAMPAIGN-96.md`.
+
+### B1-26 / XCVII — Quantitative finite-height Baire profile (ready)
+
+- **Question / hypothesis:** Can one choose a zero-independent smooth profile in a fixed support interval whose bilateral Laplace transform is uniformly bounded away from zero for every centered zero with `|Im rho|<=T`, with explicit dependence on `T` and support radius?
+- **Prerequisites:** B1-24's Baire profile construction; compact-support Fourier/Laplace transform; elementary cosine lower bounds.
+- **Expected information gain:** Convert nonvanishing for a finite height range into an explicit statement and determine whether any such finite estimate can substitute for the all-zeros profile needed by Landau.
+- **Design / falsification:** Use a normalized nonnegative smooth bump supported in `[-delta,delta]`, choose `delta` from `T`, and bound the real part of its transform uniformly for `|Re(rho-1/2)|<=1/2`. Track derivatives and profile norms. Attempt to let `T` grow while holding support and norm controls fixed; identify the obstruction.
+- **Dependencies:** Only the critical-strip bound `0<Re rho<1`; no zero ordinates or RH assumption should enter the finite-range lower bound.
+- **Acceptance:** Prove a uniform finite-`T` lower bound and explicit derivative/norm estimates, then state rigorously whether the bounds can cover all heights with one fixed profile. Finite-range nonvanishing alone cannot replace Baire's all-zero condition.
+- **Verification:** Check bump normalization, support, exponent sign, and uniform cosine bound; exact inequalities preferred. No numerical zero data.
+
 ### XCIII / HP-01 — Arithmetic finite-matrix spectral transfer (closed at audit scope)
 
 Campaign file: `research/CAMPAIGN-93.md`.

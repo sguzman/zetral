@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — B1-25 fixed-window Landau argument audit
+
+Independently checked the B1-24 fixed-width RH criterion's Baire profile,
+packet identity, zero-side transform, multiplicities, unattained supremum,
+and Landau singularity step. No gap was found. Made explicit why the Laplace
+abscissa is finite: otherwise its transform would be entire despite genuine
+zero poles. Manual audit only; no RH proof or novelty claim. Details:
+`research/positivity/B1-25-landau-edge-audit.md`.
+
 ## 2026-12-05 — LXXVI independent even-block audit
 
 Added a local FLINT/Arb evaluation of the original-form `G_22` entry and
