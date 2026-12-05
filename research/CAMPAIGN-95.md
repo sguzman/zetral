@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.222 — Homogeneous kernel as the evaluator-orthogonal Sonine channel
+
+At the generic scales of HP-95.174, the graph-domain homogeneous kernel from
+HP-95.220 is `C_a=K_a intersect P_a^perp` restricted to the
+`conjugate(Z)C_c in L2` multiplier domain. The shift `G=exp(-iLtau)C_c`
+turns its interval annihilator `(0,2L)` into `q_c=0` on `(-L,L)`; the paired
+Hardy conditions are exactly `c in K_a`. Exact range membership is therefore
+an endpoint-tail affine intersection with the existing `C_a` channel.
+This does not solve the intersection or the separate `K0` plus `C_a`
+generator-domain cancellation required by HP-95.172/.174. Details:
+`research/operators/HP95-222-kernel-as-evaluator-orthogonal-sonine-channel.md`.
+
+**Next:** test exact endpoint-tail membership in the multiplier-domain part
+of `C_a` at a generic scale, then address the independent summed-domain
+cancellation if an element exists.
+
 ## HP-95.221 — Half-line multiplier graph core
 
 For any measurable Fourier multiplier of growth order at most one,
@@ -14,9 +30,9 @@ This gives no closed-range or exact membership result and does not settle the
 affine homogeneous-kernel intersection. Details:
 `research/operators/HP95-221-halfline-multiplier-graph-core.md`.
 
-**Next:** characterize the exact homogeneous kernel and decide the HP-95.220
-affine intersection; graph-core density does not imply density inside that
-kernel.
+**Resolved in HP-95.222:** at generic scales the homogeneous kernel is the
+multiplier-domain slice of `C_a`. Graph-core density still does not decide
+the affine intersection or imply density inside that kernel.
 
 ## HP-95.220 — Exact range as an affine homogeneous-kernel problem
 
@@ -29,10 +45,11 @@ functions in the multiplier graph domain. HP-95.219 gives zero output
 distance but does not prove this affine intersection is nonempty. Details:
 `research/operators/HP95-220-exact-range-as-affine-kernel-intersection.md`.
 
-**Resolved formulation in HP-95.221:** the restricted and extended maps have
-the same range closure. The exact affine intersection with the homogeneous
-kernel remains open; any positive result must still pass the HP-95.174 source,
-parity, and full-domain gates.
+**Resolved formulation in HP-95.221/.222:** the restricted and extended maps
+have the same range closure, and at generic scales the homogeneous kernel is
+the multiplier-domain part of `C_a=K_a intersect P_a^perp`. The exact affine
+intersection remains open; any positive result must still pass the HP-95.174
+source, parity, and full-domain gates.
 
 ## HP-95.219 — Paired target is in the range closure
 

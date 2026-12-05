@@ -14,7 +14,7 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.221 / Campaign XCV
+## Current checkpoint — HP-95.222 / Campaign XCV
 
 **Next:** continue the HP-95 operator route toward the actual Green-trace
 range, retaining its domain and spectral-correspondence gaps. HP-95.213
@@ -33,14 +33,14 @@ target lies in the norm closure of the range. HP-95.221 strengthens this to
 a graph-core theorem: `H0^1(0,infinity)` is dense in the full half-line
 zeta-multiplier domain, by support-preserving translation and mollification.
 The paired map's range closure therefore agrees with that of its graph-domain
-extension. HP-95.220 reduces exact membership to whether the affine class
-`v0+H0^1(0,infinity)` intersects the homogeneous kernel. That kernel is the
-zero-annihilator, two-channel Sonine class; the intersection is undetermined.
-Source moments, parity, separate operator domains, and the full generator
-domain remain unchecked. HP-95.210's adjoint criterion and HP-95.211's
-complementary-channel Mellin identity remain equivalent formulations of the
-broader unresolved Green-trace range. No operator or spectral correspondence
-has been constructed.
+extension. HP-95.220 reduces exact membership to an affine intersection with
+the homogeneous kernel; HP-95.222 identifies that kernel at generic scales
+with the multiplier-domain part of the evaluator-orthogonal Sonine channel
+`C_a=K_a intersect P_a^perp`. The prescribed endpoint-tail intersection is
+undetermined. Even an exact `C_a` element still needs the `K0` source and
+summed generator-domain cancellation from HP-95.172/.174. Source moments,
+parity, separate operator domains, and the full generator domain remain
+unchecked. No operator or spectral correspondence has been constructed.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 

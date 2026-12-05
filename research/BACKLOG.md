@@ -24,6 +24,20 @@ intersection. Acceptance: exhibit a rigorously verified element of the
 intersection or prove it empty, then check HP-95.174 gates for a positive
 result. Preserve the known closure result.
 
+**HP-95.222 — Identify the paired kernel with the evaluator-orthogonal
+Sonine channel:** At HP-95.174 generic scales, the homogeneous kernel is the
+multiplier-domain part of `C_a=K_a intersect P_a^perp`. This exact shift
+identification turns the affine intersection into an endpoint-tail question
+inside the existing orthogonal channel. The equality uses the weighted
+source-density hypothesis only to identify local annihilation with
+orthogonality to all of `P_a`. Existing evidence: HP-95.174, .217, .220, and
+the explicit phase/interval calculation in .222. Test whether the prescribed
+tail is attainable in this `C_a` slice; an exact element advances the
+candidate, while a nonintersection theorem rules out this paired route.
+Acceptance: prove membership or nonmembership without numerical inference,
+then separately check the HP-95.172/.174 `K0` plus `C_a` domain cancellation.
+Details: `research/operators/HP95-222-kernel-as-evaluator-orthogonal-sonine-channel.md`.
+
 **HP-95.221 — Graph core for the paired multiplier:** Completed theorem:
 For any measurable Fourier multiplier of growth order at most one,
 `H0^1(0,infinity)` is graph-norm dense in its half-line graph domain. The

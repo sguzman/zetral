@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — HP-95.222 identification with the evaluator-orthogonal channel
+
+At the generic scales in HP-95.174, identified the paired homogeneous kernel
+with the multiplier-domain slice of `C_a=K_a intersect P_a^perp`, checking
+the Mellin/Fourier shift and interval translation. This reframes exact range
+membership as an endpoint-tail intersection inside the existing channel;
+the `K0` plus `C_a` generator-domain cancellation remains open. See
+`research/operators/HP95-222-kernel-as-evaluator-orthogonal-sonine-channel.md`.
+
 ## 2026-12-05 — HP-95.221 half-line multiplier graph core
 
 Proved that `H0^1(0,infinity)` is graph-norm dense for any measurable
