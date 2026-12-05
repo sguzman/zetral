@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-05 — HP-95.220 exact-range kernel reduction
+
+Extended the paired map to its zeta-multiplier graph domain and reduced exact
+membership of the baseline target to an affine intersection with the
+homogeneous zero-annihilator, two-channel Sonine kernel. The intersection is
+not decided; HP-95.219's closure result remains strictly weaker. See
+`research/operators/HP95-220-exact-range-as-affine-kernel-intersection.md`.
+
 ## 2026-12-05 — HP-95.219 approximate solvability of the paired constraints
 
 Proved that the HP-95.217 baseline target lies in the norm closure of the

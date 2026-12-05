@@ -2,22 +2,37 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.220 — Exact range as an affine homogeneous-kernel problem
+
+Extend the paired map to `X_L={f in L2(0,infinity): Z Fourier(f) in L2}`.
+The baseline target is the negative of this extended map applied to `v0`.
+Therefore exact membership is equivalent to
+`ker(Atilde_L) intersect (v0+H0^1(0,infinity)) != empty`. The homogeneous
+kernel consists of the zero interval-annihilator and two-channel Sonine
+functions in the multiplier graph domain. HP-95.219 gives zero output
+distance but does not prove this affine intersection is nonempty. Details:
+`research/operators/HP95-220-exact-range-as-affine-kernel-intersection.md`.
+
+**Next:** characterize this homogeneous kernel enough to decide the affine
+intersection at a generic scale; any positive result must still pass the
+HP-95.174 source, parity, and full-domain gates.
+
 ## HP-95.219 — Paired target is in the range closure
 
 The HP-95.217 target is the negative of the paired map applied formally to
-the inverse transform `v0` of the HP-95.213 baseline. Although `v0` need not
-lie in `H0^1`, shifting it right and convolving with shrinking smooth kernels
-produces `H0^1` approximants converging in `L2` and in the graph norm of the
-zeta multiplier, using HP-95.215's `ZG0 in L2`. Hence the target belongs to
+the inverse transform `v0` of the HP-95.213 baseline. Using only its `L2`
+and multiplier-graph membership, shifting it right and convolving with
+shrinking smooth kernels produces `H0^1` approximants converging in `L2`
+and in the zeta-multiplier graph norm, using HP-95.215's `ZG0 in L2`. Hence the target belongs to
 the norm closure of the paired range. This proves approximate solvability
 only; it gives neither an exact preimage nor the remaining HP-95.174 source,
 parity, and operator-domain conditions. Details:
 `research/operators/HP95-219-paired-target-is-in-range-closure.md`.
 
-**Next:** resolve exact membership in the paired range. In particular,
-determine whether an exact preimage exists through the coupled range
-geometry, then check the remaining HP-95.174 conditions; do not infer exact
-solvability from the graph-norm approximation.
+**Resolved in HP-95.220:** exact membership is equivalent to the affine
+intersection with the homogeneous kernel described there. Deciding whether
+that intersection is nonempty and checking the remaining HP-95.174 conditions
+remain open; do not infer exact solvability from the graph-norm approximation.
 
 ## HP-95.218 — Distributional adjoint test for the paired range
 
@@ -43,9 +58,8 @@ lower-Hardy support conditions `G in H2(C_-)` and
 class `G=G0+Fourier(u)`, the generic-scale annihilator and Sonine conditions
 become one simultaneous bounded-map range equation in
 `L2(0,2L) direct-sum H2_+`. The first component is HP-95.216's compact
-map; no closed-range or solvability result follows. This is an exact
-reformulation and keeps the remaining HP-95.174 source/domain gates
-separate. Details:
+map; exact range membership remains open. This is an exact reformulation and
+keeps the remaining HP-95.174 source/domain gates separate. Details:
 `research/operators/HP95-217-sonine-as-second-hardy-condition.md`.
 
 **Resolved in HP-95.219:** the specific target is in the paired range

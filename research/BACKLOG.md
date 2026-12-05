@@ -6,24 +6,32 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**HP-95.219 — Exact paired-range membership:** HP-95.219 proves the specific
-target lies in the norm closure of the paired range by translating and
+**HP-95.220 — Homogeneous kernel and affine intersection:** Exact range
+membership is equivalent to nonemptiness of
+`ker(Atilde_L) intersect (v0+H0^1(0,infinity))`, where the kernel is the
+zero-annihilator, two-channel Sonine class in the zeta-multiplier graph
+domain. Existing evidence: HP-95.219's graph-norm closure theorem and
+HP-95.220's exact reduction. Hypothesis to test: the homogeneous class may
+contain an element in the required affine translate, or a support/regularity
+obstruction may rule this out. Prerequisites: HP-95.212–.220, especially the
+generic-scale annihilator equivalence and the multiplier graph domain.
+Expected information gain: an intersection element advances the candidate
+channel; a nonintersection theorem closes this paired branch. Design: analyze
+the homogeneous kernel by Hardy/Sonine support and interval annihilation,
+attempt an explicit construction, and seek uniqueness or obstruction
+counterexamples. Numerical results may suggest a form but cannot establish
+intersection. Acceptance: exhibit a rigorously verified element of the
+intersection or prove it empty, then check HP-95.174 gates for a positive
+result. Preserve the known closure result.
+
+**HP-95.219 — Approximate paired-range membership:** HP-95.219 proves the
+specific target lies in the norm closure of the paired range by translating and
 mollifying the inverse transform of the baseline in the zeta-multiplier
-graph norm. The exact question is whether `y_L` belongs to `Ran(A_L)`, and
-whether any preimage passes the HP-95.174 source, parity, and full-domain
-gates. Hypothesis to test: the target may fail exact range membership because
-of the coupled range geometry despite closure membership, or the constraints
-may admit a nontrivial exact preimage. Prerequisites: HP-95.213–.219, especially the
-multiplier graph bound and the exact paired operator. Expected information
-gain: an exact preimage advances the candidate Green-trace construction; a
-range obstruction closes this endpoint-tail branch at the paired level.
-Design: analyze the kernel and range of `A_L` with the trace-zero domain,
-using HP-95.218's adjoint characterization only for closure-level checks;
-seek exact analytic preimages or a range obstruction. Numerical work can
-suggest forms but cannot certify exact membership. Dependencies:
-HP-95.217–.219 and HP-95.174. Acceptance: a verified `u in H0^1` with
-`A_Lu=y_L`, or a proof of nonmembership. Preserve the proved closure result;
-do not treat it as exact solvability.
+graph norm. Exact membership is the separate HP-95.220 affine-kernel
+intersection question. This checkpoint is analytically established by
+support-preserving translation and mollification; it does not decide exact
+range membership or the HP-95.174 gates. Details:
+`research/operators/HP95-219-paired-target-is-in-range-closure.md`.
 
 **HP-95.218 — Distributional adjoint characterization (support result):**
 The adjoint kernel is exactly described by the distributional support test

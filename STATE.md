@@ -14,7 +14,7 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.219 / Campaign XCV
+## Current checkpoint — HP-95.220 / Campaign XCV
 
 **Next:** continue the HP-95 operator route toward the actual Green-trace
 range, retaining its domain and spectral-correspondence gaps. HP-95.213
@@ -31,14 +31,15 @@ characterizes the paired map's adjoint kernel by distributional support of
 fixed by the Fourier normalization. HP-95.219 proves the specific paired
 target lies in the norm closure of the range: support-preserving translation
 and mollification approximate the baseline inverse transform in both `L2`
-and the zeta-multiplier graph norm. Exact range membership is still
-unresolved; boundedness of the approximants in `H0^1` is not established.
-Source moments,
-parity, separate operator domains, and the full generator domain also remain
-unchecked. HP-95.210's adjoint criterion and HP-95.211's complementary-
-channel Mellin identity remain equivalent formulations of the broader
-unresolved Green-trace range. No operator or spectral correspondence has
-been constructed.
+and the zeta-multiplier graph norm. HP-95.220 reduces exact membership to
+whether the affine class `v0+H0^1(0,infinity)` intersects the homogeneous
+kernel of the graph-domain paired map. That kernel is the zero-annihilator,
+two-channel Sonine class; its intersection with the affine class is
+undetermined. Source moments, parity, separate operator domains, and the
+full generator domain remain unchecked. HP-95.210's adjoint criterion and
+HP-95.211's complementary-channel Mellin identity remain equivalent
+formulations of the broader unresolved Green-trace range. No operator or
+spectral correspondence has been constructed.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 
