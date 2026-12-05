@@ -1,5 +1,17 @@
 # Research state
 
+## Current checkpoint — HP-95.240 / Campaign XCV
+
+The HP-95.239 high-frequency approximate-kernel sequence admits a direct
+quantitative estimate: under the recorded zeta growth bound
+|zeta(1/2+i tau)| <= C(1+|tau|)^(3/8), the compact-interval component is
+O(T^(-5/8)) and the Hardy component is O(T^(-1)). Thus
+||A_L u_T||=O(T^(-5/8)) for normalized compactly supported modulations.
+This refines the rate only; distance to the infinite-dimensional kernel,
+closed range, the target's exact range membership, and any
+Hilbert–Pólya correspondence remain unresolved. Details:
+research/operators/HP95-240-quantitative-soft-mode-rate.md.
+
 ## Prior checkpoint — B1-26 / Campaign XCVII
 
 For `T>=1` and support radius `d`, the positive normalized bump
@@ -14,7 +26,7 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.239 / Campaign XCV
+## Prior checkpoint — HP-95.239 / Campaign XCV
 
 For every fixed `L`, compactly supported modulations normalized in `H0^1`
 give a weakly null unit sequence `u_T` with `A_L u_T -> 0`: compactness

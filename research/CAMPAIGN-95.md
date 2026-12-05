@@ -2,6 +2,22 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.240 — Quantitative rate for paired soft modes
+
+For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the
+first paired output has direct bound O(T^(-5/8)) from the
+|zeta(1/2+i tau)| <= C(1+|tau|)^(3/8) multiplier estimate and Schwartz
+decay of Fourier(phi). The Hardy output is O(T^(-1)); therefore
+||A_L u_T||=O(T^(-5/8)). This is quantitative approximate-kernel decay,
+not a closed-range obstruction when the kernel is infinite-dimensional,
+and it says nothing about the specific target's exact range.
+Details: research/operators/HP95-240-quantitative-soft-mode-rate.md.
+
+Next: test whether this high-frequency sequence stays separated from the
+exact homogeneous kernel, or can concentrate toward it. Any conclusion
+must handle the infinite-dimensional kernel and target-specific affine
+condition; the rate alone is insufficient.
+
 ## HP-95.239 — High-frequency soft modes of the paired map
 
 For any fixed scale, compactly supported modulations normalized in `H0^1`

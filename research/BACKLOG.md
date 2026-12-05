@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.240 — Quantitative paired soft-mode decay (completed):** The
+normalized compactly supported modulations have first output
+O(T^(-5/8)) under the existing zeta(1/2+i tau)=O((1+|tau|)^(3/8)) bound,
+and Hardy output O(T^(-1)). This supplies an explicit full-map rate but
+does not decide distance to the infinite-dimensional kernel, closed range,
+or exact target membership. Next test kernel separation with the actual
+paired structure; do not infer nonclosed range from weakly null soft modes
+alone. Details: research/operators/HP95-240-quantitative-soft-mode-rate.md.
+
 **HP-95.239 — Paired high-frequency soft modes (completed):** For every
 fixed scale, a weakly null unit sequence in `H0^1` is mapped to zero by
 `A_L`, using compactness of the interval channel and the `O(T^-1)` Hardy

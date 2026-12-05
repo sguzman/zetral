@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — HP-95.240 quantitative paired soft-mode rate
+
+Refined the HP-95.239 approximate-kernel sequence with a direct Fourier
+multiplier estimate: the interval component decays as O(T^(-5/8)) under
+the recorded zeta growth bound, while the Hardy component is O(T^(-1)).
+The full output is O(T^(-5/8)). This is a rate refinement only; it does
+not decide kernel separation, closed range or exact target membership.
+Details: research/operators/HP95-240-quantitative-soft-mode-rate.md.
+
 ## 2026-12-05 — HP-95.239 high-frequency soft modes of the paired map
 
 Built weakly null unit vectors in the `H0^1` domain whose paired outputs
