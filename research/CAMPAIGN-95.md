@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.227 — Direct dual-evaluator domain obstruction
+
+For each simple zero, Burnol's explicit dual vector with Mellin transform
+`zeta(s)/(s-rho)` at `a=1` is not in the generator domain: multiplying by
+`s-1/2` leaves a factor asymptotic in modulus to one, while the critical-line
+zeta function is not square-integrable by its classical second moment. This
+does not decide the projected `Z^a_(rho,k)` vectors or the `a<1` channel.
+Next inspect the explicit de Branges kernel and its rank-two projection
+correction for the required weighted L2 bound. Details:
+`research/operators/HP95-227-dual-evaluator-domain-obstruction.md`.
+
 ## HP-95.226 — Graph-domain slice negative control
 
 An explicit even infinite-dimensional closed subspace for the multiplication

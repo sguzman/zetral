@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-05 — HP-95.227 direct dual-evaluator domain obstruction
+
+Used Burnol's explicit dual vectors and the generator's Mellin multiplier to
+show that for every simple zero, the vector with Mellin transform
+`zeta(s)/(s-rho)` at `a=1` is outside the generator domain: the weighted
+boundary function is comparable to `zeta(1/2+it)`, whose classical second
+moment diverges. This rules out that direct dual family as graph-regular
+candidates. The projected `Z^a_(rho,k)` vectors remain untested; no claim
+about the actual `C_a` channel follows. See
+`research/operators/HP95-227-dual-evaluator-domain-obstruction.md`.
+
 ## 2026-12-05 — HP-95.226 graph-domain negative control
 
 Constructed a parity-stable infinite-dimensional closed subspace for the

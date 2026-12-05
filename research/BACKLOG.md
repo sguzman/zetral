@@ -6,6 +6,19 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.227 — Projected-evaluator graph norm:** The direct dual vector
+`zeta(s)/(s-rho)` fails the generator-domain test for every simple zero at
+`a=1`, by the Hardy–Littlewood second moment; this is not the projected
+evaluator and does not decide `C_a`. Next evaluate the weighted boundary
+norm `integral tau^2 |K_Ea(rho,1/2+i tau)|^2 d tau` and the finite-rank
+`L_a/K_a` correction. Prerequisites: HP-95.24, .187, .222 and Burnol's
+de Branges kernel formula. Information gain: finiteness supplies a family
+of regularized candidates; divergence rules out this direct route. Design:
+derive large-|tau| asymptotics from the explicit structure function and
+Fredholm representation, retaining the rank-two term. Acceptance: a
+rigorous weighted-L2 conclusion for at least one evaluator or a proof of
+divergence; numerical truncations alone do not pass.
+
 **HP-95.220 / .226 — Actual graph-domain affine intersection:** The target
 remains to decide `ker(Atilde_L) intersect (v0+H0^1(0,infinity))` at a common
 generic scale. HP-95.225 rules out a trivial or finite-dimensional abstract

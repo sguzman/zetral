@@ -1,0 +1,73 @@
+# HP-95.227 — Simple-zero dual evaluators fail the generator-domain test
+
+Date: 2026-12-05. Status: rigorous exclusion of one explicit candidate
+family; the projected Burnol evaluators and the actual channel remain open.
+
+## Question
+
+Can Burnol's explicit inverse-Mellin dual vectors
+`zeta(s)/(s-rho)` serve directly as graph-regular vectors for the
+frequency generator used in HP-95.222?
+
+## Domain test
+
+In log coordinates the generator multiplier is `tau`. With the repository's
+right Mellin convention, HP-95.19 records
+
+    M(A0 f)(s) = -i(s-1/2) M(f)(s),  s=1/2+i tau.
+
+Thus `f in Dom(A0)` requires `(s-1/2)M(f)(s)` to be square-integrable on
+the critical line. For a simple zero `rho`, Burnol's dual vector at `a=1`
+has Mellin transform, up to a nonzero constant,
+
+    F_rho(s) = zeta(s)/(s-rho).
+
+On `s=1/2+it`,
+
+    |(s-1/2)/(s-rho)| -> 1  as |t| -> infinity.
+
+In particular this ratio is bounded below by a positive constant for all
+sufficiently large `|t|`. The classical Hardy–Littlewood second-moment
+asymptotic
+
+    integral_0^T |zeta(1/2+it)|^2 dt ~ T log T
+
+therefore implies `(s-1/2)F_rho(s)` is not in `L2` on the critical line.
+So the corresponding inverse-Mellin dual vector is not in `Dom(A0)`.
+The conclusion holds for every simple zero and needs no RH assumption.
+
+## Scope and falsification
+
+- Burnol's dual-system formula applies at `a=1`; the conclusion directly
+  excludes those explicit dual vectors from the generator domain there.
+- It does not establish nonmembership of the projected evaluators
+  `Z^a_(rho,k)` in `Dom(A0)`. They are different vectors, and projections
+  can change high-frequency tails.
+- It does not exclude graph-regular finite or infinite combinations after
+  projection, nor does it decide `C_a intersect Dom(conjugate(Z) multiplier)`
+  for `0<a<1`.
+- This is a candidate-family negative result, not a result about the actual
+  endpoint-tail affine intersection or a Hilbert–Pólya operator.
+
+## Verification and sources
+
+HP-95.19 gives the generator/Mellin multiplier with its convention. Burnol's
+Theorem 3.3 identifies the inverse-Mellin dual system at `a=1`, and his
+Theorem 2.1/Proposition 2.2 gives the Mellin evaluator framework. The
+Hardy–Littlewood second moment is classical; see the original
+[Hardy–Littlewood paper](https://doi.org/10.1112/plms/s2-21.1.39) for the
+approximate-functional-equation framework, and the classical mean-square
+statement as presented in
+[Titchmarsh, *The Theory of the Riemann Zeta-Function*, §7.3](https://brittlebooks.library.illinois.edu/brittlebooks_closed/Books2011-10/titced0001zetof/titced0001zetof.pdf#page=43).
+The non-domain conclusion follows from comparison of the displayed ratio
+and that second moment; it does not require a computation. This is a manual
+derivation, not Lean-checked or independently human-reviewed.
+
+## Next investigation
+
+Test the projected evaluator kernels themselves using the explicit
+de Branges kernel of HP-95.24: determine whether
+`tau K_Ea(rho,1/2+i tau)` belongs to `L2(d tau)` for any zero parameter,
+and track the rank-two `L_a/K_a` projection correction. If that route does
+not yield a graph-domain vector, return to the coupled Hardy/annihilator
+construction in HP-95.222 rather than substituting the dual family.

@@ -14,13 +14,18 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.226 / Campaign XCV
+## Current checkpoint — HP-95.227 / Campaign XCV
 
-**Latest result:** HP-95.226 gives an explicit parity-stable infinite-
-dimensional closed subspace of a multiplication operator's Hilbert space
-whose intersection with the operator domain is `{0}`. This falsifies the
-dimension-only regularization inference; it is an abstract negative control,
-not a result about `C_a`.
+**Latest result:** HP-95.227 shows that for each simple zero the explicit
+Burnol dual evaluator `zeta(s)/(s-rho)` at `a=1` is outside the generator
+domain: the Mellin domain weight is asymptotically neutral and leaves the
+non-square-integrable critical-line zeta function. This excludes that
+unprojected candidate family only; it says nothing decisive about projected
+evaluators or the actual `C_a` channel. HP-95.226 gives an explicit,
+parity-stable infinite-dimensional closed subspace for a multiplication
+operator whose intersection with the operator domain is `{0}`. This
+falsifies the dimension-only regularization inference; it is an abstract
+negative control, not a result about `C_a`.
 
 **Next:** continue the HP-95 operator route toward the actual Green-trace
 range, retaining its domain and spectral-correspondence gaps. HP-95.213
@@ -57,7 +62,9 @@ set, without excluding any particular parameter. These transfer conclusions
 are conditional; no actual witness, operator, or spectral correspondence
 has been constructed. HP-95.226 shows abstract infinite dimension and
 parity symmetry cannot by themselves imply a nontrivial multiplier-domain
-slice; the actual zeta-constrained intersection remains the target.
+slice; HP-95.227 also rules out the direct simple-zero dual vectors as
+domain-regular candidates. The projected-evaluator graph norm and actual
+zeta-constrained affine intersection remain the target.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 
