@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — HP-95.211 complementary-channel trace identity
+
+Extended the support-gap integration-by-parts identity from the `K0`
+deficiency calculation to every actual generator-domain vector in `K_a`.
+The full `(A0+i)` output has zero `t^(-3/2)` moment, so the Green trace is
+the negative Mellin moment of its `C`-channel component. The channel range
+remains unresolved. Details:
+`research/operators/HP95-211-trace-as-complementary-channel-moment.md`.
+
 ## 2026-12-05 — HP-95.210 adjoint criterion for trace vanishing
 
 Rewrote universal vanishing of the projected Mellin trace as the exact

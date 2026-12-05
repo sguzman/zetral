@@ -6,6 +6,20 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.211 — Complementary-channel moment range:** For every actual
+`k in D_E`, `ell((A0+i)k)=0` by the support-gap integration by parts.
+Therefore HP-95.180's Green trace equals a nonzero constant times
+`-ell(P_C(A0+i)k)`. The trace question is exactly whether this Mellin
+functional vanishes on the actual `C`-channel output range. Prerequisites:
+HP-95.172/.173/.180 and the generic-scale hypotheses. Information gain: an
+actual nonzero value proves the full Green block; universal vanishing
+reduces the operator analysis to the remaining slope condition. Design:
+characterize `P_C(A0+i)D_E` with HP-95.174's annihilator equation and test
+the Mellin functional without replacing exact range elements by
+approximants. Acceptance: an admissible witness or universal-vanishing
+proof. Details:
+`research/operators/HP95-211-trace-as-complementary-channel-moment.md`.
+
 **HP-95.210 — Does the projected power vector survive in the larger
 adjoint?** For `T0=A0|D_E` on `E0`, the actual Mellin trace vanishes on its
 projected generator range exactly iff the `+i` deficiency representative

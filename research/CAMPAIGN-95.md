@@ -2,6 +2,20 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.211 — Trace carried by the complementary-channel output
+
+On the generic zero-residue domain, integration by parts gives
+`ell((A0+i)k)=0` for every actual `k in Dom(A0) intersect K_a`. Since
+`(A0+i)k` lies in `E0=K0 orthogonal-sum C`, the Green trace from HP-95.180
+is exactly a nonzero constant times
+`-ell(P_C(A0+i)k)`. Thus trace existence is a scalar range question on the
+complementary evaluator channel. It remains unresolved. Full derivation:
+`research/operators/HP95-211-trace-as-complementary-channel-moment.md`.
+
+**Next:** evaluate this moment on the actual `C`-channel range using
+HP-95.174's annihilator system; require an exact domain witness or a proof
+of universal vanishing.
+
 ## HP-95.210 — Adjoint-eigenvector criterion for trace vanishing
 
 Let `T0=A0|D_E` act on `E0=K0 orthogonal-sum C`, and let `q_a=P0(1_(a,infinity)t^(-3/2))`, the nonzero `+i` deficiency vector of the smaller `K0` restriction `S0`. The Mellin trace on `P0(A0+i)D_E` vanishes identically iff `q_a in Dom(T0^*)` and `T0^*q_a=i q_a`. This is an exact reformulation of the range question, not its solution. Crucially, `S0` acts on `K0` and need not be dense when viewed on `E0`; standard extension theorems do not apply automatically. Details: `research/operators/HP95-210-trace-as-adjoint-eigenvector-survival.md`.

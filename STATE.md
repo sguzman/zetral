@@ -23,6 +23,9 @@ constraint permits that tail; continue with the exact coupled equation.
 HP-95.210 reduces universal trace vanishing to the adjoint identity
 `T0^* q_a=i q_a` for the projected power deficiency vector. This is exact
 but unresolved; same-space extension results do not apply automatically.
+HP-95.211 identifies the same trace as `-ell(P_C(A0+i)k)`, using the
+vanishing Mellin moment of the full output. Next characterize this actual
+complementary-channel range under HP-95.174's annihilator equation.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 
