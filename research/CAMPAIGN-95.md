@@ -2,6 +2,19 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.233 — Corrected critical-line evaluator scale
+
+The Hermitian diagonal is the derivative limit
+`2 Re(E_a'(rho) conjugate(E_a(rho)))`; the former HP-95.193 diagonal was
+the analytic kernel diagonal and is withdrawn. Differentiating Burnol's
+explicit structure function, using the compact-cosine `O_a(1/t)` tail,
+gives
+`||z_rho|| <= C_a |gamma|^(-1/4) sqrt(log(2+|gamma|)) exp(-pi|gamma|/4)`.
+The corrected fixed-witness product leads to a separated-family dyadic
+bound `O(T^(2M-5/2+epsilon) log T)`, which still grows. This does not yield
+a frame bound. Manual derivation; no Lean or independent human review.
+Details: `research/operators/HP95-233-corrected-critical-line-evaluator-scale.md`.
+
 ## HP-95.232 — Infinite-dimensional paired homogeneous kernel
 
 At common generic scales, HP-95.222 identifies `ker(Atilde_L)` unitarily
@@ -30,7 +43,8 @@ or independently human-reviewed. Details:
 The direct Burnol-kernel uses are classified in the disposition table.
 HP-95.100's argument used the analytic diagonal as a Hermitian norm and is
 corrected: the rational-function nonvanishing follows from the Hermitian
-diagonal plus minimality. HP-95.193/.194 remain withdrawn. The center-real
+diagonal plus minimality. The old HP-95.193/.194 exponents are withdrawn
+and replaced by the corrected estimate in HP-95.233. The center-real
 kernel formulas and the separate Suzuki kernel check are unaffected.
 Details: `research/operators/HP95-230-hermitian-kernel-orientation-downstream-audit.md`.
 
@@ -562,11 +576,11 @@ Burnol spectral route must use variable scales or change the candidate space.
 
 ## HP-95.194 — Negative-moment obstruction for the fixed witness
 
-DEPENDENCY WITHDRAWN: HP-95.193's evaluator-norm estimate used the wrong
-Hermitian kernel diagonal, so its combination with the published
-RH-conditional reciprocal-`zeta'` moment bound is not currently established.
-The published moment theorem remains valid for its well-separated
-subfamily. Full audit and conditional calculation:
+The historical exponents relied on HP-95.193's incorrect diagonal and are
+withdrawn. HP-95.233 redoes the calculation with a corrected evaluator-norm
+estimate; it still yields a growing dyadic upper bound on the published
+RH-conditional well-separated subfamily. Full audit and corrected
+calculation:
 `research/operators/HP95-194-negative-moment-obstruction.md`.
 
 **Next:** test the scale-one endpoint after the subunit-scale phase-count
@@ -580,9 +594,8 @@ analytic kernel, not the Hermitian norm kernel. The evaluator norm and
 normalized-witness estimates are not established. Details:
 `research/operators/HP95-193-critical-line-evaluator-scale.md`.
 
-HP-95.194's norm/moment combination is also pending because it depends on
-this estimate. Recompute the proper Hermitian diagonal before using either
-result.
+HP-95.233 now provides a replacement norm estimate; the old exponent and
+moment calculation remain superseded.
 
 ## HP-95.192 — Off-critical evaluator norm bound
 

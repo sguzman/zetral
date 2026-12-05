@@ -1,5 +1,21 @@
 # Research history
 
+## 2026-12-05 — HP-95.233 corrected critical-line norm
+
+Recomputed the Hermitian norm of a critical-line evaluator as the removable
+diagonal limit `2 Re(E_a'(rho) conjugate(E_a(rho)))` and differentiated
+Burnol's explicit structure function using its compact-cosine `O_a(1/t)`
+tail. This gives the corrected norm upper bound with power
+`|gamma|^(-1/4)` and a square-root logarithm. Propagation through the
+fixed-profile witness and the RH-conditional separated-zero `J_-1` bound
+still yields a growing dyadic term `O(T^(2M-5/2+epsilon) log T)`. Thus the
+old HP-95.193/.194 exponents are withdrawn, and this fixed-witness route
+does not give a global frame bound. A 2026 survey of zeta moments did not
+address negative discrete derivative moments; the applicable published
+result remains Bui–Florea–Milinovich (2024), Theorem 1.1. Manual derivation;
+not Lean-checked or independently human-reviewed. Details:
+`research/operators/HP95-233-corrected-critical-line-evaluator-scale.md`.
+
 ## 2026-12-05 — HP-95.230/231 kernel audit and graph-domain slice
 
 Completed a repository-wide audit of direct Burnol-kernel uses. Corrected

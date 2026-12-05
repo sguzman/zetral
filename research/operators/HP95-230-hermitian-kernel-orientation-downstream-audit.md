@@ -30,7 +30,7 @@ Thus the linear-first Riesz vector for evaluation at `rho` has transform
 | HP-95.100 | Kernel sections and nonvanishing structure-function values | **Corrected here.** Kernel sections remain analytic; its prior norm calculation used `K_Ea(sigma,sigma)` incorrectly. The corrected proof uses `K_Ea(conjugate(sigma),sigma)>0` and minimality to infer `E_a(sigma), E_a(1-sigma) != 0`. |
 | HP-95.144, .152 | Kernel value and center derivative at `c=1/2` | Generic formula includes conjugation; the first parameter is real `c`, so the displayed center formulas are unchanged. |
 | HP-95.164, .165 | Center-mode determinant and scale analyticity | First kernel parameter is the real center `c`; no missing conjugation occurs. |
-| HP-95.193, .194 | Evaluator norm bound and dependent moment estimate | .193 is withdrawn because it used the wrong diagonal; .194's deductions from that norm are withdrawn. The cited negative-moment literature statement is retained with its stated scope. |
+| HP-95.193, .194 | Evaluator norm bound and dependent moment estimate | Their original diagonal and exponents are withdrawn. HP-95.233 replaces them with the derivative-limit norm bound and corrected separated-family estimate; the frame route remains insufficient. The cited negative-moment result retains its original scope. |
 | HP-95.229 | Finite evaluator combinations in the generator domain | Uses the corrected kernel section `K_Ea(conjugate(rho),s)` and corrected coefficient conditions. |
 | HP-95.96 | Suzuki kernel norm checksum | Separate upper-half-plane de Branges kernel with the standard modulus diagonal; it does not use Burnol's two-variable kernel convention. |
 
@@ -57,8 +57,9 @@ survives with the corrected reason.
 The convention was checked against Burnol's reproducing statement and the
 explicit kernel formula; each direct use was classified by whether it is a
 Hermitian Gram entry or an analytic section/value. HP-95.100 was rederived
-at the exact point where the old diagonal entered. No numerical evaluator
-norms were recomputed, and HP-95.193/.194 remain withdrawn. The corrected
+at the exact point where the old diagonal entered. HP-95.233 subsequently
+rederived the critical-line norm and moment consequence. The original
+HP-95.193/.194 calculations remain withdrawn. The corrected
 HP-95.229 domain criterion and the actual endpoint-tail affine problem are
 separate from this audit. No Lean proof, independent human review, operator
 spectral correspondence, or RH conclusion is claimed.

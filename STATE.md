@@ -14,7 +14,7 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.232 / Campaign XCV
+## Current checkpoint — HP-95.233 / Campaign XCV
 
 **Latest result:** The HP-95.230 audit corrected HP-95.100's use of the
 analytic kernel diagonal as an evaluator norm; its rational-function
@@ -34,6 +34,15 @@ does not settle intersection with `v0+H0^1`. Details:
 `research/operators/HP95-230-hermitian-kernel-orientation-downstream-audit.md`,
 `research/operators/HP95-231-infinite-dimensional-graph-domain-channel.md`,
 and `research/operators/HP95-232-paired-homogeneous-kernel-infinite-dimensional.md`.
+
+The critical-line evaluator estimate was independently rederived after the
+kernel-orientation correction. Its exact norm square is
+`2 Re(E_a'(rho) conjugate(E_a(rho)))`; the differentiated Burnol formula
+gives the corrected `|gamma|^(-1/4) sqrt(log|gamma|) exp(-pi|gamma|/4)`
+upper bound. The resulting fixed-witness dyadic moment still grows, with
+exponent `2M-5/2+epsilon` plus a logarithm even on the RH-conditional
+separated family. The old HP-95.193/.194 exponents are withdrawn. Details:
+`research/operators/HP95-233-corrected-critical-line-evaluator-scale.md`.
 
 **Next:** analyze the actual affine endpoint-tail intersection using this
 infinite-dimensional graph-domain slice, without inferring intersection
@@ -330,6 +339,10 @@ the leading zero density.
 
 ## Prior checkpoint — HP-95.194
 
+The exponents below are superseded by HP-95.233. Its corrected dyadic bound
+is `O(T^(2M-5/2+epsilon) log T)` and remains growing for the optimistic
+source estimate.
+
 Audited known reciprocal-`zeta'` moment bounds against the HP-95.193
 scale-invariant witness criterion. Under RH, the published `J_-1` upper
 bound for well-separated zeros yields a dyadic contribution
@@ -345,12 +358,10 @@ the evaluator-frame and weighted-source routes remain separate.
 
 ## Prior checkpoint — HP-95.193
 
-Burnol's de Branges diagonal gives `d_rho^2=Im(E_a(rho)^2)/gamma` on
-the critical line. Absolute convergence of the explicit structure function
-then yields `d_rho <= C_a |gamma|^(-3/4)e^(-pi|gamma|/4)`. For the HP-95.189
-simple-zero witness, this cancels the Gamma exponential in the normalized
-product, leaving a polynomial factor times `1/|zeta'(rho)|`; uniform
-derivative control is still missing. Details:
+The following diagonal and exponent are withdrawn; see HP-95.233.
+
+The former calculation used `K_Ea(rho,rho)` instead of the Hermitian
+diagonal and yielded an invalid norm bound. Details:
 `research/operators/HP95-193-critical-line-evaluator-scale.md`.
 
 ## Prior checkpoint — HP-95.192

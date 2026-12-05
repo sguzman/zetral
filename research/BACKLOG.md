@@ -386,21 +386,19 @@ with evaluator norms. Independently check support and Gamma tails; raw
 witness growth is insufficient. Details:
 `research/operators/HP95-189-frequency-modulated-witness-leakage.md`.
 
-**HP-95.193 / .194 — Critical-line evaluator scale (reopened):** The
-previous diagonal `K_Ea(rho,rho)` was not the Hermitian norm kernel; the
-norm and normalized-witness bounds are withdrawn. Recompute the diagonal
-from `K_Ea(conjugate(rho),rho)` by taking its removable limit, then redo
-the absolute structure-function estimate and the conditional
-negative-moment calculation. Prerequisites: HP-95.24, .188/.189/.191/.192,
-Burnol Theorem 8, and the Hermitian reproducing-kernel convention.
-Information gain: the first scale-invariant critical-line estimate or a
-derivative-based obstruction. Design: derive resolvent norms, then combine
-with zero derivative bounds; finite samples are diagnostic only.
-Dependencies: finite-cosine resolvent and zeta derivative estimates.
-Acceptance: rigorous blockwise normalized witness/frame bound or a
-rigorous obstruction, with multiplicity cases addressed separately.
-Details: `research/operators/HP95-193-critical-line-evaluator-scale.md` and
-`research/operators/HP95-194-negative-moment-obstruction.md`.
+**HP-95.233 — Corrected critical-line evaluator scale (completed):** The
+Hermitian diagonal is the derivative limit
+`2 Re(E_a'(rho) conjugate(E_a(rho)))`, not the analytic diagonal. The
+explicit structure function and its compact-cosine `O_a(1/t)` tail give
+`||z_rho|| <= C_a |gamma|^(-1/4) sqrt(log(2+|gamma|)) exp(-pi|gamma|/4)`.
+With HP-95.189's polynomial source bound, the normalized fixed-witness
+product is at most `C |gamma|^(M-2) sqrt(log|gamma|)/|zeta'(rho)|`.
+Bui–Florea–Milinovich's RH-conditional separated-family estimate then gives
+a dyadic squared contribution `O(T^(2M-5/2+epsilon) log T)`, which grows
+even for optimistic `M=2+eta`. It does not yield a frame bound; close pairs
+remain outside that theorem. The former HP-95.193/.194 exponents are
+withdrawn. Details:
+`research/operators/HP95-233-corrected-critical-line-evaluator-scale.md`.
 
 **HP-95.195 — Burnol scale phase-density obstruction:** The explicit
 Sonine structure function gives `phi_a(T)=theta(T)-T log(a)+o(1)`. For
@@ -552,24 +550,19 @@ scales where the representative is nonzero and avoid claims about
 resolvents. Next: assess common-space unitary transport. Details:
 `research/operators/HP95-200-weak-escape-of-deficiency-lines.md`.
 
-**HP-95.194 — Negative-moment obstruction for fixed witnesses:** Published
-RH-conditional upper bounds for `sum |zeta'(rho)|^-2` apply to a separated
-subfamily, and the HP-95.193 product still gives a growing dyadic sum even
-under an optimistic `M=2+epsilon` source estimate. Full-family upper bounds
-are unavailable under RH and simplicity alone. This closes one proposed
-route, not the frame question. Next test the scale-one endpoint phase
-condition after the HP-95.195 subunit-scale obstruction.
-Prerequisites: HP-95.193 and Bui–Florea–Milinovich (2024), Theorem 1.1.
-Information gain: distinguishes a valid separated-family conditional
-bound from a full-spectrum claim. Design: audit the moment theorem and
-combine exact dyadic exponents, retaining close-pair cases. Acceptance:
-explicit hypotheses and scope; no full-frame claim from subfamily data.
+**HP-95.194 — Negative-moment obstruction for fixed witnesses (revised):**
+With the corrected HP-95.233 evaluator norm, the separated-family estimate
+still leaves a growing dyadic squared sum, now with exponent
+`2M-5/2+epsilon` and a logarithmic factor. This closes only the fixed-witness
+route using the stated polynomial source estimate; it does not rule out
+better zero-adapted witnesses or a frame bound. Bui–Florea–Milinovich's
+Theorem 1.1 is RH-conditional and does not control close-pair zeros.
 Details: `research/operators/HP95-194-negative-moment-obstruction.md`.
 
 **HP-95.192 — Off-critical evaluator norm bound (closed):** Support and
 Mellin Cauchy give explicit evaluator-norm bounds for `Re(rho)!=1/2`; these
-diverge on the critical line. HP-95.193 supplies the separate critical-line
-bound. Preserve this as a negative boundary-case result. Details:
+diverge on the critical line. HP-95.233 supplies the separate corrected
+critical-line bound. Preserve this as a negative boundary-case result. Details:
 `research/operators/HP95-192-off-critical-evaluator-norm-bound.md`.
 
 **HP-95.191 — Scale-invariant conditioning:** For `d_rho=||z_rho||`,

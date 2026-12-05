@@ -1,13 +1,11 @@
 # HP-95.193 — De Branges kernel controls the critical-line evaluator scale
 
-Date: 2026-12-04. Status: WITHDRAWN pending rederivation after the
-2026-12-05 Hermitian-kernel orientation audit. The displayed
-`K_Ea(rho,rho)` is the analytic two-variable kernel, not the Hermitian norm
-kernel. The correct diagonal requires `K_Ea(conjugate(rho),rho)` and a
-removable diagonal limit. Consequently the evaluator-norm estimate (2) and
-the normalized-witness estimate (3) are not established by this note. The
-calculations below are retained as historical work pending a corrected
-derivation; do not use their conclusions.
+Date: 2026-12-04. Status: the original diagonal and estimates (1)–(3) are
+withdrawn. HP-95.233 rederives the Hermitian diagonal by a removable
+derivative limit and proves a corrected, weaker evaluator-norm bound; it
+also recalculates the fixed-witness exponent. The historical calculations
+below still use the wrong diagonal and must not be used. See
+`research/operators/HP95-233-corrected-critical-line-evaluator-scale.md`.
 
 ## Question
 

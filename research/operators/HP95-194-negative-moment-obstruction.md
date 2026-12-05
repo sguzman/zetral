@@ -1,10 +1,13 @@
 # HP-95.194 — Zeta derivative moments do not close the fixed-witness frame bound
 
-Date: 2026-12-04. Status: DEPENDENCY WITHDRAWN pending rederivation of
-HP-95.193 after the 2026-12-05 Hermitian-kernel orientation audit. The
-published negative-moment estimate is independent and remains valid as
-stated, but deductions (1)–(3) rely on the withdrawn HP-95.193 norm bound
-and are not currently established.
+Date: 2026-12-04. Status: the displayed fixed-witness exponents (1)–(3)
+are withdrawn because they depend on HP-95.193's incorrect kernel
+diagonal. HP-95.233 supplies the corrected estimate: the separated-family
+dyadic contribution is `O(T^(2M-5/2+epsilon) log T)`, still growing even
+for the optimistic `M=2+eta` source bound. Thus the route still fails to
+give a global frame bound, now for the corrected reason. The published
+negative-moment theorem and its separated-family scope are unchanged.
+See `research/operators/HP95-233-corrected-critical-line-evaluator-scale.md`.
 
 ## Question
 
