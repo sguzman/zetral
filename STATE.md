@@ -14,7 +14,18 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.235 / Campaign XCV
+## Current checkpoint — HP-95.236 / Campaign XCV
+
+HP-95.217's second channel is the Toeplitz compression
+`T_(m_L)h=Pi_+(m_L h)` on reflected upper-Hardy data, with unimodular symbol
+`m_L(tau)=exp(-2iLtau)chi(1/2-itau)`. Stirling gives phase
+`tau log(tau/(2pi))-(1+2L)tau-pi/4+O(1/tau)`, so the symbol has no limit at
+infinity and the standard continuous-symbol Fredholm shortcut does not
+apply. This is a reformulation and route limitation only; generalized
+oscillatory-symbol methods remain open. Details:
+`research/operators/HP95-236-toeplitz-form-of-sonine-channel.md`.
+
+## Prior checkpoint — HP-95.235 / Campaign XCV
 
 For `A_L:H0^1 -> L2(0,2L) direct-sum H2_+`, let `B_L=A_L A_L*` and
 `mu_y` be the spectral measure of the exact paired target `y_L`. By polar

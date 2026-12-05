@@ -2,6 +2,17 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.236 — Toeplitz representation of the Sonine channel
+
+The second component of `A_L` is a Toeplitz compression with unimodular
+symbol `m_L=exp(-2iLtau)chi(1/2-itau)` after reflecting the lower-Hardy data.
+Stirling shows its phase grows like `tau log(tau/(2pi))-(1+2L)tau-pi/4`,
+so the symbol has no limit at infinity; the standard continuous-symbol
+Fredholm criterion is unavailable. The compression identity is exact, but
+no range or index result follows. Manual reformulation; no operator
+construction. Details:
+`research/operators/HP95-236-toeplitz-form-of-sonine-channel.md`.
+
 ## HP-95.235 — Resolvent spectral criterion for exact range
 
 With `B_L=A_L A_L*` and target spectral measure `mu_y`, exact paired range

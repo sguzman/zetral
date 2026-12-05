@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — HP-95.236 Toeplitz form of the shifted Sonine channel
+
+Recast the second paired channel as a Toeplitz compression with a
+unimodular gamma-factor symbol after Hardy reflection. Stirling shows the
+symbol has no limit at infinity, so the standard continuous-symbol
+Fredholm shortcut does not apply. The exact compression identity adds a
+useful operator form but no range/index conclusion; generalized oscillatory
+symbol methods remain open. Details:
+`research/operators/HP95-236-toeplitz-form-of-sonine-channel.md`.
+
 ## 2026-12-05 — HP-95.235 spectral criterion for exact paired range
 
 Reformulated exact paired-range membership using the spectral measure of

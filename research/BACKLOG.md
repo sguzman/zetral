@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.236 — Toeplitz form and Fredholm-route limitation (completed):**
+The shifted Sonine component is `T_(m_L)h=Pi_+(m_L h)` on reflected
+upper-Hardy data with unimodular gamma-phase symbol. Its phase has no limit
+at infinity, excluding direct use of the standard continuous-symbol
+Fredholm criterion; generalized oscillatory Toeplitz methods remain open.
+Next analyze the defect/range on the reflected Sobolev domain jointly with
+the compact interval channel. No index result. Details:
+`research/operators/HP95-236-toeplitz-form-of-sonine-channel.md`.
+
 **HP-95.235 — Resolvent spectral range criterion (completed):** For
 `B_L=A_LA_L*` and the paired target's spectral measure `mu_y`, exact range
 membership is equivalent to finiteness of `integral t^-1 d mu_y(t)` near
