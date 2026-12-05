@@ -1,5 +1,16 @@
 # Research state
 
+## Literature watch — 2026-12-05
+
+The Alpöge/Claude Lean formalization claiming RH and Dirichlet GRH has
+independent build, axiom, and multiple-kernel verification records. A
+separate human-readable guide remains incomplete in its derivation of the
+central prime-sum estimate; a later arXiv paper claims a written proof and
+has not been audited here. The parked Alpöge-integration campaign stays
+parked; this does not solve Zetral's Hilbert–Pólya construction problem.
+Evidence and careful status distinctions:
+literature/rh-lean-proof-watch-2026-12-05.md.
+
 ## Current checkpoint — HP-95.240 / Campaign XCV
 
 The HP-95.239 high-frequency approximate-kernel sequence admits a direct

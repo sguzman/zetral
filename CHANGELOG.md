@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-05 — External RH formal-proof literature watch
+
+Recorded the Alpöge/Claude RH and Dirichlet-GRH Lean release, independent
+kernel verification records, and the separate written-proof status. The
+parked integration campaign remains inactive and HP-95 remains the active
+research direction. Details and sources:
+literature/rh-lean-proof-watch-2026-12-05.md.
+
 ## 2026-12-05 — HP-95.240 quantitative paired soft-mode rate
 
 Refined the HP-95.239 approximate-kernel sequence with a direct Fourier
