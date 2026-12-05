@@ -6,6 +6,23 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.218 — Coupled adjoint obstruction for the paired target:** Solve the
+distributional support equation `supp F^{-1}(Z Fourier(phi_0)+2 pi J_L psi)
+subset (-infinity,0]` with `phi != 0`, then evaluate the HP-95.217 target
+pairing. Existing evidence is the exact adjoint characterization and the
+negative result that `phi=0` adjoint nulls pair orthogonally with the lower
+Hardy baseline. Hypothesis to test: a coupled null with nonzero target pairing
+may rule out even approximate cancellation. Prerequisites: HP-95.215's
+multiplier domain and HP-95.217's paired map and Fourier conventions.
+Expected information gain: one such pair proves nonmembership in the range
+closure; proving all pairings vanish proves closure membership only.
+Design: derive necessary support/Hardy constraints and try explicit analytic
+ansätze; numerical exploration may suggest candidates but cannot certify one.
+Dependencies: HP-95.217/.218. Acceptance: rigorously verify a coupled null and
+convergent nonzero pairing, or prove all target pairings vanish. Exact range
+membership remains a separate question. Record failed ansätze and audit
+conjugation and `2 pi` normalization.
+
 **HP-95.217 — Paired Hardy/annihilator target range:** In shifted half-line
 coordinates, `c in K_a` requires both `G` and
 `J_LG=exp(-2iLtau)chi(1/2-i tau)G(-tau)` to be lower-Hardy. For the

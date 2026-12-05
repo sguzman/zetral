@@ -2,6 +2,21 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.218 — Distributional adjoint test for the paired range
+
+For the HP-95.217 paired map, `(phi, psi)` is in the adjoint kernel exactly
+when the inverse Fourier distribution of `Z Fourier(phi_0)+2 pi J_L psi` is
+supported in `(-infinity,0]`. The target pairing is an exact criterion for
+membership in the range closure; a nonzero pairing rules out approximate
+solutions, while universal vanishing does not establish exact solvability.
+Pure Sonine-side adjoint nulls pair to zero, so any obstruction must couple
+the two channels. No coupled null or target membership decision is known.
+Details: `research/operators/HP95-218-adjoint-test-for-paired-range.md`.
+
+**Next:** seek a coupled adjoint-null pair with nonzero target pairing, or
+prove all such pairings vanish; if they vanish, investigate exact range
+membership separately and retain source, parity, and generator-domain gates.
+
 ## HP-95.217 — Sonine as a second shifted Hardy condition
 
 Under the half-line normalization, `c in K_a` is exactly the pair of

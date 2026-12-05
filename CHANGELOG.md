@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — HP-95.218 paired-range adjoint criterion
+
+Derived the adjoint-kernel test for the paired Hardy/annihilator map as a
+distributional support condition, and separated range-closure membership
+from exact solvability. Pure Sonine-side adjoint nulls cannot obstruct the
+specific baseline target; any obstruction must couple both channels. No
+coupled obstruction, range decision, operator, or spectral correspondence
+was obtained. See `research/operators/HP95-218-adjoint-test-for-paired-range.md`.
+
 ## 2026-12-05 — HP-95.217 Sonine support as a second Hardy condition
 
 Translated both physical and cosine-transform support gaps to the positive
