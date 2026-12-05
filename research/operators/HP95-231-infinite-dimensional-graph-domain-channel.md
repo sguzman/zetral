@@ -47,6 +47,9 @@ infinite-dimensional.
 This is stronger than the nonzero statement in HP-95.229 and is not an
 inference from `dim(C_a)=infinity` alone: the proof uses the explicit
 two-equation domain criterion and the finite-dimensional complement `U_a`.
+By the `3/8` critical-line growth bound for zeta, this generator-domain
+slice is contained in the zeta-weighted multiplier domain used by HP-95.222;
+no reverse inclusion follows.
 
 ## Limits and next question
 

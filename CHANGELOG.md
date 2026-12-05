@@ -31,12 +31,18 @@ independent human verification. Details are in the HP-95.230 and .231 notes.
 
 ## 2026-12-05 — HP-95.232 paired homogeneous kernel
 
-Combined HP-95.222's generic-scale unitary channel identification with
-HP-95.231 to prove `ker(Atilde_L)` is infinite-dimensional at common generic
-scales. Updated HP-95.220 to remove the stale claim that kernel size is
-unknown. The exact target remains a question of intersection with the
-specific affine endpoint-tail class; dimension alone supplies no answer.
-This is a manual corollary, not an independently reviewed or formal proof.
+Combined HP-95.222's generic-scale channel identification with HP-95.231.
+The frequency-generator-domain slice embeds in the zeta-weighted multiplier
+domain by the `3/8` critical-line growth bound, proving
+`ker(Atilde_L)` infinite-dimensional at common generic scales. Only the
+inclusion is proved; no reverse or onto identification is claimed.
+Updated HP-95.220 accordingly. The exact target remains a question of
+intersection with the specific affine endpoint-tail class; dimension alone
+supplies no answer. Manual corollary, not independently reviewed or formal.
+An initial wording incorrectly identified the two multiplier domains; the
+correction now states only the inclusion justified by zeta's growth.
+The included generator-domain subspace maps into `H0^1`, so any exact affine
+solution, if one exists, has an infinite-dimensional family of translates.
 
 ## 2026-12-05 — HP-95.229 corrected finite evaluator domain criterion
 

@@ -53,10 +53,19 @@ problem for an explicit homogeneous channel space. HP-95.219 shows the
 distance of `v0+H0^1` to `K_L` is zero in the output seminorm induced by
 `Atilde_L`; it does not show that the intersection is nonempty. HP-95.222
 identifies `K_L` at common generic scales with the multiplier-domain part of
-`C_a`, and HP-95.231 proves that part is infinite-dimensional. Consequently
-HP-95.232 proves `K_L` itself is infinite-dimensional on those scales. This
-removes triviality or finite dimension of the homogeneous kernel as an
-obstruction, but gives no intersection with the particular affine translate.
+`C_a`. HP-95.231 proves the frequency-generator-domain slice of `C_a` is
+infinite-dimensional. The convexity bound
+
+    |zeta(1/2+i tau)| <= C(1+|tau|)^(3/8)
+
+embeds that slice in HP-95.222's zeta-weighted multiplier domain.
+Consequently HP-95.232 proves `K_L` itself is infinite-dimensional on those
+scales. This removes triviality or finite dimension of the homogeneous
+kernel as an obstruction, but gives no intersection with the particular
+affine translate. HP-95.232 also shows
+`ker(Atilde_L) intersect H0^1(0,infinity)` is infinite-dimensional. Hence,
+if the target affine intersection exists, its solution set is
+infinite-dimensional; this is conditional nonuniqueness, not existence.
 The source moments, parity, separate operator domains, full generator
 domain, and spectral correspondence remain additional gates. This is a
 manual functional-analytic reduction, not a Lean proof, independent human

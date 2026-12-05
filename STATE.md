@@ -28,9 +28,13 @@ for finite evaluator sums, at most two further constraints to remove
 Lean-checked or independently human-reviewed. This is a linear homogeneous
 slice result; it does not decide the prescribed endpoint-tail affine
 intersection. At common generic scales, HP-95.222 identifies the paired
-map's homogeneous kernel with this multiplier-domain channel; HP-95.232
-therefore proves `ker(Atilde_L)` is infinite-dimensional there. This still
-does not settle intersection with `v0+H0^1`. Details:
+map's homogeneous kernel with the zeta-weighted multiplier-domain channel.
+HP-95.231's frequency-domain slice embeds in that channel by the `3/8`
+critical-line zeta bound, so HP-95.232 proves `ker(Atilde_L)` is
+infinite-dimensional there. Only this inclusion, not a reverse inclusion,
+is proved. Its generator-domain image lies in `H0^1`, so any affine
+intersection, if it exists, has infinite-dimensional freedom; existence is
+still unsettled. Details:
 `research/operators/HP95-230-hermitian-kernel-orientation-downstream-audit.md`,
 `research/operators/HP95-231-infinite-dimensional-graph-domain-channel.md`,
 and `research/operators/HP95-232-paired-homogeneous-kernel-infinite-dimensional.md`.

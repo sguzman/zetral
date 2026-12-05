@@ -15,11 +15,13 @@ injective. This still does not decide the endpoint-tail affine intersection.
 Details: `research/operators/HP95-231-infinite-dimensional-graph-domain-channel.md`.
 
 **HP-95.232 — Paired homogeneous kernel dimension (completed):** At the
-common generic scales in HP-95.223, the HP-95.222 unitary channel
-identification carries `C_a intersect Dom(A_0)` onto
-`ker(Atilde_L)`. Hence that exact kernel is infinite-dimensional. This
-removes its triviality or finite dimension as an obstruction but says
-nothing about intersection with `v0+H0^1`. Details:
+common generic scales in HP-95.223, HP-95.222 identifies
+`ker(Atilde_L)` with the zeta-weighted multiplier-domain part of `C_a`.
+The frequency-generator-domain slice from HP-95.231 embeds in that space
+by the `3/8` critical-line growth bound for zeta, so the paired kernel is
+infinite-dimensional. Its image also lies in `H0^1`, so if the affine
+intersection exists then it is infinite-dimensional; this gives no existence
+result. Details:
 `research/operators/HP95-232-paired-homogeneous-kernel-infinite-dimensional.md`.
 
 **HP-95.230 — Hermitian kernel orientation audit (completed):** The
