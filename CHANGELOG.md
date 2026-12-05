@@ -1,5 +1,36 @@
 # Research history
 
+## 2026-12-05 — HP-95.215 baseline zeta multiplier domain
+
+Proved the explicit HP-95.213 Hardy tail has
+`conjugate(Z)G0 in L2(R)`: the leading term is controlled by Ingham's
+classical fourth moment after a dyadic `t^-2` weight, and the remaining
+pole-subtraction term is handled by convexity. The baseline annihilator
+defect is therefore a well-defined `L2` inverse transform. This does not
+solve its interval restriction or the Sobolev/Sonine correction problem.
+Details: `research/operators/HP95-215-baseline-multiplier-domain.md`.
+
+## 2026-12-05 — HP-95.214 affine Hardy–Sobolev solution class
+
+Classified every support-only solution of the endpoint tail equation as the
+canonical HP-95.213 solution plus the Fourier transforms of
+`H0^1(0,infinity)`. The zero trace follows because `tau` times the difference
+is square-integrable, so its zero extension has an `L2` weak derivative.
+This gives the exact regular freedom for later range analysis, while leaving
+the zeta multiplier, annihilator and Sonine constraints unresolved. Details:
+`research/operators/HP95-214-affine-hardy-cancellation-class.md`.
+
+## 2026-12-05 — HP-95.213 support-only Hardy tail construction
+
+Subtracted the unique lower-half-plane pole of the zeta endpoint defect and
+divided by a zero-free lower-half-plane Cauchy factor. A uniform convexity
+bound proves the resulting transform lies in `H2(C_-)`; the endpoint tail
+then has an exact `L2` remainder for every endpoint pair. This eliminates
+support-only Hardy membership as an obstruction. The Sonine condition,
+interval annihilator and full domain remain unresolved, so this constructs
+no operator or Green-trace witness. Details:
+`research/operators/HP95-213-support-only-hardy-tail-is-solvable.md`.
+
 ## 2026-12-05 — HP-95.212 half-line Hardy normalization
 
 Translated the source and complementary channel by the support edge. The

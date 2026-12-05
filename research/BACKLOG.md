@@ -6,18 +6,55 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**HP-95.215 — Baseline annihilator defect and correction range:** The
+canonical HP-95.213 tail satisfies `conjugate(Z)G0 in L2(R)` by the
+classical fourth-moment estimate, so its annihilator defect on `(0,2L)` is
+well-defined. Question: can a multiplier-domain-safe `H0^1` perturbation
+cancel that defect while meeting `c in K_a`? Prerequisites:
+HP-95.14/.174/.212–.215. Expected information gain: a preimage would supply
+the first exact coupled channel candidate; a range obstruction may yield
+separate domain regularity. Design: identify the baseline inverse transform,
+then characterize the weighted `H0^1` multiplier domain and restricted
+Sonine range. Dependencies: exact Fourier convention, Ingham fourth moment,
+Sonine Fredholm data. Acceptance: exact domain vector or rigorous range
+obstruction, independently checked; finite projections alone do not pass.
+Details: `research/operators/HP95-215-baseline-multiplier-domain.md`.
+
+**HP-95.214 — Annihilator range on the affine Sobolev class:** All
+support-only endpoint-tail solutions are `G0+Fourier(H0^1(0,infinity))` by the
+exact Fourier/Sobolev classification in
+`research/operators/HP95-214-affine-hardy-cancellation-class.md`.
+Question: does the interval annihilator have the required range on this
+affine class after intersecting with the Sonine condition `c in K_a`?
+Prerequisites: HP-95.14/.174/.212/.213/.214. Expected information gain: an
+exact preimage gives the missing channel correction; a range obstruction
+could prove separate domain regularity. Design: characterize the domain of
+the zeta multiplier first, then study the interval restriction map on the
+Sobolev perturbations, seeking counterexamples to any automatic range claim.
+HP-95.215 verifies the baseline product but not perturbation products.
+Dependencies: Sonine Fredholm characterization and HP-95.174 domain
+equivalences. Acceptance: an actual admissible domain vector or a theorem
+forcing separate regularity, independently checked. Approximate
+cancellation is insufficient.
+
+**HP-95.213 — Joint Sonine/annihilator range:** The support-only Hardy
+quotient is solved affirmatively for every endpoint pair by the pole-
+subtracted construction in
+`research/operators/HP95-213-support-only-hardy-tail-is-solvable.md`.
+Question: does the prescribed Hardy tail exist? Yes, as proved in HP-95.213.
+It remains necessary to impose the interval annihilator and `c in K_a`.
+The admissible multiplier domain is not yet known. Details and limitations:
+`research/operators/HP95-213-support-only-hardy-tail-is-solvable.md`.
+
 **HP-95.212 — Half-line Wiener–Hopf test:** Translation by the support edge
 puts the source and annihilator gap on `(0,2L)`. The shifted channel
 transform `G` is lower-Hardy, the annihilator is
 `F^(-1)[conjugate(Z)G]=0` on that interval, and smooth endpoint data impose
 `tau G+Z(alpha-beta exp(-2iLtau))/i in L2` at high frequencies. This is an
-exact reformulation, not a solution; `c in K_a` remains an independent
-constraint. Prerequisites: HP-95.14/.174/.209. Information gain: a Hardy or
-Wiener–Hopf obstruction could eliminate the coupled endpoint branch, while
-an exact admissible factor would supply the missing channel tail. Design:
-first test Hardy quotient membership, then impose the interval annihilator
-and Sonine condition. Acceptance: exact obstruction or admissible pair;
-do not infer existence from Hardy membership alone. Details:
+exact reformulation; `c in K_a` remains independent. Prerequisites:
+HP-95.14/.174/.209. Design: test Hardy quotient membership, then impose the
+interval annihilator and Sonine condition. The first test is resolved in
+HP-95.213. Details:
 `research/operators/HP95-212-half-line-hardy-normalization.md`.
 
 **HP-95.211 — Complementary-channel moment range:** For every actual

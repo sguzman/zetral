@@ -2,6 +2,55 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.215 — Baseline zeta multiplier domain
+
+For the explicit HP-95.213 solution, expand
+`conjugate(Z)G0=-[|Z|^2 Q/i + c conjugate(Z)/(tau+i/2)]/(tau-i)`.
+Ingham's fourth-moment estimate makes the leading term square-integrable
+after division by `tau`; the other term follows from convexity. Thus
+`conjugate(Z)G0 in L2(R)`, and its interval inverse transform is an
+ordinary `L2` restriction. This only validates the multiplier for the
+baseline: the interval annihilator, Sonine membership, and full domain are
+still open. Details:
+`research/operators/HP95-215-baseline-multiplier-domain.md`.
+
+**Next:** determine the interval restriction of this baseline defect and
+test if a multiplier-domain-safe `H0^1` perturbation can cancel it while
+remaining in `K_a`.
+
+## HP-95.214 — Affine Hardy–Sobolev solution class
+
+For a fixed endpoint defect and one HP-95.213 solution `G0`, every lower-
+Hardy solution of `tau G+F in L2(R)` is exactly
+`G0+Fourier(H0^1(0,infinity))`. The difference has `tau H in L2`, which under
+inverse Fourier transform is precisely an H1 zero extension and hence a
+zero-trace half-line function. This identifies the full regular freedom
+available to meet further constraints. The baseline multiplier is in `L2`
+by HP-95.215; the perturbation multiplier domain, annihilator and Sonine
+conditions are not shown. Details:
+`research/operators/HP95-214-affine-hardy-cancellation-class.md`.
+
+**Next:** analyze the annihilator map on this affine class. HP-95.215 shows
+the baseline product is in `L2`; the multiplier domain of perturbations
+and the Sonine intersection remain open.
+
+## HP-95.213 — Support-only Hardy cancellation
+
+After subtracting the sole lower-half-plane zeta pole at `z=-i/2`, the
+quotient `G(z)=-[Z(z)(alpha-beta exp(-2iLz))/i +
+(alpha-exp(-L)beta)/(z+i/2)]/(z-i)` belongs to `H2(C_-)`. The uniform
+vertical-line estimate uses the classical convexity exponent `3/8` on
+`1/2<=Re(1/2+iz)<=5/4` and absolute convergence beyond it. On the real axis
+it satisfies the endpoint tail condition exactly modulo an `L2` remainder.
+Thus the lower-Hardy support condition by itself permits every endpoint
+pair. The Sonine constraint, interval annihilator and full generator domain
+remain unsolved; this is not an operator witness. Full argument:
+`research/operators/HP95-213-support-only-hardy-tail-is-solvable.md`.
+
+**Next:** parameterize the full freedom in the Hardy tail solutions before
+testing the interval annihilator. HP-95.214 completes that parameterization;
+the multiplier domain is still required.
+
 ## HP-95.212 — Half-line Hardy normalization
 
 Translate `I=(-L,L)` by `L`: the source becomes `g` on `(0,2L)`, and the
@@ -14,8 +63,9 @@ high-frequency defect is
 coordinate model only; the Sonine constraint `c in K_a` remains essential.
 Details: `research/operators/HP95-212-half-line-hardy-normalization.md`.
 
-**Next:** determine whether the lower-Hardy support condition permits the
-required tail, then impose the exact annihilator and Sonine constraints.
+**Resolved subquestion:** HP-95.213 shows lower-Hardy support alone permits
+the tail for every endpoint pair. The exact annihilator and Sonine
+constraints remain open.
 
 ## HP-95.211 — Trace carried by the complementary-channel output
 
