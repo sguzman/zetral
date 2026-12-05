@@ -21,8 +21,19 @@ the homogeneous kernel by Hardy/Sonine support and interval annihilation,
 attempt an explicit construction, and seek uniqueness or obstruction
 counterexamples. Numerical results may suggest a form but cannot establish
 intersection. Acceptance: exhibit a rigorously verified element of the
-intersection or prove it empty, then check HP-95.174 gates for a positive
-result. Preserve the known closure result.
+intersection or prove it empty. HP-95.224 shows an exact nonzero-endpoint
+solution at a common generic scale automatically supplies the source and
+parity gates and yields a pure-Green witness. Preserve the known closure
+result.
+
+**HP-95.224 — Conditional transfer to a pure-Green witness:** Constructed
+smooth sources with arbitrary nonzero endpoint pairs and both zero moments;
+the `3/8` critical-line bound puts them in `D_a` while their endpoint traces
+exclude `H0^1`. Any exact paired preimage at a common generic scale then
+cancels the full generator tail and, by parity projection, meets the
+HP-95.172 pure-Green criterion. This does not produce the exact preimage.
+Acceptance: apply only after exact paired membership is established. Details:
+`research/operators/HP95-224-source-and-parity-transfer.md`.
 
 **HP-95.222 — Identify the paired kernel with the evaluator-orthogonal
 Sonine channel:** At HP-95.174 generic scales, the homogeneous kernel is the
@@ -34,8 +45,9 @@ orthogonality to all of `P_a`. Existing evidence: HP-95.174, .217, .220, and
 the explicit phase/interval calculation in .222. Test whether the prescribed
 tail is attainable in this `C_a` slice; an exact element advances the
 candidate, while a nonintersection theorem rules out this paired route.
-Acceptance: prove membership or nonmembership without numerical inference,
-then separately check the HP-95.172/.174 `K0` plus `C_a` domain cancellation.
+Acceptance: prove membership or nonmembership without numerical inference;
+HP-95.224 supplies the conditional source, parity, and summed-domain transfer
+from any exact nonzero-endpoint solution.
 Details: `research/operators/HP95-222-kernel-as-evaluator-orthogonal-sonine-channel.md`.
 
 **HP-95.223 — Common generic-scale prerequisite:** Verified that the

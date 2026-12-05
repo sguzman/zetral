@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-05 — HP-95.224 conditional source/parity transfer
+
+Proved that any exact nonzero-endpoint paired solution at a common generic
+scale can be completed with a smooth source satisfying both zero moments,
+then projected to a pure-Green parity witness. This isolates exact paired
+membership as the remaining existence bottleneck; approximate solutions do
+not suffice. See
+`research/operators/HP95-224-source-and-parity-transfer.md`.
+
 ## 2026-12-05 — HP-95.223 common generic-scale audit
 
 Intersected the complement of HP-95.104's countable exceptional set with

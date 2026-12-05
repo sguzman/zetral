@@ -14,7 +14,7 @@ only needs pointwise nonvanishing. Details:
 `research/positivity/B1-26-quantitative-finite-height-profile.md` and
 `research/CAMPAIGN-97.md`.
 
-## Current checkpoint — HP-95.222 / Campaign XCV
+## Current checkpoint — HP-95.224 / Campaign XCV
 
 **Next:** continue the HP-95 operator route toward the actual Green-trace
 range, retaining its domain and spectral-correspondence gaps. HP-95.213
@@ -37,12 +37,14 @@ extension. HP-95.220 reduces exact membership to an affine intersection with
 the homogeneous kernel; HP-95.222 identifies that kernel at generic scales
 with the multiplier-domain part of the evaluator-orthogonal Sonine channel
 `C_a=K_a intersect P_a^perp`. The prescribed endpoint-tail intersection is
-undetermined. Even an exact `C_a` element still needs the `K0` source and
-summed generator-domain cancellation from HP-95.172/.174. HP-95.223 proves
-the source-density and parity hypotheses hold simultaneously on a dense,
-full-measure set, without excluding any particular parameter. Source moments,
-parity, separate operator domains, and the full generator domain remain
-unchecked. No operator or spectral correspondence has been constructed.
+undetermined. HP-95.224 proves that any exact nonzero-endpoint solution at
+a common generic scale can be paired with a smooth zero-moment source and
+projected to a pure-Green parity witness with the required summed-domain
+cancellation. Exact paired membership remains unresolved. HP-95.223 proves
+the source-density and parity hypotheses hold
+simultaneously on a dense, full-measure set, without excluding any particular
+parameter. These transfer conclusions are conditional; no actual witness,
+operator, or spectral correspondence has been constructed.
 
 ## Prior checkpoint — B1-25 / Campaign XCVI
 

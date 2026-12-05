@@ -2,6 +2,23 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.224 — Conditional source and parity transfer
+
+For any nonzero endpoint pair, construct a smooth source with those endpoint
+values and both zero Mellin moments by correcting two independent interior
+bump moments. It lies in the weighted source space and outside the zero-trace
+domain. At a common generic scale, any exact HP-95.217 paired preimage then
+gives a Sonine evaluator-orthogonal channel, cancels the full generator tail,
+and yields a pure-Green witness in at least one parity sector by the
+HP-95.172 decomposition. This is conditional: HP-95.219/.221 approximate
+preimages do not suffice, and exact paired membership remains open. Details:
+`research/operators/HP95-224-source-and-parity-transfer.md`.
+
+**Next:** continue the exact affine intersection with the multiplier-domain
+slice of `C_a`; a single exact nonzero endpoint solution on the common
+generic set would settle the source/parity transfer and establish a
+pure-Green domain witness.
+
 ## HP-95.223 — Common generic-scale set audit
 
 The source-density hypothesis from HP-95.104 and the open-dense,
@@ -12,9 +29,9 @@ nonvacuous. This does not identify the exceptional set or certify any
 prescribed parameter. Details:
 `research/operators/HP95-223-common-generic-scale-set.md`.
 
-**Next:** pursue the affine intersection inside the multiplier-domain part
-of `C_a`; generic existence of a scale does not supply an intersection
-element.
+**Resolved conditionally in HP-95.224:** once an exact paired solution at a
+common generic scale exists, source moments and a matching parity witness
+follow. Exact affine intersection remains the missing step.
 
 ## HP-95.222 — Homogeneous kernel as the evaluator-orthogonal Sonine channel
 
@@ -23,15 +40,17 @@ HP-95.220 is `C_a=K_a intersect P_a^perp` restricted to the
 `conjugate(Z)C_c in L2` multiplier domain. The shift `G=exp(-iLtau)C_c`
 turns its interval annihilator `(0,2L)` into `q_c=0` on `(-L,L)`; the paired
 Hardy conditions are exactly `c in K_a`. Exact range membership is therefore
-an endpoint-tail affine intersection with the existing `C_a` channel.
-This does not solve the intersection or the separate `K0` plus `C_a`
-generator-domain cancellation required by HP-95.172/.174. Details:
+an endpoint-tail affine intersection with the existing `C_a` channel. An
+arbitrary `C_a` element alone does not ensure the separate `K0` plus `C_a`
+generator-domain cancellation. HP-95.224 proves that an exact paired
+endpoint-tail solution supplies that cancellation at a common generic
+scale. The intersection itself remains open. Details:
 `research/operators/HP95-222-kernel-as-evaluator-orthogonal-sonine-channel.md`.
 
 **Resolved prerequisite in HP-95.223:** the generic set where the source and
 parity hypotheses both hold is dense and full measure. Exact endpoint-tail
-membership in the multiplier-domain part of `C_a` and the independent
-summed-domain cancellation remain open.
+membership in the multiplier-domain part of `C_a` remains open. HP-95.224
+handles the summed-domain cancellation conditionally on such exact membership.
 
 ## HP-95.221 — Half-line multiplier graph core
 
@@ -60,11 +79,11 @@ functions in the multiplier graph domain. HP-95.219 gives zero output
 distance but does not prove this affine intersection is nonempty. Details:
 `research/operators/HP95-220-exact-range-as-affine-kernel-intersection.md`.
 
-**Resolved formulation in HP-95.221/.222:** the restricted and extended maps
-have the same range closure, and at generic scales the homogeneous kernel is
-the multiplier-domain part of `C_a=K_a intersect P_a^perp`. The exact affine
-intersection remains open; any positive result must still pass the HP-95.174
-source, parity, and full-domain gates.
+**Resolved formulation in HP-95.221/.222/.224:** the restricted and extended
+maps have the same range closure, and at generic scales the homogeneous
+kernel is the multiplier-domain part of `C_a=K_a intersect P_a^perp`. An
+exact nonzero-endpoint affine intersection yields a pure-Green witness by
+HP-95.224. The intersection remains open.
 
 ## HP-95.219 — Paired target is in the range closure
 
