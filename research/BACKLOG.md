@@ -4423,7 +4423,9 @@ Campaign file: `research/CAMPAIGN-92.md`.
 
 **Result (2026-12-05):** The proof chain passes. Genuine nonzero poles rule out abscissa `-infinity`; poles with real parts approaching the supremum force the abscissa to equal it even when unattained. Normal convergence makes the meromorphic series regular at the positive real supremum, contradicting the nonnegative Laplace singularity principle. No gap was found. The explicit finite-abscissa justification is an expository strengthening, not a new theorem. Details: `research/positivity/B1-25-landau-edge-audit.md` and `research/CAMPAIGN-96.md`.
 
-### B1-26 / XCVII — Quantitative finite-height Baire profile (ready)
+### B1-26 / XCVII — Quantitative finite-height Baire profile (closed at scope)
+
+Campaign file: `research/CAMPAIGN-97.md`.
 
 - **Question / hypothesis:** Can one choose a zero-independent smooth profile in a fixed support interval whose bilateral Laplace transform is uniformly bounded away from zero for every centered zero with `|Im rho|<=T`, with explicit dependence on `T` and support radius?
 - **Prerequisites:** B1-24's Baire profile construction; compact-support Fourier/Laplace transform; elementary cosine lower bounds.
@@ -4432,6 +4434,15 @@ Campaign file: `research/CAMPAIGN-92.md`.
 - **Dependencies:** Only the critical-strip bound `0<Re rho<1`; no zero ordinates or RH assumption should enter the finite-range lower bound.
 - **Acceptance:** Prove a uniform finite-`T` lower bound and explicit derivative/norm estimates, then state rigorously whether the bounds can cover all heights with one fixed profile. Finite-range nonvanishing alone cannot replace Baire's all-zero condition.
 - **Verification:** Check bump normalization, support, exponent sign, and uniform cosine bound; exact inequalities preferred. No numerical zero data.
+
+**Result (2026-12-05):** With `delta=min(d/2,1/(2(T+1)))`, a normalized
+positive bump satisfies `|H_h(-z_rho)| >= (7/8)exp(-delta/2)` uniformly on
+the centered zeros with `|Im rho|<=T`. Its `m`th derivative norms grow as
+`delta^-m`, `delta^(-m-1/2)`, and `delta^(-m-1)` in L1, L2, and L-infinity.
+For any one fixed C1 profile, integration by parts gives a uniform
+`O_h(1/|gamma|)` upper bound, so no fixed profile can be uniformly bounded
+below on the infinite zero sequence. This does not obstruct pointwise Baire
+nonvanishing. Full proof: `research/positivity/B1-26-quantitative-finite-height-profile.md` and `research/CAMPAIGN-97.md`.
 
 ### XCIII / HP-01 — Arithmetic finite-matrix spectral transfer (closed at audit scope)
 

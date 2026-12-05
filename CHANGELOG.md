@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — B1-26 finite-height profile bounds
+
+Constructed a zero-independent positive smooth profile with explicit
+transform lower bound `(7/8)exp(-delta/2)` for all centered zeros up to height
+`T`, where `delta=min(d/2,1/(2(T+1)))`. Its derivative norms grow with `T`.
+Integration by parts proves that any fixed compactly supported C1 profile
+has transform `O_h(1/|gamma|)` along high ordinates, so finite-height lower
+bounds cannot yield a fixed all-zero lower bound. B1-24 needs only pointwise
+nonvanishing. Details: `research/positivity/B1-26-quantitative-finite-height-profile.md`.
+
 ## 2026-12-05 — B1-25 fixed-window Landau argument audit
 
 Independently checked the B1-24 fixed-width RH criterion's Baire profile,
