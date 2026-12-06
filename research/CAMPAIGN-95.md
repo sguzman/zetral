@@ -316,6 +316,21 @@ index checks. Full proof and source scope:
 nonzero zero-jet witness with a controlled projection remainder; then
 continue toward a true spectral correspondence.
 
+## HP-95.258 — Canonical minimal graph-norm trace witness
+
+The generic nonzero trace functional has a graph-Riesz representative. It is
+the first component of the orthogonal projection of `(-i q_a,q_a)` onto
+`Graph(T0) subset E0 direct-sum E0`. Dividing it by its squared graph norm
+gives the unique minimum-graph-norm domain vector with normalized trace one.
+This makes the existential coupled witness canonical and gives an exact
+variational target for future source-coordinate approximation. Its projection
+is not evaluated, and no effective lower bound or zero-jet value is known.
+Details: `research/operators/HP95-258-canonical-minimal-trace-witness.md`.
+
+**Next:** derive the variational projection equation in HP-95.174's
+weighted-frequency coordinates; seek a graph-norm convergent scheme with a
+remainder bound, or a rigorously nonzero indexed zero-jet value.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

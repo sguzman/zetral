@@ -170,7 +170,7 @@ not Lean-checked or independently human-reviewed. Details:
 Next use HP-95.174's exact weighted-frequency annihilator/cancellation
 system to rule out the split or construct an exact coupled pair.
 
-## Current checkpoint — HP-95.257 / Campaign XCV
+## Prior checkpoint — HP-95.257 / Campaign XCV
 
 Ruled out the zero-trace branch on the common generic scale set. If the trace
 vanished, HP-95.256 forces the restriction to `C=K_a intersect P_a^perp`
@@ -187,6 +187,20 @@ reviewed. Details: `research/operators/HP95-257-no-reducing-sonine-subspace.md`.
 Next construct an explicit coupled domain vector or indexed zero-jet witness,
 then select the next operator campaign without claiming a zeta spectral
 correspondence.
+
+## Current checkpoint — HP-95.258 / Campaign XCV
+
+Used the nonzero generic Green-coordinate functional and the closed graph of
+`T0` to define its graph-Riesz representative as the product-space projection
+of `(-i q_a,q_a)` onto `Graph(T0)`. Normalizing this representative gives
+the unique minimum-graph-norm vector in `Dom(T0)` with Green coordinate one.
+This is a canonical abstract coupled-domain witness, not a computed source
+profile, quantitative lower bound, or zero-jet evaluation. Manual Hilbert
+space argument; no Lean or independent human review. Details:
+`research/operators/HP95-258-canonical-minimal-trace-witness.md`.
+Next derive the graph projection in HP-95.174 weighted-frequency coordinates
+or obtain a rigorous convergent approximation; finite Hilbert-space
+projections without graph-norm remainder bounds do not suffice.
 
 ## Prior checkpoint — HP-95.253 / Campaign XCV
 

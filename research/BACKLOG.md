@@ -26,6 +26,31 @@ and HP-95.256's self-adjointness implication. It proves existence of a
 nonzero trace vector, but does not identify one explicitly or settle
 exceptional scales. Details: HP-95.242/.254/.256/.257. Next construct an
 explicit domain vector or zero-jet witness with controlled projection error.
+HP-95.258 now gives a canonical abstract witness: the normalized graph-Riesz
+representative of the trace. It does not evaluate the projection or supply an
+effective bound. Next derive its variational equation in weighted-frequency
+coordinates and seek graph-norm error control; keep explicit zero-jet
+evaluation as an alternate route.
+
+- **HP-95.258 follow-up question:** can the product-space graph projection
+  `P_(Graph(T0))(-i q_a,q_a)` be represented or approximated in the
+  HP-95.174 weighted-frequency model with a certified graph-norm remainder?
+- **Hypothesis:** a source-coordinate variational formulation may expose
+  coercivity or compactness absent from the bare graph-projection definition;
+  this is unverified.
+- **Prerequisites/dependencies:** HP-95.174/.183/.210/.254/.257, the exact
+  common generic scale assumptions, and domain-preserving approximation.
+- **Information gain:** a controlled nonzero projection yields an evaluated
+  coupled vector and a quantitative Green-coordinate lower bound; a no-go
+  result would identify why the canonical witness is non-effective.
+- **Design/falsification:** derive the weak normal equation from the graph
+  inner product, then test finite-section convergence in graph norm and
+  explicitly bound the omitted source/evaluator tail. Hilbert-norm
+  convergence alone fails the criterion.
+- **Acceptance/verification:** an exact source profile or rigorously
+  convergent approximation with a nonzero trace enclosure; independently
+  check signs, domain membership, annihilator constraints and every tail
+  bound. No RH or spectral-correspondence claim from the witness alone.
 
 **HP-95.243 — Almost-every-scale endpoint-tail obstruction (completed,
 scoped negative result):** For almost every scale, the nonzero classical
