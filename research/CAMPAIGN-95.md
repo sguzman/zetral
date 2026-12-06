@@ -217,6 +217,20 @@ or independent human review and no novelty claim. Details:
 **Next:** look for a range invariant or target-specific correction-cost
 lower bound beyond Sobolev regularity, and retain the second Hardy equation.
 
+## HP-95.252 — Bourgain regularity frontier
+
+Applying Bourgain's unconditional exponent `13/84+epsilon` gives
+`T_L:H0^1 -> H^sigma(0,2L)` for every `sigma<71/84`. This supersedes the
+convexity-level `H^(5/8)` bound as the strongest correction-map regularity
+recorded here. Comparing with the finite-energy baseline threshold
+`sigma<(1+s)/2` moves the crossover to `s=29/42`. The Cantor example's
+available energy exponents remain below it, and no range or compatibility
+claim follows. Full derivation, citations and limitations:
+`research/operators/HP95-252-bourgain-regularity-frontier.md`.
+
+**Next:** use an exact range invariant or target-specific approximation-cost
+estimate for the finite-energy atomless source. HP-95.242 remains open.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

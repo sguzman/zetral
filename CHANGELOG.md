@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-06 — HP-95.252 Bourgain regularity frontier
+
+Applied Bourgain's critical-line zeta bound `13/84+epsilon` to the
+first-channel correction map, obtaining bounded output in `H^sigma` for
+every `sigma<71/84`. Compared it with the finite-energy baseline threshold
+`(1+s)/2`, giving crossover `s=29/42`. The Cantor example remains below
+that energy threshold; no exact range or paired compatibility follows.
+Sources, derivation and limits:
+`research/operators/HP95-252-bourgain-regularity-frontier.md`.
+
 ## 2026-12-06 — HP-95.251 first-channel regularity crossover
 
 Sharpened the first-channel correction regularity to `H^(5/8)`. For

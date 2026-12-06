@@ -125,7 +125,28 @@ bound; exact range membership remains equivalent to bounded cost and is
 undecided. Details:
 `research/operators/HP95-250-finite-energy-approximation-cost.md`.
 
-## Current checkpoint — HP-95.251 / Campaign XCV
+## Current checkpoint — HP-95.252 / Campaign XCV
+
+Applied Bourgain's unconditional critical-line bound
+`|zeta(1/2+it)| <<_eps |t|^(13/84+eps)` to the first correction map:
+`T_L:H0^1 -> H^sigma(0,2L)` bounded for every `sigma<71/84`, improving
+HP-95.251's convexity-level `H^(5/8)` bound. The finite-energy measure
+baseline remains `H^sigma` a.e. for `sigma<(1+s)/2`; the two bounds meet
+when `s>=29/42`. For the middle-third Cantor example, available energies
+are below this threshold, so this stronger comparison does not decide its
+range membership. No exact range, paired compatibility, HP-95.242 graph
+criterion, spectral correspondence, or RH conclusion follows. Literature
+checked against Bourgain's primary paper and a 2025 survey; manual derivation,
+not Lean or independently reviewed. Details:
+`research/operators/HP95-252-bourgain-regularity-frontier.md`.
+
+**Active acceptance question remains HP-95.242:** decide whether the exact
+coupled equations force source regularity or admit a violating pair. Next
+seek an exact range invariant or target-specific cost bound for the
+finite-energy atomless source; further Sobolev sharpening alone is not an
+acceptance result.
+
+## Prior checkpoint — HP-95.251 / Campaign XCV
 
 Audited the first-channel correction bound: the convexity exponent gives
 `T_L(H0^1) subset H^(5/8)(0,2L)`, sharpening HP-95.216's `H^(1/2)`

@@ -119,6 +119,15 @@ as an obstruction for the HP-95.247 Cantor source, but says nothing about
 exact `Ran(T_L)` or the second Sonine condition. Details:
 `research/operators/HP95-251-five-eighths-regularity-crossover.md`.
 
+**HP-95.252 — Bourgain regularity frontier (completed, scoped):** Applying
+Bourgain's `13/84+epsilon` critical-line bound gives correction outputs in
+`H^sigma` for every `sigma<71/84`, improving .251's convexity-only bound.
+The finite-energy baseline reaches this regularity family when `s>=29/42`;
+the Cantor example remains below that threshold. This supplies no exact
+range membership or paired compatibility. Keep priority on HP-95.242: seek
+an exact range invariant or target-specific cost bound. Details:
+`research/operators/HP95-252-bourgain-regularity-frontier.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal
