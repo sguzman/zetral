@@ -157,18 +157,36 @@ Details: `research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
 Next investigate one specific jet pairing with a rigorous projection
 remainder or prove a full-family cancellation identity.
 
-## Current checkpoint — HP-95.256 / Campaign XCV
+## Prior checkpoint — HP-95.256 / Campaign XCV
 
 Derived a structural consequence of the equal one-dimensional deficiency
 indices: trace vanishing is equivalent to graph-domain splitting across
 `E0=K0⊕C`; under that split, the restriction to `C` is densely defined,
 closed and self-adjoint, and `T0=S0⊕C0`. Conversely this self-adjoint
 reducing decomposition forces trace vanishing. The actual `C`-channel
-self-adjointness and graph coupling remain unresolved. Manual deduction,
+self-adjointness and graph coupling remained unresolved at that checkpoint. Manual deduction,
 not Lean-checked or independently human-reviewed. Details:
 `research/operators/HP95-256-complementary-channel-selfadjointness.md`.
 Next use HP-95.174's exact weighted-frequency annihilator/cancellation
 system to rule out the split or construct an exact coupled pair.
+
+## Current checkpoint — HP-95.257 / Campaign XCV
+
+Ruled out the zero-trace branch on the common generic scale set. If the trace
+vanished, HP-95.256 forces the restriction to `C=K_a intersect P_a^perp`
+to be self-adjoint. Its resolvents would make `C` reduce the ambient Euler
+generator; in log-Fourier coordinates any such reducing subspace is
+`L2(E)`. Every element of `C` also has a one-sided log-support gap, so its
+Fourier transform is a Hardy boundary function. Boundary uniqueness forces
+`E` conull for any nonzero element, contradicting `C subset K_a` proper.
+HP-95.225 supplies `C!=0`. Therefore `P_C phi_a!=0` and the Green trace is
+nonzero on the common generic set. This proves existence, not an explicit
+trace vector or evaluator value; exceptional scales are not covered without
+the same hypotheses. Manual proof, not Lean or independently human
+reviewed. Details: `research/operators/HP95-257-no-reducing-sonine-subspace.md`.
+Next construct an explicit coupled domain vector or indexed zero-jet witness,
+then select the next operator campaign without claiming a zeta spectral
+correspondence.
 
 ## Prior checkpoint — HP-95.253 / Campaign XCV
 

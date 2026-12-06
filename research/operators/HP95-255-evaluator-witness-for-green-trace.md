@@ -1,7 +1,8 @@
 # HP-95.255 — Zero-evaluator witness criterion for the Green-trace defect
 
-Date: 2026-12-06. Status: exact equivalence; it gives a scalar witness test
-but no evaluator with a certified nonzero value has yet been found.
+Date: 2026-12-06. Status: exact equivalence; HP-95.257 proves that a
+nonzero indexed witness exists on the common generic set, but no particular
+zero jet or value has yet been identified.
 
 ## Question
 
@@ -51,9 +52,10 @@ vanishing at a finite set of zeros does not imply trace vanishing.
 ## What this changes
 
 This replaces a vector-valued projection decision by a target-specific
-scalar witness search. It does not make the search finite: the witness zero
-may depend on the scale and is not identified here. Nor does it bypass the
-projection problem, since `p_a` itself remains unevaluated. The criterion
+scalar witness search. HP-95.257 establishes that the search has a positive
+answer on the common generic set, but does not make it effective: the
+witness zero may depend on scale and is not identified here. Nor does it
+bypass the projection problem, since `p_a` itself remains unevaluated. The criterion
 does show that proving all zero-jet values of `p_a` vanish is exactly the
 same as proving the Green trace vanishes; checking only one selected zero
 can certify nonvanishing but cannot certify vanishing.

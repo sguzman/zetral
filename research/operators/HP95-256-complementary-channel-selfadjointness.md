@@ -1,7 +1,7 @@
 # HP-95.256 — The vanishing-trace branch forces a self-adjoint complementary channel
 
-Date: 2026-12-06. Status: exact structural consequence on the common generic
-scale set; the trace branch itself remains undecided.
+Date: 2026-12-06. Status: exact structural consequence; HP-95.257 rules out
+the self-adjoint complementary-channel branch on the common generic set.
 
 ## Question
 
@@ -67,25 +67,25 @@ complete.
   `Dom(A0) intersect C` is dense is made before assuming trace vanishing.
 - The additivity step applies only after the operator domain has actually
   split. Deficiency indices do not add across an unsplit coupled domain.
-- This does not prove that `C0` is or is not self-adjoint, nor decide the
-  trace. It gives no zeta-zero spectral correspondence, RH implication,
-  Lean proof, or independent human review. The deduction is manual.
+- At this checkpoint the lemma alone did not prove or disprove that `C0` is
+  self-adjoint. HP-95.257 subsequently rules it out by the ambient spectral
+  representation and Hardy boundary uniqueness. This gives no zeta-zero
+  spectral correspondence, RH implication, Lean proof, or independent human
+  review. The deduction is manual.
 
 ## Backlog
 
-- **Question:** Can the actual channel `C=K_a intersect P_a^perp` support
-  the dense self-adjoint restriction required by the zero-trace branch, or
-  can a domain vector be shown to couple it to `K0`?
+- **Disposition:** HP-95.257 proves the self-adjoint restriction is
+  impossible on the common generic set, so the trace is nonzero there.
+  An explicit coupled vector and explicit evaluator witness remain open.
 - **Prerequisites:** HP-95.117/.172/.210/.242/.253/.254 and the exact
   generic-scale density/rank hypotheses.
-- **Information gain:** Ruling out self-adjointness of `C0` settles the
-  generic trace as nonzero; constructing the split self-adjoint channel
-  settles the zero branch. A Hilbert-space decomposition alone is
-  insufficient.
-- **Design:** Seek a channel-specific deficiency or resolvent obstruction
-  using HP-95.174's weighted-frequency annihilator system. Attempt a direct
-  coupled pair and verify both individual non-domain conditions and the
-  full-sum graph condition.
-- **Acceptance:** Prove the split restriction is self-adjoint or impossible,
-  or produce one exact graph-coupled pair. Keep the generic-scale
-  hypotheses explicit.
+- **Information gain:** The branch distinction is settled generically;
+  constructing a witness would make the conclusion concrete and support
+  further operator analysis.
+- **Design:** Construct a graph-coupled pair using HP-95.174's
+  weighted-frequency annihilator system, or obtain a specific zero-jet value
+  with projection error controlled. Verify individual non-domain
+  conditions and the full-sum graph condition.
+- **Acceptance:** One exact coupled pair or one rigorous indexed jet value.
+  Keep the generic-scale hypotheses explicit.

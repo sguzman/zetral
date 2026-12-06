@@ -15,19 +15,17 @@ was found, but the necessary map was not independently established; the
 campaign is closed at this scoped negative disposition. Details and minimum
 missing theorem: `research/positivity/U76-28-source-to-certificate-map-gap.md`.
 
-**HP-95.242 — Actual Green-trace range (active):** Determine whether the
-candidate Mellin/Green trace from HP-95.180 lies in the operator range under
-the weighted-frequency annihilator and domain gates of HP-95.174. HP-95.241
-identifies a nonzero deficiency vector for the larger zero-residue operator,
-but does not decide whether its K0 and C components separately survive in
-the adjoint. Seek an analytic characterization or a rigorous obstruction,
-not more finite Gram extensions. Prerequisites and existing reductions are
-HP-95.174, .176, .180-.182, .210-.211, and the exact affine-range backlog
-item HP-95.220/.226. The new exact equivalent is graph preservation by
-`P0:D_E->Dom(S0)`, or the graph estimate (1) in
-`research/operators/HP95-242-graph-projection-domain-criterion.md`.
-Next prove that the HP-95.174 coupled equations force source regularity, or
-construct one exact pair violating it.
+**HP-95.242 — Actual Green-trace range (generic branch resolved):** The
+candidate Mellin/Green trace from HP-95.180 is nonzero on the larger
+zero-residue operator domain throughout the common generic scale set.
+HP-95.257 rules out the zero-trace branch: it would force the complementary
+channel `C=K_a intersect P_a^perp` to reduce the full Euler generator, while
+the one-sided Sonine support gap and Hardy boundary uniqueness prohibit a
+nonzero such reducing subspace. This uses HP-95.225's nonzero channel result
+and HP-95.256's self-adjointness implication. It proves existence of a
+nonzero trace vector, but does not identify one explicitly or settle
+exceptional scales. Details: HP-95.242/.254/.256/.257. Next construct an
+explicit domain vector or zero-jet witness with controlled projection error.
 
 **HP-95.243 — Almost-every-scale endpoint-tail obstruction (completed,
 scoped negative result):** For almost every scale, the nonzero classical
@@ -37,7 +35,8 @@ solution for this affine class on a full-measure subset of the common
 generic scales. The proof combines
 the second moment, fourth-moment Plancherel and Borel–Cantelli. It does not
 cover rough exact HP-95.174 sources, zero endpoints or exceptional scales;
-HP-95.242 remains active. Details:
+these source classes remain separately scoped after HP-95.257 resolved the
+generic Green-trace branch. Details:
 `research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
 
 **HP-95.244 — Rough zero-moment sources (completed, source-only negative
@@ -124,8 +123,9 @@ Bourgain's `13/84+epsilon` critical-line bound gives correction outputs in
 `H^sigma` for every `sigma<71/84`, improving .251's convexity-only bound.
 The finite-energy baseline reaches this regularity family when `s>=29/42`;
 the Cantor example remains below that threshold. This supplies no exact
-range membership or paired compatibility. Keep priority on HP-95.242: seek
-an exact range invariant or target-specific cost bound. Details:
+range membership or paired compatibility in the HP-95.217 affine class;
+the separate generic Green-trace branch HP-95.242 is resolved by HP-95.257.
+Details:
 `research/operators/HP95-252-bourgain-regularity-frontier.md`.
 
 **HP-95.253 — Balanced-codimension deficiency invariance (completed):** For
@@ -134,43 +134,41 @@ graph-domain codimension and image-space codimension cancel, giving
 `n_±(T0)=n_±(S_K)`. HP-95.254 computes this common value as one. Details:
 `research/operators/HP95-253-balanced-codimension-deficiency-invariance.md`.
 
-**HP-95.254 — Exact generic Sonine deficiency index (completed; Green trace
-still open):** A regularized Mellin resolvent identity gives
+**HP-95.254 — Exact generic Sonine deficiency index (completed):** A
+regularized Mellin resolvent identity gives
 `Ran(S_L+i)=ker Mhat(.;3/2)`, hence `n_±(S_L)=1`. Two applications of
 HP-95.253 yield `n_±(S_K)=n_±(T0)=1`. Since HP-95.241's projected power
 vector spans the defect line, the HP-95.242 trace vanishes iff its
-complementary component `P_C phi_a` is zero. **Active question:** decide
-that exact projection using HP-95.183's full evaluator correction.
+complementary component `P_C phi_a` is zero. HP-95.257 proves that
+complementary component nonzero on the common generic set.
 Prerequisites: HP-95.18/.86/.114/.136/.169/.172/.173/.182/.183/.210/.241.
-Information gain: reduces the Green trace to one concrete complementary
-projection while fixing the extension multiplicity. Design: evaluate the
-second-stage projected-evaluator correction, with quantitative tail or
-nonvanishing control. Acceptance: prove `P_C phi_a=0` or `P_C phi_a!=0` at
-generic scales; finite truncations do not pass. Verify Mellin regularization,
-resolvent signs, both support gaps, and balanced codimensions. Details:
+Information gain: fixed the generic extension multiplicity and reduced the
+trace to a complementary projection. HP-95.257 resolves its generic value;
+an explicit projection or witness remains useful. Verify Mellin
+regularization, resolvent signs, both support gaps, and balanced
+codimensions. Details:
 `research/operators/HP95-254-exact-sonine-deficiency-index.md`. HP-95.255
 recasts this as an exact scalar test: the trace is nonzero iff at least one
-indexed completed-Mellin zero jet of `p_a=P_(E0)phi_a` is nonzero. The
-specific witness remains unknown, and all indexed jets must be checked to
-prove the vanishing branch. Details:
+indexed completed-Mellin zero jet of `p_a=P_(E0)phi_a` is nonzero. HP-95.257
+proves such a witness exists generically but does not identify it; all
+indexed jets must still be checked to claim the vanishing branch. Details:
 `research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
 The HP-95.254 resolvent signs and both local-mode conditions also passed a
 separate manual lead derivation; formal and human verification remain open.
-HP-95.256 sharpens the vanishing branch: if the graph domain splits, the
-actual complementary-channel restriction must be self-adjoint, since both
-`S0` and `T0` have indices `(1,1)`. Thus the next exact test is channel
-self-adjointness or one graph-coupled pair, using HP-95.174. Details:
-`research/operators/HP95-256-complementary-channel-selfadjointness.md`.
+HP-95.256 shows the zero branch forces a self-adjoint complementary
+restriction; HP-95.257 rules this out and resolves the generic branch.
+Details: `research/operators/HP95-256-complementary-channel-selfadjointness.md`
+and `research/operators/HP95-257-no-reducing-sonine-subspace.md`.
 
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal
 nonzero deficiency indices for `T0`, hence abstract self-adjoint extensions.
 The cosine involution supplies an explicit von Neumann unitary and
-cosine-invariant extension.
-It decomposes into the unresolved K0 trace vector and complementary C
-component, so the actual Green-trace question remains open. This is not a
-zeta spectral correspondence. Full derivation:
+cosine-invariant extension. HP-95.257 proves its complementary `C`
+component is nonzero on the common generic set, although no explicit
+component or domain witness is evaluated. This is not a zeta spectral
+correspondence. Full derivation:
 `research/operators/HP95-241-larger-zero-residue-deficiency.md`.
 
 **U76-27 — Full even 52x52 source-form interval LDL (completed):** At

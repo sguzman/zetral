@@ -255,18 +255,20 @@ Applying HP-95.253 twice, first across the two local-constant constraints
 `L_a -> K_a`, then the two residue constraints `K_a -> E0`, gives
 `n_±(S_K)=n_±(T0)=1` on the common generic set. The HP-95.241 projected
 power vector spans the `+i` defect line, so the Green trace vanishes exactly
-when its complementary projection `r_a=P_C phi_a` is zero. Whether `r_a`
-vanishes remains unknown. Full derivation and assumptions:
+when its complementary projection `r_a=P_C phi_a` is zero. At that
+checkpoint whether `r_a` vanished remained unknown; HP-95.257 now rules out
+the zero branch under the common generic hypotheses. Full derivation and
+assumptions:
 `research/operators/HP95-254-exact-sonine-deficiency-index.md`.
 The lead's second manual derivation rechecked the resolvent sign, the
 `-2 c_g a^(-1/2)` regularization, the cosine-side square-integrability
 exclusion, and the codimension transfer; it found no discrepancy. This is
 not Lean or human verification.
 
-**Active acceptance question:** evaluate or prove nonvanishing of `P_C phi_a`
-on the common generic scale set. HP-95.183's second-stage projection against
-the full evaluator span is the unresolved dependency; finite projections do
-not decide it.
+**Disposition:** HP-95.257 proves `P_C phi_a!=0` on the common generic
+scale set without evaluating the infinite projection. The still-open
+follow-up is an explicit domain vector or a specific zero-jet witness with
+quantified projection remainder.
 
 ## HP-95.255 — Zero-evaluator witness criterion for the Green trace
 
@@ -275,9 +277,8 @@ Writing `p_a=P_(E0)phi_a=q_a+r_a`, the `K0` component `q_a` lies in
 Therefore `P_C phi_a=r_a` vanishes exactly when every indexed zero-jet
 functional vanishes on `p_a`. A single rigorously nonzero jet value proves
 the Green trace nonzero at that scale; finite vanishing tests cannot prove
-the converse. This is an exact reformulation of HP-95.254, not an evaluated
-witness: no zero or jet with a certified nonzero value has been found, and
-`p_a` remains unevaluated. Details:
+the converse. HP-95.257 proves a witness exists on the common generic set
+by contradiction, but does not identify it or evaluate `p_a`. Details:
 `research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
 
 **Next:** seek one specific evaluator witness with a rigorous projection
@@ -291,14 +292,29 @@ stronger consequence: the restriction of `A0` to the complementary channel
 `C` must itself be densely defined and self-adjoint, and `T0` must decompose
 as the orthogonal direct sum of this channel operator with `S0`. Conversely,
 such a split with a self-adjoint `C` restriction forces the Green trace to
-vanish. Thus ruling out self-adjointness on the actual `C` channel would
-settle the trace as nonzero; the operator graph has not yet been analyzed
-enough to do so. Details:
+vanish. HP-95.257 rules out this possibility on the common generic set by
+using resolvent reduction and Hardy boundary uniqueness. Details:
 `research/operators/HP95-256-complementary-channel-selfadjointness.md`.
 
-**Next:** use the weighted-frequency annihilator system HP-95.174 to test
-the self-adjoint-channel possibility or construct one exact coupled graph
-pair. Hilbert-space orthogonality alone is not a domain argument.
+## HP-95.257 — No nonzero reducing Sonine subspace
+
+If the Green trace vanished, HP-95.256 would make the restriction to
+`C=K_a intersect P_a^perp` self-adjoint. Its resolvent would then make `C`
+a reducing subspace of the ambient Euler generator. In log-Fourier
+coordinates such a subspace is `L2(E)` for a measurable set `E`. But every
+element of `C` has one-sided log support, hence a Hardy `H2` Fourier
+boundary value. Boundary uniqueness forces any nonzero such vector to have
+Fourier support conull; this would make `C` the whole ambient space,
+contradicting `C subset K_a` proper. HP-95.225 gives `C!=0`, so the
+zero-trace branch is impossible and `P_C phi_a!=0` on the common generic
+set. This proves existence, not an explicit domain vector or zero-jet
+value, and does not cover exceptional scales without their own density and
+index checks. Full proof and source scope:
+`research/operators/HP95-257-no-reducing-sonine-subspace.md`.
+
+**Next:** construct an explicit coupled domain vector or identify one
+nonzero zero-jet witness with a controlled projection remainder; then
+continue toward a true spectral correspondence.
 
 ## HP-95.240 — Quantitative rate for paired soft modes
 
