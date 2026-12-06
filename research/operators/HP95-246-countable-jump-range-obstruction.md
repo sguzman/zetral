@@ -29,6 +29,18 @@ This condition implies `sum_j |d_j|<infinity`, since all locations lie in
 `(0,2)`. It permits jumps to accumulate at `lambda_0` if their heights
 decay sufficiently quickly. An isolated jump is a simple sufficient case.
 
+For a concrete accumulating example, take `lambda_0=1`, `d_0=1`, and for
+`n>=1` set `lambda_n=1+2^(-n)`, `d_n=2^(-n)`. Add one balancing jump
+`lambda_* = 1/4`, `d_*=-2`. The total jump mass is zero, so the cumulative
+step profile `g(x)=sum_(lambda_j<=x) d_j` has zero endpoint values. The
+selected jump is an accumulation point, while
+
+    sum_(n>=1) |d_n| |lambda_n-lambda_0|^(-1/2)
+      = sum_(n>=1) 2^(-n/2) < infinity,
+
+and the balancing jump contributes only `4/sqrt(3)`. Thus the hypothesis
+strictly includes examples with no isolated selected jump.
+
 For scale `L`, use `g_L(x)=g(x/L)` on `[0,2L]`. An optional
 `s_L in C_c^infinity((0,2L))` may be added to impose the two HP-95.174
 source moments; it does not alter the jump set or leading tail.
