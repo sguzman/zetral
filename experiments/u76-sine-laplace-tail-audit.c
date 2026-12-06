@@ -4,9 +4,15 @@
 #include <flint/arb.h>
 #include <stdio.h>
 
+#ifndef PREC
 #define PREC 256
+#endif
+#ifndef KACC
 #define KACC 100
+#endif
+#ifndef NIBP
 #define NIBP 900
+#endif
 
 static void rat(arb_t x, slong n, ulong d) {
     arb_set_si(x,n); arb_div_ui(x,x,d,PREC);

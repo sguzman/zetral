@@ -56,7 +56,7 @@ Pinned command (FLINT 3.2.1, Nix flake `.#hp03`):
     nix develop .#hp03 -c bash -c 'gcc -O2 -std=c11 -Wall -Wextra -Werror -Wno-unused-function experiments/u76-diagonal-tail-audit.c -o /tmp/u76-diagonal-tail-audit $(pkg-config --cflags --libs flint mpfr gmp) && /tmp/u76-diagonal-tail-audit'
 
 Source SHA-256:
-`5f38f4397ece2df4288f03b0da259a8598f5a2987da79e118589f545593b56c2`.
+`7a7e382a3682da914e8de5b751e8b6d790c7797a1039d59e27fcaf76526de273`.
 Output SHA-256:
 `648e302b7386020d5e38a83b047628630a3717a8b241d4adbb5369ac68883550`.
 Raw intervals are in `experiments/results/u76-diagonal-tail-audit.txt`.

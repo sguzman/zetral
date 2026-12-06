@@ -61,7 +61,7 @@ Pinned local command:
     nix develop .#hp03 -c bash -c 'gcc -O2 -Wall -Wextra experiments/u76-odd-2x2-arb-audit.c $(pkg-config --cflags --libs flint mpfr gmp) -o /tmp/u76-odd-2x2-arb-audit && /tmp/u76-odd-2x2-arb-audit'
 
 The compile completed without warnings. Source SHA-256:
-e5bbb18e516b5f7e169b397b40f8000dd01e80a494f2d5d4a25010fd6767a350.
+6177795366547f1b507a0d2cdeb4bc093f1d7b9a7f7a1793780b2a69fc4de4d3.
 Raw output SHA-256:
 48a4499c5831775156cfde5a81b8933a95e8e9e3015da53cab22580e66ca58f4.
 

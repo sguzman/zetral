@@ -1,0 +1,6 @@
+Direct stable original-form odd 52x52; indices 1..103 odd; precision 256 bits
+LDL pivot 23 not strictly positive
+failed LDL pivot lower = -4.88233793938672553428808950913967712593457764571099757199320432995555875760382e-4
+failed LDL pivot upper = 4.57177884064765729329188561903415099906542235428900242800679567004444124239619e-4
+G11/G13/G33 contained in stored exact comparators: true/true/true
+Odd 52x52 strict interval LDL: failed

@@ -11,7 +11,22 @@ parked; this does not solve Zetral's Hilbert–Pólya construction problem.
 Evidence and careful status distinctions:
 literature/rh-lean-proof-watch-2026-12-05.md.
 
-## Current checkpoint — U76-25 / Campaign LXXVI
+## Current checkpoint — U76-26 / Campaign LXXVI
+
+Directly assembled and certified the full 52x52 odd source-form block on
+indices 1,...,103 odd at h=251/100. Symmetric pivoted interval LDL succeeds
+at 512 and 768 bits; the final pivot is about 1.31014e-50, and the
+determinant product about 2.14591e-235. Both runs contain the stored exact
+G11/G13/G33 comparators. Natural-order LDL is inconclusive because interval
+width obscures pivots, not because it found a negative direction. This is a
+single finite block; only three entries have stored comparator checks, the
+even block and analytic window dependence remain open, and no RH or
+Hilbert–Pólya correspondence follows. Full report and hashes:
+research/positivity/U76-26-full-odd-52-source-form.md. Next checkpoint:
+directly reconstruct/certify the even 52x52 sector, while auditing the full
+entry map against accessible stored comparators.
+
+## Prior checkpoint — U76-25 / Campaign LXXVI
 
 Assembled the direct original-form odd block on indices 1,3,5,7 using both
 stable kernel tails. At 256-bit Arb, all four LDL pivots are strictly

@@ -3,8 +3,12 @@
 #include "u76-odd-2x2-arb-audit.c"
 #undef main
 
+#ifndef KDIAG
 #define KDIAG 100
+#endif
+#ifndef RDIAG
 #define RDIAG 200
+#endif
 
 static void ztail_from(arb_t out, ulong r, ulong J) {
     arb_t s,q,z;

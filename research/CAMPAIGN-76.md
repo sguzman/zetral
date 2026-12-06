@@ -648,3 +648,15 @@ This proves positivity only for the enclosed 4x4 fixed-window block.
 Continue by caching the per-frequency sums and scaling the odd support;
 the pivots contract rapidly. Full 52-dimensional source-form agreement and
 even-sector reconstruction remain open.
+## U76-26 — Full odd 52x52 source-form interval LDL (2026-12-05)
+
+Completed a direct source-form assembly on odd indices 1,...,103 and
+certified strict positive definiteness by symmetric pivoted Arb interval LDL
+at 512 and 768 bits. The two runs agree by overlap of the final-pivot and
+determinant enclosures; G11/G13/G33 lie inside their stored exact
+comparators. Natural-order LDL failures remain recorded as inconclusive
+interval overestimation. This is one finite fixed-window block: full
+entrywise source-map comparison, the even block, analytic window dependence,
+and spectral correspondence remain open. See
+`research/positivity/U76-26-full-odd-52-source-form.md` and raw artifacts in
+`experiments/results/u76-odd-52-*`.

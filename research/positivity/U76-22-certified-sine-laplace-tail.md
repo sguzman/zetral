@@ -59,7 +59,7 @@ enclosures are:
 
 The full printed values and overlap results are preserved in
 `experiments/results/u76-sine-laplace-tail-audit.txt`. Source SHA-256:
-`a5f82c7ece9cea1742f3a43110e8bbb3b29881b92d3e97186c47ee700a98b19a`;
+`4be6553c753bc77b2ad0fe055424aadcd9869b6243c8cd70bfc839a56f5a6408`;
 raw output SHA-256:
 `ccc5d607ccc34e9e0310e4df736cd223d2e777a4e6b3e91886495631ab536b41`.
 

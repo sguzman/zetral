@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — U76-26 full odd 52x52 source-form certificate
+
+Direct assembly with stable diagonal and off-diagonal tails, followed by
+symmetric pivoted interval LDL, certifies the odd 52x52 block at h=251/100
+in 512- and 768-bit runs. G11/G13/G33 comparator containments pass. This is
+finite fixed-window positivity, not full source-map validation or an
+RH/operator result. Natural-order LDL failures were inconclusive interval
+width failures and are preserved. See
+research/positivity/U76-26-full-odd-52-source-form.md.
+
 ## 2026-12-05 — U76-25 stable odd 4x4 source-form block
 
 Assembled and interval-evaluated the original arithmetic form on odd indices
@@ -5186,3 +5196,12 @@ first failed implementation exposed a duplicated prime-power factor in the
 entry check, not a verified principal-block determinant. Full details and raw
 output are in `research/positivity/U76-19-independent-arb-g02.md` and
 `experiments/results/u76-g02-arb-audit.txt`.
+## 2026-12-05 — U76-26 full odd 52x52 source-form certificate
+
+Direct assembly with stable diagonal and off-diagonal tails, followed by
+symmetric pivoted interval LDL, certifies the odd 52x52 block at h=251/100
+in independent 512- and 768-bit runs. G11/G13/G33 comparator containments
+pass. This is finite fixed-window positivity, not full source-map validation
+or an RH/operator result. The natural-order LDL failures were inconclusive
+interval-width failures and are preserved. See
+research/positivity/U76-26-full-odd-52-source-form.md.
