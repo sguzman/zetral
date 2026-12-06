@@ -125,7 +125,21 @@ bound; exact range membership remains equivalent to bounded cost and is
 undecided. Details:
 `research/operators/HP95-250-finite-energy-approximation-cost.md`.
 
-## Current checkpoint — HP-95.253 / Campaign XCV
+## Current checkpoint — HP-95.254 / Campaign XCV
+
+Computed exact generic-scale deficiency indices through a resolvent range
+identity. On `L_a`, `Ran(S_L+i)` is the kernel of the regularized Mellin
+value at `s=3/2`; the ambient resolvent converse checks both local-constant
+conditions, so `n_±(S_L)=1`. Applying HP-95.253's balanced-codimension
+lemma across `L_a -> K_a -> E0` gives `n_±(S_K)=n_±(T0)=1`. The projected
+power vector `p_a=q_a+r_a` therefore spans `ker(T0*-i)`; because `q_a!=0`
+and `q_a orthogonal r_a`, HP-95.242's trace vanishes exactly when
+`r_a=P_C phi_a=0`, and is nonzero when that projection is nonzero. The
+projection is not yet evaluated, so the Green-trace question remains open.
+Manual analysis; no Lean or independent human review. Details:
+`research/operators/HP95-254-exact-sonine-deficiency-index.md`.
+
+## Prior checkpoint — HP-95.253 / Campaign XCV
 
 For the common generic scale, proved a balanced-codimension lemma for
 closed symmetric operators: if a restriction removes `m` graph-domain

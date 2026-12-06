@@ -1,8 +1,8 @@
 # HP-95.253 — Balanced codimension preserves deficiency indices
 
-Date: 2026-12-06. Status: exact generic-scale structural theorem; the common
-deficiency multiplicity is not evaluated and no spectral correspondence is
-established.
+Date: 2026-12-06. Status: exact generic-scale structural theorem, followed
+by HP-95.254's evaluation of the common index as one; no spectral
+correspondence is established.
 
 ## Question
 
@@ -90,9 +90,9 @@ belong to `ker(T0* - i)`.
   human review has been performed. It supplies no eigenvalues, zero
   correspondence, or RH consequence.
 
-## Next question
+## Subsequent resolution
 
-Determine the deficiency index of `S_K` itself from its Sonine support
-conditions. If it is explicitly computable, HP-95.253 transfers that value
-to `T0`; separately, the Green-trace decision still requires resolving the
-component survival condition in HP-95.241/.242.
+HP-95.254 proves `n_±(S_K)=n_±(T0)=1` on the common generic set, using the
+regularized Mellin resolvent range for `S_L` and two applications of this
+balanced-codimension lemma. The remaining Green-trace decision is whether
+the complementary component `P_C phi_a` in HP-95.241 vanishes.

@@ -128,19 +128,27 @@ range membership or paired compatibility. Keep priority on HP-95.242: seek
 an exact range invariant or target-specific cost bound. Details:
 `research/operators/HP95-252-bourgain-regularity-frontier.md`.
 
-**HP-95.253 — Balanced-codimension deficiency invariance (completed,
-generic-scale structural result):** For `S_K` restricted to the codimension-two
-zero-residue subspace `E0`, the graph-domain codimension and image-space
-codimension cancel, giving `n_±(T0)=n_±(S_K)`. The actual index and Green
-trace remain unresolved. **Next question:** compute `n_±(S_K)` directly.
-Prerequisites: HP-95.136/.169/.172/.173. Information gain: fixes the exact
-extension multiplicity once the larger Sonine restriction's index is known.
-Design: characterize `Ran(S_K±i)` by weighted Mellin and support-gap
-conditions; test whether its orthogonal complement is finite-dimensional.
-Acceptance: prove the range-codimension or adjoint-kernel dimension exactly;
-verify graph-density and both codimension hypotheses. Keep separate from
-HP-95.242's component-survival criterion. Details:
+**HP-95.253 — Balanced-codimension deficiency invariance (completed):** For
+`S_K` restricted to the codimension-two zero-residue subspace `E0`, the
+graph-domain codimension and image-space codimension cancel, giving
+`n_±(T0)=n_±(S_K)`. HP-95.254 computes this common value as one. Details:
 `research/operators/HP95-253-balanced-codimension-deficiency-invariance.md`.
+
+**HP-95.254 — Exact generic Sonine deficiency index (completed; Green trace
+still open):** A regularized Mellin resolvent identity gives
+`Ran(S_L+i)=ker Mhat(.;3/2)`, hence `n_±(S_L)=1`. Two applications of
+HP-95.253 yield `n_±(S_K)=n_±(T0)=1`. Since HP-95.241's projected power
+vector spans the defect line, the HP-95.242 trace vanishes iff its
+complementary component `P_C phi_a` is zero. **Active question:** decide
+that exact projection using HP-95.183's full evaluator correction.
+Prerequisites: HP-95.18/.86/.114/.136/.169/.172/.173/.182/.183/.210/.241.
+Information gain: reduces the Green trace to one concrete complementary
+projection while fixing the extension multiplicity. Design: evaluate the
+second-stage projected-evaluator correction, with quantitative tail or
+nonvanishing control. Acceptance: prove `P_C phi_a=0` or `P_C phi_a!=0` at
+generic scales; finite truncations do not pass. Verify Mellin regularization,
+resolvent signs, both support gaps, and balanced codimensions. Details:
+`research/operators/HP95-254-exact-sonine-deficiency-index.md`.
 
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto

@@ -246,6 +246,24 @@ adjoint. Derivation and assumptions:
 retain HP-95.242's Green-trace component-survival decision as the acceptance
 question.
 
+## HP-95.254 — Exact generic deficiency multiplicity and trace reduction
+
+The resolvent of `A0+i` shows `Ran(S_L+i)` is exactly the kernel of the
+regularized Mellin value at `s=3/2`; the converse checks the local constants
+of both a function and its cosine transform. This gives `n_±(S_L)=1`.
+Applying HP-95.253 twice, first across the two local-constant constraints
+`L_a -> K_a`, then the two residue constraints `K_a -> E0`, gives
+`n_±(S_K)=n_±(T0)=1` on the common generic set. The HP-95.241 projected
+power vector spans the `+i` defect line, so the Green trace vanishes exactly
+when its complementary projection `r_a=P_C phi_a` is zero. Whether `r_a`
+vanishes remains unknown. Full derivation and assumptions:
+`research/operators/HP95-254-exact-sonine-deficiency-index.md`.
+
+**Active acceptance question:** evaluate or prove nonvanishing of `P_C phi_a`
+on the common generic scale set. HP-95.183's second-stage projection against
+the full evaluator span is the unresolved dependency; finite projections do
+not decide it.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

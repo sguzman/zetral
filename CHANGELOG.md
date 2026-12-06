@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-06 — HP-95.254 exact generic deficiency multiplicity
+
+Proved a regularized Mellin range criterion for `S_L+i` at `s=3/2`, with
+the converse checked through both local-constant conditions. This gives
+`n_±(S_L)=1`; balanced codimension then yields
+`n_±(S_K)=n_±(T0)=1` generically. The known projected power vector spans the
+defect line, reducing the Green-trace alternative to whether
+`P_C phi_a` vanishes. That projection remains unevaluated. Details:
+`research/operators/HP95-254-exact-sonine-deficiency-index.md`.
+
 ## 2026-12-06 — HP-95.253 balanced-codimension deficiency invariance
 
 Proved that restricting a closed symmetric operator to a dense codimension-m

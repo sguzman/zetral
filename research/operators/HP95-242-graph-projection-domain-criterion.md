@@ -92,7 +92,8 @@ forces separate regularity of the `K0` component.
 
 ## Next investigation
 
-Seek an estimate for the `K0` source component from the simultaneous
-annihilator and generator-domain equations in HP-95.174. If no such estimate
-holds, construct an exact domain vector violating source regularity; do not
-use approximate range solutions as counterexamples.
+HP-95.254 now proves `n_±(T0)=1` on the common generic set. Its exact
+projected power vector `p_a=q_a+r_a` spans `ker(T0*−i)`, so the trace
+vanishes exactly when `r_a=P_C phi_a=0`; it is nonzero otherwise. The next
+task is to decide this projection using HP-95.183's evaluator correction.
+Approximate range solutions still do not decide the graph-domain condition.
