@@ -84,3 +84,18 @@ this bounded check; no novelty claim is made.
 - **Verification:** check equivalence to Burnol's `W_(1/2)=W'_(1/2)`, source
   moment constraints, weighted norm convergence, and all downstream domain
   density implications. Keep HP-95.166/.167 marginal conclusions separate.
+
+## Post-HP-95.257 extension audit (2026-12-06)
+
+The generic no-reducing-subspace proof does not presently settle the trace at
+`a=1/2`. HP-95.166/.167 give `R(D_K)=P1` and `R A0(D_K)=P1`, but these are
+only the two marginal images. To transfer the HP-95.257 contradiction one
+also needs the zero-residue restriction `T0=A0|_(D_K intersect E0)` to map
+into `E0` and be a densely defined symmetric operator with deficiency index
+one. The density of its domain in `E0` follows from the residue marginal;
+the invariance `R A0(D_K intersect E0)=0` is the missing step. HP-95.169
+derives that joint relation using density of `Dom(A0) intersect P_a`, which
+may fail at the endpoint parameter and is exactly what HP-95.168 leaves
+open. The two marginal surjectivities alone do not imply the needed joint
+graph relation. Therefore no half-scale trace conclusion is recorded from
+HP-95.257.
