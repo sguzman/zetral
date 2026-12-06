@@ -125,7 +125,25 @@ bound; exact range membership remains equivalent to bounded cost and is
 undecided. Details:
 `research/operators/HP95-250-finite-energy-approximation-cost.md`.
 
-## Current checkpoint — HP-95.252 / Campaign XCV
+## Current checkpoint — HP-95.253 / Campaign XCV
+
+For the common generic scale, proved a balanced-codimension lemma for
+closed symmetric operators: if a restriction removes `m` graph-domain
+directions, its image lies in a closed subspace of codimension `m`, and the
+restricted domain is dense there, then its deficiency indices equal those
+of the original operator. Applied to `S_K` and `T0`, both codimensions are
+two by HP-95.136/.172/.173, so `n_±(T0)=n_±(S_K)`. This does not compute
+their common value or decide the Green-trace component-survival question
+HP-95.242. Details: `research/operators/HP95-253-balanced-codimension-deficiency-invariance.md`.
+
+The preceding HP-95.252 correction regularity result remains in force:
+`T_L:H0^1 -> H^sigma` for `sigma<71/84`, with finite-energy crossover
+`s=29/42`; it does not settle exact range membership. The active acceptance
+question remains HP-95.242. Next characterize the deficiency indices of
+`S_K` directly from its Sonine support conditions, while keeping the
+component-survival criterion separate.
+
+## Prior checkpoint — HP-95.252 / Campaign XCV
 
 Applied Bourgain's unconditional critical-line bound
 `|zeta(1/2+it)| <<_eps |t|^(13/84+eps)` to the first correction map:

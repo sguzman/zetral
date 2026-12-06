@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-06 — HP-95.253 balanced-codimension deficiency invariance
+
+Proved that restricting a closed symmetric operator to a dense codimension-m
+graph subdomain whose range lies in a codimension-m subspace preserves both
+deficiency indices. For the generic-scale `S_K`/`T0` pair, both codimensions
+are two, so their indices agree exactly. This does not calculate the index
+or resolve HP-95.242. Full assumptions and proof:
+`research/operators/HP95-253-balanced-codimension-deficiency-invariance.md`.
+
 ## 2026-12-06 — HP-95.252 Bourgain regularity frontier
 
 Applied Bourgain's critical-line zeta bound `13/84+epsilon` to the

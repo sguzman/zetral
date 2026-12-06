@@ -231,6 +231,21 @@ claim follows. Full derivation, citations and limitations:
 **Next:** use an exact range invariant or target-specific approximation-cost
 estimate for the finite-energy atomless source. HP-95.242 remains open.
 
+## HP-95.253 — Balanced codimension preserves deficiency indices
+
+On the common generic scale, `Dom(T0)` is codimension two in the graph domain
+of `S_K` because `R(Dom(S_K))=P1`; `E0` is also codimension two in `K_a`.
+Since `T0` maps into `E0`, range codimension at `+/- i` shows exactly that
+`n_±(T0)=n_±(S_K)`. Thus the zero-residue restriction adds no net deficiency
+multiplicity. The common value is unknown, and this does not decide whether
+the two components of the projected power vector separately survive in the
+adjoint. Derivation and assumptions:
+`research/operators/HP95-253-balanced-codimension-deficiency-invariance.md`.
+
+**Next:** determine `n_±(S_K)` from the Sonine support constraints; separately
+retain HP-95.242's Green-trace component-survival decision as the acceptance
+question.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the
