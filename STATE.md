@@ -87,7 +87,7 @@ condition, and HP-95.242 remain unresolved. Manual derivation; no Lean or
 independent human review. Details:
 `research/operators/HP95-247-finite-energy-singular-source-regularity.md`.
 
-## Current checkpoint — HP-95.248 / Campaign XCV
+## Prior checkpoint — HP-95.248 / Campaign XCV
 
 For a finite measure derivative tail, direct substitution into the
 second Sonine transform factors `J_L G0` as a universal zeta-gamma
@@ -98,6 +98,18 @@ boundary algebra and exposes the source geometry in the second Hardy target;
 it does not compute its upper-Hardy projection or establish simultaneous
 range membership. HP-95.242 remains active. Details:
 `research/operators/HP95-248-reflected-measure-sonine-factorization.md`.
+
+## Current checkpoint — HP-95.249 / Campaign XCV
+
+The upper-Hardy part of the .248 baseline has an exact real-space form:
+negative-half-line restriction of `k*mu_L^sharp + c_L ell(.-2L)`, where
+`k=F^-1 A` is in `L2` by the zeta second moment and `ell=F^-1 K0` is in
+`H1`. Thus the source-dependent piece is a Hankel-type negative-tail map.
+For `L2` densities this map is Hilbert-Schmidt; for finite measures it is
+bounded from total variation to `L2`. These bounds do not decide exact
+membership in the correction range or compatibility with the first
+component. HP-95.242 remains active. Details:
+`research/operators/HP95-249-real-space-sonine-tail-operator.md`.
 
 HP-95.244 proves a separate source-only negative control: at every fixed
 scale an explicit even step source with a smooth correction lies in the

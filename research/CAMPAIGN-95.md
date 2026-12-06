@@ -158,6 +158,27 @@ novelty claim. Details:
 and its compatibility with `Pi_+J_L Fourier(H0^1)` and the first component
 `T_Lu=-r0`.
 
+## HP-95.249 — Real-space Hankel form of the second component
+
+Let `k=F^-1 A` and `ell=F^-1 K0` for the .248 factorization. The zeta
+second moment gives `A in L2`, hence `k in L2`; the rational decay gives
+`K0,tau K0 in L2`, hence `ell in H1`. The inverse transform of the
+baseline Sonine expression is exactly
+`k*mu_L^sharp+c_L ell(.-2L)`. Its upper-Hardy projection is the negative-
+half-line restriction, a Hankel-type tail integral over source positions
+inside `(0,2L)`. The source-to-tail map is Hilbert-Schmidt on L2 densities
+and bounded from finite measures with total variation norm.
+
+These are mapping bounds, not an exact preimage or obstruction. The second
+component remains coupled to `T_Lu=-r0`, all HP-95.174 source and domain
+conditions, and the generic-scale gates. Manual Fourier derivation; no Lean
+or independent human review, and no novelty claim. Details:
+`research/operators/HP95-249-real-space-sonine-tail-operator.md`.
+
+**Next:** characterize the joint adjoint of the first range map and this
+negative-tail map, then test exact compatibility for the finite-energy
+atomless source class.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

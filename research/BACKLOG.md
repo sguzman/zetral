@@ -89,6 +89,15 @@ test exact compatibility with both components of the .217 range map. No
 range solution or operator consequence follows. Details:
 `research/operators/HP95-248-reflected-measure-sonine-factorization.md`.
 
+**HP-95.249 — Real-space second-component tail (exploratory reduction):**
+The .248 baseline Sonine term becomes `k*mu_L^sharp+c_L ell(.-2L)`;
+`k in L2`, `ell in H1`, and the negative-half-line projection is a
+Hankel-type tail map. It is Hilbert-Schmidt on L2 source densities and
+bounded from finite measures in total variation. These mapping facts do not
+solve the joint exact range problem. Next characterize the joint adjoint
+with `T_L` and test the finite-energy atomless target. Details:
+`research/operators/HP95-249-real-space-sonine-tail-operator.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal

@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-06 — HP-95.249 real-space Sonine tail
+
+Converted the second Hardy baseline term into a negative-half-line
+convolution tail of an explicit `L2` kernel against the reflected measure,
+plus a shifted `H1` pole kernel. The source-to-tail map is Hilbert-Schmidt
+for `L2` densities and TV-bounded for finite measures. This does not decide
+the exact joint range with the first component. Manual Fourier argument;
+no Lean or independent human review and no novelty claim. Details:
+`research/operators/HP95-249-real-space-sonine-tail-operator.md`.
+
 ## 2026-12-06 — HP-95.248 reflected-measure Sonine factorization
 
 Factored the second Hardy transform of the pole-subtracted baseline for a
