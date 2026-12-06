@@ -54,6 +54,15 @@ It does not cover rough HP-95.174 sources without classical endpoint
 values, exceptional scales, or the full Green-trace question. Details:
 `research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
 
+HP-95.244 proves a separate source-only negative control: at every fixed
+scale the exact zero-moment weighted source space contains elements outside
+`H^1(I)`, by modulated smooth sources, exact two-moment corrections and the
+closed graph theorem. Their images lie in `K0` but outside `Dom(S0)`. This
+rules out deriving source regularity from `D_a` and the two moments alone;
+it does not supply the complementary `c` channel or the coupled generator
+cancellation required for a Green-trace witness. Details:
+`research/operators/HP95-244-rough-zero-moment-sources.md`.
+
 **Active question remains HP-95.242:** determine whether the exact coupled
 equations force source regularity, or construct an exact admissible pair
 failing it. Approximate membership and the endpoint-tail result are not

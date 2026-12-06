@@ -40,6 +40,16 @@ cover rough exact HP-95.174 sources, zero endpoints or exceptional scales;
 HP-95.242 remains active. Details:
 `research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
 
+**HP-95.244 — Rough zero-moment sources (completed, source-only negative
+control):** At each fixed scale, `D_a` intersected with the two zero-moment
+conditions is not contained in `H^1(I)`. High-frequency modulations have
+weighted graph norm `O(T^(3/8))` and `H^1` norm `Theta(T)`; two exact moment
+corrections preserve those bounds. The closed graph theorem yields an exact
+rough element, parity-pure in at least one sector. This shows the coupled
+annihilator and generator-domain constraints are indispensable; it is not
+an HP-95.242 counterexample. Details:
+`research/operators/HP95-244-rough-zero-moment-sources.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal

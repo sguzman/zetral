@@ -58,6 +58,21 @@ regularity is independently proved. HP-95.242 remains open. **Next:**
 investigate the exact coupled source equations directly, without importing
 classical endpoint values.
 
+## HP-95.244 — Exact rough zero-moment sources
+
+For every fixed scale, the weighted source space with the two zero moments
+contains exact elements outside `H^1(I)`. Modulated smooth sources have
+`D_a` graph norm `O(T^(3/8))` and `H^1` norm of order `T`; exact moment
+corrections do not change these rates. Closed graph then gives a rough
+element, with at least one parity component still rough. This rules out
+source regularity from the weighted condition and moments alone. It does
+not construct a complementary evaluator channel or satisfy the coupled
+generator-domain condition, so HP-95.242 remains open. Details:
+`research/operators/HP95-244-rough-zero-moment-sources.md`.
+
+**Next:** determine whether the evaluator annihilator and exact cancellation
+can exclude these rough sources or match one with a complementary channel.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the
