@@ -1,23 +1,28 @@
 # Research backlog and campaign portfolio
 
-Updated: 2026-12-05. This is a prioritized queue, not a claim that any open
+Updated: 2026-12-06. This is a prioritized queue, not a claim that any open
 question has been solved. `STATE.md` remains the live execution checkpoint;
 campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
-**U76-28 — Entrywise source-to-certificate map audit (active):**
-Hypothesis: after constant-mode normalization, directly evaluated original-form
-entries in both 52x52 parity blocks lie inside their corresponding stored
-LXXV intervals under an explicit basis map. Identify exact stored-entry/radius
-encodings and derive the map without assuming the compressed identity under
-audit. Expected information gain is high: a mismatch locates the principal
-logical gap. First compare an adversarial set of corner, diagonal, high-index,
-and mixed-index entries in both parities; scale only if the map is supported.
-Dependencies: U76-26/27 and LXXV blobs. Accept only outward interval
-containment for each tested entry and a proved map, or preserve the first
-mismatch and state the missing identity. Verify with local locked-Nix replay
-and exact blob/hash provenance.
+**U76-28 — Entrywise source-to-certificate map audit (closed; map unresolved):**
+Inspected the actual generator and comparator provenance. U76-26/27 certify
+raw low-frequency blocks, while LXXV's final lower matrix is built on 52
+transformed vectors with high-mode cross terms and residual, rank, and tail
+subtractions. The existing comparators expose only raw-A entries. No mismatch
+was found, but the necessary map was not independently established; the
+campaign is closed at this scoped negative disposition. Details and minimum
+missing theorem: `research/positivity/U76-28-source-to-certificate-map-gap.md`.
+
+**HP-95.241 — Actual Green-trace range (next; active):** Determine whether the
+candidate Mellin/Green trace from HP-95.180 lies in the operator range under
+the weighted-frequency annihilator and domain gates of HP-95.174. Begin with
+the exact trace functional and its parity decomposition; distinguish a
+formal Green identity from a domain-valid range element. The requested route
+is an analytic characterization or a rigorous obstruction, not more finite
+Gram extensions. Prerequisites and existing reductions are HP-95.174,
+.176, .180, .181; the precise backlog route is item HP-95.220/.226.
 
 **U76-27 — Full even 52x52 source-form interval LDL (completed):** At
 h=251/100, symmetric pivoted Arb LDL is positive at 512/768 bits. G00/G02/G22

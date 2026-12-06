@@ -1,29 +1,41 @@
 # Research state
 
-## Literature watch — 2026-12-05
+## Literature watch — 2026-12-06
 
-The Alpöge/Claude Lean formalization claiming RH and Dirichlet GRH has
-independent build, axiom, and multiple-kernel verification records. A
-separate human-readable guide remains incomplete in its derivation of the
-central prime-sum estimate; a later arXiv paper claims a written proof and
-has not been audited here. The parked Alpöge-integration campaign stays
-parked; this does not solve Zetral's Hilbert–Pólya construction problem.
-Evidence and careful status distinctions:
-literature/rh-lean-proof-watch-2026-12-05.md.
+The Alpöge/Claude Lean formalization and the separate human-readable guide
+remain as recorded in the prior watch. The official arXiv record for
+Baiying Liu, arXiv:2612.00545v2 (revised 2026-12-03), was checked at the
+abstract and introduction: it claims ERH for Dedekind zeta functions of
+totally real and CM fields via covolume comparisons and a one-sided centered
+prime-remainder bound. The claimed proof was not audited here. It may inform
+the analytic prime-remainder/positivity lane, but no direct operator
+construction was identified. The parked Alpöge-integration campaign remains
+inactive. Details: `literature/rh-lean-proof-watch-2026-12-05.md` and
+`literature/rh-watch-2026-12-06.md`.
 
-## Current checkpoint — U76-27 / Campaign LXXVI
+## Current checkpoint — U76-28 / Campaign LXXVI closed
 
-Extended the direct original-form Arb audit to the full even sector on
-indices 0,...,102. Pivoted interval LDL passes at 512 and 768 bits; the last
-pivot is about 3.94235e-54 and the determinant product about 1.45060e-263.
-G00/G02/G22 match stored exact comparators; G00 is imported from the
-independent U76-18 MPFR/GMP certificate, while the other entries are direct
-evaluations. An initial no-scaling attempt exposed the constant-mode
-1/sqrt(2) cross-normalization error; its failing result is retained. With
-U76-26, both 52x52 parity blocks now have finite fixed-window source-form
-positivity certificates. Full entrywise comparison with the stored
-certificate remains the immediate audit target; no RH/operator
-correspondence follows. Details: research/positivity/U76-27-full-even-52-source-form.md.
+The direct original-form source computations certify finite 52x52 odd and
+even low-mode blocks at h=251/100. The final source-to-LXXV certificate map
+was then audited: raw low-block matrices are not the final transformed-vector
+lower matrix, and available entry comparators only cover raw A. The high-mode
+cross terms and residual/rank/tail decomposition remain unverified from the
+original form. No discrepancy was found; the gap is logical/provenance, not a
+negative direction. This closes LXXVI as a bounded source audit, without
+validating the LXXV transformed certificate, full Weil positivity, analytic
+window dependence, an operator, or RH. Reports: `research/positivity/U76-26-full-odd-52-source-form.md`,
+`research/positivity/U76-27-full-even-52-source-form.md`,
+`research/positivity/U76-28-source-to-certificate-map-gap.md`.
+
+## Active direction — HP-95.241 / Campaign XCV
+
+Resume the actual Green-trace range question identified in Campaign XCVII:
+test whether the HP-95.180 Mellin/Green trace meets the exact HP-95.174
+weighted-frequency annihilator and domain conditions. Formal integration by
+parts alone is not acceptance; seek an analytic range characterization or a
+rigorous obstruction. Start from HP-95.174, .176, .180, and .181 and the
+HP-95.220/.226 affine-intersection backlog. No candidate operator counts
+without its exact spectral correspondence.
 
 ## Prior checkpoint — U76-26 / Campaign LXXVI
 

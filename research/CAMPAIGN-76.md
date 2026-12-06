@@ -1,6 +1,6 @@
 # Campaign LXXVI — Independent original-form audit
 
-Status: ACTIVE. Start from the verified LXXV candidate checkpoint at
+Status: CLOSED (bounded audit; source-to-certificate map unresolved). Start from the verified LXXV candidate checkpoint at
 `a8705e1fb86d656fcf9effa2c42cc6ec632ccd6f`; do not rerun the completed
 residual campaign.
 
@@ -673,3 +673,21 @@ mode normalization fixed G02 and the full block certificate. The failed
 result is retained. This is finite positivity of one computed block, not a
 full entrywise map to LXXV or a varying-window theorem. Details:
 `research/positivity/U76-27-full-even-52-source-form.md`.
+
+## U76-28 — Source-form to LXXV certificate map (2026-12-06)
+
+The audit compared the semantics of the direct U76 low blocks with the
+generator and provenance of the final LXXV lower matrix. They are distinct:
+LXXV applies a low/high transformed-vector map, then subtracts finite
+residual, rank, and infinite-tail terms. The U76 comparator probe extracts
+only raw low matrix A; it cannot verify the transformed matrix. No
+arithmetic-form discrepancy was found, but no independent source-level
+identity for the full transformed decomposition was established. The
+minimum missing result is recorded in
+`research/positivity/U76-28-source-to-certificate-map-gap.md`.
+
+Disposition: close LXXVI as a scoped finite low-block audit with an explicit
+unresolved logical bridge. The 52x52 positive LDL results remain valid for
+their evaluated blocks, but do not validate the LXXV transformed-vector
+certificate or imply full Weil-form positivity. Next investigate the actual
+Green-trace range from HP-95.180/.174, as directed by Campaign XCVII.

@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-06 — U76-28 source-to-certificate map disposition
+
+Closed the bounded LXXVI audit after identifying that U76-26/27's raw
+52x52 low-mode blocks and comparators do not independently validate the
+LXXV transformed-vector lower matrix, which includes high-mode cross terms
+and residual/rank/tail deductions. No discrepancy was found; the exact
+source-to-certificate identity remains missing. Updated the active direction
+to the HP-95.180/.174 Green-trace range question. Also recorded the limited
+abstract/introduction watch of arXiv:2612.00545v2, explicitly as an
+unaudited claim. See `research/positivity/U76-28-source-to-certificate-map-gap.md`
+and `literature/rh-watch-2026-12-06.md`.
+
 ## 2026-12-06 — U76-27 full even 52x52 source-form certificate
 
 The even source-form matrix on indices 0,...,102 has positive symmetric
