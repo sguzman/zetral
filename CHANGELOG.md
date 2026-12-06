@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-06 — U76-27 full even 52x52 source-form certificate
+
+The even source-form matrix on indices 0,...,102 has positive symmetric
+pivoted Arb interval LDL certificates at 512 and 768 bits. G00/G02/G22 pass
+stored comparator tests; G00 is imported from U76-18. A missing constant
+mode cross-normalization was caught by a failing run and corrected by
+1/sqrt(2); both outputs are retained. This completes finite fixed-window
+positivity certificates for both parity blocks, while full entrywise mapping
+to LXXV and any RH/operator result remain open. See
+research/positivity/U76-27-full-even-52-source-form.md.
+
 ## 2026-12-05 — U76-26 full odd 52x52 source-form certificate
 
 Direct assembly with stable diagonal and off-diagonal tails, followed by

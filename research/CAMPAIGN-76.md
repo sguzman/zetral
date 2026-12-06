@@ -660,3 +660,16 @@ entrywise source-map comparison, the even block, analytic window dependence,
 and spectral correspondence remain open. See
 `research/positivity/U76-26-full-odd-52-source-form.md` and raw artifacts in
 `experiments/results/u76-odd-52-*`.
+
+## U76-27 — Full even 52x52 source-form interval LDL (2026-12-06)
+
+Extended the direct arithmetic-form assembly to even indices 0,...,102.
+Positive symmetric-pivoted Arb interval LDL runs were reproduced at 512 and
+768 bits. G00/G02/G22 comparator checks pass; G00 is imported from the
+separately audited U76-18 direct MPFR/GMP interval. A failed first assembly
+omitted the constant-mode 1/sqrt(2) cross-normalization, produced G02 larger
+by sqrt(2), and failed both comparator containment and LDL. Applying the
+mode normalization fixed G02 and the full block certificate. The failed
+result is retained. This is finite positivity of one computed block, not a
+full entrywise map to LXXV or a varying-window theorem. Details:
+`research/positivity/U76-27-full-even-52-source-form.md`.

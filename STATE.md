@@ -11,7 +11,21 @@ parked; this does not solve Zetral's Hilbert–Pólya construction problem.
 Evidence and careful status distinctions:
 literature/rh-lean-proof-watch-2026-12-05.md.
 
-## Current checkpoint — U76-26 / Campaign LXXVI
+## Current checkpoint — U76-27 / Campaign LXXVI
+
+Extended the direct original-form Arb audit to the full even sector on
+indices 0,...,102. Pivoted interval LDL passes at 512 and 768 bits; the last
+pivot is about 3.94235e-54 and the determinant product about 1.45060e-263.
+G00/G02/G22 match stored exact comparators; G00 is imported from the
+independent U76-18 MPFR/GMP certificate, while the other entries are direct
+evaluations. An initial no-scaling attempt exposed the constant-mode
+1/sqrt(2) cross-normalization error; its failing result is retained. With
+U76-26, both 52x52 parity blocks now have finite fixed-window source-form
+positivity certificates. Full entrywise comparison with the stored
+certificate remains the immediate audit target; no RH/operator
+correspondence follows. Details: research/positivity/U76-27-full-even-52-source-form.md.
+
+## Prior checkpoint — U76-26 / Campaign LXXVI
 
 Directly assembled and certified the full 52x52 odd source-form block on
 indices 1,...,103 odd at h=251/100. Symmetric pivoted interval LDL succeeds

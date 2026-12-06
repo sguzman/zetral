@@ -6,12 +6,31 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**U76-28 — Entrywise source-to-certificate map audit (active):**
+Hypothesis: after constant-mode normalization, directly evaluated original-form
+entries in both 52x52 parity blocks lie inside their corresponding stored
+LXXV intervals under an explicit basis map. Identify exact stored-entry/radius
+encodings and derive the map without assuming the compressed identity under
+audit. Expected information gain is high: a mismatch locates the principal
+logical gap. First compare an adversarial set of corner, diagonal, high-index,
+and mixed-index entries in both parities; scale only if the map is supported.
+Dependencies: U76-26/27 and LXXV blobs. Accept only outward interval
+containment for each tested entry and a proved map, or preserve the first
+mismatch and state the missing identity. Verify with local locked-Nix replay
+and exact blob/hash provenance.
+
+**U76-27 — Full even 52x52 source-form interval LDL (completed):** At
+h=251/100, symmetric pivoted Arb LDL is positive at 512/768 bits. G00/G02/G22
+comparator checks pass; G00 is imported from U76-18 and the constant-mode
+cross-factor was explicitly applied. This is finite fixed-window positivity.
+Details: research/positivity/U76-27-full-even-52-source-form.md.
+
 **U76-26 — Full odd 52x52 source-form interval LDL (completed):** At
 h=251/100, symmetric pivoted Arb interval LDL gives strict positive
 definiteness at 512 and 768 bits, with overlapping final-pivot and
 determinant enclosures. Only G11/G13/G33 were checked against stored exact
-comparators; this remains one fixed odd-sector block. Next independently
-reconstruct the even sector and extend entrywise comparator checks. Details:
+comparators; this remains one fixed odd-sector block. U76-27 subsequently
+certified the even sector. Full entrywise map validation remains open. Details:
 research/positivity/U76-26-full-odd-52-source-form.md.
 
 **U76-25 — Odd (1,3,5,7) stable source-form block (completed):** Direct
@@ -5321,11 +5340,3 @@ campaign transitions; do not imply background monitoring between sessions.
   - **Progress (2026-12-01, theta-translate quotient):** In the zero-independent quotient `T_theta/closure(span{w(.-t)})`, Fourier jets show that a zero of multiplicity `m` yields an `m`-vector root chain with a Jordan block for the induced translation generator. Any faithful Hilbert embedding making translations unitary would force every zero parameter real and simple. This is a conditional criterion and route-specific multiplicity obstruction, not a construction. Full note: `research/operators/HP03-62-translation-quotient-unitarity-obstruction.md`.
   - **Progress (2026-12-01, invariant-form classification):** Every jointly continuous positive translation-invariant form on `T_theta` has a Bochner–Schwartz spectral measure; killing the theta kernel forces an atomic measure supported on real Xi zeros. Faithfulness requires RH, simple zeros, and Fourier zero-set synthesis in `T_theta`; conversely these gates yield a continuous weighted sample form. Full note: `research/operators/HP03-62-translation-invariant-form-classification.md`.
   - **Status:** Open; finite-rank Laplace additions and the polynomial-growth chirp are ruled out. This quotient form class is now reduced to RH, simplicity and a precise synthesis problem. Next determine whether the synthesis equality holds in `T_theta`; independently continue non-tempered flat-feature analysis.
-
-**U76-26 — Full odd 52x52 source-form interval LDL (completed):** At
-h=251/100, symmetric pivoted Arb interval LDL gives strict positive
-definiteness at 512 and 768 bits, with overlapping final-pivot and
-determinant enclosures. Only G11/G13/G33 were checked against stored exact
-comparators; this remains one fixed odd-sector block. Next independently
-reconstruct the even sector and extend entrywise comparator checks. Details:
-research/positivity/U76-26-full-odd-52-source-form.md.
