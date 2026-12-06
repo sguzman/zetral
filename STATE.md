@@ -125,7 +125,7 @@ bound; exact range membership remains equivalent to bounded cost and is
 undecided. Details:
 `research/operators/HP95-250-finite-energy-approximation-cost.md`.
 
-## Current checkpoint — HP-95.254 / Campaign XCV
+## Prior checkpoint — HP-95.254 / Campaign XCV
 
 Computed exact generic-scale deficiency indices through a resolvent range
 identity. On `L_a`, `Ran(S_L+i)` is the kernel of the regularized Mellin
@@ -138,6 +138,19 @@ and `q_a orthogonal r_a`, HP-95.242's trace vanishes exactly when
 projection is not yet evaluated, so the Green-trace question remains open.
 Manual analysis; no Lean or independent human review. Details:
 `research/operators/HP95-254-exact-sonine-deficiency-index.md`.
+
+## Current checkpoint — HP-95.255 / Campaign XCV
+
+Recast the complementary-projection test as a scalar evaluator criterion:
+the Green trace is nonzero at a generic scale iff at least one indexed
+completed-Mellin zero jet is nonzero on `p_a=P_(E0)phi_a`. This follows
+because its `K0` component is annihilated by every zero evaluator and the
+remaining `C` component lies in their closed span. It does not identify a
+witness or evaluate `p_a`; finitely many zero tests cannot prove vanishing.
+Manual Hilbert-space deduction; not Lean-checked or independently reviewed.
+Details: `research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
+Next investigate one specific jet pairing with a rigorous projection
+remainder or prove a full-family cancellation identity.
 
 ## Prior checkpoint — HP-95.253 / Campaign XCV
 

@@ -148,7 +148,12 @@ second-stage projected-evaluator correction, with quantitative tail or
 nonvanishing control. Acceptance: prove `P_C phi_a=0` or `P_C phi_a!=0` at
 generic scales; finite truncations do not pass. Verify Mellin regularization,
 resolvent signs, both support gaps, and balanced codimensions. Details:
-`research/operators/HP95-254-exact-sonine-deficiency-index.md`.
+`research/operators/HP95-254-exact-sonine-deficiency-index.md`. HP-95.255
+recasts this as an exact scalar test: the trace is nonzero iff at least one
+indexed completed-Mellin zero jet of `p_a=P_(E0)phi_a` is nonzero. The
+specific witness remains unknown, and all indexed jets must be checked to
+prove the vanishing branch. Details:
+`research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
 
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto

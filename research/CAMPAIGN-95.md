@@ -264,6 +264,22 @@ on the common generic scale set. HP-95.183's second-stage projection against
 the full evaluator span is the unresolved dependency; finite projections do
 not decide it.
 
+## HP-95.255 — Zero-evaluator witness criterion for the Green trace
+
+Writing `p_a=P_(E0)phi_a=q_a+r_a`, the `K0` component `q_a` lies in
+`P_a=Y_a^perp` and is annihilated by every completed-Mellin zero jet.
+Therefore `P_C phi_a=r_a` vanishes exactly when every indexed zero-jet
+functional vanishes on `p_a`. A single rigorously nonzero jet value proves
+the Green trace nonzero at that scale; finite vanishing tests cannot prove
+the converse. This is an exact reformulation of HP-95.254, not an evaluated
+witness: no zero or jet with a certified nonzero value has been found, and
+`p_a` remains unevaluated. Details:
+`research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
+
+**Next:** seek one specific evaluator witness with a rigorous projection
+remainder, while testing cancellation identities. Keep the full-family
+quantifier for any claim that the trace vanishes.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the
