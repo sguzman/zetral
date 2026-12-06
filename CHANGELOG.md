@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-06 — HP-95.247 finite-energy atomless source regularity
+
+For atomless derivative measures of finite positive Riesz energy, a scale
+average and the classical zeta fourth moment show the leading first-channel
+defect is in `H^(1/2)` for almost every scale. The pole-subtraction remainder
+has the same regularity. This gives a BV source-only rough class for which
+the atomic jump obstruction does not apply; it does not solve the exact
+first-channel range problem or the second Hardy/Sonine constraint. The
+Fourier/Riesz identity is standard; the zeta-weighted scale estimate is a
+manual derivation, without Lean or independent human review and without a
+novelty claim. Details:
+`research/operators/HP95-247-finite-energy-singular-source-regularity.md`.
+
 ## 2026-12-06 — HP-95.246 countable-jump cluster obstruction
 
 Extended the almost-every-scale first-channel range obstruction to countable

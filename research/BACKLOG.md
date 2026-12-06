@@ -69,6 +69,17 @@ continuous parts and general rough sources remain open. This does not
 decide HP-95.242. Details:
 `research/operators/HP95-246-countable-jump-range-obstruction.md`.
 
+**HP-95.247 — Finite-energy atomless tails (completed, scoped regularity
+result):** For an atomless compactly supported derivative measure with
+finite Fourier `s`-energy for some `s>0`, scale averaging and the zeta fourth
+moment show the leading first-channel target, and then its pole-subtracted
+remainder, lie in global `H^(1/2)` for almost every scale. This shows the
+atomic jump nonmembership method does not cover this class. A difference of
+separated Cantor measures supplies a rough BV source in the weighted source
+space after smooth moment correction. Exact `Ran(T_L)` membership, the
+second Hardy/Sonine condition, and HP-95.242 remain open. Details:
+`research/operators/HP95-247-finite-energy-singular-source-regularity.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal

@@ -113,6 +113,30 @@ and argument:
 coupled annihilator/domain equations;
 the active HP-95.242 acceptance question is unchanged.
 
+## HP-95.247 — Finite-energy atomless tails are regular for a.e. scale
+
+For an atomless compactly supported derivative measure with finite Fourier
+`s`-energy for some `s>0`, the scale average of the leading first-channel
+`H^(1/2)` norm is bounded by
+`E_s(mu) integral_1^infinity |zeta(1/2+it)|^4/t^(1+s) dt`, which converges
+by the classical fourth-moment estimate. The pole-subtraction remainder
+also belongs to global `H^(1/2)`. Thus for almost every scale the full
+baseline defect is in `H^(1/2)`; the jump nonmembership obstruction does not
+extend to this class. A difference of two separated Cantor measures gives
+an atomless BV source with zero endpoint values, outside `H^1`, and in the
+weighted source space after smooth moment correction.
+
+This is a regularity result only. It does not put the defect in `Ran(T_L)`
+or satisfy the second Hardy/Sonine condition, the coupled domain equations,
+or HP-95.242. The energy identity is standard (Mattila, Theorem 3.10); the
+scale average is manually derived, with no Lean or independent human review
+and no novelty claim. Full proof:
+`research/operators/HP95-247-finite-energy-singular-source-regularity.md`.
+
+**Next:** test whether the explicit atomless source can satisfy the second
+Hardy condition simultaneously with the first exact range equation. An
+`H^(1/2)` target is only a necessary regularity gate, not range membership.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

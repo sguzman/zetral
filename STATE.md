@@ -54,7 +54,7 @@ It does not cover rough HP-95.174 sources without classical endpoint
 values, exceptional scales, or the full Green-trace question. Details:
 `research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
 
-## Current checkpoint — HP-95.246 / Campaign XCV
+## Prior checkpoint — HP-95.246 / Campaign XCV
 
 Extended the interior-jump range obstruction to BV profiles whose
 distributional derivative has a countable atomic part and a BV density
@@ -70,6 +70,22 @@ clusters failing the weighted condition, singular-continuous parts, and
 general rough sources remain open. HP-95.242 remains the active exact
 coupled-domain
 question. Details: `research/operators/HP95-246-countable-jump-range-obstruction.md`.
+
+## Current checkpoint — HP-95.247 / Campaign XCV
+
+For an atomless compactly supported derivative measure with finite Fourier
+`s`-energy for some `s>0`, averaging the leading first-channel
+`H^(1/2)` norm over scales reduces it to
+`E_s(mu) integral |zeta(1/2+it)|^4/t^(1+s) dt`, finite by the classical
+fourth-moment bound. The pole-subtraction remainder is also globally
+`H^(1/2)` by the second/fourth moments. Therefore the first-channel baseline
+is in `H^(1/2)` for almost every scale in this class: the atomic jump
+nonmembership method does not extend here. A difference of two separated
+Cantor measures gives a rough BV source in the weighted source space after
+smooth moment correction. Exact range membership, the second Hardy/Sonine
+condition, and HP-95.242 remain unresolved. Manual derivation; no Lean or
+independent human review. Details:
+`research/operators/HP95-247-finite-energy-singular-source-regularity.md`.
 
 HP-95.244 proves a separate source-only negative control: at every fixed
 scale an explicit even step source with a smooth correction lies in the
