@@ -71,7 +71,7 @@ general rough sources remain open. HP-95.242 remains the active exact
 coupled-domain
 question. Details: `research/operators/HP95-246-countable-jump-range-obstruction.md`.
 
-## Current checkpoint — HP-95.247 / Campaign XCV
+## Prior checkpoint — HP-95.247 / Campaign XCV
 
 For an atomless compactly supported derivative measure with finite Fourier
 `s`-energy for some `s>0`, averaging the leading first-channel
@@ -86,6 +86,18 @@ smooth moment correction. Exact range membership, the second Hardy/Sonine
 condition, and HP-95.242 remain unresolved. Manual derivation; no Lean or
 independent human review. Details:
 `research/operators/HP95-247-finite-energy-singular-source-regularity.md`.
+
+## Current checkpoint — HP-95.248 / Campaign XCV
+
+For a finite measure derivative tail, direct substitution into the
+second Sonine transform factors `J_L G0` as a universal zeta-gamma
+multiplier acting on the reflected source transform
+`Q_L^sharp(tau)=integral exp(-i(2-lambda)Ltau)dmu(lambda)`, plus an explicit
+pole term. The reflected support lies inside `(0,2L)`. This is exact
+boundary algebra and exposes the source geometry in the second Hardy target;
+it does not compute its upper-Hardy projection or establish simultaneous
+range membership. HP-95.242 remains active. Details:
+`research/operators/HP95-248-reflected-measure-sonine-factorization.md`.
 
 HP-95.244 proves a separate source-only negative control: at every fixed
 scale an explicit even step source with a smooth correction lies in the

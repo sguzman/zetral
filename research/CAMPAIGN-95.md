@@ -137,6 +137,27 @@ and no novelty claim. Full proof:
 Hardy condition simultaneously with the first exact range equation. An
 `H^(1/2)` target is only a necessary regularity gate, not range membership.
 
+## HP-95.248 — Reflected-measure factorization for the second Hardy target
+
+For a finite derivative measure `mu`, direct substitution of the .213
+pole-subtracted baseline into the .217 transform gives
+`J_LG0=A Q_L^sharp+c_L K_L`, where `Q_L^sharp(tau)=integral
+exp(-i(2-lambda)Ltau)dmu(lambda)` is the transform of the reflected measure
+supported inside `(0,2L)`, `A(tau)=chi(1/2-itau)zeta(1/2-itau)/(i(tau+i))`,
+and `K_L` is the explicit pole term in the full note. The signs and support
+follow directly from evaluating `G0(-tau)` and the Fourier convention.
+No functional-equation simplification of the product is used. This exposes
+the source profile in the second Hardy target but does not evaluate its
+upper projection or solve either range equation.
+
+Manual boundary algebra; no Lean proof, independent human review, or
+novelty claim. Details:
+`research/operators/HP95-248-reflected-measure-sonine-factorization.md`.
+
+**Next:** characterize the upper-Hardy projection of `A Q_L^sharp+c_LK_L`
+and its compatibility with `Pi_+J_L Fourier(H0^1)` and the first component
+`T_Lu=-r0`.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

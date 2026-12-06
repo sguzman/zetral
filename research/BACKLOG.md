@@ -80,6 +80,15 @@ space after smooth moment correction. Exact `Ran(T_L)` membership, the
 second Hardy/Sonine condition, and HP-95.242 remain open. Details:
 `research/operators/HP95-247-finite-energy-singular-source-regularity.md`.
 
+**HP-95.248 — Reflected-measure Sonine factorization (exploratory reduction):**
+For finite derivative measures, the second Hardy target of the .213 baseline
+factors into a universal zeta-gamma multiplier acting on the reflected
+measure supported inside `(0,2L)`, plus an explicit pole term. This is exact
+boundary algebra only. Next characterize its upper-Hardy projection and
+test exact compatibility with both components of the .217 range map. No
+range solution or operator consequence follows. Details:
+`research/operators/HP95-248-reflected-measure-sonine-factorization.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal

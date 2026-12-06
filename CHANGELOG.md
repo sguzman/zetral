@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-06 — HP-95.248 reflected-measure Sonine factorization
+
+Factored the second Hardy transform of the pole-subtracted baseline for a
+finite-measure source into a zeta-gamma multiplier acting on the reflected
+source measure supported inside the Sonine interval, plus an explicit pole
+term. This is an exact algebraic reduction only; the upper-Hardy projection
+and simultaneous exact range problem remain open. Manual derivation without
+Lean or independent human review, and no novelty claim. Details:
+`research/operators/HP95-248-reflected-measure-sonine-factorization.md`.
+
 ## 2026-12-06 — HP-95.247 finite-energy atomless source regularity
 
 For atomless derivative measures of finite positive Riesz energy, a scale
