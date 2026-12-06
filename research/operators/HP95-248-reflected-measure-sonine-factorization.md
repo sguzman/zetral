@@ -21,6 +21,15 @@ The pole-subtracted support-only baseline in HP-95.213 is
     G0(z) = -[Z(z)Q_L(z)/i + c_L/(z+i/2)]/(z-i),
     Z(z) = zeta(1/2+iz).
 
+For finite `mu`, `Q_L` is analytic and bounded in the lower half-plane by
+`||mu||_TV`; its value at `z=-i/2` is `c_L`. The residue of `Z(z)Q_L(z)/i`
+there is `-c_L`, so the displayed subtraction removes the only lower-plane
+zeta pole. The horizontal-line `H2` estimate from HP-95.213 applies
+unchanged: for `z=t+i eta`, `eta<0`, the large-`|t|` bound is
+`O_mu(|t|^(-5/8)+|t|^(-2))`, uniformly in `eta`; the removable pole is
+bounded on compact rectangles, and absolute convergence of zeta handles
+large negative `eta`. Hence `G0 in H2(C_-)` for every such finite measure.
+
 The Sonine transform from HP-95.217 is
 
     (J_L G)(tau) = exp(-2iLtau) chi(1/2-i tau) G(-tau).
