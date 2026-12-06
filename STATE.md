@@ -139,7 +139,7 @@ projection is not yet evaluated, so the Green-trace question remains open.
 Manual analysis; no Lean or independent human review. Details:
 `research/operators/HP95-254-exact-sonine-deficiency-index.md`.
 
-## Current checkpoint — HP-95.255 / Campaign XCV
+## Prior checkpoint — HP-95.255 / Campaign XCV
 
 Recast the complementary-projection test as a scalar evaluator criterion:
 the Green trace is nonzero at a generic scale iff at least one indexed
@@ -156,6 +156,19 @@ Manual Hilbert-space deduction; not Lean-checked or independently reviewed.
 Details: `research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
 Next investigate one specific jet pairing with a rigorous projection
 remainder or prove a full-family cancellation identity.
+
+## Current checkpoint — HP-95.256 / Campaign XCV
+
+Derived a structural consequence of the equal one-dimensional deficiency
+indices: trace vanishing is equivalent to graph-domain splitting across
+`E0=K0⊕C`; under that split, the restriction to `C` is densely defined,
+closed and self-adjoint, and `T0=S0⊕C0`. Conversely this self-adjoint
+reducing decomposition forces trace vanishing. The actual `C`-channel
+self-adjointness and graph coupling remain unresolved. Manual deduction,
+not Lean-checked or independently human-reviewed. Details:
+`research/operators/HP95-256-complementary-channel-selfadjointness.md`.
+Next use HP-95.174's exact weighted-frequency annihilator/cancellation
+system to rule out the split or construct an exact coupled pair.
 
 ## Prior checkpoint — HP-95.253 / Campaign XCV
 

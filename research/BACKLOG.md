@@ -156,6 +156,11 @@ prove the vanishing branch. Details:
 `research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
 The HP-95.254 resolvent signs and both local-mode conditions also passed a
 separate manual lead derivation; formal and human verification remain open.
+HP-95.256 sharpens the vanishing branch: if the graph domain splits, the
+actual complementary-channel restriction must be self-adjoint, since both
+`S0` and `T0` have indices `(1,1)`. Thus the next exact test is channel
+self-adjointness or one graph-coupled pair, using HP-95.174. Details:
+`research/operators/HP95-256-complementary-channel-selfadjointness.md`.
 
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto

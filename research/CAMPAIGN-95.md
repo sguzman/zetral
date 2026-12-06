@@ -284,6 +284,22 @@ witness: no zero or jet with a certified nonzero value has been found, and
 remainder, while testing cancellation identities. Keep the full-family
 quantifier for any claim that the trace vanishes.
 
+## HP-95.256 — Self-adjointness forced in the zero-trace branch
+
+Using `n_±(S0)=n_±(T0)=1`, the zero-trace/domain-splitting branch has a
+stronger consequence: the restriction of `A0` to the complementary channel
+`C` must itself be densely defined and self-adjoint, and `T0` must decompose
+as the orthogonal direct sum of this channel operator with `S0`. Conversely,
+such a split with a self-adjoint `C` restriction forces the Green trace to
+vanish. Thus ruling out self-adjointness on the actual `C` channel would
+settle the trace as nonzero; the operator graph has not yet been analyzed
+enough to do so. Details:
+`research/operators/HP95-256-complementary-channel-selfadjointness.md`.
+
+**Next:** use the weighted-frequency annihilator system HP-95.174 to test
+the self-adjoint-channel possibility or construct one exact coupled graph
+pair. Hilbert-space orthogonality alone is not a domain argument.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the
