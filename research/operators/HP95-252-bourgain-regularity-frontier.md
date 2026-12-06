@@ -66,6 +66,17 @@ membership remains undecided in either case.
 - The baseline threshold is inherited from the scale-averaged fourth-moment
   argument in HP-95.247/.251. It has not been silently replaced by a
   pointwise estimate.
+- We tested that possible replacement as a falsification check. In the
+  scale-averaged leading baseline norm, Bourgain's pointwise estimate bounds
+  `M(tau)^2=|Z(tau)|^4` by `tau^(13/21+epsilon)`. The remaining integrand is
+  then bounded by `tau^(2*sigma-s-29/21+epsilon)`, which is integrable only
+  for `sigma<(s+8/21)/2` (with slack for `epsilon`). This is weaker than the
+  fourth-moment threshold `(1+s)/2`. Likewise, in the HP-95.250 tail pair,
+  the pointwise estimate gives squared tail exponents `s+29/42` for `q0`
+  and `s+8/21` for `q1`, both weaker than the moment-based `1+s` exponent
+  (up to logarithms). Thus this pointwise input improves the correction-map
+  gate but does not improve the existing finite-energy baseline or paired
+  cost envelope.
 - Passing this Sobolev comparison does not imply `r0_L in Ran(T_L)`,
   bounded approximate correction cost, second Hardy/Sonine compatibility,
   the HP-95.242 graph-domain property, a self-adjoint spectral
