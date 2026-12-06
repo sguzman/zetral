@@ -60,11 +60,11 @@ classical endpoint values.
 
 ## HP-95.244 — Exact rough zero-moment sources
 
-For every fixed scale, the weighted source space with the two zero moments
-contains exact elements outside `H^1(I)`. Modulated smooth sources have
-`D_a` graph norm `O(T^(3/8))` and `H^1` norm of order `T`; exact moment
-corrections do not change these rates. Closed graph then gives a rough
-element, with at least one parity component still rough. This rules out
+For every fixed scale, an explicit even step source with a smooth moment
+correction lies in the weighted source space, has both zero moments, and is
+outside `H^1(I)`. The Fourier tail `O(1/|tau|)` and convexity bound make its
+zeta-weighted norm finite. Modulated smooth sources separately show that
+no uniform source-only regularity estimate is possible. This rules out
 source regularity from the weighted condition and moments alone. It does
 not construct a complementary evaluator channel or satisfy the coupled
 generator-domain condition, so HP-95.242 remains open. Details:

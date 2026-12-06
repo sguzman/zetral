@@ -41,11 +41,10 @@ HP-95.242 remains active. Details:
 `research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
 
 **HP-95.244 — Rough zero-moment sources (completed, source-only negative
-control):** At each fixed scale, `D_a` intersected with the two zero-moment
-conditions is not contained in `H^1(I)`. High-frequency modulations have
-weighted graph norm `O(T^(3/8))` and `H^1` norm `Theta(T)`; two exact moment
-corrections preserve those bounds. The closed graph theorem yields an exact
-rough element, parity-pure in at least one sector. This shows the coupled
+control):** At each fixed scale, an explicit even step source plus a smooth
+moment correction lies in `D_a` with both zero moments and remains outside
+`H^1(I)`. High-frequency modulations also show that no source-only
+regularity estimate holds. This shows the coupled
 annihilator and generator-domain constraints are indispensable; it is not
 an HP-95.242 counterexample. Details:
 `research/operators/HP95-244-rough-zero-moment-sources.md`.

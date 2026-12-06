@@ -55,10 +55,11 @@ values, exceptional scales, or the full Green-trace question. Details:
 `research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
 
 HP-95.244 proves a separate source-only negative control: at every fixed
-scale the exact zero-moment weighted source space contains elements outside
-`H^1(I)`, by modulated smooth sources, exact two-moment corrections and the
-closed graph theorem. Their images lie in `K0` but outside `Dom(S0)`. This
-rules out deriving source regularity from `D_a` and the two moments alone;
+scale an explicit even step source with a smooth correction lies in the
+exact zero-moment weighted space but outside `H^1(I)`. Its co-Poisson image
+lies in `K0` but outside `Dom(S0)`. A modulated sequence also rules out a
+uniform source-only regularity estimate. This rules out deriving source
+regularity from `D_a` and the two moments alone;
 it does not supply the complementary `c` channel or the coupled generator
 cancellation required for a Green-trace witness. Details:
 `research/operators/HP95-244-rough-zero-moment-sources.md`.

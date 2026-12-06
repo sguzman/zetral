@@ -22,7 +22,39 @@ is not contained in `H^1(I)`. In particular there are exact sources in
 `Dom(S0)` by HP-95.108. This proves that `D_a` plus the zero moments cannot
 by themselves force the source regularity in HP-95.242.
 
-## High-frequency contradiction to a regularity estimate
+## Explicit exact rough source at every scale
+
+Take the even step source
+
+    h0(x)=1_(-L/2,L/2)(x).
+
+Its Fourier transform is `2 sin(tau L/2)/tau`, with the continuous value
+`L` at zero, so `|Fh0(tau)|<=min(L,2/|tau|)`. The convexity bound from
+HP-95.215 gives `|Z(tau)|^2<< (1+|tau|)^(3/4)`. Hence
+
+    integral_R |Z(tau) Fh0(tau)|^2 d tau < infinity,
+
+because the tail is bounded by a constant times
+`integral_1^infinity tau^(-5/4)dtau`. Thus `h0 in D_a` for every `L>0`.
+
+Choose a nonzero, nonnegative, even
+`psi in C_c^infinity((-L/4,L/4))`. Its two moments coincide and are
+positive, as do those of `h0`:
+
+    m_+(h0)=m_-(h0)=4 sinh(L/4),
+    m_+(psi)=m_-(psi)>0.
+
+Set
+
+    h=h0 - [4 sinh(L/4)/m_+(psi)] psi.
+
+Then `h` is even, both moments vanish exactly, and `h in D_a` because the
+smooth correction has Schwartz Fourier transform. Its jumps at `x=+-L/2`
+are unchanged, so `h notin H^1(I)`. This gives an explicit exact
+parity-pure element of `D_a^0\H0^1(I)` at every scale. By HP-95.108 its
+co-Poisson image is in `K0` but outside `Dom(S0)`.
+
+## Independent high-frequency obstruction to a regularity estimate
 
 Choose nonzero `phi in C_c^infinity(I)` and let
 
@@ -63,22 +95,8 @@ polynomial growth and its Fourier transform is Schwartz. Consequently
 There can therefore be no uniform estimate
 `||h||_(H^1)<=C||h||_(D_a^sharp)` on `D_a^0`.
 
-## Closed-graph conclusion
-
-`D_a` with the graph norm `||h||_(D_a^sharp)=||h||_2+||Z Fh||_2` is a
-Hilbert space: it is the domain of the closed map `h -> Z Fh` on `L2(I)`.
-The two moments are continuous on `L2(I)`, so `D_a^0` is a closed, hence
-complete, subspace. If every
-element of `D_a^0` belonged to `H^1(I)`, the inclusion
-`D_a^0 -> H^1(I)` would have closed graph: convergence in either norm
-implies convergence in `L2(I)`, identifying the two limits. The closed
-graph theorem would then give the uniform estimate just contradicted.
-Thus some exact `h in D_a^0` is not in `H^1(I)`, hence not in `H0^1(I)`.
-
-Reflection preserves the `D_a^sharp` norm because `|Z(tau)|` is even, and
-swaps the two zero moments. Decomposing such an `h` into its even and odd
-parts shows that at least one parity contains an exact element of
-`D_a^0\H^1(I)`.
+The modulated sequence gives the additional quantitative conclusion that
+no uniform estimate `||h||_(H^1)<=C||h||_(D_a^sharp)` can hold on `D_a^0`.
 
 ## What this does not settle
 
@@ -91,9 +109,9 @@ parts shows that at least one parity contains an exact element of
   the *coupled* domain. It only proves that the estimate cannot follow
   from the `D_a^sharp` norm and zero moments alone; the evaluator constraint
   and generator-domain cancellation are essential additional hypotheses.
-- The proof uses only the unconditional critical-line convexity bound,
-  not RH. The result is a manual closed-graph argument, not Lean-checked
-  or independently human-reviewed. No novelty claim is made.
+- The construction uses only the unconditional critical-line convexity
+  bound, not RH. It is manually checked, not Lean-checked or independently
+  human-reviewed. No novelty claim is made.
 
 ## Next question
 

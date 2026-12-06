@@ -2,11 +2,12 @@
 
 ## 2026-12-06 — HP-95.244 rough zero-moment sources
 
-Showed that at every fixed scale the weighted source space with both local
-constant moments zero contains exact elements outside `H^1(I)`. Modulated
-smooth profiles give `O(T^(3/8))` weighted graph norm versus `Theta(T)` in
-`H^1`; exact moment corrections preserve the gap, and closed graph yields
-an exact rough source. This rules out source regularity from `D_a` and the
+Constructed at every fixed scale an explicit even step source with a smooth
+moment correction, in the weighted source space with both local constant
+moments zero but outside `H^1(I)`. The Fourier tail `O(1/|tau|)` and zeta
+convexity bound ensure weighted integrability. Modulated smooth profiles
+also show the source-only regularity estimate fails. This rules out source
+regularity from `D_a` and the
 moments alone, but does not meet the complementary annihilator or coupled
 generator-domain conditions and is not an HP-95.242 counterexample.
 Details: `research/operators/HP95-244-rough-zero-moment-sources.md`.
