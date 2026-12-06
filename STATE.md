@@ -99,7 +99,7 @@ it does not compute its upper-Hardy projection or establish simultaneous
 range membership. HP-95.242 remains active. Details:
 `research/operators/HP95-248-reflected-measure-sonine-factorization.md`.
 
-## Current checkpoint — HP-95.249 / Campaign XCV
+## Prior checkpoint — HP-95.249 / Campaign XCV
 
 The upper-Hardy part of the .248 baseline has an exact real-space form:
 negative-half-line restriction of `k*mu_L^sharp + c_L ell(.-2L)`, where
@@ -110,6 +110,20 @@ bounded from total variation to `L2`. These bounds do not decide exact
 membership in the correction range or compatibility with the first
 component. HP-95.242 remains active. Details:
 `research/operators/HP95-249-real-space-sonine-tail-operator.md`.
+
+## Current checkpoint — HP-95.250 / Campaign XCV
+
+For finite Fourier `s`-energy source measures, scale-averaged tails of
+`G0` and `conjugate(Z)G0` decay in squared norm like
+`R^(-(1+s)) log^4 R`. Borel–Cantelli yields a.e.-scale tail rates
+`R^-((1+s)/2-gamma)` for each `gamma>0`. Substituting these into
+HP-95.234's mollified approximation gives, for every `epsilon>0`,
+`kappa_L(eta) <= C_epsilon eta^(-(1+2/(1+s)+epsilon))`.
+This improves the generic
+`eta^-3 log^4` upper envelope for this source class but is only an upper
+bound; exact range membership remains equivalent to bounded cost and is
+undecided. Details:
+`research/operators/HP95-250-finite-energy-approximation-cost.md`.
 
 HP-95.244 proves a separate source-only negative control: at every fixed
 scale an explicit even step source with a smooth correction lies in the

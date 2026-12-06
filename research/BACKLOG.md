@@ -98,6 +98,18 @@ solve the joint exact range problem. Next characterize the joint adjoint
 with `T_L` and test the finite-energy atomless target. Details:
 `research/operators/HP95-249-real-space-sonine-tail-operator.md`.
 
+**HP-95.250 — Finite-energy approximation cost (completed, upper bound):**
+Scale averaging and the classical second/fourth zeta moments give
+`G0`/`conjugate(Z)G0` squared-tail averages
+`O(R^(-(1+s))log^4 R)` for a derivative measure of finite Fourier
+`s`-energy. Borel–Cantelli and the HP-95.234 mollifier then give, a.e. in
+scale and for each `epsilon>0`,
+`kappa_L(eta)=O(eta^(-(1+2/(1+s)+epsilon)))`. This improves the prior
+`eta^-3 log^4` upper envelope but proves neither bounded nor divergent
+optimal cost, so exact range membership remains open. Next seek a
+target-specific lower bound using both channels. Details:
+`research/operators/HP95-250-finite-energy-approximation-cost.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal

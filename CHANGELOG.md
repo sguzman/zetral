@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-06 — HP-95.250 finite-energy correction-cost bound
+
+Scale averaging and the zeta second/fourth moments sharpen the
+HP-95.234 approximate-correction cost for finite-energy measure sources:
+for almost every scale and every positive exponent slack, the cost is
+`O(eta^(-(1+2/(1+s)+slack)))`. This improves an upper envelope only; it
+does not decide exact range membership, which requires bounded cost. Manual
+analysis without Lean or independent human review; no novelty claim. Details:
+`research/operators/HP95-250-finite-energy-approximation-cost.md`.
+
 ## 2026-12-06 — HP-95.249 real-space Sonine tail
 
 Converted the second Hardy baseline term into a negative-half-line

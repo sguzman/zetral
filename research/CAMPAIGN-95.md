@@ -179,6 +179,25 @@ or independent human review, and no novelty claim. Details:
 negative-tail map, then test exact compatibility for the finite-energy
 atomless source class.
 
+## HP-95.250 — Improved approximate correction-cost upper bound
+
+For a finite Fourier `s`-energy derivative measure, scale averaging gives
+`L`-averaged squared tails `O(R^(-(1+s))log^4 R)` for both `G0` and
+`conjugate(Z)G0`. Borel–Cantelli yields tail norms
+`O_L(R^-((1+s)/2-gamma))` for every positive `gamma`, at almost every scale.
+Inserting this into HP-95.234's shifted-mollifier construction improves its
+generic `eta^-3 log^4` correction-cost upper envelope to
+`kappa_L(eta)=O(eta^(-(1+2/(1+s)+epsilon)))` for every `epsilon>0`.
+
+This is still only an upper bound and it diverges. HP-95.234's exact-range
+criterion requires bounded cost; no lower bound or range decision follows.
+The proof uses classical second/fourth moments and manual Borel–Cantelli,
+with no Lean or independent human review and no novelty claim. Full details:
+`research/operators/HP95-250-finite-energy-approximation-cost.md`.
+
+**Next:** seek a target-specific lower bound for `kappa_L`, preferably from
+the negative-tail/Sonine component as well as the interval component.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the
