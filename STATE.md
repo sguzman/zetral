@@ -111,7 +111,7 @@ membership in the correction range or compatibility with the first
 component. HP-95.242 remains active. Details:
 `research/operators/HP95-249-real-space-sonine-tail-operator.md`.
 
-## Current checkpoint — HP-95.250 / Campaign XCV
+## Prior checkpoint — HP-95.250 / Campaign XCV
 
 For finite Fourier `s`-energy source measures, scale-averaged tails of
 `G0` and `conjugate(Z)G0` decay in squared norm like
@@ -124,6 +124,17 @@ This improves the generic
 bound; exact range membership remains equivalent to bounded cost and is
 undecided. Details:
 `research/operators/HP95-250-finite-energy-approximation-cost.md`.
+
+## Current checkpoint — HP-95.251 / Campaign XCV
+
+Audited the first-channel correction bound: the convexity exponent gives
+`T_L(H0^1) subset H^(5/8)(0,2L)`, sharpening HP-95.216's `H^(1/2)`
+statement. For a finite-energy derivative measure, scale averaging gives
+baseline regularity `H^sigma` a.e. for every `sigma<(1+s)/2`. If its energy
+exponent has `s>1/4`, the baseline reaches `H^(5/8)` a.e. too. Thus the
+Cantor example passes the first-component regularity gate; exact `Ran(T_L)`
+membership and paired Sonine compatibility remain open. Details:
+`research/operators/HP95-251-five-eighths-regularity-crossover.md`.
 
 HP-95.244 proves a separate source-only negative control: at every fixed
 scale an explicit even step source with a smooth correction lies in the

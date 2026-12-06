@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-06 — HP-95.251 first-channel regularity crossover
+
+Sharpened the first-channel correction regularity to `H^(5/8)`. For
+finite-energy measure sources, the baseline lies in `H^sigma` a.e. below
+`(1+s)/2`; if `s>1/4`, it reaches `H^(5/8)` as well. The Cantor example
+therefore passes this regularity gate, though exact range and paired Sonine
+compatibility are unresolved. Manual analysis without Lean or independent
+human review; no novelty claim. Details:
+`research/operators/HP95-251-five-eighths-regularity-crossover.md`.
+
 ## 2026-12-06 — HP-95.250 finite-energy correction-cost bound
 
 Scale averaging and the zeta second/fourth moments sharpen the

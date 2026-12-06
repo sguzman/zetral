@@ -198,6 +198,25 @@ with no Lean or independent human review and no novelty claim. Full details:
 **Next:** seek a target-specific lower bound for `kappa_L`, preferably from
 the negative-tail/Sonine component as well as the interval component.
 
+## HP-95.251 — First-channel regularity crossover
+
+Sharpened HP-95.216: the convexity bound `|Z(tau)|<=C(1+|tau|)^(3/8)` gives
+`T_L:H0^1 -> H^(5/8)(0,2L)`. For a finite-energy measure derivative, the
+scale-average estimate for the leading baseline `H^sigma` norm converges
+whenever `sigma<(1+s)/2`; pole remainders are in `H^sigma` for `sigma<3/2`.
+Thus the baseline is `H^sigma` a.e. below `(1+s)/2`. For `s>1/4` this
+includes `H^(5/8)`, so the HP-95.247 Cantor source passes the same
+regularity gate as every correction output.
+
+This is not range membership: the target may lie in `H^(5/8)` and still
+fail to be in `Ran(T_L)`, and the second Sonine equation remains coupled.
+Manual Fourier/Sobolev argument using classical moment estimates; no Lean
+or independent human review and no novelty claim. Details:
+`research/operators/HP95-251-five-eighths-regularity-crossover.md`.
+
+**Next:** look for a range invariant or target-specific correction-cost
+lower bound beyond Sobolev regularity, and retain the second Hardy equation.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

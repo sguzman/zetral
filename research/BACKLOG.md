@@ -110,6 +110,15 @@ optimal cost, so exact range membership remains open. Next seek a
 target-specific lower bound using both channels. Details:
 `research/operators/HP95-250-finite-energy-approximation-cost.md`.
 
+**HP-95.251 — First-channel regularity crossover (completed, scoped):** The
+correction map actually lands in `H^(5/8)` by the existing `3/8` zeta
+convexity bound. For finite-energy measure baselines, scale averaging gives
+`H^sigma` for a.e. scale whenever `sigma<(1+s)/2`; when `s>1/4`, the
+baseline clears the same `H^(5/8)` regularity gate. This removes regularity
+as an obstruction for the HP-95.247 Cantor source, but says nothing about
+exact `Ran(T_L)` or the second Sonine condition. Details:
+`research/operators/HP95-251-five-eighths-regularity-crossover.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal
