@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-06 — HP-95.241 larger zero-residue deficiency vector
+
+Applied the support-gap Mellin integration-by-parts identity to the larger
+closed symmetric restriction `T0` on `E0=K0⊕C`. Its nonzero deficiency
+vector is the exact projection of `1_(a,infinity)t^(-3/2)` onto `E0`;
+cosine symmetry gives equal nonzero deficiency indices and abstract
+self-adjoint extensions. The unresolved Green-trace question is whether the
+`K0` and complementary components separately survive in the larger
+adjoint. No zeta spectral correspondence follows. Details:
+`research/operators/HP95-241-larger-zero-residue-deficiency.md`.
+
 ## 2026-12-06 — U76-28 source-to-certificate map disposition
 
 Closed the bounded LXXVI audit after identifying that U76-26/27's raw

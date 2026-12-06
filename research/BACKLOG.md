@@ -15,14 +15,24 @@ was found, but the necessary map was not independently established; the
 campaign is closed at this scoped negative disposition. Details and minimum
 missing theorem: `research/positivity/U76-28-source-to-certificate-map-gap.md`.
 
-**HP-95.241 — Actual Green-trace range (next; active):** Determine whether the
+**HP-95.242 — Actual Green-trace range (active):** Determine whether the
 candidate Mellin/Green trace from HP-95.180 lies in the operator range under
-the weighted-frequency annihilator and domain gates of HP-95.174. Begin with
-the exact trace functional and its parity decomposition; distinguish a
-formal Green identity from a domain-valid range element. The requested route
-is an analytic characterization or a rigorous obstruction, not more finite
-Gram extensions. Prerequisites and existing reductions are HP-95.174,
-.176, .180, .181; the precise backlog route is item HP-95.220/.226.
+the weighted-frequency annihilator and domain gates of HP-95.174. HP-95.241
+identifies a nonzero deficiency vector for the larger zero-residue operator,
+but does not decide whether its K0 and C components separately survive in
+the adjoint. Seek an analytic characterization or a rigorous obstruction,
+not more finite Gram extensions. Prerequisites and existing reductions are
+HP-95.174, .176, .180-.182, .210-.211, and the exact affine-range backlog
+item HP-95.220/.226.
+
+**HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
+common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
+`E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal
+nonzero deficiency indices for `T0`, hence abstract self-adjoint extensions.
+It decomposes into the unresolved K0 trace vector and complementary C
+component, so the actual Green-trace question remains open. This is not a
+zeta spectral correspondence. Full derivation:
+`research/operators/HP95-241-larger-zero-residue-deficiency.md`.
 
 **U76-27 — Full even 52x52 source-form interval LDL (completed):** At
 h=251/100, symmetric pivoted Arb LDL is positive at 512/768 bits. G00/G02/G22

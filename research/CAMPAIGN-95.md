@@ -2,6 +2,25 @@
 
 Date opened: 2026-11-27. Status: ACTIVE.
 
+## HP-95.241 — Larger zero-residue deficiency vector
+
+For the generic closed symmetric restriction `T0=A0|_{D_E}` on
+`E0=K0⊕C`, let `phi_a=1_(a,infinity)t^(-3/2)` and
+`p_a=P_(E0)phi_a`. The support-gap integration-by-parts identity from
+HP-95.211 applies to every `k∈D_E`; since `k,A0k∈E0`, it gives
+`<T0k,p_a>=<k,i p_a>`. HP-95.182's nonzero `K0` component ensures
+`p_a≠0`, so `p_a∈ker(T0*−i)`. Cosine symmetry maps this deficiency space
+bijectively to `ker(T0*+i)`, proving equal nonzero deficiency indices.
+Von Neumann theory therefore gives self-adjoint extensions of `T0`.
+This is an abstract extension result only: it does not decide whether the
+`K0` component alone survives, evaluate either projection, or produce a
+zeta-zero spectral correspondence. Full derivation and scope:
+`research/operators/HP95-241-larger-zero-residue-deficiency.md`.
+
+**Next:** HP-95.242 tests whether the `K0` and `C` components separately
+survive in the larger adjoint. This is still the exact Green-trace range
+question from HP-95.174/.180/.210/.211; no approximate membership is enough.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

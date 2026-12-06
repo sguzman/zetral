@@ -27,15 +27,23 @@ window dependence, an operator, or RH. Reports: `research/positivity/U76-26-full
 `research/positivity/U76-27-full-even-52-source-form.md`,
 `research/positivity/U76-28-source-to-certificate-map-gap.md`.
 
-## Active direction — HP-95.241 / Campaign XCV
+## Current checkpoint — HP-95.241 / Campaign XCV
 
-Resume the actual Green-trace range question identified in Campaign XCVII:
-test whether the HP-95.180 Mellin/Green trace meets the exact HP-95.174
-weighted-frequency annihilator and domain conditions. Formal integration by
-parts alone is not acceptance; seek an analytic range characterization or a
-rigorous obstruction. Start from HP-95.174, .176, .180, and .181 and the
-HP-95.220/.226 affine-intersection backlog. No candidate operator counts
-without its exact spectral correspondence.
+The projection `p_a=P_(E0)(1_(a,infinity)t^(-3/2))` is a nonzero vector in
+`ker(T0* - i)` for the larger zero-residue restriction `T0` on `E0=K0⊕C`.
+Cosine symmetry gives equal nonzero deficiency indices and hence abstract
+self-adjoint extensions. It decomposes as `p_a=q_a+r_a`; whether either
+component separately survives in `ker(T0* - i)` remains open and is exactly
+the prior Green-trace question. This gives no zeta spectral correspondence.
+Details: `research/operators/HP95-241-larger-zero-residue-deficiency.md`.
+
+## Active direction — HP-95.242 / Campaign XCV
+
+Determine whether `q_a=P_(K0)(1_(a,infinity)t^(-3/2))` belongs to
+`Dom(T0*)` with eigenvalue `i`, equivalently whether the complementary
+component `r_a=P_C(1_(a,infinity)t^(-3/2))` does. Use the exact HP-95.174
+annihilator/coupled-domain conditions. Acceptance remains an actual domain
+witness or universal-vanishing proof; approximate vectors do not suffice.
 
 ## Prior checkpoint — U76-26 / Campaign LXXVI
 
