@@ -92,10 +92,39 @@ The last estimate follows by dyadic decomposition from
 `integral_0^T |zeta(1/2+it)|^4dt << T log^4(2T)` and rapid decay of `H`.
 For `epsilon_n=2^(-n)`, the right side is summable. Chebyshev and
 Borel–Cantelli show `A_epsilon_n(omega)->0` for almost every `omega`.
-The endpoint pairings of the translated term at `omega=2L` (left endpoint)
-and of the unshifted term at the right endpoint use only finitely many
-smooth rapidly decreasing kernels of the same form; intersecting their
-full-measure sets still gives a full-measure set of `L`.
+
+For completeness, the translated endpoint pairing also has a cosine-transform
+part. Put `C(u)=integral_1^2 phi(y)cos(uy)dy`, which is bounded and rapidly
+decreasing. Splitting positive and negative frequencies in the pairing
+against `phi_epsilon` gives, up to fixed constants and the endpoint
+coefficient, terms of the two forms
+
+    B_epsilon(omega)=epsilon integral_1^infinity
+                       M(t) C(epsilon t) exp(i omega t)/t dt,
+    E_epsilon(omega)=epsilon^2 integral_1^infinity
+                       M(t) H(epsilon t) exp(i omega t)dt.
+
+Their real or imaginary parts give the sine and cosine phases. The first
+satisfies
+
+    integral_R |B_epsilon(omega)|^2 d omega
+      =2 pi epsilon^2 integral_1^infinity
+                       M(t)^2 |C(epsilon t)|^2/t^2 dt
+      << epsilon^2,
+
+because `integral_1^infinity M(t)^2/t^2 dt<infinity`, by dyadic summation
+of the fourth-moment bound. The second satisfies
+
+    integral_R |E_epsilon(omega)|^2 d omega
+      =2 pi epsilon^4 integral_1^infinity
+                       M(t)^2 |H(epsilon t)|^2dt
+      << epsilon^3 log^4(2/epsilon).
+
+Both bounds are summable along `epsilon_n=2^(-n)`. Borel–Cantelli thus
+makes every translated cross-pairing `o(epsilon)` for almost every
+`omega=2L`. Reflection of the test at the right endpoint only conjugates
+or reverses these phases; the same two estimates apply. There are finitely
+many such terms, so their full-measure sets intersect.
 
 Set `phi_epsilon(x)=phi(x/epsilon)` near the left endpoint and
 `phi_epsilon(x)=phi((2L-x)/epsilon)` near the right. The Fourier pairing
