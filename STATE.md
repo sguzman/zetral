@@ -48,6 +48,8 @@ second moment for a logarithmic pairing, fourth-moment Plancherel and
 Borel–Cantelli to suppress the translated cross-term at almost every
 scale. Since HP-95.216 maps every `H0^1` correction into `H^(1/2)`, this
 rules out exact cancellation in that smooth endpoint-tail affine class.
+The conclusion holds on a full-measure subset of the common generic scales
+from HP-95.104.
 It does not cover rough HP-95.174 sources without classical endpoint
 values, exceptional scales, or the full Green-trace question. Details:
 `research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.

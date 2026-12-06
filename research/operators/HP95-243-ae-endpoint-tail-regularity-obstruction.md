@@ -22,7 +22,10 @@ nonzero complex endpoint pair `(alpha,beta)`,
 where `G0` is the HP-95.213 baseline. Consequently the first equation of
 the HP-95.217 paired range system has no solution `u in H0^1(0,infinity)`
 at those scales. The exceptional set is a Lebesgue-null set of scales and
-is not characterized here.
+is not characterized here. HP-95.104's separate generic-scale gate excludes
+at most countably many `a`; under `L=-log(a)` that remains a null set, so
+the obstruction holds on a full-measure subset of the campaign's common
+generic scales.
 
 ## Proof
 

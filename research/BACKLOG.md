@@ -33,7 +33,8 @@ construct one exact pair violating it.
 scoped negative result):** For almost every scale, the nonzero classical
 endpoint-tail baseline defect is outside `H^(1/2)(0,2L)`, whereas every
 allowed first-channel correction is in that space. Thus HP-95.217 has no
-solution for this affine class at almost every scale. The proof combines
+solution for this affine class on a full-measure subset of the common
+generic scales. The proof combines
 the second moment, fourth-moment Plancherel and Borel–Cantelli. It does not
 cover rough exact HP-95.174 sources, zero endpoints or exceptional scales;
 HP-95.242 remains active. Details:
