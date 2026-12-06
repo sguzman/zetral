@@ -104,7 +104,8 @@ no uniform estimate `||h||_(H^1)<=C||h||_(D_a^sharp)` can hold on `D_a^0`.
   the exact annihilator condition (HP-95.174(3)).
 - It gives no `c` for which
   `tau(Z Fh+C_c)` lies in `L2`, so it is not a vector in the actual
-  zero-residue operator domain.
+  zero-residue operator domain. HP-95.245 subsequently rules out this
+  particular finite-jump affine candidate at almost every scale.
 - It is not a counterexample to HP-95.242's universal graph estimate on
   the *coupled* domain. It only proves that the estimate cannot follow
   from the `D_a^sharp` norm and zero moments alone; the evaluator constraint

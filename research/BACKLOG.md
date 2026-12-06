@@ -49,6 +49,15 @@ annihilator and generator-domain constraints are indispensable; it is not
 an HP-95.242 counterexample. Details:
 `research/operators/HP95-244-rough-zero-moment-sources.md`.
 
+**HP-95.245 — Interior-jump affine-range obstruction (completed, scoped
+negative result):** For almost every scale, finite piecewise-`C^2` source
+profiles with nonzero jumps at distinct fixed normalized interior positions
+produce a first-channel target outside `H^(1/2)`, while all allowed
+corrections lie inside it. This rules out the explicit HP-95.244 step
+source as a paired-range witness for almost every scale. It does not cover
+infinitely many jumps, singular-continuous data or general rough sources.
+Details: `research/operators/HP95-245-interior-jump-range-obstruction.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal

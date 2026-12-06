@@ -73,6 +73,21 @@ generator-domain condition, so HP-95.242 remains open. Details:
 **Next:** determine whether the evaluator annihilator and exact cancellation
 can exclude these rough sources or match one with a complementary channel.
 
+## HP-95.245 — Interior-jump first-channel obstruction
+
+Generalized HP-95.243 from outer endpoint tails to finite interior jumps.
+For piecewise-`C^2` sources with nonzero jumps at fixed normalized
+positions, the source Fourier tail is a finite exponential sum over jumps.
+At almost every scale, the local logarithmic pairing at each jump dominates
+all oscillatory cross-terms, so the first-channel target is not in
+`H^(1/2)` and no `H0^1` correction solves the range equation. This excludes
+the HP-95.244 explicit step source for almost every scale, though it does
+not settle general rough sources or HP-95.242. Full proof and limits:
+`research/operators/HP95-245-interior-jump-range-obstruction.md`.
+
+**Next:** extend the method to broader singular derivative measures, then
+return to the exact rough-source coupled system beyond finite jumps.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

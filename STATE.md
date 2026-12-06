@@ -64,6 +64,14 @@ it does not supply the complementary `c` channel or the coupled generator
 cancellation required for a Green-trace witness. Details:
 `research/operators/HP95-244-rough-zero-moment-sources.md`.
 
+HP-95.245 extends the first-channel `H^(1/2)` obstruction to finite
+piecewise-`C^2` sources with interior jumps at fixed normalized locations.
+At almost every scale, each jump's logarithmic local pairing dominates
+the other jumps' oscillatory cross-pairings. This excludes the explicit
+HP-95.244 step source from the HP-95.217 paired range for almost every
+scale, despite its zero outer endpoint values. General rough sources remain
+uncovered. Details: `research/operators/HP95-245-interior-jump-range-obstruction.md`.
+
 **Active question remains HP-95.242:** determine whether the exact coupled
 equations force source regularity, or construct an exact admissible pair
 failing it. Approximate membership and the endpoint-tail result are not

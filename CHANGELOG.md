@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-06 — HP-95.245 interior-jump range obstruction
+
+Extended the almost-every-scale regularity obstruction from outer endpoint
+tails to finite interior jumps of piecewise-`C^2` source profiles. Each jump
+contributes a local logarithmic pairing; fourth-moment Plancherel and
+Borel–Cantelli suppress all distinct-jump cross terms for almost every
+scale. This rules out the HP-95.244 explicit step source from the paired
+range at almost every scale, despite zero outer endpoint values. General
+rough sources and HP-95.242 remain open. Details:
+`research/operators/HP95-245-interior-jump-range-obstruction.md`.
+
 ## 2026-12-06 — HP-95.244 rough zero-moment sources
 
 Constructed at every fixed scale an explicit even step source with a smooth
