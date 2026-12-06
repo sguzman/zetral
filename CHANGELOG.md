@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-06 — HP-95.246 countable-jump cluster obstruction
+
+Extended the almost-every-scale first-channel range obstruction to countable
+jump profiles satisfying a weighted cluster condition at one nonzero jump.
+Unlike the isolated-jump case, jumps may accumulate at the selected point
+when their heights decay fast enough to make the inverse-square-root weighted
+sum finite. Minkowski and Borel–Cantelli control the aggregate translated
+pairings. Singular-continuous derivatives, profiles failing the weighted
+condition, and the exact HP-95.242 coupled-domain problem remain open. Manual
+derivation; no Lean or independent human review, and no novelty claim. Details:
+`research/operators/HP95-246-countable-jump-range-obstruction.md`.
+
 ## 2026-12-06 — HP-95.245 interior-jump range obstruction
 
 Extended the almost-every-scale regularity obstruction from outer endpoint

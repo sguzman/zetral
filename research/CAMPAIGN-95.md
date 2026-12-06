@@ -88,6 +88,31 @@ not settle general rough sources or HP-95.242. Full proof and limits:
 **Next:** extend the method to broader singular derivative measures, then
 return to the exact rough-source coupled system beyond finite jumps.
 
+## HP-95.246 — Countable-jump first-channel obstruction
+
+Extended .245 to BV profiles with a countable atomic derivative and BV
+density remainder, assuming at one nonzero jump the weighted sum
+`sum_(j!=0)|d_j||lambda_j-lambda_0|^(-1/2)` is finite. This condition
+permits accumulation at the selected jump when the heights decay. The
+isolated-jump hypothesis is a simple sufficient case. Minkowski and
+Borel–Cantelli then show that the aggregate cross-pairing is
+`o(epsilon log(1/epsilon))` for almost every scale, while the selected
+diagonal term retains its logarithmic lower bound. Thus the first-channel
+defect is outside `H^(1/2)` and no allowed
+`H0^1` correction solves that equation on a full-measure scale set.
+
+This remains a manual derivation based on .243/.245 and classical second and
+fourth moment bounds, with no independent human or Lean review and no
+novelty claim. It does not handle cluster sequences failing the weighted
+condition, singular-continuous derivative measures, or arbitrary rough
+sources. It is not an exact HP-95.242 source/channel witness. Full statement
+and argument:
+`research/operators/HP95-246-countable-jump-range-obstruction.md`.
+
+**Next:** test singular-continuous source measures, then return to the exact
+coupled annihilator/domain equations;
+the active HP-95.242 acceptance question is unchanged.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

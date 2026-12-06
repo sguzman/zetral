@@ -54,6 +54,23 @@ It does not cover rough HP-95.174 sources without classical endpoint
 values, exceptional scales, or the full Green-trace question. Details:
 `research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
 
+## Current checkpoint — HP-95.246 / Campaign XCV
+
+Extended the interior-jump range obstruction to BV profiles whose
+distributional derivative has a countable atomic part and a BV density
+remainder, assuming at one nonzero jump the coefficient-weighted sum of
+inverse-square-root distances is finite. Jumps may accumulate at that
+selected point if their heights decay fast enough. This summability permits
+Minkowski and Borel–Cantelli over the full cross-term series. For almost
+every scale the first-channel baseline remains outside `H^(1/2)`, so no
+`H0^1` correction
+solves that first paired range equation. This is a manually derived,
+scoped result, not Lean-checked or independently human-reviewed. Jump
+clusters failing the weighted condition, singular-continuous parts, and
+general rough sources remain open. HP-95.242 remains the active exact
+coupled-domain
+question. Details: `research/operators/HP95-246-countable-jump-range-obstruction.md`.
+
 HP-95.244 proves a separate source-only negative control: at every fixed
 scale an explicit even step source with a smooth correction lies in the
 exact zero-moment weighted space but outside `H^1(I)`. Its co-Poisson image

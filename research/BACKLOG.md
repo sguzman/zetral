@@ -58,6 +58,17 @@ source as a paired-range witness for almost every scale. It does not cover
 infinitely many jumps, singular-continuous data or general rough sources.
 Details: `research/operators/HP95-245-interior-jump-range-obstruction.md`.
 
+**HP-95.246 — Countable-jump cluster obstruction (completed, scoped
+extension):** Extended .245 to a countable atomic part of `Dg` under the
+weighted condition `sum_(j!=0)|d_j||lambda_j-lambda_0|^(-1/2)<infinity`
+at a selected nonzero jump, with a BV density remainder. This permits
+accumulation at the selected jump when heights decay sufficiently fast;
+isolation is only a sufficient special case. Minkowski and Borel–Cantelli
+yield the same almost-every-scale `H^(1/2)` nonmembership. Singular-
+continuous parts and general rough sources remain open. This does not
+decide HP-95.242. Details:
+`research/operators/HP95-246-countable-jump-range-obstruction.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal
