@@ -123,11 +123,20 @@ of the fourth-moment bound. The second satisfies
                        M(t)^2 |H(epsilon t)|^2dt
       << epsilon^3 log^4(2/epsilon).
 
-Both bounds are summable along `epsilon_n=2^(-n)`. Borel–Cantelli thus
-makes every translated cross-pairing `o(epsilon)` for almost every
-`omega=2L`. Reflection of the test at the right endpoint only conjugates
-or reverses these phases; the same two estimates apply. There are finitely
-many such terms, so their full-measure sets intersect.
+Compare the cross terms with the diagonal scale rather than with `epsilon`
+alone. For every fixed `delta>0`,
+
+    sum_n ||B_epsilon_n||_2^2 /
+          (delta^2 epsilon_n^2 log^2(1/epsilon_n)) < infinity,
+
+because the terms are `O(delta^(-2)n^(-2))`. The corresponding sum for
+`E_epsilon_n` is `O(delta^(-2) sum_n epsilon_n log^2(2/epsilon_n))`,
+also finite. Chebyshev and Borel–Cantelli, followed by the countable choices
+`delta=1/m`, show that both cross-pairings are
+`o(epsilon log(1/epsilon))` for almost every `omega=2L`. Reflection of
+the test at the right endpoint only conjugates or reverses these phases;
+the same bounds apply. There are finitely many such terms, so their
+full-measure sets intersect.
 
 Set `phi_epsilon(x)=phi(x/epsilon)` near the left endpoint and
 `phi_epsilon(x)=phi((2L-x)/epsilon)` near the right. The Fourier pairing
@@ -139,8 +148,8 @@ normalization constant times
 
 At the right endpoint the analogous leading term is a nonzero constant
 times `beta epsilon log(1/epsilon)`. For almost every `L`, the translated
-cross-term pairings are `o(epsilon)` along the dyadic sequence, and the
-`L1` remainder pairings are `O(epsilon)`. Since at least one of `alpha`
+cross-term pairings are `o(epsilon log(1/epsilon))` along the dyadic
+sequence, and the `L1` remainder pairings are `O(epsilon)`. Since at least one of `alpha`
 and `beta` is nonzero, one endpoint consequently has pairing magnitude
 bounded below by `c_(alpha,beta,phi) epsilon log(1/epsilon)` along that
 sequence.

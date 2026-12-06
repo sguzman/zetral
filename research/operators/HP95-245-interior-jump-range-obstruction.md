@@ -111,15 +111,19 @@ For `k != j`, the phase difference is
                        M(t) H(epsilon t) exp(i omega t)dt.
 
 Their squared `L2(d omega)` norms are respectively
-`O(epsilon^2)` and `O(epsilon^3 log^4(2/epsilon))`, both summable for
-`epsilon_n=2^(-n)`. Borel–Cantelli implies every cross-pairing is
-`o(epsilon)` for almost every `omega_(jk)`. Since there are finitely many
-pairs and each `omega_(jk)` is a nonzero linear rescaling of `L`, this
-holds for almost every `L`. The exceptional set is independent of the
-coefficients `d_j(L)`.
+`O(epsilon^2)` and `O(epsilon^3 log^4(2/epsilon))`. Comparing with the
+diagonal scale, the Chebyshev sums for the thresholds
+`delta epsilon_n log(1/epsilon_n)` are respectively `O(delta^(-2)n^(-2))`
+and `O(delta^(-2)epsilon_n log^2(2/epsilon_n))`. Both are summable.
+Borel–Cantelli for `delta=1/m` shows that every cross-pairing is
+`o(epsilon log(1/epsilon))` for almost every `omega_(jk)`. Since there are
+finitely many pairs and each `omega_(jk)` is a nonzero linear rescaling of
+`L`, this holds for almost every `L`. The exceptional set is independent
+of the coefficients `d_j(L)`.
 
 At least one jump coefficient is nonzero. Testing at that jump, all other
-terms are `o(epsilon)` and the `L1` remainder is `O(epsilon)`, leaving a
+terms are `o(epsilon log(1/epsilon))` and the `L1` remainder is
+`O(epsilon)`, leaving a
 pairing bounded below by
 `c epsilon log(1/epsilon)` along the dyadic sequence. But if `r0` were in
 `H^(1/2)(0,2L)`, Sobolev extension and duality as in HP-95.243 would bound
