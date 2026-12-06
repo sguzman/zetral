@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-06 — HP-95.242 graph criterion for Green-trace vanishing
+
+Recast the unresolved trace range as preservation of the `K0` projection
+on the actual zero-residue generator domain. This is equivalent to domain
+splitting and, by the closed graph theorem, to a graph-norm bound for the
+projection. HP-95.174 translates it to whether the exact coupled frequency
+equations force separate weighted-source derivative regularity. No such
+bound or counterexample is proved yet. Details:
+`research/operators/HP95-242-graph-projection-domain-criterion.md`.
+
 ## 2026-12-06 — HP-95.241 larger zero-residue deficiency vector
 
 Applied the support-gap Mellin integration-by-parts identity to the larger

@@ -23,7 +23,11 @@ but does not decide whether its K0 and C components separately survive in
 the adjoint. Seek an analytic characterization or a rigorous obstruction,
 not more finite Gram extensions. Prerequisites and existing reductions are
 HP-95.174, .176, .180-.182, .210-.211, and the exact affine-range backlog
-item HP-95.220/.226.
+item HP-95.220/.226. The new exact equivalent is graph preservation by
+`P0:D_E->Dom(S0)`, or the graph estimate (1) in
+`research/operators/HP95-242-graph-projection-domain-criterion.md`.
+Next prove that the HP-95.174 coupled equations force source regularity, or
+construct one exact pair violating it.
 
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto

@@ -25,6 +25,22 @@ zeta-zero spectral correspondence. Full derivation and scope:
 survive in the larger adjoint. This is still the exact Green-trace range
 question from HP-95.174/.180/.210/.211; no approximate membership is enough.
 
+## HP-95.242 — Graph criterion for the Green-trace range
+
+The trace vanishes on the whole actual zero-residue domain exactly when
+`P0(D_E)⊆Dom(S0)`, equivalently when the domain splits between `K0` and
+`C`. Since both restrictions are closed, the closed graph theorem makes
+this equivalent to boundedness of `P0` from the `T0` graph norm to the `S0`
+graph norm. HP-95.174 expresses the same condition as separate source
+regularity `h∈H0^1(I), h'∈D_a` for every exact annihilator/cancellation
+pair. This is an acceptance criterion and analytic route, not yet a
+decision of the trace. Full derivation:
+`research/operators/HP95-242-graph-projection-domain-criterion.md`.
+
+**Next:** derive the source regularity estimate from the exact coupled
+equations, or give an exact admissible pair failing it. Approximate
+solutions do not decide domain membership.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

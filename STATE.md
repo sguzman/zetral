@@ -41,11 +41,16 @@ Details: `research/operators/HP95-241-larger-zero-residue-deficiency.md`.
 
 ## Current checkpoint — HP-95.242 / Campaign XCV
 
-Determine whether `q_a=P_(K0)(1_(a,infinity)t^(-3/2))` belongs to
-`Dom(T0*)` with eigenvalue `i`, equivalently whether the complementary
-component `r_a=P_C(1_(a,infinity)t^(-3/2))` does. Use the exact HP-95.174
-annihilator/coupled-domain conditions. Acceptance remains an actual domain
-witness or universal-vanishing proof; approximate vectors do not suffice.
+HP-95.242 identifies an equivalent graph criterion: Green-trace vanishing
+is equivalent to `P0(D_E) subset Dom(S0)`, to splitting of the zero-residue
+operator domain, and by closed graph to a bounded projection between the
+two graph-norm domains. In source coordinates this asks whether the exact
+annihilator and coupled-domain equations force `h in H0^1(I), h' in D_a`.
+The estimate or an exact counterexample remains open. Details:
+`research/operators/HP95-242-graph-projection-domain-criterion.md`.
+
+Next test the source-regularity implication in HP-95.174; approximate
+solutions do not establish domain preservation or a counterexample.
 
 ## Prior checkpoint — U76-26 / Campaign LXXVI
 
