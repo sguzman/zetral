@@ -64,6 +64,30 @@ the `+i` and `-i` deficiency spaces onto one another. Consequently
 
     n_+(S_L)=n_-(S_L)=1.                                   (2)
 
+## Separate resolvent audit (2026-12-06)
+
+I rederived the inverse and local-mode test from `W A0 W^(-1)=-i d/dx`.
+For `G=Wg`, solving `(-i d/dx+i)F=G` with the square-integrable condition
+at `+infinity` gives
+
+    F(x)=-i e^x integral_x^infinity e^(-y)G(y)dy.
+
+If `G(x)=c_g e^(x/2)` for `x<log(a)`, splitting the integral at `log(a)`
+gives
+
+    F(x)=-2i c_g e^(x/2)-i ell_+(g)e^x.
+
+The second term is exactly the nonconstant `t^(1/2)` mode of `f`; it
+vanishes iff the regularized value includes the subtraction
+`-2c_g a^(-1/2)`. On the cosine side, anti-commutation gives
+`(A0-i)F_+f=-F_+g`; the local homogeneous solution is `t^(-3/2)`, which
+is excluded by `F_+f in L2` near zero. These checks reproduce both support
+conditions and the sign of the resolvent functional. The codimension-one
+range and the second balanced-codimension transfer then give the stated
+indices under the generic density and rank hypotheses already cited. No
+discrepancy was found. This is a separate manual derivation by the lead, not
+Lean or independent human verification.
+
 ## Transfer to `S_K` and `T0`
 
 The local-constant map `Gamma:L_a->C^2` is bounded, has kernel `K_a`, and

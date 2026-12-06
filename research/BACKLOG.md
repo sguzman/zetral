@@ -154,6 +154,8 @@ indexed completed-Mellin zero jet of `p_a=P_(E0)phi_a` is nonzero. The
 specific witness remains unknown, and all indexed jets must be checked to
 prove the vanishing branch. Details:
 `research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
+The HP-95.254 resolvent signs and both local-mode conditions also passed a
+separate manual lead derivation; formal and human verification remain open.
 
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto

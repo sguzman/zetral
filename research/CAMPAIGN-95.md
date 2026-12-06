@@ -258,6 +258,10 @@ power vector spans the `+i` defect line, so the Green trace vanishes exactly
 when its complementary projection `r_a=P_C phi_a` is zero. Whether `r_a`
 vanishes remains unknown. Full derivation and assumptions:
 `research/operators/HP95-254-exact-sonine-deficiency-index.md`.
+The lead's second manual derivation rechecked the resolvent sign, the
+`-2 c_g a^(-1/2)` regularization, the cosine-side square-integrability
+exclusion, and the codimension transfer; it found no discrepancy. This is
+not Lean or human verification.
 
 **Active acceptance question:** evaluate or prove nonvanishing of `P_C phi_a`
 on the common generic scale set. HP-95.183's second-stage projection against

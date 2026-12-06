@@ -147,6 +147,11 @@ completed-Mellin zero jet is nonzero on `p_a=P_(E0)phi_a`. This follows
 because its `K0` component is annihilated by every zero evaluator and the
 remaining `C` component lies in their closed span. It does not identify a
 witness or evaluate `p_a`; finitely many zero tests cannot prove vanishing.
+Separately rederived HP-95.254's log-resolvent formula, regularized local
+constant subtraction, cosine-side `t^(-3/2)` exclusion, and index transfer;
+no sign or boundary-coefficient discrepancy was found. This is a second
+manual AI derivation, not human or Lean verification. Audit details are in
+`research/operators/HP95-254-exact-sonine-deficiency-index.md`.
 Manual Hilbert-space deduction; not Lean-checked or independently reviewed.
 Details: `research/operators/HP95-255-evaluator-witness-for-green-trace.md`.
 Next investigate one specific jet pairing with a rigorous projection
