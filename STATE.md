@@ -13,7 +13,7 @@ construction was identified. The parked Alpöge-integration campaign remains
 inactive. Details: `literature/rh-lean-proof-watch-2026-12-05.md` and
 `literature/rh-watch-2026-12-06.md`.
 
-## Current checkpoint — U76-28 / Campaign LXXVI closed
+## Prior checkpoint — U76-28 / Campaign LXXVI closed
 
 The direct original-form source computations certify finite 52x52 odd and
 even low-mode blocks at h=251/100. The final source-to-LXXV certificate map
@@ -27,7 +27,7 @@ window dependence, an operator, or RH. Reports: `research/positivity/U76-26-full
 `research/positivity/U76-27-full-even-52-source-form.md`,
 `research/positivity/U76-28-source-to-certificate-map-gap.md`.
 
-## Current checkpoint — HP-95.241 / Campaign XCV
+## Prior checkpoint — HP-95.241 / Campaign XCV
 
 The projection `p_a=P_(E0)(1_(a,infinity)t^(-3/2))` is a nonzero vector in
 `ker(T0* - i)` for the larger zero-residue restriction `T0` on `E0=K0⊕C`.
@@ -37,7 +37,7 @@ component separately survives in `ker(T0* - i)` remains open and is exactly
 the prior Green-trace question. This gives no zeta spectral correspondence.
 Details: `research/operators/HP95-241-larger-zero-residue-deficiency.md`.
 
-## Active direction — HP-95.242 / Campaign XCV
+## Current checkpoint — HP-95.242 / Campaign XCV
 
 Determine whether `q_a=P_(K0)(1_(a,infinity)t^(-3/2))` belongs to
 `Dom(T0*)` with eigenvalue `i`, equivalently whether the complementary
@@ -54,11 +54,11 @@ determinant product about 2.14591e-235. Both runs contain the stored exact
 G11/G13/G33 comparators. Natural-order LDL is inconclusive because interval
 width obscures pivots, not because it found a negative direction. This is a
 single finite block; only three entries have stored comparator checks, the
-even block and analytic window dependence remain open, and no RH or
-Hilbert–Pólya correspondence follows. Full report and hashes:
-research/positivity/U76-26-full-odd-52-source-form.md. Next checkpoint:
-directly reconstruct/certify the even 52x52 sector, while auditing the full
-entry map against accessible stored comparators.
+even block was subsequently certified in U76-27, and analytic window
+dependence remains open. No RH or Hilbert–Pólya correspondence follows.
+Full report and hashes:
+`research/positivity/U76-26-full-odd-52-source-form.md`. U76-28 later closed
+the audit with the source-to-LXXV transformed-matrix map unresolved.
 
 ## Prior checkpoint — U76-25 / Campaign LXXVI
 
@@ -69,7 +69,8 @@ positive at about 1.30e-20. The 3x3 leading determinant was also computed
 by two cofactor expansions with overlap. G11/G13/G33 match their stored
 exact comparators; the other entries have no stored comparator here. This
 is a 4x4 fixed-window source-form result, not full-sector verification.
-Next extend the odd block incrementally with cached frequency sums. Details:
+At that checkpoint the next step was to extend the odd block; U76-26
+subsequently completed the 52x52 odd block. Details:
 research/positivity/U76-25-odd-4x4-stable-ldl.md.
 
 ## Prior checkpoint — U76-24 / Campaign LXXVI
