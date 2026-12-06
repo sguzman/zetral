@@ -29,6 +29,16 @@ item HP-95.220/.226. The new exact equivalent is graph preservation by
 Next prove that the HP-95.174 coupled equations force source regularity, or
 construct one exact pair violating it.
 
+**HP-95.243 — Almost-every-scale endpoint-tail obstruction (completed,
+scoped negative result):** For almost every scale, the nonzero classical
+endpoint-tail baseline defect is outside `H^(1/2)(0,2L)`, whereas every
+allowed first-channel correction is in that space. Thus HP-95.217 has no
+solution for this affine class at almost every scale. The proof combines
+the second moment, fourth-moment Plancherel and Borel–Cantelli. It does not
+cover rough exact HP-95.174 sources, zero endpoints or exceptional scales;
+HP-95.242 remains active. Details:
+`research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
+
 **HP-95.241 — Larger zero-residue deficiency vector (completed):** On the
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal

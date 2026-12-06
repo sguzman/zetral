@@ -39,7 +39,25 @@ component separately survives in `ker(T0* - i)` remains open and is exactly
 the prior Green-trace question. This gives no zeta spectral correspondence.
 Details: `research/operators/HP95-241-larger-zero-residue-deficiency.md`.
 
-## Current checkpoint — HP-95.242 / Campaign XCV
+## Current checkpoint — HP-95.243 / Campaign XCV
+
+For almost every scale `L`, the HP-95.217 first-channel baseline defect
+from HP-95.213 with any nonzero classical endpoint pair `(alpha,beta)` is
+not in `H^(1/2)(0,2L)`. The localized endpoint test uses the classical
+second moment for a logarithmic pairing, fourth-moment Plancherel and
+Borel–Cantelli to suppress the translated cross-term at almost every
+scale. Since HP-95.216 maps every `H0^1` correction into `H^(1/2)`, this
+rules out exact cancellation in that smooth endpoint-tail affine class.
+It does not cover rough HP-95.174 sources without classical endpoint
+values, exceptional scales, or the full Green-trace question. Details:
+`research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
+
+**Active question remains HP-95.242:** determine whether the exact coupled
+equations force source regularity, or construct an exact admissible pair
+failing it. Approximate membership and the endpoint-tail result are not
+enough.
+
+## Prior checkpoint — HP-95.242 / Campaign XCV
 
 HP-95.242 identifies an equivalent graph criterion: Green-trace vanishing
 is equivalent to `P0(D_E) subset Dom(S0)`, to splitting of the zero-residue

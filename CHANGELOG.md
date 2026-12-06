@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-06 — HP-95.243 almost-every-scale endpoint-tail obstruction
+
+Proved a scoped negative range result: at almost every scale, a nonzero
+classical endpoint-tail baseline defect is outside `H^(1/2)(0,2L)`, while
+every allowed first-channel correction lies in that space. The argument
+uses the zeta second moment, fourth-moment Plancherel and Borel–Cantelli to
+control the translated endpoint term. This rules out the HP-95.217 affine
+correction equation for that smooth endpoint class; rough HP-95.174 sources,
+zero endpoints and exceptional scales remain open. It does not decide
+HP-95.242 or produce a spectral correspondence. Details:
+`research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
+
 ## 2026-12-06 — HP-95.242 graph criterion for Green-trace vanishing
 
 Recast the unresolved trace range as preservation of the `K0` projection

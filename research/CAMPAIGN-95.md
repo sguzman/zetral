@@ -41,6 +41,23 @@ decision of the trace. Full derivation:
 equations, or give an exact admissible pair failing it. Approximate
 solutions do not decide domain membership.
 
+## HP-95.243 — Almost-every-scale endpoint-tail obstruction
+
+For almost every `L`, the HP-95.213 baseline defect with any nonzero
+classical endpoint pair is not in `H^(1/2)(0,2L)`. The proof uses shrinking
+smooth endpoint tests: the unshifted term has a logarithmic pairing from
+the classical zeta second moment, while Plancherel and the fourth moment
+make translated pairings tend to zero for almost every scale along a
+dyadic sequence. HP-95.216 places every permitted correction in
+`H^(1/2)`, so the first HP-95.217 range equation fails in this class.
+Details and limitations:
+`research/operators/HP95-243-ae-endpoint-tail-regularity-obstruction.md`.
+
+This does not cover the rough source class in HP-95.174 unless endpoint
+regularity is independently proved. HP-95.242 remains open. **Next:**
+investigate the exact coupled source equations directly, without importing
+classical endpoint values.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the
