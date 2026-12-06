@@ -75,9 +75,12 @@ does not advance a zeta-zero spectral correspondence by itself.
 
 ## Backlog
 
-- **Question:** derive a source-coordinate or convergent approximation
-  scheme for `P_(G(T0))(-i q_a,q_a)` with a rigorous error bound, or identify
-  a specific indexed zero-jet witness.
+- **Disposition:** HP-95.259 derives the exact weighted-frequency
+  variational projection target. The approximation and error-bound problem
+  remains open; a specific indexed zero-jet witness is an alternative.
+- **Question:** construct a graph-norm dense, controlled approximation to
+  the exact coupled projection, or identify a specific indexed zero-jet
+  witness.
 - **Prerequisites:** HP-95.174's coupled source/domain characterization,
   HP-95.183's projection formula, and HP-95.254/.257's generic operator
   hypotheses.
@@ -85,10 +88,10 @@ does not advance a zeta-zero spectral correspondence by itself.
   nonvanishing into an explicit domain vector and possibly a quantitative
   trace bound; a proved obstruction would expose the remaining effective
   barrier.
-- **Design/falsification:** express the graph projection's variational
-  equation in weighted-frequency coordinates; check exact domain and
-  annihilator constraints, and test whether finite-section approximants
-  converge in graph norm rather than only Hilbert norm.
+- **Design/falsification:** use HP-95.259's weighted-frequency equation;
+  check exact domain and annihilator constraints, and test whether
+  finite-section approximants converge in graph norm rather than only
+  Hilbert norm.
 - **Acceptance:** an evaluated exact vector or certified convergent
   approximation with nonzero trace; finite projections without a remainder
   bound do not qualify.

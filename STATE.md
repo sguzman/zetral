@@ -188,7 +188,7 @@ Next construct an explicit coupled domain vector or indexed zero-jet witness,
 then select the next operator campaign without claiming a zeta spectral
 correspondence.
 
-## Current checkpoint — HP-95.258 / Campaign XCV
+## Prior checkpoint — HP-95.258 / Campaign XCV
 
 Used the nonzero generic Green-coordinate functional and the closed graph of
 `T0` to define its graph-Riesz representative as the product-space projection
@@ -201,6 +201,19 @@ space argument; no Lean or independent human review. Details:
 Next derive the graph projection in HP-95.174 weighted-frequency coordinates
 or obtain a rigorous convergent approximation; finite Hilbert-space
 projections without graph-norm remainder bounds do not suffice.
+
+## Current checkpoint — HP-95.259 / Campaign XCV
+
+Translated the graph-Riesz problem into weighted frequency space. The
+canonical witness is the projection of
+`((tau-i)/(1+tau^2))*Z(tau)Fh_q(tau)` onto the exact closed graph image of
+the coupled source/evaluator domain in `L2((1+tau^2)d tau/(2 pi))`.
+The projection is nonzero generically by HP-95.257, but no graph-core,
+finite-section convergence theorem, error bound, or numeric value is known.
+Manual transform/sign derivation. Details:
+`research/operators/HP95-259-weighted-frequency-graph-projection.md`.
+Next derive a controlled dense trial family for the coupled image and test
+it for graph-norm counterexamples before claiming a certified witness.
 
 ## Prior checkpoint — HP-95.253 / Campaign XCV
 

@@ -331,6 +331,22 @@ Details: `research/operators/HP95-258-canonical-minimal-trace-witness.md`.
 weighted-frequency coordinates; seek a graph-norm convergent scheme with a
 remainder bound, or a rigorously nonzero indexed zero-jet value.
 
+## HP-95.259 — Weighted-frequency graph projection
+
+The graph-Riesz vector is the weighted projection of
+`((tau-i)/(1+tau^2))*Z Fh_q` onto the exact closed image of the coupled
+source/evaluator domain in `L2((1+tau^2)d tau/(2 pi))`. The formula follows
+from `A0 <-> tau` and the linear-first convention. It identifies the exact
+norm in which an approximation must converge and rules out using only the
+finite Sonine projection or ordinary `L2` error. No graph-core or tail bound
+is established, so this remains a variational reformulation rather than an
+evaluated witness. Details:
+`research/operators/HP95-259-weighted-frequency-graph-projection.md`.
+
+**Next:** propose a finite constrained source/evaluator trial family, prove
+or falsify its density in the coupled graph norm, and bound its residual
+against the full domain image. Keep the HP-95.168 exceptional-scale gate.
+
 ## HP-95.240 — Quantitative rate for paired soft modes
 
 For normalized modulations u_T=phi exp(iTx)/||phi exp(iTx)||_(H1), the

@@ -52,6 +52,19 @@ evaluation as an alternate route.
   check signs, domain membership, annihilator constraints and every tail
   bound. No RH or spectral-correspondence claim from the witness alone.
 
+- **HP-95.259 hypothesis:** a stable graph-norm dense trial family for the
+  coupled weighted-frequency image may make the canonical projection
+  effective; no frame or stability estimate is established.
+- **Prerequisites/dependencies:** HP-95.104/.169/.174/.183/.254/.257 and a
+  graph-core theorem or explicit omitted-tail bounds.
+- **Information gain/design:** certified convergence gives a nonzero trace
+  enclosure; test constrained finite source/evaluator sections in
+  `L2((1+tau^2)d tau)`, and search for graph-bounded directions they miss.
+- **Acceptance/verification:** prove weighted graph-norm convergence and a
+  residual bound, or give a counterexample to the proposed finite family;
+  audit joint residue conditions, Mellin signs, annihilator constraints,
+  and every evaluator tail.
+
 **HP-95.243 — Almost-every-scale endpoint-tail obstruction (completed,
 scoped negative result):** For almost every scale, the nonzero classical
 endpoint-tail baseline defect is outside `H^(1/2)(0,2L)`, whereas every
