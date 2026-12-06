@@ -6,6 +6,15 @@ campaign files contain the detailed derivations and evidence. Re-rank after
 each material result. Keep finite positivity certificates distinct from
 analytic theorems and from any RH implication.
 
+**U76-25 — Odd (1,3,5,7) stable source-form block (completed):** Direct
+256-bit Arb entry intervals with both stable kernel tails give four
+strictly positive interval LDL pivots; the determinant product is about
+1.30e-20. The top-left 3x3 determinant also agrees under two cofactor
+expansions, and G11/G13/G33 match stored exact intervals. This is a 4x4
+fixed-window result. Next cache per-frequency sums and extend the odd block;
+the shrinking pivots are the scaling risk. Details:
+research/positivity/U76-25-odd-4x4-stable-ldl.md.
+
 **U76-24 — Certified diagonal kernel tail (completed):** A closed form for
 M_n(a) yields three Hurwitz-zeta power tails plus exponential corrections.
 The r=1 zeta poles cancel symbolically; the corrected implementation

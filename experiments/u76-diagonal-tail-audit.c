@@ -114,6 +114,7 @@ static void diagonal_tail_ibp(arb_t out, ulong n, const arb_t h,
     arb_clear(b);arb_clear(tmp);arb_clear(z);arb_clear(e);arb_clear(cn);arb_clear(x);
 }
 
+#ifndef U76_DIAGONAL_NO_MAIN
 int main(void) {
     arb_t h,pi,fast,ref,high;
     arb_init(h);arb_init(pi);arb_init(fast);arb_init(ref);arb_init(high);
@@ -135,3 +136,4 @@ int main(void) {
     arb_clear(h);arb_clear(pi);arb_clear(fast);arb_clear(ref);arb_clear(high);
     return failed;
 }
+#endif

@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-05 — U76-25 stable odd 4x4 source-form block
+
+Assembled and interval-evaluated the original arithmetic form on odd indices
+1,3,5,7 using both stable tails. All four interval LDL pivots and the
+determinant product are positive; the leading 3x3 determinant agrees under
+two cofactor expansions. G11/G13/G33 fit stored exact comparators. The other
+entries have no stored comparator in this check, and the full 52-dimensional
+matrix remains open. Details and reproducible artifacts:
+research/positivity/U76-25-odd-4x4-stable-ldl.md.
+
 ## 2026-12-05 — U76-24 stable diagonal kernel tail
 
 Derived an exact diagonal M_n(a) identity and certified its high-frequency

@@ -11,7 +11,19 @@ parked; this does not solve Zetral's Hilbert–Pólya construction problem.
 Evidence and careful status distinctions:
 literature/rh-lean-proof-watch-2026-12-05.md.
 
-## Current checkpoint — U76-24 / Campaign LXXVI
+## Current checkpoint — U76-25 / Campaign LXXVI
+
+Assembled the direct original-form odd block on indices 1,3,5,7 using both
+stable kernel tails. At 256-bit Arb, all four LDL pivots are strictly
+positive, from about 6.95e-2 down to 1.57e-8; the determinant product is
+positive at about 1.30e-20. The 3x3 leading determinant was also computed
+by two cofactor expansions with overlap. G11/G13/G33 match their stored
+exact comparators; the other entries have no stored comparator here. This
+is a 4x4 fixed-window source-form result, not full-sector verification.
+Next extend the odd block incrementally with cached frequency sums. Details:
+research/positivity/U76-25-odd-4x4-stable-ldl.md.
+
+## Prior checkpoint — U76-24 / Campaign LXXVI
 
 Derived and implemented a stable expansion for the diagonal M_n(a) tail.
 The apparent r=1 Hurwitz-zeta poles cancel exactly between the first and

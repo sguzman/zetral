@@ -630,3 +630,21 @@ This provides a second stable scalar kernel evaluator, not a full diagonal
 entry or matrix certificate. Next combine it with the off-diagonal
 split-tail evaluator in a larger original-form block and adversarially check
 entrywise against stored exact comparators. Campaign LXXVI stays active.
+
+## U76-25 stable odd (1,3,5,7) block — 2026-12-05
+
+Combined both stable kernel tails with the direct arithmetic-form
+archimedean, prime-power, pole, and endpoint terms for the odd indices
+1,3,5,7. A 256-bit interval LDL calculation gives four strictly positive
+pivots and a positive determinant product near 1.3009e-20. The top-left
+3x3 determinant has a second, overlapping cofactor evaluation. Three entries
+G11/G13/G33 are contained in their exact stored comparators; G15/G17/G35/
+G37/G55/G57/G77 do not have comparators in this check. The assembly reuses
+the previous `diag_A` helper but does not use the compressed matrix
+generator. Exact output, source, command and hashes:
+`research/positivity/U76-25-odd-4x4-stable-ldl.md`.
+
+This proves positivity only for the enclosed 4x4 fixed-window block.
+Continue by caching the per-frequency sums and scaling the odd support;
+the pivots contract rapidly. Full 52-dimensional source-form agreement and
+even-sector reconstruction remain open.
