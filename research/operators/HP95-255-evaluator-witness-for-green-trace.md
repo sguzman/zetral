@@ -64,11 +64,23 @@ can certify nonvanishing but cannot certify vanishing.
 - `q_a in P_a` follows from `K0=K_a intersect P_a`.
 - `P_a=Y_a^perp` and the Riesz conversion for Burnol's bilinear
   evaluators are recorded with source conventions in HP-95.12/.187.
+- Primary-source check: Burnol 2004, Definition 3 and Theorem 3.1, defines
+  `Y_a` as the closed span of the zero evaluators and states that for
+  `a<1` its perpendicular complement is the co-Poisson subspace `P_a`.
+  The bilinear-to-Hermitian Riesz conversion is the convention audit in
+  HP-95.187.
 - `r_a=0` iff the Green trace vanishes is HP-95.254; no new operator or
   spectral conclusion is inferred here.
 - This is a direct Hilbert-space deduction, manually checked, not Lean
   checked or independently human-reviewed. No zero values were computed,
   and no numerical or RH claim is made.
+
+## Source
+
+J.-F. Burnol, “Two complete and minimal systems associated with the zeros
+of the Riemann zeta function,” *Journal de Théorie des Nombres de
+Bordeaux* 16 (2004), Definition 3 and Theorem 3.1,
+[publisher PDF](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.434.pdf#page=6).
 
 ## Backlog
 
