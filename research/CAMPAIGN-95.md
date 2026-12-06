@@ -12,6 +12,10 @@ HP-95.211 applies to every `k∈D_E`; since `k,A0k∈E0`, it gives
 `p_a≠0`, so `p_a∈ker(T0*−i)`. Cosine symmetry maps this deficiency space
 bijectively to `ker(T0*+i)`, proving equal nonzero deficiency indices.
 Von Neumann theory therefore gives self-adjoint extensions of `T0`.
+Taking the cosine involution itself as the unitary from `N_+` to `N_-`
+gives the explicit extension `Dom(T_J)=Dom(T0)⊕{u+Ju:u∈N_+}` with
+`T_J(f+u+Ju)=T0f+i u-i Ju`; its domain is cosine-invariant and its action
+anticommutes with cosine.
 This is an abstract extension result only: it does not decide whether the
 `K0` component alone survives, evaluate either projection, or produce a
 zeta-zero spectral correspondence. Full derivation and scope:

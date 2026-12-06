@@ -60,7 +60,19 @@ The cosine involution `J` preserves `E0` and `D_E` and anticommutes with
 are nonzero; the bijection shows they are equal (including if either is
 infinite). Since HP-95.173 establishes that `T0` is closed and densely
 defined, von Neumann's extension theorem supplies self-adjoint extensions
-of `T0`, parameterized by unitaries between its two deficiency spaces.
+of `T0`, parameterized by unitaries between its two deficiency spaces. In
+particular `J:N_+ -> N_-` is a unitary, where
+`N_+=ker(T0* - i)` and `N_-=ker(T0* + i)`. It defines the explicit
+self-adjoint extension
+
+    Dom(T_J)=Dom(T0) direct-sum {u+Ju : u in N_+},
+    T_J(f+u+Ju)=T0 f+i u-i Ju.                             (4)
+
+The direct-sum representation is unique by von Neumann decomposition. Since
+`J` preserves `Dom(T0)` and is an involution, (4)'s domain is `J`-invariant;
+using `JT0=-T0J`, its action anticommutes with `J`. This supplies an
+explicit symmetry-compatible extension choice determined by the existing
+cosine involution, without requiring coordinates for the full defect spaces.
 
 By (1), this known deficiency vector is the sum of the `K0` Riesz
 representative `q_a` and its complementary evaluator-channel component
@@ -82,8 +94,9 @@ HP-95.210/.211, not a resolution of it.
   value, norm, or finite evaluator approximation for `p_a` is claimed.
 - This uses generic-scale hypotheses and standard von Neumann extension
   theory. It does not show the Green trace is zero or nonzero, identify any
-  extension's spectrum with zeta zeros, construct a Hilbert–Pólya operator,
-  or imply RH. Manual proof; no Lean check or independent human review.
+  extension's spectrum with zeta zeros, or imply RH. Formula (4) is an
+  abstract extension on `E0`, not a Hilbert–Pólya spectral correspondence.
+  Manual proof; no Lean check or independent human review.
 
 ## Next question
 

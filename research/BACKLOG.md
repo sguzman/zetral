@@ -29,6 +29,8 @@ item HP-95.220/.226.
 common generic scale, the projection of `1_(a,infinity)t^(-3/2)` onto
 `E0=K0⊕C` lies in `ker(T0*−i)` and is nonzero. Cosine symmetry gives equal
 nonzero deficiency indices for `T0`, hence abstract self-adjoint extensions.
+The cosine involution supplies an explicit von Neumann unitary and
+cosine-invariant extension.
 It decomposes into the unresolved K0 trace vector and complementary C
 component, so the actual Green-trace question remains open. This is not a
 zeta spectral correspondence. Full derivation:

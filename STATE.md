@@ -32,7 +32,9 @@ window dependence, an operator, or RH. Reports: `research/positivity/U76-26-full
 The projection `p_a=P_(E0)(1_(a,infinity)t^(-3/2))` is a nonzero vector in
 `ker(T0* - i)` for the larger zero-residue restriction `T0` on `E0=K0⊕C`.
 Cosine symmetry gives equal nonzero deficiency indices and hence abstract
-self-adjoint extensions. It decomposes as `p_a=q_a+r_a`; whether either
+self-adjoint extensions; choosing the cosine involution as the von Neumann
+unitary gives an explicit cosine-invariant extension formula. It decomposes
+as `p_a=q_a+r_a`; whether either
 component separately survives in `ker(T0* - i)` remains open and is exactly
 the prior Green-trace question. This gives no zeta spectral correspondence.
 Details: `research/operators/HP95-241-larger-zero-residue-deficiency.md`.
